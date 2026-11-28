@@ -26,12 +26,14 @@ export const SEO_KEYWORDS = {
   // ---------------------------------------------------------------- core
   "index.html": [
     "claude code skills",
-    "agent skills marketplace",
-    "codex skills",
-    "ai agent skills",
-    "open source agent skills",
     "ai seo skills",
-    "conversion copy skills",
+    "geo skills",
+    "seo audit skills",
+    "ai visibility audit",
+    "answer engine optimization",
+    "codex skills",
+    "agent skills marketplace",
+    "open source agent skills",
     "Suede Skills",
   ],
   "guide.html": [
