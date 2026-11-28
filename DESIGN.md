@@ -9,16 +9,22 @@ evidence-led, and easy to scan.
 
 ## Palette
 
+Homepage (cyberpunk pass, 2026-11-28): flat near-black with three hard neons,
+each with one job. No glows, radial washes, grain, vignettes, soft shadows or
+3D renders; panels and buttons have square corners.
+
 | Role | Value | Use |
 | --- | --- | --- |
-| Background | `#080808` | Page canvas |
-| Surface | `#111111` | Panels and grouped content |
-| Card | `#161616` | Raised content |
-| Border | `#222222` | Hairlines and separation |
-| Primary text | `#f0ece4` | Headings and essential text |
-| Secondary text | `#888880` | Supporting text that must remain AA-readable |
-| Gold | `#c8a96e` | Primary brand accent and action emphasis |
-| Risk red | `#8b1a1a` | Failure, risk, and strict grading accents only |
+| Background | `#09070c` | Page canvas |
+| Panel | `#110d18` | Panels, cards and terminals |
+| Card | `#171220` | Raised content |
+| Border | `#312643` | Hairlines and separation |
+| Primary text | `#eceaef` | Headings and essential text |
+| Secondary text | `#a39bb1` | Supporting text that must remain AA-readable |
+| Acid lime | `#b6ff4d` | Action: primary CTA, counts, active states |
+| Hot magenta | `#ff2a6d` | Emphasis: the headline hit (solid block, dark text), card and section rules |
+| Electric cyan | `#00f0ff` | Links, labels, data and mono feeds |
+| Risk red text | `#c6625a` | Failure, risk, and strict grading text only |
 
 ## Typography
 
@@ -42,7 +48,7 @@ evidence-led, and easy to scan.
 
 - Four-point spacing foundation exposed as `--space-*` tokens.
 - Corners remain tight: 2-4px for controls and panels.
-- Gold is used as a decision, not spread evenly across every surface.
+- Each neon is used as a decision, not spread evenly across every surface.
 
 ## Motion
 
@@ -54,7 +60,7 @@ evidence-led, and easy to scan.
 ## Interaction
 
 - Primary actions and mobile controls provide at least a 44px target.
-- Every link, button, and summary has a visible gold focus ring.
+- Every link, button, and summary has a visible lime focus ring.
 - Labels describe state changes, including open/close mobile navigation.
 - Install commands remain selectable and copyable without hiding the raw text.
 

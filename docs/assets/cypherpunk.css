@@ -34,7 +34,7 @@
   gap: 6px 24px;
   padding: 9px max(40px, calc((100% - 1200px) / 2));
   border-bottom: 1px solid var(--cp-border);
-  background: #0a1215;
+  background: #0e0b14;
 }
 
 .skills-home #proof-tape {
@@ -67,7 +67,7 @@
 
 .skills-home #hero {
   padding: clamp(44px, 5vw, 76px) 0 56px !important;
-  background: radial-gradient(ellipse at 80% 28%, #12272a 0, transparent 52%), var(--cp-bg) !important;
+  background: radial-gradient(ellipse at 80% 28%, #1c1527 0, transparent 52%), var(--cp-bg) !important;
 }
 
 .skills-home #hero-grid {
@@ -130,7 +130,7 @@
   border: 0;
   color: var(--cp-cyan);
   text-decoration: underline;
-  text-decoration-color: #386b70;
+  text-decoration-color: #4d3b6d;
   text-underline-offset: 5px;
 }
 
@@ -147,9 +147,9 @@
 .skills-home #hero-term { margin: 0; }
 .skills-home #hero-example {
   overflow: hidden;
-  border: 1px solid #36575a;
+  border: 1px solid #43365a;
   border-radius: 8px;
-  background: #0c171a;
+  background: #110d19;
   box-shadow: 0 20px 48px #03080966;
 }
 
@@ -157,22 +157,22 @@
   height: clamp(155px, 13.2vw, 206px);
   background:
     url("cipher-knot.png") center / auto 95% no-repeat,
-    radial-gradient(ellipse at center, #1d4441 0, transparent 65%),
-    radial-gradient(circle, #2b4547 1px, transparent 1.2px) 0 0 / 16px 16px,
-    #0b181b;
+    radial-gradient(ellipse at center, #2d223f 0, transparent 65%),
+    radial-gradient(circle, #352b47 1px, transparent 1.2px) 0 0 / 16px 16px,
+    #110d19;
 }
 
 .skills-home #hero-example .install-terminal-bar {
   padding: 9px 20px;
-  border-block: 1px solid #2a4649;
-  background: #102023;
+  border-block: 1px solid #352a49;
+  background: #171221;
 }
 
 .skills-home #hero-example .tdot { display: none; }
-.skills-home #example-title { margin: 0; color: #bfd1d0; }
+.skills-home #example-title { margin: 0; color: #c6c1cf; }
 .skills-home .example-request,
 .skills-home .example-result { padding: 15px 20px; }
-.skills-home .example-request { background: #0a1316; }
+.skills-home .example-request { background: #0f0b15; }
 .skills-home .example-label { margin-bottom: 5px; }
 .skills-home .example-request pre { line-height: 1.5; }
 .skills-home .example-result dl { margin: 10px 0 0; }
