@@ -110,13 +110,18 @@ test('first-party reports and retained source inventories describe the exact rev
   const postPin = {
     LICENSE: "390c500d0f8982eb7da3e40aa2c69568c633e0bf248ba2e3f00d093afd0706a1",
     "COPY.md": "03a6ccf9b75a44181d56636419515f4862c0b31a950da9de3025a1d814326844",
-    "README.md": "b2307324637acfa6d063242f8affde879bed85e234fac0371ea2bd19d42f06ff",
+    // 2026-11-29: the listings block dropped the dead HOL registry entry.
+    "README.md": "14b353d2f46d4dedacf3be8580201d02372c8144561e13760af9a832169e576a",
     // DESIGN.md records presentation only. The 2026-11-28/29 homepage
     // restyles (megademo, then Linear) and the skills catalog Fly theme all
     // extended it after the pin without touching any skill package.
     "DESIGN.md": "90155234f81bffa9c291d9351d3d1eefee3afb9a0d2605b5382a25915230f0ea",
     // NOTICE.md gained the Bricolage Grotesque font credit with that theme.
     "NOTICE.md": "fc390a4845b13470638f26bc478152a9a6c4a695eb8fcff3e4e2129c3ee3636f",
+    // DISTRIBUTION.md lists third-party catalogs only. The 2026-11-29
+    // broken-link audit removed the HOL registry entry (its plugin page now
+    // 404s) without touching any skill package.
+    "DISTRIBUTION.md": "da3c29507e336819652ec6058fa648ad144c5feffc5b9d6e8c0e5787155f1169",
   };
   for (const [relative, digest] of Object.entries(postPin)) {
     if (Object.hasOwn(expected, relative)) expected[relative] = digest;
