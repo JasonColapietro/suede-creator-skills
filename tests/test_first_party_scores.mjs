@@ -107,10 +107,7 @@ test('first-party reports and retained source inventories describe the exact rev
   }
   // The integrated README includes the current catalog and keywords. COPY.md
   // advertises the same count, and LICENSE retains the updated holder.
-  // DESIGN.md changed for presentation alone: the 2026-11-28 homepage
-  // restyle rewrote its palette table without touching any skill package.
   const postPin = {
-    "DESIGN.md": "404caf95d59f9fcbcb12f84f05fe3af53cfae0c028954b4218cd3594b2d40404",
     LICENSE: "390c500d0f8982eb7da3e40aa2c69568c633e0bf248ba2e3f00d093afd0706a1",
     "COPY.md": "03a6ccf9b75a44181d56636419515f4862c0b31a950da9de3025a1d814326844",
     "README.md": "79d5f13a4665c45fcb8b96338c93c758f9b428ec4623023ea48cdabbb1bc3541",
