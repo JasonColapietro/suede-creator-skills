@@ -111,6 +111,12 @@ test('first-party reports and retained source inventories describe the exact rev
     LICENSE: "390c500d0f8982eb7da3e40aa2c69568c633e0bf248ba2e3f00d093afd0706a1",
     "COPY.md": "03a6ccf9b75a44181d56636419515f4862c0b31a950da9de3025a1d814326844",
     "README.md": "79d5f13a4665c45fcb8b96338c93c758f9b428ec4623023ea48cdabbb1bc3541",
+    // DESIGN.md records presentation only. The 2026-11-28 homepage megademo
+    // restyle and the skills catalog Fly theme both extended it after the pin
+    // without touching any skill package.
+    "DESIGN.md": "182fb44172dd2df183534294b11f0794bc0fd3761e457bbcda645e7f337a8acc",
+    // NOTICE.md gained the Bricolage Grotesque font credit with that theme.
+    "NOTICE.md": "fc390a4845b13470638f26bc478152a9a6c4a695eb8fcff3e4e2129c3ee3636f",
   };
   for (const [relative, digest] of Object.entries(postPin)) {
     if (Object.hasOwn(expected, relative)) expected[relative] = digest;
