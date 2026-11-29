@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "applications": [
+    {
+      "issue": 453,
+      "applicant": "ZhuLinsen",
+      "repo": "ZhuLinsen/alphasift",
+      "scope_version": "1ae6ab5300f5a0fc9ad3135a88fb3140fad0749fc23a4441b81c1370a067384d",
+      "kind": "skill",
+      "scope": [
+        "alphasift"
+      ],
+      "applied_at": "2026-11-26T08:47:13Z",
+      "issue_state": "open"
+    },
     {
       "issue": 445,
       "applicant": "djmoonlitse-gif",
@@ -141,7 +153,7 @@
         "kling-ai-generate-video"
       ],
       "applied_at": "2026-11-14T07:07:33Z",
-      "issue_state": "open"
+      "issue_state": "closed"
     },
     {
       "issue": 392,
