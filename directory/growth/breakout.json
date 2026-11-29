@@ -1,115 +1,115 @@
 {
-  "date": "2026-11-22",
-  "since": "2026-11-15",
+  "date": "2026-11-29",
+  "since": "2026-11-22",
   "source": "https://api.github.com/search/repositories",
   "repos": [
     {
-      "repo": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "stars": 7511,
-      "created": "2026-11-16",
+      "repo": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "stars": 3048,
+      "created": "2026-11-25",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to "
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "stars": 1869,
+      "created": "2026-11-23",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "stars": 857,
+      "created": "2026-11-22",
       "language": "Rust",
       "license": "MIT",
-      "description": "Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java."
+      "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups."
     },
     {
-      "repo": "bookwjitchieni1986/blender-ai-mcp-addon",
-      "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
-      "stars": 2616,
-      "created": "2026-11-19",
-      "language": null,
-      "license": "MIT",
-      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
+      "repo": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "stars": 774,
+      "created": "2026-11-26",
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
     },
     {
-      "repo": "sybil-solutions/inference-optimisation-skill",
-      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "stars": 1730,
-      "created": "2026-11-16",
-      "language": "Python",
-      "license": "MIT",
-      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization"
-    },
-    {
-      "repo": "boringmarketer/boring-marketing-skills",
-      "url": "https://github.com/boringmarketer/boring-marketing-skills",
-      "stars": 781,
-      "created": "2026-11-16",
-      "language": "Python",
-      "license": "MIT",
-      "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT."
-    },
-    {
-      "repo": "Illson/RustText",
-      "url": "https://github.com/Illson/RustText",
-      "stars": 469,
-      "created": "2026-11-16",
-      "language": "C#",
-      "license": null,
-      "description": "Portable Windows text editor with Sublime Text-style multi-cursor editing, regex find and replace, split views, and a live viewer for large log files."
-    },
-    {
-      "repo": "diego3g/craft",
-      "url": "https://github.com/diego3g/craft",
-      "stars": 393,
-      "created": "2026-11-15",
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "description": "Design skills for AI agents: /craft-setup writes your design brief, /craft designs screens with every state from your design system and reviews them. Works with Paper, pen.dev, Figma or HTML."
-    },
-    {
-      "repo": "danielwh2/sprite-stacking",
-      "url": "https://github.com/danielwh2/sprite-stacking",
-      "stars": 392,
-      "created": "2026-11-20",
-      "language": "HTML",
-      "license": "MIT",
-      "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi."
-    },
-    {
-      "repo": "sybil-solutions/skill-distill",
-      "url": "https://github.com/sybil-solutions/skill-distill",
-      "stars": 389,
-      "created": "2026-11-21",
-      "language": "Python",
-      "license": "MIT",
-      "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task"
-    },
-    {
-      "repo": "staryone/motlab",
-      "url": "https://github.com/staryone/motlab",
-      "stars": 358,
-      "created": "2026-11-16",
-      "language": "JavaScript",
-      "license": "MIT",
-      "description": "Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references."
-    },
-    {
-      "repo": "andrey-wilson-lab95d5/ai-ide-system-utilities-cursor-pro-v0-47-portable-x64",
-      "url": "https://github.com/andrey-wilson-lab95d5/ai-ide-system-utilities-cursor-pro-v0-47-portable-x64",
-      "stars": 325,
-      "created": "2026-11-21",
-      "language": "Jupyter Notebook",
-      "license": "NOASSERTION",
-      "description": "AI IDE & System Utilities Cursor Pro v0.47 Machine-ID, Telemetry & quota Quota manager: native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable r"
-    },
-    {
-      "repo": "lizhenjie137/intelligent-organization",
-      "url": "https://github.com/lizhenjie137/intelligent-organization",
-      "stars": 322,
-      "created": "2026-11-15",
-      "language": "Python",
-      "license": "NOASSERTION",
-      "description": "智能组织 · Intelligent Organization | 人与 AI Agent 按原子能力协作，连接目标、分工、进展、成果、验收与交接，减少重复沟通与返工。当前支持本机多账号，跨设备协作为后续方向。"
-    },
-    {
-      "repo": "MoritzPindorek/Five-Laws-of-AI-Agents",
-      "url": "https://github.com/MoritzPindorek/Five-Laws-of-AI-Agents",
-      "stars": 283,
-      "created": "2026-11-21",
-      "language": "HTML",
+      "repo": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "stars": 597,
+      "created": "2026-11-22",
+      "language": "Rust",
       "license": "Apache-2.0",
-      "description": "Independent philosophical research on the Five Laws of AI Agents, delegated authority, non-entitlement and corrigibility. Zenodo DOI: 10.5281/zenodo.24417028"
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it."
+    },
+    {
+      "repo": "Moh4696/inkworks-skill",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "stars": 583,
+      "created": "2026-11-25",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet."
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "url": "https://github.com/erkamyaman/rea-games",
+      "stars": 491,
+      "created": "2026-11-25",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format."
+    },
+    {
+      "repo": "agentnativeinc/v2",
+      "url": "https://github.com/agentnativeinc/v2",
+      "stars": 375,
+      "created": "2026-11-23",
+      "language": "Go",
+      "license": "MIT",
+      "description": "Version control for video projects made with coding agents"
+    },
+    {
+      "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "stars": 256,
+      "created": "2026-11-24",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation."
+    },
+    {
+      "repo": "matheusmongarde/garimpo",
+      "url": "https://github.com/matheusmongarde/garimpo",
+      "stars": 248,
+      "created": "2026-11-24",
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou V"
+    },
+    {
+      "repo": "mmrdaveloper-ui/aion-2-prompt-engineering",
+      "url": "https://github.com/mmrdaveloper-ui/aion-2-prompt-engineering",
+      "stars": 212,
+      "created": "2026-11-26",
+      "language": "HTML",
+      "license": "MIT",
+      "description": "Aion 2 Prompt Engineering automation script for streamlined setup and prompt workflows"
+    },
+    {
+      "repo": "thakordipak8347/antigravity-skills-engine",
+      "url": "https://github.com/thakordipak8347/antigravity-skills-engine",
+      "stars": 212,
+      "created": "2026-11-26",
+      "language": "HTML",
+      "license": null,
+      "description": ": Claude library with 16+ professional tracks for AI agents"
     }
   ]
 }
