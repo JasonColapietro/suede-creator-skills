@@ -146,4 +146,3 @@ class. The dark register above still governs every other page.
 - The nav gathers its links in a floating white pill with a filled violet
   Install button. The install terminal and the closing install band are the
   two indigo surfaces.
-

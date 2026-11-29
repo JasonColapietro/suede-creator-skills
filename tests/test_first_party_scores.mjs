@@ -114,7 +114,7 @@ test('first-party reports and retained source inventories describe the exact rev
     // DESIGN.md records presentation only. The 2026-11-28 homepage megademo
     // restyle and the skills catalog Fly theme both extended it after the pin
     // without touching any skill package.
-    "DESIGN.md": "182fb44172dd2df183534294b11f0794bc0fd3761e457bbcda645e7f337a8acc",
+    "DESIGN.md": "66d1f82f7df0c12e47c04a2d973ec0fa2c35456cf89f22bc95f19ba46ae12d42",
     // NOTICE.md gained the Bricolage Grotesque font credit with that theme.
     "NOTICE.md": "fc390a4845b13470638f26bc478152a9a6c4a695eb8fcff3e4e2129c3ee3636f",
   };
