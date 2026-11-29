@@ -112,7 +112,7 @@ class NeutralOssPositioningTests(unittest.TestCase):
         self.assertIn(f"skills-{count}-c8a96e", readme)
         self.assertIn(f"![Skills: {count}]", readme)
         self.assertIn(
-            "<title>Claude Code Skills for SEO &amp; GEO: Suede Skills</title>",
+            "<title>SEO &amp; GEO Skills for Claude Code and Codex | Suede</title>",
             read("docs/index.html"),
         )
         stale_counts = [f"{n} skills" for n in range(20, 40) if n != count]
@@ -186,6 +186,29 @@ class NeutralOssPositioningTests(unittest.TestCase):
                 if old_name.search(line):
                     hits.append(f"{rel}:{number}: {line.strip()[:120]}")
         self.assertEqual(hits, [], "Use \"Suede\", not \"Suede AI\" or \"Suede Labs\":\n" + "\n".join(hits[:50]))
+
+    def test_landing_search_intents_and_graph_are_clear(self) -> None:
+        targets = (
+            ("docs/index.html", "SEO &amp; GEO Skills for Claude Code and Codex | Suede",
+             "https://skills.suedeai.ai/", "SEO &amp; GEO skills for"),
+            ("docs/cracked.html", "Cracked Devs Only | The Agentic Adderall Stack",
+             "https://skills.suedeai.ai/cracked.html", "The Agentic Adderall Stack."),
+        )
+        for path, title, canonical, heading in targets:
+            with self.subTest(path=path):
+                page = read(path)
+                self.assertIn(f"<title>{title}</title>", page)
+                self.assertIn(f'property="og:title" content="{title}"', page)
+                self.assertIn(f'name="twitter:title" content="{title}"', page)
+                self.assertIn(f'rel="canonical" href="{canonical}"', page)
+                h1 = re.findall(r"<h1\b[^>]*>(.*?)</h1>", page, flags=re.DOTALL)
+                self.assertEqual(len(h1), 1)
+                self.assertIn(heading, h1[0])
+        cracked = read("docs/cracked.html")
+        self.assertIn("The Agentic Adderall Stack", cracked)
+        self.assertRegex(cracked, r"Graph: baseline → competing plans → refute and select → build one →")
+        self.assertIn("independent QA plus adversarial review → fix and rerun → evidence.", cracked)
+        self.assertIn("Do not deploy.", cracked)
 
 if __name__ == "__main__":
     unittest.main()
