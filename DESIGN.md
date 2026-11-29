@@ -9,25 +9,30 @@ evidence-led, and easy to scan.
 
 ## Palette
 
-Homepage (cyberpunk pass, 2026-11-28): flat near-black with three hard neons,
-each with one job. No glows, radial washes, grain, vignettes, soft shadows or
-3D renders; panels and buttons have square corners.
+Homepage (Linear pass, 2026-11-29): the same surface ladder, hairlines and
+Geist type as suedeai.directory, so the two Suede sites read as one product.
+Panels and cards use 12px corners and a faint inset top highlight; labels are
+sentence case. Suede lime is reserved for the primary action and small
+signals (the "New" chips, eyebrow dots, the first lane bar). Styles live in
+`docs/assets/linear.css`, loaded last.
 
 | Role | Value | Use |
 | --- | --- | --- |
-| Background | `#09070c` | Page canvas |
-| Panel | `#110d18` | Panels, cards and terminals |
-| Card | `#171220` | Raised content |
-| Border | `#312643` | Hairlines and separation |
-| Primary text | `#eceaef` | Headings and essential text |
-| Secondary text | `#a39bb1` | Supporting text that must remain AA-readable |
-| Acid lime | `#b6ff4d` | Action: primary CTA, counts, active states |
-| Hot magenta | `#ff2a6d` | Emphasis: the headline hit (solid block, dark text), card and section rules |
-| Electric cyan | `#00f0ff` | Links, labels, data and mono feeds |
-| Risk red text | `#c6625a` | Failure, risk, and strict grading text only |
+| Canvas | `#08090a` | Page background |
+| Paper | `#0f1011` | Panels and cards |
+| Paper 2 | `#141516` | Raised controls, secondary buttons |
+| Hairline | `#23252a` | Borders and section rules |
+| Line | `#34343a` | Hover borders, link underlines |
+| Ink | `#f7f8f8` | Headings and essential text |
+| Text | `#d0d6e0` | Body text and code |
+| Muted | `#8a8f98` | Supporting text, labels |
+| Suede lime | `#d9ff5c` | Primary action and small signals |
 
 ## Typography
 
+- Homepage (since the 2026-11-29 Linear pass): Geist 600 headings with
+  tight tracking, Geist body, Geist Mono for commands and skill names. The
+  Fraunces notes below apply to the other pages.
 - Display headings are set in Fraunces, a variable editorial serif,
   self-hosted at `docs/assets/fonts/fraunces-var.woff2` (roman, ~66KB) with
   an italic cut used on the homepage hero (`fraunces-var-italic.woff2`).
