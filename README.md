@@ -6,7 +6,7 @@
 
 **Suede Skills is an open-source pack of agent skills for Claude Code and OpenAI Codex, created by Jason Colapietro and Suede.** Install it as a Claude Code plugin or a Codex plugin and your agent gets inspectable `SKILL.md` workflows for SEO audits, AI search visibility (GEO and AEO), marketing, AI code review, iOS and Android app delivery and creator releases, plus a dependency-free MCP server on npm and a PyPI installer.
 
-**These are the same skills Suede and Jason Colapietro use for multimillion-dollar clients.**
+**These are the same skills Suede and Jason Colapietro use for 6-figure contracts.**
 
 <br>
 
