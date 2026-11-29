@@ -971,7 +971,7 @@ a.gh-star--lg:hover { background: #ffffff; color: var(--on-accent); }
 @media (max-width: 768px) { .gh-star--nav { margin-left: 4px; } }
 @media (max-width: 389px) { .gh-star--nav { padding: 4px 7px; margin-left: 2px; } .gh-star--nav .gh-star-count { display: none; } }
 @media (max-width: 359px) { .nav-logo { gap: 6px; } .nav-logo-wordmark { font-size: 15px; } }
-.home-spotlight { margin-top: 36px; padding: 28px 28px 24px; border: 1px solid var(--hairline); border-left: 3px solid var(--gold-fill); background: linear-gradient(90deg, var(--gold-soft), transparent 70%); }
+section.panel.home-spotlight { margin-top: 40px; padding: 28px 28px 24px; border: 1px solid var(--gold-fill); border-radius: var(--radius); background: linear-gradient(90deg, var(--gold-soft), transparent 70%); }
 .home-spotlight .svc-kicker { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-text); margin: 0 0 12px; }
 .home-spotlight h2 { margin: 0 0 10px; }
 .home-spotlight p { max-width: 68ch; }
@@ -979,4 +979,4 @@ a.gh-star--lg:hover { background: #ffffff; color: var(--on-accent); }
 .home-spotlight .spotlight-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0; }
 .home-spotlight .button { background: var(--gold-fill); color: #0f1011; }
 .home-spotlight .button.secondary { background: transparent; color: var(--ink); border: 1px solid var(--hairline); }
-@media (max-width: 640px) { .home-spotlight { padding: 22px 18px 20px; } }
+@media (max-width: 640px) { section.panel.home-spotlight { padding: 22px 18px 20px; } }
