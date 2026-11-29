@@ -24,7 +24,7 @@ export async function verifySkillsLanding(page, base, output) {
     assert.equal(await cracked.evaluate(el => getComputedStyle(el).outlineStyle), 'solid');
     await page.keyboard.press('Enter');
     await page.waitForURL(base + '/cracked.html');
-    assert.match(await page.locator('h1').innerText(), /^Multi-agent coding workflows$/i);
+    assert.match(await page.locator('h1').innerText(), /^The Agentic Adderall Stack\.$/);
     assert.match(await page.locator('.page-head > .eyebrow').innerText(), /Agentic Adderall Stack/);
     assert.match(await page.locator('#instant-release + .section-sub').innerText(), /directed graph/);
     assert.match(await page.locator('.terminal-body pre').first().innerText(), /competing plans[\s\S]*independent QA[\s\S]*Do not deploy\./);

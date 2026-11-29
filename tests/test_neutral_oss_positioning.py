@@ -191,8 +191,8 @@ class NeutralOssPositioningTests(unittest.TestCase):
         targets = (
             ("docs/index.html", "SEO &amp; GEO Skills for Claude Code and Codex | Suede",
              "https://skills.suedeai.ai/", "SEO &amp; GEO skills for"),
-            ("docs/cracked.html", "Multi-Agent Coding Workflows | Cracked Devs by Suede",
-             "https://skills.suedeai.ai/cracked.html", "Multi-agent coding workflows"),
+            ("docs/cracked.html", "Cracked Devs Only | The Agentic Adderall Stack",
+             "https://skills.suedeai.ai/cracked.html", "The Agentic Adderall Stack."),
         )
         for path, title, canonical, heading in targets:
             with self.subTest(path=path):
