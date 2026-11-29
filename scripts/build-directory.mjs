@@ -2719,6 +2719,17 @@ ${board(here, p.rows, p.metric, 10)}
         </section>`).join("\n")}
       </section>`;
 
+  // Open GEO spotlight: Suede's own GEO plugin, listed on /plugins/ in
+  // kinds.json. Rendered only while that entry exists.
+  const pluginsKind = KINDS.find((k) => k.id === "plugins");
+  const openGeo = pluginsKind && kindEntries(pluginsKind).find((e) => e.id === "open-geo");
+  const openGeoHtml = openGeo ? `      <section class="panel home-spotlight" aria-labelledby="open-geo-title" data-spotlight="open-geo">
+        <p class="svc-kicker">New from Suede</p>
+        <h2 id="open-geo-title">Open GEO: get cited by ChatGPT, Perplexity and Google AI Overviews</h2>
+        <p>23 free, open-source skills for generative engine optimization, AI SEO, answer engine optimization and technical SEO audits. These are the same skills Suede uses for multimillion-dollar clients.</p>
+        <pre><code>${esc(openGeo.install)}</code></pre>
+        <p class="spotlight-actions"><a class="button" href="${esc(openGeo.url)}" target="_blank" rel="noopener">Get Open GEO on GitHub</a> <a class="button secondary" href="${rel(here, kindPath(pluginsKind))}#${esc(openGeo.id)}">See it in Plugins</a></p>
+      </section>` : "";
   const featuredNewest = newestPublishedFirst(EDITORIAL.projects.filter((p) => !isPending(p))).slice(0, 3);
   const featuredHtml = `      <section class="panel" aria-labelledby="featured-strip-title">
         <div class="board-head"><h2 id="featured-strip-title">Featured projects</h2><a class="featured-callout" href="featured/">All ${fmt(EDITORIAL.projects.length + MEMBERS.length)} featured projects and members</a></div>
@@ -2796,6 +2807,7 @@ ${kindCards.map(([p, name, text, count, icon]) => `          <a class="kind-card
 ${workflowHtml}
 ${bestOfSection(here)}
       </div>
+${openGeoHtml}
 ${featuredHtml}
       <section class="directory-browser" id="browse" aria-labelledby="browse-title" data-directory-browser>
         <div class="browse-heading"><h2 id="browse-title">Find your next skill</h2><a class="shortlist-jump" href="#task-shortlist" hidden>Your shortlist <span aria-hidden="true">↓</span></a></div>
