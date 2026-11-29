@@ -6,7 +6,7 @@
     {
       "repo": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "stars": 3048,
+      "stars": 3174,
       "created": "2026-11-25",
       "language": "TypeScript",
       "license": "Apache-2.0",
@@ -15,34 +15,34 @@
     {
       "repo": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "stars": 1869,
+      "stars": 2031,
       "created": "2026-11-23",
       "language": "JavaScript",
       "license": "MIT",
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
     },
     {
-      "repo": "erkamyaman/safe-anything",
-      "url": "https://github.com/erkamyaman/safe-anything",
-      "stars": 857,
-      "created": "2026-11-22",
-      "language": "Rust",
-      "license": "MIT",
-      "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups."
-    },
-    {
       "repo": "sol1560/Captae",
       "url": "https://github.com/sol1560/Captae",
-      "stars": 774,
+      "stars": 925,
       "created": "2026-11-26",
       "language": "Rust",
       "license": "AGPL-3.0",
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
     },
     {
+      "repo": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "stars": 859,
+      "created": "2026-11-22",
+      "language": "Rust",
+      "license": "MIT",
+      "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups."
+    },
+    {
       "repo": "clipy-recorder/clipy",
       "url": "https://github.com/clipy-recorder/clipy",
-      "stars": 597,
+      "stars": 666,
       "created": "2026-11-22",
       "language": "Rust",
       "license": "Apache-2.0",
@@ -51,7 +51,7 @@
     {
       "repo": "Moh4696/inkworks-skill",
       "url": "https://github.com/Moh4696/inkworks-skill",
-      "stars": 583,
+      "stars": 594,
       "created": "2026-11-25",
       "language": "JavaScript",
       "license": "MIT",
@@ -60,7 +60,7 @@
     {
       "repo": "erkamyaman/rea-games",
       "url": "https://github.com/erkamyaman/rea-games",
-      "stars": 491,
+      "stars": 502,
       "created": "2026-11-25",
       "language": "JavaScript",
       "license": "MIT",
@@ -69,7 +69,7 @@
     {
       "repo": "agentnativeinc/v2",
       "url": "https://github.com/agentnativeinc/v2",
-      "stars": 375,
+      "stars": 410,
       "created": "2026-11-23",
       "language": "Go",
       "license": "MIT",
@@ -78,7 +78,7 @@
     {
       "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "stars": 256,
+      "stars": 266,
       "created": "2026-11-24",
       "language": "Python",
       "license": "MIT",
@@ -87,7 +87,7 @@
     {
       "repo": "matheusmongarde/garimpo",
       "url": "https://github.com/matheusmongarde/garimpo",
-      "stars": 248,
+      "stars": 252,
       "created": "2026-11-24",
       "language": "TypeScript",
       "license": "MIT",

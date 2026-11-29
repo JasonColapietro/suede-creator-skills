@@ -3,6 +3,16 @@
   "updated": "2026-11-29",
   "applications": [
     {
+      "issue": 479,
+      "applicant": "aistudio12",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "scope_version": "a6e0fec2a5bbdcb38d00345650583b33fd106824336b7c1c42c2f56047dbc4c2",
+      "kind": "skill",
+      "scope": "all",
+      "applied_at": "2026-11-29T09:13:19Z",
+      "issue_state": "open"
+    },
+    {
       "issue": 453,
       "applicant": "ZhuLinsen",
       "repo": "ZhuLinsen/alphasift",

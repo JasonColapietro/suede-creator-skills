@@ -6,9 +6,9 @@
   "method": "Install counts published by skills.sh for installs made with the skills CLI (npx skills add), from anonymous, deduplicated telemetry as skills.sh documents it. Read from its public search endpoint and the leaderboard on its home page."
  },
  "fetched": "2026-11-29",
- "all_time_total": 1529642,
+ "all_time_total": 1533471,
  "leaderboard_skills": 9907,
- "listed_matches": 4020,
+ "listed_matches": 4023,
  "skills": {
   "1nickpappas/move-code-quality-skill/move-code-quality": {
    "installs": 68
@@ -29,7 +29,7 @@
    "installs": 2976
   },
   "agiwhitelist/auteur/auteur": {
-   "installs": 253
+   "installs": 255
   },
   "agricidaniel/claude-seo/seo": {
    "installs": 11366
@@ -155,7 +155,7 @@
    "installs": 8784
   },
   "anthropics/claude-plugins-official/attack-surface-analysis": {
-   "installs": 94
+   "installs": 97
   },
   "anthropics/claude-plugins-official/breakdown-diagnosis": {
    "installs": 4
@@ -164,37 +164,37 @@
    "installs": 4
   },
   "anthropics/claude-plugins-official/build-mcp-app": {
-   "installs": 7758
+   "installs": 7761
   },
   "anthropics/claude-plugins-official/build-mcp-server": {
-   "installs": 8078
+   "installs": 8081
   },
   "anthropics/claude-plugins-official/build-mcpb": {
-   "installs": 7514
+   "installs": 7518
   },
   "anthropics/claude-plugins-official/cardputer-buddy": {
-   "installs": 4136
+   "installs": 4139
   },
   "anthropics/claude-plugins-official/ci-review": {
-   "installs": 91
+   "installs": 94
   },
   "anthropics/claude-plugins-official/claude-automation-recommender": {
-   "installs": 12620
+   "installs": 12650
   },
   "anthropics/claude-plugins-official/claude-md-improver": {
-   "installs": 16120
+   "installs": 16143
   },
   "anthropics/claude-plugins-official/claude-security": {
-   "installs": 3780
+   "installs": 3785
   },
   "anthropics/claude-plugins-official/climb": {
-   "installs": 744
+   "installs": 747
   },
   "anthropics/claude-plugins-official/command-development": {
-   "installs": 8240
+   "installs": 8243
   },
   "anthropics/claude-plugins-official/configure": {
-   "installs": 5116
+   "installs": 5119
   },
   "anthropics/claude-plugins-official/custom-connector": {
    "installs": 5
@@ -218,37 +218,37 @@
    "installs": 215
   },
   "anthropics/claude-plugins-official/faq": {
-   "installs": 742
+   "installs": 744
   },
   "anthropics/claude-plugins-official/frontend-design": {
-   "installs": 20270
+   "installs": 20296
   },
   "anthropics/claude-plugins-official/hackathon": {
-   "installs": 751
+   "installs": 753
   },
   "anthropics/claude-plugins-official/hook-development": {
-   "installs": 8382
+   "installs": 8384
   },
   "anthropics/claude-plugins-official/hosted": {
-   "installs": 89
+   "installs": 91
   },
   "anthropics/claude-plugins-official/inspection-to-capa": {
    "installs": 4
   },
   "anthropics/claude-plugins-official/install-cli": {
-   "installs": 89
+   "installs": 91
   },
   "anthropics/claude-plugins-official/m5-onboard": {
-   "installs": 4153
+   "installs": 4158
   },
   "anthropics/claude-plugins-official/math-olympiad": {
-   "installs": 5344
+   "installs": 5352
   },
   "anthropics/claude-plugins-official/maturity": {
-   "installs": 737
+   "installs": 742
   },
   "anthropics/claude-plugins-official/mcp-integration": {
-   "installs": 8281
+   "installs": 8286
   },
   "anthropics/claude-plugins-official/morning-plant-pulse": {
    "installs": 4
@@ -342,7 +342,7 @@
    ]
   },
   "anthropics/skills/brand-guidelines": {
-   "installs": 125050,
+   "installs": 125162,
    "weekly": [
     2930,
     3190,
@@ -355,7 +355,7 @@
    ]
   },
   "anthropics/skills/canvas-design": {
-   "installs": 142227,
+   "installs": 142475,
    "weekly": [
     2553,
     2643,
@@ -371,7 +371,7 @@
    "installs": 194
   },
   "anthropics/skills/claude-api": {
-   "installs": 85044,
+   "installs": 85159,
    "weekly": [
     1676,
     1955,
@@ -384,10 +384,10 @@
    ]
   },
   "anthropics/skills/discernment-nudge": {
-   "installs": 21353
+   "installs": 21429
   },
   "anthropics/skills/doc-coauthoring": {
-   "installs": 107516,
+   "installs": 107623,
    "weekly": [
     1722,
     1948,
@@ -400,7 +400,7 @@
    ]
   },
   "anthropics/skills/docx": {
-   "installs": 228064,
+   "installs": 228229,
    "weekly": [
     3275,
     3497,
@@ -413,7 +413,7 @@
    ]
   },
   "anthropics/skills/frontend-design": {
-   "installs": 1181926,
+   "installs": 1183583,
    "weekly": [
     24769,
     25306,
@@ -426,7 +426,7 @@
    ]
   },
   "anthropics/skills/internal-comms": {
-   "installs": 90748,
+   "installs": 90843,
    "weekly": [
     1328,
     1412,
@@ -439,7 +439,7 @@
    ]
   },
   "anthropics/skills/mcp-builder": {
-   "installs": 149401,
+   "installs": 149582,
    "weekly": [
     3298,
     3265,
@@ -653,13 +653,13 @@
    "installs": 3395
   },
   "apollographql/skills/graphos-factory": {
-   "installs": 343
+   "installs": 345
   },
   "apollographql/skills/graphql-operations": {
-   "installs": 3983
+   "installs": 3985
   },
   "apollographql/skills/graphql-schema": {
-   "installs": 4626
+   "installs": 4632
   },
   "apollographql/skills/rover": {
    "installs": 2634
@@ -913,284 +913,284 @@
   "aws/agent-toolkit-for-aws/arc-region-switch": {
    "installs": 5023
   },
+  "aws/agent-toolkit-for-aws/architect-for-startups": {
+   "installs": 662
+  },
   "aws/agent-toolkit-for-aws/aurora-dsql": {
-   "installs": 5816
+   "installs": 5818
   },
   "aws/agent-toolkit-for-aws/authoring-mwaa-workflow": {
-   "installs": 1974
+   "installs": 1975
   },
   "aws/agent-toolkit-for-aws/aws-ai-ml": {
-   "installs": 4784
+   "installs": 4787
   },
   "aws/agent-toolkit-for-aws/aws-amplify": {
-   "installs": 7696
+   "installs": 7697
   },
   "aws/agent-toolkit-for-aws/aws-auth": {
-   "installs": 6129
+   "installs": 6134
   },
   "aws/agent-toolkit-for-aws/aws-billing-and-cost-management": {
-   "installs": 10685
+   "installs": 10696
   },
   "aws/agent-toolkit-for-aws/aws-blocks": {
    "installs": 6416
   },
   "aws/agent-toolkit-for-aws/aws-cdk": {
-   "installs": 11213
+   "installs": 11221
   },
   "aws/agent-toolkit-for-aws/aws-cdk-blocks": {
-   "installs": 301
+   "installs": 302
   },
   "aws/agent-toolkit-for-aws/aws-cleanrooms": {
-   "installs": 6839
+   "installs": 6840
   },
   "aws/agent-toolkit-for-aws/aws-cloudformation": {
-   "installs": 10435
+   "installs": 10443
   },
   "aws/agent-toolkit-for-aws/aws-compute": {
-   "installs": 7178
+   "installs": 7186
   },
   "aws/agent-toolkit-for-aws/aws-containers": {
-   "installs": 11253
+   "installs": 11263
   },
   "aws/agent-toolkit-for-aws/aws-context": {
    "installs": 17
   },
   "aws/agent-toolkit-for-aws/aws-database": {
-   "installs": 7114
+   "installs": 7118
   },
   "aws/agent-toolkit-for-aws/aws-deployment": {
-   "installs": 7388
+   "installs": 7394
   },
   "aws/agent-toolkit-for-aws/aws-emulator": {
-   "installs": 693
+   "installs": 694
   },
   "aws/agent-toolkit-for-aws/aws-fault-injection-service": {
-   "installs": 2148
+   "installs": 2149
   },
   "aws/agent-toolkit-for-aws/aws-iam": {
-   "installs": 11940
+   "installs": 11945
   },
   "aws/agent-toolkit-for-aws/aws-investigation": {
-   "installs": 927
+   "installs": 930
   },
   "aws/agent-toolkit-for-aws/aws-lambda-durable-functions": {
-   "installs": 6951
+   "installs": 6953
   },
   "aws/agent-toolkit-for-aws/aws-lambda-managed-instances": {
-   "installs": 6899
+   "installs": 6901
   },
   "aws/agent-toolkit-for-aws/aws-lambda-microvms": {
-   "installs": 6864
+   "installs": 6866
   },
   "aws/agent-toolkit-for-aws/aws-lambda-web-functions": {
-   "installs": 1685
+   "installs": 1686
   },
   "aws/agent-toolkit-for-aws/aws-marketplace-agentic-commerce": {
-   "installs": 333
+   "installs": 334
   },
   "aws/agent-toolkit-for-aws/aws-marketplace-metering": {
-   "installs": 2077
+   "installs": 2078
   },
   "aws/agent-toolkit-for-aws/aws-media-services": {
-   "installs": 927
+   "installs": 928
   },
   "aws/agent-toolkit-for-aws/aws-messaging-and-streaming": {
-   "installs": 9616
+   "installs": 9620
   },
   "aws/agent-toolkit-for-aws/aws-network-monitoring": {
-   "installs": 6009
+   "installs": 6010
   },
   "aws/agent-toolkit-for-aws/aws-networking": {
-   "installs": 7373
+   "installs": 7377
   },
   "aws/agent-toolkit-for-aws/aws-observability": {
-   "installs": 11879
+   "installs": 11886
   },
   "aws/agent-toolkit-for-aws/aws-resilience-lifecycle": {
-   "installs": 5173
+   "installs": 5174
   },
   "aws/agent-toolkit-for-aws/aws-sdk-js-v3-usage": {
-   "installs": 9399
+   "installs": 9403
   },
   "aws/agent-toolkit-for-aws/aws-sdk-python-usage": {
-   "installs": 9208
+   "installs": 9213
   },
   "aws/agent-toolkit-for-aws/aws-sdk-swift-usage": {
-   "installs": 7767
+   "installs": 7770
   },
   "aws/agent-toolkit-for-aws/aws-secrets-manager": {
    "installs": 2158
   },
   "aws/agent-toolkit-for-aws/aws-security": {
-   "installs": 6057
+   "installs": 6063
   },
   "aws/agent-toolkit-for-aws/aws-serverless": {
-   "installs": 12039
+   "installs": 12044
   },
   "aws/agent-toolkit-for-aws/aws-sms-voice": {
-   "installs": 2746
+   "installs": 2747
   },
   "aws/agent-toolkit-for-aws/aws-social-messaging": {
-   "installs": 4100
+   "installs": 4101
   },
   "aws/agent-toolkit-for-aws/aws-step-functions": {
-   "installs": 5039
+   "installs": 5040
   },
   "aws/agent-toolkit-for-aws/aws-storage": {
-   "installs": 4410
+   "installs": 4415
   },
   "aws/agent-toolkit-for-aws/aws-transform": {
-   "installs": 7231
+   "installs": 7232
   },
   "aws/agent-toolkit-for-aws/aws-well-architected-review": {
-   "installs": 2772
+   "installs": 2777
   },
   "aws/agent-toolkit-for-aws/azure-to-aws": {
-   "installs": 655
+   "installs": 657
   },
   "aws/agent-toolkit-for-aws/bedrock-migration-assessment": {
-   "installs": 248
+   "installs": 250
   },
   "aws/agent-toolkit-for-aws/chatting-with-aws-devops-agent": {
-   "installs": 1714
+   "installs": 1716
   },
   "aws/agent-toolkit-for-aws/claude-apps-to-bedrock": {
-   "installs": 81
+   "installs": 84
   },
   "aws/agent-toolkit-for-aws/cloudfront": {
-   "installs": 6378
+   "installs": 6381
   },
   "aws/agent-toolkit-for-aws/configuring-vpc-endpoints-for-private-aws-service-access": {
    "installs": 7537
   },
   "aws/agent-toolkit-for-aws/connecting-lambda-to-api-gateway": {
-   "installs": 7741
+   "installs": 7744
   },
   "aws/agent-toolkit-for-aws/connecting-lambda-to-dynamodb": {
-   "installs": 7610
+   "installs": 7613
   },
   "aws/agent-toolkit-for-aws/connecting-to-data-source": {
-   "installs": 7965
+   "installs": 7968
   },
   "aws/agent-toolkit-for-aws/connecting-vpcs-with-peering": {
-   "installs": 7213
+   "installs": 7216
   },
   "aws/agent-toolkit-for-aws/contextual-offers-for-startups": {
-   "installs": 646
+   "installs": 649
   },
   "aws/agent-toolkit-for-aws/coordinating-multi-space-devops-agent": {
-   "installs": 1647
+   "installs": 1649
   },
   "aws/agent-toolkit-for-aws/cost-regression-check": {
-   "installs": 137
+   "installs": 140
   },
   "aws/agent-toolkit-for-aws/creating-amazon-aurora-db-cluster-with-instances": {
    "installs": 7113
   },
   "aws/agent-toolkit-for-aws/creating-api-gateway-stage": {
-   "installs": 7410
+   "installs": 7413
   },
   "aws/agent-toolkit-for-aws/creating-data-lake-table": {
-   "installs": 7682
+   "installs": 7685
   },
   "aws/agent-toolkit-for-aws/creating-ec2-image-builder-pipeline": {
    "installs": 3921
   },
   "aws/agent-toolkit-for-aws/creating-production-vpc-multi-az": {
-   "installs": 7309
+   "installs": 7312
   },
   "aws/agent-toolkit-for-aws/creating-secrets-using-best-practices": {
-   "installs": 7900
+   "installs": 7904
   },
   "aws/agent-toolkit-for-aws/debugging-lambda-timeouts": {
-   "installs": 7531
+   "installs": 7534
   },
   "aws/agent-toolkit-for-aws/debugging-mwaa-workflow": {
-   "installs": 1978
+   "installs": 1981
   },
   "aws/agent-toolkit-for-aws/deploying-containers-to-amazon-lightsail": {
-   "installs": 1198
+   "installs": 1201
   },
   "aws/agent-toolkit-for-aws/deploying-custom-domain-rest-api": {
-   "installs": 6152
+   "installs": 6155
   },
   "aws/agent-toolkit-for-aws/developing-applications-on-managed-service-for-apache-flink": {
    "installs": 6100
   },
   "aws/agent-toolkit-for-aws/diff-scanning-with-aws-security-agent": {
-   "installs": 1656
+   "installs": 1657
   },
   "aws/agent-toolkit-for-aws/directconnect": {
-   "installs": 5128
+   "installs": 5132
   },
   "aws/agent-toolkit-for-aws/distributed-kv-caching": {
-   "installs": 318
+   "installs": 321
   },
   "aws/agent-toolkit-for-aws/dms-schema-conversion": {
-   "installs": 5849
+   "installs": 5852
   },
   "aws/agent-toolkit-for-aws/enabling-lambda-vpc-internet-access": {
-   "installs": 7211
+   "installs": 7214
   },
   "aws/agent-toolkit-for-aws/estimating-aws-workload-costs": {
-   "installs": 28
+   "installs": 31
   },
   "aws/agent-toolkit-for-aws/exploring-data-catalog": {
-   "installs": 7777
+   "installs": 7780
   },
   "aws/agent-toolkit-for-aws/exporting-rds-to-s3": {
-   "installs": 7193
+   "installs": 7196
   },
   "aws/agent-toolkit-for-aws/finding-aws-customer-stories": {
-   "installs": 311
+   "installs": 314
   },
   "aws/agent-toolkit-for-aws/finding-data-lake-assets": {
-   "installs": 7665
+   "installs": 7668
   },
   "aws/agent-toolkit-for-aws/fixing-continuum-issues": {
-   "installs": 56
+   "installs": 57
   },
   "aws/agent-toolkit-for-aws/ingesting-into-data-lake": {
-   "installs": 7692
+   "installs": 7695
   },
   "aws/agent-toolkit-for-aws/investigating-incidents-with-aws-devops-agent": {
    "installs": 1669
   },
   "aws/agent-toolkit-for-aws/launch-with-aws": {
-   "installs": 5936
+   "installs": 5941
   },
   "aws/agent-toolkit-for-aws/launching-ec2-instance-with-best-practices": {
    "installs": 7478
   },
-  "aws/agent-toolkit-for-aws/llm-to-bedrock": {
-   "installs": 660
-  },
   "aws/agent-toolkit-for-aws/managing-amazon-kinesis-data-streams": {
-   "installs": 2879
+   "installs": 2883
   },
   "aws/agent-toolkit-for-aws/managing-amazon-msk": {
-   "installs": 6190
+   "installs": 6194
   },
   "aws/agent-toolkit-for-aws/managing-data-asset-access": {
-   "installs": 1184
+   "installs": 1188
   },
   "aws/agent-toolkit-for-aws/managing-data-catalog": {
-   "installs": 1192
+   "installs": 1196
   },
   "aws/agent-toolkit-for-aws/managing-glue-jobs": {
-   "installs": 472
+   "installs": 476
   },
   "aws/agent-toolkit-for-aws/migrate-to-msk": {
-   "installs": 5891
+   "installs": 5895
   },
   "aws/agent-toolkit-for-aws/migrate-to-msk-express": {
    "installs": 6
   },
   "aws/agent-toolkit-for-aws/migrating-hive-tables-to-s3-tables": {
-   "installs": 792
+   "installs": 796
   },
   "aws/agent-toolkit-for-aws/migrating-to-amazon-redshift": {
-   "installs": 4986
+   "installs": 4990
   },
   "aws/agent-toolkit-for-aws/networkfirewall": {
    "installs": 670
@@ -1208,7 +1208,7 @@
    "installs": 1733
   },
   "aws/agent-toolkit-for-aws/prefill-aws-activate-credits-application": {
-   "installs": 86
+   "installs": 88
   },
   "aws/agent-toolkit-for-aws/processing-s3-uploads-with-step-functions": {
    "installs": 6145
@@ -1229,7 +1229,7 @@
    "installs": 5983
   },
   "aws/agent-toolkit-for-aws/querying-aws-sagemaker-unified-studio-system-tables": {
-   "installs": 2
+   "installs": 5
   },
   "aws/agent-toolkit-for-aws/querying-data-lake": {
    "installs": 7793
@@ -1433,22 +1433,22 @@
    "installs": 11
   },
   "bitwize-music-studio/claude-ai-music-skills/lyric-refiner": {
-   "installs": 284
+   "installs": 285
   },
   "bitwize-music-studio/claude-ai-music-skills/lyric-reviewer": {
-   "installs": 370
+   "installs": 371
   },
   "bitwize-music-studio/claude-ai-music-skills/lyric-video": {
    "installs": 7
   },
   "bitwize-music-studio/claude-ai-music-skills/lyric-writer": {
-   "installs": 580
+   "installs": 582
   },
   "bitwize-music-studio/claude-ai-music-skills/mastering-engineer": {
-   "installs": 432
+   "installs": 433
   },
   "bitwize-music-studio/claude-ai-music-skills/mix-engineer": {
-   "installs": 428
+   "installs": 430
   },
   "bitwize-music-studio/claude-ai-music-skills/music-video": {
    "installs": 8
@@ -1574,13 +1574,13 @@
    "installs": 49
   },
   "bria-ai/bria-skill/bria-ai": {
-   "installs": 381
+   "installs": 382
   },
   "bria-ai/bria-skill/ecommerce": {
-   "installs": 90
+   "installs": 91
   },
   "bria-ai/bria-skill/image-utils": {
-   "installs": 388
+   "installs": 389
   },
   "bria-ai/bria-skill/remove-background": {
    "installs": 245
@@ -1592,7 +1592,7 @@
    "installs": 145
   },
   "browser-use/browser-use/browser-use": {
-   "installs": 100523,
+   "installs": 100534,
    "weekly": [
     791,
     637,
@@ -1605,7 +1605,7 @@
    ]
   },
   "browser-use/browser-use/cloud": {
-   "installs": 3451
+   "installs": 3452
   },
   "browser-use/browser-use/open-source": {
    "installs": 3854
@@ -1629,7 +1629,7 @@
    "installs": 2855
   },
   "browserbase/skills/browser": {
-   "installs": 6106
+   "installs": 6107
   },
   "browserbase/skills/browser-to-api": {
    "installs": 2058
@@ -1644,22 +1644,22 @@
    "installs": 2489
   },
   "browserbase/skills/company-research": {
-   "installs": 2462
+   "installs": 2463
   },
   "browserbase/skills/competitor-analysis": {
-   "installs": 763
+   "installs": 765
   },
   "browserbase/skills/cookie-sync": {
-   "installs": 2750
+   "installs": 2751
   },
   "browserbase/skills/event-prospecting": {
-   "installs": 2173
+   "installs": 2174
   },
   "browserbase/skills/fetch": {
-   "installs": 3153
+   "installs": 3154
   },
   "browserbase/skills/functions": {
-   "installs": 2942
+   "installs": 2943
   },
   "browserbase/skills/optimize-agent-prompt": {
    "installs": 307
@@ -1712,10 +1712,10 @@
    ]
   },
   "cloudflare/skills/artifacts": {
-   "installs": 3702
+   "installs": 3950
   },
   "cloudflare/skills/basin": {
-   "installs": 48437
+   "installs": 48688
   },
   "cloudflare/skills/building-ai-agent-on-cloudflare": {
    "installs": 3702
@@ -1724,10 +1724,10 @@
    "installs": 3424
   },
   "cloudflare/skills/cf-cli": {
-   "installs": 39996
+   "installs": 40323
   },
   "cloudflare/skills/cloudflare": {
-   "installs": 171476,
+   "installs": 171847,
    "weekly": [
     7994,
     10558,
@@ -1740,10 +1740,10 @@
    ]
   },
   "cloudflare/skills/cloudflare-app-bootstrap": {
-   "installs": 18604
+   "installs": 18925
   },
   "cloudflare/skills/cloudflare-email-service": {
-   "installs": 131078,
+   "installs": 131408,
    "weekly": [
     6326,
     6449,
@@ -1756,7 +1756,7 @@
    ]
   },
   "cloudflare/skills/cloudflare-one": {
-   "installs": 122497,
+   "installs": 122828,
    "weekly": [
     6697,
     6916,
@@ -1769,7 +1769,7 @@
    ]
   },
   "cloudflare/skills/cloudflare-one-migrations": {
-   "installs": 117853,
+   "installs": 118179,
    "weekly": [
     6164,
     6390,
@@ -1782,7 +1782,7 @@
    ]
   },
   "cloudflare/skills/durable-objects": {
-   "installs": 140786,
+   "installs": 141081,
    "weekly": [
     6577,
     6830,
@@ -1795,16 +1795,16 @@
    ]
   },
   "cloudflare/skills/flagship": {
-   "installs": 3552
+   "installs": 3894
   },
   "cloudflare/skills/frameworks-on-cloudflare": {
-   "installs": 18697
+   "installs": 19053
   },
   "cloudflare/skills/gateway-workers": {
-   "installs": 35923
+   "installs": 36270
   },
   "cloudflare/skills/k2": {
-   "installs": 48272
+   "installs": 48663
   },
   "cloudflare/skills/nextjs-on-cloudflare": {
    "installs": 71239
@@ -1910,19 +1910,19 @@
    ]
   },
   "coderabbitai/skills/autofix": {
-   "installs": 12646
+   "installs": 12664
   },
   "coderabbitai/skills/code-review": {
-   "installs": 17323
+   "installs": 17348
   },
   "coderabbitai/skills/coderabbit-config": {
-   "installs": 1039
+   "installs": 1054
   },
   "coderabbitai/skills/coderabbit-secure": {
-   "installs": 379
+   "installs": 394
   },
   "coderabbitai/skills/coderabbit-setup": {
-   "installs": 455
+   "installs": 470
   },
   "coderabbitai/skills/setup": {
    "installs": 2
@@ -1937,16 +1937,16 @@
    "installs": 78
   },
   "conorbronsdon/avoid-ai-writing/avoid-ai-writing": {
-   "installs": 5658
+   "installs": 5672
   },
   "conorbronsdon/avoid-ai-writing/avoid-ai-writing-router": {
    "installs": 61
   },
   "conorbronsdon/avoid-ai-writing/false-positive-reviewer": {
-   "installs": 60
+   "installs": 61
   },
   "conorbronsdon/avoid-ai-writing/file-edit-in-place": {
-   "installs": 58
+   "installs": 59
   },
   "conorbronsdon/avoid-ai-writing/preservation-verifier": {
    "installs": 59
@@ -2032,7 +2032,7 @@
    "installs": 57819
   },
   "coreyhaines31/marketingskills/aso": {
-   "installs": 94297,
+   "installs": 94457,
    "weekly": [
     3315,
     3544,
@@ -2048,10 +2048,10 @@
    "installs": 17795
   },
   "coreyhaines31/marketingskills/attribution": {
-   "installs": 56845
+   "installs": 57002
   },
   "coreyhaines31/marketingskills/churn-prevention": {
-   "installs": 139484,
+   "installs": 139703,
    "weekly": [
     3391,
     3685,
@@ -2064,7 +2064,7 @@
    ]
   },
   "coreyhaines31/marketingskills/co-marketing": {
-   "installs": 98418,
+   "installs": 98629,
    "weekly": [
     3291,
     3444,
@@ -2077,7 +2077,7 @@
    ]
   },
   "coreyhaines31/marketingskills/cold-email": {
-   "installs": 148410,
+   "installs": 148650,
    "weekly": [
     3575,
     3947,
@@ -2090,7 +2090,7 @@
    ]
   },
   "coreyhaines31/marketingskills/community-marketing": {
-   "installs": 108383,
+   "installs": 108605,
    "weekly": [
     3298,
     3437,
@@ -2106,7 +2106,7 @@
    "installs": 54158
   },
   "coreyhaines31/marketingskills/competitor-profiling": {
-   "installs": 115032,
+   "installs": 115280,
    "weekly": [
     3726,
     3954,
@@ -2119,7 +2119,7 @@
    ]
   },
   "coreyhaines31/marketingskills/competitors": {
-   "installs": 97755,
+   "installs": 97977,
    "weekly": [
     3499,
     3630,
@@ -2132,7 +2132,7 @@
    ]
   },
   "coreyhaines31/marketingskills/content-strategy": {
-   "installs": 189601,
+   "installs": 189911,
    "weekly": [
     4241,
     4772,
@@ -2145,10 +2145,10 @@
    ]
   },
   "coreyhaines31/marketingskills/conversion-tracking": {
-   "installs": 22144
+   "installs": 22373
   },
   "coreyhaines31/marketingskills/copy-editing": {
-   "installs": 172695,
+   "installs": 172981,
    "weekly": [
     4320,
     4743,
@@ -2161,7 +2161,7 @@
    ]
   },
   "coreyhaines31/marketingskills/copywriting": {
-   "installs": 271078,
+   "installs": 271483,
    "weekly": [
     6170,
     6646,
@@ -2174,7 +2174,7 @@
    ]
   },
   "coreyhaines31/marketingskills/cro": {
-   "installs": 115477,
+   "installs": 115728,
    "weekly": [
     4103,
     4543,
@@ -2187,7 +2187,7 @@
    ]
   },
   "coreyhaines31/marketingskills/customer-research": {
-   "installs": 136452,
+   "installs": 136664,
    "weekly": [
     3894,
     4123,
@@ -2200,7 +2200,7 @@
    ]
   },
   "coreyhaines31/marketingskills/directory-submissions": {
-   "installs": 104056,
+   "installs": 104239,
    "weekly": [
     3253,
     3498,
@@ -2216,7 +2216,7 @@
    "installs": 55135
   },
   "coreyhaines31/marketingskills/emails": {
-   "installs": 98049,
+   "installs": 98238,
    "weekly": [
     3470,
     3848,
@@ -2229,7 +2229,7 @@
    ]
   },
   "coreyhaines31/marketingskills/events": {
-   "installs": 40558
+   "installs": 40786
   },
   "coreyhaines31/marketingskills/form-cro": {
    "installs": 52601
@@ -2238,7 +2238,7 @@
    "installs": 52337
   },
   "coreyhaines31/marketingskills/free-tools": {
-   "installs": 92108,
+   "installs": 92345,
    "weekly": [
     3252,
     3333,
@@ -2251,7 +2251,7 @@
    ]
   },
   "coreyhaines31/marketingskills/image": {
-   "installs": 106651,
+   "installs": 106866,
    "weekly": [
     3405,
     3608,
@@ -2264,10 +2264,10 @@
    ]
   },
   "coreyhaines31/marketingskills/influencer-marketing": {
-   "installs": 56858
+   "installs": 57075
   },
   "coreyhaines31/marketingskills/launch": {
-   "installs": 98281,
+   "installs": 98573,
    "weekly": [
     3410,
     3814,
@@ -2283,7 +2283,7 @@
    "installs": 56044
   },
   "coreyhaines31/marketingskills/lead-magnets": {
-   "installs": 132254,
+   "installs": 132531,
    "weekly": [
     3226,
     3536,
@@ -2296,13 +2296,13 @@
    ]
   },
   "coreyhaines31/marketingskills/link-building": {
-   "installs": 20970
+   "installs": 21239
   },
   "coreyhaines31/marketingskills/marketing-council": {
-   "installs": 63896
+   "installs": 64164
   },
   "coreyhaines31/marketingskills/marketing-ideas": {
-   "installs": 167058,
+   "installs": 167342,
    "weekly": [
     3530,
     3534,
@@ -2315,10 +2315,10 @@
    ]
   },
   "coreyhaines31/marketingskills/marketing-loops": {
-   "installs": 66010
+   "installs": 66272
   },
   "coreyhaines31/marketingskills/marketing-plan": {
-   "installs": 88068,
+   "installs": 88374,
    "weekly": [
     3090,
     3393,
@@ -2331,7 +2331,7 @@
    ]
   },
   "coreyhaines31/marketingskills/marketing-psychology": {
-   "installs": 188908,
+   "installs": 189274,
    "weekly": [
     3877,
     4035,
@@ -2641,49 +2641,49 @@
    "installs": 1
   },
   "csthink/dashmotion/dashmotion": {
-   "installs": 231
+   "installs": 233
   },
   "cypress-io/ai-toolkit/cypress-author": {
-   "installs": 10127
+   "installs": 10128
   },
   "cypress-io/ai-toolkit/cypress-cloud-cli": {
-   "installs": 2265
+   "installs": 2266
   },
   "cypress-io/ai-toolkit/cypress-docs": {
-   "installs": 9225
+   "installs": 9226
   },
   "cypress-io/ai-toolkit/cypress-explain": {
-   "installs": 9028
+   "installs": 9029
   },
   "cypress-io/ai-toolkit/cypress-tap": {
-   "installs": 3373
+   "installs": 3374
   },
   "danjdewhurst/story-skills/adaptation": {
    "installs": 543
   },
   "danjdewhurst/story-skills/chapter-writing": {
-   "installs": 1108
+   "installs": 1111
   },
   "danjdewhurst/story-skills/character-management": {
-   "installs": 1149
+   "installs": 1152
   },
   "danjdewhurst/story-skills/discovery-drafting": {
-   "installs": 542
+   "installs": 545
   },
   "danjdewhurst/story-skills/editorial-review": {
-   "installs": 547
+   "installs": 550
   },
   "danjdewhurst/story-skills/feedback-triage": {
-   "installs": 544
+   "installs": 547
   },
   "danjdewhurst/story-skills/genre-craft": {
-   "installs": 621
+   "installs": 626
   },
   "danjdewhurst/story-skills/interactive-fiction": {
-   "installs": 506
+   "installs": 510
   },
   "danjdewhurst/story-skills/line-editing": {
-   "installs": 572
+   "installs": 575
   },
   "danjdewhurst/story-skills/plot-structure": {
    "installs": 1159
@@ -2749,130 +2749,130 @@
    "installs": 1300
   },
   "deanpeters/product-manager-skills/assumption-mapping": {
-   "installs": 69
+   "installs": 73
   },
   "deanpeters/product-manager-skills/autonomous-investigation": {
-   "installs": 1348
+   "installs": 1351
   },
   "deanpeters/product-manager-skills/backlog-refinement-advisor": {
-   "installs": 70
+   "installs": 73
   },
   "deanpeters/product-manager-skills/battle-card-builder": {
-   "installs": 1310
+   "installs": 1313
   },
   "deanpeters/product-manager-skills/business-health-diagnostic": {
-   "installs": 2994
+   "installs": 2997
   },
   "deanpeters/product-manager-skills/buying-journey-enablement": {
-   "installs": 66
+   "installs": 69
   },
   "deanpeters/product-manager-skills/company-intel": {
-   "installs": 1521
+   "installs": 1524
   },
   "deanpeters/product-manager-skills/company-research": {
-   "installs": 3567
+   "installs": 3570
   },
   "deanpeters/product-manager-skills/competitive-analysis-process": {
-   "installs": 1354
+   "installs": 1357
   },
   "deanpeters/product-manager-skills/competitive-intel-watch": {
-   "installs": 1299
+   "installs": 1302
   },
   "deanpeters/product-manager-skills/competitive-research-snapshot": {
-   "installs": 1379
+   "installs": 1383
   },
   "deanpeters/product-manager-skills/context-engineering-advisor": {
-   "installs": 2896
+   "installs": 2899
   },
   "deanpeters/product-manager-skills/customer-journey-map": {
-   "installs": 3193
+   "installs": 3196
   },
   "deanpeters/product-manager-skills/customer-journey-mapping-workshop": {
    "installs": 2887
   },
   "deanpeters/product-manager-skills/decision-rights-matrix": {
-   "installs": 66
+   "installs": 69
   },
   "deanpeters/product-manager-skills/derisk-measurement-advisor": {
-   "installs": 1496
+   "installs": 1499
   },
   "deanpeters/product-manager-skills/director-readiness-advisor": {
-   "installs": 2717
+   "installs": 2720
   },
   "deanpeters/product-manager-skills/discovery-habits-advisor": {
-   "installs": 66
+   "installs": 69
   },
   "deanpeters/product-manager-skills/discovery-interview-prep": {
-   "installs": 3222
+   "installs": 3226
   },
   "deanpeters/product-manager-skills/discovery-process": {
-   "installs": 3458
+   "installs": 3466
   },
   "deanpeters/product-manager-skills/eol-checklist": {
-   "installs": 1072
+   "installs": 1076
   },
   "deanpeters/product-manager-skills/eol-internal-enablement": {
-   "installs": 1069
+   "installs": 1073
   },
   "deanpeters/product-manager-skills/eol-message": {
-   "installs": 2725
+   "installs": 2729
   },
   "deanpeters/product-manager-skills/eol-process": {
-   "installs": 1066
+   "installs": 1070
   },
   "deanpeters/product-manager-skills/eol-readiness-advisor": {
-   "installs": 1064
+   "installs": 1068
   },
   "deanpeters/product-manager-skills/eol-stakeholder-sequence": {
-   "installs": 1064
+   "installs": 1068
   },
   "deanpeters/product-manager-skills/epic-breakdown-advisor": {
-   "installs": 3137
+   "installs": 3142
   },
   "deanpeters/product-manager-skills/epic-hypothesis": {
-   "installs": 3022
+   "installs": 3026
   },
   "deanpeters/product-manager-skills/executive-onboarding-playbook": {
-   "installs": 2703
+   "installs": 2707
   },
   "deanpeters/product-manager-skills/feature-investment-advisor": {
-   "installs": 2932
+   "installs": 2936
   },
   "deanpeters/product-manager-skills/finance-based-pricing-advisor": {
-   "installs": 2924
+   "installs": 2928
   },
   "deanpeters/product-manager-skills/finance-metrics-quickref": {
-   "installs": 2816
+   "installs": 2820
   },
   "deanpeters/product-manager-skills/incoming-request-advisor": {
-   "installs": 1423
+   "installs": 1427
   },
   "deanpeters/product-manager-skills/intel-discipline-advisor": {
-   "installs": 1240
+   "installs": 1244
   },
   "deanpeters/product-manager-skills/intelligence-collection-disciplines": {
    "installs": 1272
   },
   "deanpeters/product-manager-skills/jobs-to-be-done": {
-   "installs": 3408
+   "installs": 3423
   },
   "deanpeters/product-manager-skills/launch-metrics": {
-   "installs": 64
+   "installs": 71
   },
   "deanpeters/product-manager-skills/launch-plan": {
-   "installs": 63
+   "installs": 70
   },
   "deanpeters/product-manager-skills/lean-ux-canvas": {
-   "installs": 2840
+   "installs": 2847
   },
   "deanpeters/product-manager-skills/lifecycle-play-advisor": {
-   "installs": 982
+   "installs": 989
   },
   "deanpeters/product-manager-skills/market-landscape-scan": {
-   "installs": 1242
+   "installs": 1250
   },
   "deanpeters/product-manager-skills/message-house": {
-   "installs": 63
+   "installs": 70
   },
   "deanpeters/product-manager-skills/opportunity-solution-tree": {
    "installs": 2987
@@ -3145,7 +3145,7 @@
    "installs": 8868
   },
   "emblemcompany/agent-skills/emblem-memecoin-scout": {
-   "installs": 8691
+   "installs": 8692
   },
   "emblemcompany/agent-skills/emblem-portfolio-tracker": {
    "installs": 8898
@@ -3163,52 +3163,52 @@
    "installs": 58099
   },
   "expo/skills/eas-app-stores": {
-   "installs": 30615
+   "installs": 30665
   },
   "expo/skills/eas-hosting": {
-   "installs": 25399
+   "installs": 25442
   },
   "expo/skills/eas-observe": {
-   "installs": 25449
+   "installs": 25493
   },
   "expo/skills/eas-simulator": {
-   "installs": 27135
+   "installs": 27180
   },
   "expo/skills/eas-update": {
-   "installs": 17381
+   "installs": 17427
   },
   "expo/skills/eas-update-insights": {
-   "installs": 43253
+   "installs": 43296
   },
   "expo/skills/eas-workflows": {
-   "installs": 28801
+   "installs": 28847
   },
   "expo/skills/expo-animation": {
-   "installs": 23411
+   "installs": 23483
   },
   "expo/skills/expo-api-routes": {
    "installs": 37203
   },
   "expo/skills/expo-app-clip": {
-   "installs": 25977
+   "installs": 26027
   },
   "expo/skills/expo-brownfield": {
-   "installs": 33994
+   "installs": 34043
   },
   "expo/skills/expo-cicd-workflows": {
    "installs": 39234
   },
   "expo/skills/expo-data-fetching": {
-   "installs": 36552
+   "installs": 36617
   },
   "expo/skills/expo-deployment": {
    "installs": 40177
   },
   "expo/skills/expo-design-system": {
-   "installs": 24755
+   "installs": 24827
   },
   "expo/skills/expo-dev-client": {
-   "installs": 79407,
+   "installs": 79473,
    "weekly": [
     2390,
     2067,
@@ -3221,37 +3221,37 @@
    ]
   },
   "expo/skills/expo-dom": {
-   "installs": 27275
+   "installs": 27326
   },
   "expo/skills/expo-examples": {
-   "installs": 33944
+   "installs": 33998
   },
   "expo/skills/expo-mascot": {
-   "installs": 367
+   "installs": 414
   },
   "expo/skills/expo-migrate-module": {
-   "installs": 26780
+   "installs": 26828
   },
   "expo/skills/expo-module": {
-   "installs": 53001
+   "installs": 53058
   },
   "expo/skills/expo-native-ui": {
-   "installs": 42117
+   "installs": 42207
   },
   "expo/skills/expo-observe": {
    "installs": 6234
   },
   "expo/skills/expo-overview": {
-   "installs": 22820
+   "installs": 22889
   },
   "expo/skills/expo-project-structure": {
-   "installs": 29197
+   "installs": 29263
   },
   "expo/skills/expo-router": {
-   "installs": 36650
+   "installs": 36726
   },
   "expo/skills/expo-skill-eval": {
-   "installs": 27879
+   "installs": 27929
   },
   "expo/skills/expo-skill-feedback": {
    "installs": 20532
@@ -3260,7 +3260,7 @@
    "installs": 53559
   },
   "expo/skills/expo-ui": {
-   "installs": 40548
+   "installs": 40608
   },
   "expo/skills/expo-ui-jetpack-compose": {
    "installs": 12816
@@ -3272,10 +3272,10 @@
    "installs": 12853
   },
   "expo/skills/expo-upgrade": {
-   "installs": 36491
+   "installs": 36548
   },
   "expo/skills/expo-web-to-native": {
-   "installs": 25942
+   "installs": 25994
   },
   "expo/skills/native-data-fetching": {
    "installs": 46367
@@ -3290,22 +3290,22 @@
    "installs": 757
   },
   "fal-ai-community/skills/branded-graphics": {
-   "installs": 56
+   "installs": 61
   },
   "fal-ai-community/skills/character-design": {
-   "installs": 657
+   "installs": 663
   },
   "fal-ai-community/skills/character-sheet": {
-   "installs": 76
+   "installs": 81
   },
   "fal-ai-community/skills/cinematography": {
-   "installs": 1716
+   "installs": 1734
   },
   "fal-ai-community/skills/commercial": {
-   "installs": 504
+   "installs": 510
   },
   "fal-ai-community/skills/ecommerce-product-photography": {
-   "installs": 59
+   "installs": 60
   },
   "fal-ai-community/skills/fal-3d": {
    "installs": 109
@@ -3314,10 +3314,10 @@
    "installs": 266
   },
   "fal-ai-community/skills/fal-audio-generation": {
-   "installs": 72
+   "installs": 73
   },
   "fal-ai-community/skills/fal-gamedev": {
-   "installs": 463
+   "installs": 464
   },
   "fal-ai-community/skills/fal-generate": {
    "installs": 363
@@ -3335,37 +3335,37 @@
    "installs": 74
   },
   "fal-ai-community/skills/fal-models-catalog": {
-   "installs": 654
+   "installs": 655
   },
   "fal-ai-community/skills/fal-motion-graphics": {
-   "installs": 62
+   "installs": 63
   },
   "fal-ai-community/skills/fal-platform": {
    "installs": 186
   },
   "fal-ai-community/skills/fal-prompting": {
-   "installs": 828
+   "installs": 837
   },
   "fal-ai-community/skills/fal-realtime": {
    "installs": 84
   },
   "fal-ai-community/skills/fal-recipes": {
-   "installs": 551
+   "installs": 552
   },
   "fal-ai-community/skills/fal-redesign": {
-   "installs": 472
+   "installs": 473
   },
   "fal-ai-community/skills/fal-regenerate-3d": {
-   "installs": 472
+   "installs": 473
   },
   "fal-ai-community/skills/fal-restore": {
    "installs": 89
   },
   "fal-ai-community/skills/fal-script-writer": {
-   "installs": 65
+   "installs": 66
   },
   "fal-ai-community/skills/fal-shot-craft": {
-   "installs": 78
+   "installs": 79
   },
   "fal-ai-community/skills/fal-train": {
    "installs": 82
@@ -3380,28 +3380,28 @@
    "installs": 110
   },
   "fal-ai-community/skills/fal-video-generation": {
-   "installs": 96
+   "installs": 97
   },
   "fal-ai-community/skills/fal-video-production": {
-   "installs": 62
+   "installs": 63
   },
   "fal-ai-community/skills/fal-vision": {
    "installs": 132
   },
   "fal-ai-community/skills/fal-workflow": {
-   "installs": 243
+   "installs": 244
   },
   "fal-ai-community/skills/fan-cam": {
-   "installs": 347
+   "installs": 348
   },
   "fal-ai-community/skills/game-asset-production": {
-   "installs": 54
+   "installs": 55
   },
   "fal-ai-community/skills/genmedia": {
    "installs": 833
   },
   "fal-ai-community/skills/genmedia-workflow": {
-   "installs": 497
+   "installs": 498
   },
   "fal-ai-community/skills/h3-cinematic-prompter": {
    "installs": 60
@@ -3410,10 +3410,10 @@
    "installs": 53
   },
   "fal-ai-community/skills/marketing": {
-   "installs": 426
+   "installs": 427
   },
   "fal-ai-community/skills/model-routing": {
-   "installs": 601
+   "installs": 602
   },
   "fal-ai-community/skills/photo-editing": {
    "installs": 75
@@ -3455,43 +3455,43 @@
    "installs": 12
   },
   "firecrawl/skills/firecrawl-build": {
-   "installs": 6180
+   "installs": 6208
   },
   "firecrawl/skills/firecrawl-build-crawl": {
    "installs": 554
   },
   "firecrawl/skills/firecrawl-build-interact": {
-   "installs": 63263
+   "installs": 63286
   },
   "firecrawl/skills/firecrawl-build-map": {
    "installs": 554
   },
   "firecrawl/skills/firecrawl-build-onboarding": {
-   "installs": 63307
+   "installs": 63330
   },
   "firecrawl/skills/firecrawl-build-scrape": {
-   "installs": 63663
+   "installs": 63687
   },
   "firecrawl/skills/firecrawl-build-search": {
-   "installs": 63579
+   "installs": 63602
   },
   "firecrawl/skills/firecrawl-business-contacts": {
-   "installs": 2270
+   "installs": 2284
   },
   "firecrawl/skills/firecrawl-developer-index": {
-   "installs": 11021
+   "installs": 11047
   },
   "firecrawl/skills/firecrawl-fantasy-sports": {
-   "installs": 2248
+   "installs": 2263
   },
   "firecrawl/skills/firecrawl-job-postings": {
-   "installs": 2279
+   "installs": 2293
   },
   "firecrawl/skills/firecrawl-research-index": {
-   "installs": 27050
+   "installs": 27077
   },
   "firecrawl/skills/firecrawl-scrape": {
-   "installs": 8655
+   "installs": 8682
   },
   "firecrawl/skills/gh-address-comments": {
    "installs": 11
@@ -3578,46 +3578,46 @@
    "installs": 112
   },
   "garrytan/gstack/autoplan": {
-   "installs": 460
+   "installs": 461
   },
   "garrytan/gstack/benchmark": {
-   "installs": 422
+   "installs": 423
   },
   "garrytan/gstack/benchmark-models": {
-   "installs": 350
+   "installs": 351
   },
   "garrytan/gstack/beta": {
-   "installs": 112
+   "installs": 113
   },
   "garrytan/gstack/browse": {
-   "installs": 488
+   "installs": 489
   },
   "garrytan/gstack/build-check": {
-   "installs": 5
+   "installs": 6
   },
   "garrytan/gstack/canary": {
-   "installs": 417
+   "installs": 418
   },
   "garrytan/gstack/captain": {
-   "installs": 37
+   "installs": 38
   },
   "garrytan/gstack/careful": {
-   "installs": 433
+   "installs": 434
   },
   "garrytan/gstack/checkpoint": {
    "installs": 4
   },
   "garrytan/gstack/codex": {
-   "installs": 405
+   "installs": 407
   },
   "garrytan/gstack/connect-chrome": {
    "installs": 2
   },
   "garrytan/gstack/context-restore": {
-   "installs": 381
+   "installs": 382
   },
   "garrytan/gstack/context-save": {
-   "installs": 387
+   "installs": 388
   },
   "garrytan/gstack/cso": {
    "installs": 479
@@ -3626,112 +3626,112 @@
    "installs": 1
   },
   "garrytan/gstack/design-consultation": {
-   "installs": 557
+   "installs": 558
   },
   "garrytan/gstack/design-html": {
-   "installs": 438
+   "installs": 439
   },
   "garrytan/gstack/design-motion": {
-   "installs": 49
+   "installs": 50
   },
   "garrytan/gstack/design-review": {
-   "installs": 704
+   "installs": 706
   },
   "garrytan/gstack/design-shotgun": {
-   "installs": 469
+   "installs": 472
   },
   "garrytan/gstack/deslop-shared-libs": {
-   "installs": 58
+   "installs": 59
   },
   "garrytan/gstack/devex-review": {
-   "installs": 386
+   "installs": 387
   },
   "garrytan/gstack/diagram": {
-   "installs": 282
+   "installs": 283
   },
   "garrytan/gstack/document-generate": {
-   "installs": 329
+   "installs": 330
   },
   "garrytan/gstack/document-release": {
-   "installs": 436
+   "installs": 437
   },
   "garrytan/gstack/eval-plan": {
-   "installs": 51
+   "installs": 52
   },
   "garrytan/gstack/freeze": {
-   "installs": 403
+   "installs": 404
   },
   "garrytan/gstack/gstack": {
-   "installs": 25181
+   "installs": 25192
   },
   "garrytan/gstack/gstack-investigate": {
    "installs": 2
   },
   "garrytan/gstack/gstack-openclaw-ceo-review": {
-   "installs": 326
+   "installs": 327
   },
   "garrytan/gstack/gstack-openclaw-investigate": {
    "installs": 302
   },
   "garrytan/gstack/gstack-openclaw-office-hours": {
-   "installs": 335
+   "installs": 336
   },
   "garrytan/gstack/gstack-openclaw-retro": {
-   "installs": 322
+   "installs": 323
   },
   "garrytan/gstack/gstack-plan": {
-   "installs": 24
+   "installs": 25
   },
   "garrytan/gstack/gstack-review": {
    "installs": 6
   },
   "garrytan/gstack/gstack-ship": {
-   "installs": 3
+   "installs": 4
   },
   "garrytan/gstack/gstack-upgrade": {
-   "installs": 389
+   "installs": 390
   },
   "garrytan/gstack/guard": {
-   "installs": 402
+   "installs": 403
   },
   "garrytan/gstack/hackernews-frontpage": {
-   "installs": 320
+   "installs": 321
   },
   "garrytan/gstack/health": {
-   "installs": 413
+   "installs": 414
   },
   "garrytan/gstack/investigate": {
    "installs": 455
   },
   "garrytan/gstack/ios-clean": {
-   "installs": 295
+   "installs": 296
   },
   "garrytan/gstack/ios-design-review": {
-   "installs": 313
+   "installs": 314
   },
   "garrytan/gstack/ios-fix": {
-   "installs": 293
+   "installs": 294
   },
   "garrytan/gstack/ios-qa": {
-   "installs": 297
+   "installs": 299
   },
   "garrytan/gstack/ios-sync": {
-   "installs": 291
+   "installs": 292
   },
   "garrytan/gstack/land-and-deploy": {
-   "installs": 401
+   "installs": 402
   },
   "garrytan/gstack/landing-report": {
-   "installs": 345
+   "installs": 346
   },
   "garrytan/gstack/learn": {
-   "installs": 385
+   "installs": 386
   },
   "garrytan/gstack/make-pdf": {
-   "installs": 364
+   "installs": 365
   },
   "garrytan/gstack/modernize": {
-   "installs": 37
+   "installs": 38
   },
   "garrytan/gstack/office-hours": {
    "installs": 692
@@ -3818,55 +3818,55 @@
    "installs": 8105
   },
   "getsentry/skills/blog-writing-guide": {
-   "installs": 3572
+   "installs": 3575
   },
   "getsentry/skills/brand-guidelines": {
-   "installs": 2653
+   "installs": 2655
   },
   "getsentry/skills/browse-local-sentry": {
-   "installs": 124
+   "installs": 126
   },
   "getsentry/skills/claude-settings-audit": {
-   "installs": 4738
+   "installs": 4741
   },
   "getsentry/skills/code-review": {
-   "installs": 5963
+   "installs": 5968
   },
   "getsentry/skills/code-simplifier": {
-   "installs": 9248
+   "installs": 9254
   },
   "getsentry/skills/commit": {
-   "installs": 4968
+   "installs": 4970
   },
   "getsentry/skills/create-branch": {
-   "installs": 4483
+   "installs": 4485
   },
   "getsentry/skills/create-pr": {
    "installs": 615
   },
   "getsentry/skills/django-access-review": {
-   "installs": 3038
+   "installs": 3040
   },
   "getsentry/skills/django-perf-review": {
-   "installs": 3305
+   "installs": 3308
   },
   "getsentry/skills/doc-coauthoring": {
-   "installs": 2397
+   "installs": 2400
   },
   "getsentry/skills/document-api-endpoint": {
-   "installs": 1393
+   "installs": 1395
   },
   "getsentry/skills/find-bugs": {
-   "installs": 7914
+   "installs": 7929
   },
   "getsentry/skills/gh-review-requests": {
-   "installs": 4419
+   "installs": 4422
   },
   "getsentry/skills/gha-security-review": {
-   "installs": 5219
+   "installs": 5230
   },
   "getsentry/skills/iterate-pr": {
-   "installs": 4805
+   "installs": 4808
   },
   "getsentry/skills/pr-link-issue": {
    "installs": 1452
@@ -3941,7 +3941,7 @@
    "installs": 9172
   },
   "github/awesome-copilot/architecture-blueprint-generator": {
-   "installs": 12447
+   "installs": 12448
   },
   "github/awesome-copilot/aspire": {
    "installs": 8994
@@ -3974,37 +3974,37 @@
    "installs": 8835
   },
   "github/awesome-copilot/boost-prompt": {
-   "installs": 9861
+   "installs": 9863
   },
   "github/awesome-copilot/breakdown-epic-arch": {
-   "installs": 8983
+   "installs": 8984
   },
   "github/awesome-copilot/breakdown-epic-pm": {
-   "installs": 9110
+   "installs": 9111
   },
   "github/awesome-copilot/breakdown-feature-implementation": {
-   "installs": 9253
+   "installs": 9254
   },
   "github/awesome-copilot/breakdown-feature-prd": {
-   "installs": 10102
+   "installs": 10104
   },
   "github/awesome-copilot/breakdown-plan": {
-   "installs": 9334
+   "installs": 9335
   },
   "github/awesome-copilot/breakdown-test": {
-   "installs": 9289
+   "installs": 9290
   },
   "github/awesome-copilot/centos-linux-triage": {
    "installs": 8671
   },
   "github/awesome-copilot/chrome-devtools": {
-   "installs": 15586
+   "installs": 15593
   },
   "github/awesome-copilot/code-exemplars-blueprint-generator": {
-   "installs": 8859
+   "installs": 8860
   },
   "github/awesome-copilot/comment-code-generate-a-tutorial": {
-   "installs": 8874
+   "installs": 8876
   },
   "github/awesome-copilot/containerize-aspnet-framework": {
    "installs": 8663
@@ -4013,13 +4013,13 @@
    "installs": 8919
   },
   "github/awesome-copilot/context-map": {
-   "installs": 9683
+   "installs": 9687
   },
   "github/awesome-copilot/conventional-commit": {
-   "installs": 17611
+   "installs": 17616
   },
   "github/awesome-copilot/convert-plaintext-to-md": {
-   "installs": 8971
+   "installs": 8972
   },
   "github/awesome-copilot/copilot-cli-quickstart": {
    "installs": 8800
@@ -4037,55 +4037,55 @@
    "installs": 8696
   },
   "github/awesome-copilot/create-agentsmd": {
-   "installs": 13407
+   "installs": 13410
   },
   "github/awesome-copilot/create-architectural-decision-record": {
-   "installs": 10336
+   "installs": 10338
   },
   "github/awesome-copilot/create-github-action-workflow-specification": {
-   "installs": 10955
+   "installs": 10957
   },
   "github/awesome-copilot/create-github-issue-feature-from-specification": {
    "installs": 8920
   },
   "github/awesome-copilot/create-github-issues-feature-from-implementation-plan": {
-   "installs": 9546
+   "installs": 9547
   },
   "github/awesome-copilot/create-github-issues-for-unmet-specification-requirements": {
-   "installs": 8958
+   "installs": 8959
   },
   "github/awesome-copilot/create-github-pull-request-from-specification": {
    "installs": 8945
   },
   "github/awesome-copilot/create-implementation-plan": {
-   "installs": 12679
+   "installs": 12680
   },
   "github/awesome-copilot/create-llms": {
-   "installs": 9217
+   "installs": 9219
   },
   "github/awesome-copilot/create-oo-component-documentation": {
    "installs": 7006
   },
   "github/awesome-copilot/create-readme": {
-   "installs": 19898
+   "installs": 19904
   },
   "github/awesome-copilot/create-specification": {
-   "installs": 13697
+   "installs": 13698
   },
   "github/awesome-copilot/create-spring-boot-java-project": {
-   "installs": 9599
+   "installs": 9600
   },
   "github/awesome-copilot/create-spring-boot-kotlin-project": {
-   "installs": 8710
+   "installs": 8711
   },
   "github/awesome-copilot/create-technical-spike": {
-   "installs": 9040
+   "installs": 9041
   },
   "github/awesome-copilot/create-tldr-page": {
-   "installs": 8845
+   "installs": 8846
   },
   "github/awesome-copilot/csharp-async": {
-   "installs": 11258
+   "installs": 11260
   },
   "github/awesome-copilot/csharp-docs": {
    "installs": 9755
@@ -4103,10 +4103,10 @@
    "installs": 8868
   },
   "github/awesome-copilot/csharp-xunit": {
-   "installs": 10574
+   "installs": 10576
   },
   "github/awesome-copilot/datanalysis-credit-risk": {
-   "installs": 7319
+   "installs": 7320
   },
   "github/awesome-copilot/dataverse-python-advanced-patterns": {
    "installs": 9247
@@ -4121,22 +4121,22 @@
    "installs": 8713
   },
   "github/awesome-copilot/debian-linux-triage": {
-   "installs": 9314
+   "installs": 9315
   },
   "github/awesome-copilot/declarative-agents": {
    "installs": 8672
   },
   "github/awesome-copilot/devops-rollout-plan": {
-   "installs": 9755
+   "installs": 9756
   },
   "github/awesome-copilot/documentation-writer": {
-   "installs": 29003
+   "installs": 29011
   },
   "github/awesome-copilot/dotnet-best-practices": {
-   "installs": 16476
+   "installs": 16479
   },
   "github/awesome-copilot/dotnet-design-pattern-review": {
-   "installs": 11797
+   "installs": 11798
   },
   "github/awesome-copilot/dotnet-upgrade": {
    "installs": 11884
@@ -4145,22 +4145,22 @@
    "installs": 10982
   },
   "github/awesome-copilot/ef-core": {
-   "installs": 9720
+   "installs": 9721
   },
   "github/awesome-copilot/entra-agent-user": {
    "installs": 8613
   },
   "github/awesome-copilot/excalidraw-diagram-generator": {
-   "installs": 34988
+   "installs": 34998
   },
   "github/awesome-copilot/fabric-lakehouse": {
    "installs": 8769
   },
   "github/awesome-copilot/fedora-linux-triage": {
-   "installs": 8805
+   "installs": 8808
   },
   "github/awesome-copilot/finalize-agent-prompt": {
-   "installs": 9019
+   "installs": 9020
   },
   "github/awesome-copilot/finnish-humanizer": {
    "installs": 9193
@@ -4175,7 +4175,7 @@
    "installs": 9508
   },
   "github/awesome-copilot/game-engine": {
-   "installs": 13741
+   "installs": 13743
   },
   "github/awesome-copilot/gen-specs-as-issues": {
    "installs": 8764
@@ -4187,34 +4187,34 @@
    "installs": 21236
   },
   "github/awesome-copilot/git-commit": {
-   "installs": 49433
+   "installs": 49449
   },
   "github/awesome-copilot/git-flow-branch-creator": {
-   "installs": 9963
+   "installs": 9966
   },
   "github/awesome-copilot/github-copilot-starter": {
    "installs": 8970
   },
   "github/awesome-copilot/github-issues": {
-   "installs": 17958
+   "installs": 17964
   },
   "github/awesome-copilot/go-mcp-server-generator": {
    "installs": 9275
   },
   "github/awesome-copilot/image-manipulation-image-magick": {
-   "installs": 9847
+   "installs": 9848
   },
   "github/awesome-copilot/java-add-graalvm-native-image-support": {
    "installs": 8735
   },
   "github/awesome-copilot/java-docs": {
-   "installs": 10914
+   "installs": 10916
   },
   "github/awesome-copilot/java-junit": {
-   "installs": 12095
+   "installs": 12100
   },
   "github/awesome-copilot/java-mcp-server-generator": {
-   "installs": 8828
+   "installs": 8829
   },
   "github/awesome-copilot/java-refactoring-extract-method": {
    "installs": 9368
@@ -4223,10 +4223,10 @@
    "installs": 8945
   },
   "github/awesome-copilot/java-springboot": {
-   "installs": 22481
+   "installs": 22490
   },
   "github/awesome-copilot/javascript-typescript-jest": {
-   "installs": 14748
+   "installs": 14750
   },
   "github/awesome-copilot/kotlin-mcp-server-generator": {
    "installs": 8673
@@ -4274,10 +4274,10 @@
    "installs": 6986
   },
   "github/awesome-copilot/microsoft-code-reference": {
-   "installs": 14698
+   "installs": 14713
   },
   "github/awesome-copilot/microsoft-docs": {
-   "installs": 15355
+   "installs": 15370
   },
   "github/awesome-copilot/microsoft-skill-creator": {
    "installs": 9029
@@ -4292,7 +4292,7 @@
    "installs": 7026
   },
   "github/awesome-copilot/multi-stage-dockerfile": {
-   "installs": 32060
+   "installs": 32068
   },
   "github/awesome-copilot/my-issues": {
    "installs": 9555
@@ -4301,7 +4301,7 @@
    "installs": 9711
   },
   "github/awesome-copilot/nano-banana-pro-openrouter": {
-   "installs": 10040
+   "installs": 10043
   },
   "github/awesome-copilot/next-intl-add-language": {
    "installs": 9432
@@ -4517,13 +4517,13 @@
    "installs": 9615
   },
   "glacierphonk/naming/naming": {
-   "installs": 169
+   "installs": 171
   },
   "google-labs-code/stitch-skills/design-md": {
-   "installs": 68218
+   "installs": 68279
   },
   "google-labs-code/stitch-skills/enhance-prompt": {
-   "installs": 61452
+   "installs": 61517
   },
   "google-labs-code/stitch-skills/react-vite-dashboard": {
    "installs": 7869
@@ -4619,247 +4619,247 @@
    "installs": 5660
   },
   "google/skills/bigquery-ai-ml": {
-   "installs": 8920
+   "installs": 8947
   },
   "google/skills/bigquery-basics": {
-   "installs": 20505
+   "installs": 20534
   },
   "google/skills/bigquery-bigframes": {
-   "installs": 8234
-  },
-  "google/skills/bigquery-observability": {
-   "installs": 3632
-  },
-  "google/skills/bigtable-basics": {
-   "installs": 8527
-  },
-  "google/skills/cloud-build-basics": {
-   "installs": 5704
-  },
-  "google/skills/cloud-databases-onboarding": {
-   "installs": 5403
-  },
-  "google/skills/cloud-logging-configuration-basics": {
-   "installs": 6861
-  },
-  "google/skills/cloud-logging-cross-project-configuration": {
-   "installs": 6574
-  },
-  "google/skills/cloud-logging-query-generation": {
-   "installs": 7832
-  },
-  "google/skills/cloud-monitoring-chart-generation": {
-   "installs": 6528
-  },
-  "google/skills/cloud-monitoring-list-time-series-request": {
-   "installs": 5821
-  },
-  "google/skills/cloud-monitoring-metric-selection": {
-   "installs": 7249
-  },
-  "google/skills/cloud-monitoring-promql-query": {
-   "installs": 5426
-  },
-  "google/skills/cloud-run-alert-configuration": {
-   "installs": 4173
-  },
-  "google/skills/cloud-run-basics": {
-   "installs": 19878
-  },
-  "google/skills/cloud-sql-basics": {
-   "installs": 16721
-  },
-  "google/skills/data-manager-api-audience-ingestion": {
-   "installs": 8729
-  },
-  "google/skills/data-manager-api-event-ingestion": {
-   "installs": 8860
-  },
-  "google/skills/data-manager-api-setup": {
-   "installs": 8839
-  },
-  "google/skills/datalineage-bigquery-asset-impact-analysis": {
-   "installs": 7969
-  },
-  "google/skills/datalineage-summary": {
-   "installs": 6790
-  },
-  "google/skills/dbt-sf-to-bq-translator": {
-   "installs": 3971
-  },
-  "google/skills/detection-engineering-coverage-evaluation": {
-   "installs": 8188
-  },
-  "google/skills/developer-device-platform-basics": {
-   "installs": 6281
-  },
-  "google/skills/dpop-adoption": {
-   "installs": 4279
-  },
-  "google/skills/finding-google-skills": {
-   "installs": 6439
-  },
-  "google/skills/gcloud": {
-   "installs": 13526
-  },
-  "google/skills/gemini-agents-api": {
-   "installs": 11381
-  },
-  "google/skills/gemini-api": {
-   "installs": 19314
-  },
-  "google/skills/gemini-interactions-api": {
-   "installs": 12362
-  },
-  "google/skills/gemini-live-api": {
-   "installs": 7101
-  },
-  "google/skills/gke-ai-troubleshooting-handle-disruption-gpu-tpu": {
-   "installs": 6399
-  },
-  "google/skills/gke-ai-troubleshooting-jobset-interruption": {
-   "installs": 6226
-  },
-  "google/skills/gke-ai-troubleshooting-tpu-dynamic-slices-monitoring": {
-   "installs": 5373
-  },
-  "google/skills/gke-ai-troubleshooting-tpu-metrics-monitoring": {
-   "installs": 5368
-  },
-  "google/skills/gke-ai-troubleshooting-tpu-vbar-oom": {
-   "installs": 6100
-  },
-  "google/skills/gke-alert-configuration": {
-   "installs": 5304
-  },
-  "google/skills/gke-app-onboarding": {
-   "installs": 8234
-  },
-  "google/skills/gke-backup-dr": {
-   "installs": 8208
-  },
-  "google/skills/gke-basics": {
-   "installs": 15858
-  },
-  "google/skills/gke-batch-hpc": {
-   "installs": 8127
-  },
-  "google/skills/gke-cluster-autoscaler": {
-   "installs": 7145
-  },
-  "google/skills/gke-cluster-creation": {
-   "installs": 8233
-  },
-  "google/skills/gke-compute-classes": {
    "installs": 8258
   },
-  "google/skills/gke-cost-analysis": {
-   "installs": 6798
+  "google/skills/bigquery-observability": {
+   "installs": 3656
   },
-  "google/skills/gke-cost-optimization": {
-   "installs": 6814
+  "google/skills/bigtable-basics": {
+   "installs": 8551
   },
-  "google/skills/gke-custom-golden-image-discovery": {
-   "installs": 5230
+  "google/skills/cloud-build-basics": {
+   "installs": 5731
   },
-  "google/skills/gke-golden-path": {
+  "google/skills/cloud-databases-onboarding": {
+   "installs": 5430
+  },
+  "google/skills/cloud-logging-configuration-basics": {
+   "installs": 6888
+  },
+  "google/skills/cloud-logging-cross-project-configuration": {
+   "installs": 6601
+  },
+  "google/skills/cloud-logging-query-generation": {
+   "installs": 7859
+  },
+  "google/skills/cloud-monitoring-chart-generation": {
+   "installs": 6555
+  },
+  "google/skills/cloud-monitoring-list-time-series-request": {
+   "installs": 5848
+  },
+  "google/skills/cloud-monitoring-metric-selection": {
+   "installs": 7276
+  },
+  "google/skills/cloud-monitoring-promql-query": {
+   "installs": 5453
+  },
+  "google/skills/cloud-run-alert-configuration": {
+   "installs": 4200
+  },
+  "google/skills/cloud-run-basics": {
+   "installs": 19917
+  },
+  "google/skills/cloud-sql-basics": {
+   "installs": 16750
+  },
+  "google/skills/data-manager-api-audience-ingestion": {
+   "installs": 8755
+  },
+  "google/skills/data-manager-api-event-ingestion": {
+   "installs": 8886
+  },
+  "google/skills/data-manager-api-setup": {
+   "installs": 8865
+  },
+  "google/skills/datalineage-bigquery-asset-impact-analysis": {
+   "installs": 7991
+  },
+  "google/skills/datalineage-summary": {
+   "installs": 6812
+  },
+  "google/skills/dbt-sf-to-bq-translator": {
+   "installs": 3993
+  },
+  "google/skills/detection-engineering-coverage-evaluation": {
+   "installs": 8212
+  },
+  "google/skills/developer-device-platform-basics": {
+   "installs": 6303
+  },
+  "google/skills/dpop-adoption": {
+   "installs": 4302
+  },
+  "google/skills/finding-google-skills": {
+   "installs": 6470
+  },
+  "google/skills/gcloud": {
+   "installs": 13559
+  },
+  "google/skills/gemini-agents-api": {
+   "installs": 11406
+  },
+  "google/skills/gemini-api": {
+   "installs": 19343
+  },
+  "google/skills/gemini-interactions-api": {
+   "installs": 12387
+  },
+  "google/skills/gemini-live-api": {
+   "installs": 7127
+  },
+  "google/skills/gke-ai-troubleshooting-handle-disruption-gpu-tpu": {
+   "installs": 6422
+  },
+  "google/skills/gke-ai-troubleshooting-jobset-interruption": {
+   "installs": 6249
+  },
+  "google/skills/gke-ai-troubleshooting-tpu-dynamic-slices-monitoring": {
+   "installs": 5396
+  },
+  "google/skills/gke-ai-troubleshooting-tpu-metrics-monitoring": {
+   "installs": 5391
+  },
+  "google/skills/gke-ai-troubleshooting-tpu-vbar-oom": {
+   "installs": 6123
+  },
+  "google/skills/gke-alert-configuration": {
+   "installs": 5327
+  },
+  "google/skills/gke-app-onboarding": {
+   "installs": 8257
+  },
+  "google/skills/gke-backup-dr": {
+   "installs": 8231
+  },
+  "google/skills/gke-basics": {
+   "installs": 15882
+  },
+  "google/skills/gke-batch-hpc": {
+   "installs": 8150
+  },
+  "google/skills/gke-cluster-autoscaler": {
+   "installs": 7169
+  },
+  "google/skills/gke-cluster-creation": {
+   "installs": 8257
+  },
+  "google/skills/gke-compute-classes": {
    "installs": 8282
   },
+  "google/skills/gke-cost-analysis": {
+   "installs": 6821
+  },
+  "google/skills/gke-cost-optimization": {
+   "installs": 6838
+  },
+  "google/skills/gke-custom-golden-image-discovery": {
+   "installs": 5253
+  },
+  "google/skills/gke-golden-path": {
+   "installs": 8305
+  },
   "google/skills/gke-inference": {
-   "installs": 9021
+   "installs": 9050
   },
   "google/skills/gke-manifest-generation": {
-   "installs": 6323
+   "installs": 6347
   },
   "google/skills/gke-multitenancy": {
-   "installs": 8186
+   "installs": 8209
   },
   "google/skills/gke-networking": {
-   "installs": 8315
+   "installs": 8338
   },
   "google/skills/gke-node-notready": {
-   "installs": 4449
+   "installs": 4472
   },
   "google/skills/gke-observability": {
-   "installs": 8407
+   "installs": 8430
   },
   "google/skills/gke-platform-security": {
-   "installs": 6747
+   "installs": 6772
   },
   "google/skills/gke-service-networking": {
-   "installs": 6546
+   "installs": 6569
   },
   "google/skills/gke-storage": {
-   "installs": 8252
+   "installs": 8276
   },
   "google/skills/gke-storage-troubleshooting": {
-   "installs": 3413
+   "installs": 3436
   },
   "google/skills/gke-upgrades": {
-   "installs": 8493
+   "installs": 8516
   },
   "google/skills/gke-workload-identity": {
-   "installs": 3755
+   "installs": 3778
   },
   "google/skills/gke-workload-troubleshooting": {
-   "installs": 6308
+   "installs": 6331
   },
   "google/skills/google-ads-api-account-diagnostics": {
-   "installs": 8714
+   "installs": 8753
   },
   "google/skills/google-ads-api-mcp-setup": {
-   "installs": 10005
+   "installs": 10041
   },
   "google/skills/google-ads-api-quickstart": {
-   "installs": 9925
+   "installs": 9961
   },
   "google/skills/google-agents-cli-onboarding": {
-   "installs": 8200
+   "installs": 8225
   },
   "google/skills/google-analytics-admin-api-basics": {
-   "installs": 9233
+   "installs": 9262
   },
   "google/skills/google-analytics-data-api-basics": {
-   "installs": 9644
+   "installs": 9676
   },
   "google/skills/google-cloud-filestore-auditing": {
-   "installs": 4030
+   "installs": 4053
   },
   "google/skills/google-cloud-filestore-autoscale": {
-   "installs": 5798
+   "installs": 5821
   },
   "google/skills/google-cloud-filestore-log-troubleshooting": {
-   "installs": 3312
+   "installs": 3335
   },
   "google/skills/google-cloud-filestore-nfs-browser": {
-   "installs": 4191
+   "installs": 4214
   },
   "google/skills/google-cloud-global-frontend-configuration": {
-   "installs": 7024
+   "installs": 7048
   },
   "google/skills/google-cloud-networking-observability": {
-   "installs": 13763
+   "installs": 13786
   },
   "google/skills/google-cloud-recipe-auth": {
-   "installs": 17515
+   "installs": 17539
   },
   "google/skills/google-cloud-recipe-foundation-builder": {
-   "installs": 8102
+   "installs": 8125
   },
   "google/skills/google-cloud-recipe-onboarding": {
-   "installs": 17295
+   "installs": 17319
   },
   "google/skills/google-cloud-scc-query": {
-   "installs": 5315
+   "installs": 5338
   },
   "google/skills/google-cloud-slo-alert-configuration": {
-   "installs": 6056
+   "installs": 6079
   },
   "google/skills/google-cloud-solution-agentic-ai-bidirectional-streaming": {
    "installs": 7145
   },
   "google/skills/google-cloud-solution-agentic-ai-borderless-data-lakehouse": {
-   "installs": 6828
+   "installs": 6850
   },
   "google/skills/google-cloud-solution-agentic-ai-data-science-workflow": {
    "installs": 6888
@@ -4868,97 +4868,97 @@
    "installs": 6771
   },
   "google/skills/google-cloud-solution-architecture": {
-   "installs": 7870
+   "installs": 7896
   },
   "google/skills/google-cloud-solution-build-deploy-agents": {
-   "installs": 6863
+   "installs": 6887
   },
   "google/skills/google-cloud-solution-guided-gke-ai-migration": {
-   "installs": 6433
+   "installs": 6456
   },
   "google/skills/google-cloud-solution-hybrid-search-alloydb": {
-   "installs": 5022
+   "installs": 5045
   },
   "google/skills/google-cloud-solution-multi-agent-security": {
-   "installs": 5277
+   "installs": 5301
   },
   "google/skills/google-cloud-solution-n-tier-serverless-web-app": {
-   "installs": 6719
+   "installs": 6744
   },
   "google/skills/google-cloud-solution-rag-enterprise-search-gke-sqldb": {
    "installs": 6723
   },
   "google/skills/google-cloud-storage-basics": {
-   "installs": 7399
+   "installs": 7423
   },
   "google/skills/google-cloud-storage-bucket-architect": {
-   "installs": 4582
+   "installs": 4605
   },
   "google/skills/google-cloud-storage-fuse": {
-   "installs": 5588
+   "installs": 5611
   },
   "google/skills/google-cloud-waf-cost-optimization": {
-   "installs": 16307
+   "installs": 16332
   },
   "google/skills/google-cloud-waf-operational-excellence": {
-   "installs": 11582
+   "installs": 11605
   },
   "google/skills/google-cloud-waf-performance-optimization": {
-   "installs": 11424
+   "installs": 11447
   },
   "google/skills/google-cloud-waf-reliability": {
-   "installs": 16050
+   "installs": 16074
   },
   "google/skills/google-cloud-waf-security": {
-   "installs": 16744
+   "installs": 16769
   },
   "google/skills/google-cloud-waf-sustainability": {
-   "installs": 11252
+   "installs": 11275
   },
   "google/skills/google-mobile-ads-android-migrate-to-next-gen": {
-   "installs": 8571
+   "installs": 8597
   },
   "google/skills/google-mobile-ads-banner": {
-   "installs": 8421
+   "installs": 8447
   },
   "google/skills/google-mobile-ads-get-started": {
-   "installs": 8467
+   "installs": 8493
   },
   "google/skills/google-mobile-ads-interstitial": {
-   "installs": 8419
+   "installs": 8445
   },
   "google/skills/google-mobile-ads-rewarded": {
-   "installs": 8418
+   "installs": 8444
   },
   "google/skills/google-mobile-ads-validate": {
-   "installs": 5927
+   "installs": 5953
   },
   "google/skills/iam-helper-for-policy-management": {
-   "installs": 4247
+   "installs": 4259
   },
   "google/skills/iam-helper-for-policy-simulator": {
-   "installs": 5570
+   "installs": 5583
   },
   "google/skills/iam-helper-for-privileged-access-management": {
-   "installs": 5658
+   "installs": 5671
   },
   "google/skills/iam-helper-for-troubleshooting": {
-   "installs": 4352
+   "installs": 4366
   },
   "google/skills/ima-dai-sdk": {
-   "installs": 6845
+   "installs": 6860
   },
   "google/skills/ima-sdk-client-side": {
-   "installs": 6968
+   "installs": 6983
   },
   "google/skills/managed-airflow-dag-authoring": {
-   "installs": 5773
+   "installs": 5789
   },
   "google/skills/managed-airflow-dag-troubleshooting": {
-   "installs": 5222
+   "installs": 5238
   },
   "google/skills/managed-airflow-migrations": {
-   "installs": 5948
+   "installs": 5964
   },
   "google/skills/retrieving-developer-knowledge": {
    "installs": 6323
@@ -4988,7 +4988,7 @@
    "installs": 670
   },
   "googleworkspace/cli/gws-admin-reports": {
-   "installs": 32405
+   "installs": 32446
   },
   "googleworkspace/cli/gws-alertcenter": {
    "installs": 570
@@ -5000,34 +5000,34 @@
    "installs": 620
   },
   "googleworkspace/cli/gws-calendar": {
-   "installs": 65616
+   "installs": 65673
   },
   "googleworkspace/cli/gws-calendar-agenda": {
-   "installs": 52868
+   "installs": 52915
   },
   "googleworkspace/cli/gws-calendar-insert": {
-   "installs": 51377
+   "installs": 51424
   },
   "googleworkspace/cli/gws-chat": {
-   "installs": 35098
+   "installs": 35139
   },
   "googleworkspace/cli/gws-chat-send": {
-   "installs": 33832
+   "installs": 33873
   },
   "googleworkspace/cli/gws-classroom": {
-   "installs": 31291
+   "installs": 31332
   },
   "googleworkspace/cli/gws-cloudidentity": {
    "installs": 568
   },
   "googleworkspace/cli/gws-docs": {
-   "installs": 62869
+   "installs": 62933
   },
   "googleworkspace/cli/gws-docs-write": {
-   "installs": 53559
+   "installs": 53608
   },
   "googleworkspace/cli/gws-drive": {
-   "installs": 79399,
+   "installs": 79461,
    "weekly": [
     1136,
     905,
@@ -5040,22 +5040,22 @@
    ]
   },
   "googleworkspace/cli/gws-drive-upload": {
-   "installs": 52597
+   "installs": 52645
   },
   "googleworkspace/cli/gws-events": {
-   "installs": 33193
+   "installs": 33234
   },
   "googleworkspace/cli/gws-events-renew": {
-   "installs": 32528
+   "installs": 32569
   },
   "googleworkspace/cli/gws-events-subscribe": {
-   "installs": 32518
+   "installs": 32559
   },
   "googleworkspace/cli/gws-forms": {
-   "installs": 44222
+   "installs": 44265
   },
   "googleworkspace/cli/gws-gmail": {
-   "installs": 87539,
+   "installs": 87610,
    "weekly": [
     1230,
     1087,
@@ -5068,100 +5068,100 @@
    ]
   },
   "googleworkspace/cli/gws-gmail-forward": {
-   "installs": 36349
+   "installs": 36395
   },
   "googleworkspace/cli/gws-gmail-read": {
-   "installs": 44050
+   "installs": 44096
   },
   "googleworkspace/cli/gws-gmail-reply": {
-   "installs": 37842
+   "installs": 37888
   },
   "googleworkspace/cli/gws-gmail-reply-all": {
-   "installs": 35594
+   "installs": 35640
   },
   "googleworkspace/cli/gws-gmail-send": {
-   "installs": 77983
+   "installs": 78030
   },
   "googleworkspace/cli/gws-gmail-triage": {
-   "installs": 50169
+   "installs": 50216
   },
   "googleworkspace/cli/gws-gmail-watch": {
-   "installs": 39861
+   "installs": 39907
   },
   "googleworkspace/cli/gws-groupssettings": {
    "installs": 598
   },
   "googleworkspace/cli/gws-keep": {
-   "installs": 42003
+   "installs": 42056
   },
   "googleworkspace/cli/gws-licensing": {
    "installs": 552
   },
   "googleworkspace/cli/gws-meet": {
-   "installs": 44087
+   "installs": 44133
   },
   "googleworkspace/cli/gws-modelarmor": {
-   "installs": 31713
+   "installs": 31754
   },
   "googleworkspace/cli/gws-modelarmor-create-template": {
-   "installs": 31564
+   "installs": 31605
   },
   "googleworkspace/cli/gws-modelarmor-sanitize-prompt": {
-   "installs": 31352
+   "installs": 31393
   },
   "googleworkspace/cli/gws-modelarmor-sanitize-response": {
-   "installs": 31270
+   "installs": 31311
   },
   "googleworkspace/cli/gws-people": {
-   "installs": 35363
+   "installs": 35411
   },
   "googleworkspace/cli/gws-reseller": {
    "installs": 541
   },
   "googleworkspace/cli/gws-script": {
-   "installs": 28877
+   "installs": 28925
   },
   "googleworkspace/cli/gws-script-push": {
-   "installs": 27878
+   "installs": 27919
   },
   "googleworkspace/cli/gws-shared": {
-   "installs": 70646
+   "installs": 70704
   },
   "googleworkspace/cli/gws-sheets": {
-   "installs": 63440
+   "installs": 63504
   },
   "googleworkspace/cli/gws-sheets-append": {
-   "installs": 49994
+   "installs": 50043
   },
   "googleworkspace/cli/gws-sheets-read": {
-   "installs": 54002
+   "installs": 54051
   },
   "googleworkspace/cli/gws-slides": {
-   "installs": 44802
+   "installs": 44858
   },
   "googleworkspace/cli/gws-tasks": {
-   "installs": 48534
+   "installs": 48585
   },
   "googleworkspace/cli/gws-vault": {
    "installs": 563
   },
   "googleworkspace/cli/gws-workflow": {
-   "installs": 35453
+   "installs": 35497
   },
   "googleworkspace/cli/gws-workflow-email-to-task": {
-   "installs": 34304
+   "installs": 34346
   },
   "googleworkspace/cli/gws-workflow-file-announce": {
-   "installs": 32564
+   "installs": 32605
   },
   "googleworkspace/cli/gws-workflow-meeting-prep": {
-   "installs": 33703
+   "installs": 33745
   },
   "googleworkspace/cli/gws-workflow-standup-report": {
-   "installs": 33375
+   "installs": 33417
   },
   "googleworkspace/cli/gws-workflow-weekly-digest": {
-   "installs": 33384
+   "installs": 33425
   },
   "googleworkspace/cli/persona-content-creator": {
    "installs": 32597
@@ -5797,7 +5797,7 @@
    "installs": 2958
   },
   "hashicorp/agent-skills/azure-verified-modules": {
-   "installs": 3545
+   "installs": 3546
   },
   "hashicorp/agent-skills/new-terraform-provider": {
    "installs": 4123
@@ -5929,7 +5929,7 @@
    "installs": 7
   },
   "heygen-com/hyperframes/canopy-part-title": {
-   "installs": 14010
+   "installs": 14042
   },
   "heygen-com/hyperframes/captions": {
    "installs": 12
@@ -5938,7 +5938,7 @@
    "installs": 2004
   },
   "heygen-com/hyperframes/code-slice-hero": {
-   "installs": 14010
+   "installs": 14043
   },
   "heygen-com/hyperframes/compose-video": {
    "installs": 12
@@ -5950,10 +5950,10 @@
    "installs": 72307
   },
   "heygen-com/hyperframes/cuboid-carousel": {
-   "installs": 14044
+   "installs": 14070
   },
   "heygen-com/hyperframes/embedded-captions": {
-   "installs": 454309,
+   "installs": 454317,
    "weekly": [
     32317,
     56169,
@@ -5966,7 +5966,7 @@
    ]
   },
   "heygen-com/hyperframes/faceless-explainer": {
-   "installs": 522426,
+   "installs": 522434,
    "weekly": [
     37150,
     71204,
@@ -5979,7 +5979,7 @@
    ]
   },
   "heygen-com/hyperframes/figma": {
-   "installs": 505853,
+   "installs": 507734,
    "weekly": [
     26931,
     52025,
@@ -5992,10 +5992,10 @@
    ]
   },
   "heygen-com/hyperframes/frost-sequence-camera-orbit": {
-   "installs": 14043
+   "installs": 14082
   },
   "heygen-com/hyperframes/general-video": {
-   "installs": 662146,
+   "installs": 662153,
    "weekly": [
     61758,
     97530,
@@ -6008,7 +6008,7 @@
    ]
   },
   "heygen-com/hyperframes/glass-shard-title": {
-   "installs": 14045
+   "installs": 14083
   },
   "heygen-com/hyperframes/graphic-overlays": {
    "installs": 29124
@@ -6030,7 +6030,7 @@
    "installs": 27
   },
   "heygen-com/hyperframes/hyperframes": {
-   "installs": 1718386,
+   "installs": 1722831,
    "weekly": [
     95609,
     137375,
@@ -6043,7 +6043,7 @@
    ]
   },
   "heygen-com/hyperframes/hyperframes-animation": {
-   "installs": 1005785,
+   "installs": 1005786,
    "weekly": [
     91534,
     144874,
@@ -6056,7 +6056,7 @@
    ]
   },
   "heygen-com/hyperframes/hyperframes-audio": {
-   "installs": 664252,
+   "installs": 664253,
    "weekly": [
     78857,
     129747,
@@ -6072,7 +6072,7 @@
    "installs": 47
   },
   "heygen-com/hyperframes/hyperframes-cli": {
-   "installs": 1750329,
+   "installs": 1754293,
    "weekly": [
     96486,
     146752,
@@ -6088,7 +6088,7 @@
    "installs": 47
   },
   "heygen-com/hyperframes/hyperframes-core": {
-   "installs": 931458,
+   "installs": 931459,
    "weekly": [
     92033,
     106623,
@@ -6101,7 +6101,7 @@
    ]
   },
   "heygen-com/hyperframes/hyperframes-creative": {
-   "installs": 917506,
+   "installs": 917507,
    "weekly": [
     92669,
     116135,
@@ -6114,7 +6114,7 @@
    ]
   },
   "heygen-com/hyperframes/hyperframes-keyframes": {
-   "installs": 755181,
+   "installs": 755182,
    "weekly": [
     79048,
     115768,
@@ -6143,7 +6143,7 @@
    "installs": 2415
   },
   "heygen-com/hyperframes/hyperframes-registry": {
-   "installs": 1494892,
+   "installs": 1499091,
    "weekly": [
     78952,
     115713,
@@ -6156,7 +6156,7 @@
    ]
   },
   "heygen-com/hyperframes/hyperframes-studio": {
-   "installs": 452021,
+   "installs": 452026,
    "weekly": [
     84410,
     115369,
@@ -6178,7 +6178,7 @@
    "installs": 5
   },
   "heygen-com/hyperframes/media-use": {
-   "installs": 1624282,
+   "installs": 1629618,
    "weekly": [
     98863,
     146510,
@@ -6191,7 +6191,7 @@
    ]
   },
   "heygen-com/hyperframes/motion-graphics": {
-   "installs": 514711,
+   "installs": 514715,
    "weekly": [
     38281,
     64667,
@@ -6204,7 +6204,7 @@
    ]
   },
   "heygen-com/hyperframes/music-to-video": {
-   "installs": 419668,
+   "installs": 419673,
    "weekly": [
     32432,
     59480,
@@ -6406,37 +6406,37 @@
    "installs": 292
   },
   "huangchihhungleo/claude-real-video/claude-real-video": {
-   "installs": 726
-  },
-  "huangchihhungleo/claude-real-video/claude-real-video-for-agents": {
-   "installs": 636
-  },
-  "huggingface/skills/hf-cli": {
-   "installs": 3865
-  },
-  "huggingface/skills/hf-cloud-aws-context-discovery": {
-   "installs": 727
-  },
-  "huggingface/skills/hf-cloud-python-env-setup": {
-   "installs": 733
-  },
-  "huggingface/skills/hf-cloud-sagemaker-deployment-planner": {
    "installs": 729
   },
+  "huangchihhungleo/claude-real-video/claude-real-video-for-agents": {
+   "installs": 639
+  },
+  "huggingface/skills/hf-cli": {
+   "installs": 3871
+  },
+  "huggingface/skills/hf-cloud-aws-context-discovery": {
+   "installs": 728
+  },
+  "huggingface/skills/hf-cloud-python-env-setup": {
+   "installs": 734
+  },
+  "huggingface/skills/hf-cloud-sagemaker-deployment-planner": {
+   "installs": 730
+  },
   "huggingface/skills/hf-cloud-sagemaker-iam-preflight": {
-   "installs": 726
+   "installs": 727
   },
   "huggingface/skills/hf-cloud-sagemaker-production-defaults": {
-   "installs": 733
+   "installs": 734
   },
   "huggingface/skills/hf-cloud-serving-image-selection": {
-   "installs": 730
+   "installs": 731
   },
   "huggingface/skills/hf-mcp": {
    "installs": 37
   },
   "huggingface/skills/hf-mem": {
-   "installs": 1089
+   "installs": 1096
   },
   "huggingface/skills/hugging-face-cli": {
    "installs": 249
@@ -6475,16 +6475,16 @@
    "installs": 66
   },
   "huggingface/skills/huggingface-best": {
-   "installs": 2066
+   "installs": 2071
   },
   "huggingface/skills/huggingface-community-evals": {
    "installs": 2101
   },
   "huggingface/skills/huggingface-datasets": {
-   "installs": 2820
+   "installs": 2825
   },
   "huggingface/skills/huggingface-gradio": {
-   "installs": 2621
+   "installs": 2627
   },
   "huggingface/skills/huggingface-jobs": {
    "installs": 86
@@ -6496,28 +6496,28 @@
    "installs": 2197
   },
   "huggingface/skills/huggingface-lora-space-builder": {
-   "installs": 1006
+   "installs": 1008
   },
   "huggingface/skills/huggingface-paper-publisher": {
    "installs": 1848
   },
   "huggingface/skills/huggingface-papers": {
-   "installs": 2495
+   "installs": 2502
   },
   "huggingface/skills/huggingface-spaces": {
-   "installs": 1308
+   "installs": 1310
   },
   "huggingface/skills/huggingface-tool-builder": {
    "installs": 1816
   },
   "huggingface/skills/huggingface-trackio": {
-   "installs": 2121
+   "installs": 2127
   },
   "huggingface/skills/huggingface-vision-trainer": {
-   "installs": 2206
+   "installs": 2209
   },
   "huggingface/skills/huggingface-zerogpu": {
-   "installs": 1535
+   "installs": 1536
   },
   "huggingface/skills/train-sentence-transformers": {
    "installs": 1809
@@ -6532,7 +6532,7 @@
    "installs": 1
   },
   "ilyautov/humanizer-ru/humanizer-ru": {
-   "installs": 1683
+   "installs": 1688
   },
   "ilyautov/humanizer-ru/humanizer-ru-local-edit": {
    "installs": 5
@@ -6545,9 +6545,6 @@
   },
   "infrasity-labs/dev-gtm-claude-skills/academic-cv-builder": {
    "installs": 87
-  },
-  "infrasity-labs/dev-gtm-claude-skills/accessibility-audit": {
-   "installs": 86
   },
   "infrasity-labs/dev-gtm-claude-skills/ad-creative": {
    "installs": 117
@@ -6577,292 +6574,337 @@
    "installs": 87
   },
   "infrasity-labs/dev-gtm-claude-skills/apply": {
-   "installs": 87
+   "installs": 89
   },
   "infrasity-labs/dev-gtm-claude-skills/blog": {
-   "installs": 105
+   "installs": 107
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-analyze": {
-   "installs": 105
+   "installs": 107
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-audio": {
-   "installs": 103
+   "installs": 105
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-audit": {
-   "installs": 103
+   "installs": 105
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-brand": {
-   "installs": 103
+   "installs": 105
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-brief": {
-   "installs": 104
+   "installs": 106
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-calendar": {
-   "installs": 103
+   "installs": 105
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-cannibalization": {
-   "installs": 102
+   "installs": 104
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-chart": {
-   "installs": 102
+   "installs": 104
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-cluster": {
-   "installs": 102
+   "installs": 104
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-discourse": {
-   "installs": 102
+   "installs": 104
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-factcheck": {
-   "installs": 106
+   "installs": 108
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-flow": {
-   "installs": 103
+   "installs": 105
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-geo": {
-   "installs": 105
+   "installs": 107
   },
   "infrasity-labs/dev-gtm-claude-skills/blog-google": {
-   "installs": 103
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-image": {
-   "installs": 103
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-locale-audit": {
-   "installs": 102
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-localize": {
-   "installs": 102
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-multilingual": {
-   "installs": 102
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-notebooklm": {
-   "installs": 102
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-outline": {
-   "installs": 103
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-persona": {
-   "installs": 102
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-post-counter": {
-   "installs": 140
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-repurpose": {
-   "installs": 103
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-rewrite": {
-   "installs": 102
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-schema": {
-   "installs": 103
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-seo-check": {
-   "installs": 106
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-strategy": {
-   "installs": 103
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-taxonomy": {
-   "installs": 101
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-translate": {
-   "installs": 103
-  },
-  "infrasity-labs/dev-gtm-claude-skills/blog-write": {
    "installs": 105
   },
+  "infrasity-labs/dev-gtm-claude-skills/blog-image": {
+   "installs": 105
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-locale-audit": {
+   "installs": 104
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-localize": {
+   "installs": 104
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-multilingual": {
+   "installs": 104
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-notebooklm": {
+   "installs": 104
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-outline": {
+   "installs": 105
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-persona": {
+   "installs": 104
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-post-counter": {
+   "installs": 142
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-repurpose": {
+   "installs": 105
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-rewrite": {
+   "installs": 104
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-schema": {
+   "installs": 105
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-seo-check": {
+   "installs": 108
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-strategy": {
+   "installs": 105
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-taxonomy": {
+   "installs": 103
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-translate": {
+   "installs": 105
+  },
+  "infrasity-labs/dev-gtm-claude-skills/blog-write": {
+   "installs": 107
+  },
   "infrasity-labs/dev-gtm-claude-skills/brand": {
-   "installs": 93
+   "installs": 95
   },
   "infrasity-labs/dev-gtm-claude-skills/brief-outline-generator": {
-   "installs": 143
+   "installs": 145
   },
   "infrasity-labs/dev-gtm-claude-skills/business-design": {
-   "installs": 88
+   "installs": 90
   },
   "infrasity-labs/dev-gtm-claude-skills/capture": {
-   "installs": 88
+   "installs": 90
   },
   "infrasity-labs/dev-gtm-claude-skills/case-study": {
-   "installs": 88
+   "installs": 90
   },
   "infrasity-labs/dev-gtm-claude-skills/churn-prevention": {
-   "installs": 112
+   "installs": 114
   },
   "infrasity-labs/dev-gtm-claude-skills/claude-md-starter": {
-   "installs": 86
+   "installs": 88
   },
   "infrasity-labs/dev-gtm-claude-skills/cold-email": {
-   "installs": 117
+   "installs": 119
   },
   "infrasity-labs/dev-gtm-claude-skills/cold-email-writer": {
+   "installs": 89
+  },
+  "infrasity-labs/dev-gtm-claude-skills/color-system": {
    "installs": 87
   },
   "infrasity-labs/dev-gtm-claude-skills/community-marketing": {
-   "installs": 115
-  },
-  "infrasity-labs/dev-gtm-claude-skills/competitive-analysis": {
-   "installs": 86
-  },
-  "infrasity-labs/dev-gtm-claude-skills/competitor-profiling": {
    "installs": 117
   },
+  "infrasity-labs/dev-gtm-claude-skills/competitive-analysis": {
+   "installs": 88
+  },
+  "infrasity-labs/dev-gtm-claude-skills/competitor-profiling": {
+   "installs": 119
+  },
   "infrasity-labs/dev-gtm-claude-skills/competitors": {
-   "installs": 114
+   "installs": 116
   },
   "infrasity-labs/dev-gtm-claude-skills/content-brief": {
-   "installs": 89
+   "installs": 91
   },
   "infrasity-labs/dev-gtm-claude-skills/content-strategy": {
-   "installs": 122
-  },
-  "infrasity-labs/dev-gtm-claude-skills/copywriting": {
    "installs": 124
   },
+  "infrasity-labs/dev-gtm-claude-skills/copywriting": {
+   "installs": 126
+  },
   "infrasity-labs/dev-gtm-claude-skills/cover-letter": {
-   "installs": 87
+   "installs": 89
   },
   "infrasity-labs/dev-gtm-claude-skills/cover-letter-generator": {
+   "installs": 89
+  },
+  "infrasity-labs/dev-gtm-claude-skills/creative-portfolio-resume": {
+   "installs": 87
+  },
+  "infrasity-labs/dev-gtm-claude-skills/critique-visual-hierarchy": {
    "installs": 87
   },
   "infrasity-labs/dev-gtm-claude-skills/cro": {
-   "installs": 114
+   "installs": 116
   },
   "infrasity-labs/dev-gtm-claude-skills/customer-research": {
-   "installs": 117
+   "installs": 119
   },
   "infrasity-labs/dev-gtm-claude-skills/dark-mode-design": {
-   "installs": 88
+   "installs": 90
   },
   "infrasity-labs/dev-gtm-claude-skills/data-visualization": {
-   "installs": 86
+   "installs": 88
   },
   "infrasity-labs/dev-gtm-claude-skills/design-brief": {
-   "installs": 86
+   "installs": 88
   },
   "infrasity-labs/dev-gtm-claude-skills/design-critique": {
-   "installs": 86
+   "installs": 88
   },
   "infrasity-labs/dev-gtm-claude-skills/design-debt-audit": {
+   "installs": 89
+  },
+  "infrasity-labs/dev-gtm-claude-skills/design-impact-reporting": {
    "installs": 87
   },
   "infrasity-labs/dev-gtm-claude-skills/design-principles": {
-   "installs": 88
-  },
-  "infrasity-labs/dev-gtm-claude-skills/design-qa-checklist": {
-   "installs": 86
-  },
-  "infrasity-labs/dev-gtm-claude-skills/dev-marketing-prospector": {
-   "installs": 117
-  },
-  "infrasity-labs/dev-gtm-claude-skills/docs-auditor": {
-   "installs": 141
-  },
-  "infrasity-labs/dev-gtm-claude-skills/emails": {
-   "installs": 114
-  },
-  "infrasity-labs/dev-gtm-claude-skills/error-handling-ux": {
-   "installs": 86
-  },
-  "infrasity-labs/dev-gtm-claude-skills/executive-resume-writer": {
-   "installs": 86
-  },
-  "infrasity-labs/dev-gtm-claude-skills/form-design": {
-   "installs": 88
-  },
-  "infrasity-labs/dev-gtm-claude-skills/free-tools": {
-   "installs": 114
-  },
-  "infrasity-labs/dev-gtm-claude-skills/frontend-design": {
-   "installs": 95
-  },
-  "infrasity-labs/dev-gtm-claude-skills/geo-optimizer": {
-   "installs": 97
-  },
-  "infrasity-labs/dev-gtm-claude-skills/geo-seo-claude": {
-   "installs": 106
-  },
-  "infrasity-labs/dev-gtm-claude-skills/growth-report": {
-   "installs": 143
-  },
-  "infrasity-labs/dev-gtm-claude-skills/handoff-spec": {
-   "installs": 86
-  },
-  "infrasity-labs/dev-gtm-claude-skills/heuristic-evaluation": {
-   "installs": 87
-  },
-  "infrasity-labs/dev-gtm-claude-skills/hicks-law": {
-   "installs": 86
-  },
-  "infrasity-labs/dev-gtm-claude-skills/illustration-style": {
    "installs": 90
   },
-  "infrasity-labs/dev-gtm-claude-skills/inbox": {
+  "infrasity-labs/dev-gtm-claude-skills/design-qa-checklist": {
+   "installs": 88
+  },
+  "infrasity-labs/dev-gtm-claude-skills/design-review-process": {
    "installs": 87
+  },
+  "infrasity-labs/dev-gtm-claude-skills/design-sprint-plan": {
+   "installs": 87
+  },
+  "infrasity-labs/dev-gtm-claude-skills/design-system-adoption": {
+   "installs": 87
+  },
+  "infrasity-labs/dev-gtm-claude-skills/dev-marketing-prospector": {
+   "installs": 119
+  },
+  "infrasity-labs/dev-gtm-claude-skills/docs-auditor": {
+   "installs": 143
+  },
+  "infrasity-labs/dev-gtm-claude-skills/documentation-template": {
+   "installs": 87
+  },
+  "infrasity-labs/dev-gtm-claude-skills/emails": {
+   "installs": 116
+  },
+  "infrasity-labs/dev-gtm-claude-skills/empathy-map": {
+   "installs": 87
+  },
+  "infrasity-labs/dev-gtm-claude-skills/error-handling-ux": {
+   "installs": 88
+  },
+  "infrasity-labs/dev-gtm-claude-skills/executive-resume-writer": {
+   "installs": 88
+  },
+  "infrasity-labs/dev-gtm-claude-skills/experience-map": {
+   "installs": 87
+  },
+  "infrasity-labs/dev-gtm-claude-skills/form-design": {
+   "installs": 90
+  },
+  "infrasity-labs/dev-gtm-claude-skills/free-tools": {
+   "installs": 116
+  },
+  "infrasity-labs/dev-gtm-claude-skills/frontend-design": {
+   "installs": 97
+  },
+  "infrasity-labs/dev-gtm-claude-skills/geo-optimizer": {
+   "installs": 99
+  },
+  "infrasity-labs/dev-gtm-claude-skills/geo-seo-claude": {
+   "installs": 108
+  },
+  "infrasity-labs/dev-gtm-claude-skills/growth-report": {
+   "installs": 145
+  },
+  "infrasity-labs/dev-gtm-claude-skills/handoff-spec": {
+   "installs": 88
+  },
+  "infrasity-labs/dev-gtm-claude-skills/heuristic-evaluation": {
+   "installs": 89
+  },
+  "infrasity-labs/dev-gtm-claude-skills/hicks-law": {
+   "installs": 88
+  },
+  "infrasity-labs/dev-gtm-claude-skills/illustration-style": {
+   "installs": 92
+  },
+  "infrasity-labs/dev-gtm-claude-skills/inbox": {
+   "installs": 89
   },
   "infrasity-labs/dev-gtm-claude-skills/information-architecture": {
-   "installs": 87
+   "installs": 89
   },
   "infrasity-labs/dev-gtm-claude-skills/interface-design": {
+   "installs": 89
+  },
+  "infrasity-labs/dev-gtm-claude-skills/interfaces-that-feel": {
    "installs": 87
   },
   "infrasity-labs/dev-gtm-claude-skills/interview-prep-generator": {
-   "installs": 86
+   "installs": 88
   },
   "infrasity-labs/dev-gtm-claude-skills/interview-script": {
-   "installs": 90
+   "installs": 92
   },
   "infrasity-labs/dev-gtm-claude-skills/job-description-analyzer": {
-   "installs": 87
+   "installs": 89
   },
   "infrasity-labs/dev-gtm-claude-skills/job-search": {
-   "installs": 88
+   "installs": 90
   },
   "infrasity-labs/dev-gtm-claude-skills/jobs-to-be-done": {
-   "installs": 86
+   "installs": 88
   },
   "infrasity-labs/dev-gtm-claude-skills/journey-map": {
-   "installs": 86
+   "installs": 88
   },
   "infrasity-labs/dev-gtm-claude-skills/karpathy-guidelines": {
-   "installs": 86
+   "installs": 88
   },
   "infrasity-labs/dev-gtm-claude-skills/keyword-clustering": {
-   "installs": 94
+   "installs": 96
   },
   "infrasity-labs/dev-gtm-claude-skills/landing-page-auditor": {
-   "installs": 98
+   "installs": 100
   },
   "infrasity-labs/dev-gtm-claude-skills/launch": {
-   "installs": 115
-  },
-  "infrasity-labs/dev-gtm-claude-skills/lead-magnets": {
-   "installs": 115
-  },
-  "infrasity-labs/dev-gtm-claude-skills/linkedin-profile-optimizer": {
-   "installs": 88
-  },
-  "infrasity-labs/dev-gtm-claude-skills/llms-txt-checker": {
-   "installs": 152
-  },
-  "infrasity-labs/dev-gtm-claude-skills/marketing-ideas": {
    "installs": 117
   },
+  "infrasity-labs/dev-gtm-claude-skills/law-of-common-region": {
+   "installs": 87
+  },
+  "infrasity-labs/dev-gtm-claude-skills/layout-grid": {
+   "installs": 87
+  },
+  "infrasity-labs/dev-gtm-claude-skills/lead-magnets": {
+   "installs": 117
+  },
+  "infrasity-labs/dev-gtm-claude-skills/linkedin-profile-optimizer": {
+   "installs": 90
+  },
+  "infrasity-labs/dev-gtm-claude-skills/llms-txt-checker": {
+   "installs": 154
+  },
+  "infrasity-labs/dev-gtm-claude-skills/loading-states": {
+   "installs": 87
+  },
+  "infrasity-labs/dev-gtm-claude-skills/localization-design": {
+   "installs": 87
+  },
+  "infrasity-labs/dev-gtm-claude-skills/marketing-ideas": {
+   "installs": 119
+  },
   "infrasity-labs/dev-gtm-claude-skills/meeting-notes": {
-   "installs": 88
+   "installs": 90
   },
   "infrasity-labs/dev-gtm-claude-skills/millers-law": {
-   "installs": 86
+   "installs": 88
+  },
+  "infrasity-labs/dev-gtm-claude-skills/naming-convention": {
+   "installs": 87
   },
   "infrasity-labs/dev-gtm-claude-skills/network-scan": {
    "installs": 87
   },
   "infrasity-labs/dev-gtm-claude-skills/no-outlinks-audit": {
    "installs": 141
-  },
-  "infrasity-labs/dev-gtm-claude-skills/north-star-vision": {
-   "installs": 86
   },
   "infrasity-labs/dev-gtm-claude-skills/ogilvy-copywriting": {
    "installs": 109
@@ -6882,9 +6924,6 @@
   "infrasity-labs/dev-gtm-claude-skills/pm-skill-creator": {
    "installs": 91
   },
-  "infrasity-labs/dev-gtm-claude-skills/pr-review-expert": {
-   "installs": 85
-  },
   "infrasity-labs/dev-gtm-claude-skills/prd-development": {
    "installs": 94
   },
@@ -6903,35 +6942,17 @@
   "infrasity-labs/dev-gtm-claude-skills/programmatic-seo": {
    "installs": 114
   },
-  "infrasity-labs/dev-gtm-claude-skills/reference-list-builder": {
-   "installs": 86
-  },
   "infrasity-labs/dev-gtm-claude-skills/referrals": {
    "installs": 113
   },
   "infrasity-labs/dev-gtm-claude-skills/reflect": {
    "installs": 87
   },
-  "infrasity-labs/dev-gtm-claude-skills/research-repository": {
-   "installs": 86
-  },
-  "infrasity-labs/dev-gtm-claude-skills/responsive-design": {
-   "installs": 86
-  },
   "infrasity-labs/dev-gtm-claude-skills/resume-ats-optimizer": {
    "installs": 87
   },
-  "infrasity-labs/dev-gtm-claude-skills/resume-bullet-writer": {
-   "installs": 86
-  },
-  "infrasity-labs/dev-gtm-claude-skills/resume-formatter": {
-   "installs": 86
-  },
   "infrasity-labs/dev-gtm-claude-skills/resume-quantifier": {
    "installs": 86
-  },
-  "infrasity-labs/dev-gtm-claude-skills/resume-section-builder": {
-   "installs": 85
   },
   "infrasity-labs/dev-gtm-claude-skills/resume-tailor": {
    "installs": 86
@@ -7065,12 +7086,6 @@
   "infrasity-labs/dev-gtm-claude-skills/social-media-posts": {
    "installs": 110
   },
-  "infrasity-labs/dev-gtm-claude-skills/spacing-system": {
-   "installs": 85
-  },
-  "infrasity-labs/dev-gtm-claude-skills/stakeholder-alignment": {
-   "installs": 85
-  },
   "infrasity-labs/dev-gtm-claude-skills/state-machine": {
    "installs": 88
   },
@@ -7088,12 +7103,6 @@
   },
   "infrasity-labs/dev-gtm-claude-skills/tech-resume-optimizer": {
    "installs": 86
-  },
-  "infrasity-labs/dev-gtm-claude-skills/theming-system": {
-   "installs": 85
-  },
-  "infrasity-labs/dev-gtm-claude-skills/typography-scale": {
-   "installs": 85
   },
   "infrasity-labs/dev-gtm-claude-skills/ui-styling": {
    "installs": 96
@@ -7113,23 +7122,14 @@
   "infrasity-labs/dev-gtm-claude-skills/user-story-mapping": {
    "installs": 94
   },
-  "infrasity-labs/dev-gtm-claude-skills/using-superpowers": {
-   "installs": 85
-  },
   "infrasity-labs/dev-gtm-claude-skills/ux-researcher-designer": {
    "installs": 87
   },
   "infrasity-labs/dev-gtm-claude-skills/ux-writing": {
    "installs": 89
   },
-  "infrasity-labs/dev-gtm-claude-skills/version-control-strategy": {
-   "installs": 85
-  },
   "infrasity-labs/dev-gtm-claude-skills/visual-hierarchy": {
    "installs": 89
-  },
-  "infrasity-labs/dev-gtm-claude-skills/von-restorff-effect": {
-   "installs": 85
   },
   "infrasity-labs/dev-gtm-claude-skills/web-design-guidelines": {
    "installs": 98
@@ -7207,25 +7207,25 @@
    "installs": 2
   },
   "inhouseseo/superseo-skills/content-brief": {
-   "installs": 161
-  },
-  "inhouseseo/superseo-skills/eeat-audit": {
-   "installs": 176
-  },
-  "inhouseseo/superseo-skills/expert-interview": {
-   "installs": 154
-  },
-  "inhouseseo/superseo-skills/featured-snippet-optimizer": {
-   "installs": 157
-  },
-  "inhouseseo/superseo-skills/improve-content": {
    "installs": 163
   },
-  "inhouseseo/superseo-skills/keyword-deep-dive": {
+  "inhouseseo/superseo-skills/eeat-audit": {
+   "installs": 178
+  },
+  "inhouseseo/superseo-skills/expert-interview": {
+   "installs": 156
+  },
+  "inhouseseo/superseo-skills/featured-snippet-optimizer": {
    "installs": 160
   },
+  "inhouseseo/superseo-skills/improve-content": {
+   "installs": 165
+  },
+  "inhouseseo/superseo-skills/keyword-deep-dive": {
+   "installs": 162
+  },
   "inhouseseo/superseo-skills/linkbuilding": {
-   "installs": 161
+   "installs": 163
   },
   "inhouseseo/superseo-skills/page-audit": {
    "installs": 170
@@ -7507,112 +7507,112 @@
    "installs": 7200
   },
   "jeffallan/claude-skills/architecture-designer": {
-   "installs": 8723
+   "installs": 8732
   },
   "jeffallan/claude-skills/atlassian-mcp": {
-   "installs": 4841
+   "installs": 4844
   },
   "jeffallan/claude-skills/chaos-engineer": {
-   "installs": 4463
+   "installs": 4468
   },
   "jeffallan/claude-skills/cli-developer": {
-   "installs": 5355
+   "installs": 5360
   },
   "jeffallan/claude-skills/cloud-architect": {
-   "installs": 5152
+   "installs": 5156
   },
   "jeffallan/claude-skills/code-documenter": {
-   "installs": 6259
+   "installs": 6264
   },
   "jeffallan/claude-skills/code-reviewer": {
-   "installs": 7244
+   "installs": 7252
   },
   "jeffallan/claude-skills/cpp-pro": {
-   "installs": 5953
+   "installs": 5964
   },
   "jeffallan/claude-skills/csharp-developer": {
-   "installs": 5285
+   "installs": 5289
   },
   "jeffallan/claude-skills/database-optimizer": {
-   "installs": 6607
+   "installs": 6612
   },
   "jeffallan/claude-skills/debugging-wizard": {
-   "installs": 5688
+   "installs": 5693
   },
   "jeffallan/claude-skills/devops-engineer": {
-   "installs": 12684
+   "installs": 12703
   },
   "jeffallan/claude-skills/django-expert": {
-   "installs": 4710
-  },
-  "jeffallan/claude-skills/django-storages-s3": {
-   "installs": 1314
-  },
-  "jeffallan/claude-skills/dotnet-core-expert": {
-   "installs": 5200
-  },
-  "jeffallan/claude-skills/embedded-systems": {
-   "installs": 7483
-  },
-  "jeffallan/claude-skills/fastapi-expert": {
-   "installs": 6730
-  },
-  "jeffallan/claude-skills/feature-forge": {
-   "installs": 4733
-  },
-  "jeffallan/claude-skills/fine-tuning-expert": {
    "installs": 4714
   },
+  "jeffallan/claude-skills/django-storages-s3": {
+   "installs": 1318
+  },
+  "jeffallan/claude-skills/dotnet-core-expert": {
+   "installs": 5204
+  },
+  "jeffallan/claude-skills/embedded-systems": {
+   "installs": 7489
+  },
+  "jeffallan/claude-skills/fastapi-expert": {
+   "installs": 6735
+  },
+  "jeffallan/claude-skills/feature-forge": {
+   "installs": 4739
+  },
+  "jeffallan/claude-skills/fine-tuning-expert": {
+   "installs": 4720
+  },
   "jeffallan/claude-skills/firebase-expert": {
-   "installs": 63
+   "installs": 67
   },
   "jeffallan/claude-skills/flask-expert": {
-   "installs": 63
+   "installs": 67
   },
   "jeffallan/claude-skills/flutter-expert": {
-   "installs": 15043
+   "installs": 15049
   },
   "jeffallan/claude-skills/fullstack-guardian": {
-   "installs": 6250
+   "installs": 6258
   },
   "jeffallan/claude-skills/game-developer": {
-   "installs": 7262
+   "installs": 7270
   },
   "jeffallan/claude-skills/golang-pro": {
-   "installs": 19910
+   "installs": 19919
   },
   "jeffallan/claude-skills/graphql-architect": {
-   "installs": 4472
+   "installs": 4476
   },
   "jeffallan/claude-skills/java-architect": {
-   "installs": 6517
+   "installs": 6522
   },
   "jeffallan/claude-skills/javascript-pro": {
-   "installs": 6697
+   "installs": 6704
   },
   "jeffallan/claude-skills/kotlin-specialist": {
-   "installs": 5708
+   "installs": 5711
   },
   "jeffallan/claude-skills/kubernetes-specialist": {
-   "installs": 15042
+   "installs": 15048
   },
   "jeffallan/claude-skills/laravel-specialist": {
-   "installs": 24403
+   "installs": 24410
   },
   "jeffallan/claude-skills/legacy-modernizer": {
-   "installs": 4778
+   "installs": 4784
   },
   "jeffallan/claude-skills/mcp-developer": {
-   "installs": 4651
+   "installs": 4654
   },
   "jeffallan/claude-skills/microservices-architect": {
-   "installs": 5438
+   "installs": 5442
   },
   "jeffallan/claude-skills/ml-pipeline": {
-   "installs": 4306
+   "installs": 4310
   },
   "jeffallan/claude-skills/monitoring-expert": {
-   "installs": 6352
+   "installs": 6357
   },
   "jeffallan/claude-skills/nestjs-expert": {
    "installs": 6492
@@ -8020,40 +8020,40 @@
    "installs": 9049
   },
   "langchain-ai/langchain-skills/eval-engineering": {
-   "installs": 6346
+   "installs": 6347
   },
   "langchain-ai/langchain-skills/framework-selection": {
    "installs": 7663
   },
   "langchain-ai/langchain-skills/langchain-agent-experiments": {
-   "installs": 363
+   "installs": 369
   },
   "langchain-ai/langchain-skills/langchain-agent-monitoring": {
-   "installs": 564
+   "installs": 569
   },
   "langchain-ai/langchain-skills/langchain-agent-starter-kit": {
    "installs": 2
   },
   "langchain-ai/langchain-skills/langchain-agent-tracing": {
-   "installs": 593
+   "installs": 599
   },
   "langchain-ai/langchain-skills/langchain-agents": {
    "installs": 4
   },
   "langchain-ai/langchain-skills/langchain-build-agent": {
-   "installs": 706
+   "installs": 717
   },
   "langchain-ai/langchain-skills/langchain-dependencies": {
    "installs": 17060
   },
   "langchain-ai/langchain-skills/langchain-eval-engineering": {
-   "installs": 584
+   "installs": 591
   },
   "langchain-ai/langchain-skills/langchain-fundamentals": {
    "installs": 18520
   },
   "langchain-ai/langchain-skills/langchain-managed-deep-agents": {
-   "installs": 257
+   "installs": 263
   },
   "langchain-ai/langchain-skills/langchain-middleware": {
    "installs": 17235
@@ -8065,7 +8065,7 @@
    "installs": 6006
   },
   "langchain-ai/langchain-skills/langchain-rag": {
-   "installs": 18699
+   "installs": 18700
   },
   "langchain-ai/langchain-skills/langchain-rag-pipeline": {
    "installs": 24
@@ -8086,13 +8086,13 @@
    "installs": 34
   },
   "langchain-ai/langchain-skills/langgraph-fundamentals": {
-   "installs": 19347
+   "installs": 19349
   },
   "langchain-ai/langchain-skills/langgraph-human-in-the-loop": {
-   "installs": 18371
+   "installs": 18372
   },
   "langchain-ai/langchain-skills/langgraph-persistence": {
-   "installs": 19176
+   "installs": 19178
   },
   "langchain-ai/langchain-skills/langgraph-persistence-memory": {
    "installs": 33
@@ -8101,7 +8101,7 @@
    "installs": 6165
   },
   "langchain-ai/langchain-skills/langgraph-typescript-quickstart": {
-   "installs": 5972
+   "installs": 5973
   },
   "langchain-ai/langchain-skills/langsmith-dataset": {
    "installs": 13
@@ -8131,7 +8131,7 @@
    "installs": 9749
   },
   "leonxlnx/taste-skill/brandkit": {
-   "installs": 390800,
+   "installs": 390801,
    "weekly": [
     20995,
     19969,
@@ -8144,7 +8144,7 @@
    ]
   },
   "leonxlnx/taste-skill/design-taste-frontend": {
-   "installs": 839380,
+   "installs": 840545,
    "weekly": [
     33886,
     32748,
@@ -8215,7 +8215,7 @@
    "installs": 3555
   },
   "leonxlnx/taste-skill/image-to-code": {
-   "installs": 385995,
+   "installs": 385996,
    "weekly": [
     21385,
     20194,
@@ -8426,7 +8426,7 @@
    "installs": 228
   },
   "mattpocock/skills/ask-matt": {
-   "installs": 898177,
+   "installs": 898963,
    "weekly": [
     36399,
     49795,
@@ -8439,10 +8439,10 @@
    ]
   },
   "mattpocock/skills/batch-grill-me": {
-   "installs": 61488
+   "installs": 61489
   },
   "mattpocock/skills/caveman": {
-   "installs": 214569,
+   "installs": 214570,
    "weekly": [
     2,
     3,
@@ -8455,7 +8455,7 @@
    ]
   },
   "mattpocock/skills/chief-of-staff": {
-   "installs": 166549,
+   "installs": 167250,
    "weekly": [
     0,
     26404,
@@ -8468,7 +8468,7 @@
    ]
   },
   "mattpocock/skills/claude-handoff": {
-   "installs": 514775,
+   "installs": 515485,
    "weekly": [
     24104,
     32455,
@@ -8481,7 +8481,7 @@
    ]
   },
   "mattpocock/skills/code-review": {
-   "installs": 949521,
+   "installs": 950693,
    "weekly": [
     39868,
     53340,
@@ -8494,7 +8494,7 @@
    ]
   },
   "mattpocock/skills/codebase-design": {
-   "installs": 1011490,
+   "installs": 1012735,
    "weekly": [
     43359,
     52900,
@@ -8536,7 +8536,7 @@
    ]
   },
   "mattpocock/skills/diagnosing-bugs": {
-   "installs": 986425,
+   "installs": 987396,
    "weekly": [
     41316,
     53687,
@@ -8549,7 +8549,7 @@
    ]
   },
   "mattpocock/skills/domain-modeling": {
-   "installs": 1043023,
+   "installs": 1044150,
    "weekly": [
     43499,
     53941,
@@ -8575,7 +8575,7 @@
    ]
   },
   "mattpocock/skills/git-guardrails-claude-code": {
-   "installs": 593116,
+   "installs": 593831,
    "weekly": [
     24213,
     29989,
@@ -8588,7 +8588,7 @@
    ]
   },
   "mattpocock/skills/grill-me": {
-   "installs": 1629078,
+   "installs": 1630829,
    "weekly": [
     48386,
     58939,
@@ -8601,7 +8601,7 @@
    ]
   },
   "mattpocock/skills/grill-with-docs": {
-   "installs": 1388652,
+   "installs": 1389774,
    "weekly": [
     41959,
     52205,
@@ -8614,7 +8614,7 @@
    ]
   },
   "mattpocock/skills/grilling": {
-   "installs": 1188004,
+   "installs": 1189537,
    "weekly": [
     46132,
     61775,
@@ -8627,7 +8627,7 @@
    ]
   },
   "mattpocock/skills/handoff": {
-   "installs": 1190348,
+   "installs": 1191313,
    "weekly": [
     38422,
     54020,
@@ -8639,8 +8639,34 @@
     25991
    ]
   },
+  "mattpocock/skills/implement": {
+   "installs": 917819,
+   "weekly": [
+    35376,
+    51104,
+    41033,
+    35700,
+    32822,
+    30350,
+    25860,
+    24835
+   ]
+  },
+  "mattpocock/skills/implement-spec": {
+   "installs": 412684,
+   "weekly": [
+    29844,
+    42312,
+    35044,
+    31172,
+    30324,
+    27825,
+    23299,
+    22169
+   ]
+  },
   "mattpocock/skills/improve-codebase-architecture": {
-   "installs": 1321894,
+   "installs": 1322903,
    "weekly": [
     42271,
     53008,
@@ -8653,7 +8679,7 @@
    ]
   },
   "mattpocock/skills/loop-me": {
-   "installs": 532960,
+   "installs": 533731,
    "weekly": [
     23906,
     29880,
@@ -8666,7 +8692,7 @@
    ]
   },
   "mattpocock/skills/migrate-to-shoehorn": {
-   "installs": 567422,
+   "installs": 568158,
    "weekly": [
     22681,
     28413,
@@ -8715,6 +8741,19 @@
     30624,
     26713,
     25606
+   ]
+  },
+  "mattpocock/skills/qa": {
+   "installs": 198795,
+   "weekly": [
+    6,
+    14,
+    8,
+    3,
+    2,
+    4,
+    3,
+    9
    ]
   },
   "mattpocock/skills/request-refactor-plan": {
@@ -9118,10 +9157,10 @@
    "installs": 114
   },
   "mblode/agent-skills/autoship": {
-   "installs": 754
+   "installs": 755
   },
   "mblode/agent-skills/ax-audit": {
-   "installs": 670
+   "installs": 671
   },
   "mblode/agent-skills/babysit-pr": {
    "installs": 124
@@ -9136,13 +9175,13 @@
    "installs": 9
   },
   "mblode/agent-skills/chat-history": {
-   "installs": 340
+   "installs": 341
   },
   "mblode/agent-skills/ci-speedup": {
-   "installs": 291
+   "installs": 292
   },
   "mblode/agent-skills/codebase-architecture": {
-   "installs": 649
+   "installs": 650
   },
   "mblode/agent-skills/copywriting": {
    "installs": 483
@@ -9169,7 +9208,7 @@
    "installs": 453
   },
   "mblode/agent-skills/ghostwriter": {
-   "installs": 342
+   "installs": 343
   },
   "mblode/agent-skills/implement-frontend": {
    "installs": 49
@@ -9187,7 +9226,7 @@
    "installs": 18
   },
   "mblode/agent-skills/multi-tenant-architecture": {
-   "installs": 1937
+   "installs": 1944
   },
   "mblode/agent-skills/multi-tenant-platform-architecture": {
    "installs": 85
@@ -9283,10 +9322,10 @@
    "installs": 238
   },
   "mcollina/skills/documentation": {
-   "installs": 2069
+   "installs": 2070
   },
   "mcollina/skills/fastify-best-practices": {
-   "installs": 112065,
+   "installs": 112083,
    "weekly": [
     5024,
     5719,
@@ -9299,10 +9338,10 @@
    ]
   },
   "mcollina/skills/init": {
-   "installs": 1566
+   "installs": 1568
   },
   "mcollina/skills/linting-neostandard-eslint9": {
-   "installs": 1237
+   "installs": 1238
   },
   "mcollina/skills/node": {
    "installs": 6430
@@ -9480,7 +9519,7 @@
    "installs": 231
   },
   "microsoft/azure-skills/appinsights-instrumentation": {
-   "installs": 779128,
+   "installs": 779429,
    "weekly": [
     12214,
     11660,
@@ -9493,19 +9532,19 @@
    ]
   },
   "microsoft/azure-skills/assess-observability-health": {
-   "installs": 59
+   "installs": 60
   },
   "microsoft/azure-skills/azure-advisor": {
-   "installs": 210
+   "installs": 211
   },
   "microsoft/azure-skills/azure-advisor-actionability": {
-   "installs": 204
+   "installs": 205
   },
   "microsoft/azure-skills/azure-advisor-cost-optimization": {
-   "installs": 93
+   "installs": 94
   },
   "microsoft/azure-skills/azure-ai": {
-   "installs": 781339,
+   "installs": 781641,
    "weekly": [
     12245,
     11716,
@@ -9518,7 +9557,7 @@
    ]
   },
   "microsoft/azure-skills/azure-aigateway": {
-   "installs": 778338,
+   "installs": 778640,
    "weekly": [
     12218,
     11540,
@@ -9531,7 +9570,7 @@
    ]
   },
   "microsoft/azure-skills/azure-app-onboard": {
-   "installs": 366912,
+   "installs": 367212,
    "weekly": [
     12227,
     11589,
@@ -9544,7 +9583,7 @@
    ]
   },
   "microsoft/azure-skills/azure-app-onboard-prereq": {
-   "installs": 366704,
+   "installs": 367005,
    "weekly": [
     12220,
     11570,
@@ -9557,7 +9596,7 @@
    ]
   },
   "microsoft/azure-skills/azure-cloud-migrate": {
-   "installs": 727601,
+   "installs": 727902,
    "weekly": [
     12209,
     11528,
@@ -9570,7 +9609,7 @@
    ]
   },
   "microsoft/azure-skills/azure-compliance": {
-   "installs": 779368,
+   "installs": 779670,
    "weekly": [
     12251,
     11647,
@@ -9583,7 +9622,7 @@
    ]
   },
   "microsoft/azure-skills/azure-compute": {
-   "installs": 734828,
+   "installs": 735129,
    "weekly": [
     12214,
     11535,
@@ -9622,7 +9661,7 @@
    ]
   },
   "microsoft/azure-skills/azure-deploy": {
-   "installs": 780942,
+   "installs": 781244,
    "weekly": [
     12251,
     11653,
@@ -9635,7 +9674,7 @@
    ]
   },
   "microsoft/azure-skills/azure-diagnostics": {
-   "installs": 782903,
+   "installs": 783204,
    "weekly": [
     12262,
     11750,
@@ -9648,7 +9687,7 @@
    ]
   },
   "microsoft/azure-skills/azure-enterprise-infra-planner": {
-   "installs": 653158,
+   "installs": 653459,
    "weekly": [
     12239,
     11636,
@@ -9674,7 +9713,7 @@
    ]
   },
   "microsoft/azure-skills/azure-kubernetes": {
-   "installs": 647520,
+   "installs": 647853,
    "weekly": [
     12212,
     11615,
@@ -9693,7 +9732,7 @@
    "installs": 11
   },
   "microsoft/azure-skills/azure-kusto": {
-   "installs": 778732,
+   "installs": 779065,
    "weekly": [
     12209,
     11602,
@@ -9706,22 +9745,22 @@
    ]
   },
   "microsoft/azure-skills/azure-kusto-graph": {
-   "installs": 889
-  },
-  "microsoft/azure-skills/azure-kusto-irql": {
    "installs": 890
   },
+  "microsoft/azure-skills/azure-kusto-irql": {
+   "installs": 891
+  },
   "microsoft/azure-skills/azure-kusto-irql-graph": {
-   "installs": 887
+   "installs": 888
   },
   "microsoft/azure-skills/azure-local": {
-   "installs": 413
+   "installs": 414
   },
   "microsoft/azure-skills/azure-local-multi-rack": {
-   "installs": 403
+   "installs": 404
   },
   "microsoft/azure-skills/azure-messaging": {
-   "installs": 769990,
+   "installs": 770323,
    "weekly": [
     12211,
     11528,
@@ -9747,7 +9786,7 @@
    ]
   },
   "microsoft/azure-skills/azure-prepare": {
-   "installs": 781986,
+   "installs": 782288,
    "weekly": [
     12255,
     11669,
@@ -9760,7 +9799,7 @@
    ]
   },
   "microsoft/azure-skills/azure-quotas": {
-   "installs": 683376,
+   "installs": 683678,
    "weekly": [
     12205,
     11526,
@@ -9786,7 +9825,7 @@
    ]
   },
   "microsoft/azure-skills/azure-reliability": {
-   "installs": 512131,
+   "installs": 512432,
    "weekly": [
     12244,
     11592,
@@ -9799,7 +9838,7 @@
    ]
   },
   "microsoft/azure-skills/azure-resource-lookup": {
-   "installs": 779092,
+   "installs": 779394,
    "weekly": [
     12247,
     11637,
@@ -9812,7 +9851,7 @@
    ]
   },
   "microsoft/azure-skills/azure-resource-visualizer": {
-   "installs": 779044,
+   "installs": 779346,
    "weekly": [
     12234,
     11623,
@@ -9825,10 +9864,10 @@
    ]
   },
   "microsoft/azure-skills/azure-search-nav": {
-   "installs": 225
+   "installs": 226
   },
   "microsoft/azure-skills/azure-storage": {
-   "installs": 779768,
+   "installs": 780069,
    "weekly": [
     12219,
     11664,
@@ -9841,7 +9880,7 @@
    ]
   },
   "microsoft/azure-skills/azure-upgrade": {
-   "installs": 676520,
+   "installs": 676821,
    "weekly": [
     12204,
     11521,
@@ -9854,7 +9893,7 @@
    ]
   },
   "microsoft/azure-skills/azure-validate": {
-   "installs": 780638,
+   "installs": 780939,
    "weekly": [
     12240,
     11635,
@@ -9870,19 +9909,19 @@
    "installs": 12
   },
   "microsoft/azure-skills/connect-observability": {
-   "installs": 57
+   "installs": 58
   },
   "microsoft/azure-skills/cost-analysis": {
-   "installs": 380
+   "installs": 381
   },
   "microsoft/azure-skills/cost-estimation": {
-   "installs": 369
+   "installs": 370
   },
   "microsoft/azure-skills/cost-governance": {
-   "installs": 353
+   "installs": 354
   },
   "microsoft/azure-skills/cost-optimization": {
-   "installs": 406
+   "installs": 407
   },
   "microsoft/azure-skills/customize": {
    "installs": 12
@@ -9891,7 +9930,7 @@
    "installs": 11
   },
   "microsoft/azure-skills/discover-azure-skills": {
-   "installs": 258039,
+   "installs": 258335,
    "weekly": [
     12202,
     11512,
@@ -9904,7 +9943,7 @@
    ]
   },
   "microsoft/azure-skills/entra-agent-id": {
-   "installs": 548642,
+   "installs": 549016,
    "weekly": [
     12202,
     11519,
@@ -9917,7 +9956,7 @@
    ]
   },
   "microsoft/azure-skills/entra-app-registration": {
-   "installs": 778893,
+   "installs": 779269,
    "weekly": [
     12234,
     11545,
@@ -9933,10 +9972,10 @@
    "installs": 9
   },
   "microsoft/azure-skills/foundry-iq": {
-   "installs": 403
+   "installs": 405
   },
   "microsoft/azure-skills/microsoft-foundry": {
-   "installs": 792034,
+   "installs": 792442,
    "weekly": [
     12467,
     11845,
@@ -9974,7 +10013,7 @@
    "installs": 2851
   },
   "minimax-ai/skills/buddy-sings": {
-   "installs": 1395
+   "installs": 1396
   },
   "minimax-ai/skills/color-font-skill": {
    "installs": 83
@@ -9983,37 +10022,37 @@
    "installs": 79
   },
   "minimax-ai/skills/flutter-dev": {
-   "installs": 2061
+   "installs": 2062
   },
   "minimax-ai/skills/frontend-dev": {
-   "installs": 3290
+   "installs": 3292
   },
   "minimax-ai/skills/fullstack-dev": {
-   "installs": 3531
+   "installs": 3533
   },
   "minimax-ai/skills/gif-sticker-maker": {
-   "installs": 2114
+   "installs": 2115
   },
   "minimax-ai/skills/ios-application-dev": {
-   "installs": 2216
+   "installs": 2217
   },
   "minimax-ai/skills/minimax-docx": {
-   "installs": 4653
+   "installs": 4654
   },
   "minimax-ai/skills/minimax-multimodal-toolkit": {
-   "installs": 675
+   "installs": 676
   },
   "minimax-ai/skills/minimax-music-gen": {
-   "installs": 1694
+   "installs": 1695
   },
   "minimax-ai/skills/minimax-music-playlist": {
-   "installs": 1427
+   "installs": 1428
   },
   "minimax-ai/skills/minimax-pdf": {
-   "installs": 3968
+   "installs": 3971
   },
   "minimax-ai/skills/minimax-xlsx": {
-   "installs": 3932
+   "installs": 3934
   },
   "minimax-ai/skills/mmx-cli": {
    "installs": 1658
@@ -10067,7 +10106,7 @@
    "installs": 228
   },
   "muratcankoylan/agent-skills-for-context-engineering/bdi-mental-states": {
-   "installs": 187
+   "installs": 188
   },
   "muratcankoylan/agent-skills-for-context-engineering/book-sft-pipeline": {
    "installs": 104
@@ -10079,7 +10118,7 @@
    "installs": 133
   },
   "muratcankoylan/agent-skills-for-context-engineering/context-compression": {
-   "installs": 789
+   "installs": 794
   },
   "muratcankoylan/agent-skills-for-context-engineering/context-degradation": {
    "installs": 348
@@ -10091,16 +10130,16 @@
    "installs": 318
   },
   "muratcankoylan/agent-skills-for-context-engineering/context-optimization": {
-   "installs": 631
+   "installs": 634
   },
   "muratcankoylan/agent-skills-for-context-engineering/digital-brain": {
    "installs": 105
   },
   "muratcankoylan/agent-skills-for-context-engineering/evaluation": {
-   "installs": 316
+   "installs": 317
   },
   "muratcankoylan/agent-skills-for-context-engineering/filesystem-context": {
-   "installs": 458
+   "installs": 460
   },
   "muratcankoylan/agent-skills-for-context-engineering/harness-engineering": {
    "installs": 235
@@ -10142,7 +10181,7 @@
    "installs": 354
   },
   "muthuishere/hand-drawn-diagrams/hand-drawn-diagrams": {
-   "installs": 698
+   "installs": 699
   },
   "necmttn/ax/ax-extract-workflow": {
    "installs": 130
@@ -10199,16 +10238,16 @@
    "installs": 1284
   },
   "neolabhq/context-engineering-kit/attach-review-to-pr": {
-   "installs": 1238
+   "installs": 1239
   },
   "neolabhq/context-engineering-kit/brainstorm": {
-   "installs": 1374
+   "installs": 1375
   },
   "neolabhq/context-engineering-kit/build-mcp": {
-   "installs": 1226
+   "installs": 1228
   },
   "neolabhq/context-engineering-kit/cause-and-effect": {
-   "installs": 1287
+   "installs": 1290
   },
   "neolabhq/context-engineering-kit/code-reviewreview-local-changes": {
    "installs": 511
@@ -10217,37 +10256,37 @@
    "installs": 482
   },
   "neolabhq/context-engineering-kit/commit": {
-   "installs": 1271
+   "installs": 1273
   },
   "neolabhq/context-engineering-kit/context-engineering": {
-   "installs": 1503
+   "installs": 1505
   },
   "neolabhq/context-engineering-kit/create-agent": {
-   "installs": 1290
+   "installs": 1292
   },
   "neolabhq/context-engineering-kit/create-command": {
-   "installs": 1247
+   "installs": 1249
   },
   "neolabhq/context-engineering-kit/create-hook": {
-   "installs": 1252
+   "installs": 1254
   },
   "neolabhq/context-engineering-kit/create-ideas": {
-   "installs": 1276
-  },
-  "neolabhq/context-engineering-kit/create-pr": {
-   "installs": 1247
-  },
-  "neolabhq/context-engineering-kit/create-rule": {
-   "installs": 1306
-  },
-  "neolabhq/context-engineering-kit/create-skill": {
    "installs": 1278
   },
+  "neolabhq/context-engineering-kit/create-pr": {
+   "installs": 1249
+  },
+  "neolabhq/context-engineering-kit/create-rule": {
+   "installs": 1308
+  },
+  "neolabhq/context-engineering-kit/create-skill": {
+   "installs": 1280
+  },
   "neolabhq/context-engineering-kit/create-workflow-command": {
-   "installs": 1216
+   "installs": 1218
   },
   "neolabhq/context-engineering-kit/critique": {
-   "installs": 1392
+   "installs": 1395
   },
   "neolabhq/context-engineering-kit/customaize-agentagent-evaluation": {
    "installs": 458
@@ -10289,22 +10328,22 @@
    "installs": 217
   },
   "neolabhq/context-engineering-kit/decay": {
-   "installs": 1240
+   "installs": 1242
   },
   "neolabhq/context-engineering-kit/design-testing-strategy": {
-   "installs": 748
+   "installs": 750
   },
   "neolabhq/context-engineering-kit/do-and-judge": {
-   "installs": 1317
+   "installs": 1320
   },
   "neolabhq/context-engineering-kit/do-competitively": {
-   "installs": 1278
+   "installs": 1281
   },
   "neolabhq/context-engineering-kit/do-in-parallel": {
-   "installs": 1301
+   "installs": 1304
   },
   "neolabhq/context-engineering-kit/do-in-steps": {
-   "installs": 1304
+   "installs": 1307
   },
   "neolabhq/context-engineering-kit/docsupdate-docs": {
    "installs": 481
@@ -10313,7 +10352,7 @@
    "installs": 485
   },
   "neolabhq/context-engineering-kit/fix-tests": {
-   "installs": 1275
+   "installs": 1277
   },
   "neolabhq/context-engineering-kit/fpfactualize": {
    "installs": 353
@@ -10334,10 +10373,10 @@
    "installs": 354
   },
   "neolabhq/context-engineering-kit/git-notes": {
-   "installs": 1228
+   "installs": 1230
   },
   "neolabhq/context-engineering-kit/git-worktrees": {
-   "installs": 1244
+   "installs": 1246
   },
   "neolabhq/context-engineering-kit/gitanalyze-issue": {
    "installs": 419
@@ -10370,16 +10409,16 @@
    "installs": 453
   },
   "neolabhq/context-engineering-kit/implement-task": {
-   "installs": 1311
+   "installs": 1313
   },
   "neolabhq/context-engineering-kit/judge": {
-   "installs": 1323
+   "installs": 1325
   },
   "neolabhq/context-engineering-kit/judge-with-debate": {
-   "installs": 1393
+   "installs": 1395
   },
   "neolabhq/context-engineering-kit/kaizen": {
-   "installs": 1418
+   "installs": 1420
   },
   "neolabhq/context-engineering-kit/kaizenanalyse": {
    "installs": 449
@@ -10403,13 +10442,13 @@
    "installs": 425
   },
   "neolabhq/context-engineering-kit/launch-sub-agent": {
-   "installs": 1293
+   "installs": 1295
   },
   "neolabhq/context-engineering-kit/load-issues": {
-   "installs": 1221
+   "installs": 1223
   },
   "neolabhq/context-engineering-kit/load-pr-comments": {
-   "installs": 608
+   "installs": 610
   },
   "neolabhq/context-engineering-kit/mcpbuild-mcp": {
    "installs": 409
@@ -10427,10 +10466,10 @@
    "installs": 450
   },
   "neolabhq/context-engineering-kit/memorize": {
-   "installs": 1386
+   "installs": 1388
   },
   "neolabhq/context-engineering-kit/multi-agent-patterns": {
-   "installs": 1417
+   "installs": 1419
   },
   "neolabhq/context-engineering-kit/notes": {
    "installs": 17
@@ -10648,10 +10687,10 @@
    "installs": 28
   },
   "nextlevelbuilder/ui-ux-pro-max-skill/banner-design": {
-   "installs": 57796
+   "installs": 57999
   },
   "nextlevelbuilder/ui-ux-pro-max-skill/brand": {
-   "installs": 57721
+   "installs": 57920
   },
   "nextlevelbuilder/ui-ux-pro-max-skill/ckm-banner-design": {
    "installs": 359
@@ -10690,10 +10729,10 @@
    "installs": 32431
   },
   "nextlevelbuilder/ui-ux-pro-max-skill/design": {
-   "installs": 59433
+   "installs": 59623
   },
   "nextlevelbuilder/ui-ux-pro-max-skill/design-system": {
-   "installs": 61593
+   "installs": 61794
   },
   "nextlevelbuilder/ui-ux-pro-max-skill/slides": {
    "installs": 56550
@@ -10724,7 +10763,7 @@
    "installs": 2905
   },
   "nvidia/skills/cudaq-guide": {
-   "installs": 2519
+   "installs": 2520
   },
   "nvidia/skills/cufolio": {
    "installs": 1681
@@ -10805,19 +10844,19 @@
    "installs": 1873
   },
   "nvidia/skills/digital-health-clinical-asr-eval": {
-   "installs": 1870
+   "installs": 1871
   },
   "nvidia/skills/digital-health-clinical-asr-finetune": {
-   "installs": 1868
+   "installs": 1869
   },
   "nvidia/skills/digital-health-clinical-asr-setup": {
-   "installs": 1876
+   "installs": 1877
   },
   "nvidia/skills/dynamo-interconnect-check": {
    "installs": 1905
   },
   "nvidia/skills/dynamo-recipe-runner": {
-   "installs": 2778
+   "installs": 2779
   },
   "nvidia/skills/dynamo-router-starter": {
    "installs": 1942
@@ -10883,7 +10922,7 @@
    "installs": 1236
   },
   "nvidia/skills/jetson-optimize-memory": {
-   "installs": 1190
+   "installs": 1191
   },
   "nvidia/skills/jetson-quick-start": {
    "installs": 1204
@@ -10898,7 +10937,7 @@
    "installs": 1820
   },
   "nvidia/skills/mcore-run-on-slurm": {
-   "installs": 1796
+   "installs": 1797
   },
   "nvidia/skills/mcore-split-pr": {
    "installs": 1789
@@ -11054,7 +11093,7 @@
    "installs": 1997
   },
   "nvidia/skills/physical-ai-infrastructure-setup-and-resilient-scaling": {
-   "installs": 2066
+   "installs": 2067
   },
   "nvidia/skills/physical-ai-neural-reconstruction": {
    "installs": 2177
@@ -11333,7 +11372,7 @@
    "installs": 290
   },
   "obra/superpowers/brainstorming": {
-   "installs": 446971,
+   "installs": 447277,
    "weekly": [
     7166,
     7033,
@@ -11346,10 +11385,10 @@
    ]
   },
   "obra/superpowers/diagnosing-superpowers": {
-   "installs": 46781
+   "installs": 46980
   },
   "obra/superpowers/dispatching-parallel-agents": {
-   "installs": 249571,
+   "installs": 249798,
    "weekly": [
     5179,
     4721,
@@ -11362,7 +11401,7 @@
    ]
   },
   "obra/superpowers/executing-plans": {
-   "installs": 276577,
+   "installs": 276874,
    "weekly": [
     5796,
     5334,
@@ -11375,7 +11414,7 @@
    ]
   },
   "obra/superpowers/finishing-a-development-branch": {
-   "installs": 245740,
+   "installs": 246024,
    "weekly": [
     5189,
     4773,
@@ -11524,7 +11563,7 @@
    "installs": 7
   },
   "ohad6k/emulo/design": {
-   "installs": 14
+   "installs": 15
   },
   "ohad6k/emulo/ditto": {
    "installs": 47
@@ -11545,19 +11584,19 @@
    "installs": 14
   },
   "openai/skills/aspnet-core": {
-   "installs": 4436
+   "installs": 4437
   },
   "openai/skills/chatgpt-apps": {
-   "installs": 3665
+   "installs": 3667
   },
   "openai/skills/cli-creator": {
-   "installs": 3563
+   "installs": 3566
   },
   "openai/skills/cloudflare-deploy": {
-   "installs": 4706
+   "installs": 4708
   },
   "openai/skills/define-goal": {
-   "installs": 3223
+   "installs": 3225
   },
   "openai/skills/develop-web-game": {
    "installs": 1068
@@ -11566,52 +11605,52 @@
    "installs": 1155
   },
   "openai/skills/figma": {
-   "installs": 6332
+   "installs": 6335
   },
   "openai/skills/figma-code-connect-components": {
-   "installs": 3093
+   "installs": 3095
   },
   "openai/skills/figma-create-design-system-rules": {
-   "installs": 3271
+   "installs": 3274
   },
   "openai/skills/figma-create-new-file": {
-   "installs": 3013
+   "installs": 3015
   },
   "openai/skills/figma-generate-design": {
-   "installs": 3261
+   "installs": 3264
   },
   "openai/skills/figma-generate-library": {
-   "installs": 3083
+   "installs": 3085
   },
   "openai/skills/figma-implement-design": {
-   "installs": 7380
+   "installs": 7385
   },
   "openai/skills/figma-use": {
-   "installs": 3278
+   "installs": 3280
   },
   "openai/skills/frontend-skill": {
-   "installs": 1488
+   "installs": 1489
   },
   "openai/skills/gh-address-comments": {
-   "installs": 5390
+   "installs": 5392
   },
   "openai/skills/gh-fix-ci": {
-   "installs": 12338
+   "installs": 12344
   },
   "openai/skills/hatch-pet": {
-   "installs": 3706
+   "installs": 3708
   },
   "openai/skills/imagegen": {
-   "installs": 6853
+   "installs": 6861
   },
   "openai/skills/jupyter-notebook": {
-   "installs": 6252
+   "installs": 6260
   },
   "openai/skills/linear": {
-   "installs": 11002
+   "installs": 11008
   },
   "openai/skills/migrate-to-codex": {
-   "installs": 3018
+   "installs": 3023
   },
   "openai/skills/netlify-deploy": {
    "installs": 3808
@@ -11695,103 +11734,103 @@
    "installs": 1474
   },
   "orchestra-research/ai-research-skills/ara-compiler": {
-   "installs": 985
+   "installs": 988
   },
   "orchestra-research/ai-research-skills/ara-research-manager": {
-   "installs": 982
+   "installs": 985
   },
   "orchestra-research/ai-research-skills/ara-rigor-reviewer": {
-   "installs": 1007
+   "installs": 1010
   },
   "orchestra-research/ai-research-skills/audiocraft-audio-generation": {
-   "installs": 1208
+   "installs": 1212
   },
   "orchestra-research/ai-research-skills/autogpt-agents": {
-   "installs": 1128
+   "installs": 1131
   },
   "orchestra-research/ai-research-skills/autoresearch": {
-   "installs": 1232
+   "installs": 1235
   },
   "orchestra-research/ai-research-skills/awq-quantization": {
-   "installs": 1149
+   "installs": 1152
   },
   "orchestra-research/ai-research-skills/axolotl": {
-   "installs": 1151
+   "installs": 1154
   },
   "orchestra-research/ai-research-skills/blip-2-vision-language": {
-   "installs": 1129
+   "installs": 1132
   },
   "orchestra-research/ai-research-skills/brainstorming-research-ideas": {
-   "installs": 1500
+   "installs": 1503
   },
   "orchestra-research/ai-research-skills/chroma": {
-   "installs": 1145
+   "installs": 1148
   },
   "orchestra-research/ai-research-skills/clip": {
-   "installs": 1151
+   "installs": 1154
   },
   "orchestra-research/ai-research-skills/constitutional-ai": {
-   "installs": 1127
+   "installs": 1130
   },
   "orchestra-research/ai-research-skills/creative-thinking-for-research": {
-   "installs": 1456
+   "installs": 1459
   },
   "orchestra-research/ai-research-skills/crewai-multi-agent": {
-   "installs": 1172
+   "installs": 1174
   },
   "orchestra-research/ai-research-skills/deepspeed": {
-   "installs": 1159
+   "installs": 1161
   },
   "orchestra-research/ai-research-skills/distributed-llm-pretraining-torchtitan": {
-   "installs": 1138
+   "installs": 1142
   },
   "orchestra-research/ai-research-skills/dspy": {
-   "installs": 1158
+   "installs": 1160
   },
   "orchestra-research/ai-research-skills/evaluating-code-models": {
-   "installs": 1139
+   "installs": 1142
   },
   "orchestra-research/ai-research-skills/evaluating-cosmos-policy": {
-   "installs": 1044
+   "installs": 1046
   },
   "orchestra-research/ai-research-skills/evaluating-llms-harness": {
-   "installs": 1179
+   "installs": 1183
   },
   "orchestra-research/ai-research-skills/evolving-ai-agents": {
-   "installs": 1021
+   "installs": 1023
   },
   "orchestra-research/ai-research-skills/experiment-tracking-swanlab": {
-   "installs": 1082
+   "installs": 1084
   },
   "orchestra-research/ai-research-skills/faiss": {
-   "installs": 1236
+   "installs": 1239
   },
   "orchestra-research/ai-research-skills/fine-tuning-openvla-oft": {
-   "installs": 1048
+   "installs": 1050
   },
   "orchestra-research/ai-research-skills/fine-tuning-serving-openpi": {
-   "installs": 1047
+   "installs": 1049
   },
   "orchestra-research/ai-research-skills/fine-tuning-with-trl": {
-   "installs": 1165
+   "installs": 1167
   },
   "orchestra-research/ai-research-skills/gguf-quantization": {
-   "installs": 1197
+   "installs": 1200
   },
   "orchestra-research/ai-research-skills/gptq": {
-   "installs": 1139
+   "installs": 1142
   },
   "orchestra-research/ai-research-skills/grpo-rl-training": {
-   "installs": 1157
+   "installs": 1158
   },
   "orchestra-research/ai-research-skills/guidance": {
    "installs": 1133
   },
   "orchestra-research/ai-research-skills/hqq-quantization": {
-   "installs": 1144
+   "installs": 1145
   },
   "orchestra-research/ai-research-skills/huggingface-accelerate": {
-   "installs": 1177
+   "installs": 1178
   },
   "orchestra-research/ai-research-skills/huggingface-tokenizers": {
    "installs": 1148
@@ -11800,7 +11839,7 @@
    "installs": 1131
   },
   "orchestra-research/ai-research-skills/instructor": {
-   "installs": 1146
+   "installs": 1147
   },
   "orchestra-research/ai-research-skills/knowledge-distillation": {
    "installs": 1170
@@ -11812,13 +11851,13 @@
    "installs": 1150
   },
   "orchestra-research/ai-research-skills/langsmith-observability": {
-   "installs": 1126
+   "installs": 1127
   },
   "orchestra-research/ai-research-skills/llama-cpp": {
-   "installs": 1163
+   "installs": 1164
   },
   "orchestra-research/ai-research-skills/llama-factory": {
-   "installs": 1140
+   "installs": 1141
   },
   "orchestra-research/ai-research-skills/llamaguard": {
    "installs": 1131
@@ -11827,7 +11866,7 @@
    "installs": 1138
   },
   "orchestra-research/ai-research-skills/llava": {
-   "installs": 1129
+   "installs": 1130
   },
   "orchestra-research/ai-research-skills/long-context": {
    "installs": 1146
@@ -11839,13 +11878,13 @@
    "installs": 1129
   },
   "orchestra-research/ai-research-skills/ml-paper-writing": {
-   "installs": 2695
+   "installs": 2697
   },
   "orchestra-research/ai-research-skills/ml-training-recipes": {
-   "installs": 1139
+   "installs": 1141
   },
   "orchestra-research/ai-research-skills/mlflow": {
-   "installs": 1260
+   "installs": 1261
   },
   "orchestra-research/ai-research-skills/modal-serverless-gpu": {
    "installs": 1143
@@ -11857,7 +11896,7 @@
    "installs": 1139
   },
   "orchestra-research/ai-research-skills/moe-training": {
-   "installs": 1144
+   "installs": 1145
   },
   "orchestra-research/ai-research-skills/nanogpt": {
    "installs": 1147
@@ -11914,7 +11953,7 @@
    "installs": 1155
   },
   "orchestra-research/ai-research-skills/quantizing-models-bitsandbytes": {
-   "installs": 1157
+   "installs": 1159
   },
   "orchestra-research/ai-research-skills/ray-data": {
    "installs": 1163
@@ -11956,7 +11995,7 @@
    "installs": 1144
   },
   "orchestra-research/ai-research-skills/stable-diffusion-image-generation": {
-   "installs": 1248
+   "installs": 1250
   },
   "orchestra-research/ai-research-skills/systems-paper-writing": {
    "installs": 1133
@@ -12163,7 +12202,7 @@
    "installs": 52985
   },
   "pbakaus/impeccable/impeccable": {
-   "installs": 442727,
+   "installs": 443614,
    "weekly": [
     14587,
     15883,
@@ -12245,37 +12284,37 @@
    "installs": 3034
   },
   "phuryn/pm-skills/beachhead-segment": {
-   "installs": 3095
+   "installs": 3097
   },
   "phuryn/pm-skills/brainstorm-experiments-existing": {
-   "installs": 3074
-  },
-  "phuryn/pm-skills/brainstorm-experiments-new": {
-   "installs": 3222
-  },
-  "phuryn/pm-skills/brainstorm-ideas-existing": {
-   "installs": 3406
-  },
-  "phuryn/pm-skills/brainstorm-ideas-new": {
-   "installs": 3698
-  },
-  "phuryn/pm-skills/brainstorm-okrs": {
-   "installs": 3212
-  },
-  "phuryn/pm-skills/business-model": {
-   "installs": 4154
-  },
-  "phuryn/pm-skills/code-review": {
-   "installs": 558
-  },
-  "phuryn/pm-skills/cohort-analysis": {
-   "installs": 3201
-  },
-  "phuryn/pm-skills/competitive-battlecard": {
    "installs": 3076
   },
+  "phuryn/pm-skills/brainstorm-experiments-new": {
+   "installs": 3225
+  },
+  "phuryn/pm-skills/brainstorm-ideas-existing": {
+   "installs": 3408
+  },
+  "phuryn/pm-skills/brainstorm-ideas-new": {
+   "installs": 3700
+  },
+  "phuryn/pm-skills/brainstorm-okrs": {
+   "installs": 3214
+  },
+  "phuryn/pm-skills/business-model": {
+   "installs": 4157
+  },
+  "phuryn/pm-skills/code-review": {
+   "installs": 560
+  },
+  "phuryn/pm-skills/cohort-analysis": {
+   "installs": 3203
+  },
+  "phuryn/pm-skills/competitive-battlecard": {
+   "installs": 3078
+  },
   "phuryn/pm-skills/competitor-analysis": {
-   "installs": 4418
+   "installs": 4424
   },
   "phuryn/pm-skills/create-prd": {
    "installs": 11580
@@ -12284,7 +12323,7 @@
    "installs": 3481
   },
   "phuryn/pm-skills/draft-nda": {
-   "installs": 2932
+   "installs": 2933
   },
   "phuryn/pm-skills/dummy-dataset": {
    "installs": 3005
@@ -12293,7 +12332,7 @@
    "installs": 3328
   },
   "phuryn/pm-skills/growth-loops": {
-   "installs": 3206
+   "installs": 3209
   },
   "phuryn/pm-skills/gtm-motions": {
    "installs": 3030
@@ -12305,7 +12344,7 @@
    "installs": 3334
   },
   "phuryn/pm-skills/identify-assumptions-existing": {
-   "installs": 3143
+   "installs": 3144
   },
   "phuryn/pm-skills/identify-assumptions-new": {
    "installs": 3283
@@ -12314,7 +12353,7 @@
    "installs": 2033
   },
   "phuryn/pm-skills/interview-script": {
-   "installs": 3284
+   "installs": 3285
   },
   "phuryn/pm-skills/job-stories": {
    "installs": 3068
@@ -12338,10 +12377,10 @@
    "installs": 3103
   },
   "phuryn/pm-skills/metrics-dashboard": {
-   "installs": 3356
+   "installs": 3357
   },
   "phuryn/pm-skills/monetization-strategy": {
-   "installs": 3531
+   "installs": 3533
   },
   "phuryn/pm-skills/north-star-metric": {
    "installs": 3195
@@ -12455,100 +12494,100 @@
    "installs": 7875
   },
   "praneybehl/llm-wiki-plugin/llm-wiki": {
-   "installs": 297
+   "installs": 298
   },
   "product-on-purpose/pm-skills/define-hypothesis": {
-   "installs": 926
+   "installs": 927
   },
   "product-on-purpose/pm-skills/define-jtbd-canvas": {
-   "installs": 884
+   "installs": 885
   },
   "product-on-purpose/pm-skills/define-opportunity-tree": {
-   "installs": 890
+   "installs": 891
   },
   "product-on-purpose/pm-skills/define-prioritization-framework": {
-   "installs": 760
+   "installs": 761
   },
   "product-on-purpose/pm-skills/define-problem-statement": {
-   "installs": 953
+   "installs": 954
   },
   "product-on-purpose/pm-skills/deliver-acceptance-criteria": {
-   "installs": 1223
+   "installs": 1224
   },
   "product-on-purpose/pm-skills/deliver-edge-cases": {
-   "installs": 1022
+   "installs": 1023
   },
   "product-on-purpose/pm-skills/deliver-launch-checklist": {
-   "installs": 899
+   "installs": 900
   },
   "product-on-purpose/pm-skills/deliver-prd": {
-   "installs": 1158
+   "installs": 1159
   },
   "product-on-purpose/pm-skills/deliver-release-notes": {
-   "installs": 862
+   "installs": 863
   },
   "product-on-purpose/pm-skills/deliver-user-stories": {
-   "installs": 1029
+   "installs": 1030
   },
   "product-on-purpose/pm-skills/develop-adr": {
-   "installs": 907
+   "installs": 908
   },
   "product-on-purpose/pm-skills/develop-design-rationale": {
-   "installs": 858
+   "installs": 859
   },
   "product-on-purpose/pm-skills/develop-solution-brief": {
-   "installs": 896
+   "installs": 897
   },
   "product-on-purpose/pm-skills/develop-spike-summary": {
-   "installs": 835
+   "installs": 836
   },
   "product-on-purpose/pm-skills/discover-competitive-analysis": {
-   "installs": 953
+   "installs": 954
   },
   "product-on-purpose/pm-skills/discover-interview-synthesis": {
-   "installs": 890
+   "installs": 891
   },
   "product-on-purpose/pm-skills/discover-journey-map": {
-   "installs": 757
+   "installs": 758
   },
   "product-on-purpose/pm-skills/discover-market-sizing": {
-   "installs": 728
+   "installs": 729
   },
   "product-on-purpose/pm-skills/discover-stakeholder-summary": {
-   "installs": 841
+   "installs": 842
   },
   "product-on-purpose/pm-skills/foundation-build-risk-review": {
-   "installs": 539
+   "installs": 540
   },
   "product-on-purpose/pm-skills/foundation-lean-canvas": {
-   "installs": 831
+   "installs": 832
   },
   "product-on-purpose/pm-skills/foundation-meeting-agenda": {
-   "installs": 811
+   "installs": 812
   },
   "product-on-purpose/pm-skills/foundation-meeting-brief": {
-   "installs": 794
+   "installs": 795
   },
   "product-on-purpose/pm-skills/foundation-meeting-recap": {
-   "installs": 800
+   "installs": 801
   },
   "product-on-purpose/pm-skills/foundation-meeting-synthesize": {
-   "installs": 797
+   "installs": 798
   },
   "product-on-purpose/pm-skills/foundation-okr-writer": {
-   "installs": 851
+   "installs": 852
   },
   "product-on-purpose/pm-skills/foundation-persona": {
-   "installs": 858
+   "installs": 859
   },
   "product-on-purpose/pm-skills/foundation-prioritized-action-plan": {
-   "installs": 690
+   "installs": 691
   },
   "product-on-purpose/pm-skills/foundation-stakeholder-briefings": {
-   "installs": 533
+   "installs": 534
   },
   "product-on-purpose/pm-skills/foundation-stakeholder-update": {
-   "installs": 805
+   "installs": 806
   },
   "product-on-purpose/pm-skills/init-project": {
    "installs": 61
@@ -12569,28 +12608,28 @@
    "installs": 851
   },
   "product-on-purpose/pm-skills/measure-dashboard-requirements": {
-   "installs": 865
+   "installs": 866
   },
   "product-on-purpose/pm-skills/measure-experiment-design": {
-   "installs": 865
+   "installs": 866
   },
   "product-on-purpose/pm-skills/measure-experiment-results": {
-   "installs": 847
+   "installs": 848
   },
   "product-on-purpose/pm-skills/measure-instrumentation-spec": {
-   "installs": 853
+   "installs": 854
   },
   "product-on-purpose/pm-skills/measure-okr-grader": {
-   "installs": 788
+   "installs": 789
   },
   "product-on-purpose/pm-skills/measure-survey-analysis": {
-   "installs": 754
+   "installs": 755
   },
   "product-on-purpose/pm-skills/tool-design-sprint-brief": {
    "installs": 726
   },
   "product-on-purpose/pm-skills/tool-design-sprint-decide-and-storyboard": {
-   "installs": 727
+   "installs": 728
   },
   "product-on-purpose/pm-skills/tool-design-sprint-map-and-target": {
    "installs": 727
@@ -12608,7 +12647,7 @@
    "installs": 727
   },
   "product-on-purpose/pm-skills/tool-foundation-sprint-approach-options": {
-   "installs": 728
+   "installs": 730
   },
   "product-on-purpose/pm-skills/tool-foundation-sprint-basics": {
    "installs": 727
@@ -12617,7 +12656,7 @@
    "installs": 727
   },
   "product-on-purpose/pm-skills/tool-foundation-sprint-differentiation": {
-   "installs": 728
+   "installs": 729
   },
   "product-on-purpose/pm-skills/tool-foundation-sprint-founding-hypothesis": {
    "installs": 728
@@ -12887,7 +12926,7 @@
    "installs": 415
   },
   "renezander030/capcut-cli/capcut-edit": {
-   "installs": 1512
+   "installs": 1523
   },
   "replicate/skills/build-models": {
    "installs": 2048
@@ -12917,7 +12956,7 @@
    "installs": 14448
   },
   "resend/resend-skills/email-best-practices": {
-   "installs": 14848
+   "installs": 14859
   },
   "resend/resend-skills/react-email": {
    "installs": 13836
@@ -12941,10 +12980,10 @@
    "installs": 7
   },
   "sanity-io/agent-toolkit/content-experimentation-best-practices": {
-   "installs": 4170
+   "installs": 4173
   },
   "sanity-io/agent-toolkit/content-modeling-best-practices": {
-   "installs": 5297
+   "installs": 5301
   },
   "sanity-io/agent-toolkit/portable-text-conversion": {
    "installs": 3057
@@ -13049,46 +13088,46 @@
    "installs": 92
   },
   "sawyerhood/dev-browser/dev-browser": {
-   "installs": 2635
+   "installs": 2636
   },
   "sergebulaev/linkedin-skills/linkedin-comment-drafter": {
-   "installs": 183
+   "installs": 184
   },
   "sergebulaev/linkedin-skills/linkedin-content-planner": {
-   "installs": 191
+   "installs": 192
   },
   "sergebulaev/linkedin-skills/linkedin-employee-advocacy": {
-   "installs": 165
+   "installs": 166
   },
   "sergebulaev/linkedin-skills/linkedin-engager-analytics": {
-   "installs": 168
+   "installs": 169
   },
   "sergebulaev/linkedin-skills/linkedin-hook-extractor": {
-   "installs": 185
+   "installs": 186
   },
   "sergebulaev/linkedin-skills/linkedin-humanizer": {
-   "installs": 197
+   "installs": 199
   },
   "sergebulaev/linkedin-skills/linkedin-interviewer": {
-   "installs": 141
+   "installs": 142
   },
   "sergebulaev/linkedin-skills/linkedin-marketing": {
-   "installs": 2217
+   "installs": 2220
   },
   "sergebulaev/linkedin-skills/linkedin-post-writer": {
-   "installs": 204
+   "installs": 206
   },
   "sergebulaev/linkedin-skills/linkedin-profile-optimizer": {
-   "installs": 212
+   "installs": 213
   },
   "sergebulaev/linkedin-skills/linkedin-reply-handler": {
-   "installs": 176
+   "installs": 177
   },
   "sergebulaev/linkedin-skills/linkedin-repurposer": {
-   "installs": 162
+   "installs": 163
   },
   "sergebulaev/linkedin-skills/linkedin-thread-monitor": {
-   "installs": 168
+   "installs": 169
   },
   "serpapi/skills/agent-usability-test": {
    "installs": 39
@@ -13100,7 +13139,7 @@
    "installs": 608
   },
   "smixs/creative-director-skill/creative-director": {
-   "installs": 1771
+   "installs": 1781
   },
   "stalkc/stalkchain-plugin/defi-safety": {
    "installs": 1
@@ -13160,13 +13199,13 @@
    "installs": 1
   },
   "stripe/ai/connect-recommend": {
-   "installs": 4008
+   "installs": 4011
   },
   "stripe/ai/connect-required-verification-information": {
-   "installs": 1628
+   "installs": 1631
   },
   "stripe/ai/metronome": {
-   "installs": 768
+   "installs": 770
   },
   "stripe/ai/stripe-apps": {
    "installs": 1763
@@ -13457,64 +13496,64 @@
    "installs": 6784
   },
   "trailofbits/skills/atheris": {
-   "installs": 6159
+   "installs": 6175
   },
   "trailofbits/skills/audit-augmentation": {
-   "installs": 4916
+   "installs": 4931
   },
   "trailofbits/skills/audit-context-building": {
-   "installs": 8444
+   "installs": 8466
   },
   "trailofbits/skills/audit-prep-assistant": {
-   "installs": 6776
+   "installs": 6797
   },
   "trailofbits/skills/burp-suite": {
    "installs": 30
   },
   "trailofbits/skills/burpsuite-project-parser": {
-   "installs": 6083
+   "installs": 6105
   },
   "trailofbits/skills/c-review": {
-   "installs": 4801
+   "installs": 4822
   },
   "trailofbits/skills/cairo-vulnerability-scanner": {
-   "installs": 6148
+   "installs": 6169
   },
   "trailofbits/skills/cargo-fuzz": {
-   "installs": 6401
+   "installs": 6422
   },
   "trailofbits/skills/chrome-mcp-troubleshooting": {
-   "installs": 3329
+   "installs": 3349
   },
   "trailofbits/skills/claude-in-chrome-troubleshooting": {
    "installs": 2579
   },
   "trailofbits/skills/code-improver": {
-   "installs": 2066
+   "installs": 2086
   },
   "trailofbits/skills/code-maturity-assessor": {
-   "installs": 8149
+   "installs": 8170
   },
   "trailofbits/skills/codeql": {
-   "installs": 9745
+   "installs": 9771
   },
   "trailofbits/skills/constant-time-analysis": {
-   "installs": 6432
+   "installs": 6456
   },
   "trailofbits/skills/constant-time-testing": {
-   "installs": 6185
+   "installs": 6205
   },
   "trailofbits/skills/cosmos-vulnerability-scanner": {
-   "installs": 6267
+   "installs": 6288
   },
   "trailofbits/skills/coverage-analysis": {
-   "installs": 6458
+   "installs": 6479
   },
   "trailofbits/skills/crypto-protocol-diagram": {
-   "installs": 4906
+   "installs": 4923
   },
   "trailofbits/skills/cvss-scoring": {
-   "installs": 756
+   "installs": 775
   },
   "trailofbits/skills/debug-buttercup": {
    "installs": 3488
@@ -13523,91 +13562,91 @@
    "installs": 3463
   },
   "trailofbits/skills/devcontainer-setup": {
-   "installs": 6197
+   "installs": 6216
   },
   "trailofbits/skills/diagramming-code": {
-   "installs": 5190
+   "installs": 5207
   },
   "trailofbits/skills/differential-review": {
-   "installs": 11875
+   "installs": 11913
   },
   "trailofbits/skills/dimensional-analysis": {
-   "installs": 5217
+   "installs": 5236
   },
   "trailofbits/skills/dwarf-expert": {
-   "installs": 6204
+   "installs": 6221
   },
   "trailofbits/skills/entry-point-analyzer": {
-   "installs": 6911
+   "installs": 6938
   },
   "trailofbits/skills/firebase-apk-scanner": {
-   "installs": 6486
+   "installs": 6512
   },
   "trailofbits/skills/fix-review": {
    "installs": 400
   },
   "trailofbits/skills/fp-check": {
-   "installs": 8448
+   "installs": 8479
   },
   "trailofbits/skills/fuzzing-dictionary": {
-   "installs": 6261
+   "installs": 6284
   },
   "trailofbits/skills/fuzzing-obstacles": {
-   "installs": 6337
+   "installs": 6360
   },
   "trailofbits/skills/genotoxic": {
-   "installs": 4817
+   "installs": 4840
   },
   "trailofbits/skills/gh-cli": {
-   "installs": 7721
+   "installs": 7748
   },
   "trailofbits/skills/git-cleanup": {
    "installs": 3950
   },
   "trailofbits/skills/github-triage": {
-   "installs": 2295
+   "installs": 2318
   },
   "trailofbits/skills/goal-prompt": {
-   "installs": 2059
+   "installs": 2083
   },
   "trailofbits/skills/graph-evolution": {
-   "installs": 4851
+   "installs": 4874
   },
   "trailofbits/skills/guidelines-advisor": {
-   "installs": 6450
+   "installs": 6469
   },
   "trailofbits/skills/harness-writing": {
-   "installs": 6434
+   "installs": 6453
   },
   "trailofbits/skills/hunt-regressions": {
-   "installs": 1073
+   "installs": 1092
   },
   "trailofbits/skills/implement-patch": {
-   "installs": 1080
+   "installs": 1099
   },
   "trailofbits/skills/insecure-defaults": {
    "installs": 6477
   },
   "trailofbits/skills/interpreting-culture-index": {
-   "installs": 6118
+   "installs": 6137
   },
   "trailofbits/skills/let-fate-decide": {
-   "installs": 5651
+   "installs": 5670
   },
   "trailofbits/skills/libafl": {
-   "installs": 6097
+   "installs": 6116
   },
   "trailofbits/skills/libfuzzer": {
-   "installs": 6210
+   "installs": 6231
   },
   "trailofbits/skills/mermaid-to-proverif": {
-   "installs": 4830
+   "installs": 4849
   },
   "trailofbits/skills/modern-cpp": {
-   "installs": 2287
+   "installs": 2310
   },
   "trailofbits/skills/modern-python": {
-   "installs": 10362
+   "installs": 10393
   },
   "trailofbits/skills/mutation-testing": {
    "installs": 5397
@@ -13760,31 +13799,31 @@
    "installs": 5738
   },
   "tronghieu/agent-skills/bmad-run-inspector": {
-   "installs": 35
+   "installs": 36
   },
   "tronghieu/agent-skills/brainstorm-coach": {
-   "installs": 43
+   "installs": 44
   },
   "tronghieu/agent-skills/critical-thinking": {
-   "installs": 76
+   "installs": 77
   },
   "tronghieu/agent-skills/cv-scorer": {
-   "installs": 43
+   "installs": 44
   },
   "tronghieu/agent-skills/data-scientist": {
-   "installs": 53
+   "installs": 54
   },
   "tronghieu/agent-skills/deep-reader": {
-   "installs": 94
+   "installs": 95
   },
   "tronghieu/agent-skills/design-thinking": {
-   "installs": 59
+   "installs": 60
   },
   "tronghieu/agent-skills/diataxis-writer": {
-   "installs": 139
+   "installs": 141
   },
   "tronghieu/agent-skills/fiction-studio": {
-   "installs": 48
+   "installs": 49
   },
   "tronghieu/agent-skills/gitnexus-cli": {
    "installs": 2
@@ -13805,13 +13844,13 @@
    "installs": 1
   },
   "tronghieu/agent-skills/manual-tester": {
-   "installs": 27
+   "installs": 28
   },
   "tronghieu/agent-skills/manual-testing": {
    "installs": 4
   },
   "tronghieu/agent-skills/market-researcher": {
-   "installs": 60
+   "installs": 61
   },
   "tronghieu/agent-skills/problem-solver": {
    "installs": 41
@@ -13844,7 +13883,7 @@
    "installs": 122
   },
   "tt-a1i/archify/archify": {
-   "installs": 197862,
+   "installs": 197948,
    "weekly": [
     16405,
     15739,
@@ -13857,7 +13896,7 @@
    ]
   },
   "tt-a1i/archify/archify-pr": {
-   "installs": 982
+   "installs": 1018
   },
   "tt-a1i/archify/archify-review": {
    "installs": 24233
@@ -13975,7 +14014,7 @@
    "installs": 133
   },
   "vercel-labs/agent-browser/modern-web-guidance": {
-   "installs": 107
+   "installs": 112
   },
   "vercel-labs/agent-browser/protected-vercel-deployments": {
    "installs": 56
@@ -13996,7 +14035,7 @@
    "installs": 54
   },
   "vercel-labs/agent-skills/deploy-to-vercel": {
-   "installs": 208395,
+   "installs": 208701,
    "weekly": [
     7506,
     6664,
@@ -14140,7 +14179,7 @@
    ]
   },
   "vercel-labs/skills/find-skills": {
-   "installs": 4583118,
+   "installs": 4588416,
    "weekly": [
     107199,
     110524,
@@ -14165,7 +14204,7 @@
    "installs": 15
   },
   "vercel/ai/migrate-ai-sdk-v6-to-v7": {
-   "installs": 6220
+   "installs": 6224
   },
   "voltagent/skills/create-voltagent": {
    "installs": 648
@@ -14198,136 +14237,136 @@
    "installs": 4956
   },
   "wondelai/skills/architecture-optimization": {
-   "installs": 1918
+   "installs": 1924
   },
   "wondelai/skills/blue-ocean-strategy": {
-   "installs": 5986
+   "installs": 5995
   },
   "wondelai/skills/clean-architecture": {
-   "installs": 8314
+   "installs": 8327
   },
   "wondelai/skills/clean-code": {
-   "installs": 7567
+   "installs": 7582
   },
   "wondelai/skills/cold-start-problem": {
-   "installs": 3598
+   "installs": 3607
   },
   "wondelai/skills/contagious": {
-   "installs": 5993
+   "installs": 6002
   },
   "wondelai/skills/continuous-discovery": {
-   "installs": 5820
+   "installs": 5829
   },
   "wondelai/skills/conversion-optimization": {
-   "installs": 1905
+   "installs": 1914
   },
   "wondelai/skills/create-app": {
-   "installs": 2765
+   "installs": 2774
   },
   "wondelai/skills/create-business": {
-   "installs": 2916
+   "installs": 2925
   },
   "wondelai/skills/create-website": {
-   "installs": 2903
+   "installs": 2911
   },
   "wondelai/skills/cro-methodology": {
-   "installs": 6831
+   "installs": 6840
   },
   "wondelai/skills/crossing-the-chasm": {
-   "installs": 5823
+   "installs": 5831
   },
   "wondelai/skills/ddia-systems": {
-   "installs": 6046
+   "installs": 6054
   },
   "wondelai/skills/design-code-architecture": {
-   "installs": 2892
+   "installs": 2901
   },
   "wondelai/skills/design-everyday-things": {
-   "installs": 6421
+   "installs": 6429
   },
   "wondelai/skills/design-sprint": {
-   "installs": 6097
+   "installs": 6105
   },
   "wondelai/skills/domain-driven-design": {
-   "installs": 8038
+   "installs": 8048
   },
   "wondelai/skills/drive-motivation": {
-   "installs": 5846
+   "installs": 5854
   },
   "wondelai/skills/good-strategy-bad-strategy": {
-   "installs": 3812
+   "installs": 3823
   },
   "wondelai/skills/grow-app": {
-   "installs": 2739
+   "installs": 2747
   },
   "wondelai/skills/grow-business": {
-   "installs": 2777
+   "installs": 2785
   },
   "wondelai/skills/grow-website": {
-   "installs": 2758
+   "installs": 2766
   },
   "wondelai/skills/harness-audit": {
-   "installs": 110
+   "installs": 118
   },
   "wondelai/skills/high-output-management": {
-   "installs": 3549
+   "installs": 3558
   },
   "wondelai/skills/high-perf-browser": {
-   "installs": 5885
+   "installs": 5895
   },
   "wondelai/skills/hooked-ux": {
-   "installs": 7024
+   "installs": 7033
   },
   "wondelai/skills/hundred-million-offers": {
-   "installs": 6546
+   "installs": 6557
   },
   "wondelai/skills/improve-app": {
-   "installs": 2843
+   "installs": 2852
   },
   "wondelai/skills/improve-business": {
-   "installs": 2779
+   "installs": 2787
   },
   "wondelai/skills/improve-code-quality": {
-   "installs": 2876
+   "installs": 2885
   },
   "wondelai/skills/improve-retention": {
-   "installs": 6192
+   "installs": 6204
   },
   "wondelai/skills/improve-website": {
-   "installs": 2982
+   "installs": 2992
   },
   "wondelai/skills/influence-psychology": {
-   "installs": 6495
+   "installs": 6503
   },
   "wondelai/skills/inspired-product": {
-   "installs": 5696
+   "installs": 5705
   },
   "wondelai/skills/ios-hig-design": {
-   "installs": 9685
+   "installs": 9694
   },
   "wondelai/skills/jobs-to-be-done": {
-   "installs": 7775
+   "installs": 7788
   },
   "wondelai/skills/lean-analytics": {
-   "installs": 3664
+   "installs": 3674
   },
   "wondelai/skills/lean-startup": {
-   "installs": 6495
+   "installs": 6505
   },
   "wondelai/skills/lean-ux": {
-   "installs": 6198
+   "installs": 6207
   },
   "wondelai/skills/made-to-stick": {
-   "installs": 6375
+   "installs": 6389
   },
   "wondelai/skills/microinteractions": {
-   "installs": 7872
+   "installs": 7890
   },
   "wondelai/skills/mom-test": {
-   "installs": 6436
+   "installs": 6447
   },
   "wondelai/skills/monetizing-innovation": {
-   "installs": 3671
+   "installs": 3682
   },
   "wondelai/skills/negotiation": {
    "installs": 6584
@@ -14504,7 +14543,7 @@
    "installs": 41
   },
   "zarazhangrui/frontend-slides/frontend-slides": {
-   "installs": 1318
+   "installs": 1320
   },
   "zeropointrepo/youtube-skills/captions": {
    "installs": 829
