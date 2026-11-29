@@ -93,6 +93,7 @@ class DirectoryInstallTests(unittest.TestCase):
         cls.branch = meta["branch"]
         (cls.root / "directory/skills.json").write_text(json.dumps(data))
         (cls.root / "directory/repository-guides.json").write_text("{}")
+        (cls.root / "directory/featured-artwork.json").write_text("{}")
         subprocess.run(["node", str(cls.root / "scripts/build-directory.mjs")],
                        check=True, capture_output=True, text=True)
 
