@@ -2727,7 +2727,7 @@ ${board(here, p.rows, p.metric, 10)}
   const openGeoHtml = openGeo ? `      <section class="panel home-spotlight" aria-labelledby="open-geo-title" data-spotlight="open-geo">
         <p class="svc-kicker">New from Suede</p>
         <h2 id="open-geo-title">Open GEO: get cited by ChatGPT, Perplexity and Google AI Overviews</h2>
-        <p>23 free, open-source skills for generative engine optimization, AI SEO, answer engine optimization and technical SEO audits. These are the same skills Suede uses for multimillion-dollar clients.</p>
+        <p>23 free, open-source skills for generative engine optimization, AI SEO, answer engine optimization and technical SEO audits. These are the same skills Suede uses for 6-figure contracts.</p>
         <pre><code>${esc(openGeo.install)}</code></pre>
         <p class="spotlight-actions"><a class="button" href="${esc(openGeo.url)}" target="_blank" rel="noopener">Get Open GEO on GitHub</a> <a class="button secondary" href="${rel(here, kindPath(pluginsKind))}#${esc(openGeo.id)}">See it in Plugins</a></p>
       </section>` : "";

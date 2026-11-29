@@ -110,7 +110,7 @@ test('first-party reports and retained source inventories describe the exact rev
   const postPin = {
     LICENSE: "390c500d0f8982eb7da3e40aa2c69568c633e0bf248ba2e3f00d093afd0706a1",
     "COPY.md": "03a6ccf9b75a44181d56636419515f4862c0b31a950da9de3025a1d814326844",
-    "README.md": "79d5f13a4665c45fcb8b96338c93c758f9b428ec4623023ea48cdabbb1bc3541",
+    "README.md": "b2307324637acfa6d063242f8affde879bed85e234fac0371ea2bd19d42f06ff",
     // DESIGN.md records presentation only. The 2026-11-28/29 homepage
     // restyles (megademo, then Linear) and the skills catalog Fly theme all
     // extended it after the pin without touching any skill package.
