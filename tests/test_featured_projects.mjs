@@ -210,7 +210,10 @@ test('Arcmira member resources render only the three approved informational link
     assert.ok(card.includes(`<a href="${url}" rel="noopener noreferrer">${label} ↗</a>`));
     assert.ok(awesome.includes(`[${label}](${url})`));
   }
-  assert.doesNotMatch(card, /<(?:script|iframe|object|embed|img)\b|\son\w+=/i);
+  const localArt = /<img class="featured-artwork-img" src="\.\.\/\.\.\/assets\/featured-artwork\/arcmira\.webp"[^>]*>/g;
+  assert.equal([...card.matchAll(localArt)].length, 1);
+  assert.doesNotMatch(card, /<(?:script|iframe|object|embed)\b|\son\w+=/i);
+  assert.doesNotMatch(card.replace(localArt, ''), /<img\b/i);
 });
 
 test('member resource URLs and labels are allowlisted and cannot carry extra behavior', () => {
@@ -697,4 +700,26 @@ test('editorial feature badge is a portable award image with no AI branding', ()
   assert.equal(data.featured_badge.alt, 'Featured in Suede Skills Directory');
   assert.match(read('docs/assets/directory.css'), /#featured-badge \.badge-preview img \{[^}]*height: auto/);
   assert.match(published(), /badges\/featured\.svg[^>]*width="360" height="125"/);
+});
+
+test('matched project artwork uses one responsive local image per card', () => {
+  const page = published();
+  const artwork = JSON.parse(read('directory/featured-artwork.json'));
+  for (const id of recentIds) {
+    const card = cardOf(page, id);
+    const art = artwork[id];
+    assert.ok(art && card, id);
+    const images = [...card.matchAll(/<img class="featured-artwork-img"[^>]*>/g)];
+    assert.equal(images.length, 1, id);
+    const img = images[0][0];
+    assert.ok(img.includes('src="../../assets/featured-artwork/' + id + '.webp"'), id);
+    assert.ok(img.includes('../../assets/featured-artwork/' + id + '-sm.webp ' + art.smallWidth + 'w'), id);
+    assert.ok(img.includes('width="' + art.width + '" height="' + art.height + '"'), id);
+    assert.match(img, /loading="lazy" decoding="async" alt="[^"]+"/);
+    for (const file of [id + '.webp', id + '-sm.webp']) {
+      const bytes = fs.readFileSync(path.join(root, 'docs/assets/featured-artwork', file));
+      assert.equal(bytes.toString('ascii', 8, 12), 'WEBP', id);
+      assert.ok(bytes.length < (file.endsWith("-sm.webp") ? 75_000 : 150_000), file);
+    }
+  }
 });

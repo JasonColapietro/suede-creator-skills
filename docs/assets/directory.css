@@ -824,6 +824,15 @@ main .featured-jump a:hover { color: var(--accent); text-decoration: underline; 
 .featured-license { color: var(--muted); font-size: 12.5px; margin-left: auto; white-space: nowrap; }
 .featured-project-body { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; align-items: start; }
 .featured-project-body > * { min-width: 0; }
+.featured-project-body--art { grid-template-areas: "copy artwork" "setup artwork"; row-gap: 18px; }
+.featured-project-body--art > .featured-project-copy { grid-area: copy; }
+.featured-project-body--art > aside { grid-area: setup; }
+.featured-artwork { grid-area: artwork; width: 100%; max-width: 420px; margin: 0; overflow: hidden; justify-self: center; border: 1px solid var(--hairline); border-radius: 10px; background: var(--surface); }
+.featured-artwork-img { display: block; width: 100%; height: auto; max-height: 400px; object-fit: contain; }
+@media (max-width: 800px) {
+  .featured-project-body--art { grid-template-areas: "artwork" "copy" "setup"; }
+  .featured-artwork-img { max-height: min(64vw, 320px); }
+}
 .featured-headline { font-size: 20px; line-height: 1.35; margin: 0 0 14px; max-width: 30ch; }
 .featured-summary { margin-bottom: 20px; }
 .featured-project p { font-size: 15px; line-height: 1.65; overflow-wrap: anywhere; }

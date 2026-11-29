@@ -124,6 +124,7 @@ for (const [repo, guide] of Object.entries(REPO_GUIDES)) {
   if (guide.setup_commands && (!Array.isArray(guide.setup_commands) || guide.setup_commands.some((s) => typeof s !== "string" || !s.trim()))) throw new Error(`repository-guides.json: ${repo} has invalid setup commands`);
 }
 const EDITORIAL = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "featured-projects.json"), "utf8"));
+const FEATURED_ARTWORK = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "featured-artwork.json"), "utf8"));
 const PROJECTS = featuredProjects(EDITORIAL);
 const MEMBERS = directoryMembers(EDITORIAL);
 // The README badge for featured publishers, rendered with the other badges
@@ -2996,8 +2997,8 @@ ${projects.map((p) => isPending(p)
     body: `${bc.html}
       <div class="featured-intro"><p class="lead">${esc(copy.lede || "Good tools deserve a closer look.")}</p>${copy.intro ? `<p>${esc(copy.intro)}</p>` : ""}</div>
       <nav class="featured-jump" aria-label="Featured project navigation"><a href="../">← Browse all skills</a>${entries.map((p) => `<a href="#${p.id}">${esc(p.name)} <span aria-hidden="true">↓</span></a>`).join("")}</nav>
-      ${featuredProjectsHtml(projects, { esc, rel, here, slugify, projectListingHref, skillHref: (project, item) => { const s = catalogSkill(project, item); return s ? listingHref(here, s) : null; } })}
-${members.length ? `      <section id="directory-members" aria-label="Directory members"><h2>Directory members</h2><p>Publisher membership with a defined skill scope. Linked reviews retain quality scores and scan findings.</p>${directoryMembersHtml(members, { esc, start: projects.length })}</section>` : ""}
+      ${featuredProjectsHtml(projects, { esc, rel, here, slugify, projectListingHref, artwork: FEATURED_ARTWORK, artworkHref: (file) => rel(here, `assets/featured-artwork/${file}`), skillHref: (project, item) => { const s = catalogSkill(project, item); return s ? listingHref(here, s) : null; } })}
+${members.length ? `      <section id="directory-members" aria-label="Directory members"><h2>Directory members</h2><p>Publisher membership with a defined skill scope. Linked reviews retain quality scores and scan findings.</p>${directoryMembersHtml(members, { esc, start: projects.length, artwork: FEATURED_ARTWORK, artworkHref: (file) => rel(here, `assets/featured-artwork/${file}`) })}</section>` : ""}
 ${copy.services_cta ? campaignPanel(here, campaignVariant(copy.services_cta, here)) : ""}
 ${nominate}
 ${badgePanel}
