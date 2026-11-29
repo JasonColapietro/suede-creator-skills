@@ -121,3 +121,29 @@ each with one job. No glows, radial washes, grain, vignettes, soft shadows or
 - Skill catalog lanes and rows.
 - Install terminals and alternative install paths.
 - Evidence panels, FAQ disclosures, and footer identity.
+
+## Skills Catalog: Fly Theme
+
+The catalog at `/skills/` runs a light theme modeled on the Fly.io design
+system, layered by `docs/assets/skills-fly.css` and the `skills-fly` body
+class. The dark register above still governs every other page.
+
+| Role | Value | Use |
+| --- | --- | --- |
+| Primary / ink | `#281950` | Headings, body text, terminal and install band |
+| On-primary | `#ffffff` | Text on indigo and violet |
+| Background | `#ffffff` | Page canvas under a pastel pink, lavender, and blue wash |
+| Accent | `#7c3aed` | Actions, active chips, links, the headline underline |
+| Tint | `#f6f2fe` | Hover rows, inputs, count badges |
+| Line | `#e3daf6` | Borders and hairlines |
+
+- Display is the Mackinac stack, served by the self-hosted Fraunces at a book
+  weight (420). Body and controls are Bricolage Grotesque, self-hosted at
+  `docs/assets/fonts/bricolage-grotesque-{400,700}-latin.woff2` (OFL, license
+  in `licenses/bricolage-grotesque-OFL.txt`). Mono stays on commands only.
+- Four-point spacing. Controls are pills; cards and the toolbar round to
+  16-20px with a soft indigo shadow.
+- The nav gathers its links in a floating white pill with a filled violet
+  Install button. The install terminal and the closing install band are the
+  two indigo surfaces.
+
