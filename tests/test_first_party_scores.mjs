@@ -111,7 +111,9 @@ test('first-party reports and retained source inventories describe the exact rev
     LICENSE: "390c500d0f8982eb7da3e40aa2c69568c633e0bf248ba2e3f00d093afd0706a1",
     "COPY.md": "03a6ccf9b75a44181d56636419515f4862c0b31a950da9de3025a1d814326844",
     // 2026-11-29: the listings block dropped the dead HOL registry entry.
-    "README.md": "14b353d2f46d4dedacf3be8580201d02372c8144561e13760af9a832169e576a",
+    // 2026-11-30: the training-credentials link now points at the final
+    // suedeai.ai/seo/evidence URL instead of the seo.suedeai.ai redirect.
+    "README.md": "c4b40998d3774599b00d7d4508e7f70935e15fd766bbcb600b268a59a7d2f882",
     // DESIGN.md records presentation only. The 2026-11-28/29 homepage
     // restyles (megademo, then Linear) and the skills catalog Fly theme all
     // extended it after the pin without touching any skill package.
