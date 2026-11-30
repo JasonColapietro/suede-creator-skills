@@ -278,5 +278,85 @@
   "text": "Install the complete Claude Code plugin and connect its Global MCP with browser OAuth. Image and video skills depend on the core skill; a skill-only install does not configure the connection.",
   "notice": "MIT-licensed client skills connect to Kling’s hosted service. Generation uses paid Personal-workspace credits. Global and China accounts, credits and tasks are separate.",
   "source": "https://kling.ai/app/mcp/guide"
+ },
+ "frontmost-ai/aeo-skills/ai-readiness": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/ai-readiness/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/ai-search-strategy": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/ai-search-strategy/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/answer-accuracy": {
+  "text": "Requires a Frontmost AI account (paid plans after a trial). It reads recorded AI answers through the Frontmost AI MCP connector that the frontmost-aeo Claude Code plugin adds, signed in through /mcp; installing the skill folder alone does not configure that connection. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/answer-accuracy/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/answer-pages": {
+  "text": "Requires a Frontmost AI account (paid plans after a trial). It reads recorded AI answers through the Frontmost AI MCP connector that the frontmost-aeo Claude Code plugin adds, signed in through /mcp; installing the skill folder alone does not configure that connection. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/answer-pages/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/autopilot": {
+  "text": "Requires a Frontmost AI account (paid plans after a trial) and the connector that the frontmost-aeo plugin adds. Schedules itself after set-up. It opens pull requests and drafts by default; its opt-in Full-send mode merges its own page and site-fix pull requests inside the charter's limits, so turn that on only deliberately. Messages, credit use and deletions wait for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/autopilot/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/community-replies": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/community-replies/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/customer-survey": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/customer-survey/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/directory-listings": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/directory-listings/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/listicle-outreach": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/listicle-outreach/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/mention-check": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/mention-check/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/name-check": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/name-check/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/page-drafting": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/page-drafting/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/placement-tracker": {
+  "text": "Requires a Frontmost AI account (paid plans after a trial). It reads recorded AI answers through the Frontmost AI MCP connector that the frontmost-aeo Claude Code plugin adds, signed in through /mcp; installing the skill folder alone does not configure that connection. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/placement-tracker/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/question-drafting": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/question-drafting/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/question-gaps": {
+  "text": "Requires a Frontmost AI account (paid plans after a trial). It reads recorded AI answers through the Frontmost AI MCP connector that the frontmost-aeo Claude Code plugin adds, signed in through /mcp; installing the skill folder alone does not configure that connection. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/question-gaps/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/rival-gaps": {
+  "text": "Requires a Frontmost AI account (paid plans after a trial). It reads recorded AI answers through the Frontmost AI MCP connector that the frontmost-aeo Claude Code plugin adds, signed in through /mcp; installing the skill folder alone does not configure that connection. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/rival-gaps/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/scan-review": {
+  "text": "Requires a Frontmost AI account (paid plans after a trial). It reads recorded AI answers through the Frontmost AI MCP connector that the frontmost-aeo Claude Code plugin adds, signed in through /mcp; installing the skill folder alone does not configure that connection. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/scan-review/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/site-audit": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/site-audit/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/source-map": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/source-map/SKILL.md"
+ },
+ "frontmost-ai/aeo-skills/tactic-check": {
+  "text": "Works without an account, from a website address, web search or what you supply. With a Frontmost AI account (paid plans after a trial) it can read recorded AI answers through the connector that the frontmost-aeo plugin adds. Drafts by default; sending or posting waits for your approval. Skill files are MIT; the Frontmost AI service has its own terms. Static review only; no runtime or security scan.",
+  "source": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/tactic-check/SKILL.md"
  }
 }
