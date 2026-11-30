@@ -84,7 +84,7 @@ class PublicPrivacyTests(unittest.TestCase):
 
     def test_directory_shield_coordinates_do_not_trigger_private_identifiers(self):
         templates = sorted((ROOT / 'scripts/directory/badges').glob('*.svg'))
-        self.assertEqual(len(templates), 4)
+        self.assertEqual(len(templates), 5)
         for path in templates:
             with self.subTest(template=path.name):
                 self.assertEqual(self.check(path.read_text(), path.relative_to(ROOT).as_posix()), [])
