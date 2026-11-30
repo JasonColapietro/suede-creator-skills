@@ -868,6 +868,9 @@ const NAV_SCRIPT = `  <script>
 // content changed gets today's (the rule docs/book uses).
 const PAGE_DATE = "__DIRECTORY_PAGE_DATE__";
 
+// Share text for pages without their own: the title, minus the site name.
+const shareText = (title) => title.replace(/\s*[|·–—-]\s*Suede Skills Directory\s*$/i, "").trim() || SITE_NAME;
+
 function page({ here, title, description, keywords, h1Html, body, jsonld, ogType = "website", footerNote, robots = "index, follow, max-image-preview:large, max-snippet:-1", canonical = true, absolute = false, extraStyle = null }) {
   const pageUrl = url(here);
   const a = absolute ? "/assets/" : rel(here, "assets/");
@@ -924,7 +927,7 @@ ${nav(here, absolute)}
 ${here === "directory/" ? "" : kindBar(here, absolute)}
     <main id="main" tabindex="-1" class="shell directory">
 ${h1Html}
-${body}
+${body}${!canonical || body.includes(" data-share") ? "" : `\n${shareRow(here, shareText(title))}`}
 ${GROWTH && (here === "directory/" || here === "directory/top/" || here === "directory/check/" || here.startsWith("directory/topics/") || categories.some(c => here === `directory/${c.slug}/`)) ? `<section class="panel" aria-labelledby="rising-signup"><h2 id="rising-signup">Find your next useful skill</h2><p>Explore Rising Skills with quality scores and source reports, or search from inside your agent.</p><p>${NEWSLETTER.signup_url ? `<a class="button" href="${esc(NEWSLETTER.signup_url)}">Get Rising Skills by email</a> · ` : ""}<a href="${rel(here, 'directory/rising/')}">Read Rising Skills</a> · <a href="${rel(here, 'directory/finder/')}">Install the finder</a> · <a href="${rel(here, 'directory/state-of-agent-skills/')}">State of Agent Skills</a></p></section>` : ""}
 ${STAR_PAGES.has(here) ? starPanel() : ""}
     </main>
@@ -3608,11 +3611,31 @@ function saveButton(s) {
   return `<button type="button" class="save-button" data-save="${esc(s.id)}" data-save-name="${esc(displayName(s))}" data-save-href="./" data-save-repo="${esc(s.repo)}" data-save-score="${s.score}" data-save-grade="${s.grade}" data-save-category="${esc(catBySlug.get(s.category).label)}" data-save-license="${esc(s.license)}" aria-pressed="false">Save</button>`;
 }
 
+// Every directory page carries this row: page() adds it when the body has none.
+// The 404 and the personal Saved page (canonical: false) have no address worth sharing.
+// Phones get the system share sheet, so Messages, WhatsApp, Mail and the rest
+// work through one button; directory.js reveals it only where navigator.share
+// exists. Plain links cover every other browser and work with JavaScript off.
+// No third-party script loads: each network is a plain link to its share URL.
+function shareLinks(pageUrl, text) {
+  const u = encodeURIComponent(pageUrl);
+  const t = encodeURIComponent(text);
+  const both = encodeURIComponent(`${text} ${pageUrl}`);
+  return [
+    ["X", "Share on X", `https://x.com/intent/post?url=${u}&text=${t}`, true],
+    ["LinkedIn", "Share on LinkedIn", `https://www.linkedin.com/sharing/share-offsite/?url=${u}`, true],
+    ["Facebook", "Share on Facebook", `https://www.facebook.com/sharer/sharer.php?u=${u}`, true],
+    ["Messages", "Share in Messages", `sms:?&body=${both}`, false],
+    ["Email", "Share by email", `mailto:?subject=${t}&body=${both}`, false],
+  ];
+}
+
 function shareRow(here, text) {
   const u = movedUrl(url(here));
-  const x = `https://x.com/intent/post?url=${encodeURIComponent(u)}&text=${encodeURIComponent(text)}`;
-  const li = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(u)}`;
-  return `      <div class="share" data-share><span class="share-label">Share</span><a href="${esc(x)}" target="_blank" rel="noopener">X</a><a href="${esc(li)}" target="_blank" rel="noopener">LinkedIn</a><button type="button" data-copy-url="${esc(u)}">Copy link</button></div>`;
+  const links = shareLinks(u, text)
+    .map(([label, name, href, web]) => `<a href="${esc(href)}" aria-label="${esc(name)}"${web ? ' target="_blank" rel="noopener"' : ""}>${label}</a>`)
+    .join("");
+  return `      <div class="share" data-share role="group" aria-label="Share this page"><span class="share-label" aria-hidden="true">Share</span><button type="button" data-share-native data-share-url="${esc(u)}" data-share-title="${esc(text)}" aria-label="Share with another app" hidden>Share…</button>${links}<button type="button" data-copy-url="${esc(u)}">Copy link</button></div>`;
 }
 
 // What earns the skill its score and what a reader should check, from the
