@@ -68,5 +68,5 @@ test('fictional demo cannot approve a completely blank profile',async()=>{
  const {readFileSync}=await import('node:fs'),{runInNewContext}=await import('node:vm');const sandbox={window:{}};
  runInNewContext(readFileSync(new URL('../docs/directory/maker/demo/flow.js',import.meta.url),'utf8'),sandbox);
  const {validate,advance}=sandbox.window.SuedeDemo;const state={step:'edit',fields:{}};
- assert.match(validate({}).statement,/at least one/);assert.equal(advance(state,'preview',{}),state);assert.equal(advance(state,'preview',{statement:'Made this'}).step,'preview');
+ assert.match(validate({}).statement,/at least one/);assert.match(validate({statement:'<b>hi</b>'}).statement,/plain text/);assert.equal(advance(state,'preview',{}),state);assert.equal(advance(state,'preview',{statement:'Made this'}).step,'preview');
 });
