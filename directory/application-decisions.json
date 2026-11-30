@@ -144,5 +144,9 @@
   "430": {
     "review": "directory/reviews/2026-11-21-skills-for-bots.md",
     "scope_version": "a47b09cbf12be5c990d5641f6c22d6c23ff85fed7b17071f6d784ea598ef6ca1"
+  },
+  "479": {
+    "review": "directory/reviews/2026-11-30-socialmediascraper.md",
+    "scope_version": "a6e0fec2a5bbdcb38d00345650583b33fd106824336b7c1c42c2f56047dbc4c2"
   }
 }
