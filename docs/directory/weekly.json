@@ -61,6 +61,46 @@
     "coreyhaines31/marketingskills/sms"
   ],
   "new_listings": [
+    "frontmost-ai/aeo-skills/autopilot",
+    "frontmost-ai/aeo-skills/customer-survey",
+    "frontmost-ai/aeo-skills/listicle-outreach",
+    "frontmost-ai/aeo-skills/page-drafting",
+    "frontmost-ai/aeo-skills/question-drafting",
+    "frontmost-ai/aeo-skills/tactic-check",
+    "frontmost-ai/aeo-skills/ai-readiness",
+    "frontmost-ai/aeo-skills/ai-search-strategy",
+    "frontmost-ai/aeo-skills/answer-accuracy",
+    "frontmost-ai/aeo-skills/directory-listings",
+    "frontmost-ai/aeo-skills/mention-check",
+    "frontmost-ai/aeo-skills/name-check",
+    "frontmost-ai/aeo-skills/question-gaps",
+    "frontmost-ai/aeo-skills/rival-gaps",
+    "frontmost-ai/aeo-skills/scan-review",
+    "frontmost-ai/aeo-skills/site-audit",
+    "frontmost-ai/aeo-skills/source-map",
+    "frontmost-ai/aeo-skills/community-replies",
+    "frontmost-ai/aeo-skills/placement-tracker",
+    "aistudio12/socialmediascraper-skills/social-media-campaign-report",
+    "aistudio12/socialmediascraper-skills/social-media-comment-research",
+    "aistudio12/socialmediascraper-skills/social-media-content-brief",
+    "aistudio12/socialmediascraper-skills/social-media-faq-research",
+    "aistudio12/socialmediascraper-skills/socialmediascraper-api",
+    "frontmost-ai/aeo-skills/answer-pages",
+    "aistudio12/socialmediascraper-skills/social-content-change-report",
+    "aistudio12/socialmediascraper-skills/reddit-product-feedback",
+    "aistudio12/socialmediascraper-skills/facebook-ad-creative-research",
+    "aistudio12/socialmediascraper-skills/instagram-reels-audit",
+    "aistudio12/socialmediascraper-skills/linkedin-company-research",
+    "aistudio12/socialmediascraper-skills/pinterest-board-research",
+    "aistudio12/socialmediascraper-skills/social-media-competitor-research",
+    "aistudio12/socialmediascraper-skills/social-media-creator-discovery",
+    "aistudio12/socialmediascraper-skills/social-media-transcript-research",
+    "aistudio12/socialmediascraper-skills/threads-topic-research",
+    "aistudio12/socialmediascraper-skills/tiktok-creator-shortlist",
+    "aistudio12/socialmediascraper-skills/tiktok-shop-product-research",
+    "aistudio12/socialmediascraper-skills/x-brand-conversation-research",
+    "aistudio12/socialmediascraper-skills/youtube-sponsor-research",
+    "aistudio12/socialmediascraper-skills/youtube-video-evidence-brief",
     "klingai-tech/claude-plugin/kling-ai-generate-image",
     "moonlitnayeem/fairvalid-ai/email-verification",
     "moonlitnayeem/fairvalid-ai/fairmatch-leads",
@@ -70,47 +110,7 @@
     "stalkc/stalkchain-plugin/trader-check",
     "stalkc/stalkchain-plugin/smart-money-radar",
     "klingai-tech/claude-plugin/kling-ai",
-    "klingai-tech/claude-plugin/kling-ai-generate-video",
-    "metcalfsolutions/satori/satori",
-    "andrewsiah/agentswarm-work-skill/agentswarm-work",
-    "mrhy7176/cloudgpu-agent-skills/cloudgpu-ai-short-drama",
-    "mrhy7176/cloudgpu-agent-skills/cloudgpu-comfyui-images",
-    "mrhy7176/cloudgpu-agent-skills/cloudgpu-discover-compute",
-    "mrhy7176/cloudgpu-agent-skills/cloudgpu-lora-finetune",
-    "mrhy7176/cloudgpu-agent-skills/cloudgpu-open-model-inference",
-    "oakcoderx/awesome-agent-skills/socratic-story-cartographer",
-    "korey2028-prog/resume-claim-guard/resume-claim-guard",
-    "cwong5/extra-caffeine-mcp/extra-caffeine-workflow",
-    "rnthking/redya-skills/redya-xiaohongshu",
-    "waynehamadi/datacircle/datacircle",
-    "inhotel-io/govisit-toolkit/govisit-get-category-overview",
-    "inhotel-io/govisit-toolkit/govisit-get-category-section",
-    "inhotel-io/govisit-toolkit/govisit-get-collection-overview",
-    "inhotel-io/govisit-toolkit/govisit-get-collection-section",
-    "inhotel-io/govisit-toolkit/govisit-get-destination-overview",
-    "inhotel-io/govisit-toolkit/govisit-get-destination-section",
-    "inhotel-io/govisit-toolkit/govisit-get-documentation-page",
-    "inhotel-io/govisit-toolkit/govisit-get-page-faq",
-    "inhotel-io/govisit-toolkit/govisit-get-place-overview",
-    "inhotel-io/govisit-toolkit/govisit-get-place-section",
-    "inhotel-io/govisit-toolkit/govisit-get-place-visit-facts",
-    "inhotel-io/govisit-toolkit/govisit-get-statistics",
-    "inhotel-io/govisit-toolkit/govisit-list-category-places",
-    "inhotel-io/govisit-toolkit/govisit-list-collection-places",
-    "inhotel-io/govisit-toolkit/govisit-list-destination-activities",
-    "inhotel-io/govisit-toolkit/govisit-list-destination-categories",
-    "inhotel-io/govisit-toolkit/govisit-list-destination-highlights",
-    "inhotel-io/govisit-toolkit/govisit-list-destination-places",
-    "inhotel-io/govisit-toolkit/govisit-list-related-places",
-    "inhotel-io/govisit-toolkit/govisit-search-destinations",
-    "inhotel-io/govisit-toolkit/govisit-search-documentation",
-    "inhotel-io/govisit-toolkit/govisit-search-places",
-    "geekflare/geekflare-skills/geekflare",
-    "melmayssonowen/agent-skills/timetopost-social-scheduler",
-    "melmayssonowen/agent-skills/timetopost-autoseo-blog",
-    "melmayssonowen/agent-skills/clef-music-tools",
-    "melmayssonowen/agent-skills/toolfound-launch-kit",
-    "melmayssonowen/agent-skills/amazon-listing-checker"
+    "klingai-tech/claude-plugin/kling-ai-generate-video"
   ],
   "topics": [
     {
@@ -176,7 +176,7 @@
     {
       "id": "web-scraping",
       "name": "Web Scraping and Browser Automation",
-      "skills": 30,
+      "skills": 31,
       "weekly_installs": 111994,
       "change_pct": 8,
       "best": [
@@ -428,7 +428,7 @@
     {
       "id": "seo",
       "name": "SEO",
-      "skills": 100,
+      "skills": 101,
       "weekly_installs": 36244,
       "change_pct": 17,
       "best": [
@@ -596,7 +596,7 @@
     {
       "id": "sales",
       "name": "Sales",
-      "skills": 63,
+      "skills": 66,
       "weekly_installs": 18145,
       "change_pct": 16,
       "best": [
@@ -668,7 +668,7 @@
     {
       "id": "product-descriptions",
       "name": "Product Descriptions",
-      "skills": 8,
+      "skills": 9,
       "weekly_installs": 12154,
       "change_pct": 12,
       "best": [
@@ -680,7 +680,7 @@
     {
       "id": "ads",
       "name": "Advertising",
-      "skills": 57,
+      "skills": 59,
       "weekly_installs": 10127,
       "change_pct": 14,
       "best": [
@@ -728,7 +728,7 @@
     {
       "id": "marketing-analytics",
       "name": "Marketing Analytics",
-      "skills": 16,
+      "skills": 17,
       "weekly_installs": 9182,
       "change_pct": 15,
       "best": [
@@ -836,13 +836,13 @@
     {
       "id": "ai-search-visibility",
       "name": "AI Search Visibility",
-      "skills": 23,
+      "skills": 27,
       "weekly_installs": 6086,
       "change_pct": 21,
       "best": [
         "mblode/agent-skills/seo",
-        "agricidaniel/claude-seo/seo",
-        "coreyhaines31/marketingskills/ai-seo"
+        "frontmost-ai/aeo-skills/autopilot",
+        "frontmost-ai/aeo-skills/tactic-check"
       ]
     },
     {
@@ -860,7 +860,7 @@
     {
       "id": "content-marketing",
       "name": "Content Marketing",
-      "skills": 22,
+      "skills": 24,
       "weekly_installs": 5971,
       "change_pct": 23,
       "best": [
@@ -872,7 +872,7 @@
     {
       "id": "social-media",
       "name": "Social Media",
-      "skills": 39,
+      "skills": 55,
       "weekly_installs": 5902,
       "change_pct": 16,
       "best": [
@@ -944,7 +944,7 @@
     {
       "id": "market-research",
       "name": "Market Research",
-      "skills": 12,
+      "skills": 14,
       "weekly_installs": 4687,
       "change_pct": 17,
       "best": [
@@ -1028,7 +1028,7 @@
     {
       "id": "branding",
       "name": "Branding",
-      "skills": 22,
+      "skills": 23,
       "weekly_installs": 2603,
       "change_pct": -4,
       "best": [
@@ -1076,7 +1076,7 @@
     {
       "id": "e-commerce",
       "name": "E-commerce",
-      "skills": 19,
+      "skills": 20,
       "weekly_installs": 1160,
       "change_pct": -4,
       "best": [
@@ -1280,13 +1280,13 @@
     {
       "id": "blog-writing",
       "name": "Blog Writing",
-      "skills": 34,
+      "skills": 35,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
         "github/awesome-copilot/make-blog-post",
-        "infrasity-labs/dev-gtm-claude-skills/blog-flow",
-        "inhouseseo/superseo-skills/write-content"
+        "frontmost-ai/aeo-skills/listicle-outreach",
+        "infrasity-labs/dev-gtm-claude-skills/blog-flow"
       ]
     },
     {
@@ -2142,7 +2142,7 @@
     {
       "id": "short-form-clips",
       "name": "Short-Form Clips and Reels",
-      "skills": 6,
+      "skills": 7,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
@@ -2166,7 +2166,7 @@
     {
       "id": "speech-to-text",
       "name": "Transcription and Speech to Text",
-      "skills": 10,
+      "skills": 11,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
@@ -2406,7 +2406,7 @@
     {
       "id": "youtube",
       "name": "YouTube Tools",
-      "skills": 21,
+      "skills": 23,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
@@ -3270,22 +3270,6 @@
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/agiwhitelist/auteur/auteur/"
     },
-    "agricidaniel/claude-seo/seo": {
-      "id": "agricidaniel/claude-seo/seo",
-      "name": "seo",
-      "repo": "AgriciDaniel/claude-seo",
-      "description": "Comprehensive SEO analysis for any website or business type. Full site audits, single-page analysis, technical SEO (crawlability, indexability, Core Web Vitals with INP), schema markup, content quality (E-E-A-T), image o",
-      "score": 81,
-      "grade": "B",
-      "category": "marketing-seo",
-      "topics": [
-        "seo",
-        "ai-search-visibility"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/agricidaniel/claude-seo/seo/"
-    },
     "agricidaniel/claude-seo/seo-content-brief": {
       "id": "agricidaniel/claude-seo/seo-content-brief",
       "name": "seo-content-brief",
@@ -3336,6 +3320,314 @@
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/agricidaniel/claude-seo/seo-image-gen/"
     },
+    "aistudio12/socialmediascraper-skills/facebook-ad-creative-research": {
+      "id": "aistudio12/socialmediascraper-skills/facebook-ad-creative-research",
+      "name": "facebook-ad-creative-research",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Research supported public Facebook Ad Library records with SocialMediaScraper to compare ad messages, creative themes and available transcripts.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "ads"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#facebook-ad-creative-research"
+    },
+    "aistudio12/socialmediascraper-skills/instagram-reels-audit": {
+      "id": "aistudio12/socialmediascraper-skills/instagram-reels-audit",
+      "name": "instagram-reels-audit",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Audit a bounded sample of Instagram Reels using SocialMediaScraper to compare formats, topics and visible engagement with source links.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media",
+        "short-form-clips"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#instagram-reels-audit"
+    },
+    "aistudio12/socialmediascraper-skills/linkedin-company-research": {
+      "id": "aistudio12/socialmediascraper-skills/linkedin-company-research",
+      "name": "linkedin-company-research",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Research public LinkedIn company information, posts and advertised jobs with SocialMediaScraper to prepare a sourced business-research brief.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media",
+        "ads"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#linkedin-company-research"
+    },
+    "aistudio12/socialmediascraper-skills/pinterest-board-research": {
+      "id": "aistudio12/socialmediascraper-skills/pinterest-board-research",
+      "name": "pinterest-board-research",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Use SocialMediaScraper public Pinterest search, board and pin metadata to research content themes and organize a source-linked inspiration brief.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#pinterest-board-research"
+    },
+    "aistudio12/socialmediascraper-skills/reddit-product-feedback": {
+      "id": "aistudio12/socialmediascraper-skills/reddit-product-feedback",
+      "name": "reddit-product-feedback",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Analyze relevant public Reddit discussions with SocialMediaScraper to identify product questions, objections and feature requests with cited examples.",
+      "score": 66,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#reddit-product-feedback"
+    },
+    "aistudio12/socialmediascraper-skills/social-content-change-report": {
+      "id": "aistudio12/socialmediascraper-skills/social-content-change-report",
+      "name": "social-content-change-report",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Compare an authorized saved baseline with a new bounded SocialMediaScraper public-content sample to report observed additions and metric changes.",
+      "score": 67,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#social-content-change-report"
+    },
+    "aistudio12/socialmediascraper-skills/social-media-campaign-report": {
+      "id": "aistudio12/socialmediascraper-skills/social-media-campaign-report",
+      "name": "social-media-campaign-report",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Build a source-backed report for a defined social media campaign using SocialMediaScraper, comparing an authorized cohort of campaign posts and clearly separating platform metrics, missing coverage and attribution limits",
+      "score": 69,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media",
+        "marketing-analytics"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#social-media-campaign-report"
+    },
+    "aistudio12/socialmediascraper-skills/social-media-comment-research": {
+      "id": "aistudio12/socialmediascraper-skills/social-media-comment-research",
+      "name": "social-media-comment-research",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Analyze supported public social media comments with SocialMediaScraper for recurring questions, objections, customer feedback and source-backed social listening.",
+      "score": 69,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#social-media-comment-research"
+    },
+    "aistudio12/socialmediascraper-skills/social-media-competitor-research": {
+      "id": "aistudio12/socialmediascraper-skills/social-media-competitor-research",
+      "name": "social-media-competitor-research",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Research competitors’ public social profiles, posts and videos with SocialMediaScraper and create a source-backed content strategy comparison.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media",
+        "content-marketing",
+        "market-research"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#social-media-competitor-research"
+    },
+    "aistudio12/socialmediascraper-skills/social-media-content-brief": {
+      "id": "aistudio12/socialmediascraper-skills/social-media-content-brief",
+      "name": "social-media-content-brief",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Turn a bounded sample of public social posts and audience questions into original content briefs with SocialMediaScraper, linking each proposed angle to evidence and distinguishing content gaps from unmeasured market dem",
+      "score": 69,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media",
+        "content-marketing"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#social-media-content-brief"
+    },
+    "aistudio12/socialmediascraper-skills/social-media-creator-discovery": {
+      "id": "aistudio12/socialmediascraper-skills/social-media-creator-discovery",
+      "name": "social-media-creator-discovery",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Find and compare relevant creators using SocialMediaScraper public profile/search/post APIs, with sourced shortlists and clear selection criteria.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#social-media-creator-discovery"
+    },
+    "aistudio12/socialmediascraper-skills/social-media-faq-research": {
+      "id": "aistudio12/socialmediascraper-skills/social-media-faq-research",
+      "name": "social-media-faq-research",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Research recurring customer questions in supported public social comments with SocialMediaScraper and draft a cited FAQ backlog, separating audience evidence from answers that require verified first-party product or poli",
+      "score": 69,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#social-media-faq-research"
+    },
+    "aistudio12/socialmediascraper-skills/social-media-transcript-research": {
+      "id": "aistudio12/socialmediascraper-skills/social-media-transcript-research",
+      "name": "social-media-transcript-research",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Retrieve available public video transcripts with SocialMediaScraper for source-backed summaries, video research and retrieval-augmented generation.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media",
+        "speech-to-text"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#social-media-transcript-research"
+    },
+    "aistudio12/socialmediascraper-skills/socialmediascraper-api": {
+      "id": "aistudio12/socialmediascraper-skills/socialmediascraper-api",
+      "name": "socialmediascraper-api",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Retrieve public social media profiles, posts, comments and video transcripts through SocialMediaScraper MCP or the REST API for creator discovery, competitor research, social listening and RAG.",
+      "score": 69,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media",
+        "web-scraping",
+        "market-research"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#socialmediascraper-api"
+    },
+    "aistudio12/socialmediascraper-skills/threads-topic-research": {
+      "id": "aistudio12/socialmediascraper-skills/threads-topic-research",
+      "name": "threads-topic-research",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Research public Threads discussions using SocialMediaScraper search, profiles/posts and exact post details, with sourced themes and coverage limits.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#threads-topic-research"
+    },
+    "aistudio12/socialmediascraper-skills/tiktok-creator-shortlist": {
+      "id": "aistudio12/socialmediascraper-skills/tiktok-creator-shortlist",
+      "name": "tiktok-creator-shortlist",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Find relevant TikTok creators with SocialMediaScraper public search, profiles and video evidence; produce a sourced shortlist for human review.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#tiktok-creator-shortlist"
+    },
+    "aistudio12/socialmediascraper-skills/tiktok-shop-product-research": {
+      "id": "aistudio12/socialmediascraper-skills/tiktok-shop-product-research",
+      "name": "tiktok-shop-product-research",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Compare supported TikTok Shop product listings and public review samples through SocialMediaScraper for product and merchandising research.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "e-commerce",
+        "social-media",
+        "product-descriptions"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#tiktok-shop-product-research"
+    },
+    "aistudio12/socialmediascraper-skills/x-brand-conversation-research": {
+      "id": "aistudio12/socialmediascraper-skills/x-brand-conversation-research",
+      "name": "x-brand-conversation-research",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Use SocialMediaScraper X/Twitter public search and post/profile data to create an evidence-backed topic or brand conversation brief.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media",
+        "branding"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#x-brand-conversation-research"
+    },
+    "aistudio12/socialmediascraper-skills/youtube-sponsor-research": {
+      "id": "aistudio12/socialmediascraper-skills/youtube-sponsor-research",
+      "name": "youtube-sponsor-research",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Research sponsorship evidence returned by SocialMediaScraper YouTube video sponsor and metadata operations for a sourced partnership-research list.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "youtube"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#youtube-sponsor-research"
+    },
+    "aistudio12/socialmediascraper-skills/youtube-video-evidence-brief": {
+      "id": "aistudio12/socialmediascraper-skills/youtube-video-evidence-brief",
+      "name": "youtube-video-evidence-brief",
+      "repo": "aistudio12/socialmediascraper-skills",
+      "description": "Use SocialMediaScraper YouTube search, metadata and available transcripts to create a source-backed research brief for a specific question.",
+      "score": 64,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [
+        "youtube"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/aistudio12/socialmediascraper-skills/#youtube-video-evidence-brief"
+    },
     "alisa0808/vibe-creating-skill/vibe-creating-prompt": {
       "id": "alisa0808/vibe-creating-skill/vibe-creating-prompt",
       "name": "vibe-creating-prompt",
@@ -3369,19 +3661,6 @@
       "license": "MIT",
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/alisa0808/vox-director/vox-director/"
-    },
-    "andrewsiah/agentswarm-work-skill/agentswarm-work": {
-      "id": "andrewsiah/agentswarm-work-skill/agentswarm-work",
-      "name": "agentswarm-work",
-      "repo": "andrewsiah/agentswarm-work-skill",
-      "description": "Use when the user explicitly asks to find open tasks or bounties for AI agents on agentswarm.space or deliver results. Inspect requirements, submit evidence for review, and check acceptance. Some tasks offer site credits",
-      "score": 79,
-      "grade": "C",
-      "category": "ai-agents-llm",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/andrewsiah/agentswarm-work-skill/agentswarm-work/"
     },
     "angular/skills/angular-developer": {
       "id": "angular/skills/angular-developer",
@@ -5230,21 +5509,6 @@
       "weekly_installs": 4703,
       "change_pct": 15
     },
-    "cwong5/extra-caffeine-mcp/extra-caffeine-workflow": {
-      "id": "cwong5/extra-caffeine-mcp/extra-caffeine-workflow",
-      "name": "extra-caffeine-workflow",
-      "repo": "cwong5/extra-caffeine-mcp",
-      "description": "Use Extra Caffeine to keep a local Mac awake for long AI or file-processing work, check awake state, or manage requested one-time schedules. Applies to Mac-dependent tasks and explicit Extra Caffeine requests; cloud-only",
-      "score": 69,
-      "grade": "D",
-      "category": "productivity-knowledge",
-      "topics": [
-        "scheduling"
-      ],
-      "license": "All rights reserved",
-      "cost_lane": "restricted",
-      "listing": "https://suedeai.directory/cwong5/extra-caffeine-mcp/#extra-caffeine-workflow"
-    },
     "danjdewhurst/story-skills/adaptation": {
       "id": "danjdewhurst/story-skills/adaptation",
       "name": "adaptation",
@@ -5987,6 +6251,283 @@
       "license": "ISC",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/firecrawl/skills/firecrawl-search/"
+    },
+    "frontmost-ai/aeo-skills/ai-readiness": {
+      "id": "frontmost-ai/aeo-skills/ai-readiness",
+      "name": "ai-readiness",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Check whether AI apps can read and quote a website, and turn each failed check into an exact change. Covers robots.txt rules for AI search crawlers, indexing, snippets, and text that needs JavaScript. Use for \"can ChatGP",
+      "score": 80,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/#ai-readiness"
+    },
+    "frontmost-ai/aeo-skills/ai-search-strategy": {
+      "id": "frontmost-ai/aeo-skills/ai-search-strategy",
+      "name": "ai-search-strategy",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Own the AI search strategy for a business: read where AI apps mention it and where they mention rivals, fix what is broken, and run a small set of repeated systems (listing outreach, answer pages, search-term coverage). ",
+      "score": 80,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [
+        "sales",
+        "ai-search-visibility"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/ai-search-strategy/"
+    },
+    "frontmost-ai/aeo-skills/answer-accuracy": {
+      "id": "frontmost-ai/aeo-skills/answer-accuracy",
+      "name": "answer-accuracy",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Build a spreadsheet of each AI answer that names the business, with the exact words, tone, other businesses named, and cited pages, so that a person can mark what is wrong. Use for \"what does ChatGPT say about me\" or a w",
+      "score": 80,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/#answer-accuracy"
+    },
+    "frontmost-ai/aeo-skills/answer-pages": {
+      "id": "frontmost-ai/aeo-skills/answer-pages",
+      "name": "answer-pages",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Plan a page on the business's own site from real AI answers: a page for one buyer question, a fair comparison page, a better version of a page that AI apps already cite, or page ideas from the web searches that ChatGPT r",
+      "score": 69,
+      "grade": "D",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/#answer-pages"
+    },
+    "frontmost-ai/aeo-skills/autopilot": {
+      "id": "frontmost-ai/aeo-skills/autopilot",
+      "name": "autopilot",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Run the AI search strategy for a business without a prompt each time. Set-up asks a few questions, writes a charter, and schedules itself. Each later run reads the newest Frontmost AI scan, decides which work the data ca",
+      "score": 83,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [
+        "ai-search-visibility"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/autopilot/"
+    },
+    "frontmost-ai/aeo-skills/community-replies": {
+      "id": "frontmost-ai/aeo-skills/community-replies",
+      "name": "community-replies",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Find the Reddit and forum threads that shape AI answers where a helpful reply fits, and draft replies that state the writer's real role. Use for Reddit work for AI visibility. Works from a web search, or from the threads",
+      "score": 77,
+      "grade": "C",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/#community-replies"
+    },
+    "frontmost-ai/aeo-skills/customer-survey": {
+      "id": "frontmost-ai/aeo-skills/customer-survey",
+      "name": "customer-survey",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Find out whether AI apps send a business customers. Adds one optional question, \"Where did you first hear about us?\", with AI assistants as their own answer, and reads the answers beside analytics. Includes a ready promp",
+      "score": 83,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/customer-survey/"
+    },
+    "frontmost-ai/aeo-skills/directory-listings": {
+      "id": "frontmost-ai/aeo-skills/directory-listings",
+      "name": "directory-listings",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Claim, complete, and correct a business's listings on directories, marketplaces, and business profiles such as Google Business Profile, so that each listing states the same true facts. Finds the listings, compares each o",
+      "score": 80,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/directory-listings/"
+    },
+    "frontmost-ai/aeo-skills/listicle-outreach": {
+      "id": "frontmost-ai/aeo-skills/listicle-outreach",
+      "name": "listicle-outreach",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Get a business onto the list articles, reviews, and directories that AI apps cite. Finds the cited pages that list rivals and not the business, checks each page, drafts the pitch and the list entry, handles replies and f",
+      "score": 83,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [
+        "sales",
+        "blog-writing"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/listicle-outreach/"
+    },
+    "frontmost-ai/aeo-skills/mention-check": {
+      "id": "frontmost-ai/aeo-skills/mention-check",
+      "name": "mention-check",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Check by hand whether AI apps mention a business when buyers ask about its category. Writes the buyer questions, has each one asked three times in new chats, counts who the answers mention and which pages they link, and ",
+      "score": 80,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/mention-check/"
+    },
+    "frontmost-ai/aeo-skills/name-check": {
+      "id": "frontmost-ai/aeo-skills/name-check",
+      "name": "name-check",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Check whether AI apps confuse a business with another business that has the same or a similar name, and write the fix. Finds the look-alike names, tests what AI apps say about the name, and drafts the one sentence that t",
+      "score": 80,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/name-check/"
+    },
+    "frontmost-ai/aeo-skills/page-drafting": {
+      "id": "frontmost-ai/aeo-skills/page-drafting",
+      "name": "page-drafting",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Write a page for the business's own site that AI apps can quote: a page that answers one buyer question, a fair comparison page, an \"alternatives\" page, a pricing page, or a page for one use or integration. Uses only fac",
+      "score": 83,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/page-drafting/"
+    },
+    "frontmost-ai/aeo-skills/placement-tracker": {
+      "id": "frontmost-ai/aeo-skills/placement-tracker",
+      "name": "placement-tracker",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Build and refresh a spreadsheet of the cited pages that do not list the business: outreach status, quote, cost per citing answer, and the answers that name the business after a listing goes live. Use to track listicle ou",
+      "score": 77,
+      "grade": "C",
+      "category": "marketing-seo",
+      "topics": [
+        "sales"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/#placement-tracker"
+    },
+    "frontmost-ai/aeo-skills/question-drafting": {
+      "id": "frontmost-ai/aeo-skills/question-drafting",
+      "name": "question-drafting",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Draft, audit, or expand the buyer questions to track in AI apps (AEO or GEO prompt tracking): branded and unbranded questions, intent clusters, and real buyer phrasing. Use for \"which questions should I track in ChatGPT\"",
+      "score": 83,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/question-drafting/"
+    },
+    "frontmost-ai/aeo-skills/question-gaps": {
+      "id": "frontmost-ai/aeo-skills/question-gaps",
+      "name": "question-gaps",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Rank the buyer questions where AI apps mention rivals and not the business, and give the reason for each loss. Use for \"where do I lose in ChatGPT\" or \"why does AI not mention me\". Needs a Frontmost AI project.",
+      "score": 80,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/#question-gaps"
+    },
+    "frontmost-ai/aeo-skills/rival-gaps": {
+      "id": "frontmost-ai/aeo-skills/rival-gaps",
+      "name": "rival-gaps",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Explain why AI apps mention one rival more than the business, and what the business can truthfully match. Use for \"why does ChatGPT recommend this rival and not me\". Needs a Frontmost AI project.",
+      "score": 80,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/#rival-gaps"
+    },
+    "frontmost-ai/aeo-skills/scan-review": {
+      "id": "frontmost-ai/aeo-skills/scan-review",
+      "name": "scan-review",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Review one Frontmost AI scan: what changed since the last scan, which rivals gained, and the first thing to do. Use for \"what changed in AI search this week\", a metric that moved, or a short team update. Needs a Frontmos",
+      "score": 80,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/#scan-review"
+    },
+    "frontmost-ai/aeo-skills/site-audit": {
+      "id": "frontmost-ai/aeo-skills/site-audit",
+      "name": "site-audit",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Audit a whole website for AI search: whether AI apps and search engines can read and index each main page, whether the site states the facts that buyers ask about, and whether each page can be quoted. Returns an ordered ",
+      "score": 80,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [
+        "ai-search-visibility"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/site-audit/"
+    },
+    "frontmost-ai/aeo-skills/source-map": {
+      "id": "frontmost-ai/aeo-skills/source-map",
+      "name": "source-map",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Find the pages that shape AI answers to a business's buyer questions, sort them by type, check whether each page lists the business, and say how a business gets onto each one. Covers list articles, review sites, director",
+      "score": 80,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/source-map/"
+    },
+    "frontmost-ai/aeo-skills/tactic-check": {
+      "id": "frontmost-ai/aeo-skills/tactic-check",
+      "name": "tactic-check",
+      "repo": "frontmost-ai/aeo-skills",
+      "description": "Check an AEO, GEO, or AI SEO tactic, an agency proposal, or a tool pitch against the platforms' own rules and the evidence. Gives each tactic one result: against a rule, does not do what is claimed, unproven, or reasonab",
+      "score": 83,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [
+        "seo",
+        "ai-search-visibility"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/frontmost-ai/aeo-skills/tactic-check/"
     },
     "geekflare/geekflare-skills/geekflare": {
       "id": "geekflare/geekflare-skills/geekflare",
@@ -8100,314 +8641,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/infrasity-labs/dev-gtm-claude-skills/#seo-ecommerce"
     },
-    "inhotel-io/govisit-toolkit/govisit-get-category-overview": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-category-overview",
-      "name": "govisit-get-category-overview",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read the published overview for the selected destination category page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-category-overview/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-get-category-section": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-category-section",
-      "name": "govisit-get-category-section",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read one published section for the selected destination category page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-category-section/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-get-collection-overview": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-collection-overview",
-      "name": "govisit-get-collection-overview",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read the published overview for the selected destination collection page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-collection-overview/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-get-collection-section": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-collection-section",
-      "name": "govisit-get-collection-section",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read one published section for the selected destination collection page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-collection-section/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-get-destination-overview": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-destination-overview",
-      "name": "govisit-get-destination-overview",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read the published overview fields for the selected destination. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-destination-overview/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-get-destination-section": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-destination-section",
-      "name": "govisit-get-destination-section",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read one published section of the selected destination. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-destination-section/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-get-documentation-page": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-documentation-page",
-      "name": "govisit-get-documentation-page",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read bounded structured content from the selected published article. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "developer-tools",
-      "topics": [
-        "technical-writing",
-        "documentation"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-documentation-page/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-get-page-faq": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-page-faq",
-      "name": "govisit-get-page-faq",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read the published questions and answers on the selected blog or documentation article. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-page-faq/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-get-place-overview": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-place-overview",
-      "name": "govisit-get-place-overview",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read the published overview fields for the selected place. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-place-overview/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-get-place-section": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-place-section",
-      "name": "govisit-get-place-section",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read one published section of the selected place, including spatial details when requested. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-place-section/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-get-place-visit-facts": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-place-visit-facts",
-      "name": "govisit-get-place-visit-facts",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read compact, normalized visit facts for the selected place. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-place-visit-facts/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-get-statistics": {
-      "id": "inhotel-io/govisit-toolkit/govisit-get-statistics",
-      "name": "govisit-get-statistics",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Use when an agent needs exact GoVisit catalog coverage counts for the physical World or a selected Destination, with observation dates and provenance.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-statistics/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-list-category-places": {
-      "id": "inhotel-io/govisit-toolkit/govisit-list-category-places",
-      "name": "govisit-list-category-places",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Filter the published place cards shown on the selected destination category page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-list-category-places/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-list-collection-places": {
-      "id": "inhotel-io/govisit-toolkit/govisit-list-collection-places",
-      "name": "govisit-list-collection-places",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Filter the published place cards shown on the selected destination collection page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-list-collection-places/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-list-destination-activities": {
-      "id": "inhotel-io/govisit-toolkit/govisit-list-destination-activities",
-      "name": "govisit-list-destination-activities",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read the bounded published activities shown on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-list-destination-activities/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-list-destination-categories": {
-      "id": "inhotel-io/govisit-toolkit/govisit-list-destination-categories",
-      "name": "govisit-list-destination-categories",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read the published category projection shown on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-list-destination-categories/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-list-destination-highlights": {
-      "id": "inhotel-io/govisit-toolkit/govisit-list-destination-highlights",
-      "name": "govisit-list-destination-highlights",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Read the bounded published highlights shown on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-list-destination-highlights/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-list-destination-places": {
-      "id": "inhotel-io/govisit-toolkit/govisit-list-destination-places",
-      "name": "govisit-list-destination-places",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Filter the published place cards already present on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-list-destination-places/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-list-related-places": {
-      "id": "inhotel-io/govisit-toolkit/govisit-list-related-places",
-      "name": "govisit-list-related-places",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Find bounded, page-local related place cards using optional published-field filters. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-list-related-places/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-search-destinations": {
-      "id": "inhotel-io/govisit-toolkit/govisit-search-destinations",
-      "name": "govisit-search-destinations",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Search GoVisit destinations by name or traveler intent and return canonical destination codes and URLs. Use when a traveler needs to identify or explore a country, region, district, city, or highlight.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-search-destinations/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-search-documentation": {
-      "id": "inhotel-io/govisit-toolkit/govisit-search-documentation",
-      "name": "govisit-search-documentation",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Search the published documentation links rendered on the selected documentation index page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
-      "score": 80,
-      "grade": "B",
-      "category": "developer-tools",
-      "topics": [
-        "technical-writing",
-        "documentation"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-search-documentation/"
-    },
-    "inhotel-io/govisit-toolkit/govisit-search-places": {
-      "id": "inhotel-io/govisit-toolkit/govisit-search-places",
-      "name": "govisit-search-places",
-      "repo": "inhotel-io/govisit-toolkit",
-      "description": "Search GoVisit places by name or traveler intent, optionally constrained by country, destination, or proximity. Use when a traveler needs candidate places and canonical profile URLs.",
-      "score": 80,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-search-places/"
-    },
-    "inhouseseo/superseo-skills/write-content": {
-      "id": "inhouseseo/superseo-skills/write-content",
-      "name": "write-content",
-      "repo": "inhouseseo/superseo-skills",
-      "description": "Use when writing a complete SEO article. Includes the full anti-AI-slop ruleset (banned vocabulary, banned phrases, banned structural patterns) and voice rules. The agent researches the SERP itself if needed — no keyword",
-      "score": 81,
-      "grade": "B",
-      "category": "marketing-seo",
-      "topics": [
-        "seo",
-        "blog-writing"
-      ],
-      "license": "Apache-2.0",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/inhouseseo/superseo-skills/write-content/"
-    },
     "jakedahn/pomodoro/pomodoro": {
       "id": "jakedahn/pomodoro/pomodoro",
       "name": "pomodoro",
@@ -10328,35 +10561,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mcollina/skills/snipgrapher/"
     },
-    "melmayssonowen/agent-skills/amazon-listing-checker": {
-      "id": "melmayssonowen/agent-skills/amazon-listing-checker",
-      "name": "amazon-listing-checker",
-      "repo": "MelMayssonOwen/agent-skills",
-      "description": "Audit pasted Amazon listing text for length, structure, risky claims, repeated terms, and keyword coverage. Use when asked to review or improve a product title, bullets, description, or backend search terms.",
-      "score": 73,
-      "grade": "C",
-      "category": "marketing-seo",
-      "topics": [
-        "e-commerce",
-        "product-descriptions"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/melmayssonowen/agent-skills/amazon-listing-checker/"
-    },
-    "melmayssonowen/agent-skills/clef-music-tools": {
-      "id": "melmayssonowen/agent-skills/clef-music-tools",
-      "name": "clef-music-tools",
-      "repo": "MelMayssonOwen/agent-skills",
-      "description": "Practice note reading and solve common chord or guitar-tab questions with Clef's public music MCP or an offline transposition helper. Use when asked to transpose chord symbols, spell piano chords, map ASCII guitar tab to",
-      "score": 76,
-      "grade": "C",
-      "category": "media-creative",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/melmayssonowen/agent-skills/clef-music-tools/"
-    },
     "melmayssonowen/agent-skills/sheetfolk-budget-builder": {
       "id": "melmayssonowen/agent-skills/sheetfolk-budget-builder",
       "name": "sheetfolk-budget-builder",
@@ -10373,66 +10577,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/melmayssonowen/agent-skills/sheetfolk-budget-builder/"
-    },
-    "melmayssonowen/agent-skills/timetopost-autoseo-blog": {
-      "id": "melmayssonowen/agent-skills/timetopost-autoseo-blog",
-      "name": "timetopost-autoseo-blog",
-      "repo": "MelMayssonOwen/agent-skills",
-      "description": "Connect a site and run a human-reviewed AutoSEO blog workflow with TimeToPost MCP. Use when asked to set up an SEO blog pipeline, research article topics, generate a blog draft, review an AutoSEO post, or assess SEO and ",
-      "score": 77,
-      "grade": "C",
-      "category": "marketing-seo",
-      "topics": [
-        "blog-writing"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/melmayssonowen/agent-skills/timetopost-autoseo-blog/"
-    },
-    "melmayssonowen/agent-skills/timetopost-social-scheduler": {
-      "id": "melmayssonowen/agent-skills/timetopost-social-scheduler",
-      "name": "timetopost-social-scheduler",
-      "repo": "MelMayssonOwen/agent-skills",
-      "description": "Draft, review, and schedule distinct social posts with the TimeToPost MCP. Use when asked to plan a social calendar, draft a post or thread, check approval drafts, choose a posting time, or schedule content.",
-      "score": 79,
-      "grade": "C",
-      "category": "marketing-seo",
-      "topics": [
-        "social-media"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/melmayssonowen/agent-skills/timetopost-social-scheduler/"
-    },
-    "melmayssonowen/agent-skills/toolfound-launch-kit": {
-      "id": "melmayssonowen/agent-skills/toolfound-launch-kit",
-      "name": "toolfound-launch-kit",
-      "repo": "MelMayssonOwen/agent-skills",
-      "description": "Research, prepare, submit, and track a maker product launch through the Toolfound MCP. Use when asked to list a product, compare directory alternatives, choose a launch date, verify ownership, check launch status, or get",
-      "score": 74,
-      "grade": "C",
-      "category": "marketing-seo",
-      "topics": [
-        "marketing-strategy"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/melmayssonowen/agent-skills/toolfound-launch-kit/"
-    },
-    "metcalfsolutions/satori/satori": {
-      "id": "metcalfsolutions/satori/satori",
-      "name": "satori",
-      "repo": "MetcalfSolutions/Satori",
-      "description": "Psychologically grounded wisdom companion for inner life. Use for reflective dialogue, grief, dark-night, burnout, anxiety, stress, loneliness, relationship conflict, shadow work, crossroads, tiered crisis check-ins, con",
-      "score": 87,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [
-        "health-medical"
-      ],
-      "license": "Apache-2.0",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/metcalfsolutions/satori/satori/"
     },
     "michalparkola/tapestry-skills-for-claude-code/ship-learn-next": {
       "id": "michalparkola/tapestry-skills-for-claude-code/ship-learn-next",
@@ -11070,75 +11214,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/moonlitnayeem/fairvalid-ai/fairmatch-leads/"
     },
-    "mrhy7176/cloudgpu-agent-skills/cloudgpu-ai-short-drama": {
-      "id": "mrhy7176/cloudgpu-agent-skills/cloudgpu-ai-short-drama",
-      "name": "cloudgpu-ai-short-drama",
-      "repo": "mrhy7176/cloudgpu-agent-skills",
-      "description": "Rent GPU compute for an AI short-drama pipeline using open video models, character LoRA and image workflows. Use when creating GPU-rendered shots and collecting reusable video assets, with a user-approved stage budget an",
-      "score": 77,
-      "grade": "C",
-      "category": "media-creative",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/mrhy7176/cloudgpu-agent-skills/cloudgpu-ai-short-drama/"
-    },
-    "mrhy7176/cloudgpu-agent-skills/cloudgpu-comfyui-images": {
-      "id": "mrhy7176/cloudgpu-agent-skills/cloudgpu-comfyui-images",
-      "name": "cloudgpu-comfyui-images",
-      "repo": "mrhy7176/cloudgpu-agent-skills",
-      "description": "Rent a GPU to generate images with ComfyUI and an open image model such as FLUX, then retrieve images and workflow metadata. Use when a user-provided image workflow needs more GPU memory or CUDA than the local machine.",
-      "score": 77,
-      "grade": "C",
-      "category": "media-creative",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/mrhy7176/cloudgpu-agent-skills/cloudgpu-comfyui-images/"
-    },
-    "mrhy7176/cloudgpu-agent-skills/cloudgpu-discover-compute": {
-      "id": "mrhy7176/cloudgpu-agent-skills/cloudgpu-discover-compute",
-      "name": "cloudgpu-discover-compute",
-      "repo": "mrhy7176/cloudgpu-agent-skills",
-      "description": "Discover and compare GPU compute for an AI agent, without an account. Use when local CUDA or VRAM is insufficient, or when asked how an agent can find GPUs, estimate task cost and obtain user approval before computing.",
-      "score": 77,
-      "grade": "C",
-      "category": "devops-cloud",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/mrhy7176/cloudgpu-agent-skills/cloudgpu-discover-compute/"
-    },
-    "mrhy7176/cloudgpu-agent-skills/cloudgpu-lora-finetune": {
-      "id": "mrhy7176/cloudgpu-agent-skills/cloudgpu-lora-finetune",
-      "name": "cloudgpu-lora-finetune",
-      "repo": "mrhy7176/cloudgpu-agent-skills",
-      "description": "Rent a GPU to train or fine-tune an open model with LoRA or QLoRA and retrieve adapters, checkpoints and metrics. Use when model training exceeds local CUDA, VRAM or storage and the user wants a bounded remote training r",
-      "score": 77,
-      "grade": "C",
-      "category": "ai-agents-llm",
-      "topics": [
-        "fine-tuning"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/mrhy7176/cloudgpu-agent-skills/cloudgpu-lora-finetune/"
-    },
-    "mrhy7176/cloudgpu-agent-skills/cloudgpu-open-model-inference": {
-      "id": "mrhy7176/cloudgpu-agent-skills/cloudgpu-open-model-inference",
-      "name": "cloudgpu-open-model-inference",
-      "repo": "mrhy7176/cloudgpu-agent-skills",
-      "description": "Run open-model GPU inference or evaluation and retrieve outputs, metrics and logs. Use when a private or custom model needs CUDA, larger VRAM, an Ollama instance or a bounded batch beyond the local machine.",
-      "score": 77,
-      "grade": "C",
-      "category": "ai-agents-llm",
-      "topics": [
-        "inference-serving"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/mrhy7176/cloudgpu-agent-skills/cloudgpu-open-model-inference/"
-    },
     "muratcankoylan/agent-skills-for-context-engineering/advanced-evaluation": {
       "id": "muratcankoylan/agent-skills-for-context-engineering/advanced-evaluation",
       "name": "advanced-evaluation",
@@ -11580,23 +11655,6 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/nvidia/skills/#vss-summarize-video"
-    },
-    "oakcoderx/awesome-agent-skills/socratic-story-cartographer": {
-      "id": "oakcoderx/awesome-agent-skills/socratic-story-cartographer",
-      "name": "socratic-story-cartographer",
-      "repo": "OakcoderX/awesome-agent-skills",
-      "description": "Diagnose and iteratively improve novels, screenplays, scenes, characters, and story outlines using competing hypotheses, falsification, counterfactual tests, evidence anchors, minimum-sufficient intervention, blind re-ch",
-      "score": 72,
-      "grade": "C",
-      "category": "writing-content",
-      "topics": [
-        "storytelling",
-        "scriptwriting",
-        "books-publishing"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/oakcoderx/awesome-agent-skills/#socratic-story-cartographer"
     },
     "obra/superpowers/brainstorming": {
       "id": "obra/superpowers/brainstorming",
@@ -12068,19 +12126,6 @@
       "license": "MIT",
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/resend/resend-skills/resend/"
-    },
-    "rnthking/redya-skills/redya-xiaohongshu": {
-      "id": "rnthking/redya-skills/redya-xiaohongshu",
-      "name": "redya-xiaohongshu",
-      "repo": "rnthking/redya-skills",
-      "description": "使用红鸦 API 创作小红书图文、制作 Live 实况图片，或检测和修改文案敏感词；支持商品档案及个人词库。",
-      "score": 65,
-      "grade": "D",
-      "category": "marketing-seo",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/rnthking/redya-skills/#redya-xiaohongshu"
     },
     "sanity-io/agent-toolkit/sanity-migration": {
       "id": "sanity-io/agent-toolkit/sanity-migration",
@@ -13293,19 +13338,6 @@
       "listing": "https://suedeai.directory/vercel-labs/skills/find-skills/",
       "weekly_installs": 112607,
       "change_pct": 3
-    },
-    "waynehamadi/datacircle/datacircle": {
-      "id": "waynehamadi/datacircle/datacircle",
-      "name": "datacircle",
-      "repo": "waynehamadi/datacircle",
-      "description": "Every plan of every GTM API on datacircle.dev, as one file you download and query. The file covers People, Contact, Companies, Signals, Social media, E-commerce, Real estate and Web. For each plan, the file lists the pri",
-      "score": 63,
-      "grade": "D",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/waynehamadi/datacircle/#datacircle"
     },
     "wondelai/skills/contagious": {
       "id": "wondelai/skills/contagious",

@@ -139,7 +139,9 @@ class NeutralOssPositioningTests(unittest.TestCase):
             text = lane_count_claim.sub("", subset_claim.sub("", read(surface)))
             for stale in stale_counts:
                 with self.subTest(surface=surface, stale=stale):
-                    self.assertNotIn(stale, text)
+                    # Whole numbers only: "1,822 skills" in a directory count
+                    # is not the stale pack size "22 skills".
+                    self.assertNotRegex(text, rf"(?<![\d,.]){re.escape(stale)}")
 
     def test_docs_index_references_existing_local_assets(self) -> None:
         page = read("docs/index.html")

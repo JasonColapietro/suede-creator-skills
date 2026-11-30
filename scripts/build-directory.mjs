@@ -4256,10 +4256,12 @@ function renderSaved() {
 function renderFeed() {
   const rfc = (d) => new Date(`${d}T00:00:00Z`).toUTCString();
   const x = (s) => esc(s).replace(/'/g, "&apos;");
-  const items = [
-    ...GUIDES.map((g) => ({ title: g.h1, link: movedUrl(url(g.path)), date: g.date_modified || g.date_published, text: g.meta_description })),
-    ...NEW_LISTINGS.map((s) => ({ title: `New listing: ${displayName(s)} from ${s.repo}`, link: movedUrl(listItemUrl(s)), date: s.listed_since, text: `${ensureSentence(s.summary || trimTo(s.description, 200))} Suede Skill Check: ${s.score}/100, grade ${s.grade}.` })),
-  ].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title)).slice(0, 60);
+  const newestFirst = (a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title);
+  // Guides keep up to 10 places, so a large batch of new listings cannot push
+  // every guide out of the 60-item feed.
+  const guideItems = GUIDES.map((g) => ({ title: g.h1, link: movedUrl(url(g.path)), date: g.date_modified || g.date_published, text: g.meta_description })).sort(newestFirst).slice(0, 10);
+  const listingItems = NEW_LISTINGS.map((s) => ({ title: `New listing: ${displayName(s)} from ${s.repo}`, link: movedUrl(listItemUrl(s)), date: s.listed_since, text: `${ensureSentence(s.summary || trimTo(s.description, 200))} Suede Skill Check: ${s.score}/100, grade ${s.grade}.` }));
+  const items = [...guideItems, ...listingItems.sort(newestFirst).slice(0, 60 - guideItems.length)].sort(newestFirst);
   const last = items.length ? items[0].date : data.generated;
   files.set(FEED_PATH, `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
