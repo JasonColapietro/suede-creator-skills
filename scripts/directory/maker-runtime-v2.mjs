@@ -112,31 +112,37 @@ export function createMakerRuntime({ enabled, site, origin, clientId, clientSecr
       if (action === 'callback') {
         const state = address.searchParams.get('state') || '', binding = readCookie(request, FLOW), code = address.searchParams.get('code') || '';
         const clear = cookieLine(FLOW, '', 0);
-        if (!binding || !opaque.test(state) || !timingSafeEqual(Buffer.from(state), Buffer.from(binding)) || !code || code.length > 512) return error(400, 'invalid_oauth_callback', [clear]);
+        // A cancelled, expired or failed GitHub sign-in returns the maker to the workspace with a
+        // fixed notice instead of a raw JSON error page. Nothing from GitHub's response is echoed.
+        const failed = (listingId = '') => redirect('/maker/?' + new URLSearchParams({
+          ...(typeof listingId === 'string' && listingId.length <= 100 && allowedListing.test(listingId) ? { id: listingId } : {}), signin: 'failed',
+        }), clear);
+        if (!binding || !opaque.test(state) || !timingSafeEqual(Buffer.from(state), Buffer.from(binding))) return failed();
         const flow = await store.consumeFlow(hash(state));
-        if (!flow || !(flow.expiresAt > now()) || !opaque.test(flow.verifier)) return error(400, 'invalid_oauth_callback', [clear]);
+        const listingId = flow?.listingId;
+        if (!flow || !(flow.expiresAt > now()) || !opaque.test(flow.verifier) || !code || code.length > 512) return failed(listingId);
         try {
           const token = await fetcher('https://github.com/login/oauth/access_token', {
             method: 'POST', headers: { Accept: 'application/json' }, redirect: 'error', signal: AbortSignal.timeout(8000),
             body: new URLSearchParams({ client_id: clientId, client_secret: clientSecret, code, redirect_uri: callbackUri, code_verifier: flow.verifier }),
           });
-          if (!token.ok) return error(502, 'github_sign_in_failed', [clear]);
+          if (!token.ok) return failed(listingId);
           const creds = await token.json();
-          if (creds.scope !== '' || creds.token_type !== 'bearer' || typeof creds.access_token !== 'string' || !/^[\w-]{1,512}$/.test(creds.access_token)) return error(502, 'github_sign_in_failed', [clear]);
+          if (creds.scope !== '' || creds.token_type !== 'bearer' || typeof creds.access_token !== 'string' || !/^[\w-]{1,512}$/.test(creds.access_token)) return failed(listingId);
           const identity = await fetcher('https://api.github.com/user', {
             headers: { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + creds.access_token },
             redirect: 'error', signal: AbortSignal.timeout(8000),
           });
-          if (!identity.ok) return error(502, 'github_sign_in_failed', [clear]);
+          if (!identity.ok) return failed(listingId);
           const { id: userId } = await identity.json();
-          if (!validUser(userId)) return error(502, 'github_sign_in_failed', [clear]);
+          if (!validUser(userId)) return failed(listingId);
           if (session) await store.deleteSession(hash(session));
           const fresh = makeOpaque();
           await store.saveSession(hash(fresh), { userId, expiresAt: now() + SESSION_TTL * 1000 });
-          const returnId = typeof flow.listingId === 'string' && flow.listingId.length <= 100 && allowedListing.test(flow.listingId) ? '?id=' + flow.listingId : '';
+          const returnId = typeof listingId === 'string' && listingId.length <= 100 && allowedListing.test(listingId) ? '?id=' + listingId : '';
           return redirect('/maker/' + returnId, clear, cookieLine(SESSION, fresh, SESSION_TTL));
         } catch {
-          return error(502, 'github_sign_in_failed', [clear]);
+          return failed(listingId);
         }
       }
       if (action === 'logout') {
