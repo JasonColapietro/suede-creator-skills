@@ -52,6 +52,25 @@ document.querySelectorAll('[data-copy-target]').forEach(function (btn) {
   });
 });
 
+// Share row: the system share sheet (Messages, WhatsApp, Mail and the rest)
+// where the browser offers one. The button ships hidden, so browsers without
+// navigator.share, and visits with JavaScript off, show the plain links only.
+document.querySelectorAll('[data-share-native]').forEach(function (btn) {
+  if (typeof navigator.share !== 'function') return;
+  btn.hidden = false;
+  btn.addEventListener('click', async function () {
+    const title = btn.dataset.shareTitle || document.title;
+    try {
+      await navigator.share({ title: title, text: title, url: btn.dataset.shareUrl || location.href });
+    } catch (err) {
+      // Closing the sheet is not an error. Anything else falls back to copying.
+      if (err && err.name === 'AbortError') return;
+      const copy = btn.parentElement && btn.parentElement.querySelector('[data-copy-url]');
+      if (copy) copy.click();
+    }
+  });
+});
+
 // Share row: copy the page address. Without clipboard access the address is
 // printed beside the button and selected, so it can still be copied by hand.
 document.querySelectorAll('[data-copy-url]').forEach(function (btn) {

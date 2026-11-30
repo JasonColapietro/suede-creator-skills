@@ -26,7 +26,7 @@ const decode = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/
 // An href on a page under docs/ resolved to a file, or null for other sites.
 function resolve(fromRel, href) {
   const raw = decode(href);
-  if (/^(mailto|tel|javascript):/i.test(raw) || raw.startsWith("#")) return null;
+  if (/^(mailto|tel|sms|javascript):/i.test(raw) || raw.startsWith("#")) return null;
   let target;
   if (/^https?:\/\//.test(raw)) {
     const u = new URL(raw);
