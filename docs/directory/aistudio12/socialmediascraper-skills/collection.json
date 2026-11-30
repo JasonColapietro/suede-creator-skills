@@ -1,0 +1,2135 @@
+{
+  "schema_version": 1,
+  "repository": "aistudio12/socialmediascraper-skills",
+  "listing_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "b229b6ed874834ca8331571d98730287",
+    "dataset_sha256": "c60943fe78bf8b0e8bf7a37ddff80996420aae514e18f515f9d2212166784048"
+  },
+  "listed_skill_count": 20,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "aistudio12/socialmediascraper-skills/facebook-ad-creative-research",
+      "name": "facebook-ad-creative-research",
+      "description": "Research supported public Facebook Ad Library records with SocialMediaScraper to compare ad messages, creative themes and available transcripts.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/facebook-ad-creative-research/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/facebook-ad-creative-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/facebook-ad-creative-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/facebook-ad-creative-research",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/facebook-ad-creative-research/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/instagram-reels-audit",
+      "name": "instagram-reels-audit",
+      "description": "Audit a bounded sample of Instagram Reels using SocialMediaScraper to compare formats, topics and visible engagement with source links.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/instagram-reels-audit/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/instagram-reels-audit/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/instagram-reels-audit",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/instagram-reels-audit",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/instagram-reels-audit/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/linkedin-company-research",
+      "name": "linkedin-company-research",
+      "description": "Research public LinkedIn company information, posts and advertised jobs with SocialMediaScraper to prepare a sourced business-research brief.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/linkedin-company-research/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/linkedin-company-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/linkedin-company-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/linkedin-company-research",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/linkedin-company-research/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/pinterest-board-research",
+      "name": "pinterest-board-research",
+      "description": "Use SocialMediaScraper public Pinterest search, board and pin metadata to research content themes and organize a source-linked inspiration brief.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/pinterest-board-research/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/pinterest-board-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/pinterest-board-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/pinterest-board-research",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/pinterest-board-research/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/reddit-product-feedback",
+      "name": "reddit-product-feedback",
+      "description": "Analyze relevant public Reddit discussions with SocialMediaScraper to identify product questions, objections and feature requests with cited examples.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/reddit-product-feedback/SKILL.md"
+      },
+      "quality": {
+        "score": 66,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/reddit-product-feedback/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/reddit-product-feedback",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/reddit-product-feedback",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/reddit-product-feedback/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/social-content-change-report",
+      "name": "social-content-change-report",
+      "description": "Compare an authorized saved baseline with a new bounded SocialMediaScraper public-content sample to report observed additions and metric changes.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-content-change-report/SKILL.md"
+      },
+      "quality": {
+        "score": 67,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/social-content-change-report/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-content-change-report",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-content-change-report",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-content-change-report/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/social-media-campaign-report",
+      "name": "social-media-campaign-report",
+      "description": "Build a source-backed report for a defined social media campaign using SocialMediaScraper, comparing an authorized cohort of campaign posts and clearly separating platform metrics, missing coverage and attribution limits.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-campaign-report/SKILL.md"
+      },
+      "quality": {
+        "score": 69,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/social-media-campaign-report/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-campaign-report",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-campaign-report",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-campaign-report/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/social-media-comment-research",
+      "name": "social-media-comment-research",
+      "description": "Analyze supported public social media comments with SocialMediaScraper for recurring questions, objections, customer feedback and source-backed social listening.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-comment-research/SKILL.md"
+      },
+      "quality": {
+        "score": 69,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/social-media-comment-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-comment-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-comment-research",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-comment-research/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/social-media-competitor-research",
+      "name": "social-media-competitor-research",
+      "description": "Research competitors’ public social profiles, posts and videos with SocialMediaScraper and create a source-backed content strategy comparison.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-competitor-research/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/social-media-competitor-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-competitor-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-competitor-research",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-competitor-research/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/social-media-content-brief",
+      "name": "social-media-content-brief",
+      "description": "Turn a bounded sample of public social posts and audience questions into original content briefs with SocialMediaScraper, linking each proposed angle to evidence and distinguishing content gaps from unmeasured market demand.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-content-brief/SKILL.md"
+      },
+      "quality": {
+        "score": 69,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/social-media-content-brief/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-content-brief",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-content-brief",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-content-brief/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/social-media-creator-discovery",
+      "name": "social-media-creator-discovery",
+      "description": "Find and compare relevant creators using SocialMediaScraper public profile/search/post APIs, with sourced shortlists and clear selection criteria.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-creator-discovery/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/social-media-creator-discovery/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-creator-discovery",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-creator-discovery",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-creator-discovery/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/social-media-faq-research",
+      "name": "social-media-faq-research",
+      "description": "Research recurring customer questions in supported public social comments with SocialMediaScraper and draft a cited FAQ backlog, separating audience evidence from answers that require verified first-party product or policy sources.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-faq-research/SKILL.md"
+      },
+      "quality": {
+        "score": 69,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/social-media-faq-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-faq-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-faq-research",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-faq-research/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/social-media-transcript-research",
+      "name": "social-media-transcript-research",
+      "description": "Retrieve available public video transcripts with SocialMediaScraper for source-backed summaries, video research and retrieval-augmented generation.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-transcript-research/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/social-media-transcript-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-transcript-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-transcript-research",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-transcript-research/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/socialmediascraper-api",
+      "name": "socialmediascraper-api",
+      "description": "Retrieve public social media profiles, posts, comments and video transcripts through SocialMediaScraper MCP or the REST API for creator discovery, competitor research, social listening and RAG.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/socialmediascraper-api/SKILL.md"
+      },
+      "quality": {
+        "score": 69,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/socialmediascraper-api/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/socialmediascraper-api",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/socialmediascraper-api",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/socialmediascraper-api/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/threads-topic-research",
+      "name": "threads-topic-research",
+      "description": "Research public Threads discussions using SocialMediaScraper search, profiles/posts and exact post details, with sourced themes and coverage limits.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/threads-topic-research/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/threads-topic-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/threads-topic-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/threads-topic-research",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/threads-topic-research/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/tiktok-creator-shortlist",
+      "name": "tiktok-creator-shortlist",
+      "description": "Find relevant TikTok creators with SocialMediaScraper public search, profiles and video evidence; produce a sourced shortlist for human review.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/tiktok-creator-shortlist/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/tiktok-creator-shortlist/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/tiktok-creator-shortlist",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/tiktok-creator-shortlist",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/tiktok-creator-shortlist/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/tiktok-shop-product-research",
+      "name": "tiktok-shop-product-research",
+      "description": "Compare supported TikTok Shop product listings and public review samples through SocialMediaScraper for product and merchandising research.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/tiktok-shop-product-research/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/tiktok-shop-product-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/tiktok-shop-product-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/tiktok-shop-product-research",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/tiktok-shop-product-research/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/x-brand-conversation-research",
+      "name": "x-brand-conversation-research",
+      "description": "Use SocialMediaScraper X/Twitter public search and post/profile data to create an evidence-backed topic or brand conversation brief.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/x-brand-conversation-research/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/x-brand-conversation-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/x-brand-conversation-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/x-brand-conversation-research",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/x-brand-conversation-research/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/youtube-sponsor-research",
+      "name": "youtube-sponsor-research",
+      "description": "Research sponsorship evidence returned by SocialMediaScraper YouTube video sponsor and metadata operations for a sourced partnership-research list.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/youtube-sponsor-research/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/youtube-sponsor-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/youtube-sponsor-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/youtube-sponsor-research",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/youtube-sponsor-research/SKILL.md"
+      }
+    },
+    {
+      "id": "aistudio12/socialmediascraper-skills/youtube-video-evidence-brief",
+      "name": "youtube-video-evidence-brief",
+      "description": "Use SocialMediaScraper YouTube search, metadata and available transcripts to create a source-backed research brief for a specific question.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/youtube-video-evidence-brief/SKILL.md"
+      },
+      "quality": {
+        "score": 64,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/youtube-video-evidence-brief/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/youtube-video-evidence-brief",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/youtube-video-evidence-brief",
+        "publisher_setup_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/youtube-video-evidence-brief/SKILL.md"
+      }
+    }
+  ]
+}

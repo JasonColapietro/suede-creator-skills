@@ -1,0 +1,2135 @@
+{
+  "schema_version": 1,
+  "repository": "frontmost-ai/aeo-skills",
+  "listing_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "b229b6ed874834ca8331571d98730287",
+    "dataset_sha256": "c60943fe78bf8b0e8bf7a37ddff80996420aae514e18f515f9d2212166784048"
+  },
+  "listed_skill_count": 20,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "frontmost-ai/aeo-skills/ai-search-strategy",
+      "name": "ai-search-strategy",
+      "description": "Own the AI search strategy for a business: read where AI apps mention it and where they mention rivals, fix what is broken, and run a small set of repeated systems (listing outreach, answer pages, search-term coverage). Use for \"what should I do about AI search\", \"run my AEO this week\", a weekly AI search review, or a first plan for a new project. Start here when no other skill fits. Works from a count by hand, or from a Frontmost AI project.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/ai-search-strategy/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/ai-search-strategy/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/ai-search-strategy/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/ai-search-strategy",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/ai-search-strategy",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/ai-search-strategy/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/autopilot",
+      "name": "autopilot",
+      "description": "Run the AI search strategy for a business without a prompt each time. Set-up asks a few questions, writes a charter, and schedules itself. Each later run reads the newest Frontmost AI scan, decides which work the data calls for (site fixes, answer pages, search-term coverage, listing pitches, question upkeep), does it within the limits that the person set, and reports. Use for \"/autopilot\", \"put my AEO on autopilot\", \"run my AI search strategy for me\", \"autopilot status\", \"pause autopilot\", or a scheduled Autopilot run. Needs a Frontmost AI project, through the connector or the CLI.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/autopilot/SKILL.md"
+      },
+      "quality": {
+        "score": 83,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/autopilot/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/autopilot/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/autopilot",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/autopilot",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/autopilot/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/customer-survey",
+      "name": "customer-survey",
+      "description": "Find out whether AI apps send a business customers. Adds one optional question, \"Where did you first hear about us?\", with AI assistants as their own answer, and reads the answers beside analytics. Includes a ready prompt for a coding agent. Use for \"is AI sending me customers\", \"how do I measure ChatGPT traffic\", or AI attribution. Needs no Frontmost AI account.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/customer-survey/SKILL.md"
+      },
+      "quality": {
+        "score": 83,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/customer-survey/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/customer-survey/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/customer-survey",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/customer-survey",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/customer-survey/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/directory-listings",
+      "name": "directory-listings",
+      "description": "Claim, complete, and correct a business's listings on directories, marketplaces, and business profiles such as Google Business Profile, so that each listing states the same true facts. Finds the listings, compares each one with the website, and writes the exact corrections inside each platform's rules. Use for \"fix our listings\", a Google Business Profile check, \"get listed on directories\", or name, address, and phone consistency. Needs no Frontmost AI account.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/directory-listings/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/directory-listings/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/directory-listings/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/directory-listings",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/directory-listings",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/directory-listings/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/listicle-outreach",
+      "name": "listicle-outreach",
+      "description": "Get a business onto the list articles, reviews, and directories that AI apps cite. Finds the cited pages that list rivals and not the business, checks each page, drafts the pitch and the list entry, handles replies and fee offers, follows up once, and checks the live page. Use for \"get me on the listicles that ChatGPT cites\", AI listing outreach, publisher outreach, or a reply from a publisher. Drafts by default. Sends and spends only on explicit approval. Works from a web search, or from a Frontmost AI project.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/listicle-outreach/SKILL.md"
+      },
+      "quality": {
+        "score": 83,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/listicle-outreach/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/listicle-outreach/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/listicle-outreach",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/listicle-outreach",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/listicle-outreach/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/mention-check",
+      "name": "mention-check",
+      "description": "Check by hand whether AI apps mention a business when buyers ask about its category. Writes the buyer questions, has each one asked three times in new chats, counts who the answers mention and which pages they link, and says what to do first. Use for \"does ChatGPT recommend my business\", \"does AI mention us\", or a first AI visibility check. Needs no Frontmost AI account.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/mention-check/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/mention-check/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/mention-check/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/mention-check",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/mention-check",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/mention-check/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/name-check",
+      "name": "name-check",
+      "description": "Check whether AI apps confuse a business with another business that has the same or a similar name, and write the fix. Finds the look-alike names, tests what AI apps say about the name, and drafts the one sentence that tells the businesses apart. Use for \"ChatGPT thinks we are another company\", \"AI describes the wrong business\", or before you choose a business name. Needs no Frontmost AI account.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/name-check/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/name-check/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/name-check/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/name-check",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/name-check",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/name-check/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/page-drafting",
+      "name": "page-drafting",
+      "description": "Write a page for the business's own site that AI apps can quote: a page that answers one buyer question, a fair comparison page, an \"alternatives\" page, a pricing page, or a page for one use or integration. Uses only facts that the person confirms. Use for \"write a page for AI search\", \"draft our X vs Y page\", or content drafting for AEO. Needs no Frontmost AI account.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/page-drafting/SKILL.md"
+      },
+      "quality": {
+        "score": 83,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/page-drafting/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/page-drafting/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/page-drafting",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/page-drafting",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/page-drafting/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/question-drafting",
+      "name": "question-drafting",
+      "description": "Draft, audit, or expand the buyer questions to track in AI apps (AEO or GEO prompt tracking): branded and unbranded questions, intent clusters, and real buyer phrasing. Use for \"which questions should I track in ChatGPT\", a review of a question set, or new questions for a Frontmost AI project. Adds questions only after an explicit go-ahead. Works from what the person supplies and the web, or from a Frontmost AI project.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/question-drafting/SKILL.md"
+      },
+      "quality": {
+        "score": 83,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/question-drafting/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/question-drafting/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/question-drafting",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/question-drafting",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/question-drafting/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/site-audit",
+      "name": "site-audit",
+      "description": "Audit a whole website for AI search: whether AI apps and search engines can read and index each main page, whether the site states the facts that buyers ask about, and whether each page can be quoted. Returns an ordered list of exact changes. Use for \"audit my site for AI search\", an AEO or AI SEO site audit, or a site check before content work. Needs no Frontmost AI account.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/site-audit/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/site-audit/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/site-audit/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/site-audit",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/site-audit",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/site-audit/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/source-map",
+      "name": "source-map",
+      "description": "Find the pages that shape AI answers to a business's buyer questions, sort them by type, check whether each page lists the business, and say how a business gets onto each one. Covers list articles, review sites, directories, forums, and videos. Use for \"which sites does ChatGPT cite for my category\", \"where should we be listed\", or before outreach. Works with a web search. Needs no Frontmost AI account.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/source-map/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/source-map/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/source-map/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/source-map",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/source-map",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/source-map/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/tactic-check",
+      "name": "tactic-check",
+      "description": "Check an AEO, GEO, or AI SEO tactic, an agency proposal, or a tool pitch against the platforms' own rules and the evidence. Gives each tactic one result: against a rule, does not do what is claimed, unproven, or reasonable, with the official source. Use for \"is this AEO tactic safe\", \"should I add llms.txt\", \"review this agency proposal\", or \"can I pay for reviews\". Needs no Frontmost AI account.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/tactic-check/SKILL.md"
+      },
+      "quality": {
+        "score": 83,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/tactic-check/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/tactic-check/",
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/tactic-check",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/tactic-check",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/tactic-check/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/ai-readiness",
+      "name": "ai-readiness",
+      "description": "Check whether AI apps can read and quote a website, and turn each failed check into an exact change. Covers robots.txt rules for AI search crawlers, indexing, snippets, and text that needs JavaScript. Use for \"can ChatGPT read my site\", \"why does AI not cite my site\", or an AI crawler audit. Works with a Frontmost AI project, or with only a website address.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/ai-readiness/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/ai-readiness/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/ai-readiness",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/ai-readiness",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/ai-readiness/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/answer-accuracy",
+      "name": "answer-accuracy",
+      "description": "Build a spreadsheet of each AI answer that names the business, with the exact words, tone, other businesses named, and cited pages, so that a person can mark what is wrong. Use for \"what does ChatGPT say about me\" or a wrong description. Needs a Frontmost AI project.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/answer-accuracy/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/answer-accuracy/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/answer-accuracy",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/answer-accuracy",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/answer-accuracy/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/answer-pages",
+      "name": "answer-pages",
+      "description": "Plan a page on the business's own site from real AI answers: a page for one buyer question, a fair comparison page, a better version of a page that AI apps already cite, or page ideas from the web searches that ChatGPT ran. Use before you write content for AI search. Needs a Frontmost AI project.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/answer-pages/SKILL.md"
+      },
+      "quality": {
+        "score": 69,
+        "grade": "D",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 48
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/answer-pages/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/answer-pages",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/answer-pages",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/answer-pages/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/community-replies",
+      "name": "community-replies",
+      "description": "Find the Reddit and forum threads that shape AI answers where a helpful reply fits, and draft replies that state the writer's real role. Use for Reddit work for AI visibility. Works from a web search, or from the threads that a Frontmost AI project records. Drafts only. The person posts.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/community-replies/SKILL.md"
+      },
+      "quality": {
+        "score": 77,
+        "grade": "C",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/community-replies/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/community-replies",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/community-replies",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/community-replies/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/placement-tracker",
+      "name": "placement-tracker",
+      "description": "Build and refresh a spreadsheet of the cited pages that do not list the business: outreach status, quote, cost per citing answer, and the answers that name the business after a listing goes live. Use to track listicle outreach. Needs a Frontmost AI project.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/placement-tracker/SKILL.md"
+      },
+      "quality": {
+        "score": 77,
+        "grade": "C",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/placement-tracker/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/placement-tracker",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/placement-tracker",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/placement-tracker/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/question-gaps",
+      "name": "question-gaps",
+      "description": "Rank the buyer questions where AI apps mention rivals and not the business, and give the reason for each loss. Use for \"where do I lose in ChatGPT\" or \"why does AI not mention me\". Needs a Frontmost AI project.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/question-gaps/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/question-gaps/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/question-gaps",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/question-gaps",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/question-gaps/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/rival-gaps",
+      "name": "rival-gaps",
+      "description": "Explain why AI apps mention one rival more than the business, and what the business can truthfully match. Use for \"why does ChatGPT recommend this rival and not me\". Needs a Frontmost AI project.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/rival-gaps/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/rival-gaps/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/rival-gaps",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/rival-gaps",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/rival-gaps/SKILL.md"
+      }
+    },
+    {
+      "id": "frontmost-ai/aeo-skills/scan-review",
+      "name": "scan-review",
+      "description": "Review one Frontmost AI scan: what changed since the last scan, which rivals gained, and the first thing to do. Use for \"what changed in AI search this week\", a metric that moved, or a short team update. Needs a Frontmost AI project.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/frontmost-ai/aeo-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "70070432534c253e334d5bb84e39cf0c9138c1ee",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-16",
+        "assessment_date": "2026-11-30",
+        "skill_md_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/scan-review/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 0
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/frontmost-ai/aeo-skills/scan-review/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/frontmost-ai/aeo-skills/tree/main/skills/scan-review",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/frontmost-ai/aeo-skills/tree/main/skills/scan-review",
+        "publisher_setup_url": "https://github.com/frontmost-ai/aeo-skills/blob/70070432534c253e334d5bb84e39cf0c9138c1ee/skills/scan-review/SKILL.md"
+      }
+    }
+  ]
+}
