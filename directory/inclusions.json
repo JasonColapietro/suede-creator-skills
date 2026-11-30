@@ -37,7 +37,8 @@
   "StalkC/stalkchain-plugin",
   "kochetkov-ma/brewpage-publish-plugins",
   "skillsforbots/grok-bot-skills",
-  "klingai-tech/claude-plugin"
+  "klingai-tech/claude-plugin",
+  "frontmost-ai/aeo-skills"
  ],
  "skills": {
   "appierun/appie-mcp": [
@@ -1054,6 +1055,28 @@
    "kling-ai",
    "kling-ai-generate-image",
    "kling-ai-generate-video"
+  ],
+  "frontmost-ai/aeo-skills": [
+   "ai-readiness",
+   "ai-search-strategy",
+   "answer-accuracy",
+   "answer-pages",
+   "autopilot",
+   "community-replies",
+   "customer-survey",
+   "directory-listings",
+   "listicle-outreach",
+   "mention-check",
+   "name-check",
+   "page-drafting",
+   "placement-tracker",
+   "question-drafting",
+   "question-gaps",
+   "rival-gaps",
+   "scan-review",
+   "site-audit",
+   "source-map",
+   "tactic-check"
   ]
  },
  "skill_roots": {
@@ -1176,6 +1199,9 @@
    "socratic-story-cartographer"
   ],
   "inhotel-io/govisit-toolkit": [
+   "skills"
+  ],
+  "frontmost-ai/aeo-skills": [
    "skills"
   ]
  },
