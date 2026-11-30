@@ -181,6 +181,9 @@ POLICY_VENDOR_REPOS = {
     "browserbase/skills",
     "firecrawl/skills",
     "geekflare/geekflare-skills",
+    # SocialMediaScraper's own skills for its own API, accepted on owner
+    # approval (issue #479). Rule 4 (people's personal data) still applies.
+    "aistudio12/socialmediascraper-skills",
 }
 
 

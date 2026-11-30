@@ -38,7 +38,8 @@
   "kochetkov-ma/brewpage-publish-plugins",
   "skillsforbots/grok-bot-skills",
   "klingai-tech/claude-plugin",
-  "frontmost-ai/aeo-skills"
+  "frontmost-ai/aeo-skills",
+  "aistudio12/socialmediascraper-skills"
  ],
  "skills": {
   "appierun/appie-mcp": [
@@ -1077,6 +1078,28 @@
    "site-audit",
    "source-map",
    "tactic-check"
+  ],
+  "aistudio12/socialmediascraper-skills": [
+   "facebook-ad-creative-research",
+   "instagram-reels-audit",
+   "linkedin-company-research",
+   "pinterest-board-research",
+   "reddit-product-feedback",
+   "social-content-change-report",
+   "social-media-campaign-report",
+   "social-media-comment-research",
+   "social-media-competitor-research",
+   "social-media-content-brief",
+   "social-media-creator-discovery",
+   "social-media-faq-research",
+   "social-media-transcript-research",
+   "socialmediascraper-api",
+   "threads-topic-research",
+   "tiktok-creator-shortlist",
+   "tiktok-shop-product-research",
+   "x-brand-conversation-research",
+   "youtube-sponsor-research",
+   "youtube-video-evidence-brief"
   ]
  },
  "skill_roots": {
@@ -1203,6 +1226,28 @@
   ],
   "frontmost-ai/aeo-skills": [
    "skills"
+  ],
+  "aistudio12/socialmediascraper-skills": [
+   "skills/facebook-ad-creative-research",
+   "skills/instagram-reels-audit",
+   "skills/linkedin-company-research",
+   "skills/pinterest-board-research",
+   "skills/reddit-product-feedback",
+   "skills/social-content-change-report",
+   "skills/social-media-campaign-report",
+   "skills/social-media-comment-research",
+   "skills/social-media-competitor-research",
+   "skills/social-media-content-brief",
+   "skills/social-media-creator-discovery",
+   "skills/social-media-faq-research",
+   "skills/social-media-transcript-research",
+   "skills/socialmediascraper-api",
+   "skills/threads-topic-research",
+   "skills/tiktok-creator-shortlist",
+   "skills/tiktok-shop-product-research",
+   "skills/x-brand-conversation-research",
+   "skills/youtube-sponsor-research",
+   "skills/youtube-video-evidence-brief"
   ]
  },
  "citations": {

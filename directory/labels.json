@@ -10161,5 +10161,85 @@
  "frontmost-ai/aeo-skills/tactic-check": {
   "category": "marketing-seo",
   "summary": "Checks each tactic in an AEO, GEO or AI SEO proposal or tool pitch against the platforms' own rules and evidence, with the official source."
+ },
+ "aistudio12/socialmediascraper-skills/facebook-ad-creative-research": {
+  "category": "marketing-seo",
+  "summary": "Compares messages, creative themes and available transcripts across public Facebook Ad Library records, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/instagram-reels-audit": {
+  "category": "marketing-seo",
+  "summary": "Audits a sample of Instagram Reels and compares formats, topics and visible engagement with source links, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/linkedin-company-research": {
+  "category": "marketing-seo",
+  "summary": "Prepares a sourced business-research brief from public LinkedIn company pages, posts and job listings, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/pinterest-board-research": {
+  "category": "marketing-seo",
+  "summary": "Researches public Pinterest searches, boards and pins and turns them into a source-linked inspiration brief, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/reddit-product-feedback": {
+  "category": "marketing-seo",
+  "summary": "Finds product questions, objections and feature requests in public Reddit discussions, with cited examples, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-content-change-report": {
+  "category": "marketing-seo",
+  "summary": "Compares a saved baseline with a new sample of public posts and reports observed additions and metric changes, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-campaign-report": {
+  "category": "marketing-seo",
+  "summary": "Reports on a defined campaign's posts against a baseline, keeping platform metrics, missing coverage and attribution limits separate, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-comment-research": {
+  "category": "marketing-seo",
+  "summary": "Analyzes public social media comments for recurring questions, objections and feedback, with cited examples, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-competitor-research": {
+  "category": "marketing-seo",
+  "summary": "Compares competitors' public social profiles, posts and videos and builds a source-backed content strategy comparison, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-content-brief": {
+  "category": "marketing-seo",
+  "summary": "Turns a sample of public posts and audience questions into original content briefs, each angle linked to its evidence, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-creator-discovery": {
+  "category": "marketing-seo",
+  "summary": "Finds and compares creators from public profiles, searches and posts, and returns a sourced shortlist with stated selection criteria, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-faq-research": {
+  "category": "marketing-seo",
+  "summary": "Turns recurring customer questions in public social comments into a cited FAQ backlog, keeping audience evidence apart from verified answers, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-transcript-research": {
+  "category": "marketing-seo",
+  "summary": "Retrieves available public video transcripts for sourced summaries, video research and retrieval-augmented generation, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/socialmediascraper-api": {
+  "category": "marketing-seo",
+  "summary": "Connects an agent to SocialMediaScraper's MCP server or REST API for public profiles, posts, comments and video transcripts, with a price check before each paid request."
+ },
+ "aistudio12/socialmediascraper-skills/threads-topic-research": {
+  "category": "marketing-seo",
+  "summary": "Researches public Threads discussions on a topic and summarizes sourced themes with stated coverage limits, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/tiktok-creator-shortlist": {
+  "category": "marketing-seo",
+  "summary": "Builds a sourced shortlist of TikTok creators from public search, profiles and video samples for human review, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/tiktok-shop-product-research": {
+  "category": "marketing-seo",
+  "summary": "Compares TikTok Shop product listings and samples of public reviews for product and merchandising research, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/x-brand-conversation-research": {
+  "category": "marketing-seo",
+  "summary": "Builds an evidence-backed brief on a topic or brand conversation from public X posts and profiles, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/youtube-sponsor-research": {
+  "category": "marketing-seo",
+  "summary": "Collects sponsorship evidence from YouTube video metadata into a sourced partnership-research list, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/youtube-video-evidence-brief": {
+  "category": "marketing-seo",
+  "summary": "Answers a research question from YouTube search results, metadata and available transcripts in a source-backed brief, through the SocialMediaScraper API."
  }
 }
