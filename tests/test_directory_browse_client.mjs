@@ -47,7 +47,7 @@ const shell = (title, body) => `<!doctype html><html lang="en"><head><meta chars
 const categoryPage = shell('Marketing skills', `
   <h1>Marketing skills</h1>
   <button type="button" class="save-button" data-save="owner/repo/eta-extra" data-save-name="eta-extra" data-save-href="./eta-extra/" data-save-repo="owner/repo" data-save-score="83" data-save-grade="B" data-save-category="Marketing" data-save-license="Apache-2.0" aria-pressed="false">Save</button>
-  <div class="share" data-share><span class="share-label">Share</span><a href="https://x.com/intent/post?url=${encodeURIComponent(origin + '/directory/marketing-seo/')}" target="_blank" rel="noopener">X</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(origin + '/directory/marketing-seo/')}" target="_blank" rel="noopener">LinkedIn</a><button type="button" data-copy-url="${origin}/directory/marketing-seo/">Copy link</button></div>
+  <div class="share" data-share role="group" aria-label="Share this page"><span class="share-label" aria-hidden="true">Share</span><button type="button" data-share-native data-share-url="${origin}/directory/marketing-seo/" data-share-title="Marketing skills" aria-label="Share with another app" hidden>Share…</button><a href="https://x.com/intent/post?url=${encodeURIComponent(origin + '/directory/marketing-seo/')}" aria-label="Share on X" target="_blank" rel="noopener">X</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(origin + '/directory/marketing-seo/')}" aria-label="Share on LinkedIn" target="_blank" rel="noopener">LinkedIn</a><a href="sms:?&amp;body=${encodeURIComponent('Marketing skills ' + origin + '/directory/marketing-seo/')}" aria-label="Share in Messages">Messages</a><button type="button" data-copy-url="${origin}/directory/marketing-seo/">Copy link</button></div>
   <div class="table-tools" data-table-tools="all-skills" hidden>
     <label class="tools-label" for="all-skills-sort">Sort by</label>
     <select id="all-skills-sort" data-sort-for="all-skills">
@@ -390,6 +390,33 @@ test('copy link changes the button text and falls back to selectable text withou
   assert.deepEqual(fallbackErrors, []);
   await noClipboard.close();
   assert.deepEqual(errors, []);
+});
+
+test('the share button opens the system share sheet where the browser has one and stays hidden elsewhere', async () => {
+  await page.goto(origin + '/directory/marketing-seo/');
+  await toolsReady(page);
+  const hasShare = await page.evaluate(() => typeof navigator.share === 'function');
+  assert.equal(await page.locator('[data-share-native]').isVisible(), hasShare, 'visible only with navigator.share');
+  const shareContext = await browser.newContext();
+  await serve(shareContext);
+  await shareContext.addInitScript(() => {
+    window.__shared = [];
+    Object.defineProperty(navigator, 'share', { value: async (data) => { window.__shared.push(data); } });
+  });
+  const target = await shareContext.newPage();
+  const shareErrors = [];
+  target.on('pageerror', (err) => shareErrors.push(err.message));
+  await target.goto(origin + '/directory/marketing-seo/');
+  await toolsReady(target);
+  const button = target.getByRole('button', { name: 'Share with another app' });
+  assert.ok(await button.isVisible(), 'the share sheet button shows when navigator.share exists');
+  await button.focus();
+  await target.keyboard.press('Enter');
+  await target.waitForFunction(() => window.__shared.length === 1, null, { timeout: 5000 });
+  assert.deepEqual(await target.evaluate(() => window.__shared[0]), { title: 'Marketing skills', text: 'Marketing skills', url: origin + '/directory/marketing-seo/' });
+  for (const name of ['Share on X', 'Share on LinkedIn', 'Share in Messages']) assert.ok(await target.getByRole('link', { name }).isVisible(), name + ' is reachable');
+  assert.deepEqual(shareErrors, []);
+  await shareContext.close();
 });
 
 test('hub search filters by cost lane and capability, sorts by listed and updated, keeps URL state and tolerates old records', async () => {
