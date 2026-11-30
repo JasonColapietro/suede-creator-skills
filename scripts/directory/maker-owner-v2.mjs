@@ -52,7 +52,7 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
     || typeof store?.transact !== 'function' || typeof isModerator !== 'function') return null;
   const targets = new Map();
   for (const item of projects) {
-    if (item?.status === 'pending') continue;
+    if (item?.claims === false) continue;
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item?.id ?? '') || targets.has(item.id)) throw new Error('Invalid or duplicate maker listing ID');
     targets.set(item.id, Object.freeze({ id: item.id, kind: item.kind === 'skill' ? 'skill' : 'featured', name: item.name || item.id, repo: item.canonical_repo || item.repo || '', website: item.site || '', reviewUrl: /^directory\/reviews\/[a-zA-Z0-9._-]+\.md$/.test(item.review || '')
       ? 'https://github.com/JasonColapietro/suede-creator-skills/blob/main/' + item.review : null }));

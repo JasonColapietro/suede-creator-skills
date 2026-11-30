@@ -6,6 +6,7 @@ const projects = [
   { id: 'project-a', name: 'Alpha', repo: 'Owner/Repo', site: 'https://old.example' },
   { id: 'project-b', name: 'Beta', repo: 'Owner/Repo' },
   { id: 'pending', repo: 'Owner/Repo', status: 'pending' },
+  { id: 'held', repo: 'Owner/Repo', status: 'pending', claims: false },
 ];
 const valid = { id: 20, full_name: 'Owner/Repo', owner: { id: 10, type: 'User' }, private: false };
 const draft = { website: 'https://new.example.com/', socials: ['https://github.com/Owner'], statement: 'The maker statement.' };
@@ -35,7 +36,8 @@ test('misconfigured, explicitly disabled, or sibling site is fail-closed', () =>
 test('session and precise live listing required; read-only editorial content never prefills fields', async () => {
   const { s } = fixture();
   await expectError(s.get('bad', 'project-a'), 'sign_in_required');
-  await expectError(s.get('owner', 'pending'), 'listing_not_found');
+  await expectError(s.get('owner', 'held'), 'listing_not_found');
+  assert.equal((await s.get('owner', 'pending')).listing.id, 'pending');
   assert.deepEqual((await s.get('owner', 'project-a')).form, { website: '', socials: [], statement: '' });
   assert.equal((await s.get('owner', 'project-a')).listing.website, 'https://old.example');
 });

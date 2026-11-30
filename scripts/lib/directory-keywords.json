@@ -3104,14 +3104,14 @@
  "directory/featured/index.html": [
   "featured agent projects",
   "Kling AI Global agent workflows",
+  "Scrape Atlas agent workflows",
   "AIHOT agent workflows",
   "ASOScan agent workflows",
   "go-public agent workflows",
   "Nexscope Amazon Skills agent workflows",
   "Nexscope eCommerce Skills agent workflows",
   "deed.page agent workflows",
-  "Resume Tribunal agent workflows",
-  "Siebly Crypto Exchange API agent workflows"
+  "Resume Tribunal agent workflows"
  ],
  "directory/features/allowed-tools/index.html": [
   "declares tool permissions agent skills",
