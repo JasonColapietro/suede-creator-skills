@@ -52,13 +52,18 @@ test('state cookie, S256 verifier, fixed GitHub endpoints, opaque session and lo
   assert.match(start.headers.get('Set-Cookie'), /Secure; HttpOnly; SameSite=Lax/);
   const flow = cookie(start, '__Host-suede-maker-flow');
   const state = auth.searchParams.get('state');
-  assert.equal((await handle(req('action=callback&code=test&state=wrong', { headers: { cookie: flow } }))).status, 400);
+  const wrong = await handle(req('action=callback&code=test&state=wrong', { headers: { cookie: flow } }));
+  assert.equal(wrong.status, 303);
+  assert.equal(wrong.headers.get('Location'), '/maker/?signin=failed');
   const callback = () => handle(req('action=callback&code=test&state=' + state, { headers: { cookie: flow } }));
   const done = await callback();
   assert.equal(done.status, 303);
   assert.equal(done.headers.get('Location'), '/maker/?id=project-a');
   assert.equal(done.headers.get('Cache-Control'), 'no-store');
-  assert.equal((await callback()).status, 400);
+  const replay = await callback();
+  assert.equal(replay.status, 303);
+  assert.equal(replay.headers.get('Location'), '/maker/?signin=failed');
+  assert.equal(replay.headers.getSetCookie().some(value => value.startsWith('__Host-suede-maker-session=')), false);
   const session = cookie(done, '__Host-suede-maker-session');
   assert.equal(session.includes(providerToken), false);
   assert.equal([...sessions.keys()].includes(session.split('=')[1]), false);
@@ -78,9 +83,26 @@ test('rejects an over-scoped provider token without requesting identity or issui
   const start = await handle(req('action=sign-in&id=project-a'));
   const state = new URL(start.headers.get('Location')).searchParams.get('state');
   const failed = await handle(req('action=callback&code=test&state=' + state, { headers: { cookie: cookie(start, '__Host-suede-maker-flow') } }));
-  assert.equal(failed.status, 502);
+  assert.equal(failed.status, 303);
+  assert.equal(failed.headers.get('Location'), '/maker/?id=project-a&signin=failed');
   assert.equal(failed.headers.getSetCookie().some(value => value.startsWith('__Host-suede-maker-session=')), false);
   assert.equal(attempts, 1);
+});
+test('a cancelled GitHub sign-in returns to the listing without a session or token request', async () => {
+  const { handle, calls } = fixture();
+  const start = await handle(req('action=sign-in&id=project-a'));
+  const state = new URL(start.headers.get('Location')).searchParams.get('state');
+  const flow = cookie(start, '__Host-suede-maker-flow');
+  const cancelled = await handle(req('action=callback&error=access_denied&error_description=%3Cscript%3E&state=' + state, { headers: { cookie: flow } }));
+  assert.equal(cancelled.status, 303);
+  assert.equal(cancelled.headers.get('Location'), '/maker/?id=project-a&signin=failed');
+  assert.equal(cancelled.headers.getSetCookie().some(value => value.startsWith('__Host-suede-maker-session=')), false);
+  assert.ok(cancelled.headers.getSetCookie().some(value => value.startsWith('__Host-suede-maker-flow=;') && value.includes('Max-Age=0')));
+  assert.deepEqual(calls, []);
+  // The flow is single use: a later code for the same state cannot complete sign-in.
+  const late = await handle(req('action=callback&code=test&state=' + state, { headers: { cookie: flow } }));
+  assert.equal(late.headers.get('Location'), '/maker/?signin=failed');
+  assert.deepEqual(calls, []);
 });
 
 test('public repository lookup treats provider failures as unknown, not ownership revocation', async () => {

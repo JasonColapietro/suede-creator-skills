@@ -22,6 +22,7 @@
     for(const k of keys.slice(0,3)) if(v[k]&&(v[k].length>400||!publicHttps(v[k]))) errors[k]='Enter a public HTTPS link.';
     if(v.social1&&v.social2&&v.social1.replace(/\/$/,'')===v.social2.replace(/\/$/,'')) errors.social2='Use a different profile or leave this blank.';
     if(v.statement.length>320) errors.statement='Keep your statement to 320 characters.';
+    else if(/[<>]/.test(v.statement)) errors.statement='Use plain text without < or > characters.';
     return errors;
   };
   function advance(state,action,fields){
