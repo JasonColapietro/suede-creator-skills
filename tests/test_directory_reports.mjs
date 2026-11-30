@@ -45,10 +45,12 @@ test('every listed skill exports a verifiable report tied to the saved evidence 
       assert.equal(report.source.listing_update_sha256, digest(JSON.stringify(update)));
       assert.equal(report.source.previous_revision, repo.commit_sha);
     }
+    assert.equal(report.badges[0].kind, 'listed', 'every report lists the Suede Skills Directory shield first');
     for (const badge of report.badges) {
       const svg = read('docs' + new URL(badge.src).pathname);
       if (badge.kind === 'score') assert.ok(svg.includes(entry.score + ' / 100'));
-      if (entry.score < 80) assert.equal(badge.kind, 'listing');
+      if (badge.kind === 'listed') assert.match(svg, /Suede Skills Directory: Listed/);
+      if (entry.score < 80) assert.ok(['listed', 'listing'].includes(badge.kind));
     }
   }
 });

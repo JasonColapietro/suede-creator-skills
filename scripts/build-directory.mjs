@@ -17,7 +17,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
-import { SCORE_METHOD, qualityScore, scorePoints, letterGrade, listed, qualifies, badgePair, badgeMarkdown, badgeHtml, shieldSvg, listingTarget, promotionActive } from "./directory/badges.mjs";
+import { SCORE_METHOD, qualityScore, scorePoints, letterGrade, listed, qualifies, badgePair, badgeMarkdown, badgeHtml, shieldSvg, listingTarget, promotionActive, LISTED_SHIELD_PATH, LISTED_SHIELD_ALT, listedShield, listedShieldSvg, listedMarkdown, listedHtml } from "./directory/badges.mjs";
 import { featuredProjectsHtml, featuredProjects, directoryMembers, directoryMembersHtml, newestPublishedFirst, isPending, pendingStatusHtml } from "./directory/featured.mjs";
 import { parseGuide, renderGuideBody } from "./directory/editorial.mjs";
 import { fitSentences } from "./directory/metadata.mjs";
@@ -990,24 +990,18 @@ function badgeSvg(value) {
   };
 }
 
-function badgeBlock(here, { badgePath, value, target, heading, lede }) {
-  const { width } = badgeSvg(value);
-  const img = url(badgePath);
-  const alt = `${BADGE_LABEL}: ${value}`;
-  const md = `[![${alt}](${img})](${target})`;
-  const htmlSnippet = `<a href="${target}"><img src="${img}" alt="${alt}" height="20"></a>`;
+// The Suede Skills Directory listing shield: every listed project gets it at any
+// score, linked to its own listing. The grade and score shields add to it.
+function listedShieldContent(target, id = "listed") {
+  return `<p class="badge-preview"><a href="${target}"><img src="/${LISTED_SHIELD_PATH}" alt="${esc(LISTED_SHIELD_ALT)}" width="160" height="175" loading="lazy"></a></p>
+        <div class="snippet"><div class="snippet-head"><span>Website HTML</span><button type="button" class="snippet-copy" data-copy-target="${id}-html">Copy the listing shield</button></div><pre><code id="${id}-html">${esc(listedHtml(target))}</code></pre></div>
+        <div class="snippet"><div class="snippet-head"><span>README Markdown</span><button type="button" class="snippet-copy" data-copy-target="${id}-md">Copy the listing shield</button></div><pre><code id="${id}-md">${esc(listedMarkdown(target))}</code></pre></div>`;
+}
+function listedShieldBlock({ target, heading, lede }) {
   return `      <section class="panel badge-panel" id="badge" aria-labelledby="badge-title">
         <h2 id="badge-title">${heading}</h2>
         <p>${lede}</p>
-        <p class="badge-preview"><img src="${rel(here, badgePath)}" alt="${esc(alt)}" width="${width}" height="20"></p>
-        <div class="snippet">
-          <div class="snippet-head"><span>Markdown</span><button type="button" class="snippet-copy" data-copy-target="badge-md">Copy</button></div>
-          <pre><code id="badge-md">${esc(md)}</code></pre>
-        </div>
-        <div class="snippet">
-          <div class="snippet-head"><span>HTML</span><button type="button" class="snippet-copy" data-copy-target="badge-html">Copy</button></div>
-          <pre><code id="badge-html">${esc(htmlSnippet)}</code></pre>
-        </div>
+        ${listedShieldContent(target)}
       </section>`;
 }
 
@@ -1016,8 +1010,11 @@ function badgeBlock(here, { badgePath, value, target, heading, lede }) {
 function qualityBadgeContent(s, suffix = "") {
   if (!s.shielded) throw new Error(`${s.id} has no quality shields: only listed skills scoring 80–99 get them`);
   const id = `badge${suffix}`;
-  return `<div class="shield-pair">${badgePair(s).map((b) => `<a href="${listingTarget(s)}"><img src="${b.src.replace(BASE, "")}" alt="${esc(b.alt)}" width="160" height="175" loading="lazy"></a>`).join("")}</div>
-        <p>Choose the numeric badge, the letter badge, or both. Each links to this skill’s Suede listing; either valid linked badge can qualify for the feature offer.</p>
+  return `<h3>Suede Skills Directory listing shield</h3>
+        ${listedShieldContent(listingTarget(s), `listed${suffix}`)}
+        <h3>Suede Skill Check quality shields</h3>
+        <div class="shield-pair">${badgePair(s).map((b) => `<a href="${listingTarget(s)}"><img src="${b.src.replace(BASE, "")}" alt="${esc(b.alt)}" width="160" height="175" loading="lazy"></a>`).join("")}</div>
+        <p>Choose the numeric badge, the letter badge, or both, alongside the listing shield. Each links to this skill’s Suede listing; either valid linked quality badge can qualify for the feature offer.</p>
         <div class="snippet"><div class="snippet-head"><span>Website HTML</span><button type="button" class="snippet-copy" data-copy-target="${id}-html">Copy both badges</button></div><pre><code id="${id}-html">${esc(badgeHtml(s))}</code></pre></div>
         <div class="snippet"><div class="snippet-head"><span>README Markdown</span><button type="button" class="snippet-copy" data-copy-target="${id}-md">Copy both badges</button></div><pre><code id="${id}-md">${esc(badgeMarkdown(s))}</code></pre></div>`;
 }
@@ -1032,19 +1029,17 @@ function promotionOffer(here) {
 function improveBlock(here, s) {
   // Citations come from curated lists, not the author, so they are not suggested.
   const open = s.score_parts.filter((p) => p.points < p.max && p.id !== "adoption").sort((a, b) => b.max - b.points - (a.max - a.points) || a.label.localeCompare(b.label)).slice(0, 3);
-  return badgeBlock(here, {
-    badgePath: "directory/badge.svg",
-    value: "listed",
+  return listedShieldBlock({
     target: listingTarget(s),
     heading: `Show the listing and raise the score`,
-    lede: `${esc(displayName(s))} is listed with ${s.score}/100 · ${s.grade}. This badge links to its Suede listing. Skills scoring 80–99 add a numeric and a letter quality shield${open.length ? `; the largest open points for ${esc(displayName(s))} are ${listPhrase(open.map((p) => `${esc(p.label.toLowerCase())} (${p.max - p.points})`))}` : ""}. <a href="${rel(here, "directory/submit/")}#improve">Send your repository and the points you want to raise</a>, then request a fresh review after updating the skill.${publisherGuideLine(here)}`,
+    lede: `${esc(displayName(s))} is listed with ${s.score}/100 · ${s.grade}. The Suede Skills Directory shield links to its Suede listing. Skills scoring 80–99 add a numeric and a letter quality shield${open.length ? `; the largest open points for ${esc(displayName(s))} are ${listPhrase(open.map((p) => `${esc(p.label.toLowerCase())} (${p.max - p.points})`))}` : ""}. <a href="${rel(here, "directory/submit/")}#improve">Send your repository and the points you want to raise</a>, then request a fresh review after updating the skill.${publisherGuideLine(here)}`,
   });
 }
 const listingActions = '<div class="skill-actions listing-actions"><a class="button secondary" href="#badge">Get badges</a></div>';
 
 function qualityBadgeBlock(here, s) {
   if (!s.shielded) return improveBlock(here, s);
-  return `<section class="panel badge-panel" id="badge" aria-labelledby="badge-title"><h2 id="badge-title">Two badges for ${esc(displayName(s))}</h2>
+  return `<section class="panel badge-panel" id="badge" aria-labelledby="badge-title"><h2 id="badge-title">Three badges for ${esc(displayName(s))}</h2>
         ${qualityBadgeContent(s)}
         <p class="muted">Suede Certified on the shield refers to this published structural quality check. Security scan: not scanned. Read the <a href="${rel(here, "directory/methodology/")}">methodology</a>.</p>
         ${promotionOffer(here)}${publisherGuideLine(here) ? `\n        <p>${publisherGuideLine(here).trim()}</p>` : ""}</section>`;
@@ -1260,7 +1255,7 @@ function skillReport(s) {
     ...(NOTES[s.id]?.notice ? { service_notice: NOTES[s.id].notice, service_terms_url: NOTES[s.id].source } : {}),
     ...(s.install ? { install: s.install } : {}),
     security_scan_status: "not_scanned",
-    badges: s.shielded ? badgePair(s) : [{ kind: "listing", src: `${BASE}/${skillPath(s)}badge.svg`, alt: `${BADGE_LABEL}: listed` }],
+    badges: [listedShield(), ...(s.shielded ? badgePair(s) : [{ kind: "listing", src: `${BASE}/${skillPath(s)}badge.svg`, alt: `${BADGE_LABEL}: listed` }])],
   };
   return { ...report, report_version: createHash("sha256").update(JSON.stringify(report)).digest("hex") };
 }
@@ -1318,7 +1313,9 @@ function skillRow(here, s, { showRepo, showLicense = false }) {
   const badges = showRepo
     ? ""
     : !s.shielded
-      ? `<p><a href="${s.featured ? `${rel(here, skillPath(s))}#badge` : `${rel(here, "directory/submit/")}#improve`}">Improve this score</a></p>`
+      ? s.featured
+        ? `<p><a href="${rel(here, skillPath(s))}#badge">Get the listing shield and improve this score</a></p>`
+        : `<details class="row-badges"><summary>Get the listing shield</summary>${listedShieldContent(listingTarget(s), `listed-${s.slug}`)}</details><p><a href="${rel(here, "directory/submit/")}#improve">Improve this score</a></p>`
       : s.featured
         ? `<p><a href="${rel(here, skillPath(s))}#badge">Get badges</a></p>`
         : `<details class="row-badges"><summary>Get badges</summary>${qualityBadgeContent(s, `-${s.slug}`)}</details>`;
@@ -1968,14 +1965,12 @@ ${skillTable(here, r.skills, { id: "repo-skills", showRepo: false, caption: "ski
         <p>For ${esc(primary.lower)}, compare task fit first, then the score components, installation requirements and license. Two skills with the same score can earn their points in different ways; use their reports to see the difference.</p>
         <p><a href="${rel(here, catPath(r.primary))}">Compare ${esc(primary.lower)} skills across publishers</a> · <a href="${rel(here, "directory/compare/")}">Build a side-by-side comparison</a>.</p>
       </section>
-${badgeBlock(here, {
-  badgePath: `${here}badge.svg`,
-  value: "listed",
+${listedShieldBlock({
   target: url(here),
   heading: "Show the listing in your README",
   lede: r.skills.some((s) => s.shielded)
-    ? `This general badge links to the repository listing. For the two quality badges and feature offer, choose <b>Get badges</b> beside a skill below. Each skill keeps its own score and grade.`
-    : `This general badge links to the repository listing. Each skill keeps its own score and grade; skills scoring 80–99 add a numeric and a letter quality badge. Choose <b>Improve this score</b> in the skill table to request a fresh review.`,
+    ? `Every listed project gets the Suede Skills Directory shield at any score. This one links to the repository listing. For the two quality badges and feature offer, choose <b>Get badges</b> beside a skill below. Each skill keeps its own score and grade.`
+    : `Every listed project gets the Suede Skills Directory shield at any score. This one links to the repository listing. Each skill keeps its own score and grade; skills scoring 80–99 add a numeric and a letter quality badge. Choose <b>Improve this score</b> in the skill table to request a fresh review.`,
 })}
 ${promotionOffer(here)}
 ${campaignPanel(here, publisherClaim(here))}
@@ -2878,12 +2873,10 @@ ${servicesCta("hub", null, here)}
         <span class="florida-detail">County position derived from listed locations in The Manifest’s Florida AI Deployment directory.</span>
         <span class="florida-source">View ranking <span aria-hidden="true">↗</span></span>
       </a>
-${badgeBlock(here, {
-  badgePath: "directory/badge.svg",
-  value: "listed",
+${listedShieldBlock({
   target: DIR_URL,
   heading: "For skill authors: show your listing",
-  lede: `Every skill scoring 80–99 has two README shields: its numeric quality score and its A/B grade. Both link to its Suede listing. Find <b>Get badges</b> on a repository page or <b>README badge</b> on a full skill page. <a href="${rel(here, "directory/submit/")}">Request a listing</a> if your skill is not here yet, or <a href="${rel(here, CHECK_PATH)}">run the free Skill AI-visibility check</a> to see the points your skill can still earn.`,
+  lede: `Every listed skill, at any score, gets the Suede Skills Directory shield linked to its own listing. Skills scoring 80–99 add two README shields: the numeric quality score and the A/B grade. Find <b>Get badges</b> on a repository page or <b>README badge</b> on a full skill page. <a href="${rel(here, "directory/submit/")}">Request a listing</a> if your skill is not here yet, or <a href="${rel(here, CHECK_PATH)}">run the free Skill AI-visibility check</a> to see the points your skill can still earn.`,
 })}
 ${promotionOffer(here)}
 ${promotionSection(here, promoted)}
@@ -3070,7 +3063,7 @@ ${gradeRows}
       <section class="panel" aria-labelledby="authors-title">
         <h2 id="authors-title">Website and README badges for the feature offer</h2>
         <p>Some listings also show a separately labeled owner editorial rating. It does not replace the reproducible Skill Check score, change its component totals, or establish badge verification.</p>
-        <p>Skills scoring 80–${SCORE_CAP} receive separate numeric and A/B shields, each linking to their actual Suede listing. Scores from 90–${SCORE_CAP} and grade A use gold; scores from 80–89 and grade B use cool metallic styling. The Suede S remains the main mark on both shields. Every listed skill, at any score, keeps its listing badge, and its existing <code>badge.svg</code> and <code>score.svg</code> links keep working.</p>
+        <p>Skills scoring 80–${SCORE_CAP} receive separate numeric and A/B shields, each linking to their actual Suede listing. Scores from 90–${SCORE_CAP} and grade A use gold; scores from 80–89 and grade B use cool metallic styling. The Suede S remains the main mark on both shields. Every listed skill, at any score, gets the Suede Skills Directory listing shield linked to its listing, and its existing <code>badge.svg</code> and <code>score.svg</code> links keep working.</p>
         <p>Display the numeric or letter badge on your official website or in a repository or skill README. Link it to your Suede listing. Suede checks that the badge is visible and links to the right listing before activating a placement. An unverified request, no valid linked badge or failed fetch cannot activate promotion. Verification is checked again after a dataset refresh. Existing editorial full pages keep their separate rules.</p>
         ${promotionOffer(here)}
         <p><b>Scored below 80?</b> We welcome authors who want help improving their skills. Each full skill page lists its points by component. <a href="${rel(here, "directory/submit/")}#improve">Send your repository and the points you want to raise</a>, then request a new review after updating the skill.</p>
@@ -3196,12 +3189,10 @@ function renderSubmit() {
         <p>Choose <b>Request a fresh review</b> on the skill’s report or repository listing. The form carries the exact skill name and previous snapshot. Add the changed commit or pull request and the points you improved. Suede reviews requests by hand and rechecks accepted changes at a directory refresh.</p>
         <p>Each listing offers a downloadable JSON report with its snapshot date, report version, score breakdown and methodology. Source commit IDs appear when recorded by the refresh; older snapshots say when the revision was not recorded. External skills remain marked <b>not scanned</b>.</p>
       </section>
-${badgeBlock(here, {
-  badgePath: "directory/badge.svg",
-  value: "listed",
+${listedShieldBlock({
   target: DIR_URL,
   heading: "The directory badge",
-  lede: "Each listing has its own badge on its page. This general version links to the directory home.",
+  lede: "Every listing has the Suede Skills Directory shield on its page, linked to that listing. This general version links to the directory home.",
 })}
       <section class="panel" aria-labelledby="changes-title">
         <h2 id="changes-title">Corrections and removals</h2>
@@ -5055,6 +5046,7 @@ for (const s of data.skills) {
 files.set("directory/badges/grade-a.svg", shieldSvg(90, "grade"));
 files.set("directory/badges/grade-b.svg", shieldSvg(80, "grade"));
 files.set("directory/badge.svg", listingBadge);
+files.set(LISTED_SHIELD_PATH, listedShieldSvg());
 if (FEATURED_BADGE) files.set("directory/badges/featured.svg", badgeSvg("featured").svg);
 verifyInternalLinks();
 

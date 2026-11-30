@@ -100,7 +100,7 @@ class DirectoryInstallTests(unittest.TestCase):
     def test_quality_badges_security_and_schema_render_together(self):
         page = (self.root / 'docs/directory/fixture/skills/skill-0/index.html').read_text()
         self.assertIn(f'{self.score}/100 · A', page)
-        self.assertIn('Two badges for Suede Example Skills', page)
+        self.assertIn('Three badges for Suede Example Skills', page)
         self.assertIn('Security scan: not scanned.', page)
         self.assertIn('<dt>Verified third-party security scan report</dt><dd>No</dd>', page)
         # The feature offer renders its copy from directory/promotion.json.
@@ -129,7 +129,7 @@ class DirectoryInstallTests(unittest.TestCase):
         self.assertFalse((self.root / f'docs/directory/badges/score-{self.low_score}.svg').exists())
         page = (self.root / 'docs/directory/fixture/low/low-page/index.html').read_text()
         self.assertIn(f'{self.low_score}/100 · {self.low_grade}', page)
-        self.assertNotIn('Two badges for', page)
+        self.assertNotIn('Three badges for', page)
         self.assertNotIn('low-page/score.svg', page)
         self.assertIn('submit/#improve', page)
         self.assertIn('Points', page)

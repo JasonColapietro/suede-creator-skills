@@ -171,10 +171,10 @@ test('skills below 80 offer the improve route instead of quality badges', () => 
   const page = read(skillDir(low) + 'index.html');
   assert.ok(page.includes(`${low.score}/100 · ${low.grade}`));
   assert.ok(page.includes('submit/#improve'));
-  assert.ok(!page.includes('Two badges for'));
+  assert.ok(!page.includes('Three badges for'));
   assert.ok(!page.includes(`${low.slug}/score.svg`), 'no numeric shield snippet for a score below 80');
   const high = data.skills.find((s) => s.featured && s.score >= 80);
-  assert.ok(read(skillDir(high) + 'index.html').includes('Two badges for'));
+  assert.ok(read(skillDir(high) + 'index.html').includes('Three badges for'));
   // Repository rows: a row below 80 links to the improve route, never "Get badges".
   const row = data.skills.find((s) => !s.featured && s.score < 80);
   const repoPage = read(skillDir(row).replace(/[^/]+\/$/, '') + 'index.html');
@@ -230,3 +230,22 @@ test('search results show a shield only for scores of 80–99 and sort by score 
 
 // Growth surfaces extend the directory discovery contract.
 import './test_directory_growth.mjs';
+
+test('every listing, at any score, offers the Suede Skills Directory shield linked to that listing', async () => {
+  const { listedShieldSvg } = await import('../scripts/directory/badges.mjs');
+  assert.equal(read('docs/directory/badges/listed.svg'), listedShieldSvg());
+  const repos = new Set();
+  for (const skill of data.skills) {
+    const dir = skillDir(skill);
+    const fullPage = exists(dir + 'index.html');
+    const target = `https://skills.suedeai.ai/${dir.slice('docs/'.length)}`.replace(/[^/]+\/$/, fullPage ? `${skill.slug}/` : `#${skill.slug}`);
+    const md = `[![Suede Skills Directory: Listed](https://skills.suedeai.ai/directory/badges/listed.svg)](${target})`.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const page = read(fullPage ? dir + 'index.html' : dir.replace(/[^/]+\/$/, '') + 'index.html');
+    assert.ok(page.includes(md), `${skill.repo}/${skill.slug} has no listing shield snippet linked to ${target}`);
+    if (!fullPage) repos.add(dir.replace(/[^/]+\/$/, ''));
+  }
+  for (const repo of repos) assert.ok(read(repo + 'index.html').includes('badges/listed.svg'), `${repo} has no listing shield`);
+  const hub = read('docs/directory/badges/index.html');
+  assert.ok(hub.includes('The Suede Skills Directory shield for every listing'));
+  assert.ok(hub.includes('badges/listed.svg'));
+});

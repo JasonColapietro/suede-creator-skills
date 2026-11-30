@@ -67,6 +67,24 @@ export function badgeMarkdown(s) {
 export function badgeHtml(s) {
   return badgePair(s).map((b) => `<a href="${listingTarget(s)}"><img src="${b.src}" alt="${b.alt}" width="160" height="175"></a>`).join('\n');
 }
+// The Suede Skills Directory listing shield: one shared image every listed project
+// can show at any score. Its link, not its image, names the listing.
+export const LISTED_SHIELD_PATH = 'directory/badges/listed.svg';
+export const LISTED_SHIELD_ALT = 'Suede Skills Directory: Listed';
+export function listedShieldSvg() {
+  return fs.readFileSync(new URL('./badges/suede-directory-shield-listed.svg', import.meta.url), 'utf8');
+}
+export function listedShield() {
+  return { kind: 'listed', src: `${BASE}/${LISTED_SHIELD_PATH}`, alt: LISTED_SHIELD_ALT };
+}
+export function listedMarkdown(target) {
+  const b = listedShield();
+  return `[![${b.alt}](${b.src})](${target})`;
+}
+export function listedHtml(target) {
+  const b = listedShield();
+  return `<a href="${target}"><img src="${b.src}" alt="${b.alt}" width="160" height="175"></a>`;
+}
 export function shieldSvg(score, kind) {
   const grade = letterGrade(score);
   if (!['A', 'B'].includes(grade) || !['score', 'grade'].includes(kind)) throw new Error('A shield requires a qualifying score and badge kind');
