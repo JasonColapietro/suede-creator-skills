@@ -5,7 +5,7 @@
   "appierun/appie-mcp",
   "aws/agent-toolkit-for-aws",
   "browser-use/browser-use",
-  "costory-io/costory-finops-mcp-skills",
+  "costory-io/finops-skills",
   "cwong5/extra-caffeine-mcp",
   "geekflare/geekflare-skills",
   "github/awesome-copilot",
@@ -889,12 +889,6 @@
   "MetcalfSolutions/Satori": [
    "satori"
   ],
-  "costory-io/costory-finops-mcp-skills": [
-   "bigquery",
-   "cost-change-investigation",
-   "costory-finops",
-   "virtual-dimensions"
-  ],
   "cwong5/extra-caffeine-mcp": [
    "extra-caffeine-workflow"
   ],
@@ -1100,6 +1094,17 @@
    "x-brand-conversation-research",
    "youtube-sponsor-research",
    "youtube-video-evidence-brief"
+  ],
+  "costory-io/finops-skills": [
+   "bigquery",
+   "cost-change-investigation",
+   "costory-finops",
+   "virtual-dimensions",
+   "cost-allocation-audit",
+   "cloud-bill-jump",
+   "bigquery-cost-audit",
+   "llm-cost-allocation",
+   "ai-coding-spend-per-developer"
   ]
  },
  "skill_roots": {
@@ -1203,12 +1208,6 @@
   "MetcalfSolutions/Satori": [
    ".agents/skills/satori"
   ],
-  "costory-io/costory-finops-mcp-skills": [
-   "plugins/costory/skills/bigquery",
-   "plugins/costory/skills/cost-change-investigation",
-   "powers/costory/skills/costory-finops",
-   "plugins/costory/skills/virtual-dimensions"
-  ],
   "JasonColapietro/suede-creator-skills": [
    "skills"
   ],
@@ -1248,19 +1247,20 @@
    "skills/x-brand-conversation-research",
    "skills/youtube-sponsor-research",
    "skills/youtube-video-evidence-brief"
+  ],
+  "costory-io/finops-skills": [
+   "plugins/costory/skills/bigquery",
+   "plugins/costory/skills/cost-change-investigation",
+   "powers/costory/skills/costory-finops",
+   "plugins/costory/skills/virtual-dimensions",
+   "plugins/finops-skills/skills/cost-allocation-audit",
+   "plugins/finops-skills/skills/cloud-bill-jump",
+   "plugins/finops-skills/skills/bigquery-cost-audit",
+   "plugins/finops-skills/skills/llm-cost-allocation",
+   "plugins/finops-skills/skills/ai-coding-spend-per-developer"
   ]
  },
- "citations": {
-  "costory-io/costory-finops-mcp-skills": [
-   {
-    "source": "TensorBlock/awesome-mcp-servers",
-    "commit": "9d8b67f2f48143e3576452a30fbe0a6b1a51e1a6",
-    "path": "docs/cloud-platforms--services.md",
-    "target": "https://github.com/costory-io/costory-finops-mcp-skills",
-    "verified_at": "2026-10-22"
-   }
-  ]
- },
+ "citations": {},
  "language_exceptions": {
   "korey2028-prog/resume-claim-guard": [
    {

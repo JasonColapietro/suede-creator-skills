@@ -77,6 +77,12 @@ export function validateApplications(data) {
   }
   return data;
 }
+// Preserve the original issue #243 and its scope hash while resolving the renamed repo.
+function canonicalApplicationRepo(repo) {
+  const key = repo?.toLowerCase();
+  return key === 'costory-io/costory-finops-mcp-skills' ? 'costory-io/finops-skills' : key;
+}
+
 export function applicationStatus(app, decision = {}, { skills = [], editorial = {}, agents = [] } = {}) {
   if (Object.keys(decision).some(k => !['feature_id', 'review', 'scope_version'].includes(k))) throw new Error(`Unknown application decision field #${app.issue}`);
   const scope_changed = Boolean((decision.feature_id || decision.review) && decision.scope_version !== app.scope_version);
@@ -84,10 +90,10 @@ export function applicationStatus(app, decision = {}, { skills = [], editorial =
   const entries = [...(editorial.projects || []).map(p => ({...p, placement_label: 'Featured'})), ...(editorial.members || []).map(p => ({...p, placement_label: 'Directory member'}))];
   const feature = decision.feature_id ? entries.find(p => p.id === decision.feature_id) : null;
   if (decision.feature_id && !feature) throw new Error(`Missing application feature #${app.issue}`);
-  if (feature && (app.repo ? feature.repo?.toLowerCase() !== app.repo.toLowerCase() : publicSite(feature.site || '') !== publicSite(app.site || ''))) throw new Error(`Application feature repository mismatch #${app.issue}`);
+  if (feature && (app.repo ? canonicalApplicationRepo(feature.repo) !== canonicalApplicationRepo(app.repo) : publicSite(feature.site || '') !== publicSite(app.site || ''))) throw new Error(`Application feature repository mismatch #${app.issue}`);
   const review = decision.review || (feature?.status !== 'pending' ? feature?.review : null) || null;
   if (review && !/^directory\/reviews\/[A-Za-z0-9_.-]+\.md$/.test(review)) throw new Error(`Invalid application review #${app.issue}`);
-  const listed = app.kind === 'skill' && app.repo ? skills.filter(s => s.repo.toLowerCase() === app.repo.toLowerCase() && (app.scope === 'all' || app.scope?.includes(s.name))) : [];
+  const listed = app.kind === 'skill' && app.repo ? skills.filter(s => canonicalApplicationRepo(s.repo) === canonicalApplicationRepo(app.repo) && (app.scope === 'all' || app.scope?.includes(s.name))) : [];
   const agent = app.kind === 'agent' ? agents.find(a => (app.repo && a.repositoryUrl?.replace(/^https:\/\/github.com\//, '').replace(/\/$/,'').toLowerCase() === app.repo.toLowerCase()) || (app.site && publicSite(a.officialUrl || '') === publicSite(app.site))) : null;
   return { review, listed, agent, scope_changed, placement: feature ? { id: feature.id, label: feature.placement_label, pending: feature.status === 'pending' } : null };
 }

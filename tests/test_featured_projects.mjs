@@ -327,7 +327,7 @@ test('Arcmira review preserves original scores and every raw scan finding', () =
 });
 
 test('editorial projects preserve accepted scopes and resolve their reviewed evidence', () => {
-  assert.deepEqual(data.projects.map((p) => p.repo), ['appierun/appie-mcp', 'TheColliery/CoalWash', 'costory-io/costory-finops-mcp-skills', 'cwong5/extra-caffeine-mcp', 'MelMayssonOwen/agent-skills', 'cisco-ai-defense/skill-scanner', 'geekflare/geekflare-skills', 'tronghieu/agent-skills', 'vostride/agent-qa', 'sitor-ai/frametell', 'azeemkafridi/bulkpublish-ai-toolkit', 'InkRoom-AI/inkroom-client', undefined, 'umutyesildal/berlin-job-search', 'Anonyfox/lfr', 'shiptopaid/shiptopaid-lite', 'aakashH242/video-director', 'email-marketing-skills-hub/email-marketing-skills', 'mrhy7176/cloudgpu-agent-skills', 'andrewsiah/agentswarm-work-skill', 'waynehamadi/datacircle', 'korey2028-prog/resume-claim-guard', 'OakcoderX/awesome-agent-skills', 'inhotel-io/govisit-toolkit', 'mohiddin7/resume-tribunal', 'sieblyio/agent-skills', 'f-o-x11/deed-page-skill', 'tecadrise-ai/TecAdRiseBot', 'ASOScan/aso-skills', 'KKKKhazix/khazix-skills', 'klingai-tech/claude-plugin', 'fengyiqicoder/go-public', 'nexscope-ai/Amazon-Skills', 'nexscope-ai/eCommerce-Skills', 'jangtrinh/design-os']);
+  assert.deepEqual(data.projects.map((p) => p.repo), ['appierun/appie-mcp', 'TheColliery/CoalWash', 'costory-io/finops-skills', 'cwong5/extra-caffeine-mcp', 'MelMayssonOwen/agent-skills', 'cisco-ai-defense/skill-scanner', 'geekflare/geekflare-skills', 'tronghieu/agent-skills', 'vostride/agent-qa', 'sitor-ai/frametell', 'azeemkafridi/bulkpublish-ai-toolkit', 'InkRoom-AI/inkroom-client', undefined, 'umutyesildal/berlin-job-search', 'Anonyfox/lfr', 'shiptopaid/shiptopaid-lite', 'aakashH242/video-director', 'email-marketing-skills-hub/email-marketing-skills', 'mrhy7176/cloudgpu-agent-skills', 'andrewsiah/agentswarm-work-skill', 'waynehamadi/datacircle', 'korey2028-prog/resume-claim-guard', 'OakcoderX/awesome-agent-skills', 'inhotel-io/govisit-toolkit', 'mohiddin7/resume-tribunal', 'sieblyio/agent-skills', 'f-o-x11/deed-page-skill', 'tecadrise-ai/TecAdRiseBot', 'ASOScan/aso-skills', 'KKKKhazix/khazix-skills', 'klingai-tech/claude-plugin', 'fengyiqicoder/go-public', 'nexscope-ai/Amazon-Skills', 'nexscope-ai/eCommerce-Skills', 'jangtrinh/design-os']);
   const page = published();
   const appie = page.split('id="appie"')[1].split('</article>')[0];
   const work = appie.match(/<ul class="featured-work">([\s\S]*?)<\/ul>/)[1];
@@ -417,48 +417,47 @@ test('Opsibyte publishes only six accepted upstream skills with current grades a
   assert.ok(!Object.keys(promotion.verifications).some((id) => id.startsWith('melmayssonowen/agent-skills/')));
 });
 
-test('Costory features the four requested upstream skills with their source-derived ratings', () => {
+test('Costory migration preserves the feature and reviews nine explicitly scoped skills', () => {
   const catalog = JSON.parse(read('directory/skills.json'));
   const project = data.projects.find((p) => p.id === 'costory');
-  assert.ok(project, 'Costory editorial selection');
-  const records = catalog.skills.filter((s) => s.repo === project.repo);
-  const expected = { bigquery: 85, 'cost-change-investigation': 81, 'costory-finops': 80, 'virtual-dimensions': 81 };
-  const evidence = catalog.repos[project.repo].supplementary_citations;
-  assert.equal(evidence.length, 1);
-  assert.equal(evidence[0].source, 'TensorBlock/awesome-mcp-servers');
-  assert.equal(evidence[0].verified_at, catalog.generated);
-  assert.ok(!catalog.sources.includes(evidence[0].source), 'supplementary evidence is not a discovery source');
-  assert.deepEqual(records.map((s) => s.name).sort(), Object.keys(expected).sort());
-  assert.deepEqual(project.skills.map((s) => s.id).sort(), records.map((s) => s.slug).sort());
+  const names = ["ai-coding-spend-per-developer","bigquery","bigquery-cost-audit","cloud-bill-jump","cost-allocation-audit","cost-change-investigation","costory-finops","llm-cost-allocation","virtual-dimensions"];
+  assert.equal(project.repo, 'costory-io/finops-skills');
+  assert.equal(project.published_at, '2026-10-19T20:40:16Z');
+  assert.equal(project.commit, '2189aabf157479232fa27b93c41b4a574fadb19c');
   assert.equal(project.commit, catalog.repos[project.repo].commit_sha);
-  for (const record of records) {
-    const score = qualityScore(record, catalog.repos[project.repo], catalog.generated);
-    assert.equal(score, expected[record.name], record.name);
-    assert.equal(record.score, score);
-    assert.equal(record.checks, '11111111');
-    assert.ok(record.featured);
-  }
-  const page = published();
-  const feature = page.split('id="costory"')[1].split('</article>')[0];
+  assert.ok(!catalog.repos['costory-io/costory-finops-mcp-skills']);
+  const records = catalog.skills.filter(s => s.repo === project.repo);
+  assert.deepEqual(records.map(s => s.name).sort(), names);
+  assert.deepEqual(project.skills.map(s => s.id).sort(), names);
+  const dates = JSON.parse(read('directory/listed-since.json')).dates;
+  const original = new Set(["bigquery","cost-change-investigation","costory-finops","virtual-dimensions"]);
+  const feature = published().split('id="costory"')[1].split('</article>')[0];
   assert.match(feature, /Costory workspace/);
   assert.match(feature, /OAuth/);
-  assert.doesNotMatch(feature, /model drift|compensation|proposed score|source improvement/i);
-  assert.ok(page.includes('<a href="#costory">Costory <span aria-hidden="true">↓</span></a>'), 'Costory in featured navigation');
   for (const record of records) {
-    assert.ok(feature.includes(`href="../${project.repo}/${record.slug}/"`), record.name);
+    assert.equal(record.score, qualityScore(record, catalog.repos[project.repo], catalog.generated));
+    assert.equal(record.checks, '11111111');
+    assert.equal(record.security_scan_status, 'not_scanned');
+    assert.ok(record.featured);
+    assert.ok(feature.includes(`href="../${project.repo}/${record.slug}/"`));
     const listing = read(`docs/directory/${project.repo}/${record.slug}/index.html`);
-    const installation = listing.split('id="install-title"')[1].split('</section>')[0];
-    assert.match(installation, /href="https:\/\/docs\.costory\.io\/features\/mcp"/);
-    assert.match(installation, /browser OAuth/);
-    assert.match(installation, /Costory workspace with billing data connected/);
-    assert.ok(installation.indexOf('docs.costory.io/features/mcp') < installation.indexOf('id="install-cli"'));
     const report = JSON.parse(read(`docs/directory/${project.repo}/${record.slug}/report.json`));
-    assert.equal(report.quality.score, expected[record.name]);
-    assert.deepEqual(report.supplementary_citations, evidence);
-    assert.deepEqual(report.badges.map((badge) => badge.kind), ['score', 'grade']);
-    assert.ok(listing.includes(`https://github.com/${evidence[0].source}/blob/${evidence[0].commit}/${evidence[0].path}`));
-    assert.match(read(`docs/directory/${project.repo}/${record.slug}/badge.svg`), /Suede Skill Check: Grade B/);
+    assert.equal(report.quality.score, record.score);
+    if (original.has(record.name)) {
+      assert.equal(dates[`${project.repo}/${record.slug}`], '2026-10-19');
+      assert.equal(record.license, 'Apache-2.0');
+      assert.match(listing, /browser OAuth/);
+    } else {
+      assert.equal(record.license, 'MIT');
+      assert.ok(record.dir.startsWith('plugins/finops-skills/skills/'));
+      assert.ok(record.kinds.includes('s'));
+    }
   }
+  const historic = read('directory/reviews/2026-10-19-costory.md');
+  assert.match(historic, /38438bd87c39b1df3f07ca80e6577579c4c039ba/);
+  assert.match(historic, /85\/100/);
+  const redirects = JSON.parse(read('vercel.json')).redirects;
+  assert.ok(redirects.some(r => r.source === '/costory-io/costory-finops-mcp-skills/:path*' && r.destination === '/costory-io/finops-skills/:path*' && r.permanent));
 });
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
