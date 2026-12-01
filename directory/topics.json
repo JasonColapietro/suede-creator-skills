@@ -2644,7 +2644,7 @@
     "devops-cloud"
    ],
    "exclude": [
-    "costory-io/costory-finops-mcp-skills/bigquery",
+    "costory-io/finops-skills/bigquery",
     "getsentry/skills/doc-coauthoring",
     "jeffallan/claude-skills/shopify-expert"
    ],
@@ -3832,7 +3832,7 @@
     "data-databases"
    ],
    "exclude": [
-    "costory-io/costory-finops-mcp-skills/bigquery",
+    "costory-io/finops-skills/bigquery",
     "swarmclawai/swarmclaw/coding-agent",
     "nowork-studio/NotFair/gemini",
     "sanjay3290/ai-skills/grok-build",

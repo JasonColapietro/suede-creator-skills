@@ -9,7 +9,9 @@ import catalog from '../directory/featured-projects.json' with { type: 'json' };
 
 import searchIndex from '../docs/directory/search-index.json' with { type: 'json' };
 
-const claimId = entry => 'skill-' + createHash('sha256').update(entry.id).digest('hex');
+import inclusions from '../directory/inclusions.json' with { type: 'json' };
+
+const claimId = entry => 'skill-' + createHash('sha256').update(inclusions.original_claim_paths[entry.id] || entry.id).digest('hex');
 const enabled = {
   SUEDE_SITE: 'directory', MAKER_V2_ENABLED: 'true', MAKER_V2_FEATURED_LINKS: 'true', MAKER_V2_ORIGIN: NEW,
   MAKER_V2_DB_URL: 'https://fixture.supabase.co', MAKER_V2_DB_SECRET_KEY: 'sb_secret_' + randomBytes(24).toString('base64url'),

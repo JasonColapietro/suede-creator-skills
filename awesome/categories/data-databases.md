@@ -6,7 +6,7 @@
 
 Skills for SQL, databases, vector stores, analytics and data pipelines. Several are published by the database vendors, so the agent queries, migrates and tunes with the vendor's own conventions.
 
-**180 accepted skills · 29 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v2** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**181 accepted skills · 29 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v2** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **66–95 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=data-databases&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -18,7 +18,7 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [cloudflare/skills](#cloudflare--skills)
-- [costory-io/costory-finops-mcp-skills](#costory-io--costory-finops-mcp-skills)
+- [costory-io/finops-skills](#costory-io--finops-skills)
 - [eduardo-sl/go-agent-skills](#eduardo-sl--go-agent-skills)
 - [firebase/skills](#firebase--skills)
 - [firecrawl/skills](#firecrawl--skills)
@@ -91,14 +91,15 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 
 - **78/100 · C** · [basin](https://github.com/cloudflare/skills/blob/main/skills/basin/SKILL.md): Builds and troubleshoots Cloudflare Basin analytics workflows with Basin Pipelines, Catalog, and SQL, such as streaming data into R2 Iceberg tables and querying them. [Suede](https://skills.suedeai.ai/directory/cloudflare/skills/basin/)
 
-<a id="costory-io--costory-finops-mcp-skills"></a>
+<a id="costory-io--finops-skills"></a>
 
-## costory-io/costory-finops-mcp-skills
+## costory-io/finops-skills
 
-[Repository](https://github.com/costory-io/costory-finops-mcp-skills) · Publisher: [costory-io](https://github.com/costory-io) · [Suede listing](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/)
+[Repository](https://github.com/costory-io/finops-skills) · Publisher: [Costory](https://github.com/costory-io) · [Suede listing](https://skills.suedeai.ai/directory/costory-io/finops-skills/)
 
-- **85/100 · B** · [bigquery](https://github.com/costory-io/costory-finops-mcp-skills/blob/main/plugins/costory/skills/bigquery/SKILL.md): Investigate BigQuery compute and storage costs, compare billing models, and map spend through the hosted Costory MCP. [Suede](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/bigquery/)
-- **81/100 · B** · [virtual-dimensions](https://github.com/costory-io/costory-finops-mcp-skills/blob/main/plugins/costory/skills/virtual-dimensions/SKILL.md): Create and preview custom cost-allocation dimensions with ordered CEL rules, leftover analysis and overlap checks. [Suede](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/virtual-dimensions/)
+- **85/100 · B** · [bigquery](https://github.com/costory-io/finops-skills/blob/main/plugins/costory/skills/bigquery/SKILL.md): Investigate BigQuery compute and storage costs, compare billing models, and map spend through the hosted Costory MCP. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/bigquery/)
+- **83/100 · B** · [bigquery-cost-audit](https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/skills/bigquery-cost-audit/SKILL.md): Rank repeated queries, storage billing choices, slot commitments and backup tables by estimated monthly impact. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/bigquery-cost-audit/)
+- **81/100 · B** · [virtual-dimensions](https://github.com/costory-io/finops-skills/blob/main/plugins/costory/skills/virtual-dimensions/SKILL.md): Create and preview custom cost-allocation dimensions with ordered CEL rules, leftover analysis and overlap checks. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/virtual-dimensions/)
 
 <a id="eduardo-sl--go-agent-skills"></a>
 

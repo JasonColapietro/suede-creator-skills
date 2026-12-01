@@ -17,6 +17,25 @@ test("every /directory URL 301s to the same path on suedeai.directory, from eith
   assert.equal(vercel.outputDirectory, "dist/out");
 });
 
+test("Costory's former collection, listings, reports and embedded badges resolve after the rename", () => {
+  const former = "costory-io/costory-finops-mcp-skills";
+  const current = "costory-io/finops-skills";
+  const routes = ["", "badge.svg", "collection.json"];
+  for (const slug of ["bigquery", "cost-change-investigation", "costory-finops", "virtual-dimensions"]) {
+    for (const file of ["", "badge.svg", "score.svg", "report.json"]) routes.push(`${slug}/${file}`);
+  }
+  for (const prefix of ["/", "/directory/"]) {
+    const rule = vercel.redirects.find(r => r.source === `${prefix}${former}/:path*`);
+    assert.ok(rule?.permanent);
+    for (const suffix of routes) {
+      const target = new URL(rule.destination.replace(":path*", suffix));
+      assert.equal(target.href, `${NEW}/${current}/${suffix}`);
+      const file = `../docs/directory${target.pathname}${target.pathname.endsWith("/") ? "index.html" : ""}`;
+      assert.ok(fs.existsSync(new URL(file, import.meta.url)), file);
+    }
+  }
+});
+
 test("links into the directory move to the new host; other links stay", () => {
   assert.equal(toDirectoryHost("directory/obra/superpowers/", `${OLD}/index.html`), `${NEW}/obra/superpowers/`);
   assert.equal(toDirectoryHost("/directory/", `${OLD}/skills/x.html`), `${NEW}/`);

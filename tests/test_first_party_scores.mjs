@@ -107,12 +107,13 @@ test('first-party reports and retained source inventories describe the exact rev
   }
   // The integrated README includes the current catalog and keywords. COPY.md
   // advertises the same count, and LICENSE retains the updated holder.
-  // Only the launch review branch opts out of Vercel deployments. Removing
-  // that exact line must recover the bytes in the historical source receipt.
-  const reviewBranchRule = '  "git": { "deploymentEnabled": { "review/open-geo-launch-demo": false } },\n';
-  assert.equal(sha256(read('vercel.json').replace(reviewBranchRule, '')), expected['vercel.json']);
+  // Strip only the launch branch rule and the two Costory redirects to recover the pinned configuration.
+  const originalRoutes = read('vercel.json').split('\n').filter(line =>
+    !line.includes('"review/open-geo-launch-demo"') && !line.includes('/costory-io/costory-finops-mcp-skills/:path*')
+  ).join('\n');
+  assert.equal(sha256(originalRoutes), expected['vercel.json']);
   const postPin = {
-    "vercel.json": "2580c27e71160c735f40e6c5e349a66cc38b12e27124349eaa4d2c866ace972a",
+    "vercel.json": "39df3b17e064f9bec4ba645a5cc3f564ffa0fdc3f8027040e219e99f2722cc91",
     LICENSE: "390c500d0f8982eb7da3e40aa2c69568c633e0bf248ba2e3f00d093afd0706a1",
     "COPY.md": "03a6ccf9b75a44181d56636419515f4862c0b31a950da9de3025a1d814326844",
     // 2026-11-29: the listings block dropped the dead HOL registry entry.
