@@ -19,7 +19,12 @@ inclusions_path = Path(__file__).resolve().parents[2] / "directory" / "inclusion
 inclusions = json.load(open(inclusions_path)) if inclusions_path.exists() else {}
 SOURCE_ROOTS = {repo.lower(): roots for repo, roots in inclusions.get("skill_roots", {}).items()}
 
-lists_by_repo = {c["repo"]: c["lists"] for c in CANDIDATES}
+# Preserve discovery credit if a curated README still links to the old name.
+lists_by_repo = collections.defaultdict(set)
+for candidate in CANDIDATES:
+    repo = candidate["repo"]
+    canonical = inclusions.get("repository_aliases", {}).get(repo, repo)
+    lists_by_repo[canonical].update(candidate["lists"])
 # The lists spell owner/repo the way GitHub does ("NVIDIA/skills"); keys are lowercase.
 case_by_repo = {c["repo"]: c.get("case") or c["repo"] for c in CANDIDATES}
 
@@ -390,7 +395,7 @@ def main():
                     "branch": branch,
                     "commit_date": commit_date,
                     "commit_sha": sha,
-                    "lists": lists_by_repo.get(slug, []),
+                    "lists": sorted(lists_by_repo.get(slug, [])),
                 })
                 out.append(rec)
     json.dump(out, open(OUT, "w"), indent=1)

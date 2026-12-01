@@ -16,7 +16,9 @@ candidates = json.load(open(sys.argv[1]))
 voltagent = open(sys.argv[2], encoding="utf-8", errors="ignore").read()
 
 SKIP = {"user-attachments/assets"}
-accepted = {repo.strip().lower() for repo in json.load(open(sys.argv[3])).get("repositories", [])} if len(sys.argv) > 3 else set()
+inclusions = json.load(open(sys.argv[3])) if len(sys.argv) > 3 else {}
+accepted = {repo.strip().lower() for repo in inclusions.get("repositories", [])}
+aliases = inclusions.get("repository_aliases", {})
 
 
 def wanted(repo):
@@ -35,6 +37,7 @@ if len(sys.argv) > 3:
 
 seen = []
 for r in repos:
+    r = aliases.get(r, r)
     if wanted(r) and r not in seen:
         seen.append(r)
 print("\n".join(seen))

@@ -96,7 +96,7 @@
       "id": "costory",
       "published_at": "2026-10-19T20:40:16Z",
       "name": "Costory",
-      "repo": "costory-io/costory-finops-mcp-skills",
+      "repo": "costory-io/finops-skills",
       "kind": "Hosted MCP \u00b7 Four FinOps skills",
       "license": "Apache-2.0",
       "headline": "Understand your cloud bill and choose the next action.",

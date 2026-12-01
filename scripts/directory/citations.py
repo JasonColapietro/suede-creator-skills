@@ -37,7 +37,11 @@ def receipts(inclusions, generated=None):
                 raise ValueError(f"Invalid citation document path: {path}")
             if not SHA.fullmatch(entry["commit"]):
                 raise ValueError(f"Invalid citation revision: {source}")
-            if entry["target"].lower() != f"https://github.com/{target}".lower():
+            # A cited document can keep the old URL after a reviewed repository rename.
+            cited = entry["target"].removeprefix("https://github.com/").lower()
+            aliases = inclusions.get("repository_aliases", {})
+            if (not entry["target"].startswith("https://github.com/") or not REPO.fullmatch(cited)
+                    or aliases.get(cited, cited) != target.lower()):
                 raise ValueError(f"Citation target mismatch: {target}")
             verified = dt.date.fromisoformat(entry["verified_at"]).isoformat()
             if generated is not None and verified != generated:
@@ -88,8 +92,14 @@ def visible_links(body):
 def verify(inclusions, generated):
     refreshed = copy.deepcopy(inclusions)
     revisions = {}
-    for entries in receipts(refreshed).values():
+    for target, entries in receipts(refreshed).items():
         for entry in entries:
+            cited = entry["target"].removeprefix("https://github.com/")
+            if cited.lower() != target:
+                with urllib.request.urlopen(f"https://api.github.com/repos/{cited}", timeout=30) as response:
+                    canonical = json.load(response)["full_name"]
+                if canonical.lower() != target:
+                    raise ValueError(f"Cited repository no longer resolves to {target}: {cited}")
             source = entry["source"]
             if source not in revisions:
                 revisions[source] = current_revision(source)

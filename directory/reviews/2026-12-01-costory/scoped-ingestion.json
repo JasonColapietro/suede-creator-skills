@@ -1,0 +1,40 @@
+{
+  "previous_repository": "costory-io/costory-finops-mcp-skills",
+  "repository": "costory-io/finops-skills",
+  "github_repository_id": 1186372172,
+  "assessment_date": "2026-12-01",
+  "source_revision": "2189aabf157479232fa27b93c41b4a574fadb19c",
+  "previous_snapshot_id": "b229b6ed874834ca8331571d98730287",
+  "new_snapshot_id": "4a6421390f124349b7bcc3b787c982de",
+  "added_skills": [
+    "costory-io/finops-skills/ai-coding-spend-per-developer",
+    "costory-io/finops-skills/bigquery-cost-audit",
+    "costory-io/finops-skills/cloud-bill-jump",
+    "costory-io/finops-skills/cost-allocation-audit",
+    "costory-io/finops-skills/llm-cost-allocation"
+  ],
+  "unchanged_other_skills": 3964,
+  "unchanged_other_repositories": 176,
+  "unchanged_records_sha256": "047bd862091707b16169b5ba32e7b4a8ec044ac8b6da8bc8ee90411a4fdc7c57",
+  "discovery_list_revisions": {
+    "BehiSecc/awesome-claude-skills": "adf99015a0ad4dac11711c261f0f9b433e4215e7",
+    "ComposioHQ/awesome-claude-skills": "be2a406907dbc61b73e6827ded415c96139d13a2",
+    "VoltAgent/awesome-agent-skills": "e299ea59dfc94372b4d779c1de4fe98424a27782",
+    "heilcheng/awesome-agent-skills": "e683b1a8632cf7b30642161528c27d74ef63c973",
+    "hesreallyhim/awesome-claude-code": "f43c3942eeb066f23f23bb1bdfcc446a7b365eaf",
+    "karanb192/awesome-claude-skills": "4debdae27862d809e84f8e01a7e997b59201c664",
+    "skillmatic-ai/awesome-agent-skills": "cdf5ae3ff506e6f3737122bb9d24ac7d727cb6a0",
+    "travisvn/awesome-claude-skills": "1da55aa810f206d3fe2005e7e3989b15a275d942"
+  },
+  "supplementary_citations": [
+    {
+      "source": "TensorBlock/awesome-mcp-servers",
+      "commit": "2abde3a2e2526296ad973e59ff17bcf376841fbc",
+      "path": "docs/cloud-platforms--services.md",
+      "target": "https://github.com/costory-io/costory-finops-mcp-skills",
+      "verified_at": "2026-12-01"
+    }
+  ],
+  "security_scan_status": "not_scanned",
+  "runtime_tested": false
+}

@@ -1,6 +1,7 @@
 """Supplementary citations need current, exact links and reproducible receipts."""
 import copy
 import importlib.util
+import io
 from pathlib import Path
 import unittest
 from unittest.mock import patch
@@ -50,6 +51,22 @@ class CitationTests(unittest.TestCase):
             with self.subTest(body=body):
                 self.assertEqual(citations.visible_links(body), [])
         self.assertEqual(citations.visible_links(f"```\nliteral\n```\n- {link}"), [self.entry["target"]])
+
+    def test_renamed_repository_citation_requires_the_original_url_and_current_identity(self):
+        self.inclusions["repository_aliases"] = {"publisher/former": "publisher/skills"}
+        self.entry["target"] = "https://github.com/publisher/former"
+        body = f"- [Skill]({self.entry['target']})"
+        for canonical in ("publisher/skills", "publisher/another"):
+            with self.subTest(canonical=canonical), patch.object(citations, "current_revision", return_value="b" * 40), \
+                    patch.object(citations, "fetch_document", return_value=body), \
+                    patch.object(citations.urllib.request, "urlopen",
+                                 return_value=io.StringIO('{"full_name":"' + canonical + '"}')):
+                if canonical == "publisher/skills":
+                    receipt = citations.verify(self.inclusions, "2026-12-01")["citations"][canonical][0]
+                    self.assertEqual(receipt["target"], self.entry["target"])
+                else:
+                    with self.assertRaisesRegex(ValueError, "no longer resolves"):
+                        citations.verify(self.inclusions, "2026-12-01")
 
     def test_self_citations_duplicate_sources_and_invalid_receipts_are_rejected(self):
         for change in ({"source": "publisher/awesome"}, {"path": "../README.md"},
