@@ -752,3 +752,14 @@ test('a featured project pin must be exactly true', () => {
     assert.throws(() => featured.featuredProjects(copy), /Invalid featured project: kling-global/);
   }
 });
+
+test('ASOScan feature links to the verified correction and distinguishes keyless skills', () => {
+  const project = data.projects.find((item) => item.id === 'asoscan');
+  assert.equal(project.commit, '9981e4e96fd36983dccb1c768191393cdd06a789');
+  assert.equal(project.site, 'https://asoscan.com/');
+  const card = cardOf(published(), 'asoscan');
+  assert.match(card, /ASO Fundamentals and ASOScan Setup work without an API key/);
+  assert.match(card, /href="https:\/\/asoscan\.com\/"/);
+  assert.match(card, /Reviewed source <code>9981e4e<\/code>/);
+  assert.doesNotMatch(card, /Owners can resolve conflicting credit guidance/);
+});
