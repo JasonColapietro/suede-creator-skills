@@ -36,6 +36,7 @@ export const SEO_KEYWORDS = {
     "open source agent skills",
     "Suede Skills",
   ],
+  "open-geo/index.html": ["SEO GEO and AEO skills", "technical SEO audit", "source HTML audit", "Open GEO"],
   "guide.html": [
     "claude code skills guide",
     "claude code skills tutorial",

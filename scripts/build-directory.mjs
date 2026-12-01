@@ -2728,11 +2728,9 @@ ${board(here, p.rows, p.metric, 10)}
   const pluginsKind = KINDS.find((k) => k.id === "plugins");
   const openGeo = pluginsKind && kindEntries(pluginsKind).find((e) => e.id === "open-geo");
   const openGeoHtml = openGeo ? `      <section class="panel home-spotlight" aria-labelledby="open-geo-title" data-spotlight="open-geo">
-        <p class="svc-kicker">New from Suede</p>
-        <h2 id="open-geo-title">Open GEO: get cited by ChatGPT, Perplexity and Google AI Overviews</h2>
-        <p>23 free, open-source skills for generative engine optimization, AI SEO, answer engine optimization and technical SEO audits. These are the same skills Suede uses for 6-figure contracts.</p>
-        <pre><code>${esc(openGeo.install)}</code></pre>
-        <p class="spotlight-actions"><a class="button" href="${esc(openGeo.url)}" target="_blank" rel="noopener">Get Open GEO on GitHub</a> <a class="button secondary" href="${rel(here, kindPath(pluginsKind))}#${esc(openGeo.id)}">See it in Plugins</a></p>
+        <h2 id="open-geo-title">Catch a changed search directive with Open GEO</h2>
+        <p>When Suede archived a page, its HTML changed from indexable by default to an explicit noindex. Compare the two versions with the same SEO audit and inspect the directive that changed.</p>
+        <p class="spotlight-actions"><a class="button" href="${rel(here, kindPath(pluginsKind))}#${esc(openGeo.id)}">See the Open GEO demo</a></p>
       </section>` : "";
   const featuredNewest = newestPublishedFirst(EDITORIAL.projects.filter((p) => !isPending(p))).slice(0, 3);
   const featuredHtml = `      <section class="panel" aria-labelledby="featured-strip-title">
@@ -4528,7 +4526,9 @@ function renderKind(k) {
     : `Entries are added by hand from their publisher's repository, checked to exist on ${longDate(KINDS_UPDATED)}, and described from what the publisher documents.`;
   const entryHtml = (e) => `          <article class="kind-entry" id="${esc(e.id)}">
             <div><h3><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.name)}</a></h3><p class="kind-meta">${esc(e.repo || new URL(e.url).hostname)}${e.license ? ` &middot; ${esc(e.license)}` : ""}</p><p>${esc(e.summary)}</p></div>
-            <div class="kind-side"><span class="status-chip${e.official ? " is-official" : ""}">${e.official ? "Official publisher" : "Community"}</span><span>Listed, not graded</span>${e.repo ? `<a href="https://github.com/${esc(e.repo)}" target="_blank" rel="noopener">GitHub</a>` : ""}</div>
+            <div class="kind-side"><span class="status-chip${e.official ? " is-official" : ""}">${e.official ? "Official publisher" : "Community"}</span><span>Listed, not graded</span>${e.repo ? `<a href="https://github.com/${esc(e.repo)}" target="_blank" rel="noopener">GitHub</a>` : ""}</div>${e.demo ? `
+            <figure class="kind-demo"><img src="${esc(rel(here, e.demo.image))}" alt="${esc(e.demo.alt)}" width="880" height="880" loading="lazy" decoding="async"><figcaption>${esc(e.demo.caption)}</figcaption></figure>
+            <div class="kind-links"><a class="button" href="${esc(e.demo.quickstart)}">Open the audit quickstart</a></div>` : ""}
 ${e.install ? `            <pre><code>${esc(e.install)}</code></pre>` : ""}
           </article>`;
   const mcpFeatured = k.id === "mcp-servers" ? [...EDITORIAL.projects, ...MEMBERS].filter((x) => /mcp/i.test(`${x.kind || ""} ${x.repo}`)) : [];

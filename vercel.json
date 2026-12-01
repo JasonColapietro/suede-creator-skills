@@ -1,6 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
+  "git": { "deploymentEnabled": { "review/open-geo-launch-demo": false } },
   "installCommand": "echo 'no install step: the build uses only Node built-ins'",
   "buildCommand": "node scripts/build-vercel.mjs",
   "outputDirectory": "dist/out",

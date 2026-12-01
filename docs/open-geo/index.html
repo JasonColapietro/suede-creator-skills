@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open GEO: SEO, GEO and AEO skills for reviewing a site | Suede</title>
+  <meta name="description" content="Catch a noindex directive before release. Install Open GEO and compare two public versions of a Suede page with the SEO audit skill and Node.js.">
+  <meta name="keywords" content="SEO GEO and AEO skills, technical SEO audit, source HTML audit, Open GEO">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://skills.suedeai.ai/open-geo/">
+  <link rel="icon" href="../assets/favicon-64.png" type="image/png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Open GEO: SEO, GEO and AEO skills for reviewing a site">
+  <meta property="og:description" content="Run a release check on two real HTML snapshots and see the noindex change that retired a Suede page.">
+  <meta property="og:url" content="https://skills.suedeai.ai/open-geo/">
+  <meta property="og:image" content="https://skills.suedeai.ai/open-geo/noindex-demo.png">
+  <meta property="og:image:alt" content="Open GEO found that noindex changed from false to true on Suede’s retired /dav/ page.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/prose.css">
+  <style>
+    .shell { width: min(1100px, 100%); }
+    .nav { position: static; }
+    .nav nav { display: flex; gap: 18px; align-items: center; }
+    .nav nav a { min-height: 44px; display: inline-flex; align-items: center; }
+    .intro { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(24px, 4vw, 64px); align-items: center; }
+    .intro > *, .content { min-width: 0; }
+    .intro .lead { margin: 0 0 24px; }
+    .report { background: var(--surface); border: 1px solid #49473f; border-top: 3px solid var(--gold); padding: clamp(20px, 3.5vw, 40px); border-radius: 4px; }
+    .report .field { color: var(--gold); font-family: var(--mono); margin-bottom: 4px; }
+    .report .value { font: 600 clamp(24px, 3vw, 42px)/1.2 var(--mono); margin-bottom: 18px; }
+    .report figcaption { font-size: 15px; color: #c9c5bc; }
+    .content { max-width: 790px; margin-top: 56px; border-top: 1px solid #49473f; }
+    pre { background: var(--surface); overflow-wrap: anywhere; }
+    .content a:not(.button), .report a, footer a { text-decoration: underline; text-underline-offset: .18em; }
+    .content h2 { scroll-margin-top: 24px; }
+    @media (max-width: 760px) {
+      main { padding-top: 38px; }
+      .intro { grid-template-columns: 1fr; }
+      .nav-inner { flex-wrap: wrap; }
+      .content { margin-top: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="/"><img src="../assets/favicon-64.png" width="28" height="28" alt=""><span class="nav-logo-wordmark">Suede <span>Skills</span></span></a>
+      <nav aria-label="Open GEO"><a href="https://suedeai.directory/plugins/#open-geo">Directory listing</a><a href="https://github.com/JasonColapietro/open-geo">GitHub</a></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="shell">
+      <div class="intro">
+        <div>
+          <h1>Open GEO: SEO, GEO and AEO skills for reviewing a site</h1>
+          <p class="lead">Catch a page that picked up a <code>noindex</code> directive before you sign off a release. Run the same check Suede ran on two versions of its own site.</p>
+          <a class="button" href="#quickstart">Install Open GEO and run the audit</a>
+        </div>
+        <figure class="report" aria-label="Finding from the Open GEO audit">
+          <p class="field">/dav/ &middot; noindex</p>
+          <p class="value">false → true</p>
+          <p>“An HTML robots indexing restriction was introduced.”</p>
+          <figcaption>One URL compared. Two fields changed. Suede intended to retire this page. <a href="https://github.com/JasonColapietro/suede-creator-skills/commit/54442bc0dbff0b017bc5c8109c723d0779bb7365">Inspect the change</a>.</figcaption>
+        </figure>
+      </div>
+      <div class="content">
+        <section aria-labelledby="quickstart">
+          <h2 id="quickstart" tabindex="-1">Quickstart</h2>
+          <p>In a new working directory, use Git, Bash, curl and Node.js 22 or later. The script downloads two checksum-verified HTML snapshots and runs the audit locally. It prints the report and saves the inputs and output in a new temporary directory each time.</p>
+          <pre><code>git clone --depth 1 --branch v0.1.1 https://github.com/JasonColapietro/open-geo.git
+cd open-geo
+curl -fsSL https://raw.githubusercontent.com/JasonColapietro/open-geo/e524a3230c10ba034dbdc53f588db9c49f9d0a26/examples/noindex-demo.sh -o noindex-demo.sh
+bash noindex-demo.sh</code></pre>
+          <p><a href="https://github.com/JasonColapietro/open-geo/blob/e524a3230c10ba034dbdc53f588db9c49f9d0a26/examples/noindex-demo.sh">Read the demo script</a>.</p>
+          <p>In the report, <code>noindex</code> changes from <code>false</code> to <code>true</code>. The second row shows the new <code>robots</code> value, <code>noindex, nofollow</code>. Compare that directive with the release intent before changing it.</p>
+        </section>
+        <section aria-labelledby="install">
+          <h2 id="install">Install in an agent</h2>
+          <p>Viewing the page source and running this demo require no model account. Using an agent interactively requires your own configured session.</p>
+          <h3>Claude Code</h3>
+          <p>Run these shell commands with Claude Code installed. Open a fresh session and ask <code>/open-geo:suede-seo-audit</code> to review a page or supplied HTML.</p>
+          <pre><code>claude plugin marketplace add JasonColapietro/open-geo
+claude plugin install open-geo@open-geo
+claude plugin list</code></pre>
+          <h3>Codex</h3>
+          <p>Run this in the project you want to audit. The Skills CLI adds all 23 folders under <code>.agents/skills/</code>. Start Codex in that directory and ask <code>$suede-seo-audit</code> to review the supplied HTML.</p>
+          <pre><code>npx --yes skills@1.9.1 add JasonColapietro/open-geo --agent codex --skill '*' -y</code></pre>
+        </section>
+        <section aria-labelledby="jobs">
+          <h2 id="jobs">Start here by job</h2>
+          <h3>Audit a site change</h3>
+          <p>Give the <a href="https://github.com/JasonColapietro/open-geo/tree/v0.1.1/skills/suede-seo-audit">SEO audit skill</a> two HTML inventories. Read the changes and decide which directives to keep for launch.</p>
+          <h3>Improve a page around a real query</h3>
+          <p>Give the <a href="https://github.com/JasonColapietro/open-geo/tree/v0.1.1/skills/suede-copy">copy skill</a> a URL, a query from a dated search export and the reader’s task. Ask for a revised title, H1 and opening answer with evidence for each edit.</p>
+          <h3>Check visibility in search and AI answers</h3>
+          <p>Give the <a href="https://github.com/JasonColapietro/open-geo/tree/v0.1.1/skills/suede-ai-seo">AI search skill</a> a dated set of prompts, saved answers and cited URLs. Compare the observations with search performance for the same page and period. The HTML demo measures source changes only.</p>
+        </section>
+        <section aria-labelledby="license">
+          <h2 id="license">What ships</h2>
+          <p>Open GEO <a href="https://github.com/JasonColapietro/open-geo/releases/tag/v0.1.1">0.1.1</a> contains 23 skills under the <a href="https://github.com/JasonColapietro/open-geo/blob/v0.1.1/LICENSE">MIT license</a>. Each skill includes its instructions and supporting files. Browse <a href="https://github.com/JasonColapietro/open-geo/tree/v0.1.1/skills">the full collection</a> or find Open GEO in the <a href="https://suedeai.directory/plugins/#open-geo">Suede Skills Directory</a>.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

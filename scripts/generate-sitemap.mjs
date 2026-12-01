@@ -52,6 +52,7 @@ const canVerifyGitDates = hasCompleteHistory();
 // than requiring a manual sitemap edit.
 const FIXED_PAGES = [
   { file: "index.html", loc: "/", priority: "1.0", changefreq: "weekly" },
+  { file: "open-geo/index.html", loc: "/open-geo/", priority: "0.9", changefreq: "weekly" },
   { file: "guide.html", loc: "/guide.html", priority: "0.9", changefreq: "weekly" },
   { file: "skills/index.html", loc: "/skills/", priority: "0.9", changefreq: "weekly" },
   { file: "copy.html", loc: "/copy.html", priority: "0.8", changefreq: "weekly" },
