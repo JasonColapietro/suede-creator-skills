@@ -25,10 +25,16 @@ test("Costory's former collection, listings, reports and embedded badges resolve
     for (const file of ["", "badge.svg", "score.svg", "report.json"]) routes.push(`${slug}/${file}`);
   }
   for (const prefix of ["/", "/directory/"]) {
-    const rule = vercel.redirects.find(r => r.source === `${prefix}${former}/:path*`);
-    assert.ok(rule?.permanent);
     for (const suffix of routes) {
-      const target = new URL(rule.destination.replace(":path*", suffix));
+      // Vercel preserves the slash on page requests when trailingSlash is enabled.
+      const requestedPath = prefix + former + "/" + suffix;
+      const rule = vercel.redirects.find(r => {
+        if (!suffix) return r.source === requestedPath;
+        if (suffix.endsWith("/")) return r.source === prefix + former + "/:skill/";
+        return r.source === prefix + former + "/:path*";
+      });
+      assert.ok(rule?.permanent, requestedPath);
+      const target = new URL(rule.destination.replace(":skill/", suffix).replace(":path*", suffix));
       assert.equal(target.href, `${NEW}/${current}/${suffix}`);
       const file = `../docs/directory${target.pathname}${target.pathname.endsWith("/") ? "index.html" : ""}`;
       assert.ok(fs.existsSync(new URL(file, import.meta.url)), file);
