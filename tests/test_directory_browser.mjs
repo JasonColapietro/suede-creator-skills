@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
 import { fileURLToPath } from 'node:url';
+import { rewriteText } from '../scripts/build-directory-site.mjs';
 import { verifySkillsLanding } from './test_skills_landing_browser.mjs';
 import { verifyFeaturedNavigation, verifyFeaturedOrder, verifyFeaturedArtwork } from './test_featured_navigation_browser.mjs';
 import './test_directory_browse_client.mjs';
@@ -71,6 +72,34 @@ try {
   await waitSearch();
   assert.equal(await page.locator('[data-shortlist-items] li').count(), 1, 'only current canonical listings can be selected');
   assert.equal(await page.locator('[data-shortlist-items] a').first().getAttribute('href'), sample.href);
+
+  // Old shortlist URLs arrive at the standalone host with their pick values unchanged.
+  const currentIndex = JSON.parse(rewriteText(JSON.stringify(index.slice(0, 6)), '.json', base + '/directory/search-index.json'));
+  // An owner named directory can legitimately have a current prefixed path.
+  const exactMatch = { ...currentIndex[5], href: '/directory' + currentIndex[5].href };
+  await page.route('**/search-index.json', route => route.fulfill({ json: [...currentIndex, exactMatch] }));
+  const legacy = new URL(base + '/directory/?utm_source=link-test&task=Audit#browse');
+  for (const pick of ['https://example.invalid/', index[0].href, currentIndex[0].href, ...index.slice(1, 6).map(skill => skill.href)]) {
+    legacy.searchParams.append('pick', pick);
+  }
+  const expected = currentIndex.slice(0, 5).map(skill => skill.href);
+  await page.goto(legacy.href);
+  await waitSearch();
+  const shortlistLinks = page.locator('[data-shortlist-items] a');
+  assert.deepEqual(await shortlistLinks.evaluateAll(links => links.map(link => link.getAttribute('href'))), expected);
+  await page.locator('[data-shortlist-task]').fill('Updated audit');
+  await page.waitForFunction(() => new URL(location.href).searchParams.get('task') === 'Updated audit');
+  const rewritten = new URL(page.url());
+  assert.deepEqual(rewritten.searchParams.getAll('pick'), expected);
+  assert.equal(rewritten.searchParams.get('utm_source'), 'link-test');
+  assert.equal(rewritten.hash, '#browse');
+  await page.evaluate(href => {
+    history.pushState(null, '', href);
+    window.dispatchEvent(new PopStateEvent('popstate'));
+  }, base + '/directory/?pick=' + encodeURIComponent(index[5].href));
+  assert.equal(await shortlistLinks.count(), 1);
+  assert.equal(await shortlistLinks.first().getAttribute('href'), exactMatch.href);
+  await page.unroute('**/search-index.json');
 
   // Publisher: snapshot, report download, exact skill scope and manual recheck.
   await page.goto(base + sample.href + '#check');
