@@ -1015,6 +1015,7 @@
    "resume-claim-guard"
   ],
   "inhotel-io/govisit-toolkit": [
+   "govisit-get-blog-post",
    "govisit-get-category-overview",
    "govisit-get-category-section",
    "govisit-get-collection-overview",
@@ -1026,6 +1027,7 @@
    "govisit-get-place-overview",
    "govisit-get-place-section",
    "govisit-get-place-visit-facts",
+   "govisit-get-policies",
    "govisit-get-statistics",
    "govisit-list-category-places",
    "govisit-list-collection-places",
@@ -1034,6 +1036,7 @@
    "govisit-list-destination-highlights",
    "govisit-list-destination-places",
    "govisit-list-related-places",
+   "govisit-search-blog-posts",
    "govisit-search-destinations",
    "govisit-search-documentation",
    "govisit-search-places"
@@ -1286,6 +1289,7 @@
    "."
   ],
   "inhotel-io/govisit-toolkit": [
+   "skills/govisit-get-blog-post",
    "skills/govisit-get-category-overview",
    "skills/govisit-get-category-section",
    "skills/govisit-get-collection-overview",
@@ -1297,6 +1301,7 @@
    "skills/govisit-get-place-overview",
    "skills/govisit-get-place-section",
    "skills/govisit-get-place-visit-facts",
+   "skills/govisit-get-policies",
    "skills/govisit-get-statistics",
    "skills/govisit-list-category-places",
    "skills/govisit-list-collection-places",
@@ -1305,6 +1310,7 @@
    "skills/govisit-list-destination-highlights",
    "skills/govisit-list-destination-places",
    "skills/govisit-list-related-places",
+   "skills/govisit-search-blog-posts",
    "skills/govisit-search-destinations",
    "skills/govisit-search-documentation",
    "skills/govisit-search-places"

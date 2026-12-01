@@ -6499,6 +6499,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://skills.suedeai.ai/directory/inhotel-io/govisit-toolkit/govisit-get-blog-post/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://skills.suedeai.ai/directory/inhotel-io/govisit-toolkit/govisit-get-category-overview/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -6565,6 +6571,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://skills.suedeai.ai/directory/inhotel-io/govisit-toolkit/govisit-get-policies/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://skills.suedeai.ai/directory/inhotel-io/govisit-toolkit/govisit-get-statistics/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -6608,6 +6620,12 @@
   </url>
   <url>
     <loc>https://skills.suedeai.ai/directory/inhotel-io/govisit-toolkit/govisit-list-related-places/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://skills.suedeai.ai/directory/inhotel-io/govisit-toolkit/govisit-search-blog-posts/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

@@ -10061,6 +10061,18 @@
   "category": "productivity-knowledge",
   "summary": "Indexed place search by name/intent, with explicit country, destination or proximity constraints."
  },
+ "inhotel-io/govisit-toolkit/govisit-get-blog-post": {
+  "category": "productivity-knowledge",
+  "summary": "One published GoVisit blog article or heading section, with its FAQs and related posts."
+ },
+ "inhotel-io/govisit-toolkit/govisit-get-policies": {
+  "category": "productivity-knowledge",
+  "summary": "A facility’s published policies by Place ID, filtered by language, category or booking channel."
+ },
+ "inhotel-io/govisit-toolkit/govisit-search-blog-posts": {
+  "category": "productivity-knowledge",
+  "summary": "Filter the article cards shown on one GoVisit blog index page; not a site-wide search."
+ },
  "rnthking/redya-skills/redya-xiaohongshu": {
   "category": "marketing-seo",
   "summary": "Drafts Xiaohongshu (RedNote) posts with titles, body copy and page images, builds product posts, turns photos into Live Photos and checks copy for sensitive words, through the RedYA API."

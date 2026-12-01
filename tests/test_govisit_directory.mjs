@@ -11,13 +11,16 @@ const scope = JSON.parse(read('directory/inclusions.json'));
 const notes = JSON.parse(read('directory/notes.json'));
 const skills = data.skills.filter((s) => s.repo === repo);
 
-test('GoVisit scope freezes 22 canonical packages and excludes native copies', () => {
-  assert.equal(skills.length, 22);
-  assert.equal(new Set(skills.map((s) => s.name)).size, 22);
+test('GoVisit scope freezes 25 canonical packages and excludes native copies', () => {
+  assert.equal(skills.length, 25);
+  assert.equal(new Set(skills.map((s) => s.name)).size, 25);
+  assert.ok(!scope.skills[repo].includes('govisit-search-availability'));
   assert.deepEqual(new Set(skills.map((s) => s.name)), new Set(scope.skills[repo]));
   assert.deepEqual(scope.skill_roots[repo], ['skills']);
   assert.deepEqual(new Set(skills.map((s) => s.dir)), new Set(scope.skill_paths[repo]));
-  assert.equal(data.repos[repo].commit_sha, '0b318f836fe1bb66ea45099d302e24fc0bd11d3d');
+  assert.equal(data.repos[repo].commit_sha, 'b32a16693ec6beb70ac7066eb45fab3f817096eb');
+  assert.equal(data.repos[repo].assessment_date, '2026-12-01');
+  assert.equal(data.repos[repo].withheld, 1);
   assert.equal(skills.filter((s) => s.featured).length, 12);
   for (const s of skills) {
     assert.equal(s.dir, `skills/${s.name}`);
@@ -56,8 +59,8 @@ test('publisher and separate data terms appear before installation on every GoVi
       assert.ok(page.includes('Source assessed'));
       assert.ok(page.includes('need credentials, an MCP server or network access?'));
       assert.ok(!page.includes('At the October 22, 2026 snapshot its files'));
-      assert.ok(page.includes('At the November 11, 2026 assessment its files'));
-      assert.ok(page.includes('November 11, 2026'));
+      assert.ok(page.includes('At the December 1, 2026 assessment its files'));
+      assert.ok(page.includes('December 1, 2026'));
       assert.ok(page.indexOf(note.text) < page.indexOf('id="install-cli"'));
     }
   }
@@ -83,7 +86,9 @@ test('scoped intake preserves every existing publisher record', () => {
 test('new GoVisit listings carry their assessment date without changing the global snapshot', () => {
   assert.equal(data.generated, '2026-10-22');
   const ledger = JSON.parse(read('directory/listed-since.json'));
-  for (const s of skills) assert.equal(ledger.dates[`${repo}/${s.slug}`], '2026-11-11');
+  const added = new Set(JSON.parse(read('directory/reviews/2026-12-01-govisit/scoped-ingestion.json')).added_skills);
+  assert.equal(added.size, 3);
+  for (const s of skills) assert.equal(ledger.dates[`${repo}/${s.slug}`], added.has(s.name) ? '2026-12-01' : '2026-11-11', s.name);
 });
 
 test('legacy full pages do not render an empty source assessment field', () => {
@@ -92,7 +97,7 @@ test('legacy full pages do not render an empty source assessment field', () => {
   assert.ok(!page.includes('<dt>Source assessed</dt><dd></dd>'));
 });
 
-test('all 22 accepted GoVisit skills have directory detail pages and collection links', () => {
+test('all 25 accepted GoVisit skills have directory detail pages and collection links', () => {
   const collection = read(`docs/directory/${repo}/index.html`);
   for (const s of skills) {
     const page = read(`docs/directory/${repo}/${s.slug}/index.html`);
@@ -100,4 +105,19 @@ test('all 22 accepted GoVisit skills have directory detail pages and collection 
     assert.ok(collection.includes(`href="${s.slug}/"`), s.slug);
     assert.ok(page.includes(notes[`${repo}/${s.slug}`].text), s.slug);
   }
+});
+
+test('v0.2.4 refresh preserves every other record and pins the reviewed release', () => {
+  const receipt = JSON.parse(read('directory/reviews/2026-12-01-govisit/scoped-ingestion.json'));
+  assert.equal(receipt.source_revision, data.repos[repo].commit_sha);
+  assert.equal(receipt.other_records_before_sha256, receipt.other_records_after_sha256);
+  assert.equal(receipt.new_snapshot_id, data.snapshot_id);
+  assert.deepEqual(receipt.accepted_names, [...scope.skills[repo]].sort());
+  assert.deepEqual(receipt.removed_skills, []);
+  assert.deepEqual(receipt.withheld_skills.map((w) => w.name), ['govisit-search-availability']);
+  assert.equal(receipt.security_scan_status, 'not_scanned');
+  assert.equal(receipt.runtime_tested, false);
+  const feature = JSON.parse(read('directory/featured-projects.json')).projects.find((p) => p.id === 'govisit');
+  assert.equal(feature.commit, receipt.source_revision);
+  assert.equal(feature.review, 'directory/reviews/2026-12-01-govisit.md');
 });
