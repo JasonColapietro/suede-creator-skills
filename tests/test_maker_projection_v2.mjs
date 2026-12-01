@@ -4,16 +4,17 @@ import { buildFeaturedMakerProjection, renderFeaturedMakerProfiles } from '../sc
 const projects = [
   { id: 'listed', repo: 'Owner/Old', canonical_repo: 'Owner/Current', site: 'https://official.example.org/' },
   { id: 'pending', repo: 'Owner/Pending', status: 'pending' },
+  { id: 'held', repo: 'Owner/Held', status: 'pending', claims: false },
   { id: 'also-listed', repo: 'Owner/Current' },
 ];
 const profile = { website: 'https://new.example.org/', socials: ['https://github.com/Owner'], statement: 'Maker & partners' };
-test('projection reads only an approved getter, strips internal data, and never asks about pending listings', async () => {
+test('projection reads only an approved getter, strips internal data, and never asks about held listings', async () => {
   const read = [];
   const next = await buildFeaturedMakerProjection(projects, async id => {
     read.push(id);
     return id === 'listed' ? profile : null;
   });
-  assert.deepEqual(read, ['listed', 'also-listed']);
+  assert.deepEqual(read, ['listed', 'pending', 'also-listed']);
   assert.deepEqual(next, { schema_version: 1, profiles: [{
     listing: 'featured:listed', repository: 'Owner/Current', website: profile.website,
     socials: { github: profile.socials[0] }, statement: profile.statement,

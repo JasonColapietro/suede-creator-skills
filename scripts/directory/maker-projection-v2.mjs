@@ -1,7 +1,7 @@
 import { featuredWebsite, loadMakerProfiles, makerProfileHtml, PLATFORMS } from './maker-profiles.mjs';
 
 function eligible(items) {
-  return new Map(items.filter(p => p.status !== 'pending' && (p.canonical_repo || p.repo)).map(p => [(p.kind === 'skill' ? 'skill:' : 'featured:') + p.id, p.canonical_repo || p.repo]));
+  return new Map(items.filter(p => p.claims !== false && (p.canonical_repo || p.repo)).map(p => [(p.kind === 'skill' ? 'skill:' : 'featured:') + p.id, p.canonical_repo || p.repo]));
 }
 
 export function publicationRow(listing, repository, profile) {

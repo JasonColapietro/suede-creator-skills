@@ -15,4 +15,9 @@ export const skillTargets = index.map(entry => ({
   href: entry.href,
   listingPath: entry.id,
 }));
-export const makerCatalog = [...featured.projects, ...skillTargets];
+// Every featured project and directory member with a GitHub repository can be
+// claimed, including listings still in review, because ownership is proven on the
+// repository itself. A listing on hold sets "claims": false.
+export const featuredClaimTargets = [...featured.projects, ...(featured.members || [])]
+  .filter(item => item.claims !== false && Boolean(item.canonical_repo || item.repo));
+export const makerCatalog = [...featuredClaimTargets, ...skillTargets];

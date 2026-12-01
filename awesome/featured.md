@@ -21,6 +21,7 @@ Selections updated **2026-11-26**. [View on Suede](https://skills.suedeai.ai/dir
 - [BulkPublish](#bulkpublish)
 - [InkRoom](#inkroom)
 - [Empacer](#empacer)
+- [Scrape Atlas](#scrapeatlas)
 - [Berlin Job Search](#berlin-job-search)
 - [lfr](#lfr)
 - [ShipToPaid Lite](#shiptopaid-lite)
@@ -332,6 +333,25 @@ Say or type what you need, and Empacer prepares customer replies, social posts, 
 Use Empacer in the browser at app.empacer.com on a computer, phone or tablet, or on Android as Empacer for Business on Google Play. Empacer is a hosted service, so your requests and business details are handled by Empacer.
 
 [Website](https://empacer.com) · **Scan &amp; review pending** · [Suede feature](https://skills.suedeai.ai/directory/featured/#empacer)
+
+---
+
+<a id="scrapeatlas"></a>
+
+## Scrape Atlas
+
+**Hosted MCP · Public social data** · Publisher: [scrapeatlas.com](https://scrapeatlas.com/mcp/) · **Scan &amp; review pending**
+
+Scrape Atlas is a hosted MCP server that retrieves public profiles, posts, videos and conversations for research, inside any compatible MCP client.
+
+- **Look up public profiles.** Retrieve public profile details for research.
+- **Pull posts and videos.** Collect public posts, videos and conversations into your agent workflow.
+
+### Setup
+
+Requires a Scrape Atlas account and a compatible MCP client, connected with the publisher’s documented OAuth or customer-key setup. Successful retrievals, including partial results, consume account credits; paid access uses one-time credit top-ups. Follow source-platform terms and data-use permissions.
+
+[Website](https://scrapeatlas.com/mcp/) · **Scan &amp; review pending** · [Suede feature](https://skills.suedeai.ai/directory/featured/#scrapeatlas)
 
 ---
 

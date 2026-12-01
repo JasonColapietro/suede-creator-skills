@@ -1,4 +1,10 @@
 {
+  "scrapeatlas": {
+    "width": 704,
+    "height": 880,
+    "smallWidth": 352,
+    "smallHeight": 440
+  },
   "kling-global": {
     "width": 880,
     "height": 880,
