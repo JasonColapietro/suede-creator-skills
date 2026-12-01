@@ -31,3 +31,10 @@ test("indexable directory pages have unique H1s", () => {
   const dups = [...seen].filter(([, files]) => files.length > 1);
   assert.deepEqual(dups, [], `duplicate H1s: ${JSON.stringify(dups.slice(0, 5))}`);
 });
+
+test("the directory landing displays its v2.0 badge beside the title", () => {
+  const home = fs.readFileSync(path.join(dirRoot, "index.html"), "utf8");
+  const hero = home.match(/<header class="directory-hero home-masthead">([\s\S]*?)<\/header>/)[1];
+  assert.match(hero, /<h1>.*<span class="home-directory-name">Skills Directory<\/span> <span class="home-version">v2\.0<\/span><\/h1>/);
+  assert.match(home, /<title>Suede Skills Directory \| Graded Claude Code and Agent Skills<\/title>/);
+});

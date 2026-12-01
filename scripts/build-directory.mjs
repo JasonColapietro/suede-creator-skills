@@ -2906,7 +2906,7 @@ ${FAQ.map(([q, a]) => `        <h3>${esc(q)}</h3>\n        <p>${esc(a)}${q === "
     keywords,
     h1Html: `      <header class="directory-hero home-masthead">
         <div>
-          <h1><span class="home-wordmark">Suede</span> <span class="home-directory-name">Skills Directory</span></h1>
+          <h1><span class="home-wordmark">Suede</span> <span class="home-directory-name">Skills Directory</span> <span class="home-version">v2.0</span></h1>
           <p class="home-headline">Every agent skill, graded. <span>Check the source. Copy the install.</span></p>
           <p class="lead">${fmt(data.skills.length)} public skills for Claude Code, Codex and Cursor, from ${fmt(repos.size)} repositories. Each one scored by the Suede Skill Check and linked to its source.</p>
           <div class="home-actions"><a class="button" href="#browse">Browse skills</a><a id="pack-title" href="${rel(here, "skills/")}">Explore Suede Skills</a></div>
