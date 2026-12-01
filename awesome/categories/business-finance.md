@@ -6,7 +6,7 @@
 
 Skills for sales outreach, finance, legal review, e-commerce, payments and careers. They give an agent the playbooks and checklists that business work depends on, so drafts arrive structured and reviewable.
 
-**172 accepted skills · 29 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v2** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**176 accepted skills · 29 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v2** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **53–96 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=business-finance&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -19,7 +19,7 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 - [browserbase/skills](#browserbase--skills)
 - [coinpaprika/skills](#coinpaprika--skills)
 - [coreyhaines31/marketingskills](#coreyhaines31--marketingskills)
-- [costory-io/costory-finops-mcp-skills](#costory-io--costory-finops-mcp-skills)
+- [costory-io/finops-skills](#costory-io--finops-skills)
 - [deanpeters/Product-Manager-Skills](#deanpeters--product-manager-skills)
 - [EmblemCompany/Agent-skills](#emblemcompany--agent-skills)
 - [Ericyoung-183/alpha-insights](#ericyoung-183--alpha-insights)
@@ -88,14 +88,18 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 - **86/100 · B** · [prospecting](https://github.com/coreyhaines31/marketingskills/blob/main/skills/prospecting/SKILL.md): When the user wants to find, qualify, and build a list of prospects to reach out to, across B2B SaaS, general B2B, or local small businesses. [Suede](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/#prospecting)
 - **83/100 · B** · [sales-enablement](https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/SKILL.md): When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. [Suede](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/#sales-enablement)
 
-<a id="costory-io--costory-finops-mcp-skills"></a>
+<a id="costory-io--finops-skills"></a>
 
-## costory-io/costory-finops-mcp-skills
+## costory-io/finops-skills
 
-[Repository](https://github.com/costory-io/costory-finops-mcp-skills) · Publisher: [costory-io](https://github.com/costory-io) · [Suede listing](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/)
+[Repository](https://github.com/costory-io/finops-skills) · Publisher: [Costory](https://github.com/costory-io) · [Suede listing](https://skills.suedeai.ai/directory/costory-io/finops-skills/)
 
-- **81/100 · B** · [cost-change-investigation](https://github.com/costory-io/costory-finops-mcp-skills/blob/main/plugins/costory/skills/cost-change-investigation/SKILL.md): Explain cost changes using contributor, timing, usage and event evidence from the hosted Costory MCP. [Suede](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/cost-change-investigation/)
-- **80/100 · B** · [costory-finops](https://github.com/costory-io/costory-finops-mcp-skills/blob/main/powers/costory/skills/costory-finops/SKILL.md): Route cloud-spend questions to Costory cost queries, investigations, allocation, dashboards and reports. [Suede](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/costory-finops/)
+- **84/100 · B** · [ai-coding-spend-per-developer](https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/skills/ai-coding-spend-per-developer/SKILL.md): Combine AI coding seats and usage to estimate cost per active developer, identify idle seats and report adoption by team. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/ai-coding-spend-per-developer/)
+- **84/100 · B** · [cost-allocation-audit](https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/skills/cost-allocation-audit/SKILL.md): Measure tag coverage by spend, set aside untaggable charges and preview which costs ordered ownership rules would leave unallocated. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/cost-allocation-audit/)
+- **84/100 · B** · [llm-cost-allocation](https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/skills/llm-cost-allocation/SKILL.md): Attribute Anthropic and OpenAI API spend to teams, keys and projects, then reconcile the allocation against the provider’s reported total. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/llm-cost-allocation/)
+- **81/100 · B** · [cloud-bill-jump](https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/skills/cloud-bill-jump/SKILL.md): Explain a cloud bill increase by separating calendar effects, one-off charges, commitment changes and shifts in price, usage or mix. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/cloud-bill-jump/)
+- **81/100 · B** · [cost-change-investigation](https://github.com/costory-io/finops-skills/blob/main/plugins/costory/skills/cost-change-investigation/SKILL.md): Explain cost changes using contributor, timing, usage and event evidence from the hosted Costory MCP. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/cost-change-investigation/)
+- **80/100 · B** · [costory-finops](https://github.com/costory-io/finops-skills/blob/main/powers/costory/skills/costory-finops/SKILL.md): Route cloud-spend questions to Costory cost queries, investigations, allocation, dashboards and reports. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/costory-finops/)
 
 <a id="deanpeters--product-manager-skills"></a>
 

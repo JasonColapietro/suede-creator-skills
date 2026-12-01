@@ -73,7 +73,8 @@ test('scoped intake preserves every existing publisher record', () => {
   const firstPartyAtIntake = 66;
   // Later scoped ingestions add accepted repositories; their receipts list them.
   const later = new Set(['2026-11-20-accepted-skills', '2026-11-26-accepted-skills', '2026-11-26-kling', '2026-11-30-accepted-skills'].flatMap((d) => JSON.parse(read(`directory/reviews/${d}/scoped-ingestion.json`)).added_repositories));
-  const thirdParty = data.skills.filter((s) => s.repo !== repo && s.repo !== firstParty && !later.has(s.repo)).length;
+  const additions = new Set(JSON.parse(read('directory/reviews/2026-12-01-costory/scoped-ingestion.json')).added_skills);
+  const thirdParty = data.skills.filter((s) => s.repo !== repo && s.repo !== firstParty && !later.has(s.repo) && !additions.has(`${s.repo}/${s.slug}`)).length;
   assert.equal(receipt.unchanged_existing_skills, thirdParty + firstPartyAtIntake);
   assert.equal(receipt.unchanged_existing_repositories, Object.keys(data.repos).filter((r) => !later.has(r)).length - 1);
 });

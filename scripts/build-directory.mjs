@@ -5014,7 +5014,9 @@ if (fs.existsSync(path.join(repoRoot, 'directory/applications.json'))) {
   const decisions = JSON.parse(fs.readFileSync(path.join(repoRoot, 'directory/application-decisions.json'), 'utf8'));
   const agentFile = path.join(repoRoot, 'directory/agents/ungraded.json');
   const agents = fs.existsSync(agentFile) ? JSON.parse(fs.readFileSync(agentFile, 'utf8')).entries : [];
-  files.set('directory/applications/index.html', renderApplications(applications, decisions, { skills: data.skills, editorial: EDITORIAL, agents }, {
+  const inclusionFile = path.join(repoRoot, 'directory/inclusions.json');
+  const repositoryAliases = fs.existsSync(inclusionFile) ? JSON.parse(fs.readFileSync(inclusionFile, 'utf8')).repository_aliases : {};
+  files.set('directory/applications/index.html', renderApplications(applications, decisions, { skills: data.skills, editorial: EDITORIAL, agents, repositoryAliases }, {
     page, crumbs, rel, url, esc, setKeywords, publisher: PUBLISHER_REF, directoryRef: DIRECTORY_REF, exists: file => fs.existsSync(path.join(repoRoot, file)),
   }));
 }
