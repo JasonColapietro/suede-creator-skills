@@ -20,9 +20,8 @@
   <link rel="stylesheet" href="../assets/prose.css">
   <style>
     .shell { width: min(1100px, 100%); }
-    .nav { position: static; }
-    .nav nav { display: flex; gap: 18px; align-items: center; }
-    .nav nav a { min-height: 44px; display: inline-flex; align-items: center; }
+    .nav { position: relative; }
+    .nav-links a { min-height: 44px; display: inline-flex; align-items: center; }
     .intro { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(24px, 4vw, 64px); align-items: center; }
     .intro > *, .content { min-width: 0; }
     .intro .lead { margin: 0 0 24px; }
@@ -37,19 +36,26 @@
     @media (max-width: 760px) {
       main { padding-top: 38px; }
       .intro { grid-template-columns: 1fr; }
-      .nav-inner { flex-wrap: wrap; }
       .content { margin-top: 36px; }
     }
   </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="nav">
+  <nav class="nav" aria-label="Open GEO">
     <div class="nav-inner">
       <a class="nav-logo" href="/"><img src="../assets/favicon-64.png" width="28" height="28" alt=""><span class="nav-logo-wordmark">Suede <span>Skills</span></span></a>
-      <nav aria-label="Open GEO"><a href="https://suedeai.directory/plugins/#open-geo">Directory listing</a><a href="https://github.com/JasonColapietro/open-geo">GitHub</a></nav>
+      <details class="nav-disclosure" open>
+        <summary class="nav-hamburger" aria-label="Close navigation menu">
+          <span></span><span></span><span></span>
+        </summary>
+        <div class="nav-links">
+          <a href="https://suedeai.directory/plugins/#open-geo">Directory listing</a>
+          <a href="https://github.com/JasonColapietro/open-geo">GitHub</a>
+        </div>
+      </details>
     </div>
-  </header>
+  </nav>
   <main id="main" tabindex="-1">
     <div class="shell">
       <div class="intro">
@@ -104,5 +110,28 @@ claude plugin list</code></pre>
       </div>
     </div>
   </main>
+<script>
+  // Mobile nav disclosure. The markup ships <details open> so a no-JS visit
+  // still reaches every link; this collapses it at mobile widths only and
+  // keeps the summary label in sync with the state.
+  (function () {
+    var box = document.querySelector('.nav-disclosure');
+    if (!box) return;
+    var summary = box.querySelector('summary');
+    var mq = window.matchMedia('(max-width: 768px)');
+    function collapseForViewport() { box.open = !mq.matches; }
+    function syncLabel() {
+      if (summary) summary.setAttribute('aria-label', box.open ? 'Close navigation menu' : 'Open navigation menu');
+    }
+    collapseForViewport();
+    syncLabel();
+    box.addEventListener('toggle', syncLabel);
+    if (mq.addEventListener) mq.addEventListener('change', collapseForViewport);
+    else if (mq.addListener) mq.addListener(collapseForViewport);
+    box.querySelectorAll('.nav-links a').forEach(function (link) {
+      link.addEventListener('click', function () { if (mq.matches) box.open = false; });
+    });
+  })();
+</script>
 </body>
 </html>
