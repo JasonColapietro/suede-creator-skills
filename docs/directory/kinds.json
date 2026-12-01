@@ -145,9 +145,9 @@
      "url": "https://github.com/JasonColapietro/open-geo",
      "publisher": "Suede",
      "official": false,
-     "summary": "Suede's generative engine optimization plugin: 23 skills for AI SEO, answer engine optimization, scored technical SEO audits, programmatic SEO and the copy, PR, social, video and launch work that gets a site cited by ChatGPT, Perplexity and Google AI Overviews.",
-     "install": "/plugin marketplace add JasonColapietro/open-geo",
-     "license": null
+     "summary": "Suede’s SEO, GEO and AEO skills help SEO leads review a site release. Run the audit on two versions of one page and see exactly which search directives changed.",
+     "install": null,
+     "license": "MIT"
     },
     {
      "id": "mattpocock-skills",

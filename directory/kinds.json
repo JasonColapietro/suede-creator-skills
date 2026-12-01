@@ -238,8 +238,14 @@
               "url": "https://github.com/JasonColapietro/open-geo",
               "publisher": "Suede",
               "official": false,
-              "summary": "Suede's generative engine optimization plugin: 23 skills for AI SEO, answer engine optimization, scored technical SEO audits, programmatic SEO and the copy, PR, social, video and launch work that gets a site cited by ChatGPT, Perplexity and Google AI Overviews.",
-              "install": "/plugin marketplace add JasonColapietro/open-geo",
+              "license": "MIT",
+              "summary": "Suede’s SEO, GEO and AEO skills help SEO leads review a site release. Run the audit on two versions of one page and see exactly which search directives changed.",
+              "demo": {
+                "quickstart": "https://skills.suedeai.ai/open-geo/?utm_source=suedeai.directory&utm_medium=directory&utm_campaign=open_geo_demo&utm_content=plugin_listing#quickstart",
+                "image": "assets/featured-artwork/open-geo.webp",
+                "alt": "Open GEO report for /dav/. The noindex flag changed from false to true.",
+                "caption": "Suede archived its /dav/ page. Open GEO flagged two changes in the HTML. The noindex flag switched from false to true, and the robots tag gained noindex, nofollow."
+              },
               "tags": [
                 "seo",
                 "geo"
