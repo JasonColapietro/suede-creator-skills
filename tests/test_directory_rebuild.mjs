@@ -47,7 +47,7 @@ test("the install snapshot is well formed, dated and attributed to skills.sh", (
 test("the hub puts browsing before the tabbed leaderboard and keeps Suede skills out of rankings", () => {
   const html = page("directory/");
   const main = mainOf(html);
-  assert.match(main, /<h1><span class="home-wordmark">Suede<\/span> <span class="home-directory-name">Skills Directory<\/span><\/h1>/);
+  assert.match(main, /<h1><span class="home-wordmark">Suede<\/span> <span class="home-directory-name">Skills Directory<\/span> <span class="home-version">v2\.0<\/span><\/h1>/);
   assert.match(main, /class="home-actions"[\s\S]*?href="#browse">Browse skills<\/a>[\s\S]*?Explore Suede Skills/);
   assert.ok(main.indexOf('data-directory-browser') < main.indexOf('class="board-section"'), "browsing precedes the rankings");
   const tabs = [...main.matchAll(/<a class="tab" href="#([^"]+)"/g)].map((m) => m[1]);
