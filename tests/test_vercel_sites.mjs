@@ -121,3 +121,15 @@ test("directory index.html aliases permanently consolidate without changing pack
   for (const p of ["/", "/featured/", "/robots.txt", "/sitemap.xml", "/badges/featured.svg", "/google4b0bcf0a4950299c.html"]) assert.ok(!matches("suedeai.directory", p));
   assert.ok(!matches("skills.suedeai.ai", "/index.html"));
 });
+
+test("each project's vercel.app alias 308s every path to its own domain", () => {
+  const aliases = { "suedeai-skills.vercel.app": "https://skills.suedeai.ai", "suedeai-directory.vercel.app": NEW };
+  for (const [host, origin] of Object.entries(aliases)) {
+    const rules = vercel.redirects.filter((r) => r.has?.some((h) => h.type === "host" && h.value === host));
+    assert.deepEqual(rules, [{ source: "/:path*", destination: `${origin}/:path*`, permanent: true, has: [{ type: "host", value: host }] }], host);
+  }
+  // The canonical hosts carry no catch-all.
+  for (const host of ["skills.suedeai.ai", "suedeai.directory"]) {
+    assert.ok(!vercel.redirects.some((r) => r.source === "/:path*" && r.has?.some((h) => h.value === host)), host);
+  }
+});
