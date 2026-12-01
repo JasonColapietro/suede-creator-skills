@@ -165,3 +165,17 @@ test('a catalog skill can be claimed and edited independently of sibling skills'
     ['skill:' + skill.id, skill.repo, draft.statement],
   ]);
 });
+
+test('Costory retains its existing Featured and skill claim links after the repository rename', async () => {
+  const { createHash } = await import('node:crypto');
+  const { makerCatalog, skillTargets } = await import('../scripts/directory/maker-catalog.mjs');
+  const current = 'costory-io/finops-skills';
+  assert.equal(makerCatalog.find(t => t.id === 'costory').repo, current);
+  for (const slug of ['bigquery', 'cost-change-investigation', 'costory-finops', 'virtual-dimensions']) {
+    const original = `costory-io/costory-finops-mcp-skills/${slug}`;
+    const id = 'skill-' + createHash('sha256').update(original).digest('hex');
+    const target = skillTargets.find(t => t.id === id);
+    assert.equal(target.repo, current);
+    assert.equal(target.listingPath, `${current}/${slug}`);
+  }
+});

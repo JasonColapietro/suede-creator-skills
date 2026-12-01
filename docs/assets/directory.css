@@ -656,6 +656,10 @@ a.kind-card:hover b, a.stack-card:hover b { color: var(--accent); }
 .kind-entry p { font-size: 14px; margin: 6px 0 0; max-width: none; }
 .kind-entry .kind-side { display: grid; gap: 6px; align-content: start; justify-items: end; text-align: right; font-size: 12.5px; color: var(--muted); }
 .kind-entry pre { margin: 10px 0 0; font-size: 13px; grid-column: 1 / -1; }
+.kind-demo { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(160px, 300px) minmax(160px, 39ch); align-items: center; gap: 20px; margin: 6px 0; }
+.kind-demo img { width: 100%; border: 1px solid var(--hairline); border-radius: var(--radius); }
+.kind-demo figcaption { color: var(--text); font-size: 14px; line-height: 1.55; }
+@media (max-width: 600px) { .kind-demo { grid-template-columns: 1fr; gap: 10px; } }
 .kind-entry .kind-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13.5px; }
 .status-chip { font-family: var(--mono); display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border-radius: 2px; border: 1px solid var(--line); font-size: 11.5px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 .status-chip.is-official { border-color: var(--line-strong); color: var(--ink); }

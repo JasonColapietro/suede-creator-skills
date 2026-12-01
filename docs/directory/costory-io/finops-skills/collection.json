@@ -1,0 +1,969 @@
+{
+  "schema_version": 1,
+  "repository": "costory-io/finops-skills",
+  "listing_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "4a6421390f124349b7bcc3b787c982de",
+    "dataset_sha256": "04d6252168809706d4ff5eaea00e098747b83bb239ad94dabfa5ee17eeea96e9"
+  },
+  "listed_skill_count": 9,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "costory-io/finops-skills/ai-coding-spend-per-developer",
+      "name": "ai-coding-spend-per-developer",
+      "description": "Measure what an engineering org spends on AI coding tools (Claude Code, Cursor, GitHub Copilot, OpenAI Codex) per developer and per team, and whether adoption and spend are growing. Use this whenever someone asks how much AI coding assistants cost, what the cost per developer or per active developer is, who actually uses which tool, how many paid seats sit unused, which models people use, how seat pricing combines with usage-based overage or pooled credits, or how to report AI coding adoption to leadership. Also use it when they paste Copilot seat lists, Cursor usage exports or Claude Code analytics and ask what it means, even if they never say \"spend\".",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "2189aabf157479232fa27b93c41b4a574fadb19c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-01",
+        "skill_md_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/ai-coding-spend-per-developer/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 1
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/ai-coding-spend-per-developer/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/ai-coding-spend-per-developer/",
+      "source_folder_url": "https://github.com/costory-io/finops-skills/tree/main/plugins/finops-skills/skills/ai-coding-spend-per-developer",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/costory-io/finops-skills/tree/main/plugins/finops-skills/skills/ai-coding-spend-per-developer",
+        "publisher_setup_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/ai-coding-spend-per-developer/SKILL.md"
+      }
+    },
+    {
+      "id": "costory-io/finops-skills/bigquery",
+      "name": "bigquery",
+      "description": "Use when the user asks about BigQuery costs, SKUs, on-demand Analysis vs capacity slots/editions, leftover on-demand, physical vs logical storage, time travel or fail-safe, streaming ingest, load/import jobs consuming a reservation, dbt or job labels, slot cost reallocation, dataset/table storage allocation, or unlabeled expensive queries. Call get_skill with skillId \"bigquery\" before investigating BigQuery spend or cloning the [BigQuery] dashboard. Not for GCP spend-based CUDs (recipes gcp-spend-cud).",
+      "category": "data-databases",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/costory-io/finops-skills/blob/main/plugins/costory/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "2189aabf157479232fa27b93c41b4a574fadb19c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-01",
+        "skill_md_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/costory/skills/bigquery/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 1
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/bigquery/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/bigquery/",
+      "source_folder_url": "https://github.com/costory-io/finops-skills/tree/main/plugins/costory/skills/bigquery",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/costory-io/finops-skills/tree/main/plugins/costory/skills/bigquery",
+        "publisher_setup_url": "https://docs.costory.io/features/mcp"
+      }
+    },
+    {
+      "id": "costory-io/finops-skills/bigquery-cost-audit",
+      "name": "bigquery-cost-audit",
+      "description": "Audit Google BigQuery spend with read-only INFORMATION_SCHEMA queries and turn the results into ranked, priced fixes. Use this whenever someone asks why their BigQuery bill is high or went up, wants to cut BigQuery costs, is deciding between on-demand and slots (Editions, reservations, autoscaling), between logical and physical storage billing, or suspects repeated dashboard or scheduled queries, time travel, or forgotten backup tables are costing money. Also use it when they paste JOBS or TABLE_STORAGE output and ask what it means, even if they never say \"audit\".",
+      "category": "data-databases",
+      "license": "MIT",
+      "license_url": "https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "2189aabf157479232fa27b93c41b4a574fadb19c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-01",
+        "skill_md_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/bigquery-cost-audit/SKILL.md"
+      },
+      "quality": {
+        "score": 83,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 1
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/bigquery-cost-audit/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/bigquery-cost-audit/",
+      "source_folder_url": "https://github.com/costory-io/finops-skills/tree/main/plugins/finops-skills/skills/bigquery-cost-audit",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/costory-io/finops-skills/tree/main/plugins/finops-skills/skills/bigquery-cost-audit",
+        "publisher_setup_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/bigquery-cost-audit/SKILL.md"
+      }
+    },
+    {
+      "id": "costory-io/finops-skills/cloud-bill-jump",
+      "name": "cloud-bill-jump",
+      "description": "Explain why an AWS or GCP bill went up, from the billing export (AWS CUR 2.0 in Athena, GCP billing export in BigQuery, or FOCUS), with a method that separates calendar effects, one-off charges, expired Savings Plans / Reserved Instances / CUDs, price changes and real usage growth, then finds the day and the change that caused it. Use this whenever someone says their AWS or GCP bill jumped, spiked, doubled or is \"up X% month over month\", asks what happened to cloud spend, has to explain a cost increase to finance or a CFO, gets a budget or anomaly alert, or pastes Cost Explorer, CUR or billing export numbers for two periods and asks why, even if they never say \"analysis\" or \"root cause\".",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "2189aabf157479232fa27b93c41b4a574fadb19c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-01",
+        "skill_md_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/cloud-bill-jump/SKILL.md"
+      },
+      "quality": {
+        "score": 81,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 4
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 1
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/cloud-bill-jump/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/cloud-bill-jump/",
+      "source_folder_url": "https://github.com/costory-io/finops-skills/tree/main/plugins/finops-skills/skills/cloud-bill-jump",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/costory-io/finops-skills/tree/main/plugins/finops-skills/skills/cloud-bill-jump",
+        "publisher_setup_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/cloud-bill-jump/SKILL.md"
+      }
+    },
+    {
+      "id": "costory-io/finops-skills/cost-allocation-audit",
+      "name": "cost-allocation-audit",
+      "description": "Find out who owns your cloud spend from the billing export alone, and draft the rules that allocate it. Use this whenever someone says their tagging or labeling is a mess, asks what share of the AWS, GCP or Azure bill is tagged, needs showback or chargeback per team, product or cost center, has a big \"untagged\" or \"unallocated\" bucket, wants to map accounts, projects or subscriptions to owners, or is drafting allocation rules (cost categories, virtual tags) and splits for shared clusters, networking or platform costs. Works on AWS CUR 2.0 in Athena, the GCP billing export in BigQuery, and FOCUS exports including Azure. Also use it when they paste tag coverage numbers, a list of tag values or a spend-by-account table and ask what it means, even if they never say \"allocation\".",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "2189aabf157479232fa27b93c41b4a574fadb19c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-01",
+        "skill_md_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/cost-allocation-audit/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 1
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/cost-allocation-audit/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/cost-allocation-audit/",
+      "source_folder_url": "https://github.com/costory-io/finops-skills/tree/main/plugins/finops-skills/skills/cost-allocation-audit",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/costory-io/finops-skills/tree/main/plugins/finops-skills/skills/cost-allocation-audit",
+        "publisher_setup_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/cost-allocation-audit/SKILL.md"
+      }
+    },
+    {
+      "id": "costory-io/finops-skills/cost-change-investigation",
+      "name": "cost-change-investigation",
+      "description": "Use when investigating a cost change to explain what changed, when, and the best-supported drivers with contribution, timing, usage, metric, event, alert, and terminology evidence. Call get_skill with skillId \"cost-change-investigation\" before starting the investigation.",
+      "category": "business-finance",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/costory-io/finops-skills/blob/main/plugins/costory/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "2189aabf157479232fa27b93c41b4a574fadb19c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-01",
+        "skill_md_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/costory/skills/cost-change-investigation/SKILL.md"
+      },
+      "quality": {
+        "score": 81,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 1
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/cost-change-investigation/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/cost-change-investigation/",
+      "source_folder_url": "https://github.com/costory-io/finops-skills/tree/main/plugins/costory/skills/cost-change-investigation",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/costory-io/finops-skills/tree/main/plugins/costory/skills/cost-change-investigation",
+        "publisher_setup_url": "https://docs.costory.io/features/mcp"
+      }
+    },
+    {
+      "id": "costory-io/finops-skills/costory-finops",
+      "name": "costory-finops",
+      "description": "Use when the user asks about cloud, Kubernetes, SaaS or AI spend through Costory: why a bill moved, cost by team/service/namespace, unit economics, budgets, allocating shared or untagged cost, or building Costory dashboards, scheduled reports and cost alerts. Covers org selection, the tool order, preview-then-confirm rules for write tools, and when to load the detailed Costory skills with get_skill.",
+      "category": "business-finance",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/costory-io/finops-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "2189aabf157479232fa27b93c41b4a574fadb19c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-01",
+        "skill_md_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/powers/costory/skills/costory-finops/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 1
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 2
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/costory-finops/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/costory-finops/",
+      "source_folder_url": "https://github.com/costory-io/finops-skills/tree/main/powers/costory/skills/costory-finops",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/costory-io/finops-skills/tree/main/powers/costory/skills/costory-finops",
+        "publisher_setup_url": "https://docs.costory.io/features/mcp"
+      }
+    },
+    {
+      "id": "costory-io/finops-skills/llm-cost-allocation",
+      "name": "llm-cost-allocation",
+      "description": "Allocate Anthropic (Claude API) and OpenAI API spend to teams, features, API keys, workspaces and projects, in money, with read-only Admin API calls. Use this whenever someone asks how much each team, product feature, service or API key spends on Claude or GPT models, wants an LLM chargeback or showback, finds the cost report only splits by workspace or project, has token counts but no dollars, asks how to price cache writes, cache reads, batch or priority tiers, or sees a gap between their own token math and the invoice. Also use it when they paste usage_report, cost_report, analytics, /organization/usage or /organization/costs output and ask what it means, even if they never say \"allocation\".",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "2189aabf157479232fa27b93c41b4a574fadb19c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-01",
+        "skill_md_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/llm-cost-allocation/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 1
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/llm-cost-allocation/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/llm-cost-allocation/",
+      "source_folder_url": "https://github.com/costory-io/finops-skills/tree/main/plugins/finops-skills/skills/llm-cost-allocation",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/costory-io/finops-skills/tree/main/plugins/finops-skills/skills/llm-cost-allocation",
+        "publisher_setup_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/llm-cost-allocation/SKILL.md"
+      }
+    },
+    {
+      "id": "costory-io/finops-skills/virtual-dimensions",
+      "name": "virtual-dimensions",
+      "description": "Use when creating, editing, previewing, or publishing Costory virtual dimensions (custom cost axes) with ordered CEL rules, leftover buckets, overlap/shadowing checks, or telemetry split-by-usage allocations. Call get_skill with skillId \"virtual-dimensions\" before create_virtual_dimension_draft or update_virtual_dimension_draft.",
+      "category": "data-databases",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/costory-io/finops-skills/blob/main/plugins/costory/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "2189aabf157479232fa27b93c41b4a574fadb19c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-01",
+        "skill_md_url": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/costory/skills/virtual-dimensions/SKILL.md"
+      },
+      "quality": {
+        "score": 81,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 56,
+            "points": 56
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 4,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 9,
+            "points": 9
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 7,
+            "points": 1
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 2,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/virtual-dimensions/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/costory-io/finops-skills/virtual-dimensions/",
+      "source_folder_url": "https://github.com/costory-io/finops-skills/tree/main/plugins/costory/skills/virtual-dimensions",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/costory-io/finops-skills/tree/main/plugins/costory/skills/virtual-dimensions",
+        "publisher_setup_url": "https://docs.costory.io/features/mcp"
+      }
+    }
+  ]
+}

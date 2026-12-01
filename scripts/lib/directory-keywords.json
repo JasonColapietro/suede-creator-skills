@@ -2107,7 +2107,25 @@
   "media-creative skills",
   "agent skill assessment"
  ],
- "directory/costory-io/costory-finops-mcp-skills/bigquery/index.html": [
+ "directory/costory-io/finops-skills/ai-coding-spend-per-developer/index.html": [
+  "ai-coding-spend-per-developer skill by costory-io",
+  "ai-coding-spend-per-developer skill",
+  "ai-coding-spend-per-developer agent skill",
+  "ai-coding-spend-per-developer claude skill",
+  "costory-io skills",
+  "business and finance agent skills",
+  "SKILL.md"
+ ],
+ "directory/costory-io/finops-skills/bigquery-cost-audit/index.html": [
+  "bigquery-cost-audit skill by costory-io",
+  "bigquery-cost-audit skill",
+  "bigquery-cost-audit agent skill",
+  "bigquery-cost-audit claude skill",
+  "costory-io skills",
+  "data and database agent skills",
+  "SKILL.md"
+ ],
+ "directory/costory-io/finops-skills/bigquery/index.html": [
   "bigquery skill by costory-io",
   "bigquery skill",
   "bigquery agent skill",
@@ -2116,7 +2134,25 @@
   "data and database agent skills",
   "SKILL.md"
  ],
- "directory/costory-io/costory-finops-mcp-skills/cost-change-investigation/index.html": [
+ "directory/costory-io/finops-skills/cloud-bill-jump/index.html": [
+  "cloud-bill-jump skill by costory-io",
+  "cloud-bill-jump skill",
+  "cloud-bill-jump agent skill",
+  "cloud-bill-jump claude skill",
+  "costory-io skills",
+  "business and finance agent skills",
+  "SKILL.md"
+ ],
+ "directory/costory-io/finops-skills/cost-allocation-audit/index.html": [
+  "cost-allocation-audit skill by costory-io",
+  "cost-allocation-audit skill",
+  "cost-allocation-audit agent skill",
+  "cost-allocation-audit claude skill",
+  "costory-io skills",
+  "business and finance agent skills",
+  "SKILL.md"
+ ],
+ "directory/costory-io/finops-skills/cost-change-investigation/index.html": [
   "cost-change-investigation skill by costory-io",
   "cost-change-investigation skill",
   "cost-change-investigation agent skill",
@@ -2125,7 +2161,7 @@
   "business and finance agent skills",
   "SKILL.md"
  ],
- "directory/costory-io/costory-finops-mcp-skills/costory-finops/index.html": [
+ "directory/costory-io/finops-skills/costory-finops/index.html": [
   "costory-finops skill by costory-io",
   "costory-finops skill",
   "costory-finops agent skill",
@@ -2134,15 +2170,24 @@
   "business and finance agent skills",
   "SKILL.md"
  ],
- "directory/costory-io/costory-finops-mcp-skills/index.html": [
-  "costory-io/costory-finops-mcp-skills skills",
-  "costory-finops-mcp-skills skills",
+ "directory/costory-io/finops-skills/index.html": [
+  "costory-io/finops-skills skills",
+  "finops-skills skills",
   "costory-io agent skills",
-  "costory-finops-mcp-skills claude skills",
+  "finops-skills claude skills",
   "business and finance agent skills",
   "agent skills directory"
  ],
- "directory/costory-io/costory-finops-mcp-skills/virtual-dimensions/index.html": [
+ "directory/costory-io/finops-skills/llm-cost-allocation/index.html": [
+  "llm-cost-allocation skill by costory-io",
+  "llm-cost-allocation skill",
+  "llm-cost-allocation agent skill",
+  "llm-cost-allocation claude skill",
+  "costory-io skills",
+  "business and finance agent skills",
+  "SKILL.md"
+ ],
+ "directory/costory-io/finops-skills/virtual-dimensions/index.html": [
   "virtual-dimensions skill by costory-io",
   "virtual-dimensions skill",
   "virtual-dimensions agent skill",

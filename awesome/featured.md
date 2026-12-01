@@ -104,10 +104,10 @@ claude plugin install coalwash@coalwash
 
 Investigate cost changes, explore BigQuery spend, and map shared costs to teams with an agent connected to Costory. Four workflows cover discovery, evidence, allocation and review.
 
-- **[Investigate BigQuery costs](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/bigquery/)** (bigquery). Compare compute and storage billing, explore query and dataset costs, and review allocation options.
-- **[Explain what changed](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/cost-change-investigation/)** (cost-change-investigation). Trace contributors and timing, check usage and operational evidence, and separate supported explanations from assumptions.
-- **[Allocate shared costs](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/virtual-dimensions/)** (virtual-dimensions). Draft custom cost axes, preview leftovers and rule overlap, then publish approved allocation rules.
-- **[Start with the right workflow](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/costory-finops/)** (costory-finops). Choose the Costory tools and detailed skills for spend queries, investigations, budgets, dashboards, reports and alerts.
+- **[Investigate BigQuery costs](https://skills.suedeai.ai/directory/costory-io/finops-skills/bigquery/)** (bigquery). Compare compute and storage billing, explore query and dataset costs, and review allocation options.
+- **[Explain what changed](https://skills.suedeai.ai/directory/costory-io/finops-skills/cost-change-investigation/)** (cost-change-investigation). Trace contributors and timing, check usage and operational evidence, and separate supported explanations from assumptions.
+- **[Allocate shared costs](https://skills.suedeai.ai/directory/costory-io/finops-skills/virtual-dimensions/)** (virtual-dimensions). Draft custom cost axes, preview leftovers and rule overlap, then publish approved allocation rules.
+- **[Start with the right workflow](https://skills.suedeai.ai/directory/costory-io/finops-skills/costory-finops/)** (costory-finops). Choose the Costory tools and detailed skills for spend queries, investigations, budgets, dashboards, reports and alerts.
 
 ### Setup
 
@@ -115,7 +115,7 @@ Requires a Costory workspace with billing data connected and its hosted MCP at h
 
 Accepted scope: **4 skills**. Follow each linked skill’s individual setup instructions.
 
-[Repository](https://github.com/costory-io/costory-finops-mcp-skills) · [Intake review](../directory/reviews/2026-10-19-costory.md) · [Reviewed source 38438bd](https://github.com/costory-io/costory-finops-mcp-skills/tree/38438bd87c39b1df3f07ca80e6577579c4c039ba) · [Suede feature](https://skills.suedeai.ai/directory/featured/#costory)
+[Repository](https://github.com/costory-io/finops-skills) · [Intake review](../directory/reviews/2026-10-19-costory.md) · [Reviewed source 38438bd](https://github.com/costory-io/finops-skills/tree/38438bd87c39b1df3f07ca80e6577579c4c039ba) · [Suede feature](https://skills.suedeai.ai/directory/featured/#costory)
 
 ---
 
@@ -668,9 +668,9 @@ A nine-skill App Store and Google Play optimization collection covering setup, k
 
 ### Setup
 
-Connected research requires ASOScan access and may consume credits. Owners can resolve conflicting credit guidance, use Apple’s 100-byte keyword limit and align metadata score scales.
+ASO Fundamentals and ASOScan Setup work without an API key. For live ASO data, connect the ASOScan connector or use an API key on a supported plan or seven-day trial. Standard reads do not use credits; live research and some other actions do.
 
-[Repository](https://github.com/ASOScan/aso-skills) · [Intake review](../directory/reviews/2026-11-17-asoscan.md) · [Reviewed source 026a04d](https://github.com/ASOScan/aso-skills/tree/026a04de63174b90ec1c14432dd845e86c1d9d6e) · [Suede feature](https://skills.suedeai.ai/directory/featured/#asoscan)
+[Website](https://asoscan.com/) · [Repository](https://github.com/ASOScan/aso-skills) · [Intake review](../directory/reviews/2026-11-17-asoscan.md) · [Reviewed source 9981e4e](https://github.com/ASOScan/aso-skills/tree/9981e4e96fd36983dccb1c768191393cdd06a789) · [Suede feature](https://skills.suedeai.ai/directory/featured/#asoscan)
 
 ---
 

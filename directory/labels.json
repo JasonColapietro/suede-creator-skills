@@ -950,19 +950,39 @@
  "coreyhaines31/marketingskills/video": {
   "category": "media-creative"
  },
- "costory-io/costory-finops-mcp-skills/bigquery": {
+ "costory-io/finops-skills/ai-coding-spend-per-developer": {
+  "category": "business-finance",
+  "summary": "Combine AI coding seats and usage to estimate cost per active developer, identify idle seats and report adoption by team."
+ },
+ "costory-io/finops-skills/bigquery": {
   "category": "data-databases",
   "summary": "Investigate BigQuery compute and storage costs, compare billing models, and map spend through the hosted Costory MCP. Requires a Costory workspace, connected billing data and browser OAuth; review proposed changes before applying them."
  },
- "costory-io/costory-finops-mcp-skills/cost-change-investigation": {
+ "costory-io/finops-skills/bigquery-cost-audit": {
+  "category": "data-databases",
+  "summary": "Rank repeated queries, storage billing choices, slot commitments and backup tables by estimated monthly impact."
+ },
+ "costory-io/finops-skills/cloud-bill-jump": {
+  "category": "business-finance",
+  "summary": "Explain a cloud bill increase by separating calendar effects, one-off charges, commitment changes and shifts in price, usage or mix."
+ },
+ "costory-io/finops-skills/cost-allocation-audit": {
+  "category": "business-finance",
+  "summary": "Measure tag coverage by spend, set aside untaggable charges and preview which costs ordered ownership rules would leave unallocated."
+ },
+ "costory-io/finops-skills/cost-change-investigation": {
   "category": "business-finance",
   "summary": "Explain cost changes using contributor, timing, usage and event evidence from the hosted Costory MCP. Requires a Costory workspace, connected billing data and browser OAuth."
  },
- "costory-io/costory-finops-mcp-skills/costory-finops": {
+ "costory-io/finops-skills/costory-finops": {
   "category": "business-finance",
   "summary": "Route cloud-spend questions to Costory cost queries, investigations, allocation, dashboards and reports. Requires the Costory MCP, a workspace with connected billing data and browser OAuth; preview and confirm workspace changes."
  },
- "costory-io/costory-finops-mcp-skills/virtual-dimensions": {
+ "costory-io/finops-skills/llm-cost-allocation": {
+  "category": "business-finance",
+  "summary": "Attribute Anthropic and OpenAI API spend to teams, keys and projects, then reconcile the allocation against the provider’s reported total."
+ },
+ "costory-io/finops-skills/virtual-dimensions": {
   "category": "data-databases",
   "summary": "Create and preview custom cost-allocation dimensions with ordered CEL rules, leftover analysis and overlap checks. Requires the hosted Costory MCP and a connected workspace; approve rules and confirm publication."
  },
