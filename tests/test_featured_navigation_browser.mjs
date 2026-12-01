@@ -54,3 +54,41 @@ export async function verifyFeaturedNavigation(page, base, output, mount = '/dir
   await verifyFeaturedOrder(page);
   console.log('Featured navigation passed: exact local destination, shared desktop/mobile navigation, keyboard activation, first-viewport homepage link and 320–1280px reflow.');
 }
+
+export async function verifyFeaturedArtwork(page, base, output, mount = '/directory') {
+  for (const width of [1280, 390, 320]) {
+    await page.setViewportSize({ width, height: 850 });
+    await page.goto(base + mount + '/featured/');
+    const images = page.locator('.featured-artwork-img');
+    const links = await images.evaluateAll((entries) => entries.map((img) => {
+      const id = img.closest('article').id;
+      return { id, large: img.src, small: new URL(img.srcset.split(' ')[0], location.href).href, lazy: img.loading };
+    }));
+    assert.equal(links.length, 37);
+    assert.equal(new Set(links.map((link) => link.large)).size, links.length);
+    for (const img of links) {
+      assert.ok(img.large.endsWith('/featured-artwork/' + img.id + '.webp'), img.id);
+      assert.equal(img.lazy, 'lazy');
+    }
+    if (width === 1280) {
+      for (const img of links) {
+        for (const url of [img.large, img.small]) {
+          const response = await page.request.get(url);
+          assert.equal(response.status(), 200, url);
+          assert.equal((await response.body()).toString('ascii', 8, 12), 'WEBP', url);
+        }
+      }
+    }
+    for (const id of ['kling-global', 'cloudgpu', 'arcmira']) {
+      const card = page.locator('#' + id);
+      const image = card.locator('.featured-artwork-img');
+      await image.scrollIntoViewIfNeeded();
+      await image.evaluate((img) => img.decode());
+      const bounds = await image.boundingBox();
+      assert.ok(bounds && bounds.x >= 0 && bounds.x + bounds.width <= width + 1, id + ' overflows at ' + width);
+      assert.ok(await image.evaluate((img) => getComputedStyle(img).objectFit === 'contain'));
+    }
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Featured content has no overflow at ' + width);
+    if (width !== 320) await page.locator('#kling-global').screenshot({ path: path.join(output, 'featured-artwork-' + width + '.png') });
+  }
+}

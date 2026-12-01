@@ -124,6 +124,7 @@ for (const [repo, guide] of Object.entries(REPO_GUIDES)) {
   if (guide.setup_commands && (!Array.isArray(guide.setup_commands) || guide.setup_commands.some((s) => typeof s !== "string" || !s.trim()))) throw new Error(`repository-guides.json: ${repo} has invalid setup commands`);
 }
 const EDITORIAL = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "featured-projects.json"), "utf8"));
+const FEATURED_ARTWORK = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "featured-artwork.json"), "utf8"));
 const PROJECTS = featuredProjects(EDITORIAL);
 const MEMBERS = directoryMembers(EDITORIAL);
 // The README badge for featured publishers, rendered with the other badges
@@ -592,8 +593,9 @@ const LISTED_FILE = path.join(repoRoot, "directory", "listed-since.json");
 const LISTED_NEXT = applyListedSince(loadListedSince(LISTED_FILE), data.skills, data.generated).next;
 const LISTED_FLOOR = Object.values(LISTED_NEXT.dates).reduce((m, d) => (d < m ? d : m), data.generated);
 const byScore = (a, b) => b.score - a.score || b.lists.length - a.lists.length || a.id.localeCompare(b.id);
-// One source reassessment must not move the browsing clock for the entire catalog.
+// A Suede-only reassessment must not advance third-party browse windows.
 const BROWSE_DATE = data.skills.reduce((latest, s) => {
+  if (isFirstParty(s)) return latest;
   const assessed = data.repos[s.repo].assessment_date;
   return assessed && assessed > latest ? assessed : latest;
 }, data.generated);
@@ -866,6 +868,9 @@ const NAV_SCRIPT = `  <script>
 // content changed gets today's (the rule docs/book uses).
 const PAGE_DATE = "__DIRECTORY_PAGE_DATE__";
 
+// Share text for pages without their own: the title, minus the site name.
+const shareText = (title) => title.replace(/\s*[|·–—-]\s*Suede Skills Directory\s*$/i, "").trim() || SITE_NAME;
+
 function page({ here, title, description, keywords, h1Html, body, jsonld, ogType = "website", footerNote, robots = "index, follow, max-image-preview:large, max-snippet:-1", canonical = true, absolute = false, extraStyle = null }) {
   const pageUrl = url(here);
   const a = absolute ? "/assets/" : rel(here, "assets/");
@@ -922,7 +927,7 @@ ${nav(here, absolute)}
 ${here === "directory/" ? "" : kindBar(here, absolute)}
     <main id="main" tabindex="-1" class="shell directory">
 ${h1Html}
-${body}
+${body}${!canonical || body.includes(" data-share") ? "" : `\n${shareRow(here, shareText(title))}`}
 ${GROWTH && (here === "directory/" || here === "directory/top/" || here === "directory/check/" || here.startsWith("directory/topics/") || categories.some(c => here === `directory/${c.slug}/`)) ? `<section class="panel" aria-labelledby="rising-signup"><h2 id="rising-signup">Find your next useful skill</h2><p>Explore Rising Skills with quality scores and source reports, or search from inside your agent.</p><p>${NEWSLETTER.signup_url ? `<a class="button" href="${esc(NEWSLETTER.signup_url)}">Get Rising Skills by email</a> · ` : ""}<a href="${rel(here, 'directory/rising/')}">Read Rising Skills</a> · <a href="${rel(here, 'directory/finder/')}">Install the finder</a> · <a href="${rel(here, 'directory/state-of-agent-skills/')}">State of Agent Skills</a></p></section>` : ""}
 ${STAR_PAGES.has(here) ? starPanel() : ""}
     </main>
@@ -2718,6 +2723,17 @@ ${board(here, p.rows, p.metric, 10)}
         </section>`).join("\n")}
       </section>`;
 
+  // Open GEO spotlight: Suede's own GEO plugin, listed on /plugins/ in
+  // kinds.json. Rendered only while that entry exists.
+  const pluginsKind = KINDS.find((k) => k.id === "plugins");
+  const openGeo = pluginsKind && kindEntries(pluginsKind).find((e) => e.id === "open-geo");
+  const openGeoHtml = openGeo ? `      <section class="panel home-spotlight" aria-labelledby="open-geo-title" data-spotlight="open-geo">
+        <p class="svc-kicker">New from Suede</p>
+        <h2 id="open-geo-title">Open GEO: get cited by ChatGPT, Perplexity and Google AI Overviews</h2>
+        <p>23 free, open-source skills for generative engine optimization, AI SEO, answer engine optimization and technical SEO audits. These are the same skills Suede uses for 6-figure contracts.</p>
+        <pre><code>${esc(openGeo.install)}</code></pre>
+        <p class="spotlight-actions"><a class="button" href="${esc(openGeo.url)}" target="_blank" rel="noopener">Get Open GEO on GitHub</a> <a class="button secondary" href="${rel(here, kindPath(pluginsKind))}#${esc(openGeo.id)}">See it in Plugins</a></p>
+      </section>` : "";
   const featuredNewest = newestPublishedFirst(EDITORIAL.projects.filter((p) => !isPending(p))).slice(0, 3);
   const featuredHtml = `      <section class="panel" aria-labelledby="featured-strip-title">
         <div class="board-head"><h2 id="featured-strip-title">Featured projects</h2><a class="featured-callout" href="featured/">All ${fmt(EDITORIAL.projects.length + MEMBERS.length)} featured projects and members</a></div>
@@ -2760,10 +2776,10 @@ ${kindCards.map(([p, name, text, count, icon]) => `          <a class="kind-card
       </section>`;
 
   const workflowHtml = `      <section class="workflow-builder" id="workflow-builder" aria-labelledby="workflow-title" data-workflow-builder>
-        <div class="workflow-intro"><div><h2 id="workflow-title">What are you working on?</h2><p>Describe a task to get matching skills and a step-by-step plan.</p></div></div>
+        <div class="workflow-intro"><div><p class="workflow-kicker"><span class="workflow-kicker-dot" aria-hidden="true"></span>Free skill plan · about a minute</p><h2 id="workflow-title">What are we building today?</h2><p>Tell us what your project is missing. You get the graded skills that fit and a step-by-step plan your agent can run.</p></div></div>
         <form data-workflow-form hidden novalidate>
           <label class="visually-hidden" for="workflow-brief">What are you doing, or trying to achieve?</label>
-          <div class="workflow-composer"><textarea id="workflow-brief" rows="3" maxlength="2000" placeholder="I run a small bakery and want more customers to find us on Google…" aria-describedby="workflow-help workflow-status"></textarea><div class="workflow-submit-row"><span id="workflow-help">Your description stays in your browser.</span><button type="submit" class="button workflow-submit">Get recommendations <span aria-hidden="true">↗</span></button></div></div>
+          <div class="workflow-composer"><textarea id="workflow-brief" rows="3" maxlength="2000" placeholder="I run a small bakery and want more customers to find us on Google…" aria-describedby="workflow-help workflow-status"></textarea><div class="workflow-submit-row"><span id="workflow-help">Your description stays in your browser.</span><button type="submit" class="button workflow-submit">Build my plan <span aria-hidden="true">→</span></button></div></div>
           <div class="workflow-options"><label for="workflow-mode">Plan depth <select id="workflow-mode" data-workflow-mode><option value="full">Complete workflow</option><option value="simple">Essential steps</option></select></label><label class="workflow-check"><input type="checkbox" data-workflow-free> Open-source licenses only</label></div>
           <div class="workflow-examples"><span>Or try</span><div data-workflow-examples></div></div>
           <p class="workflow-explore"><a href="#best-of-title">Explore the best skills by topic <span aria-hidden="true">↓</span></a></p>
@@ -2795,6 +2811,7 @@ ${kindCards.map(([p, name, text, count, icon]) => `          <a class="kind-card
 ${workflowHtml}
 ${bestOfSection(here)}
       </div>
+${openGeoHtml}
 ${featuredHtml}
       <section class="directory-browser" id="browse" aria-labelledby="browse-title" data-directory-browser>
         <div class="browse-heading"><h2 id="browse-title">Find your next skill</h2><a class="shortlist-jump" href="#task-shortlist" hidden>Your shortlist <span aria-hidden="true">↓</span></a></div>
@@ -2890,7 +2907,8 @@ ${FAQ.map(([q, a]) => `        <h3>${esc(q)}</h3>\n        <p>${esc(a)}${q === "
     h1Html: `      <header class="directory-hero home-masthead">
         <div>
           <h1><span class="home-wordmark">Suede</span> <span class="home-directory-name">Skills Directory</span></h1>
-          <p class="lead">Find graded skills for Claude Code, Codex and Cursor. Check the source, compare scores and get the install command.</p>
+          <p class="home-headline">Every agent skill, graded. <span>Check the source. Copy the install.</span></p>
+          <p class="lead">${fmt(data.skills.length)} public skills for Claude Code, Codex and Cursor, from ${fmt(repos.size)} repositories. Each one scored by the Suede Skill Check and linked to its source.</p>
           <div class="home-actions"><a class="button" href="#browse">Browse skills</a><a id="pack-title" href="${rel(here, "skills/")}">Explore Suede Skills</a></div>
         </div>
         <figure class="hero-figure home-snapshot">
@@ -2982,8 +3000,8 @@ ${projects.map((p) => isPending(p)
     body: `${bc.html}
       <div class="featured-intro"><p class="lead">${esc(copy.lede || "Good tools deserve a closer look.")}</p>${copy.intro ? `<p>${esc(copy.intro)}</p>` : ""}</div>
       <nav class="featured-jump" aria-label="Featured project navigation"><a href="../">← Browse all skills</a>${entries.map((p) => `<a href="#${p.id}">${esc(p.name)} <span aria-hidden="true">↓</span></a>`).join("")}</nav>
-      ${featuredProjectsHtml(projects, { esc, rel, here, slugify, projectListingHref, skillHref: (project, item) => { const s = catalogSkill(project, item); return s ? listingHref(here, s) : null; } })}
-${members.length ? `      <section id="directory-members" aria-label="Directory members"><h2>Directory members</h2><p>Publisher membership with a defined skill scope. Linked reviews retain quality scores and scan findings.</p>${directoryMembersHtml(members, { esc, start: projects.length })}</section>` : ""}
+      ${featuredProjectsHtml(projects, { esc, rel, here, slugify, projectListingHref, artwork: FEATURED_ARTWORK, artworkHref: (file) => rel(here, `assets/featured-artwork/${file}`), skillHref: (project, item) => { const s = catalogSkill(project, item); return s ? listingHref(here, s) : null; } })}
+${members.length ? `      <section id="directory-members" aria-label="Directory members"><h2>Directory members</h2><p>Publisher membership with a defined skill scope. Linked reviews retain quality scores and scan findings.</p>${directoryMembersHtml(members, { esc, start: projects.length, artwork: FEATURED_ARTWORK, artworkHref: (file) => rel(here, `assets/featured-artwork/${file}`) })}</section>` : ""}
 ${copy.services_cta ? campaignPanel(here, campaignVariant(copy.services_cta, here)) : ""}
 ${nominate}
 ${badgePanel}
@@ -3593,11 +3611,31 @@ function saveButton(s) {
   return `<button type="button" class="save-button" data-save="${esc(s.id)}" data-save-name="${esc(displayName(s))}" data-save-href="./" data-save-repo="${esc(s.repo)}" data-save-score="${s.score}" data-save-grade="${s.grade}" data-save-category="${esc(catBySlug.get(s.category).label)}" data-save-license="${esc(s.license)}" aria-pressed="false">Save</button>`;
 }
 
+// Every directory page carries this row: page() adds it when the body has none.
+// The 404 and the personal Saved page (canonical: false) have no address worth sharing.
+// Phones get the system share sheet, so Messages, WhatsApp, Mail and the rest
+// work through one button; directory.js reveals it only where navigator.share
+// exists. Plain links cover every other browser and work with JavaScript off.
+// No third-party script loads: each network is a plain link to its share URL.
+function shareLinks(pageUrl, text) {
+  const u = encodeURIComponent(pageUrl);
+  const t = encodeURIComponent(text);
+  const both = encodeURIComponent(`${text} ${pageUrl}`);
+  return [
+    ["X", "Share on X", `https://x.com/intent/post?url=${u}&text=${t}`, true],
+    ["LinkedIn", "Share on LinkedIn", `https://www.linkedin.com/sharing/share-offsite/?url=${u}`, true],
+    ["Facebook", "Share on Facebook", `https://www.facebook.com/sharer/sharer.php?u=${u}`, true],
+    ["Messages", "Share in Messages", `sms:?&body=${both}`, false],
+    ["Email", "Share by email", `mailto:?subject=${t}&body=${both}`, false],
+  ];
+}
+
 function shareRow(here, text) {
   const u = movedUrl(url(here));
-  const x = `https://x.com/intent/post?url=${encodeURIComponent(u)}&text=${encodeURIComponent(text)}`;
-  const li = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(u)}`;
-  return `      <div class="share" data-share><span class="share-label">Share</span><a href="${esc(x)}" target="_blank" rel="noopener">X</a><a href="${esc(li)}" target="_blank" rel="noopener">LinkedIn</a><button type="button" data-copy-url="${esc(u)}">Copy link</button></div>`;
+  const links = shareLinks(u, text)
+    .map(([label, name, href, web]) => `<a href="${esc(href)}" aria-label="${esc(name)}"${web ? ' target="_blank" rel="noopener"' : ""}>${label}</a>`)
+    .join("");
+  return `      <div class="share" data-share role="group" aria-label="Share this page"><span class="share-label" aria-hidden="true">Share</span><button type="button" data-share-native data-share-url="${esc(u)}" data-share-title="${esc(text)}" aria-label="Share with another app" hidden>Share…</button>${links}<button type="button" data-copy-url="${esc(u)}">Copy link</button></div>`;
 }
 
 // What earns the skill its score and what a reader should check, from the
@@ -4241,10 +4279,12 @@ function renderSaved() {
 function renderFeed() {
   const rfc = (d) => new Date(`${d}T00:00:00Z`).toUTCString();
   const x = (s) => esc(s).replace(/'/g, "&apos;");
-  const items = [
-    ...GUIDES.map((g) => ({ title: g.h1, link: movedUrl(url(g.path)), date: g.date_modified || g.date_published, text: g.meta_description })),
-    ...NEW_LISTINGS.map((s) => ({ title: `New listing: ${displayName(s)} from ${s.repo}`, link: movedUrl(listItemUrl(s)), date: s.listed_since, text: `${ensureSentence(s.summary || trimTo(s.description, 200))} Suede Skill Check: ${s.score}/100, grade ${s.grade}.` })),
-  ].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title)).slice(0, 60);
+  const newestFirst = (a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title);
+  // Guides keep up to 10 places, so a large batch of new listings cannot push
+  // every guide out of the 60-item feed.
+  const guideItems = GUIDES.map((g) => ({ title: g.h1, link: movedUrl(url(g.path)), date: g.date_modified || g.date_published, text: g.meta_description })).sort(newestFirst).slice(0, 10);
+  const listingItems = NEW_LISTINGS.map((s) => ({ title: `New listing: ${displayName(s)} from ${s.repo}`, link: movedUrl(listItemUrl(s)), date: s.listed_since, text: `${ensureSentence(s.summary || trimTo(s.description, 200))} Suede Skill Check: ${s.score}/100, grade ${s.grade}.` }));
+  const items = [...guideItems, ...listingItems.sort(newestFirst).slice(0, 60 - guideItems.length)].sort(newestFirst);
   const last = items.length ? items[0].date : data.generated;
   files.set(FEED_PATH, `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">

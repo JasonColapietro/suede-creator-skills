@@ -9,19 +9,30 @@ evidence-led, and easy to scan.
 
 ## Palette
 
+Homepage (Linear pass, 2026-11-29): the same surface ladder, hairlines and
+Geist type as suedeai.directory, so the two Suede sites read as one product.
+Panels and cards use 12px corners and a faint inset top highlight; labels are
+sentence case. Suede lime is reserved for the primary action and small
+signals (the "New" chips, eyebrow dots, the first lane bar). Styles live in
+`docs/assets/linear.css`, loaded last.
+
 | Role | Value | Use |
 | --- | --- | --- |
-| Background | `#080808` | Page canvas |
-| Surface | `#111111` | Panels and grouped content |
-| Card | `#161616` | Raised content |
-| Border | `#222222` | Hairlines and separation |
-| Primary text | `#f0ece4` | Headings and essential text |
-| Secondary text | `#888880` | Supporting text that must remain AA-readable |
-| Gold | `#c8a96e` | Primary brand accent and action emphasis |
-| Risk red | `#8b1a1a` | Failure, risk, and strict grading accents only |
+| Canvas | `#08090a` | Page background |
+| Paper | `#0f1011` | Panels and cards |
+| Paper 2 | `#141516` | Raised controls, secondary buttons |
+| Hairline | `#23252a` | Borders and section rules |
+| Line | `#34343a` | Hover borders, link underlines |
+| Ink | `#f7f8f8` | Headings and essential text |
+| Text | `#d0d6e0` | Body text and code |
+| Muted | `#8a8f98` | Supporting text, labels |
+| Suede lime | `#d9ff5c` | Primary action and small signals |
 
 ## Typography
 
+- Homepage (since the 2026-11-29 Linear pass): Geist 600 headings with
+  tight tracking, Geist body, Geist Mono for commands and skill names. The
+  Fraunces notes below apply to the other pages.
 - Display headings are set in Fraunces, a variable editorial serif,
   self-hosted at `docs/assets/fonts/fraunces-var.woff2` (roman, ~66KB) with
   an italic cut used on the homepage hero (`fraunces-var-italic.woff2`).
@@ -42,7 +53,7 @@ evidence-led, and easy to scan.
 
 - Four-point spacing foundation exposed as `--space-*` tokens.
 - Corners remain tight: 2-4px for controls and panels.
-- Gold is used as a decision, not spread evenly across every surface.
+- Each neon is used as a decision, not spread evenly across every surface.
 
 ## Motion
 
@@ -54,7 +65,7 @@ evidence-led, and easy to scan.
 ## Interaction
 
 - Primary actions and mobile controls provide at least a 44px target.
-- Every link, button, and summary has a visible gold focus ring.
+- Every link, button, and summary has a visible lime focus ring.
 - Labels describe state changes, including open/close mobile navigation.
 - Install commands remain selectable and copyable without hiding the raw text.
 
@@ -115,3 +126,28 @@ evidence-led, and easy to scan.
 - Skill catalog lanes and rows.
 - Install terminals and alternative install paths.
 - Evidence panels, FAQ disclosures, and footer identity.
+
+## Skills Catalog: Fly Theme
+
+The catalog at `/skills/` runs a light theme modeled on the Fly.io design
+system, layered by `docs/assets/skills-fly.css` and the `skills-fly` body
+class. The dark register above still governs every other page.
+
+| Role | Value | Use |
+| --- | --- | --- |
+| Primary / ink | `#281950` | Headings, body text, terminal and install band |
+| On-primary | `#ffffff` | Text on indigo and violet |
+| Background | `#ffffff` | Page canvas under a pastel pink, lavender, and blue wash |
+| Accent | `#7c3aed` | Actions, active chips, links, the headline underline |
+| Tint | `#f6f2fe` | Hover rows, inputs, count badges |
+| Line | `#e3daf6` | Borders and hairlines |
+
+- Display is the Mackinac stack, served by the self-hosted Fraunces at a book
+  weight (420). Body and controls are Bricolage Grotesque, self-hosted at
+  `docs/assets/fonts/bricolage-grotesque-{400,700}-latin.woff2` (OFL, license
+  in `licenses/bricolage-grotesque-OFL.txt`). Mono stays on commands only.
+- Four-point spacing. Controls are pills; cards and the toolbar round to
+  16-20px with a soft indigo shadow.
+- The nav gathers its links in a floating white pill with a filled violet
+  Install button. The install terminal and the closing install band are the
+  two indigo surfaces.

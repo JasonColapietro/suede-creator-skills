@@ -1,18 +1,18 @@
 {
   "snapshot": "2026-10-22",
-  "install_snapshot": "2026-11-22",
+  "install_snapshot": "2026-11-29",
   "scope": "Third-party listed skills; Suede excluded",
-  "total": 3849,
+  "total": 3889,
   "grades": {
     "A": 120,
-    "B": 1606,
-    "C": 1396,
-    "D": 727
+    "B": 1623,
+    "C": 1398,
+    "D": 748
   },
   "cost_lanes": [
     [
       "free-open-source",
-      3425
+      3465
     ],
     [
       "free-with-service",
@@ -42,7 +42,7 @@
     ],
     [
       "marketing-seo",
-      313
+      353
     ],
     [
       "product-management",
@@ -97,56 +97,56 @@
     {
       "name": "Curated-list citations",
       "max": 7,
-      "missing": 3630,
-      "lost": 17763
+      "missing": 3670,
+      "lost": 18043
     },
     {
       "name": "Boundary clause",
       "max": 4,
-      "missing": 3337,
-      "lost": 13348
+      "missing": 3377,
+      "lost": 13508
     },
     {
       "name": "Structural checks",
       "max": 56,
-      "missing": 1298,
-      "lost": 10384
+      "missing": 1319,
+      "lost": 10552
     },
     {
       "name": "Example request",
       "max": 3,
-      "missing": 2892,
-      "lost": 8676
+      "missing": 2915,
+      "lost": 8745
     },
     {
       "name": "Compatibility declared",
       "max": 2,
-      "missing": 3321,
-      "lost": 6642
+      "missing": 3361,
+      "lost": 6722
     },
     {
       "name": "Tool permissions declared",
       "max": 2,
-      "missing": 3291,
-      "lost": 6582
+      "missing": 3331,
+      "lost": 6662
     },
     {
       "name": "Bundled scripts",
       "max": 2,
-      "missing": 3187,
-      "lost": 6374
+      "missing": 3227,
+      "lost": 6454
     },
     {
       "name": "Reference files",
       "max": 3,
-      "missing": 2029,
-      "lost": 6087
+      "missing": 2063,
+      "lost": 6189
     },
     {
       "name": "Instruction depth",
       "max": 7,
-      "missing": 1057,
-      "lost": 4479
+      "missing": 1071,
+      "lost": 4521
     },
     {
       "name": "Recent maintenance",
@@ -157,8 +157,8 @@
     {
       "name": "Description length",
       "max": 5,
-      "missing": 1273,
-      "lost": 3651
+      "missing": 1287,
+      "lost": 3679
     }
   ],
   "top_ten_overlap": 0

@@ -9,6 +9,7 @@ import './test_maker_build_v2.mjs';
 import './test_agents_model.mjs';
 import './test_agents_site.mjs';
 import './test_agents_ungraded.mjs';
+import './test_directory_share.mjs';
 // The standalone suedeai.directory build: URL rewrites and a full internal link check.
 import { test } from "node:test";
 import assert from "node:assert/strict";

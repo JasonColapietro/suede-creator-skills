@@ -67,6 +67,7 @@ class DirectoryInclusionTests(unittest.TestCase):
             (work / "scripts/lib").mkdir()
             (work / "directory/skills.json").write_text(json.dumps(data))
             (work / "directory/repository-guides.json").write_text("{}")
+            (work / "directory/featured-artwork.json").write_text("{}")
             result = subprocess.run(["node", str(work / "scripts/build-directory.mjs")],
                                     text=True, capture_output=True)
             self.assertEqual(result.returncode, 0, result.stderr)

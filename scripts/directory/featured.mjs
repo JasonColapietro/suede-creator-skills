@@ -2,18 +2,20 @@
 // Members are a separate schema: no scored-catalog, certification or badge fields.
 // Publication is recorded in featured-projects.json, never inferred from review,
 // upstream commit, snapshot or file-modification dates. Unknown dates go last.
+// An entry marked "pinned": true sits above the date order, whatever is newer.
 export function newestPublishedFirst(entries) {
   const timestamp = ({ published_at }) => {
     if (typeof published_at !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(published_at)) return -Infinity;
     const time = Date.parse(published_at);
     return Number.isFinite(time) && new Date(time).toISOString() === published_at.replace('Z', '.000Z') ? time : -Infinity;
   };
-  return [...entries].sort((a, b) => timestamp(b) - timestamp(a) || tieOrder(a) - tieOrder(b) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  return [...entries].sort((a, b) => isPinned(b) - isPinned(a) || timestamp(b) - timestamp(a) || tieOrder(a) - tieOrder(b) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
 }
 
 // An editor's order for entries published at the same moment: tie_order 1 comes
 // first, then 2, and so on; entries without one follow, alphabetically by id.
 // It never moves an entry ahead of a newer one.
+const isPinned = ({ pinned }) => (pinned === true ? 1 : 0);
 const tieOrder = ({ tie_order }) => (Number.isInteger(tie_order) && tie_order > 0 ? tie_order : Infinity);
 
 const MEMBER_LINKS = new Map([
@@ -60,6 +62,7 @@ export function featuredProjects(editorial) {
     if (COPY_FIELDS.some((k) => typeof project[k] !== 'string' || !project[k].trim())) fail();
     if (project.status !== undefined && project.status !== PENDING_STATUS) fail();
     if (project.tie_order !== undefined && (!Number.isInteger(project.tie_order) || project.tie_order < 1)) fail();
+    if (project.pinned !== undefined && project.pinned !== true) fail();
     if (project.license !== undefined && (typeof project.license !== 'string' || !project.license.trim())) fail();
     if (project.site !== undefined && !httpsSite(project.site)) fail();
     if (project.repo !== undefined && (typeof project.repo !== 'string' || !repoName.test(project.repo) || ['.', '..'].includes(project.repo.split('/')[1]))) fail();
@@ -117,13 +120,22 @@ export function memberSkillPath(member, skill) {
   return member.scope === 'SKILL.md' ? 'SKILL.md' : `${member.scope}/${skill.id}/SKILL.md`;
 }
 
-export function directoryMembersHtml(members, { esc, start = 0 }) {
+function artworkFigure(entry, { esc, artwork, artworkHref }) {
+  const sizes = artwork && Object.hasOwn(artwork, entry.id) ? artwork[entry.id] : null;
+  if (!sizes || !artworkHref) return "";
+  const src = artworkHref(entry.id + ".webp");
+  const small = artworkHref(entry.id + "-sm.webp");
+  return `<figure class="featured-artwork"><img class="featured-artwork-img" src="${esc(src)}" srcset="${esc(small)} ${sizes.smallWidth}w, ${esc(src)} ${sizes.width}w" sizes="(max-width: 800px) min(100vw, 420px), 420px" width="${sizes.width}" height="${sizes.height}" loading="lazy" decoding="async" alt="Suede project artwork for ${esc(entry.name)}"></figure>`;
+}
+
+export function directoryMembersHtml(members, { esc, start = 0, artwork, artworkHref }) {
   return members.map((member, index) => {
     const source = `https://github.com/${member.repo}`;
     const pinned = `${source}/blob/${member.commit}`;
+    const figure = artworkFigure(member, { esc, artwork, artworkHref });
     return `<article class="featured-project directory-member" id="${member.id}" data-directory-membership="member" aria-labelledby="${member.id}-title">
       <header class="featured-project-heading"><p class="featured-number" aria-hidden="true">${String(start + index + 1).padStart(2, '0')}</p><div><p class="featured-kind">Suede Directory Member</p><h2 id="${member.id}-title"><a class="featured-title-link" href="#${member.id}">${esc(member.name)}</a></h2></div><span class="featured-license">${esc(member.license)}</span></header>
-      <div class="featured-project-body"><div><h3 class="featured-headline">${esc(member.headline)}</h3><p class="featured-summary">${esc(member.summary)}</p><ul class="featured-work">${member.skills.map((skill) => `<li><a href="${pinned}/${memberSkillPath(member, skill)}"><span>${esc(skill.title)}</span><span aria-hidden="true">↗</span></a><p>${esc(skill.description)}</p></li>`).join('\n')}</ul></div><aside class="featured-setup"><h3>Before you start</h3><p>${esc(member.setup)}</p></aside></div>
+      <div class="featured-project-body">${figure}<div class="featured-project-copy"><h3 class="featured-headline">${esc(member.headline)}</h3><p class="featured-summary">${esc(member.summary)}</p><ul class="featured-work">${member.skills.map((skill) => `<li><a href="${pinned}/${memberSkillPath(member, skill)}"><span>${esc(skill.title)}</span><span aria-hidden="true">↗</span></a><p>${esc(skill.description)}</p></li>`).join('\n')}</ul></div><aside class="featured-setup"><h3>Before you start</h3><p>${esc(member.setup)}</p></aside></div>
       <footer class="featured-project-footer">${(member.links || []).map((link) => `<a href="${esc(link.url)}" rel="noopener noreferrer">${esc(link.label)} ↗</a>`).join('')}<a href="${source}">Explore ${esc(member.name)} on GitHub ↗</a><a href="https://github.com/JasonColapietro/suede-creator-skills/blob/main/${member.review}">Read the skill review ↗</a><a href="${pinned}/${member.license_file}">${member.scope === 'SKILL.md' ? 'Source' : 'Plugin'} license ↗</a><a href="${source}/${member.scope === 'SKILL.md' ? 'blob' : 'tree'}/${member.commit}/${member.scope}">Reviewed ${member.scope === 'SKILL.md' ? 'skill' : 'skills'} <code>${member.commit.slice(0, 7)}</code> ↗</a></footer>
     </article>`;
   }).join('\n');
@@ -133,9 +145,10 @@ export const pendingStatusHtml = (esc) => `<span class="featured-status" data-fe
 
 // skillHref(project, item) may resolve a skill's listing (full page or its
 // repository-page row); without one, links use the full-page route.
-export function featuredProjectsHtml(projects, { esc, rel, here, slugify, skillHref, projectListingHref }) {
+export function featuredProjectsHtml(projects, { esc, rel, here, slugify, skillHref, projectListingHref, artwork, artworkHref }) {
   return projects.map((project, index) => {
     const pending = isPending(project);
+    const figure = artworkFigure(project, { esc, artwork, artworkHref });
     const source = project.repo ? `https://github.com/${project.repo}` : null;
     const listing = projectListingHref?.(project);
     const viewLabel = listing ? "View skill" : source ? "View on GitHub ↗" : "View project ↗";
@@ -161,7 +174,7 @@ export function featuredProjectsHtml(projects, { esc, rel, here, slugify, skillH
     return `<article class="featured-project" id="${project.id}"${pending ? ` data-featured-status="${PENDING_STATUS}"` : ""} aria-labelledby="${project.id}-title">
       <header class="featured-project-heading"><p class="featured-number" aria-hidden="true">${String(index + 1).padStart(2, "0")}</p><div><p class="featured-kind">${esc(project.kind)}</p><h2 id="${project.id}-title"><a class="featured-title-link" href="#${project.id}">${esc(project.name)}</a></h2></div>${project.license ? `<span class="featured-license">${esc(project.license)}</span>` : ""}</header>
       <div class="skill-actions"><a class="button" href="${esc(listing || source || project.site)}">${viewLabel}</a>${pending ? "" : ` <a class="button secondary" href="#featured-badge-${project.id}">Get badge</a>`}</div>
-      <div class="featured-project-body"><div><h3 class="featured-headline">${esc(project.headline)}</h3><p class="featured-summary">${esc(project.summary)}</p><ul class="featured-work">${work}</ul></div>${install}</div>
+      <div class="featured-project-body">${figure}<div class="featured-project-copy"><h3 class="featured-headline">${esc(project.headline)}</h3><p class="featured-summary">${esc(project.summary)}</p><ul class="featured-work">${work}</ul></div>${install}</div>
       <footer class="featured-project-footer">${footer}</footer>
     </article>`;
   }).join("\n");

@@ -10081,5 +10081,165 @@
  },
  "klingai-tech/claude-plugin/kling-ai-generate-video": {
   "category": "media-creative"
+ },
+ "frontmost-ai/aeo-skills/ai-readiness": {
+  "category": "marketing-seo",
+  "summary": "Checks whether AI search crawlers can read and quote a site (robots.txt, indexing, snippets, JavaScript-only text) and turns each failed check into an exact change."
+ },
+ "frontmost-ai/aeo-skills/ai-search-strategy": {
+  "category": "marketing-seo",
+  "summary": "Sets the AI search plan for a business: what to fix first and which repeated jobs (listing outreach, answer pages, search-term coverage) to run each week."
+ },
+ "frontmost-ai/aeo-skills/answer-accuracy": {
+  "category": "marketing-seo",
+  "summary": "Builds a spreadsheet of each recorded AI answer that names the business, with its words, tone, rivals and cited pages, so a person can mark what is wrong."
+ },
+ "frontmost-ai/aeo-skills/answer-pages": {
+  "category": "marketing-seo",
+  "summary": "Plans a page for the business's own site from recorded AI answers: a single-question page, a fair comparison, or a better version of a page AI apps already cite."
+ },
+ "frontmost-ai/aeo-skills/autopilot": {
+  "category": "marketing-seo",
+  "summary": "Runs the AI search work after each Frontmost AI scan inside limits the person sets, with pull requests and drafts by default and a log of what waits for review."
+ },
+ "frontmost-ai/aeo-skills/community-replies": {
+  "category": "marketing-seo",
+  "summary": "Finds Reddit and forum threads that shape AI answers and drafts honest replies that state the writer's role. Drafts only; the person posts."
+ },
+ "frontmost-ai/aeo-skills/customer-survey": {
+  "category": "marketing-seo",
+  "summary": "Adds one optional \"where did you first hear about us\" question with AI assistants as an answer, and reads the results beside analytics."
+ },
+ "frontmost-ai/aeo-skills/directory-listings": {
+  "category": "marketing-seo",
+  "summary": "Compares a business's directory and Google Business Profile listings with its real facts and writes each correction inside the platform's rules."
+ },
+ "frontmost-ai/aeo-skills/listicle-outreach": {
+  "category": "marketing-seo",
+  "summary": "Finds the list articles AI apps cite that leave the business out, drafts pitches and list entries, handles replies and fee offers, and checks the live page."
+ },
+ "frontmost-ai/aeo-skills/mention-check": {
+  "category": "marketing-seo",
+  "summary": "Counts by hand how often AI apps mention a business for its buyer questions, with three tries per question, and says what to do first."
+ },
+ "frontmost-ai/aeo-skills/name-check": {
+  "category": "marketing-seo",
+  "summary": "Checks whether AI apps confuse a business with one that has a similar name and drafts the sentence that tells them apart."
+ },
+ "frontmost-ai/aeo-skills/page-drafting": {
+  "category": "marketing-seo",
+  "summary": "Drafts a quotable page for the business's own site (question, comparison, alternatives, pricing or use-case page) from facts the person confirms."
+ },
+ "frontmost-ai/aeo-skills/placement-tracker": {
+  "category": "marketing-seo",
+  "summary": "Keeps a spreadsheet of cited pages that do not list the business, with outreach status, quotes, cost per citing answer and later mentions."
+ },
+ "frontmost-ai/aeo-skills/question-drafting": {
+  "category": "marketing-seo",
+  "summary": "Drafts, audits or expands the buyer questions to track in AI apps, in the words buyers use, and adds them to a project only after a go-ahead."
+ },
+ "frontmost-ai/aeo-skills/question-gaps": {
+  "category": "marketing-seo",
+  "summary": "Ranks the buyer questions where AI apps mention rivals and not the business, with the reason for each loss."
+ },
+ "frontmost-ai/aeo-skills/rival-gaps": {
+  "category": "marketing-seo",
+  "summary": "Explains why AI apps mention one rival more than the business and what the business can truthfully match."
+ },
+ "frontmost-ai/aeo-skills/scan-review": {
+  "category": "marketing-seo",
+  "summary": "Reviews one Frontmost AI scan: what changed since the last one, which rivals gained, and the first thing to do."
+ },
+ "frontmost-ai/aeo-skills/site-audit": {
+  "category": "marketing-seo",
+  "summary": "Audits a whole site for AI search: crawl and index access, the facts buyers ask about, and pages that can be quoted, as an ordered list of changes."
+ },
+ "frontmost-ai/aeo-skills/source-map": {
+  "category": "marketing-seo",
+  "summary": "Maps the pages that shape AI answers for a category, checks whether each lists the business, and says how a business gets onto each one."
+ },
+ "frontmost-ai/aeo-skills/tactic-check": {
+  "category": "marketing-seo",
+  "summary": "Checks each tactic in an AEO, GEO or AI SEO proposal or tool pitch against the platforms' own rules and evidence, with the official source."
+ },
+ "aistudio12/socialmediascraper-skills/facebook-ad-creative-research": {
+  "category": "marketing-seo",
+  "summary": "Compares messages, creative themes and available transcripts across public Facebook Ad Library records, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/instagram-reels-audit": {
+  "category": "marketing-seo",
+  "summary": "Audits a sample of Instagram Reels and compares formats, topics and visible engagement with source links, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/linkedin-company-research": {
+  "category": "marketing-seo",
+  "summary": "Prepares a sourced business-research brief from public LinkedIn company pages, posts and job listings, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/pinterest-board-research": {
+  "category": "marketing-seo",
+  "summary": "Researches public Pinterest searches, boards and pins and turns them into a source-linked inspiration brief, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/reddit-product-feedback": {
+  "category": "marketing-seo",
+  "summary": "Finds product questions, objections and feature requests in public Reddit discussions, with cited examples, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-content-change-report": {
+  "category": "marketing-seo",
+  "summary": "Compares a saved baseline with a new sample of public posts and reports observed additions and metric changes, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-campaign-report": {
+  "category": "marketing-seo",
+  "summary": "Reports on a defined campaign's posts against a baseline, keeping platform metrics, missing coverage and attribution limits separate, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-comment-research": {
+  "category": "marketing-seo",
+  "summary": "Analyzes public social media comments for recurring questions, objections and feedback, with cited examples, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-competitor-research": {
+  "category": "marketing-seo",
+  "summary": "Compares competitors' public social profiles, posts and videos and builds a source-backed content strategy comparison, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-content-brief": {
+  "category": "marketing-seo",
+  "summary": "Turns a sample of public posts and audience questions into original content briefs, each angle linked to its evidence, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-creator-discovery": {
+  "category": "marketing-seo",
+  "summary": "Finds and compares creators from public profiles, searches and posts, and returns a sourced shortlist with stated selection criteria, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-faq-research": {
+  "category": "marketing-seo",
+  "summary": "Turns recurring customer questions in public social comments into a cited FAQ backlog, keeping audience evidence apart from verified answers, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/social-media-transcript-research": {
+  "category": "marketing-seo",
+  "summary": "Retrieves available public video transcripts for sourced summaries, video research and retrieval-augmented generation, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/socialmediascraper-api": {
+  "category": "marketing-seo",
+  "summary": "Connects an agent to SocialMediaScraper's MCP server or REST API for public profiles, posts, comments and video transcripts, with a price check before each paid request."
+ },
+ "aistudio12/socialmediascraper-skills/threads-topic-research": {
+  "category": "marketing-seo",
+  "summary": "Researches public Threads discussions on a topic and summarizes sourced themes with stated coverage limits, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/tiktok-creator-shortlist": {
+  "category": "marketing-seo",
+  "summary": "Builds a sourced shortlist of TikTok creators from public search, profiles and video samples for human review, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/tiktok-shop-product-research": {
+  "category": "marketing-seo",
+  "summary": "Compares TikTok Shop product listings and samples of public reviews for product and merchandising research, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/x-brand-conversation-research": {
+  "category": "marketing-seo",
+  "summary": "Builds an evidence-backed brief on a topic or brand conversation from public X posts and profiles, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/youtube-sponsor-research": {
+  "category": "marketing-seo",
+  "summary": "Collects sponsorship evidence from YouTube video metadata into a sourced partnership-research list, through the SocialMediaScraper API."
+ },
+ "aistudio12/socialmediascraper-skills/youtube-video-evidence-brief": {
+  "category": "marketing-seo",
+  "summary": "Answers a research question from YouTube search results, metadata and available transcripts in a source-backed brief, through the SocialMediaScraper API."
  }
 }

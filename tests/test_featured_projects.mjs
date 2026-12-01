@@ -92,7 +92,7 @@ test('featured cards, navigation, numbering, badge snippets and structured data 
   assert.deepEqual(collection.mainEntity.itemListElement.map((p) => new URL(p.url).hash.slice(1)), recentIds);
 });
 
-test('a newly published project comes first across regeneration and shuffled source order', () => {
+test('a newly published project comes first after the pinned Kling AI Global across regeneration and shuffled source order', () => {
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'featured-recency-'));
   try {
     for (const dir of ['scripts', 'directory', 'docs']) fs.cpSync(path.join(root, dir), path.join(fixture, dir), { recursive: true });
@@ -104,7 +104,7 @@ test('a newly published project comes first across regeneration and shuffled sou
     fs.writeFileSync(metadata, JSON.stringify(editorial));
     build();
     const first = fs.readFileSync(output, 'utf8');
-    assert.deepEqual(articleIds(first), ['z-new-feature', ...recentIds]);
+    assert.deepEqual(articleIds(first), ['kling-global', 'z-new-feature', ...recentIds.slice(1)]);
     editorial.projects.reverse(); editorial.members.reverse();
     fs.writeFileSync(metadata, JSON.stringify(editorial));
     fs.utimesSync(metadata, new Date('2099-01-01'), new Date('2099-01-01'));
@@ -210,7 +210,10 @@ test('Arcmira member resources render only the three approved informational link
     assert.ok(card.includes(`<a href="${url}" rel="noopener noreferrer">${label} ↗</a>`));
     assert.ok(awesome.includes(`[${label}](${url})`));
   }
-  assert.doesNotMatch(card, /<(?:script|iframe|object|embed|img)\b|\son\w+=/i);
+  const localArt = /<img class="featured-artwork-img" src="\.\.\/\.\.\/assets\/featured-artwork\/arcmira\.webp"[^>]*>/g;
+  assert.equal([...card.matchAll(localArt)].length, 1);
+  assert.doesNotMatch(card, /<(?:script|iframe|object|embed)\b|\son\w+=/i);
+  assert.doesNotMatch(card.replace(localArt, ''), /<img\b/i);
 });
 
 test('member resource URLs and labels are allowlisted and cannot carry extra behavior', () => {
@@ -697,4 +700,66 @@ test('editorial feature badge is a portable award image with no AI branding', ()
   assert.equal(data.featured_badge.alt, 'Featured in Suede Skills Directory');
   assert.match(read('docs/assets/directory.css'), /#featured-badge \.badge-preview img \{[^}]*height: auto/);
   assert.match(published(), /badges\/featured\.svg[^>]*width="360" height="125"/);
+});
+
+test('matched project artwork uses one responsive local image per card', () => {
+  const page = published();
+  const artwork = JSON.parse(read('directory/featured-artwork.json'));
+  for (const id of recentIds) {
+    const card = cardOf(page, id);
+    const art = artwork[id];
+    assert.ok(art && card, id);
+    const images = [...card.matchAll(/<img class="featured-artwork-img"[^>]*>/g)];
+    assert.equal(images.length, 1, id);
+    const img = images[0][0];
+    assert.ok(img.includes('src="../../assets/featured-artwork/' + id + '.webp"'), id);
+    assert.ok(img.includes('../../assets/featured-artwork/' + id + '-sm.webp ' + art.smallWidth + 'w'), id);
+    assert.ok(img.includes('width="' + art.width + '" height="' + art.height + '"'), id);
+    assert.match(img, /loading="lazy" decoding="async" alt="[^"]+"/);
+    for (const file of [id + '.webp', id + '-sm.webp']) {
+      const bytes = fs.readFileSync(path.join(root, 'docs/assets/featured-artwork', file));
+      assert.equal(bytes.toString('ascii', 8, 12), 'WEBP', id);
+      assert.ok(bytes.length < (file.endsWith("-sm.webp") ? 75_000 : 150_000), file);
+    }
+  }
+});
+
+test('a pinned entry stays above newer entries; the rest stay newest first', () => {
+  const entries = [
+    { id: 'older', published_at: '2026-11-01T00:00:00Z' },
+    { id: 'pinned-one', published_at: '2026-11-10T00:00:00Z', pinned: true },
+    { id: 'newest', published_at: '2026-12-01T00:00:00Z' },
+    { id: 'middle', published_at: '2026-11-20T00:00:00Z' },
+  ];
+  assert.deepEqual(featured.newestPublishedFirst(entries).map((p) => p.id), ['pinned-one', 'newest', 'middle', 'older']);
+});
+
+test('Kling AI Global is pinned at the top of the featured page, above newer projects', () => {
+  const editorial = JSON.parse(fs.readFileSync(path.join(root, 'directory', 'featured-projects.json'), 'utf8'));
+  const newer = { ...structuredClone(editorial.projects.find((p) => p.id === 'aihot')), id: 'newer-project', published_at: '2099-01-01T00:00:00Z' };
+  const order = featured.newestPublishedFirst([...featured.featuredProjects(editorial), newer]).map((p) => p.id);
+  assert.deepEqual(order.slice(0, 2), ['kling-global', 'newer-project']);
+  const page = fs.readFileSync(path.join(root, 'docs', 'directory', 'featured', 'index.html'), 'utf8');
+  const first = page.match(/<article class="featured-project" id="([a-z0-9-]+)"/);
+  assert.equal(first?.[1], 'kling-global');
+});
+
+test('a featured project pin must be exactly true', () => {
+  const editorial = JSON.parse(fs.readFileSync(path.join(root, 'directory', 'featured-projects.json'), 'utf8'));
+  for (const bad of [false, 1, 'true', null]) {
+    const copy = structuredClone(editorial);
+    copy.projects.find((p) => p.id === 'kling-global').pinned = bad;
+    assert.throws(() => featured.featuredProjects(copy), /Invalid featured project: kling-global/);
+  }
+});
+
+test('ASOScan feature links to the verified correction and distinguishes keyless skills', () => {
+  const project = data.projects.find((item) => item.id === 'asoscan');
+  assert.equal(project.commit, '9981e4e96fd36983dccb1c768191393cdd06a789');
+  assert.equal(project.site, 'https://asoscan.com/');
+  const card = cardOf(published(), 'asoscan');
+  assert.match(card, /ASO Fundamentals and ASOScan Setup work without an API key/);
+  assert.match(card, /href="https:\/\/asoscan\.com\/"/);
+  assert.match(card, /Reviewed source <code>9981e4e<\/code>/);
+  assert.doesNotMatch(card, /Owners can resolve conflicting credit guidance/);
 });

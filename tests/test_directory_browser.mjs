@@ -6,7 +6,7 @@ import path from 'node:path';
 import http from 'node:http';
 import { fileURLToPath } from 'node:url';
 import { verifySkillsLanding } from './test_skills_landing_browser.mjs';
-import { verifyFeaturedNavigation, verifyFeaturedOrder } from './test_featured_navigation_browser.mjs';
+import { verifyFeaturedNavigation, verifyFeaturedOrder, verifyFeaturedArtwork } from './test_featured_navigation_browser.mjs';
 import './test_directory_browse_client.mjs';
 import { verifyWorkflowBuilder, verifyStandaloneWorkflow } from './test_workflow_builder_browser.mjs';
 
@@ -15,7 +15,7 @@ await test('directory publisher, navigation and shortlist browser flows', async 
 const root = fileURLToPath(new URL('../docs/', import.meta.url));
 const output = process.env.DIRECTORY_SCREENSHOTS || '/tmp/suede-directory-browser';
 fs.mkdirSync(output, { recursive: true });
-const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png' };
+const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.webp': 'image/webp' };
 const server = http.createServer((req, res) => {
   const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
   const target = path.resolve(root, '.' + pathname, pathname.endsWith('/') ? 'index.html' : '');
@@ -39,6 +39,7 @@ try {
   await verifyStandaloneWorkflow(page, output);
   await verifySkillsLanding(page, base, output);
   await verifyFeaturedNavigation(page, base, output);
+  await verifyFeaturedArtwork(page, base, output);
   await page.setViewportSize({ width: 1440, height: 1000 });
   // Visitor: build, constrain, share and restore a task shortlist.
   await page.goto(base + '/directory/?utm_source=browser-test#browse');

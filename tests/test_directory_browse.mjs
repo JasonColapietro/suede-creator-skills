@@ -686,7 +686,7 @@ test("every full skill page carries the new facts rows, save button, share row, 
     assert.ok(sa["data-save-href"] && sa["data-save-name"], `${rel}: save button lacks href or name`);
     assert.equal(sa["aria-pressed"], "false");
 
-    const share = (main.match(/<div class="share" data-share>([\s\S]*?)<\/div>/) || [])[1];
+    const share = (main.match(/<div class="share" data-share[^>]*>([\s\S]*?)<\/div>/) || [])[1];
     assert.ok(share, `${rel}: no share row`);
     const copy = (share.match(/data-copy-url="([^"]*)"/) || [])[1];
     assert.ok(copy, `${rel}: share row lacks a copy-link button`);

@@ -17,7 +17,6 @@ Every row here is also in `docs/listings.json` unless marked otherwise. Stalenes
 | skills.sh (Vercel `npx skills`) | Listed, automatic | https://www.skills.sh/jasoncolapietro/suede-creator-skills (pack page, grouped by lane via `skills.sh.json`) and the author page https://www.skills.sh/jasoncolapietro | Says 81 skills against 76 | No claim mechanism. The count refreshes on re-crawl or install traffic. |
 | SkillsMP (skillsmp.com) | Listed, automatic (was Not listed on 2026-09-05) | https://skillsmp.com/creators/jasoncolapietro/suede-creator-skills | Says 79 against 76 | Crawl-based; wait for the next crawl. |
 | SkillsLLM | Listed | https://skillsllm.com/skill/suede-creator-skills (verified pack listing) | None noted | Nothing to do. |
-| HOL Plugin Registry (hol.org) | Listed | https://hol.org/registry/plugins/suede-ai%2Fsuede-skills with a published trust score | Says 79 against 76 | Re-scan through the HOL scanner this repo already runs in CI. |
 | Skills Directory (skillsdirectory.com) | Listed | Author page https://www.skillsdirectory.com/authors/jasoncolapietro, a graded page per skill (for example `jasoncolapietro-suede-seo-audit`), and the Grade A badge in the README | Says 80 against 76 | Crawl-based. |
 | ClaudSkills (claudskills.com) | Listed | Author page https://claudskills.com/author/jasoncolapietro/ and skill page `suede-seo-audit` | Says 77 against 76, and links the old `jasoncolapietro.github.io` homepage instead of `skills.suedeai.ai` | Ask for the homepage URL to be updated; the count follows the crawl. |
 | SkillHub (skillhub.club) | Listed (was in the "smaller, crawl GitHub" row on 2026-09-05) | Skill pages for `suede-seo-audit` and `suede-code` | None noted | Nothing to do. |
@@ -48,6 +47,7 @@ Checked 2026-10-08 unless the row says otherwise. Reach is inferred from stars o
 
 | Directory | Reach | How to get listed | Owner action |
 | --- | --- | --- | --- |
+| HOL Plugin Registry (hol.org) | Plugin registry | Delisted 2026-11-29: the old page `hol.org/registry/plugins/suede-ai%2Fsuede-skills` returns "Registry page not found" (HTTP 404). The registry moved to hol.org/plugins, which has no Suede entry, so the listing left `docs/listings.json`. Re-list through hashgraph-online/awesome-codex-plugins (row below). | PR to a third-party repo |
 | hesreallyhim/awesome-claude-code | 74.5k stars | PR per CONTRIBUTING.md | PR to a third-party repo |
 | ComposioHQ/awesome-claude-skills (pack entry) | 53.6k stars | PR with their template | PR to a third-party repo |
 | punkpeye/awesome-mcp-servers | 94.3k stars | PR against README; the npm package now gives it the runnable install line it asks for (`npx suede-skills-mcp`) | PR to a third-party repo |
@@ -65,7 +65,7 @@ Checked 2026-10-08 unless the row says otherwise. Reach is inferred from stars o
 | codex-marketplace.com | Third-party Codex list | `/submit` | Form |
 | claudedirectory.org (tmcpa/claudedirectory), claudeskills.info, agenticskills.io | Smaller | Not rechecked 2026-10-08. claudeskills.info crawls GitHub; agenticskills.io has a "Submit a Skill" form; claudedirectory has a contributing guide | Form for agenticskills.io; otherwise wait |
 | Official Codex plugin directory | Codex users | Not open for public submission yet per developers.openai.com/codex/plugins (as of 2026-09-05) | Not possible yet |
-| hashgraph-online/awesome-codex-plugins | Backs hol.org/plugins | Fork, run the HOL plugin scanner, add one README line, PR with the score. The pack is already in the HOL Plugin Registry and in hashgraph-online/awesome-ai-plugins. | PR to a third-party repo |
+| hashgraph-online/awesome-codex-plugins | Backs hol.org/plugins | Fork, run the HOL plugin scanner, add one README line, PR with the score. The pack is in hashgraph-online/awesome-ai-plugins; it has no entry on hol.org/plugins since the registry moved (checked 2026-11-29). | PR to a third-party repo |
 | PulseMCP | Large index | Submissions paused; it ingests the official MCP Registry automatically, where the server is now listed | None; confirm it appears after ingest |
 | mcpservers.org, Cline MCP marketplace (cline/mcp-marketplace), Cursor Directory plugins | Medium | PR (Cline), `cursor.directory/plugins/new` | PR or form |
 | Hacker News | Largest developer audience | Show HN at https://news.ycombinator.com/submit | Account |

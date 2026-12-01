@@ -1,6 +1,12 @@
 import {route, validId, request, parseListing, payload, publicURL} from './client.mjs';
 const get = id => document.getElementById(id);
-const id = new URL(location.href).searchParams.get('id');
+const page = new URL(location.href);
+const id = page.searchParams.get('id');
+// The sign-in callback adds signin=failed after a cancelled or failed GitHub sign-in.
+// Show the notice once, then drop the flag so a reload does not repeat it.
+let signInFailed = page.searchParams.get('signin') === 'failed';
+if (page.searchParams.has('signin')) { page.searchParams.delete('signin'); history.replaceState(null, '', page.pathname + page.search + page.hash); }
+const signInFailedCopy = 'GitHub sign-in did not finish, so nothing changed. Try again with the account that owns the repository.';
 const actions = get('actions'), title = get('stage-title'), status = get('status');
 const listingPanel = get('listing');
 let busy = false, canWithdraw=false, editVersion=null;
@@ -84,7 +90,8 @@ function logout() {
   el.classList.add('small-action'); actions.append(el);
 }
 function signedOut(focus) {
-  screen('Sign in to manage this listing','Continue with GitHub to see your existing listing and verify ownership.',focus);
+  screen('Sign in to manage this listing',signInFailed?signInFailedCopy:'Continue with GitHub to see your existing listing and verify ownership.',focus);
+  signInFailed=false;
   actions.append(link('Continue with GitHub',route('sign-in',id),'button'));
 }
 function fields(form,own={}) {
@@ -258,6 +265,6 @@ if(validId(id)) {
   screen('Opening maker workspace','Looking up the listing.');
   void load();
 } else {
-  screen('Choose your listing','Open the claim link on your skill or featured project to manage its listing.');
+  screen('Choose your listing',signInFailed?'GitHub sign-in did not finish, so nothing changed. Open the claim link on your skill or featured project to try again.':'Open the claim link on your skill or featured project to manage its listing.');
   actions.append(directoryLink());
 }
