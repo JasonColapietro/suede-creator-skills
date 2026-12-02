@@ -512,6 +512,9 @@
     "inhotel-io/govisit-toolkit/govisit-get-statistics",
     "inhotel-io/govisit-toolkit/govisit-list-destination-activities",
     "inhotel-io/govisit-toolkit/govisit-list-destination-categories",
-    "inhotel-io/govisit-toolkit/govisit-list-destination-highlights"
+    "inhotel-io/govisit-toolkit/govisit-list-destination-highlights",
+    "inhotel-io/govisit-toolkit/govisit-get-blog-post",
+    "inhotel-io/govisit-toolkit/govisit-get-policies",
+    "inhotel-io/govisit-toolkit/govisit-search-blog-posts"
   ]
 }

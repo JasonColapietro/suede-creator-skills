@@ -8,7 +8,7 @@
 
 Compare agent skills with **0–99 quality scores**, verified against [Suede’s published rubric](https://skills.suedeai.ai/directory/methodology/). Find the workflow for your task, compare the evidence behind its score, then inspect the source before you install.
 
-Browse **3,973 scored skills from 177 repositories** across **16 categories**, with publisher credits and direct source links.
+Browse **3,976 scored skills from 177 repositories** across **16 categories**, with publisher credits and direct source links.
 
 The GitHub companion to the [Agent Skills Directory](https://skills.suedeai.ai/directory/), maintained by [Jason Colapietro / Suede](https://suedeai.ai/founder). Coverage follows the directory’s accepted snapshot and editorial rules. The [Suede Skills pack](../README.md) has its own installation guide.
 
@@ -27,8 +27,8 @@ The published quality scale is **0–99**. The rubric totals **100 points**; pub
 | Quality score / 100 | Accepted skills | Browse |
 | --- | ---: | --- |
 | **90–99 · A** | 199 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
-| **80–89 · B** | 1,628 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
-| **70–79 · C** | 1,398 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
+| **80–89 · B** | 1,630 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
+| **70–79 · C** | 1,399 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
 | **0–69 · D** | 748 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=D) |
 
 For GitHub browsing, choose a category below. Numeric scores lead every listing, with higher-scoring skills first within each publisher. The category ranges describe individual skill scores, not a repository grade.
@@ -44,7 +44,7 @@ For GitHub browsing, choose a category below. Numeric scores lead every listing,
 | [Science and Research](categories/science-research.md) | **66–93 / 100** | 210 | 8 |
 | [DevOps and Cloud](categories/devops-cloud.md) | **53–95 / 100** | 362 | 39 |
 | [Video, Image, Audio and Creative](categories/media-creative.md) | **56–96 / 100** | 240 | 41 |
-| [Productivity and Knowledge Work](categories/productivity-knowledge.md) | **53–94 / 100** | 240 | 40 |
+| [Productivity and Knowledge Work](categories/productivity-knowledge.md) | **53–94 / 100** | 243 | 40 |
 | [Business, Sales and Finance](categories/business-finance.md) | **53–96 / 100** | 176 | 29 |
 | [Testing and QA](categories/testing-qa.md) | **56–95 / 100** | 192 | 35 |
 | [Data, Analytics and Databases](categories/data-databases.md) | **66–95 / 100** | 181 | 29 |
@@ -82,7 +82,7 @@ Each skill appears in one category. A repository can contribute to several categ
 - **[Datacircle](featured.md#datacircle)** by [waynehamadi](https://github.com/waynehamadi). Bring provider plans, prices per 1,000 results, returned fields and rate limits into one JSON or CSV dataset, then build a shortlist with local queries.
 - **[Resume Claim Guard](featured.md#resume-claim-guard)** by [korey2028-prog](https://github.com/korey2028-prog). Start with a job description, surface relevant real experience, confirm the facts, then draft a targeted resume and rehearse the questions each claim may invite.
 - **[Socratic Story Cartographer](featured.md#socratic-story-cartographer)** by [OakcoderX](https://github.com/OakcoderX). Compare competing explanations for a story problem, anchor each diagnosis in the manuscript, and test a small revision while preserving the qualities that already work.
-- **[GoVisit Agent Skills](featured.md#govisit)** by [inhotel-io](https://github.com/inhotel-io). Explore destinations, local businesses and experiences with 22 focused agent skills. GoVisit brings published place profiles, visiting facts and destination collections into the conversation so you can compare options with source context.
+- **[GoVisit Agent Skills](featured.md#govisit)** by [inhotel-io](https://github.com/inhotel-io). Explore destinations, local businesses and experiences with 25 focused agent skills. GoVisit brings published place profiles, visiting facts and destination collections into the conversation so you can compare options with source context.
 - **[Resume Tribunal](featured.md#resume-tribunal)** by [mohiddin7](https://github.com/mohiddin7). Match a resume to a specific role using the candidate’s facts, then give a blind reviewer the draft to catch unsupported wording before the candidate signs off.
 - **[Siebly Crypto Exchange API](featured.md#siebly-crypto-exchange-api)** by [sieblyio](https://github.com/sieblyio). Guide Node.js and TypeScript integrations across exchange REST and WebSocket APIs, with exchange-specific SDKs, explicit execution modes and connection-state handling.
 - **[deed.page](featured.md#deed-page)** by [f-o-x11](https://github.com/f-o-x11). Publish a clean HTML file or static build to deed.page, then retain the owner token for updates. The workflow separates creating a draft from authorizing a public upload.
@@ -147,7 +147,7 @@ The [publisher index](publishers.md) credits every listed repository and its own
 
 Accepted listing requests also enter through the [inclusion register](../directory/inclusions.json). Descriptions and scores come from [the saved dataset](../directory/skills.json); category copy comes from [the category definitions](../directory/categories.json). Upstream skills retain their own licenses and authorship.
 
-Dataset SHA-256: `04d6252168809706d4ff5eaea00e098747b83bb239ad94dabfa5ee17eeea96e9`.
+Dataset SHA-256: `b670d9222f07286aa7c9b5b997d605e3996c0b4fbcfadff89e77da83944f4c30`.
 
 ## Contribute and update
 

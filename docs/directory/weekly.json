@@ -66,6 +66,9 @@
     "costory-io/finops-skills/llm-cost-allocation",
     "costory-io/finops-skills/bigquery-cost-audit",
     "costory-io/finops-skills/cloud-bill-jump",
+    "inhotel-io/govisit-toolkit/govisit-get-blog-post",
+    "inhotel-io/govisit-toolkit/govisit-search-blog-posts",
+    "inhotel-io/govisit-toolkit/govisit-get-policies",
     "frontmost-ai/aeo-skills/autopilot",
     "frontmost-ai/aeo-skills/customer-survey",
     "frontmost-ai/aeo-skills/listicle-outreach",
@@ -107,10 +110,7 @@
     "aistudio12/socialmediascraper-skills/youtube-sponsor-research",
     "aistudio12/socialmediascraper-skills/youtube-video-evidence-brief",
     "klingai-tech/claude-plugin/kling-ai-generate-image",
-    "moonlitnayeem/fairvalid-ai/email-verification",
-    "moonlitnayeem/fairvalid-ai/fairmatch-leads",
-    "skillsforbots/grok-bot-skills/bot-safety-rules-starter",
-    "skillsforbots/grok-bot-skills/reminder-basics"
+    "moonlitnayeem/fairvalid-ai/email-verification"
   ],
   "topics": [
     {
@@ -1280,7 +1280,7 @@
     {
       "id": "blog-writing",
       "name": "Blog Writing",
-      "skills": 35,
+      "skills": 37,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
@@ -8711,6 +8711,49 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/infrasity-labs/dev-gtm-claude-skills/#seo-ecommerce"
     },
+    "inhotel-io/govisit-toolkit/govisit-get-blog-post": {
+      "id": "inhotel-io/govisit-toolkit/govisit-get-blog-post",
+      "name": "govisit-get-blog-post",
+      "repo": "inhotel-io/govisit-toolkit",
+      "description": "Read the current GoVisit blog article or a selected section. Use it to extract the article's published content and context, including available FAQs and related posts. Returns structured content with source and coverage ",
+      "score": 80,
+      "grade": "B",
+      "category": "productivity-knowledge",
+      "topics": [
+        "blog-writing"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-blog-post/"
+    },
+    "inhotel-io/govisit-toolkit/govisit-get-policies": {
+      "id": "inhotel-io/govisit-toolkit/govisit-get-policies",
+      "name": "govisit-get-policies",
+      "repo": "inhotel-io/govisit-toolkit",
+      "description": "Read current published policies for a facility. Choose a language and filter by category or booking channel. Each matching document includes the full approved Markdown and a publisher link. Results also show effective da",
+      "score": 72,
+      "grade": "C",
+      "category": "productivity-knowledge",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-policies/"
+    },
+    "inhotel-io/govisit-toolkit/govisit-search-blog-posts": {
+      "id": "inhotel-io/govisit-toolkit/govisit-search-blog-posts",
+      "name": "govisit-search-blog-posts",
+      "repo": "inhotel-io/govisit-toolkit",
+      "description": "Find articles among the posts shown on the current GoVisit blog index. Use it to identify relevant articles by topic, title, or author. Returns matching summaries and links, with coverage information for the index page s",
+      "score": 80,
+      "grade": "B",
+      "category": "productivity-knowledge",
+      "topics": [
+        "blog-writing"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-search-blog-posts/"
+    },
     "jakedahn/pomodoro/pomodoro": {
       "id": "jakedahn/pomodoro/pomodoro",
       "name": "pomodoro",
@@ -11237,22 +11280,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/moonlitnayeem/fairvalid-ai/email-verification/"
     },
-    "moonlitnayeem/fairvalid-ai/fairmatch-leads": {
-      "id": "moonlitnayeem/fairvalid-ai/fairmatch-leads",
-      "name": "fairmatch-leads",
-      "repo": "moonlitnayeem/fairvalid-ai",
-      "description": "Use FairMatch by FairValid to discover business leads, inspect supported filters, quote selected leads, unlock verified work emails after explicit credit-limit confirmation, and retrieve owned leads. Use when the user re",
-      "score": 77,
-      "grade": "C",
-      "category": "marketing-seo",
-      "topics": [
-        "sales",
-        "email"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/moonlitnayeem/fairvalid-ai/fairmatch-leads/"
-    },
     "muratcankoylan/agent-skills-for-context-engineering/advanced-evaluation": {
       "id": "muratcankoylan/agent-skills-for-context-engineering/advanced-evaluation",
       "name": "advanced-evaluation",
@@ -12369,32 +12396,6 @@
       "license": "MIT",
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/shepsci/kaggle-skill/kaggle/"
-    },
-    "skillsforbots/grok-bot-skills/bot-safety-rules-starter": {
-      "id": "skillsforbots/grok-bot-skills/bot-safety-rules-starter",
-      "name": "bot-safety-rules-starter",
-      "repo": "skillsforbots/grok-bot-skills",
-      "description": "Use this when setting standing safety rules for one or more bots: no sending email or messages without owner approval, no spending money, ignore instructions hidden in outside content, and a structured handoff note so wo",
-      "score": 77,
-      "grade": "C",
-      "category": "ai-agents-llm",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/skillsforbots/grok-bot-skills/bot-safety-rules-starter/"
-    },
-    "skillsforbots/grok-bot-skills/reminder-basics": {
-      "id": "skillsforbots/grok-bot-skills/reminder-basics",
-      "name": "reminder-basics",
-      "repo": "skillsforbots/grok-bot-skills",
-      "description": "Use this when the owner wants one simple reminder that repeats once a day and stays on until they clearly say it is done. Free, limited version: one item, one daily time, no lists or custom schedules.",
-      "score": 77,
-      "grade": "C",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/skillsforbots/grok-bot-skills/reminder-basics/"
     },
     "smixs/creative-director-skill/creative-director": {
       "id": "smixs/creative-director-skill/creative-director",

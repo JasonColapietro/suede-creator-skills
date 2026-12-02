@@ -562,17 +562,17 @@ Feature scope is only socratic-story-cartographer, credited to Solopup.co, not t
 
 **Editorial feature · Travel and place discovery** · License: MIT · Publisher: [inhotel-io](https://github.com/inhotel-io)
 
-Explore destinations, local businesses and experiences with 22 focused agent skills. GoVisit brings published place profiles, visiting facts and destination collections into the conversation so you can compare options with source context.
+Explore destinations, local businesses and experiences with 25 focused agent skills. GoVisit brings published place profiles, visiting facts and destination collections into the conversation so you can compare options with source context.
 
 - **Find the right destination.** Search destinations and explore their published highlights, categories and activities.
 - **Compare places with context.** Read place overviews, selected sections and visiting facts, then discover related places.
-- **Go deeper without starting over.** Explore curated collections, page FAQs and documentation through purpose-built readers.
+- **Go deeper without starting over.** Explore curated collections, page FAQs, blog articles, facility policies and documentation through purpose-built readers.
 
 ### Setup
 
-The 22 canonical skills use public HTTPS reads from govisit.ai without a GoVisit API key. Install the complete skill folders, including their JSON contracts. Toolkit files are MIT licensed; hosted access and returned data follow the GoVisit Data Use License. The listing covers the canonical skills, not duplicated plugin copies or the separate Floating Chat application.
+The 25 listed skills use public HTTPS reads from govisit.ai without a GoVisit API key. Install the complete skill folders, including their JSON contracts. Toolkit files are MIT licensed; hosted access and returned data follow the GoVisit Data Use License. The listing covers the canonical skills except hotel availability search, and not the duplicated plugin copies or the separate Floating Chat application.
 
-[Repository](https://github.com/inhotel-io/govisit-toolkit) · [Intake review](../directory/reviews/2026-11-11-govisit.md) · [Reviewed source 0b318f8](https://github.com/inhotel-io/govisit-toolkit/tree/0b318f836fe1bb66ea45099d302e24fc0bd11d3d) · [Suede feature](https://skills.suedeai.ai/directory/featured/#govisit)
+[Repository](https://github.com/inhotel-io/govisit-toolkit) · [Intake review](../directory/reviews/2026-12-01-govisit.md) · [Reviewed source b32a166](https://github.com/inhotel-io/govisit-toolkit/tree/b32a16693ec6beb70ac7066eb45fab3f817096eb) · [Suede feature](https://skills.suedeai.ai/directory/featured/#govisit)
 
 ---
 
