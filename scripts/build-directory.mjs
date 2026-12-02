@@ -195,13 +195,18 @@ const ORGANIZATION = {
   url: "https://suedeai.ai",
   logo: `${BASE}/assets/suede-ai-logo-transparent.webp`,
   founder: { "@id": PERSON_ID },
+  // The canonical company list (SUEDE_ORG_SAME_AS in Suede-AI-App
+  // suede-home/src/lib/seo-entity.ts): every Suede site publishes it
+  // byte for byte, so engines merge the records into one entity.
   sameAs: [
-    "https://suedeai.org/",
-    "https://github.com/Suede-AI",
-    "https://x.com/AISUEDE",
-    "https://www.youtube.com/@aisuede",
-    "https://www.linkedin.com/company/suede-labs",
     "https://www.crunchbase.com/organization/suede-labs-ai",
+    "https://www.linkedin.com/company/suede-labs",
+    "https://x.com/AISUEDE",
+    "https://github.com/Suede-AI",
+    "https://www.youtube.com/@aisuede",
+    "https://www.instagram.com/suedeai/",
+    "https://www.facebook.com/people/Suede-AI/61584534847516/",
+    "https://suedeai.org",
     "https://www.wikidata.org/wiki/Q141169484",
   ],
 };
@@ -219,17 +224,15 @@ const RELATED_ENTITIES = [
     operatingSystem: "Web",
     publisher: { "@id": ORG_ID },
   },
+  // The Suede SEO practice lives at suedeai.agency, which holds its full
+  // node. Other sites only name it (type, @id, name, url, parent) so the
+  // reference resolves; seo.suedeai.ai/#organization is a retired ID.
   {
-    "alternateName": ["Suede SEO"],
-    "address": {"@type":"PostalAddress","streetAddress":"138 Victorian Lane","addressLocality":"Jupiter","addressRegion":"FL","postalCode":"33458","addressCountry":"US"},
-    "hasMerchantReturnPolicy": {"@type":"MerchantReturnPolicy","@id":"https://suedeai.ai/terms#money-back-policy","name":"90-day money-back policy","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":90,"returnFees":"https://schema.org/FreeReturn","refundType":"https://schema.org/FullRefund","merchantReturnLink":"https://suedeai.ai/terms#money-back-policy"},
-
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "@id": "https://seo.suedeai.ai/#organization",
+    "@id": "https://suedeai.agency/#suede-seo",
     name: "Suede SEO",
-    url: "https://seo.suedeai.ai/",
-    sameAs: ["https://suedeai.agency/"],
+    url: "https://suedeai.agency/",
     parentOrganization: { "@id": ORG_ID },
   },
 ];
@@ -240,14 +243,18 @@ const PERSON = {
   url: "https://suedeai.ai/founder",
   jobTitle: "Founder and CEO, Suede",
   worksFor: { "@id": ORG_ID },
+  // The canonical founder list (JASON_SAME_AS in suede-home's seo-entity.ts).
   sameAs: [
-    "https://jasoncolapietro.com/",
+    "https://www.wikidata.org/wiki/Q140235755",
+    "https://www.crunchbase.com/person/jason-colapietro-d83e",
+    "https://apps.apple.com/us/developer/jason-colapietro/id1895958699",
     "https://github.com/JasonColapietro",
     "https://www.linkedin.com/in/jasoncolapietro",
     "https://x.com/johnnysuede",
-    "https://www.crunchbase.com/person/jason-colapietro-d83e",
-    "https://apps.apple.com/us/developer/jason-colapietro/id1895958699",
-    "https://www.wikidata.org/wiki/Q140235755",
+    "https://www.youtube.com/@johnnysuede",
+    "https://jasoncolapietro.substack.com",
+    "https://jasoncolapietro.com",
+    "https://johnnysuede.com",
   ],
 };
 const PUBLISHER_REF = {

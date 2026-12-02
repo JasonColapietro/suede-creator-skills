@@ -239,7 +239,7 @@ test("the hub declares Suede with sameAs, and the methodology names its author",
   const hub = parsed(byRel.get("directory/"))[0];
   assert.equal(hub.publisher["@id"], "https://suedeai.ai/#organization");
   assert.equal(hub.publisher.name, "Suede");
-  for (const u of ["https://www.wikidata.org/wiki/Q141169484", "https://suedeai.org/", "https://github.com/Suede-AI"]) assert.ok(hub.publisher.sameAs.includes(u), `hub sameAs lacks ${u}`);
+  for (const u of ["https://www.wikidata.org/wiki/Q141169484", "https://suedeai.org", "https://github.com/Suede-AI"]) assert.ok(hub.publisher.sameAs.includes(u), `hub sameAs lacks ${u}`);
   for (const rel of ["directory/", "directory/methodology/"]) {
     const graph = parsed(byRel.get(rel));
     const publisher = graph[0].publisher;
@@ -251,11 +251,12 @@ test("the hub declares Suede with sameAs, and the methodology names its author",
     assert.equal(app.url, "https://agents.suedeai.ai");
     assert.deepEqual(app.sameAs, ["https://suedeai.app/"]);
     assert.equal(app.publisher["@id"], publisher["@id"]);
-    const practice = graph.find((node) => node["@id"] === "https://seo.suedeai.ai/#organization");
+    const practice = graph.find((node) => node["@id"] === "https://suedeai.agency/#suede-seo");
     assert.equal(practice?.["@type"], "ProfessionalService");
-    assert.equal(practice.url, "https://seo.suedeai.ai/");
-    assert.deepEqual(practice.sameAs, ["https://suedeai.agency/"]);
+    assert.equal(practice.name, "Suede SEO");
+    assert.equal(practice.url, "https://suedeai.agency/");
     assert.equal(practice.parentOrganization["@id"], publisher["@id"]);
+    assert.ok(!graph.some((node) => node["@id"] === "https://seo.suedeai.ai/#organization"), `${rel}: retired practice ID`);
   }
   const method = byRel.get("directory/methodology/");
   const node = parsed(method)[0];
