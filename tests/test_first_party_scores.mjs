@@ -116,7 +116,7 @@ test('first-party reports and retained source inventories describe the exact rev
   assert.equal(sha256(originalRoutes), expected['vercel.json']);
   const postPin = {
     // 2026-12-01: each project's vercel.app alias 308s to its own domain.
-    "vercel.json": "b5ac42977e389e49956a466f91547cc98abc3ee2f7ff4988e8e7869661d21355",
+    "vercel.json": "a330fa9eb777a26063bc449dba9a0bc7dddcdea64fbb3aa4472d30996f6b6b05",
     LICENSE: "390c500d0f8982eb7da3e40aa2c69568c633e0bf248ba2e3f00d093afd0706a1",
     "COPY.md": "03a6ccf9b75a44181d56636419515f4862c0b31a950da9de3025a1d814326844",
     // 2026-11-29: the listings block dropped the dead HOL registry entry.

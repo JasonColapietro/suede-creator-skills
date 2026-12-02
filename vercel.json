@@ -7,6 +7,8 @@
   "outputDirectory": "dist/out",
   "trailingSlash": true,
   "redirects": [
+    { "source": "/", "destination": "https://skills.suedeai.ai/", "permanent": true, "has": [{ "type": "host", "value": "suedeai-skills.vercel.app" }] },
+    { "source": "/", "destination": "https://suedeai.directory/", "permanent": true, "has": [{ "type": "host", "value": "suedeai-directory.vercel.app" }] },
     { "source": "/:path*", "destination": "https://skills.suedeai.ai/:path*", "permanent": true, "has": [{ "type": "host", "value": "suedeai-skills.vercel.app" }] },
     { "source": "/:path*", "destination": "https://suedeai.directory/:path*", "permanent": true, "has": [{ "type": "host", "value": "suedeai-directory.vercel.app" }] },
     { "source": "/index.html", "destination": "/", "permanent": true, "has": [{ "type": "host", "value": "suedeai.directory" }] },
