@@ -126,10 +126,14 @@ test("each project's vercel.app alias 308s every path to its own domain", () => 
   const aliases = { "suedeai-skills.vercel.app": "https://skills.suedeai.ai", "suedeai-directory.vercel.app": NEW };
   for (const [host, origin] of Object.entries(aliases)) {
     const rules = vercel.redirects.filter((r) => r.has?.some((h) => h.type === "host" && h.value === host));
-    assert.deepEqual(rules, [{ source: "/:path*", destination: `${origin}/:path*`, permanent: true, has: [{ type: "host", value: host }] }], host);
+    // The root needs its own rule: on this project "/:path*" does not catch "/".
+    assert.deepEqual(rules, [
+      { source: "/", destination: `${origin}/`, permanent: true, has: [{ type: "host", value: host }] },
+      { source: "/:path*", destination: `${origin}/:path*`, permanent: true, has: [{ type: "host", value: host }] },
+    ], host);
   }
   // The canonical hosts carry no catch-all.
   for (const host of ["skills.suedeai.ai", "suedeai.directory"]) {
-    assert.ok(!vercel.redirects.some((r) => r.source === "/:path*" && r.has?.some((h) => h.value === host)), host);
+    assert.ok(!vercel.redirects.some((r) => (r.source === "/" || r.source === "/:path*") && r.has?.some((h) => h.value === host)), host);
   }
 });
