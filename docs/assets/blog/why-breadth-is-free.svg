@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Installed is not the same as loaded</title><desc id="desc">Different jobs can live in the pack without sharing a context window. Code review: Select the reviewer for a change. Design QA: Select the design skill for a new screen. SEO audit: Select the audit skill for the page you ship.</desc>
+<rect width="1200" height="630" fill="#f3f0e6"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#252421">
+<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE SKILLS  /  FIELD NOTES</text>
+<text x="56" y="133" font-size="48" font-family="Georgia, serif">Installed is not the same as loaded</text>
+<text x="58" y="182" font-size="24" fill="#514e49">Different jobs can live in the pack without sharing a context window.</text>
+<path d="M58 211H1142" stroke="#bdb9ae"/>
+<g transform="translate(60 260)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">Code review</text><text x="409" font-size="24">Select the reviewer for a change.</text></g>
+<g transform="translate(60 350)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">Design QA</text><text x="409" font-size="24">Select the design skill for a new screen.</text></g>
+<g transform="translate(60 440)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">SEO audit</text><text x="409" font-size="24">Select the audit skill for the page you ship.</text></g>
+<path d="M58 553H1142" stroke="#bdb9ae"/><text x="58" y="596" font-size="18" fill="#514e49">Suede  /  skills.suedeai.ai</text>
+</g></svg>
