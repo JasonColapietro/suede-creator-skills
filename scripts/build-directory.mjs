@@ -4942,6 +4942,7 @@ ${apiFaq.html}`;
   const title = "Directory API and Data: Index, Reports, Badges, Feed";
   const description = "Every file the directory publishes: the search index, per-skill reports, badges, the dated CLI install snapshot, the RSS feed and the sitemap.";
   files.set(`${here}index.html`, page({
+    robots: "noindex, follow",
     here, title, description, keywords: setKeywords(here, ["agent skills api", "skills directory json", "skill score api", "agent skills dataset"]),
     h1Html: `      <div class="eyebrow">Suede Skills Directory &middot; Data</div>
       <h1>API and data</h1>`,
