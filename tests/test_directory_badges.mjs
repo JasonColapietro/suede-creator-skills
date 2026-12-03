@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { SCORE_METHOD, letterGrade, qualityScore, structuralPass, listed, qualifies, listingTarget, badgePair, badgeMarkdown, badgeHtml, shieldSvg, promotionActive } from '../scripts/directory/badges.mjs';
+import { SCORE_METHOD, letterGrade, qualityScore, structuralPass, listed, qualifies, listingTarget, badgePair, badgeMarkdown, badgeHtml, shieldSvg, promotionActive, listedShield, listedShieldSvg, listedMarkdown, listedHtml } from '../scripts/directory/badges.mjs';
 const skill = { repo: 'Publisher/Skills', slug: 'sample', checks: '11111111', score: 95, grade: 'A', featured: true };
 const now = new Date('2026-10-17T12:00:00Z');
 const config = { enabled: true, ends_at: null };
@@ -138,4 +138,16 @@ test('reviewed website placements use the same score, target and snapshot rules 
     { target: 'https://other.example/' }, { badges: [] }, { dataset_sha256: '' }]) {
     assert.equal(promotionActive(skill, { ...website, ...patch }, config, snapshot, now), false);
   }
+});
+
+test('every listing can show the Suede Skills Directory shield, linked to its own listing', () => {
+  const svg = listedShieldSvg();
+  assert.match(svg, /<title>Suede Skills Directory: Listed<\/title>/);
+  assert.match(svg, /aria-label="Suede Skills Directory: Listed"/);
+  assert.match(svg, /M86\.40 202\.96A113\.10/, 'carries the Suede S mark');
+  assert.doesNotMatch(svg, /Certified|Grade/, 'the listing shield claims no quality grade');
+  const target = 'https://skills.suedeai.ai/directory/example/skills/low/';
+  assert.deepEqual(listedShield(), { kind: 'listed', src: 'https://skills.suedeai.ai/directory/badges/listed.svg', alt: 'Suede Skills Directory: Listed' });
+  assert.equal(listedMarkdown(target), `[![Suede Skills Directory: Listed](https://skills.suedeai.ai/directory/badges/listed.svg)](${target})`);
+  assert.equal(listedHtml(target), `<a href="${target}"><img src="https://skills.suedeai.ai/directory/badges/listed.svg" alt="Suede Skills Directory: Listed" width="160" height="175"></a>`);
 });

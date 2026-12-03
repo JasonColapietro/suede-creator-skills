@@ -144,7 +144,7 @@ test('Geekflare has one pinned 80/B listing, an editorial feature and accurate s
   const report = JSON.parse(read(folder + 'report.json'));
   assert.equal(report.source.revision, revision);
   assert.equal(report.quality.score, 80);
-  assert.deepEqual(report.badges.map((b) => b.kind), ['score', 'grade']);
+  assert.deepEqual(report.badges.map((b) => b.kind), ['listed', 'score', 'grade']);
   assert.equal(read(folder + 'badge.svg'), shieldSvg(80, 'grade'));
   assert.equal(read(folder + 'score.svg'), shieldSvg(80, 'score'));
   const page = published();
@@ -402,7 +402,7 @@ test('Opsibyte publishes only six accepted upstream skills with current grades a
     const folder = `docs/directory/melmayssonowen/agent-skills/${record.slug}/`;
     const report = JSON.parse(read(folder + 'report.json'));
     assert.equal(report.source.revision, evidence.revision);
-    assert.deepEqual(report.badges.map((b) => b.kind), ['listing']);
+    assert.deepEqual(report.badges.map((b) => b.kind), ['listed', 'listing']);
     assert.ok(feature.includes(`href="../melmayssonowen/agent-skills/${record.slug}/"`));
     assert.match(read(folder + 'index.html'), /Before you install/);
   }
@@ -470,7 +470,7 @@ test('Costory features the four requested upstream skills with their source-deri
     const report = JSON.parse(read(`docs/directory/${project.repo}/${record.slug}/report.json`));
     assert.equal(report.quality.score, expected[record.name]);
     assert.deepEqual(report.supplementary_citations, evidence);
-    assert.deepEqual(report.badges.map((badge) => badge.kind), ['score', 'grade']);
+    assert.deepEqual(report.badges.map((badge) => badge.kind), ['listed', 'score', 'grade']);
     assert.ok(listing.includes(`https://github.com/${evidence[0].source}/blob/${evidence[0].commit}/${evidence[0].path}`));
     assert.match(read(`docs/directory/${project.repo}/${record.slug}/badge.svg`), /Suede Skill Check: Grade B/);
   }
