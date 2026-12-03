@@ -527,12 +527,6 @@
   "DevOps and cloud agent skills",
   "SKILL.md"
  ],
- "directory/api/index.html": [
-  "agent skills api",
-  "skills directory json",
-  "skill score api",
-  "agent skills dataset"
- ],
  "directory/apify/agent-skills/index.html": [
   "apify/agent-skills skills",
   "agent-skills skills",
