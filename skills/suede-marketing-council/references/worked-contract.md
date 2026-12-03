@@ -2,6 +2,12 @@
 
 This is a synthetic application scenario, not a client result or a required output filename. Adapt the values to the supplied evidence. The skill's existing output format and authority boundaries apply.
 
+## Conduct a contested session
+
+Take the operator's initial preference as a hypothesis. Give each seat the same short brief, with the decision owner, budget at risk and available evidence. Keep the other seats' opening answers out of sight until each has returned a position and a condition that would reverse it. In the next pass, have each seat name one actual disagreement, a concession and whether its position changed. A unanimous opening is a reason to check for a missed tradeoff, not evidence that the proposal works.
+
+The chair records the remaining dispute, proposes the least expensive test that distinguishes the options, and states an observable stopping condition. Request a final vote only when it can resolve an open decision. One reversible, low-cost choice can use a single perspective instead of a panel. Never attribute a simulated answer to a real person.
+
 ## Input
 
 A founder must choose between improving a self-serve onboarding funnel and testing partner-led acquisition this quarter. Available capacity is one engineer and one marketer. No partner conversion evidence exists.
