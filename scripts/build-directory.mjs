@@ -214,12 +214,13 @@ const ORGANIZATION = {
 // linked as publisher or parent. Keep the IDs used by their canonical sites.
 const RELATED_ENTITIES = [
   {
+    // suedeai.app is the Studio's home (owner decision, 2026-12-03); its
+    // entity ID and url match the node Agent Studio publishes itself.
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "@id": "https://agents.suedeai.ai/#app",
+    "@id": "https://suedeai.app/#app",
     name: "Suede Agent Studio",
-    url: "https://agents.suedeai.ai",
-    sameAs: ["https://suedeai.app/"],
+    url: "https://suedeai.app",
     applicationCategory: "DeveloperApplication",
     operatingSystem: "Web",
     publisher: { "@id": ORG_ID },
