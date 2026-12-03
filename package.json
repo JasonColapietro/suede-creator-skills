@@ -44,7 +44,7 @@
     "test:related": "node --test tests/test_related_skills.mjs",
     "build:related": "node scripts/build-related-skills.mjs",
     "build:retired": "node scripts/build-retired-skill-pages.mjs",
-    "test:seo-offline": "node --test skills/suede-seo-audit/scripts/tests/*.test.mjs tests/test_seo_packages.mjs",
+    "test:seo-offline": "node --test skills/suede-seo-audit/scripts/tests/*.test.mjs tests/test_seo_packages.mjs tests/test_creator_site_schema.mjs",
     "test:seo:browser": "node tests/test_seo_site.mjs"
   },
   "dependencies": {
