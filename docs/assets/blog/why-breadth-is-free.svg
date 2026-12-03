@@ -2,7 +2,7 @@
 <title id="title">Installed is not the same as loaded</title><desc id="desc">Different jobs can live in the pack without sharing a context window. Code review: Select the reviewer for a change. Design QA: Select the design skill for a new screen. SEO audit: Select the audit skill for the page you ship.</desc>
 <rect width="1200" height="630" fill="#f3f0e6"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#252421">
-<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE CREATOR SKILLS  /  FIELD NOTES</text>
+<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE SKILLS  /  FIELD NOTES</text>
 <text x="56" y="133" font-size="48" font-family="Georgia, serif">Installed is not the same as loaded</text>
 <text x="58" y="182" font-size="24" fill="#514e49">Different jobs can live in the pack without sharing a context window.</text>
 <path d="M58 211H1142" stroke="#bdb9ae"/>

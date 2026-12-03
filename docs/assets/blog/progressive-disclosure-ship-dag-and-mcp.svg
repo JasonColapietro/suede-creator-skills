@@ -2,7 +2,7 @@
 <title id="title">What enters the context window?</title><desc id="desc">A request loads one matching skill, not the whole pack. At install: Read names and short descriptions. At routing: Match the request to a description. At execution: Load the matched skill and its references.</desc>
 <rect width="1200" height="630" fill="#f3f0e6"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#252421">
-<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE CREATOR SKILLS  /  FIELD NOTES</text>
+<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE SKILLS  /  FIELD NOTES</text>
 <text x="56" y="133" font-size="48" font-family="Georgia, serif">What enters the context window?</text>
 <text x="58" y="182" font-size="24" fill="#514e49">A request loads one matching skill, not the whole pack.</text>
 <path d="M58 211H1142" stroke="#bdb9ae"/>

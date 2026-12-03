@@ -2,7 +2,7 @@
 <title id="title">One source of truth across apps</title><desc id="desc">The parity contract checks shared behavior before release. Reference: Generate a contract from the live constants. Followers: Supply the same contract to the other apps. Verification: Test public behavior; stop on divergence.</desc>
 <rect width="1200" height="630" fill="#f3f0e6"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#252421">
-<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE CREATOR SKILLS  /  FIELD NOTES</text>
+<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE SKILLS  /  FIELD NOTES</text>
 <text x="56" y="133" font-size="48" font-family="Georgia, serif">One source of truth across apps</text>
 <text x="58" y="182" font-size="24" fill="#514e49">The parity contract checks shared behavior before release.</text>
 <path d="M58 211H1142" stroke="#bdb9ae"/>

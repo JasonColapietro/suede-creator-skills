@@ -2,7 +2,7 @@
 <title id="title">What “vetted” actually means</title><desc id="desc">Four checks for every component source. 01  Open the source: Inspect the current site. 02  Read its terms: Verify the license and pricing tiers. 03  Check reputation: Review the domain’s threat-reputation result. 04  Pin the repository: Record the source path and verification date.</desc>
 <rect width="1200" height="630" fill="#f3f0e6"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#252421">
-<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE CREATOR SKILLS  /  FIELD NOTES</text>
+<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE SKILLS  /  FIELD NOTES</text>
 <text x="56" y="133" font-size="48" font-family="Georgia, serif">What “vetted” actually means</text>
 <text x="58" y="182" font-size="24" fill="#514e49">Four checks for every component source.</text>
 <path d="M58 211H1142" stroke="#bdb9ae"/>
