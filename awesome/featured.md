@@ -662,15 +662,15 @@ Requires 64-bit Windows 10 or 11 and a Cursor API key or supported BYOK provider
 
 **Featured project** · License: MIT · source files · Publisher: [ASOScan](https://github.com/ASOScan)
 
-A nine-skill App Store and Google Play optimization collection covering setup, keywords, competitors, metadata and reviews.
+ASOScan is the complete App Store Optimization platform for the App Store and Google Play: keyword research and rank tracking, competitor intelligence, ratings and review analysis, listing audits and recommendations, with AI built into every part. The nine-skill pack brings the same data into Claude Code, Cursor and other AI agents, and ASOScan also runs as an app inside ChatGPT.
 
 - **ASO workflows.** Setup, keyword research, competitor analysis, metadata and review insights.
 
 ### Setup
 
-ASO Fundamentals and ASOScan Setup work without an API key. For live ASO data, connect the ASOScan connector or use an API key on a supported plan or seven-day trial. Standard reads do not use credits; live research and some other actions do.
+aso-fundamentals and asoscan-setup work without an API key. The seven data skills require an ASOScan API key, included with every paid plan and the 7-day free trial.
 
-[Website](https://asoscan.com/) · [Repository](https://github.com/ASOScan/aso-skills) · [Intake review](../directory/reviews/2026-11-17-asoscan.md) · [Reviewed source 9981e4e](https://github.com/ASOScan/aso-skills/tree/9981e4e96fd36983dccb1c768191393cdd06a789) · [Suede feature](https://skills.suedeai.ai/directory/featured/#asoscan)
+[Website](https://asoscan.com/) · [Skills page](https://asoscan.com/features/aso-skill) · [Developer docs](https://asoscan.com/developers) · [GitHub organization](https://github.com/ASOScan) · [LinkedIn](https://www.linkedin.com/company/asoscan) · [YouTube overview](https://www.youtube.com/watch?v=fX6WGVP2y-A) · [Instagram](https://www.instagram.com/aso.scan) · [TikTok](https://www.tiktok.com/@aso_scan) · [Repository](https://github.com/ASOScan/aso-skills) · [Intake review](../directory/reviews/2026-11-17-asoscan.md) · [Reviewed source 9981e4e](https://github.com/ASOScan/aso-skills/tree/9981e4e96fd36983dccb1c768191393cdd06a789) · [Suede feature](https://skills.suedeai.ai/directory/featured/#asoscan)
 
 ---
 

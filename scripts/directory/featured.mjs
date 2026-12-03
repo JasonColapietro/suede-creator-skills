@@ -40,11 +40,11 @@ export const isPending = (project) => project?.status === PENDING_STATUS;
 const PENDING_FORBIDDEN = ['review', 'skills', 'score', 'grade', 'verdict', 'certified', 'verified', 'badges', 'commands'];
 const COPY_FIELDS = ['name', 'kind', 'headline', 'summary', 'setup'];
 
-function httpsSite(value) {
+function httpsSite(value, { allowQuery = false } = {}) {
   if (typeof value !== 'string') return false;
   try {
     const u = new URL(value);
-    return u.protocol === 'https:' && !u.username && !u.password && !u.port && !u.search && !u.hash && u.href.replace(/\/$/, '') === value.replace(/\/$/, '');
+    return u.protocol === 'https:' && !u.username && !u.password && !u.port && (allowQuery || !u.search) && !u.hash && u.href.replace(/\/$/, '') === value.replace(/\/$/, '');
   } catch {
     return false;
   }
@@ -65,6 +65,12 @@ export function featuredProjects(editorial) {
     if (project.pinned !== undefined && project.pinned !== true) fail();
     if (project.license !== undefined && (typeof project.license !== 'string' || !project.license.trim())) fail();
     if (project.site !== undefined && !httpsSite(project.site)) fail();
+    if (project.links !== undefined) {
+      if (!Array.isArray(project.links)) fail();
+      for (const link of project.links) {
+        if (typeof link?.label !== 'string' || !link.label.trim() || !httpsSite(link.url, { allowQuery: true })) fail();
+      }
+    }
     if (project.repo !== undefined && (typeof project.repo !== 'string' || !repoName.test(project.repo) || ['.', '..'].includes(project.repo.split('/')[1]))) fail();
     if ((project.repo !== undefined || project.commit !== undefined) && !/^[a-f0-9]{40}$/.test(project.commit)) fail();
     const items = project.skills || project.capabilities;
@@ -167,6 +173,7 @@ export function featuredProjectsHtml(projects, { esc, rel, here, slugify, skillH
     const footer = [
       project.workflow_url ? `<a href="${esc(project.workflow_url)}">Read the workflow source ↗</a>` : "",
       project.site ? `<a href="${esc(project.site)}" rel="noopener noreferrer">Visit ${esc(project.name)} ↗</a>` : "",
+      ...(project.links || []).map(({ label, url }) => `<a href="${esc(url)}" rel="noopener noreferrer">${esc(label)} ↗</a>`),
       source ? `<a href="${source}">Explore ${esc(project.name)} on GitHub ↗</a>` : "",
       pending ? pendingStatusHtml(esc) : `<a href="https://github.com/JasonColapietro/suede-creator-skills/blob/main/${project.review}">Read the intake review ↗</a>`,
       source ? `<a href="${source}/tree/${project.commit}">${pending ? "Source at" : "Reviewed source"} <code>${project.commit.slice(0, 7)}</code> ↗</a>` : "",
