@@ -1099,7 +1099,7 @@ if (fs.existsSync(bookDir)) {
   // metadata block"), so a loose number-next-to-"skills" pattern fails on
   // correct prose. Guard only the canonical pack-size phrasings.
   const bookDigitCount = /\b(\d{2,})(?:[ -](?:public |installable |MIT-licensed )skills?\b|-skill\b| skill folders\b)/;
-  const bookWordCount = /\b([A-Z][a-z]+-[a-z]+) public skills?\b/;
+  const bookWordCount = /\b((?:Twenty|Thirty|Forty|Fifty|Sixty|Seventy|Eighty|Ninety)(?:-[a-z]+)?) public skills?\b/;
   for (const name of fs.readdirSync(bookDir).filter((f) => f.endsWith(".md") && f !== "STYLE.md")) {
     const text = readText(path.join(bookDir, name));
     if (bookDigitCount.test(text)) {

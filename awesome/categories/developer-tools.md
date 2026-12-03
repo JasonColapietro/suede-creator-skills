@@ -6,7 +6,7 @@
 
 Framework, language, SDK and CLI skills that teach an agent the conventions of a specific stack, from Flutter, Angular and Expo to GraphQL, Go and mobile builds. Install the ones that match your codebase and the agent follows that stack's rules without a long prompt.
 
-**550 accepted skills · 67 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v2** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**551 accepted skills · 67 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v2** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **54–96 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=developer-tools&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -588,6 +588,7 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - **94/100 · A** · [Suede Site to iOS App Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/site-to-ios-app/SKILL.md): Suede Site to iOS App Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#site-to-ios-app)
 - **94/100 · A** · [Suede Organic Gap Research Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-organic-gap-research/SKILL.md): Use when asked "find competitor keyword or backlink gaps" or to turn comparable organic search data into content and editorial citation opportunities. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-organic-gap-research)
 - **94/100 · A** · [Suede Parity Contract Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-parity-contract/SKILL.md): Suede Parity Contract Skills. cross-surface parity contracts generated from live reference constants and asserted through follower behavior. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-parity-contract)
+- **93/100 · A** · [Suede App REA Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-app-rea/SKILL.md): Inspect local Android APKs and iOS IPAs to identify packaged components, permissions and privacy declarations, and trace a feature to its owning code. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-app-rea)
 
 <a id="jeffallan--claude-skills"></a>
 
