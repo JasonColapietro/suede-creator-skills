@@ -27,3 +27,7 @@ Verify the synthesis contains one recommendation, at least one explicit disagree
 ## Detailed scope and routing
 
 Suede marketing council: twelve role-based simulated advisors (Positioning Strategist, Offer Strategist, Search Visibility Strategist, Brand Reach Scientist, and others) apply named Suede frameworks to one bounded marketing decision, map the disagreements and the evidence that would settle each, and return a chair's synthesis with next steps and skill handoffs. Use when the user wants expert lenses, a simulated advisory board, a pressure test of a contested or irreversible bet, or a skeptic's read before committing. NOT FOR: impersonating or quoting real people, primary research (use suede-customer-research), writing the plan itself (use suede-marketing-plan), or executing the chosen tactic (route to the relevant Suede skill).
+
+## Decision check
+
+Select the smallest set of advisers with genuinely different ways to test the decision. Load only their relevant dossiers; record the strongest objection and what evidence would resolve it. Return the decision and unresolved assumptions, not a fictional unanimous vote.
