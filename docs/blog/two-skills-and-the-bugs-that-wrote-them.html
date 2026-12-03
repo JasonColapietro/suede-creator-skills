@@ -14,11 +14,12 @@
     <meta property="og:title" content="Two skills, and the bugs that wrote them">
     <meta property="og:description" content="Two new Suede skills: Google Play publishing from the terminal, and a generated contract that stops one product's four surfaces from disagreeing. Both came out of bugs that had already shipped.">
     <meta property="og:url" content="https://skills.suedeai.ai/blog/two-skills-and-the-bugs-that-wrote-them.html">
-    <meta property="og:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <meta property="og:image" content="https://skills.suedeai.ai/assets/blog/two-skills-and-the-bugs-that-wrote-them.png">
+    <meta property="og:image:alt" content="One source of truth across apps. The parity contract checks shared behavior before release.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Two skills, and the bugs that wrote them">
     <meta name="twitter:description" content="Two new Suede skills: Google Play publishing from the terminal, and a generated contract that stops one product's four surfaces from disagreeing. Both came out of bugs that had already shipped.">
-    <meta name="twitter:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <meta name="twitter:image" content="https://skills.suedeai.ai/assets/blog/two-skills-and-the-bugs-that-wrote-them.png">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -76,7 +77,11 @@
     "cross-surface parity",
     "generative search"
   ],
-  "mainEntityOfPage": "https://skills.suedeai.ai/blog/two-skills-and-the-bugs-that-wrote-them.html"
+  "mainEntityOfPage": "https://skills.suedeai.ai/blog/two-skills-and-the-bugs-that-wrote-them.html",
+  "image": "https://skills.suedeai.ai/assets/blog/two-skills-and-the-bugs-that-wrote-them.png",
+  "isPartOf": {
+    "@id": "https://skills.suedeai.ai/blog/#blog"
+  }
 }
 </script>
     <link rel="preload" href="../assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -118,6 +123,7 @@
       <p class="post-meta">Two skills went into the pack tonight: <code>suede-play-release</code> and <code>suede-parity-contract</code>. Both came out of shipping the same app to two stores in one session.</p>
 
       <p class="lead">Tonight I shipped one app to both stores and built two skills out of what went wrong on the way.</p>
+      <figure style="margin:1.5rem 0"><img src="/assets/blog/two-skills-and-the-bugs-that-wrote-them.png" alt="One source of truth across apps. The parity contract checks shared behavior before release." width="1200" height="630" loading="lazy" decoding="async" style="display:block;max-width:100%;height:auto"></figure>
 
       <h2>Canon is a shipping problem now</h2>
       <p>Suede Voice's vocal domain is implemented four times: a TypeScript reference, a companion web app, a SwiftUI app, an Android app. The constants had been travelling between them by hand, copied out of handoff documents into a second language.</p>
