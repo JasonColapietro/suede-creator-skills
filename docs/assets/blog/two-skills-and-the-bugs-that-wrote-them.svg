@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">One source of truth across apps</title><desc id="desc">The parity contract checks shared behavior before release. Reference: Generate a contract from the live constants. Followers: Supply the same contract to the other apps. Verification: Test public behavior; stop on divergence.</desc>
+<rect width="1200" height="630" fill="#f3f0e6"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#252421">
+<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE CREATOR SKILLS  /  FIELD NOTES</text>
+<text x="56" y="133" font-size="48" font-family="Georgia, serif">One source of truth across apps</text>
+<text x="58" y="182" font-size="24" fill="#514e49">The parity contract checks shared behavior before release.</text>
+<path d="M58 211H1142" stroke="#bdb9ae"/>
+<g transform="translate(60 260)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">Reference</text><text x="409" font-size="24">Generate a contract from the live constants.</text></g>
+<g transform="translate(60 350)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">Followers</text><text x="409" font-size="24">Supply the same contract to the other apps.</text></g>
+<g transform="translate(60 440)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">Verification</text><text x="409" font-size="24">Test public behavior; stop on divergence.</text></g>
+<path d="M58 553H1142" stroke="#bdb9ae"/><text x="58" y="596" font-size="18" fill="#514e49">Suede  /  skills.suedeai.ai</text>
+</g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">What enters the context window?</title><desc id="desc">A request loads one matching skill, not the whole pack. At install: Read names and short descriptions. At routing: Match the request to a description. At execution: Load the matched skill and its references.</desc>
+<rect width="1200" height="630" fill="#f3f0e6"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#252421">
+<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE CREATOR SKILLS  /  FIELD NOTES</text>
+<text x="56" y="133" font-size="48" font-family="Georgia, serif">What enters the context window?</text>
+<text x="58" y="182" font-size="24" fill="#514e49">A request loads one matching skill, not the whole pack.</text>
+<path d="M58 211H1142" stroke="#bdb9ae"/>
+<g transform="translate(60 260)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">At install</text><text x="409" font-size="24">Read names and short descriptions.</text></g>
+<g transform="translate(60 350)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">At routing</text><text x="409" font-size="24">Match the request to a description.</text></g>
+<g transform="translate(60 440)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">At execution</text><text x="409" font-size="24">Load the matched skill and its references.</text></g>
+<path d="M58 553H1142" stroke="#bdb9ae"/><text x="58" y="596" font-size="18" fill="#514e49">Suede  /  skills.suedeai.ai</text>
+</g></svg>
