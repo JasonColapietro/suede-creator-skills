@@ -17,7 +17,7 @@ export async function request(action,id,data,fetcher=fetch) {
   let value;
   try { value = await response.json(); } catch { throw new Error('maker_unavailable'); }
   if (!response.ok) {
-    const allowed={401:['sign_in_required'],404:['listing_not_found'],403:['ownership_not_verified'],409:['listing_already_claimed','edit_conflict','recovery_conflict','nothing_to_withdraw','already_pending','stale_request','stale_revision'],400:['invalid_profile','invalid_request','invalid_posts']};
+    const allowed={401:['sign_in_required'],404:['listing_not_found'],403:['ownership_not_verified','organization_verification_required'],409:['listing_already_claimed','edit_conflict','recovery_conflict','nothing_to_withdraw','already_pending','stale_request','stale_revision'],400:['invalid_profile','invalid_request','invalid_posts']};
     throw new Error(allowed[response.status]?.includes(value?.error) ? value.error : 'maker_unavailable');
   }
   return value;

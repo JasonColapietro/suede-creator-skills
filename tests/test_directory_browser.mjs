@@ -10,13 +10,14 @@ import { verifySkillsLanding } from './test_skills_landing_browser.mjs';
 import { verifyFeaturedNavigation, verifyFeaturedOrder, verifyFeaturedArtwork } from './test_featured_navigation_browser.mjs';
 import './test_directory_browse_client.mjs';
 import { verifyWorkflowBuilder, verifyStandaloneWorkflow } from './test_workflow_builder_browser.mjs';
+import { verifyMakerOrganizationClaim } from './test_maker_org_browser.mjs';
 
 const { chromium } = await import(process.env.DIRECTORY_PLAYWRIGHT_MODULE || 'playwright');
 await test('directory publisher, navigation and shortlist browser flows', async () => {
 const root = fileURLToPath(new URL('../docs/', import.meta.url));
 const output = process.env.DIRECTORY_SCREENSHOTS || '/tmp/suede-directory-browser';
 fs.mkdirSync(output, { recursive: true });
-const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.webp': 'image/webp' };
+const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.webp': 'image/webp' };
 const server = http.createServer((req, res) => {
   const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
   const target = path.resolve(root, '.' + pathname, pathname.endsWith('/') ? 'index.html' : '');
@@ -36,6 +37,7 @@ const waitSearch = () => page.waitForFunction(() => document.querySelector('[dat
 const noOverflow = async () => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'page overflows viewport');
 
 try {
+  await verifyMakerOrganizationClaim(page, base);
   await verifyWorkflowBuilder(page, base, output);
   await verifyStandaloneWorkflow(page, output);
   await verifySkillsLanding(page, base, output);

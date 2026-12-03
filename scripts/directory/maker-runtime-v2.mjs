@@ -65,6 +65,26 @@ export async function fetchMakerRepositoryById(id,fetcher=fetch) {
   return githubRepository('repositories/'+id,fetcher);
 }
 
+// Only the OAuth callback has the GitHub token. Bind the observation to the
+// same catalog listing and immutable GitHub IDs on both sides of consent.
+async function verifyOrgAdmin(flow, userId, token, service, store, fetcher) {
+  const target = await service.organizationTarget(flow.listingId);
+  if (!target || target.repositoryId !== flow.orgTarget.repositoryId || target.ownerId !== flow.orgTarget.ownerId
+    || target.listingId !== flow.listingId) return null;
+  const membership = await fetcher('https://api.github.com/user/memberships/orgs/' + encodeURIComponent(target.organization), {
+    headers: { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + token },
+    redirect: 'error', signal: AbortSignal.timeout(3500),
+  });
+  if (!membership.ok) return null;
+  const { state, role, user, organization } = await membership.json();
+  if (user?.id !== userId || organization?.id !== target.ownerId
+    || !['active', 'pending'].includes(state) || !['admin', 'member', 'billing_manager'].includes(role)) return null;
+  const proof = { listingId: flow.listingId, userId, repositoryId: target.repositoryId, ownerId: target.ownerId };
+  const active = state === 'active' && role === 'admin';
+  const recorded = await store.recordOrgAdmin(proof, active);
+  return active && recorded === true ? proof : null;
+}
+
 /**
  * Server-only Request/Response handler for Vercel /api/maker. Never instantiate
  * with an in-memory or client-accessible adapter. consumeFlow must be atomic.
@@ -79,15 +99,22 @@ export function createMakerRuntime({ enabled, site, origin, clientId, clientSecr
     || ['saveFlow', 'consumeFlow', 'saveSession', 'readSession', 'deleteSession'].some(key => typeof store[key] !== 'function')) {
     return async () => error(503, 'maker_unavailable');
   }
-  const user = async session => {
+  const readSession = async session => {
     if (typeof session !== 'string' || !opaque.test(session)) return null;
     const record = await store.readSession(hash(session));
-    return validUser(record?.userId) && record.expiresAt > now() ? record.userId : null;
+    return validUser(record?.userId) && record.expiresAt > now() ? record : null;
   };
-  const service = makeService({ user, repository: (name,opts) => fetchPublicMakerRepository(name,fetcher,opts), repositoryById: id=>fetchMakerRepositoryById(id,fetcher) });
+  const user = async session => (await readSession(session))?.userId ?? null;
+  const sessionOrgAdmin = async (session, proof) => {
+    const record = await readSession(session);
+    const bound = record?.orgAdmin;
+    return Boolean(bound && record.userId === proof.userId && bound.userId === proof.userId
+      && bound.listingId === proof.listingId && bound.repositoryId === proof.repositoryId && bound.ownerId === proof.ownerId);
+  };
+  const service = makeService({ user, sessionOrgAdmin, repository: (name,opts) => fetchPublicMakerRepository(name,fetcher,opts), repositoryById: id=>fetchMakerRepositoryById(id,fetcher) });
   if (!service) return async () => error(503, 'maker_unavailable');
   const callbackUri = origin + httpPath + '/?action=callback';
-  const knownErrors = { sign_in_required: 401, listing_not_found: 404, ownership_not_verified: 403, listing_already_claimed: 409,
+  const knownErrors = { sign_in_required: 401, listing_not_found: 404, ownership_not_verified: 403, organization_verification_required: 403, listing_already_claimed: 409,
     edit_conflict: 409, recovery_conflict: 409, invalid_posts: 400, invalid_request: 400, nothing_to_withdraw: 409, already_pending: 409, stale_request: 409, moderator_required: 403, self_review_forbidden: 403, invalid_profile: 400, invalid_decision: 400, stale_revision: 409 };
   const post = ['claim', 'submit', 'review', 'ask', 'resolve-request', 'withdraw', 'recover', 'logout'];
   return async request => {
@@ -104,9 +131,16 @@ export function createMakerRuntime({ enabled, site, origin, clientId, clientSecr
       if (action === 'sign-in') {
         const state = makeOpaque();
         const verifier = makeOpaque();
-        await store.saveFlow(hash(state), { verifier, listingId: validId ? id : '', expiresAt: now() + FLOW_TTL * 1000 });
+        const verifyOrg = address.searchParams.get('verify') === 'org';
+        if (verifyOrg && !validId) return error(404, 'listing_not_found');
+        const initiatingUser = verifyOrg ? await user(session) : null;
+        if (verifyOrg && !initiatingUser) return redirect('/maker/?id=' + id);
+        const orgTarget = verifyOrg ? await service.organizationTarget(id) : null;
+        if (verifyOrg && !orgTarget) return error(403, 'ownership_not_verified');
+        await store.saveFlow(hash(state), { verifier, listingId: validId ? id : '', ...(orgTarget && { orgTarget, initiatingUser }), expiresAt: now() + FLOW_TTL * 1000 });
         const github = new URL('https://github.com/login/oauth/authorize');
         github.search = new URLSearchParams({ client_id: clientId, redirect_uri: callbackUri, state, code_challenge_method: 'S256', code_challenge: hash(verifier), prompt: 'select_account' }).toString();
+        if (verifyOrg) github.searchParams.set('scope', 'read:org');
         return redirect(github.href, cookieLine(FLOW, state, FLOW_TTL));
       }
       if (action === 'callback') {
@@ -114,35 +148,42 @@ export function createMakerRuntime({ enabled, site, origin, clientId, clientSecr
         const clear = cookieLine(FLOW, '', 0);
         // A cancelled, expired or failed GitHub sign-in returns the maker to the workspace with a
         // fixed notice instead of a raw JSON error page. Nothing from GitHub's response is echoed.
-        const failed = (listingId = '') => redirect('/maker/?' + new URLSearchParams({
-          ...(typeof listingId === 'string' && listingId.length <= 100 && allowedListing.test(listingId) ? { id: listingId } : {}), signin: 'failed',
+        const failed = (listingId = '', org = false) => redirect('/maker/?' + new URLSearchParams({
+          ...(typeof listingId === 'string' && listingId.length <= 100 && allowedListing.test(listingId) ? { id: listingId } : {}),
+          ...(org ? { org: 'unverified' } : { signin: 'failed' }),
         }), clear);
         if (!binding || !opaque.test(state) || !timingSafeEqual(Buffer.from(state), Buffer.from(binding))) return failed();
         const flow = await store.consumeFlow(hash(state));
         const listingId = flow?.listingId;
-        if (!flow || !(flow.expiresAt > now()) || !opaque.test(flow.verifier) || !code || code.length > 512) return failed(listingId);
+        const callbackFailed = () => failed(listingId, Boolean(flow?.orgTarget));
+        if (!flow || !(flow.expiresAt > now()) || !opaque.test(flow.verifier) || !code || code.length > 512) return callbackFailed();
         try {
+          if (flow.orgTarget && await user(session) !== flow.initiatingUser) return callbackFailed();
           const token = await fetcher('https://github.com/login/oauth/access_token', {
             method: 'POST', headers: { Accept: 'application/json' }, redirect: 'error', signal: AbortSignal.timeout(8000),
             body: new URLSearchParams({ client_id: clientId, client_secret: clientSecret, code, redirect_uri: callbackUri, code_verifier: flow.verifier }),
           });
-          if (!token.ok) return failed(listingId);
+          if (!token.ok) return callbackFailed();
           const creds = await token.json();
-          if (creds.scope !== '' || creds.token_type !== 'bearer' || typeof creds.access_token !== 'string' || !/^[\w-]{1,512}$/.test(creds.access_token)) return failed(listingId);
+          // GitHub may remember an earlier read:org grant on an ordinary sign-in.
+          if (!['', 'read:org'].includes(creds.scope) || (flow.orgTarget && creds.scope !== 'read:org')
+            || creds.token_type !== 'bearer' || typeof creds.access_token !== 'string' || !/^[\w-]{1,512}$/.test(creds.access_token)) return callbackFailed();
           const identity = await fetcher('https://api.github.com/user', {
             headers: { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + creds.access_token },
             redirect: 'error', signal: AbortSignal.timeout(8000),
           });
-          if (!identity.ok) return failed(listingId);
+          if (!identity.ok) return callbackFailed();
           const { id: userId } = await identity.json();
-          if (!validUser(userId)) return failed(listingId);
+          if (!validUser(userId) || (flow.orgTarget && userId !== flow.initiatingUser)) return callbackFailed();
+          const orgAdmin = flow.orgTarget ? await verifyOrgAdmin(flow, userId, creds.access_token, service, store, fetcher) : null;
+          if (flow.orgTarget && !orgAdmin) return callbackFailed();
           if (session) await store.deleteSession(hash(session));
           const fresh = makeOpaque();
-          await store.saveSession(hash(fresh), { userId, expiresAt: now() + SESSION_TTL * 1000 });
+          await store.saveSession(hash(fresh), { userId, ...(orgAdmin && { orgAdmin }), expiresAt: now() + SESSION_TTL * 1000 });
           const returnId = typeof listingId === 'string' && listingId.length <= 100 && allowedListing.test(listingId) ? '?id=' + listingId : '';
-          return redirect('/maker/' + returnId, clear, cookieLine(SESSION, fresh, SESSION_TTL));
+          return redirect('/maker/' + returnId + (orgAdmin ? '&org=verified' : ''), clear, cookieLine(SESSION, fresh, SESSION_TTL));
         } catch {
-          return failed(listingId);
+          return callbackFailed();
         }
       }
       if (action === 'logout') {

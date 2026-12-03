@@ -513,6 +513,8 @@ test('pending status is an explicit, bounded schema addition', () => {
     { skills: [{ id: 'sample', title: 'Sample', description: 'Sample.' }] }, { commands: ['npx sample'] },
     { repo: undefined, commit: undefined }, { commit: 'main' }, { repo: '../escape', commit: 'a'.repeat(40) },
     { repo: undefined, commit: undefined, site: 'http://example.com' }, { repo: undefined, commit: undefined, site: 'javascript:alert(1)' }, { repo: undefined, commit: undefined, site: 'https://example.com/?ref=x' },
+    { links: {} }, { links: [null] }, { links: [{ label: '', url: 'https://example.com' }] },
+    { links: [{ label: 'Docs', url: 'http://example.com/docs' }] },
     { capabilities: [] }, { headline: '' }, { id: 'geekflare' },
   ]) {
     assert.throws(() => featured.featuredProjects(withEntry({ ...pendingSample, ...patch })), /featured project/i, JSON.stringify(patch));
@@ -768,13 +770,19 @@ test('a featured project pin must be exactly true', () => {
   }
 });
 
-test('ASOScan feature links to the verified correction and distinguishes keyless skills', () => {
+test('ASOScan feature publishes the maker description, access requirements and official links', () => {
   const project = data.projects.find((item) => item.id === 'asoscan');
   assert.equal(project.commit, '9981e4e96fd36983dccb1c768191393cdd06a789');
   assert.equal(project.site, 'https://asoscan.com/');
   const card = cardOf(published(), 'asoscan');
-  assert.match(card, /ASO Fundamentals and ASOScan Setup work without an API key/);
-  assert.match(card, /href="https:\/\/asoscan\.com\/"/);
-  assert.match(card, /Reviewed source <code>9981e4e<\/code>/);
+  assert.ok(card.includes('ASOScan is the complete App Store Optimization platform for the App Store and Google Play: keyword research and rank tracking, competitor intelligence, ratings and review analysis, listing audits and recommendations, with AI built into every part. The nine-skill pack brings the same data into Claude Code, Cursor and other AI agents, and ASOScan also runs as an app inside ChatGPT.'));
+  assert.match(card, /aso-fundamentals and asoscan-setup work without an API key/);
+  assert.match(card, /seven data skills require an ASOScan API key, included with every paid plan and the 7-day free trial/);
+  for (const url of [
+    'https://asoscan.com/', 'https://asoscan.com/features/aso-skill', 'https://asoscan.com/developers',
+    'https://github.com/ASOScan', 'https://www.linkedin.com/company/asoscan',
+    'https://www.youtube.com/watch?v=fX6WGVP2y-A', 'https://www.instagram.com/aso.scan', 'https://www.tiktok.com/@aso_scan',
+  ]) assert.ok(card.includes(`href="${url}"`), url);
+  assert.ok(card.includes(`href="https://github.com/ASOScan/aso-skills/tree/${project.commit}">Reviewed source <code>9981e4e</code>`));
   assert.doesNotMatch(card, /Owners can resolve conflicting credit guidance/);
 });

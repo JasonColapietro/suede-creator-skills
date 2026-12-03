@@ -29,3 +29,11 @@ test('API offline and unauthenticated states differ; POST sends only specified J
     return Response.json({status:'pending'});
   });
 });
+
+test('an organization claim can ask the workspace for a separate role check', async () => {
+  await assert.rejects(
+    request('claim', 'asoscan', undefined, async () =>
+      Response.json({error:'organization_verification_required'}, {status:403})),
+    {message:'organization_verification_required'},
+  );
+});
