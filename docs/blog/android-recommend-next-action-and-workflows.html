@@ -14,11 +14,12 @@
     <meta property="og:title" content="Two new lanes: a next-action recommender and a one-prompt Android app factory">
     <meta property="og:description" content="Suede Creator Skills adds suede-recommend-next-action and android-app-factory, which brought the pack to 27 public skills at the time. Here's what shipped and how the end-to-end workflow routes to both.">
     <meta property="og:url" content="https://skills.suedeai.ai/blog/android-recommend-next-action-and-workflows.html">
-    <meta property="og:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <meta property="og:image" content="https://skills.suedeai.ai/assets/blog/android-recommend-next-action-and-workflows.png">
+    <meta property="og:image:alt" content="Choose a next action. Score candidate moves against the same evidence.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Two new lanes: a next-action recommender and a one-prompt Android app factory">
     <meta name="twitter:description" content="Suede Creator Skills adds suede-recommend-next-action and android-app-factory, which brought the pack to 27 public skills at the time. Here's what shipped and how the end-to-end workflow routes to both.">
-    <meta name="twitter:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <meta name="twitter:image" content="https://skills.suedeai.ai/assets/blog/android-recommend-next-action-and-workflows.png">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,7 +76,11 @@
     "next action recommendation",
     "agent workflow"
   ],
-  "mainEntityOfPage": "https://skills.suedeai.ai/blog/android-recommend-next-action-and-workflows.html"
+  "mainEntityOfPage": "https://skills.suedeai.ai/blog/android-recommend-next-action-and-workflows.html",
+  "image": "https://skills.suedeai.ai/assets/blog/android-recommend-next-action-and-workflows.png",
+  "isPartOf": {
+    "@id": "https://skills.suedeai.ai/blog/#blog"
+  }
 }
 </script>
     <link rel="preload" href="../assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -117,6 +122,7 @@
       <p class="post-meta">This release brought Suede Creator Skills to <strong>27 public skills</strong>. Here's what shipped and why.</p>
 
       <p class="lead">Two skills landed in the pack: <code>suede-recommend-next-action</code>, which scores your real options and hands back one runnable prompt instead of a wall of choices, and <code>android-app-factory</code>, a one-prompt pipeline from a keyword to a signed Play Store release. Both route through the same umbrella that already handled the rest of the pack, so nothing about installing or invoking the workflow changed &mdash; the workflow just covers more ground now.</p>
+      <figure style="margin:1.5rem 0"><img src="/assets/blog/android-recommend-next-action-and-workflows.png" alt="Choose a next action. Score candidate moves against the same evidence." width="1200" height="630" loading="lazy" decoding="async" style="display:block;max-width:100%;height:auto"></figure>
 
       <h2>Stop asking "what should I do next"</h2>
       <p><code>suede-recommend-next-action</code> reads whatever state is actually in front of it &mdash; the current repo, terminal output, an open plan, a stale handoff &mdash; and scores 2 to 4 real candidate moves against five criteria: goal alignment, unblocking, evidence, urgency, and leverage. The highest score wins. Ties break toward the required prerequisite, then whichever choice is confirmable by current evidence, then the more reversible option.</p>

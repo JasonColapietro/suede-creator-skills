@@ -14,11 +14,12 @@
     <meta property="og:title" content="NOT FOR: the two words that make a big skill pack work">
     <meta property="og:description" content="A skill description is the router's only input. Without an explicit NOT FOR boundary naming the sibling that should win, the most eager description takes every request.">
     <meta property="og:url" content="https://skills.suedeai.ai/blog/not-for-the-line-that-makes-a-pack-work.html">
-    <meta property="og:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <meta property="og:image" content="https://skills.suedeai.ai/assets/substack-anatomy/fig5-not-for.png">
+    <meta property="og:image:alt" content="Three examples of a NOT FOR instruction directing a code request to the right specialist skill.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="NOT FOR: the two words that make a big skill pack work">
     <meta name="twitter:description" content="A skill description is the router's only input. Without an explicit NOT FOR boundary naming the sibling that should win, the most eager description takes every request.">
-    <meta name="twitter:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <meta name="twitter:image" content="https://skills.suedeai.ai/assets/substack-anatomy/fig5-not-for.png">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -77,7 +78,11 @@
     "skill authoring",
     "progressive disclosure"
   ],
-  "mainEntityOfPage": "https://skills.suedeai.ai/blog/not-for-the-line-that-makes-a-pack-work.html"
+  "mainEntityOfPage": "https://skills.suedeai.ai/blog/not-for-the-line-that-makes-a-pack-work.html",
+  "image": "https://skills.suedeai.ai/assets/substack-anatomy/fig5-not-for.png",
+  "isPartOf": {
+    "@id": "https://skills.suedeai.ai/blog/#blog"
+  }
 }
 </script>
     <link rel="preload" href="../assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -119,6 +124,7 @@
       <p class="post-meta">With enough skills installed, the failure mode stops being "the skill didn't work" and becomes "the wrong one ran."</p>
 
       <p class="lead">A skill's description is the only thing the router sees. It is not documentation, it is the entire basis for a decision the agent makes before reading anything else. Once a pack passes roughly a dozen skills, most descriptions are wrong in the same way: they say what the skill does and stay silent about what it isn't for. That silence is where broad packs go bad.</p>
+      <figure style="margin:1.5rem 0"><img src="/assets/substack-anatomy/fig5-not-for.png" alt="Three examples of a NOT FOR instruction directing a code request to the right specialist skill." width="2912" height="1632" loading="lazy" decoding="async" style="display:block;max-width:100%;height:auto"></figure>
 
       <h2>The most eager description wins</h2>
       <p>Picture five skills whose descriptions all truthfully mention "code." A review skill, a grading skill, a CI skill, a debugging skill, and a full shipping pipeline. Every one of them is a plausible match for "can you look at this code." Nothing is broken. Nothing errors. The agent picks whichever description sounds most enthusiastic about the request, and the tiebreaker is essentially prose style.</p>

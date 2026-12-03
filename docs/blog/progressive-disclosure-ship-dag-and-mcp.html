@@ -14,11 +14,12 @@
     <meta property="og:title" content="71 skills installed. Your agent reads almost none of them.">
     <meta property="og:description" content="Suede Creator Skills is now 71 skills. Progressive disclosure keeps them all installed and silent until one actually fits, an optional MCP server adds seven read-only tools, and the pack now spans design, shipping code, and getting a denied Amazon refund back.">
     <meta property="og:url" content="https://skills.suedeai.ai/blog/progressive-disclosure-ship-dag-and-mcp.html">
-    <meta property="og:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <meta property="og:image" content="https://skills.suedeai.ai/assets/blog/progressive-disclosure-ship-dag-and-mcp.png">
+    <meta property="og:image:alt" content="What enters the context window?. A request loads one matching skill, not the whole pack.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="71 skills installed. Your agent reads almost none of them.">
     <meta name="twitter:description" content="Suede Creator Skills is now 71 skills. Progressive disclosure keeps them all installed and silent until one actually fits, an optional MCP server adds seven read-only tools, and the pack now spans design, shipping code, and getting a denied Amazon refund back.">
-    <meta name="twitter:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <meta name="twitter:image" content="https://skills.suedeai.ai/assets/blog/progressive-disclosure-ship-dag-and-mcp.png">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -77,7 +78,11 @@
     "CI ship gate",
     "agent orchestration"
   ],
-  "mainEntityOfPage": "https://skills.suedeai.ai/blog/progressive-disclosure-ship-dag-and-mcp.html"
+  "mainEntityOfPage": "https://skills.suedeai.ai/blog/progressive-disclosure-ship-dag-and-mcp.html",
+  "image": "https://skills.suedeai.ai/assets/blog/progressive-disclosure-ship-dag-and-mcp.png",
+  "isPartOf": {
+    "@id": "https://skills.suedeai.ai/blog/#blog"
+  }
 }
 </script>
     <link rel="preload" href="../assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -119,6 +124,7 @@
       <p class="post-meta">Suede Creator Skills is now <strong>71 public skills</strong>. Here's what shipped and why the count doesn't cost you context.</p>
 
       <p class="lead">The most common objection to a pack this size is that it must bloat the context window. It doesn't, and the reason is the whole design: every skill stays installed and silent until a request actually matches it. Four new skills landed since the last update, an optional MCP server adds seven read-only tools, and the pack now runs from a design pass to a shipped release to getting a denied Amazon refund back.</p>
+      <figure style="margin:1.5rem 0"><img src="/assets/blog/progressive-disclosure-ship-dag-and-mcp.png" alt="What enters the context window?. A request loads one matching skill, not the whole pack." width="1200" height="630" loading="lazy" decoding="async" style="display:block;max-width:100%;height:auto"></figure>
 
       <h2>Always installed, almost never loaded</h2>
       <p>A skill is a plain <code>SKILL.md</code> file. The agent keeps only the frontmatter in context: the skill's name and its description. That's a couple of lines each. The body, the references, the scripts, the templates, none of it enters the window until the description matches what you actually asked for.</p>

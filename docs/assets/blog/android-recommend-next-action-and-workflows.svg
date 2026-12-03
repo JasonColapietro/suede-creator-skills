@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Choose a next action</title><desc id="desc">Score candidate moves against the same evidence. Current state: Read the repo, output or handoff. Candidate moves: Score 2 to 4 possible next actions. Next action: Return the best move and a handoff prompt.</desc>
+<rect width="1200" height="630" fill="#f3f0e6"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#252421">
+<text x="58" y="62" font-size="18" letter-spacing="3" fill="#654480">SUEDE SKILLS  /  FIELD NOTES</text>
+<text x="56" y="133" font-size="48" font-family="Georgia, serif">Choose a next action</text>
+<text x="58" y="182" font-size="24" fill="#514e49">Score candidate moves against the same evidence.</text>
+<path d="M58 211H1142" stroke="#bdb9ae"/>
+<g transform="translate(60 260)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">Current state</text><text x="409" font-size="24">Read the repo, output or handoff.</text></g>
+<g transform="translate(60 350)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">Candidate moves</text><text x="409" font-size="24">Score 2 to 4 possible next actions.</text></g>
+<g transform="translate(60 440)"><circle r="6" cx="0" cy="-7" fill="#7042a0"/><text x="26" font-size="25" font-weight="700">Next action</text><text x="409" font-size="24">Return the best move and a handoff prompt.</text></g>
+<path d="M58 553H1142" stroke="#bdb9ae"/><text x="58" y="596" font-size="18" fill="#514e49">Suede  /  skills.suedeai.ai</text>
+</g></svg>
