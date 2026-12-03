@@ -312,6 +312,15 @@ export const SEO_KEYWORDS = {
     "tag audit",
     "Suede Skills",
   ],
+  "skills/suede-app-rea.html": [
+    "app rea skills",
+    "mobile app reverse engineering",
+    "Android APK analysis",
+    "iOS IPA analysis",
+    "DEX decompilation",
+    "Mach-O static analysis",
+    "Suede Skills",
+  ],
   "skills/suede-aso.html": [
     "app store optimization",
     "ASO audit",

@@ -5,7 +5,7 @@
 By Jason Colapietro, Suede
 
 Companion to [suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills),
-a 79-skill open-source pack for Claude Code and OpenAI Codex.
+a 80-skill open-source pack for Claude Code and OpenAI Codex.
 
 The `suede-graph-flo-xr` workflow discussed in this book adapts BSD-licensed
 code. Its copyright and license notice is in `NOTICE.md`.
@@ -22,7 +22,7 @@ writing the procedure down once, in a form an agent could run, and never
 re-explaining it.
 
 That is what a skill is. A folder, a markdown file, a procedure with a defined
-output. Seventy-nine public skills, readable before you install them and editable
+output. Eighty public skills, readable before you install them and editable
 after.
 
 This book is the reasoning underneath. Half of it is how the machinery works:
@@ -63,7 +63,7 @@ the operating rules the book keeps returning to, collected in one page.
 
 **Progressive disclosure.** An agent reads every skill's description and almost
 none of their bodies. The description is the router. The body is the payload,
-loaded only on a match. This is why a pack can grow to seventy-nine skills
+loaded only on a match. This is why a pack can grow to eighty skills
 without drowning the context window, and why a badly written description is a
 broken feature rather than a cosmetic one.
 
@@ -178,7 +178,7 @@ not reusable across a hundred tasks.
 Mechanically, a skill is boring, which is the best thing about it.
 
 It is a folder with a `SKILL.md` file inside. In this repo they live at
-`skills/<name>/SKILL.md`, 79 of them, under documented open-source licenses. The file opens with YAML
+`skills/<name>/SKILL.md`, 80 of them, under documented open-source licenses. The file opens with YAML
 frontmatter carrying a `name` and a `description`. Everything after the closing
 `---` is the body: the procedure the agent reads when the skill fires.
 
@@ -203,14 +203,14 @@ phrases with replacements, ten formulaic structures with their fixes, and a
 is clever. All of it is written down, which means it runs the same way on a
 Tuesday afternoon as it does at midnight.
 
-## Progressive disclosure, or why 79 skills fit
+## Progressive disclosure, or why 80 skills fit
 
-Here is the objection that arrives immediately. The 79 `SKILL.md` files in this
-repo total 1,019,660 bytes. Loading all of them into every conversation would
+Here is the objection that arrives immediately. The 80 `SKILL.md` files in this
+repo total 1,025,266 bytes. Loading all of them into every conversation would
 crowd out the thing you actually came to do.
 
 They are not all loaded. Only the frontmatter descriptions stay resident, and
-all 79 descriptions together come to 33,596 bytes. That is roughly a
+all 80 descriptions together come to 33,980 bytes. That is roughly a
 thirtieth of the corpus. The agent holds a catalog of what exists and reads
 a body only when a description matches the task in front of it.
 
@@ -218,7 +218,7 @@ This is progressive disclosure, and it changes what a description is for. The
 description is not marketing copy for the skill. It is the router. It carries
 the entire burden of deciding whether 400 lines of procedure load or stay on
 disk. Chapter 2 takes that apart in detail, including the `NOT FOR:` convention
-that 79 of the 79 descriptions in this repo use to push work toward a better
+that 80 of the 80 descriptions in this repo use to push work toward a better
 match.
 
 The consequence for you is direct: a skill you install and never trigger costs
@@ -327,8 +327,8 @@ description: "Suede code review and A-F ship grade for a diff, PR, branch, or co
 ---
 ```
 
-Across all 79 skills, the frontmatter carries `name` 79 times and `description`
-79 times. Seventy-nine of them add a `metadata` block with a version string, a
+Across all 80 skills, the frontmatter carries `name` 80 times and `description`
+80 times. Eighty of them add a `metadata` block with a version string, a
 convention the marketing and growth skills brought with them. Nothing else appears. The schema is small on
 purpose, because everything the frontmatter does happens before the body is
 read.
@@ -342,8 +342,8 @@ you.
 ## The description carries the routing burden
 
 The description is the only part of a skill that stays in the agent's context
-when the skill is not running. In this repo the 79 files total 1,019,660 bytes;
-the 79 descriptions together are 33,596. The agent holds the small number and
+when the skill is not running. In this repo the 80 files total 1,025,266 bytes;
+the 80 descriptions together are 33,980. The agent holds the small number and
 reaches for the large one only when a description matches.
 
 That makes the description a router, not a summary. It has to answer two
@@ -382,7 +382,7 @@ actually types ("strip AI tells", "deslop"), and then the boundary.
 
 ## The `NOT FOR:` convention
 
-Seventy-nine of the 79 descriptions in this repo end with a `NOT FOR:` clause,
+Eighty of the 80 descriptions in this repo end with a `NOT FOR:` clause,
 and it is the highest-leverage sentence in the file. That count is measured,
 not asserted: the validator checks this sentence against the files on every run.
 
@@ -629,7 +629,7 @@ regrettable answer to an unclear question.
 
 ## NOT FOR is the other half of the contract
 
-Forty-eight of the 79 public skills carry a `NOT FOR:` clause in their
+Forty-eight of the 80 public skills carry a `NOT FOR:` clause in their
 description. It always has the same shape: the condition under which a sibling
 wins, then the sibling's exact name in parentheses.
 
@@ -740,7 +740,7 @@ demonstrates itself by finding a real bug in the pack's release gate.
 
 ## A pack is a namespace
 
-Ten skills have forty-five possible pairwise collisions. Seventy-nine have more
+Ten skills have forty-five possible pairwise collisions. Eighty have more
 than two thousand six hundred. You cannot write your way out of that with better
 positive descriptions, because none of the descriptions are inaccurate. They are
 all true. Truth about what a skill does says nothing about whether it should
@@ -1810,7 +1810,7 @@ Four things change in the artifact when you optimize for the second one.
 
 Claims carry sources. A page that says "faster than the alternatives" gives a
 model nothing to quote, because quoting it would be quoting an opinion with a
-confident font. A page that says "the pack ships 79 skill folders, MIT
+confident font. A page that says "the pack ships 80 skill folders, MIT
 licensed" and links the repo gives the model a fact with a provenance trail
 attached.
 
@@ -3056,7 +3056,7 @@ before this is rehearsal with a friendly judge.
 Things not to do in ninety days, each of which will eat the whole quarter if you
 let it.
 
-1. **Do not read all 79 skills.** You will use eight. Find those eight by
+1. **Do not read all 80 skills.** You will use eight. Find those eight by
    working, not by studying the catalog.
 2. **Do not build a personal framework in month one.** You have not earned the
    opinions yet. Frameworks written before the practice encode your current
@@ -3177,6 +3177,7 @@ match, and the page must list exactly these three.
 |---|---|
 | `suede-code` | You want findings and an A-F ship grade in one pass, or just one of them: findings-only for the bugs without a verdict, grade-only for the blunt letter with instant-F triggers and auth and payment caps |
 | `suede-ci-gate` | You want CI that actually holds the line: path-aware builds, one required check, branch protection, no deadlock |
+| `suede-app-rea` | You have a compiled Android or iOS app and want to trace a behavior to a class, method, or native function |
 | `suede-parity-contract` | The same rule lives in two or more languages and the numbers are kept in step by hand |
 | `suede-ai-eval` | The surface is an LLM, RAG, classifier, or agent, and you need rubrics, failure modes, eval cases, and acceptance gates |
 

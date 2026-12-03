@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/readme/hero.svg" alt="Suede Skills by Jason Colapietro and Suede: 79 open-source Claude Code skills and Codex skills for SEO, AI search, marketing, code review and app delivery, with an MCP server. The ship discipline your agent is missing." width="100%">
+<img src="docs/assets/readme/hero.svg" alt="Suede Skills by Jason Colapietro and Suede: 80 open-source Claude Code skills and Codex skills for SEO, AI search, marketing, code review and app delivery, with an MCP server. The ship discipline your agent is missing." width="100%">
 
 <br><br>
 
@@ -10,7 +10,7 @@
 
 <br>
 
-[![Skills: 79](https://img.shields.io/badge/skills-79-c8a96e?labelColor=080808)](#the-skills)
+[![Skills: 80](https://img.shields.io/badge/skills-80-c8a96e?labelColor=080808)](#the-skills)
 [![Licenses: MIT + BSD](https://img.shields.io/badge/licenses-MIT_%2B_BSD-c8a96e?labelColor=080808)](NOTICE.md)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
 [![Codex](https://img.shields.io/badge/Codex-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
@@ -61,7 +61,7 @@ Suede Skills gives founders, marketers, and small teams reusable workflows for S
 
 These are **public, broadly reusable, open-source skill folders**, installable from one path. Every `skills/<name>/SKILL.md` is readable on GitHub. The pack also covers campaign planning, code review, app delivery, and music release prep. Original work is MIT licensed; adapted components keep their upstream licenses, listed in [NOTICE.md](NOTICE.md). No binaries, no telemetry, no accounts.
 
-<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 79 skills in six specialties. Ship 13, Craft 11, Get found 22, Demand channels 9, Revenue and retention 12, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
+<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 80 skills in six specialties. Ship 14, Craft 11, Get found 22, Demand channels 9, Revenue and retention 12, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
 
 ## Install in 30 seconds
 
@@ -205,7 +205,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 <!-- skills:start -->
 
-### Ship · 13
+### Ship · 14
 
 *Get the change built, reviewed, and merged.*
 
@@ -223,6 +223,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 | [`suede-parity-contract`](skills/suede-parity-contract) | Code review & CI | “these app and web thresholds disagree” |
 | [`android-app-factory`](skills/android-app-factory) | Apps: iOS & Android | “build an Android app” |
 | [`site-to-ios-app`](skills/site-to-ios-app) | Apps: iOS & Android | “turn this site into an iOS app” |
+| [`suede-app-rea`](skills/suede-app-rea) | Apps: iOS & Android | “Which Android split implements this screen?” |
 | [`suede-play-release`](skills/suede-play-release) | Apps: iOS & Android | “promote this Android build” |
 
 ### Craft · 11
