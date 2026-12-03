@@ -112,10 +112,14 @@ test('v0.2.4 refresh preserves every other record and pins the reviewed release'
   const receipt = JSON.parse(read('directory/reviews/2026-12-01-govisit/scoped-ingestion.json'));
   assert.equal(receipt.source_revision, data.repos[repo].commit_sha);
   assert.equal(receipt.other_records_before_sha256, receipt.other_records_after_sha256);
-  const nextIntake = JSON.parse(read('directory/intake/2026-12-03-suede-skills.json'));
-  assert.equal(receipt.dataset_after_sha256, nextIntake.dataset_before_sha256);
-  assert.equal(nextIntake.external_before_sha256, nextIntake.external_after_sha256);
-  assert.equal(nextIntake.dataset_after_sha256, createHash('sha256').update(read('directory/skills.json')).digest('hex'));
+  const appRea = JSON.parse(read('directory/intake/2026-12-03-suede-skills.json'));
+  const integrated = JSON.parse(read('directory/intake/2026-12-03-integrated-suede-skills.json'));
+  assert.equal(receipt.dataset_after_sha256, appRea.dataset_before_sha256);
+  assert.equal(appRea.dataset_after_sha256, integrated.dataset_before_sha256);
+  assert.equal(integrated.dataset_after_sha256, createHash('sha256').update(read('directory/skills.json')).digest('hex'));
+  assert.equal(appRea.external_before_sha256, appRea.external_after_sha256);
+  assert.equal(appRea.external_after_sha256, integrated.external_before_sha256);
+  assert.equal(integrated.external_before_sha256, integrated.external_after_sha256);
   assert.deepEqual(receipt.accepted_names, [...scope.skills[repo]].sort());
   assert.deepEqual(receipt.removed_skills, []);
   assert.deepEqual(receipt.withheld_skills.map((w) => w.name), ['govisit-search-availability']);
