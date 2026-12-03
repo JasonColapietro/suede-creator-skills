@@ -15,8 +15,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
 const data = JSON.parse(read('directory/featured-projects.json'));
 const published = () => read('docs/directory/featured/index.html');
-const recentIds = ['kling-global', 'aihot', 'asoscan', 'go-public', 'nexscope-amazon', 'nexscope-ecommerce', 'deed-page', 'resume-tribunal', 'siebly-crypto-exchange-api', 'tecadrise-bot', 'govisit', 'datacircle', 'resume-claim-guard', 'socratic-story-cartographer', 'agentswarm-work', 'cloudgpu', 'poptin-email-marketing', 'shiptopaid-lite', 'video-director', 'agent-qa', 'berlin-job-search', 'bulkpublish', 'empacer', 'frametell', 'inkroom', 'lfr', 'trong-hieu', 'geekflare', 'cisco-skill-scanner', 'opsibyte', 'extra-caffeine', 'costory', 'appie', 'coalwash', 'design-os', 'lava', 'arcmira'];
-const pendingIds = ['berlin-job-search', 'bulkpublish', 'empacer', 'inkroom', 'lfr'];
+const recentIds = ['kling-global', 'scrapeatlas', 'aihot', 'asoscan', 'go-public', 'nexscope-amazon', 'nexscope-ecommerce', 'deed-page', 'resume-tribunal', 'siebly-crypto-exchange-api', 'tecadrise-bot', 'govisit', 'datacircle', 'resume-claim-guard', 'socratic-story-cartographer', 'agentswarm-work', 'cloudgpu', 'poptin-email-marketing', 'shiptopaid-lite', 'video-director', 'agent-qa', 'berlin-job-search', 'bulkpublish', 'empacer', 'frametell', 'inkroom', 'lfr', 'trong-hieu', 'geekflare', 'cisco-skill-scanner', 'opsibyte', 'extra-caffeine', 'costory', 'appie', 'coalwash', 'design-os', 'lava', 'arcmira'];
+const pendingIds = ['scrapeatlas', 'berlin-job-search', 'bulkpublish', 'empacer', 'inkroom', 'lfr'];
 const reviewedIds = recentIds.filter((id) => !pendingIds.includes(id) && data.projects.some((p) => p.id === id));
 const cardOf = (html, id) => html.split(`id="${id}"`)[1]?.split('</article>')[0];
 const articleIds = (html) => [...html.matchAll(/<article class="featured-project[^"]*" id="([^"]+)"/g)].map((m) => m[1]);
@@ -327,7 +327,7 @@ test('Arcmira review preserves original scores and every raw scan finding', () =
 });
 
 test('editorial projects preserve accepted scopes and resolve their reviewed evidence', () => {
-  assert.deepEqual(data.projects.map((p) => p.repo), ['appierun/appie-mcp', 'TheColliery/CoalWash', 'costory-io/costory-finops-mcp-skills', 'cwong5/extra-caffeine-mcp', 'MelMayssonOwen/agent-skills', 'cisco-ai-defense/skill-scanner', 'geekflare/geekflare-skills', 'tronghieu/agent-skills', 'vostride/agent-qa', 'sitor-ai/frametell', 'azeemkafridi/bulkpublish-ai-toolkit', 'InkRoom-AI/inkroom-client', undefined, 'umutyesildal/berlin-job-search', 'Anonyfox/lfr', 'shiptopaid/shiptopaid-lite', 'aakashH242/video-director', 'email-marketing-skills-hub/email-marketing-skills', 'mrhy7176/cloudgpu-agent-skills', 'andrewsiah/agentswarm-work-skill', 'waynehamadi/datacircle', 'korey2028-prog/resume-claim-guard', 'OakcoderX/awesome-agent-skills', 'inhotel-io/govisit-toolkit', 'mohiddin7/resume-tribunal', 'sieblyio/agent-skills', 'f-o-x11/deed-page-skill', 'tecadrise-ai/TecAdRiseBot', 'ASOScan/aso-skills', 'KKKKhazix/khazix-skills', 'klingai-tech/claude-plugin', 'fengyiqicoder/go-public', 'nexscope-ai/Amazon-Skills', 'nexscope-ai/eCommerce-Skills', 'jangtrinh/design-os']);
+  assert.deepEqual(data.projects.map((p) => p.repo), ['appierun/appie-mcp', 'TheColliery/CoalWash', 'costory-io/finops-skills', 'cwong5/extra-caffeine-mcp', 'MelMayssonOwen/agent-skills', 'cisco-ai-defense/skill-scanner', 'geekflare/geekflare-skills', 'tronghieu/agent-skills', 'vostride/agent-qa', 'sitor-ai/frametell', 'azeemkafridi/bulkpublish-ai-toolkit', 'InkRoom-AI/inkroom-client', undefined, undefined, 'umutyesildal/berlin-job-search', 'Anonyfox/lfr', 'shiptopaid/shiptopaid-lite', 'aakashH242/video-director', 'email-marketing-skills-hub/email-marketing-skills', 'mrhy7176/cloudgpu-agent-skills', 'andrewsiah/agentswarm-work-skill', 'waynehamadi/datacircle', 'korey2028-prog/resume-claim-guard', 'OakcoderX/awesome-agent-skills', 'inhotel-io/govisit-toolkit', 'mohiddin7/resume-tribunal', 'sieblyio/agent-skills', 'f-o-x11/deed-page-skill', 'tecadrise-ai/TecAdRiseBot', 'ASOScan/aso-skills', 'KKKKhazix/khazix-skills', 'klingai-tech/claude-plugin', 'fengyiqicoder/go-public', 'nexscope-ai/Amazon-Skills', 'nexscope-ai/eCommerce-Skills', 'jangtrinh/design-os']);
   const page = published();
   const appie = page.split('id="appie"')[1].split('</article>')[0];
   const work = appie.match(/<ul class="featured-work">([\s\S]*?)<\/ul>/)[1];
@@ -364,8 +364,8 @@ test('featured page has a discoverable route, truthful structured data and selec
   assert.equal((page.match(/<h1[ >]/g) || []).length, 1);
   const blocks = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
   const collection = blocks.find((x) => x['@type'] === 'CollectionPage');
-  assert.equal(collection.mainEntity.numberOfItems, 37);
-  assert.deepEqual(collection.mainEntity.itemListElement.map((p) => p.name), ['Kling AI Global', 'AIHOT', 'ASOScan', 'go-public', 'Nexscope Amazon Skills', 'Nexscope eCommerce Skills', 'deed.page', 'Resume Tribunal', 'Siebly Crypto Exchange API', 'TecAdRise Bot', 'GoVisit Agent Skills', 'Datacircle', 'Resume Claim Guard', 'Socratic Story Cartographer', 'agentswarm-work', 'CloudGPU', 'Email Marketing Skills by Poptin', 'ShipToPaid Lite', 'Video Director', 'agent-qa CLI by Vostride', 'Berlin Job Search', 'BulkPublish', 'Empacer', 'Frametell', 'InkRoom', 'lfr', 'Trong Hieu agent skills', 'Geekflare', 'Cisco AI Defense Skill Scanner', 'Opsibyte', 'Extra Caffeine', 'Costory', 'Appie', 'CoalWash', 'DESIGN:OS CLI', 'Lava', 'Arcmira']);
+  assert.equal(collection.mainEntity.numberOfItems, 38);
+  assert.deepEqual(collection.mainEntity.itemListElement.map((p) => p.name), ['Kling AI Global', 'Scrape Atlas', 'AIHOT', 'ASOScan', 'go-public', 'Nexscope Amazon Skills', 'Nexscope eCommerce Skills', 'deed.page', 'Resume Tribunal', 'Siebly Crypto Exchange API', 'TecAdRise Bot', 'GoVisit Agent Skills', 'Datacircle', 'Resume Claim Guard', 'Socratic Story Cartographer', 'agentswarm-work', 'CloudGPU', 'Email Marketing Skills by Poptin', 'ShipToPaid Lite', 'Video Director', 'agent-qa CLI by Vostride', 'Berlin Job Search', 'BulkPublish', 'Empacer', 'Frametell', 'InkRoom', 'lfr', 'Trong Hieu agent skills', 'Geekflare', 'Cisco AI Defense Skill Scanner', 'Opsibyte', 'Extra Caffeine', 'Costory', 'Appie', 'CoalWash', 'DESIGN:OS CLI', 'Lava', 'Arcmira']);
   const description = page.match(/<meta name="description" content="([^"]*)"/)[1];
   assert.ok(description.length >= 70 && description.length <= 155, description);
   assert.match(description, /^Meet Kling AI Global, .* and \d+ more: featured agent projects with source and setup\.$/);
@@ -421,16 +421,31 @@ test('Costory features the four requested upstream skills with their source-deri
   const catalog = JSON.parse(read('directory/skills.json'));
   const project = data.projects.find((p) => p.id === 'costory');
   assert.ok(project, 'Costory editorial selection');
-  const records = catalog.skills.filter((s) => s.repo === project.repo);
+  const collection = catalog.skills.filter((s) => s.repo === project.repo);
+  const records = collection.filter((s) => project.skills.some((item) => item.id === s.slug));
   const expected = { bigquery: 85, 'cost-change-investigation': 81, 'costory-finops': 80, 'virtual-dimensions': 81 };
   const evidence = catalog.repos[project.repo].supplementary_citations;
   assert.equal(evidence.length, 1);
   assert.equal(evidence[0].source, 'TensorBlock/awesome-mcp-servers');
-  assert.equal(evidence[0].verified_at, catalog.generated);
+  assert.equal(evidence[0].verified_at, catalog.repos[project.repo].assessment_date);
   assert.ok(!catalog.sources.includes(evidence[0].source), 'supplementary evidence is not a discovery source');
   assert.deepEqual(records.map((s) => s.name).sort(), Object.keys(expected).sort());
   assert.deepEqual(project.skills.map((s) => s.id).sort(), records.map((s) => s.slug).sort());
-  assert.equal(project.commit, catalog.repos[project.repo].commit_sha);
+  assert.equal(project.commit, '38438bd87c39b1df3f07ca80e6577579c4c039ba');
+  assert.equal(project.review, 'directory/reviews/2026-10-19-costory.md');
+  assert.equal(collection.length, 9);
+  const standalone = collection.filter((s) => s.dir.startsWith('plugins/finops-skills/skills/'));
+  assert.deepEqual(Object.fromEntries(standalone.map((s) => [s.name, s.score])), {
+    'ai-coding-spend-per-developer': 84, 'bigquery-cost-audit': 83, 'cloud-bill-jump': 81,
+    'cost-allocation-audit': 84, 'llm-cost-allocation': 84,
+  });
+  for (const s of standalone) {
+    assert.equal(s.license, 'MIT');
+    assert.equal(s.checks, '11111111');
+    const report = JSON.parse(read(`docs/directory/${project.repo}/${s.slug}/report.json`));
+    assert.equal(report.source.revision, '2189aabf157479232fa27b93c41b4a574fadb19c');
+    assert.equal(report.quality.score, qualityScore(s, catalog.repos[project.repo], '2026-12-01'));
+  }
   for (const record of records) {
     const score = qualityScore(record, catalog.repos[project.repo], catalog.generated);
     assert.equal(score, expected[record.name], record.name);
@@ -498,6 +513,8 @@ test('pending status is an explicit, bounded schema addition', () => {
     { skills: [{ id: 'sample', title: 'Sample', description: 'Sample.' }] }, { commands: ['npx sample'] },
     { repo: undefined, commit: undefined }, { commit: 'main' }, { repo: '../escape', commit: 'a'.repeat(40) },
     { repo: undefined, commit: undefined, site: 'http://example.com' }, { repo: undefined, commit: undefined, site: 'javascript:alert(1)' }, { repo: undefined, commit: undefined, site: 'https://example.com/?ref=x' },
+    { links: {} }, { links: [null] }, { links: [{ label: '', url: 'https://example.com' }] },
+    { links: [{ label: 'Docs', url: 'http://example.com/docs' }] },
     { capabilities: [] }, { headline: '' }, { id: 'geekflare' },
   ]) {
     assert.throws(() => featured.featuredProjects(withEntry({ ...pendingSample, ...patch })), /featured project/i, JSON.stringify(patch));
@@ -751,4 +768,21 @@ test('a featured project pin must be exactly true', () => {
     copy.projects.find((p) => p.id === 'kling-global').pinned = bad;
     assert.throws(() => featured.featuredProjects(copy), /Invalid featured project: kling-global/);
   }
+});
+
+test('ASOScan feature publishes the maker description, access requirements and official links', () => {
+  const project = data.projects.find((item) => item.id === 'asoscan');
+  assert.equal(project.commit, '9981e4e96fd36983dccb1c768191393cdd06a789');
+  assert.equal(project.site, 'https://asoscan.com/');
+  const card = cardOf(published(), 'asoscan');
+  assert.ok(card.includes('ASOScan is the complete App Store Optimization platform for the App Store and Google Play: keyword research and rank tracking, competitor intelligence, ratings and review analysis, listing audits and recommendations, with AI built into every part. The nine-skill pack brings the same data into Claude Code, Cursor and other AI agents, and ASOScan also runs as an app inside ChatGPT.'));
+  assert.match(card, /aso-fundamentals and asoscan-setup work without an API key/);
+  assert.match(card, /seven data skills require an ASOScan API key, included with every paid plan and the 7-day free trial/);
+  for (const url of [
+    'https://asoscan.com/', 'https://asoscan.com/features/aso-skill', 'https://asoscan.com/developers',
+    'https://github.com/ASOScan', 'https://www.linkedin.com/company/asoscan',
+    'https://www.youtube.com/watch?v=fX6WGVP2y-A', 'https://www.instagram.com/aso.scan', 'https://www.tiktok.com/@aso_scan',
+  ]) assert.ok(card.includes(`href="${url}"`), url);
+  assert.ok(card.includes(`href="https://github.com/ASOScan/aso-skills/tree/${project.commit}">Reviewed source <code>9981e4e</code>`));
+  assert.doesNotMatch(card, /Owners can resolve conflicting credit guidance/);
 });

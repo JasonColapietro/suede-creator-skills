@@ -195,13 +195,18 @@ const ORGANIZATION = {
   url: "https://suedeai.ai",
   logo: `${BASE}/assets/suede-ai-logo-transparent.webp`,
   founder: { "@id": PERSON_ID },
+  // The canonical company list (SUEDE_ORG_SAME_AS in Suede-AI-App
+  // suede-home/src/lib/seo-entity.ts): every Suede site publishes it
+  // byte for byte, so engines merge the records into one entity.
   sameAs: [
-    "https://suedeai.org/",
-    "https://github.com/Suede-AI",
-    "https://x.com/AISUEDE",
-    "https://www.youtube.com/@aisuede",
-    "https://www.linkedin.com/company/suede-labs",
     "https://www.crunchbase.com/organization/suede-labs-ai",
+    "https://www.linkedin.com/company/suede-labs",
+    "https://x.com/AISUEDE",
+    "https://github.com/Suede-AI",
+    "https://www.youtube.com/@aisuede",
+    "https://www.instagram.com/suedeai/",
+    "https://www.facebook.com/people/Suede-AI/61584534847516/",
+    "https://suedeai.org",
     "https://www.wikidata.org/wiki/Q141169484",
   ],
 };
@@ -219,17 +224,15 @@ const RELATED_ENTITIES = [
     operatingSystem: "Web",
     publisher: { "@id": ORG_ID },
   },
+  // The Suede SEO practice lives at suedeai.agency, which holds its full
+  // node. Other sites only name it (type, @id, name, url, parent) so the
+  // reference resolves; seo.suedeai.ai/#organization is a retired ID.
   {
-    "alternateName": ["Suede SEO"],
-    "address": {"@type":"PostalAddress","streetAddress":"138 Victorian Lane","addressLocality":"Jupiter","addressRegion":"FL","postalCode":"33458","addressCountry":"US"},
-    "hasMerchantReturnPolicy": {"@type":"MerchantReturnPolicy","@id":"https://suedeai.ai/terms#money-back-policy","name":"90-day money-back policy","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":90,"returnFees":"https://schema.org/FreeReturn","refundType":"https://schema.org/FullRefund","merchantReturnLink":"https://suedeai.ai/terms#money-back-policy"},
-
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "@id": "https://seo.suedeai.ai/#organization",
+    "@id": "https://suedeai.agency/#suede-seo",
     name: "Suede SEO",
-    url: "https://seo.suedeai.ai/",
-    sameAs: ["https://suedeai.agency/"],
+    url: "https://suedeai.agency/",
     parentOrganization: { "@id": ORG_ID },
   },
 ];
@@ -240,14 +243,18 @@ const PERSON = {
   url: "https://suedeai.ai/founder",
   jobTitle: "Founder and CEO, Suede",
   worksFor: { "@id": ORG_ID },
+  // The canonical founder list (JASON_SAME_AS in suede-home's seo-entity.ts).
   sameAs: [
-    "https://jasoncolapietro.com/",
+    "https://www.wikidata.org/wiki/Q140235755",
+    "https://www.crunchbase.com/person/jason-colapietro-d83e",
+    "https://apps.apple.com/us/developer/jason-colapietro/id1895958699",
     "https://github.com/JasonColapietro",
     "https://www.linkedin.com/in/jasoncolapietro",
     "https://x.com/johnnysuede",
-    "https://www.crunchbase.com/person/jason-colapietro-d83e",
-    "https://apps.apple.com/us/developer/jason-colapietro/id1895958699",
-    "https://www.wikidata.org/wiki/Q140235755",
+    "https://www.youtube.com/@johnnysuede",
+    "https://jasoncolapietro.substack.com",
+    "https://jasoncolapietro.com",
+    "https://johnnysuede.com",
   ],
 };
 const PUBLISHER_REF = {
@@ -2723,11 +2730,9 @@ ${board(here, p.rows, p.metric, 10)}
   const pluginsKind = KINDS.find((k) => k.id === "plugins");
   const openGeo = pluginsKind && kindEntries(pluginsKind).find((e) => e.id === "open-geo");
   const openGeoHtml = openGeo ? `      <section class="panel home-spotlight" aria-labelledby="open-geo-title" data-spotlight="open-geo">
-        <p class="svc-kicker">New from Suede</p>
-        <h2 id="open-geo-title">Open GEO: get cited by ChatGPT, Perplexity and Google AI Overviews</h2>
-        <p>23 free, open-source skills for generative engine optimization, AI SEO, answer engine optimization and technical SEO audits. These are the same skills Suede uses for 6-figure contracts.</p>
-        <pre><code>${esc(openGeo.install)}</code></pre>
-        <p class="spotlight-actions"><a class="button" href="${esc(openGeo.url)}" target="_blank" rel="noopener">Get Open GEO on GitHub</a> <a class="button secondary" href="${rel(here, kindPath(pluginsKind))}#${esc(openGeo.id)}">See it in Plugins</a></p>
+        <h2 id="open-geo-title">Catch a changed search directive with Open GEO</h2>
+        <p>When Suede archived a page, its HTML changed from indexable by default to an explicit noindex. Compare the two versions with the same SEO audit and inspect the directive that changed.</p>
+        <p class="spotlight-actions"><a class="button" href="${rel(here, kindPath(pluginsKind))}#${esc(openGeo.id)}">See the Open GEO demo</a></p>
       </section>` : "";
   const featuredNewest = newestPublishedFirst(EDITORIAL.projects.filter((p) => !isPending(p))).slice(0, 3);
   const featuredHtml = `      <section class="panel" aria-labelledby="featured-strip-title">
@@ -2899,7 +2904,7 @@ ${FAQ.map(([q, a]) => `        <h3>${esc(q)}</h3>\n        <p>${esc(a)}${q === "
     keywords,
     h1Html: `      <header class="directory-hero home-masthead">
         <div>
-          <h1><span class="home-wordmark">Suede</span> <span class="home-directory-name">Skills Directory</span></h1>
+          <h1><span class="home-wordmark">Suede</span> <span class="home-directory-name">Skills Directory</span> <span class="home-version">v2.0</span></h1>
           <p class="home-headline">Every agent skill, graded. <span>Check the source. Copy the install.</span></p>
           <p class="lead">${fmt(data.skills.length)} public skills for Claude Code, Codex and Cursor, from ${fmt(repos.size)} repositories. Each one scored by the Suede Skill Check and linked to its source.</p>
           <div class="home-actions"><a class="button" href="#browse">Browse skills</a><a id="pack-title" href="${rel(here, "skills/")}">Explore Suede Skills</a></div>
@@ -4519,7 +4524,9 @@ function renderKind(k) {
     : `Entries are added by hand from their publisher's repository, checked to exist on ${longDate(KINDS_UPDATED)}, and described from what the publisher documents.`;
   const entryHtml = (e) => `          <article class="kind-entry" id="${esc(e.id)}">
             <div><h3><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.name)}</a></h3><p class="kind-meta">${esc(e.repo || new URL(e.url).hostname)}${e.license ? ` &middot; ${esc(e.license)}` : ""}</p><p>${esc(e.summary)}</p></div>
-            <div class="kind-side"><span class="status-chip${e.official ? " is-official" : ""}">${e.official ? "Official publisher" : "Community"}</span><span>Listed, not graded</span>${e.repo ? `<a href="https://github.com/${esc(e.repo)}" target="_blank" rel="noopener">GitHub</a>` : ""}</div>
+            <div class="kind-side"><span class="status-chip${e.official ? " is-official" : ""}">${e.official ? "Official publisher" : "Community"}</span><span>Listed, not graded</span>${e.repo ? `<a href="https://github.com/${esc(e.repo)}" target="_blank" rel="noopener">GitHub</a>` : ""}</div>${e.demo ? `
+            <figure class="kind-demo"><img src="${esc(rel(here, e.demo.image))}" alt="${esc(e.demo.alt)}" width="880" height="880" loading="lazy" decoding="async"><figcaption>${esc(e.demo.caption)}</figcaption></figure>
+            <div class="kind-links"><a class="button" href="${esc(e.demo.quickstart)}">Open the audit quickstart</a></div>` : ""}
 ${e.install ? `            <pre><code>${esc(e.install)}</code></pre>` : ""}
           </article>`;
   const mcpFeatured = k.id === "mcp-servers" ? [...EDITORIAL.projects, ...MEMBERS].filter((x) => /mcp/i.test(`${x.kind || ""} ${x.repo}`)) : [];
@@ -5005,7 +5012,9 @@ if (fs.existsSync(path.join(repoRoot, 'directory/applications.json'))) {
   const decisions = JSON.parse(fs.readFileSync(path.join(repoRoot, 'directory/application-decisions.json'), 'utf8'));
   const agentFile = path.join(repoRoot, 'directory/agents/ungraded.json');
   const agents = fs.existsSync(agentFile) ? JSON.parse(fs.readFileSync(agentFile, 'utf8')).entries : [];
-  files.set('directory/applications/index.html', renderApplications(applications, decisions, { skills: data.skills, editorial: EDITORIAL, agents }, {
+  const inclusionFile = path.join(repoRoot, 'directory/inclusions.json');
+  const repositoryAliases = fs.existsSync(inclusionFile) ? JSON.parse(fs.readFileSync(inclusionFile, 'utf8')).repository_aliases : {};
+  files.set('directory/applications/index.html', renderApplications(applications, decisions, { skills: data.skills, editorial: EDITORIAL, agents, repositoryAliases }, {
     page, crumbs, rel, url, esc, setKeywords, publisher: PUBLISHER_REF, directoryRef: DIRECTORY_REF, exists: file => fs.existsSync(path.join(repoRoot, file)),
   }));
 }

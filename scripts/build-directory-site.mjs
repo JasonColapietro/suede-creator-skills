@@ -27,7 +27,7 @@ import { fileURLToPath } from "node:url";
 import featuredCatalog from "../directory/featured-projects.json" with { type: "json" };
 import { makerSettings } from "./directory/maker-settings-v2.mjs";
 import makerProfiles from "../directory/maker-profiles.json" with { type: "json" };
-import { skillTargets } from "./directory/maker-catalog.mjs";
+import { featuredClaimTargets, skillTargets } from "./directory/maker-catalog.mjs";
 import { loadMakerProfiles } from "./directory/maker-profiles.mjs";
 import { renderFeaturedMakerProfiles, skillMakerRenderer } from "./directory/maker-projection-v2.mjs";
 
@@ -219,11 +219,22 @@ function copyTree(src, dest, transform) {
   }
 }
 
-const makerTargets = new Set(featuredCatalog.projects.filter(item => item.status !== "pending").map(item => item.id));
+const makerTargets = new Set(featuredClaimTargets.map(item => item.id));
+const claimLink = id => `<a class="claim-link" href="/maker/?id=${id}" data-maker-claim>Maintainer? Claim this listing</a>`;
+// The claim link follows "Get badge" where a card has one. Cards still in review
+// and member cards have no badge yet, so the link joins their actions row, or
+// gets its own row under the heading when the card has no actions.
 function addMakerLinks(html) {
-  return html.replace(/<a\b[^>]* href="#featured-badge-([a-z0-9-]+)">Get badge<\/a>/g, (badge, id) => {
+  const linked = new Set();
+  html = html.replace(/<a\b[^>]* href="#featured-badge-([a-z0-9-]+)">Get badge<\/a>/g, (badge, id) => {
     if (!makerTargets.has(id)) return badge;
-    return badge + ` <a class="claim-link" href="/maker/?id=${id}" data-maker-claim>Maintainer? Claim this listing</a>`;
+    linked.add(id);
+    return badge + " " + claimLink(id);
+  });
+  return html.replace(/(<article class="featured-project[^"]*" id="([a-z0-9-]+)"[^>]*>)([\s\S]*?)(<\/article>)/g, (card, open, id, body, close) => {
+    if (!makerTargets.has(id) || linked.has(id)) return card;
+    if (/<div class="skill-actions">/.test(body)) return open + body.replace(/(<div class="skill-actions">[\s\S]*?)(<\/div>)/, `$1 ${claimLink(id)}$2`) + close;
+    return open + body.replace(/(<\/header>)/, `$1\n      <div class="skill-actions">${claimLink(id)}</div>`) + close;
   });
 }
 

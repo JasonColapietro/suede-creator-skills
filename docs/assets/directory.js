@@ -391,6 +391,7 @@ if (browser) {
   const task = shortlist?.querySelector('[data-shortlist-task]');
   let selected = [];
   let skills = null;
+  let skillsByHref = new Map();
   let limit = 12;
   let debounce;
   form.hidden = false;
@@ -403,7 +404,7 @@ if (browser) {
 
   function readLocation() {
     const params = new URL(location.href).searchParams;
-    selected = [...new Set(params.getAll('pick'))].slice(0, 5);
+    selected = params.getAll('pick');
     if (task) task.value = (params.get('task') || '').slice(0, 120);
     query.value = params.get('q') || '';
     for (const control of selects) {
@@ -428,7 +429,13 @@ if (browser) {
     if (!shortlist || !skills) return;
     shortlist.hidden = false;
     browser.querySelector('.shortlist-jump')?.removeAttribute('hidden');
-    const picks = selected.map((href) => skills.find((skill) => skill.href === href)).filter(Boolean);
+    const picks = [];
+    for (const href of selected) {
+      // Existing shares keep the /directory/ prefix after the host redirect.
+      const skill = skillsByHref.get(href) || (href.startsWith('/directory/') && skillsByHref.get(href.slice('/directory'.length)));
+      if (skill && !picks.includes(skill)) picks.push(skill);
+      if (picks.length === 5) break;
+    }
     selected = picks.map((skill) => skill.href);
     const list = shortlist.querySelector('[data-shortlist-items]');
     list.replaceChildren();
@@ -553,6 +560,7 @@ if (browser) {
       const data = await response.json();
       if (!Array.isArray(data) || !data.length) throw new Error('Invalid search index');
       skills = data.map((skill) => ({ ...skill, search: [skill.name, skill.slug, skill.repo, skill.description, skill.label].join(' ').toLowerCase() }));
+      skillsByHref = new Map(skills.map(skill => [skill.href, skill]));
       render(false);
     } catch {
       error.hidden = false; results.hidden = false;

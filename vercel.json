@@ -1,13 +1,24 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
+  "git": { "deploymentEnabled": { "review/open-geo-launch-demo": false } },
   "installCommand": "echo 'no install step: the build uses only Node built-ins'",
   "buildCommand": "node scripts/build-vercel.mjs",
   "outputDirectory": "dist/out",
   "trailingSlash": true,
   "redirects": [
+    { "source": "/", "destination": "https://skills.suedeai.ai/", "permanent": true, "has": [{ "type": "host", "value": "suedeai-skills.vercel.app" }] },
+    { "source": "/", "destination": "https://suedeai.directory/", "permanent": true, "has": [{ "type": "host", "value": "suedeai-directory.vercel.app" }] },
+    { "source": "/:path*", "destination": "https://skills.suedeai.ai/:path*", "permanent": true, "has": [{ "type": "host", "value": "suedeai-skills.vercel.app" }] },
+    { "source": "/:path*", "destination": "https://suedeai.directory/:path*", "permanent": true, "has": [{ "type": "host", "value": "suedeai-directory.vercel.app" }] },
     { "source": "/index.html", "destination": "/", "permanent": true, "has": [{ "type": "host", "value": "suedeai.directory" }] },
     { "source": "/:path+/index.html", "destination": "/:path*/", "permanent": true, "has": [{ "type": "host", "value": "suedeai.directory" }] },
+    { "source": "/costory-io/costory-finops-mcp-skills/", "destination": "https://suedeai.directory/costory-io/finops-skills/", "permanent": true },
+    { "source": "/costory-io/costory-finops-mcp-skills/:skill/", "destination": "https://suedeai.directory/costory-io/finops-skills/:skill/", "permanent": true },
+    { "source": "/costory-io/costory-finops-mcp-skills/:path*", "destination": "https://suedeai.directory/costory-io/finops-skills/:path*", "permanent": true },
+    { "source": "/directory/costory-io/costory-finops-mcp-skills/", "destination": "https://suedeai.directory/costory-io/finops-skills/", "permanent": true },
+    { "source": "/directory/costory-io/costory-finops-mcp-skills/:skill/", "destination": "https://suedeai.directory/costory-io/finops-skills/:skill/", "permanent": true },
+    { "source": "/directory/costory-io/costory-finops-mcp-skills/:path*", "destination": "https://suedeai.directory/costory-io/finops-skills/:path*", "permanent": true },
     { "source": "/directory", "destination": "https://suedeai.directory/", "permanent": true },
     { "source": "/directory/:path*", "destination": "https://suedeai.directory/:path*", "permanent": true }
   ]

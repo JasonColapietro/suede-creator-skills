@@ -2,11 +2,17 @@ import {route, validId, request, parseListing, payload, publicURL} from './clien
 const get = id => document.getElementById(id);
 const page = new URL(location.href);
 const id = page.searchParams.get('id');
-// The sign-in callback adds signin=failed after a cancelled or failed GitHub sign-in.
-// Show the notice once, then drop the flag so a reload does not repeat it.
+// Callback flags provide one-time instructions. The API checks ownership on every claim.
 let signInFailed = page.searchParams.get('signin') === 'failed';
-if (page.searchParams.has('signin')) { page.searchParams.delete('signin'); history.replaceState(null, '', page.pathname + page.search + page.hash); }
-const signInFailedCopy = 'GitHub sign-in did not finish, so nothing changed. Try again with the account that owns the repository.';
+let orgResult = page.searchParams.get('org');
+if (page.searchParams.has('signin') || page.searchParams.has('org')) {
+  page.searchParams.delete('signin');
+  page.searchParams.delete('org');
+  history.replaceState(null, '', page.pathname + page.search + page.hash);
+}
+const signInFailedCopy = 'GitHub sign-in did not finish. Try again with your GitHub account.';
+const orgPermissionCopy = 'Allow read-only access to your GitHub organization membership so Suede can check your admin role for this listing. You can also ask Suede to review your access.';
+const orgUnverifiedCopy = 'GitHub could not confirm your admin role for this organization. Check that your account has the role and that the organization allows Suede access, or contact Suede for a review.';
 const actions = get('actions'), title = get('stage-title'), status = get('status');
 const listingPanel = get('listing');
 let busy = false, canWithdraw=false, editVersion=null;
@@ -46,7 +52,13 @@ function screen(heading,message,focus=false) {
   title.textContent=heading; status.textContent=message; actions.replaceChildren();
   if(focus) title.focus();
 }
-function problem(error) { status.textContent=errors[error.message] || errors.maker_unavailable; }
+function problem(error) {
+  if (error.message === 'organization_verification_required') {
+    organizationCheck(orgPermissionCopy, true);
+    return;
+  }
+  status.textContent=errors[error.message] || errors.maker_unavailable;
+}
 function lockControls(value) {
   busy=value;
   for(const box of [actions,helpBody]) box.querySelectorAll('button').forEach(item=>{item.disabled=value;});
@@ -90,9 +102,21 @@ function logout() {
   el.classList.add('small-action'); actions.append(el);
 }
 function signedOut(focus) {
-  screen('Sign in to manage this listing',signInFailed?signInFailedCopy:'Continue with GitHub to see your existing listing and verify ownership.',focus);
-  signInFailed=false;
+  const orgUnverified = orgResult === 'unverified';
+  const signInMessage = signInFailed ? signInFailedCopy : 'Continue with GitHub to see your existing listing and verify ownership.';
+  screen('Sign in to manage this listing', orgUnverified ? orgUnverifiedCopy : signInMessage, focus);
+  signInFailed = false;
+  orgResult = null;
   actions.append(link('Continue with GitHub',route('sign-in',id),'button'));
+  if (orgUnverified) actions.append(contactForReview());
+}
+function contactForReview() {
+  return link('Contact Suede for a review','https://suedeai.ai/contact','small-action');
+}
+function organizationCheck(message,focus) {
+  screen('Verify organization access',message,focus);
+  actions.append(link('Verify organization admin with GitHub',route('sign-in',id)+'&verify=org','button secondary'),contactForReview());
+  logout();
 }
 function fields(form,own={}) {
   const field=(key,label,value,{lines=0,max=400}={})=>{
@@ -253,9 +277,17 @@ async function load(focus=false) {
     actions.append(directoryLink(),link('Open offline demo','./demo/','small-action')); return;
   }
   canWithdraw=value.canWithdraw;editVersion=value.editVersion;renderListing(value.listing); showHelp(value);
+  const returnedFromOrgCheck = orgResult;
+  orgResult = null;
   if(value.revision) {showRevision(value.revision,focus); return;}
   if(value.claimed) {editor(focus); return;}
-  screen('Verify ownership','Review the existing listing, then verify your GitHub ownership. This does not change the listing.',focus);
+  if (returnedFromOrgCheck === 'unverified') {
+    organizationCheck(orgUnverifiedCopy + ' GitHub requests read-only organization access for this check.', focus);
+    return;
+  }
+  const instruction = returnedFromOrgCheck === 'verified' ? 'Select Verify listing ownership to finish your claim.'
+    : 'Review the existing listing, then verify your GitHub ownership. This does not change the listing.';
+  screen('Verify ownership', instruction, focus);
   actions.append(button('Verify listing ownership',()=>run(async()=>{
     if(await request('claim',id)!==true) throw new Error('maker_unavailable');
     await load(true);

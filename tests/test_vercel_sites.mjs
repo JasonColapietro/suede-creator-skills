@@ -17,6 +17,31 @@ test("every /directory URL 301s to the same path on suedeai.directory, from eith
   assert.equal(vercel.outputDirectory, "dist/out");
 });
 
+test("Costory's former collection, listings, reports and embedded badges resolve after the rename", () => {
+  const former = "costory-io/costory-finops-mcp-skills";
+  const current = "costory-io/finops-skills";
+  const routes = ["", "badge.svg", "collection.json"];
+  for (const slug of ["bigquery", "cost-change-investigation", "costory-finops", "virtual-dimensions"]) {
+    for (const file of ["", "badge.svg", "score.svg", "report.json"]) routes.push(`${slug}/${file}`);
+  }
+  for (const prefix of ["/", "/directory/"]) {
+    for (const suffix of routes) {
+      // Vercel preserves the slash on page requests when trailingSlash is enabled.
+      const requestedPath = prefix + former + "/" + suffix;
+      const rule = vercel.redirects.find(r => {
+        if (!suffix) return r.source === requestedPath;
+        if (suffix.endsWith("/")) return r.source === prefix + former + "/:skill/";
+        return r.source === prefix + former + "/:path*";
+      });
+      assert.ok(rule?.permanent, requestedPath);
+      const target = new URL(rule.destination.replace(":skill/", suffix).replace(":path*", suffix));
+      assert.equal(target.href, `${NEW}/${current}/${suffix}`);
+      const file = `../docs/directory${target.pathname}${target.pathname.endsWith("/") ? "index.html" : ""}`;
+      assert.ok(fs.existsSync(new URL(file, import.meta.url)), file);
+    }
+  }
+});
+
 test("links into the directory move to the new host; other links stay", () => {
   assert.equal(toDirectoryHost("directory/obra/superpowers/", `${OLD}/index.html`), `${NEW}/obra/superpowers/`);
   assert.equal(toDirectoryHost("/directory/", `${OLD}/skills/x.html`), `${NEW}/`);
@@ -95,4 +120,20 @@ test("directory index.html aliases permanently consolidate without changing pack
   for (const p of ["/index.html", "/featured/index.html", "/topics/seo/index.html"]) assert.ok(matches("suedeai.directory", p));
   for (const p of ["/", "/featured/", "/robots.txt", "/sitemap.xml", "/badges/featured.svg", "/google4b0bcf0a4950299c.html"]) assert.ok(!matches("suedeai.directory", p));
   assert.ok(!matches("skills.suedeai.ai", "/index.html"));
+});
+
+test("each project's vercel.app alias 308s every path to its own domain", () => {
+  const aliases = { "suedeai-skills.vercel.app": "https://skills.suedeai.ai", "suedeai-directory.vercel.app": NEW };
+  for (const [host, origin] of Object.entries(aliases)) {
+    const rules = vercel.redirects.filter((r) => r.has?.some((h) => h.type === "host" && h.value === host));
+    // The root needs its own rule: on this project "/:path*" does not catch "/".
+    assert.deepEqual(rules, [
+      { source: "/", destination: `${origin}/`, permanent: true, has: [{ type: "host", value: host }] },
+      { source: "/:path*", destination: `${origin}/:path*`, permanent: true, has: [{ type: "host", value: host }] },
+    ], host);
+  }
+  // The canonical hosts carry no catch-all.
+  for (const host of ["skills.suedeai.ai", "suedeai.directory"]) {
+    assert.ok(!vercel.redirects.some((r) => (r.source === "/" || r.source === "/:path*") && r.has?.some((h) => h.value === host)), host);
+  }
 });

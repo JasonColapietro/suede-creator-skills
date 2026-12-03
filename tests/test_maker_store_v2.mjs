@@ -42,3 +42,32 @@ test('mounted handler is disabled on default, missing settings, and sibling depl
     assert.equal((await buildMakerHandler(env)(req)).status, 503);
   }
 });
+
+test('GitHub administrator evidence and legacy fallback stay bound to the exact tuple', async () => {
+  const calls = [];
+  let response = () => Response.json('github_admin');
+  const store = createMakerStore({ ...config, fetch: async (url, options) => {
+    calls.push([url.split('/').pop(), JSON.parse(options.body)]);
+    return response(url);
+  } });
+  const tuple = { listingId: 'sample', userId: 10, repositoryId: 20, ownerId: 30 };
+  const payload = { p_listing: 'sample', p_user: 10, p_repo: 20, p_owner: 30 };
+  assert.equal(await store.orgClaimStatus(tuple), 'github_admin');
+  assert.equal(await store.hasReviewedClaim(tuple), true);
+  response = () => Response.json('provider_denied');
+  assert.equal(await store.orgClaimStatus(tuple), 'provider_denied');
+  assert.equal(await store.hasReviewedClaim(tuple), false);
+  response = () => Response.json(true);
+  assert.equal(await store.recordOrgAdmin(tuple), true);
+  assert.deepEqual(calls.pop(), ['maker_v2_record_org_admin', { ...payload, p_active: true }]);
+  response = () => Response.json(false);
+  assert.equal(await store.recordOrgAdmin(tuple, false), false);
+  assert.deepEqual(calls.pop(), ['maker_v2_record_org_admin', { ...payload, p_active: false }]);
+  response = url => url.endsWith('org_claim_status')
+    ? Response.json({ code: 'PGRST202' }, { status: 404 })
+    : Response.json(true);
+  assert.equal(await store.orgClaimStatus(tuple), 'reviewed');
+  assert.deepEqual(calls.slice(-2), [['maker_v2_org_claim_status', payload], ['maker_v2_has_reviewed_claim', payload]]);
+  response = () => Response.json({ code: 'PGRST000' }, { status: 503 });
+  await assert.rejects(store.orgClaimStatus(tuple));
+});

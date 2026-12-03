@@ -9,7 +9,9 @@ import catalog from '../directory/featured-projects.json' with { type: 'json' };
 
 import searchIndex from '../docs/directory/search-index.json' with { type: 'json' };
 
-const claimId = entry => 'skill-' + createHash('sha256').update(entry.id).digest('hex');
+import inclusions from '../directory/inclusions.json' with { type: 'json' };
+
+const claimId = entry => 'skill-' + createHash('sha256').update(inclusions.original_claim_paths[entry.id] || entry.id).digest('hex');
 const enabled = {
   SUEDE_SITE: 'directory', MAKER_V2_ENABLED: 'true', MAKER_V2_FEATURED_LINKS: 'true', MAKER_V2_ORIGIN: NEW,
   MAKER_V2_DB_URL: 'https://fixture.supabase.co', MAKER_V2_DB_SECRET_KEY: 'sb_secret_' + randomBytes(24).toString('base64url'),
@@ -36,7 +38,10 @@ test('configured rollout links every skill and eligible featured project without
   output(enabled, dir => {
     const html = read(dir, 'featured/index.html');
     const linked = [...html.matchAll(/href="\/maker\/\?id=([a-z0-9-]+)" data-maker-claim/g)].map(match => match[1]).sort();
-    assert.deepEqual(linked, catalog.projects.filter(entry => entry.status !== 'pending').map(entry => entry.id).sort());
+    const claimable = [...catalog.projects, ...catalog.members].filter(entry => entry.claims !== false && (entry.canonical_repo || entry.repo));
+    assert.deepEqual(linked, claimable.map(entry => entry.id).sort());
+    for (const id of ['bulkpublish', 'inkroom', 'lfr', 'lava', 'arcmira']) assert.ok(linked.includes(id), id + ' in review or member is claimable');
+    for (const id of ['berlin-job-search', 'empacer', 'scrapeatlas']) assert.ok(!linked.includes(id), id + ' has no claim link');
     for (const [, id, card] of html.matchAll(/<article class="featured-project" id="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)) {
       const actions = card.match(/<div class="skill-actions">([\s\S]*?)<\/div>/)?.[1];
       const buttons = [...(actions || '').matchAll(/<a\b[^>]*class="[^"]*\bbutton\b[^"]*"[^>]*>([^<]+)<\/a>/g)];
@@ -53,7 +58,12 @@ test('configured rollout links every skill and eligible featured project without
         assert.equal(destination.href, new URL(project.repo ? 'https://github.com/' + project.repo : project.site).href);
       }
       assert.ok(card.includes('<h2 id="' + id + '-title"><a class="featured-title-link" href="#' + id + '">'), id + ' permalink');
-      if (project.status === 'pending') continue;
+      if (project.status === 'pending') {
+        if (project.claims === false || !project.repo) continue;
+        const claim = card.match(/<a\b[^>]*data-maker-claim[^>]*>[^<]*<\/a>/)?.[0];
+        assert.ok(actions.includes(claim), id + ' claim sits in the actions row');
+        continue;
+      }
       assert.equal(buttons[1]?.[1], 'Get badge', id + ' secondary action');
       assert.ok(buttons[1][0].includes('href="#featured-badge-' + id + '"'), id + ' badge target');
       const claim = card.match(/<a\b[^>]*data-maker-claim[^>]*>[^<]*<\/a>/)?.[0];

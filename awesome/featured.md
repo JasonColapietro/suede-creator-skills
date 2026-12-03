@@ -21,6 +21,7 @@ Selections updated **2026-11-26**. [View on Suede](https://skills.suedeai.ai/dir
 - [BulkPublish](#bulkpublish)
 - [InkRoom](#inkroom)
 - [Empacer](#empacer)
+- [Scrape Atlas](#scrapeatlas)
 - [Berlin Job Search](#berlin-job-search)
 - [lfr](#lfr)
 - [ShipToPaid Lite](#shiptopaid-lite)
@@ -103,10 +104,10 @@ claude plugin install coalwash@coalwash
 
 Investigate cost changes, explore BigQuery spend, and map shared costs to teams with an agent connected to Costory. Four workflows cover discovery, evidence, allocation and review.
 
-- **[Investigate BigQuery costs](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/bigquery/)** (bigquery). Compare compute and storage billing, explore query and dataset costs, and review allocation options.
-- **[Explain what changed](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/cost-change-investigation/)** (cost-change-investigation). Trace contributors and timing, check usage and operational evidence, and separate supported explanations from assumptions.
-- **[Allocate shared costs](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/virtual-dimensions/)** (virtual-dimensions). Draft custom cost axes, preview leftovers and rule overlap, then publish approved allocation rules.
-- **[Start with the right workflow](https://skills.suedeai.ai/directory/costory-io/costory-finops-mcp-skills/costory-finops/)** (costory-finops). Choose the Costory tools and detailed skills for spend queries, investigations, budgets, dashboards, reports and alerts.
+- **[Investigate BigQuery costs](https://skills.suedeai.ai/directory/costory-io/finops-skills/bigquery/)** (bigquery). Compare compute and storage billing, explore query and dataset costs, and review allocation options.
+- **[Explain what changed](https://skills.suedeai.ai/directory/costory-io/finops-skills/cost-change-investigation/)** (cost-change-investigation). Trace contributors and timing, check usage and operational evidence, and separate supported explanations from assumptions.
+- **[Allocate shared costs](https://skills.suedeai.ai/directory/costory-io/finops-skills/virtual-dimensions/)** (virtual-dimensions). Draft custom cost axes, preview leftovers and rule overlap, then publish approved allocation rules.
+- **[Start with the right workflow](https://skills.suedeai.ai/directory/costory-io/finops-skills/costory-finops/)** (costory-finops). Choose the Costory tools and detailed skills for spend queries, investigations, budgets, dashboards, reports and alerts.
 
 ### Setup
 
@@ -114,7 +115,7 @@ Requires a Costory workspace with billing data connected and its hosted MCP at h
 
 Accepted scope: **4 skills**. Follow each linked skill’s individual setup instructions.
 
-[Repository](https://github.com/costory-io/costory-finops-mcp-skills) · [Intake review](../directory/reviews/2026-10-19-costory.md) · [Reviewed source 38438bd](https://github.com/costory-io/costory-finops-mcp-skills/tree/38438bd87c39b1df3f07ca80e6577579c4c039ba) · [Suede feature](https://skills.suedeai.ai/directory/featured/#costory)
+[Repository](https://github.com/costory-io/finops-skills) · [Intake review](../directory/reviews/2026-10-19-costory.md) · [Reviewed source 38438bd](https://github.com/costory-io/finops-skills/tree/38438bd87c39b1df3f07ca80e6577579c4c039ba) · [Suede feature](https://skills.suedeai.ai/directory/featured/#costory)
 
 ---
 
@@ -335,6 +336,25 @@ Use Empacer in the browser at app.empacer.com on a computer, phone or tablet, or
 
 ---
 
+<a id="scrapeatlas"></a>
+
+## Scrape Atlas
+
+**Hosted MCP · Public social data** · Publisher: [scrapeatlas.com](https://scrapeatlas.com/mcp/) · **Scan &amp; review pending**
+
+Scrape Atlas is a hosted MCP server that retrieves public profiles, posts, videos and conversations for research, inside any compatible MCP client.
+
+- **Look up public profiles.** Retrieve public profile details for research.
+- **Pull posts and videos.** Collect public posts, videos and conversations into your agent workflow.
+
+### Setup
+
+Requires a Scrape Atlas account and a compatible MCP client, connected with the publisher’s documented OAuth or customer-key setup. Successful retrievals, including partial results, consume account credits; paid access uses one-time credit top-ups. Follow source-platform terms and data-use permissions.
+
+[Website](https://scrapeatlas.com/mcp/) · **Scan &amp; review pending** · [Suede feature](https://skills.suedeai.ai/directory/featured/#scrapeatlas)
+
+---
+
 <a id="berlin-job-search"></a>
 
 ## Berlin Job Search
@@ -542,17 +562,17 @@ Feature scope is only socratic-story-cartographer, credited to Solopup.co, not t
 
 **Editorial feature · Travel and place discovery** · License: MIT · Publisher: [inhotel-io](https://github.com/inhotel-io)
 
-Explore destinations, local businesses and experiences with 22 focused agent skills. GoVisit brings published place profiles, visiting facts and destination collections into the conversation so you can compare options with source context.
+Explore destinations, local businesses and experiences with 25 focused agent skills. GoVisit brings published place profiles, visiting facts and destination collections into the conversation so you can compare options with source context.
 
 - **Find the right destination.** Search destinations and explore their published highlights, categories and activities.
 - **Compare places with context.** Read place overviews, selected sections and visiting facts, then discover related places.
-- **Go deeper without starting over.** Explore curated collections, page FAQs and documentation through purpose-built readers.
+- **Go deeper without starting over.** Explore curated collections, page FAQs, blog articles, facility policies and documentation through purpose-built readers.
 
 ### Setup
 
-The 22 canonical skills use public HTTPS reads from govisit.ai without a GoVisit API key. Install the complete skill folders, including their JSON contracts. Toolkit files are MIT licensed; hosted access and returned data follow the GoVisit Data Use License. The listing covers the canonical skills, not duplicated plugin copies or the separate Floating Chat application.
+The 25 listed skills use public HTTPS reads from govisit.ai without a GoVisit API key. Install the complete skill folders, including their JSON contracts. Toolkit files are MIT licensed; hosted access and returned data follow the GoVisit Data Use License. The listing covers the canonical skills except hotel availability search, and not the duplicated plugin copies or the separate Floating Chat application.
 
-[Repository](https://github.com/inhotel-io/govisit-toolkit) · [Intake review](../directory/reviews/2026-11-11-govisit.md) · [Reviewed source 0b318f8](https://github.com/inhotel-io/govisit-toolkit/tree/0b318f836fe1bb66ea45099d302e24fc0bd11d3d) · [Suede feature](https://skills.suedeai.ai/directory/featured/#govisit)
+[Repository](https://github.com/inhotel-io/govisit-toolkit) · [Intake review](../directory/reviews/2026-12-01-govisit.md) · [Reviewed source b32a166](https://github.com/inhotel-io/govisit-toolkit/tree/b32a16693ec6beb70ac7066eb45fab3f817096eb) · [Suede feature](https://skills.suedeai.ai/directory/featured/#govisit)
 
 ---
 
@@ -642,15 +662,15 @@ Requires 64-bit Windows 10 or 11 and a Cursor API key or supported BYOK provider
 
 **Featured project** · License: MIT · source files · Publisher: [ASOScan](https://github.com/ASOScan)
 
-A nine-skill App Store and Google Play optimization collection covering setup, keywords, competitors, metadata and reviews.
+ASOScan is the complete App Store Optimization platform for the App Store and Google Play: keyword research and rank tracking, competitor intelligence, ratings and review analysis, listing audits and recommendations, with AI built into every part. The nine-skill pack brings the same data into Claude Code, Cursor and other AI agents, and ASOScan also runs as an app inside ChatGPT.
 
 - **ASO workflows.** Setup, keyword research, competitor analysis, metadata and review insights.
 
 ### Setup
 
-Connected research requires ASOScan access and may consume credits. Owners can resolve conflicting credit guidance, use Apple’s 100-byte keyword limit and align metadata score scales.
+aso-fundamentals and asoscan-setup work without an API key. The seven data skills require an ASOScan API key, included with every paid plan and the 7-day free trial.
 
-[Repository](https://github.com/ASOScan/aso-skills) · [Intake review](../directory/reviews/2026-11-17-asoscan.md) · [Reviewed source 026a04d](https://github.com/ASOScan/aso-skills/tree/026a04de63174b90ec1c14432dd845e86c1d9d6e) · [Suede feature](https://skills.suedeai.ai/directory/featured/#asoscan)
+[Website](https://asoscan.com/) · [Skills page](https://asoscan.com/features/aso-skill) · [Developer docs](https://asoscan.com/developers) · [GitHub organization](https://github.com/ASOScan) · [LinkedIn](https://www.linkedin.com/company/asoscan) · [YouTube overview](https://www.youtube.com/watch?v=fX6WGVP2y-A) · [Instagram](https://www.instagram.com/aso.scan) · [TikTok](https://www.tiktok.com/@aso_scan) · [Repository](https://github.com/ASOScan/aso-skills) · [Intake review](../directory/reviews/2026-11-17-asoscan.md) · [Reviewed source 9981e4e](https://github.com/ASOScan/aso-skills/tree/9981e4e96fd36983dccb1c768191393cdd06a789) · [Suede feature](https://skills.suedeai.ai/directory/featured/#asoscan)
 
 ---
 

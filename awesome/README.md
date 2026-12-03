@@ -8,7 +8,7 @@
 
 Compare agent skills with **0–99 quality scores**, verified against [Suede’s published rubric](https://skills.suedeai.ai/directory/methodology/). Find the workflow for your task, compare the evidence behind its score, then inspect the source before you install.
 
-Browse **3,968 scored skills from 177 repositories** across **16 categories**, with publisher credits and direct source links.
+Browse **3,976 scored skills from 177 repositories** across **16 categories**, with publisher credits and direct source links.
 
 The GitHub companion to the [Agent Skills Directory](https://skills.suedeai.ai/directory/), maintained by [Jason Colapietro / Suede](https://suedeai.ai/founder). Coverage follows the directory’s accepted snapshot and editorial rules. The [Suede Skills pack](../README.md) has its own installation guide.
 
@@ -27,8 +27,8 @@ The published quality scale is **0–99**. The rubric totals **100 points**; pub
 | Quality score / 100 | Accepted skills | Browse |
 | --- | ---: | --- |
 | **90–99 · A** | 199 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
-| **80–89 · B** | 1,623 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
-| **70–79 · C** | 1,398 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
+| **80–89 · B** | 1,630 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
+| **70–79 · C** | 1,399 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
 | **0–69 · D** | 748 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=D) |
 
 For GitHub browsing, choose a category below. Numeric scores lead every listing, with higher-scoring skills first within each publisher. The category ranges describe individual skill scores, not a repository grade.
@@ -44,10 +44,10 @@ For GitHub browsing, choose a category below. Numeric scores lead every listing,
 | [Science and Research](categories/science-research.md) | **66–93 / 100** | 210 | 8 |
 | [DevOps and Cloud](categories/devops-cloud.md) | **53–95 / 100** | 362 | 39 |
 | [Video, Image, Audio and Creative](categories/media-creative.md) | **56–96 / 100** | 240 | 41 |
-| [Productivity and Knowledge Work](categories/productivity-knowledge.md) | **53–94 / 100** | 240 | 40 |
-| [Business, Sales and Finance](categories/business-finance.md) | **53–96 / 100** | 172 | 29 |
+| [Productivity and Knowledge Work](categories/productivity-knowledge.md) | **53–94 / 100** | 243 | 40 |
+| [Business, Sales and Finance](categories/business-finance.md) | **53–96 / 100** | 176 | 29 |
 | [Testing and QA](categories/testing-qa.md) | **56–95 / 100** | 192 | 35 |
-| [Data, Analytics and Databases](categories/data-databases.md) | **66–95 / 100** | 180 | 29 |
+| [Data, Analytics and Databases](categories/data-databases.md) | **66–95 / 100** | 181 | 29 |
 | [Security](categories/security.md) | **54–93 / 100** | 115 | 22 |
 | [Frontend and Design](categories/frontend-design.md) | **56–94 / 100** | 202 | 33 |
 | [Writing and Editing](categories/writing-content.md) | **59–95 / 100** | 118 | 42 |
@@ -71,6 +71,7 @@ Each skill appears in one category. A repository can contribute to several categ
 - **[BulkPublish](featured.md#bulkpublish)** by [azeemkafridi](https://github.com/azeemkafridi). Eight skills connect your assistant to BulkPublish to draft, schedule, publish and measure posts through its hosted MCP server, across networks from Instagram, LinkedIn and X to YouTube, TikTok and Bluesky. **Scan &amp; review pending.**
 - **[InkRoom](featured.md#inkroom)** by [InkRoom-AI](https://github.com/InkRoom-AI). Search InkRoom’s public prompt library by keyword and get each prompt with its original example image and source, or reconstruct reusable Chinese and English prompts from a single image. **Scan &amp; review pending.**
 - **[Empacer](featured.md#empacer)** by [empacer.com](https://empacer.com). Say or type what you need, and Empacer prepares customer replies, social posts, documents and the week’s plan from your business details. It is built for owners who are also the whole team, from salons, barbershops and nail studios to bakeries, auto repair shops and photographers. **Scan &amp; review pending.**
+- **[Scrape Atlas](featured.md#scrapeatlas)** by [scrapeatlas.com](https://scrapeatlas.com/mcp/). Scrape Atlas is a hosted MCP server that retrieves public profiles, posts, videos and conversations for research, inside any compatible MCP client. **Scan &amp; review pending.**
 - **[Berlin Job Search](featured.md#berlin-job-search)** by [umutyesildal](https://github.com/umutyesildal). An AI job-search coach that knows how hiring works in Germany, Berlin first and Germany-wide. Search live German job sources, check German-language and Blue Card requirements, prepare a Lebenslauf or CV, practise interviews and track applications. **Scan &amp; review pending.**
 - **[lfr](featured.md#lfr)** by [Anonyfox](https://github.com/Anonyfox). One Go binary runs mail for your domains on one small server: mailboxes, and newsletters with their websites. Your agent operates it through the lfr CLI, on the server or over ssh. **Scan &amp; review pending.**
 - **[ShipToPaid Lite](featured.md#shiptopaid-lite)** by [shiptopaid](https://github.com/shiptopaid). Add Polar subscriptions to an existing app with three focused skills for checkout, signed webhooks and a launch checklist. Keep payment state connected to server-side access.
@@ -81,12 +82,12 @@ Each skill appears in one category. A repository can contribute to several categ
 - **[Datacircle](featured.md#datacircle)** by [waynehamadi](https://github.com/waynehamadi). Bring provider plans, prices per 1,000 results, returned fields and rate limits into one JSON or CSV dataset, then build a shortlist with local queries.
 - **[Resume Claim Guard](featured.md#resume-claim-guard)** by [korey2028-prog](https://github.com/korey2028-prog). Start with a job description, surface relevant real experience, confirm the facts, then draft a targeted resume and rehearse the questions each claim may invite.
 - **[Socratic Story Cartographer](featured.md#socratic-story-cartographer)** by [OakcoderX](https://github.com/OakcoderX). Compare competing explanations for a story problem, anchor each diagnosis in the manuscript, and test a small revision while preserving the qualities that already work.
-- **[GoVisit Agent Skills](featured.md#govisit)** by [inhotel-io](https://github.com/inhotel-io). Explore destinations, local businesses and experiences with 22 focused agent skills. GoVisit brings published place profiles, visiting facts and destination collections into the conversation so you can compare options with source context.
+- **[GoVisit Agent Skills](featured.md#govisit)** by [inhotel-io](https://github.com/inhotel-io). Explore destinations, local businesses and experiences with 25 focused agent skills. GoVisit brings published place profiles, visiting facts and destination collections into the conversation so you can compare options with source context.
 - **[Resume Tribunal](featured.md#resume-tribunal)** by [mohiddin7](https://github.com/mohiddin7). Match a resume to a specific role using the candidate’s facts, then give a blind reviewer the draft to catch unsupported wording before the candidate signs off.
 - **[Siebly Crypto Exchange API](featured.md#siebly-crypto-exchange-api)** by [sieblyio](https://github.com/sieblyio). Guide Node.js and TypeScript integrations across exchange REST and WebSocket APIs, with exchange-specific SDKs, explicit execution modes and connection-state handling.
 - **[deed.page](featured.md#deed-page)** by [f-o-x11](https://github.com/f-o-x11). Publish a clean HTML file or static build to deed.page, then retain the owner token for updates. The workflow separates creating a draft from authorizing a public upload.
 - **[TecAdRise Bot](featured.md#tecadrise-bot)** by [tecadrise-ai](https://github.com/tecadrise-ai). Run a local Windows multi-agent workspace with shared memory, MCP connections and scheduled routines, using Cursor SDK agents or a configured model-provider key.
-- **[ASOScan](featured.md#asoscan)** by [ASOScan](https://github.com/ASOScan). A nine-skill App Store and Google Play optimization collection covering setup, keywords, competitors, metadata and reviews.
+- **[ASOScan](featured.md#asoscan)** by [ASOScan](https://github.com/ASOScan). ASOScan is the complete App Store Optimization platform for the App Store and Google Play: keyword research and rank tracking, competitor intelligence, ratings and review analysis, listing audits and recommendations, with AI built into every part. The nine-skill pack brings the same data into Claude Code, Cursor and other AI agents, and ASOScan also runs as an app inside ChatGPT.
 - **[AIHOT](featured.md#aihot)** by [KKKKhazix](https://github.com/KKKKhazix). AIHOT connects assistants to Chinese-language AI news, searches, current topics and daily briefs. This feature covers the AIHOT skill only.
 - **[Kling AI Global](featured.md#kling-global)** by [klingai-tech](https://github.com/klingai-tech). Three connected skills route creative requests and prepare image and video generation through Kling’s Global service.
 - **[go-public](featured.md#go-public)** by [fengyiqicoder](https://github.com/fengyiqicoder). Build a shareable OneTag-hosted AI workflow page with inputs, chained steps and streamed results. Visitors need no account or API key.
@@ -94,7 +95,7 @@ Each skill appears in one category. A repository can contribute to several categ
 - **[Nexscope eCommerce Skills](featured.md#nexscope-ecommerce)** by [nexscope-ai](https://github.com/nexscope-ai). Product research, marketing and operations workflows spanning Amazon, Shopify, eBay, Etsy, TikTok Shop and Walmart.
 - **[DESIGN:OS CLI](featured.md#design-os)** by [jangtrinh](https://github.com/jangtrinh). Two source workflows connect design setup with a repeatable concept, build, check and handover loop. Review rendered UI at three widths and keep artifact hashes alongside the result.
 
-These 30 editorial selections have [reviewed scope and setup guidance](featured.md); 5 more are featured with scan &amp; review pending. Editorial selection is separate from quality scores, security certification and README-badge verification. Featured plugins outside the scored skill snapshot are not included in the skill or repository counts above.
+These 30 editorial selections have [reviewed scope and setup guidance](featured.md); 6 more are featured with scan &amp; review pending. Editorial selection is separate from quality scores, security certification and README-badge verification. Featured plugins outside the scored skill snapshot are not included in the skill or repository counts above.
 
 ## Guides
 
@@ -146,7 +147,7 @@ The [publisher index](publishers.md) credits every listed repository and its own
 
 Accepted listing requests also enter through the [inclusion register](../directory/inclusions.json). Descriptions and scores come from [the saved dataset](../directory/skills.json); category copy comes from [the category definitions](../directory/categories.json). Upstream skills retain their own licenses and authorship.
 
-Dataset SHA-256: `c60943fe78bf8b0e8bf7a37ddff80996420aae514e18f515f9d2212166784048`.
+Dataset SHA-256: `b670d9222f07286aa7c9b5b997d605e3996c0b4fbcfadff89e77da83944f4c30`.
 
 ## Contribute and update
 

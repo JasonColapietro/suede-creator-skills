@@ -2619,25 +2619,25 @@
     4703
    ]
   },
-  "costory-io/costory-finops-mcp-skills/bigquery": {
+  "costory-io/finops-skills/bigquery": {
    "installs": 1
   },
-  "costory-io/costory-finops-mcp-skills/cost-change-investigation": {
+  "costory-io/finops-skills/cost-change-investigation": {
    "installs": 1
   },
-  "costory-io/costory-finops-mcp-skills/dashboards": {
+  "costory-io/finops-skills/dashboards": {
    "installs": 1
   },
-  "costory-io/costory-finops-mcp-skills/query": {
+  "costory-io/finops-skills/query": {
    "installs": 1
   },
-  "costory-io/costory-finops-mcp-skills/recipes": {
+  "costory-io/finops-skills/recipes": {
    "installs": 1
   },
-  "costory-io/costory-finops-mcp-skills/reports": {
+  "costory-io/finops-skills/reports": {
    "installs": 1
   },
-  "costory-io/costory-finops-mcp-skills/virtual-dimensions": {
+  "costory-io/finops-skills/virtual-dimensions": {
    "installs": 1
   },
   "csthink/dashmotion/dashmotion": {

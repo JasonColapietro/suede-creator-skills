@@ -6,6 +6,7 @@ const projects = [
   { id: 'project-a', name: 'Alpha', repo: 'Owner/Repo', site: 'https://old.example' },
   { id: 'project-b', name: 'Beta', repo: 'Owner/Repo' },
   { id: 'pending', repo: 'Owner/Repo', status: 'pending' },
+  { id: 'held', repo: 'Owner/Repo', status: 'pending', claims: false },
 ];
 const valid = { id: 20, full_name: 'Owner/Repo', owner: { id: 10, type: 'User' }, private: false };
 const draft = { website: 'https://new.example.com/', socials: ['https://github.com/Owner'], statement: 'The maker statement.' };
@@ -23,7 +24,7 @@ function fixture(overrides = {}) {
     } },
     ...overrides,
   };
-  return { s: createMakerOwnerService(opts), repo: value => { repo = value; }, state };
+  return { s: createMakerOwnerService(opts), repo: value => { repo = value; }, state, github: opts.github, store: opts.store };
 }
 const expectError = (promise, code) => assert.rejects(promise, { code });
 
@@ -35,7 +36,8 @@ test('misconfigured, explicitly disabled, or sibling site is fail-closed', () =>
 test('session and precise live listing required; read-only editorial content never prefills fields', async () => {
   const { s } = fixture();
   await expectError(s.get('bad', 'project-a'), 'sign_in_required');
-  await expectError(s.get('owner', 'pending'), 'listing_not_found');
+  await expectError(s.get('owner', 'held'), 'listing_not_found');
+  assert.equal((await s.get('owner', 'pending')).listing.id, 'pending');
   assert.deepEqual((await s.get('owner', 'project-a')).form, { website: '', socials: [], statement: '' });
   assert.equal((await s.get('owner', 'project-a')).listing.website, 'https://old.example');
 });
@@ -82,6 +84,82 @@ test('organization claim requires listing-bound server proof, not a blanket repo
   await s.claim('owner', 'project-a');
   await expectError(s.claim('owner', 'project-b'), 'ownership_not_verified');
   assert.equal((await s.submit('owner', 'project-a', draft, (await s.get('owner','project-a')).editVersion)).status, 'pending');
+});
+
+test('organization verification resolves only the catalog target and preserves a bound repository ID', async () => {
+  const { s, repo, state, github } = fixture();
+  const org = { id: 50, type: 'Organization', login: 'OWNER' };
+  await expectError(s.organizationTarget('held'), 'listing_not_found');
+  await expectError(s.organizationTarget('project-a'), 'ownership_not_verified');
+  repo({ ...valid, owner: org });
+  const target = { listingId: 'project-a', repositoryId: 20, ownerId: 50, organization: 'OWNER' };
+  assert.deepEqual(await s.organizationTarget('project-a'), target);
+  for (const invalid of [
+    { ...valid, owner: org, private: true },
+    { ...valid, owner: { ...org, login: 'Different' } },
+    { ...valid, owner: { id: 50, type: 'Organization' } },
+  ]) {
+    repo(invalid);
+    await expectError(s.organizationTarget('project-a'), 'ownership_not_verified');
+  }
+  state.set('project-a', { repoId: 20 });
+  repo({ ...valid, id: 21, owner: org });
+  await expectError(s.organizationTarget('project-a'), 'ownership_not_verified');
+  repo({ moved: true });
+  github.repositoryById = async id => ({ ...valid, id, owner: { ...org, login: 'Moved' }, full_name: 'Moved/Repo' });
+  assert.deepEqual(await s.organizationTarget('project-a'), { ...target, organization: 'Moved' });
+});
+
+test('automatic organization claims require matching session and stored proof; moderation uses stored proof', async () => {
+  const { s, repo, github, store } = fixture();
+  const proof = { listingId: 'project-a', userId: 10, repositoryId: 20, ownerId: 50 };
+  repo({ ...valid, owner: { id: 50, type: 'Organization', login: 'Owner' } });
+  const matches = record => Object.keys(proof).every(key => record[key] === proof[key]);
+  let stored = 'missing';
+  let verifiedSession = null;
+  store.orgClaimStatus = async record => matches(record) ? stored : 'missing';
+  github.sessionOrgAdmin = async (session, record) => session === verifiedSession && matches(record);
+  const claim = () => s.claim('owner', 'project-a');
+  await expectError(claim(), 'organization_verification_required');
+  stored = 'github_admin';
+  await expectError(claim(), 'organization_verification_required');
+  verifiedSession = 'owner';
+  await expectError(s.claim('owner', 'project-b'), 'organization_verification_required');
+  await expectError(s.claim('outsider', 'project-a'), 'organization_verification_required');
+  await claim();
+  const revision = await s.submit('owner', 'project-a', draft, 0);
+  const request = await s.ask('owner', 'project-a', { kind: 're-review', note: 'Please review.' });
+  verifiedSession = null;
+  assert.equal((await s.get('owner', 'project-a')).revision, null);
+  const review = await s.getForReview('mod', 'project-a');
+  assert.equal(review.ownership, 'current');
+  assert.equal(review.revision.version, revision.version);
+  await s.resolveRequest('mod', 'project-a', { kind: request.kind, version: request.version, reply: 'Done.' });
+  await s.review('mod', 'project-a', revision.version, 'approve');
+  assert.deepEqual(await s.getApproved('project-a'), draft);
+  await expectError(claim(), 'organization_verification_required');
+  await expectError(s.submit('owner', 'project-a', draft, 0), 'organization_verification_required');
+  await expectError(s.withdraw('owner', 'project-a', 0), 'organization_verification_required');
+  await expectError(s.ask('owner', 'project-a', { kind: 'improvement', note: 'Please improve.' }), 'organization_verification_required');
+  verifiedSession = 'owner';
+  stored = 'expired';
+  await expectError(claim(), 'organization_verification_required');
+  assert.equal(await s.getApproved('project-a'), null);
+  const expired = await s.getForReview('mod', 'project-a');
+  assert.equal(expired.ownership, 'unavailable');
+  assert.equal(expired.recovery, null);
+  stored = 'provider_denied';
+  await expectError(claim(), 'organization_verification_required');
+  assert.equal((await s.getForReview('mod', 'project-a')).ownership, 'stale');
+  stored = 'github_admin';
+  await claim();
+  stored = 'revoked';
+  await expectError(claim(), 'ownership_not_verified');
+  assert.equal((await s.getForReview('mod', 'project-a')).ownership, 'stale');
+  stored = 'reviewed';
+  verifiedSession = null;
+  await claim();
+  assert.equal((await s.get('owner', 'project-a')).claimed, true);
 });
 test('pending replacement or rejection does not alter last approved projection', async () => {
   const { s } = fixture();
@@ -162,4 +240,18 @@ test('a catalog skill can be claimed and edited independently of sibling skills'
   assert.deepEqual(projection.profiles.map(p => [p.listing, p.repository, p.statement]), [
     ['skill:' + skill.id, skill.repo, draft.statement],
   ]);
+});
+
+test('Costory retains its existing Featured and skill claim links after the repository rename', async () => {
+  const { createHash } = await import('node:crypto');
+  const { makerCatalog, skillTargets } = await import('../scripts/directory/maker-catalog.mjs');
+  const current = 'costory-io/finops-skills';
+  assert.equal(makerCatalog.find(t => t.id === 'costory').repo, current);
+  for (const slug of ['bigquery', 'cost-change-investigation', 'costory-finops', 'virtual-dimensions']) {
+    const original = `costory-io/costory-finops-mcp-skills/${slug}`;
+    const id = 'skill-' + createHash('sha256').update(original).digest('hex');
+    const target = skillTargets.find(t => t.id === id);
+    assert.equal(target.repo, current);
+    assert.equal(target.listingPath, `${current}/${slug}`);
+  }
 });

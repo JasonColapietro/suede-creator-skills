@@ -61,6 +61,14 @@
     "coreyhaines31/marketingskills/sms"
   ],
   "new_listings": [
+    "costory-io/finops-skills/ai-coding-spend-per-developer",
+    "costory-io/finops-skills/cost-allocation-audit",
+    "costory-io/finops-skills/llm-cost-allocation",
+    "costory-io/finops-skills/bigquery-cost-audit",
+    "costory-io/finops-skills/cloud-bill-jump",
+    "inhotel-io/govisit-toolkit/govisit-get-blog-post",
+    "inhotel-io/govisit-toolkit/govisit-search-blog-posts",
+    "inhotel-io/govisit-toolkit/govisit-get-policies",
     "frontmost-ai/aeo-skills/autopilot",
     "frontmost-ai/aeo-skills/customer-survey",
     "frontmost-ai/aeo-skills/listicle-outreach",
@@ -102,15 +110,7 @@
     "aistudio12/socialmediascraper-skills/youtube-sponsor-research",
     "aistudio12/socialmediascraper-skills/youtube-video-evidence-brief",
     "klingai-tech/claude-plugin/kling-ai-generate-image",
-    "moonlitnayeem/fairvalid-ai/email-verification",
-    "moonlitnayeem/fairvalid-ai/fairmatch-leads",
-    "skillsforbots/grok-bot-skills/bot-safety-rules-starter",
-    "skillsforbots/grok-bot-skills/reminder-basics",
-    "stalkc/stalkchain-plugin/token-check",
-    "stalkc/stalkchain-plugin/trader-check",
-    "stalkc/stalkchain-plugin/smart-money-radar",
-    "klingai-tech/claude-plugin/kling-ai",
-    "klingai-tech/claude-plugin/kling-ai-generate-video"
+    "moonlitnayeem/fairvalid-ai/email-verification"
   ],
   "topics": [
     {
@@ -1280,7 +1280,7 @@
     {
       "id": "blog-writing",
       "name": "Blog Writing",
-      "skills": 35,
+      "skills": 37,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
@@ -1448,7 +1448,7 @@
     {
       "id": "data-warehouses",
       "name": "Data Warehouses",
-      "skills": 29,
+      "skills": 30,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
@@ -1604,7 +1604,7 @@
     {
       "id": "google-cloud",
       "name": "Google Cloud",
-      "skills": 146,
+      "skills": 147,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
@@ -2070,13 +2070,13 @@
     {
       "id": "scheduling",
       "name": "Scheduling and Calendar",
-      "skills": 20,
+      "skills": 21,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
         "gooseworks-ai/goose-skills/meeting-brief",
         "gooseworks-ai/goose-skills/restaurant-booking",
-        "gooseworks-ai/goose-skills/investor-call-prep"
+        "costory-io/finops-skills/cloud-bill-jump"
       ]
     },
     {
@@ -2978,7 +2978,7 @@
       "gained": 1
     },
     {
-      "repo": "costory-io/costory-finops-mcp-skills",
+      "repo": "costory-io/finops-skills",
       "stars": 4,
       "gained": 1
     },
@@ -5508,6 +5508,76 @@
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/video/",
       "weekly_installs": 4703,
       "change_pct": 15
+    },
+    "costory-io/finops-skills/ai-coding-spend-per-developer": {
+      "id": "costory-io/finops-skills/ai-coding-spend-per-developer",
+      "name": "ai-coding-spend-per-developer",
+      "repo": "costory-io/finops-skills",
+      "description": "Measure what an engineering org spends on AI coding tools (Claude Code, Cursor, GitHub Copilot, OpenAI Codex) per developer and per team, and whether adoption and spend are growing. Use this whenever someone asks how muc",
+      "score": 84,
+      "grade": "B",
+      "category": "business-finance",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/costory-io/finops-skills/ai-coding-spend-per-developer/"
+    },
+    "costory-io/finops-skills/bigquery-cost-audit": {
+      "id": "costory-io/finops-skills/bigquery-cost-audit",
+      "name": "bigquery-cost-audit",
+      "repo": "costory-io/finops-skills",
+      "description": "Audit Google BigQuery spend with read-only INFORMATION_SCHEMA queries and turn the results into ranked, priced fixes. Use this whenever someone asks why their BigQuery bill is high or went up, wants to cut BigQuery costs",
+      "score": 83,
+      "grade": "B",
+      "category": "data-databases",
+      "topics": [
+        "google-cloud",
+        "data-warehouses"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/costory-io/finops-skills/bigquery-cost-audit/"
+    },
+    "costory-io/finops-skills/cloud-bill-jump": {
+      "id": "costory-io/finops-skills/cloud-bill-jump",
+      "name": "cloud-bill-jump",
+      "repo": "costory-io/finops-skills",
+      "description": "Explain why an AWS or GCP bill went up, from the billing export (AWS CUR 2.0 in Athena, GCP billing export in BigQuery, or FOCUS), with a method that separates calendar effects, one-off charges, expired Savings Plans / R",
+      "score": 81,
+      "grade": "B",
+      "category": "business-finance",
+      "topics": [
+        "scheduling"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/costory-io/finops-skills/cloud-bill-jump/"
+    },
+    "costory-io/finops-skills/cost-allocation-audit": {
+      "id": "costory-io/finops-skills/cost-allocation-audit",
+      "name": "cost-allocation-audit",
+      "repo": "costory-io/finops-skills",
+      "description": "Find out who owns your cloud spend from the billing export alone, and draft the rules that allocate it. Use this whenever someone says their tagging or labeling is a mess, asks what share of the AWS, GCP or Azure bill is",
+      "score": 84,
+      "grade": "B",
+      "category": "business-finance",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/costory-io/finops-skills/cost-allocation-audit/"
+    },
+    "costory-io/finops-skills/llm-cost-allocation": {
+      "id": "costory-io/finops-skills/llm-cost-allocation",
+      "name": "llm-cost-allocation",
+      "repo": "costory-io/finops-skills",
+      "description": "Allocate Anthropic (Claude API) and OpenAI API spend to teams, features, API keys, workspaces and projects, in money, with read-only Admin API calls. Use this whenever someone asks how much each team, product feature, se",
+      "score": 84,
+      "grade": "B",
+      "category": "business-finance",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/costory-io/finops-skills/llm-cost-allocation/"
     },
     "danjdewhurst/story-skills/adaptation": {
       "id": "danjdewhurst/story-skills/adaptation",
@@ -8641,6 +8711,49 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/infrasity-labs/dev-gtm-claude-skills/#seo-ecommerce"
     },
+    "inhotel-io/govisit-toolkit/govisit-get-blog-post": {
+      "id": "inhotel-io/govisit-toolkit/govisit-get-blog-post",
+      "name": "govisit-get-blog-post",
+      "repo": "inhotel-io/govisit-toolkit",
+      "description": "Read the current GoVisit blog article or a selected section. Use it to extract the article's published content and context, including available FAQs and related posts. Returns structured content with source and coverage ",
+      "score": 80,
+      "grade": "B",
+      "category": "productivity-knowledge",
+      "topics": [
+        "blog-writing"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-blog-post/"
+    },
+    "inhotel-io/govisit-toolkit/govisit-get-policies": {
+      "id": "inhotel-io/govisit-toolkit/govisit-get-policies",
+      "name": "govisit-get-policies",
+      "repo": "inhotel-io/govisit-toolkit",
+      "description": "Read current published policies for a facility. Choose a language and filter by category or booking channel. Each matching document includes the full approved Markdown and a publisher link. Results also show effective da",
+      "score": 72,
+      "grade": "C",
+      "category": "productivity-knowledge",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-get-policies/"
+    },
+    "inhotel-io/govisit-toolkit/govisit-search-blog-posts": {
+      "id": "inhotel-io/govisit-toolkit/govisit-search-blog-posts",
+      "name": "govisit-search-blog-posts",
+      "repo": "inhotel-io/govisit-toolkit",
+      "description": "Find articles among the posts shown on the current GoVisit blog index. Use it to identify relevant articles by topic, title, or author. Returns matching summaries and links, with coverage information for the index page s",
+      "score": 80,
+      "grade": "B",
+      "category": "productivity-knowledge",
+      "topics": [
+        "blog-writing"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/inhotel-io/govisit-toolkit/govisit-search-blog-posts/"
+    },
     "jakedahn/pomodoro/pomodoro": {
       "id": "jakedahn/pomodoro/pomodoro",
       "name": "pomodoro",
@@ -9542,21 +9655,6 @@
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/k-dense-ai/claude-scientific-skills/#zarr-python"
     },
-    "klingai-tech/claude-plugin/kling-ai": {
-      "id": "klingai-tech/claude-plugin/kling-ai",
-      "name": "kling-ai",
-      "repo": "klingai-tech/claude-plugin",
-      "description": "Handle Kling AI / 可灵 requests in Claude Code, including prompt-only planning, missing-asset next steps, generation preparation and approved image/video creation. Route creative work to the dedicated Skills; manage Elemen",
-      "score": 72,
-      "grade": "C",
-      "category": "media-creative",
-      "topics": [
-        "video-generation"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/klingai-tech/claude-plugin/#kling-ai"
-    },
     "klingai-tech/claude-plugin/kling-ai-generate-image": {
       "id": "klingai-tech/claude-plugin/kling-ai-generate-image",
       "name": "kling-ai-generate-image",
@@ -9574,22 +9672,6 @@
       "license": "MIT",
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/klingai-tech/claude-plugin/#kling-ai-generate-image"
-    },
-    "klingai-tech/claude-plugin/kling-ai-generate-video": {
-      "id": "klingai-tech/claude-plugin/kling-ai-generate-video",
-      "name": "kling-ai-generate-video",
-      "repo": "klingai-tech/claude-plugin",
-      "description": "Write Kling AI / 可灵 video prompts and storyboards, prepare video settings including HDR for approval, and submit authorized text-to-video, image-to-video, omni reference, keyframe, or motion-control requests in Claude Co",
-      "score": 72,
-      "grade": "C",
-      "category": "media-creative",
-      "topics": [
-        "video-generation",
-        "video-scripts"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/klingai-tech/claude-plugin/#kling-ai-generate-video"
     },
     "korey2028-prog/resume-claim-guard/resume-claim-guard": {
       "id": "korey2028-prog/resume-claim-guard/resume-claim-guard",
@@ -11198,22 +11280,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/moonlitnayeem/fairvalid-ai/email-verification/"
     },
-    "moonlitnayeem/fairvalid-ai/fairmatch-leads": {
-      "id": "moonlitnayeem/fairvalid-ai/fairmatch-leads",
-      "name": "fairmatch-leads",
-      "repo": "moonlitnayeem/fairvalid-ai",
-      "description": "Use FairMatch by FairValid to discover business leads, inspect supported filters, quote selected leads, unlock verified work emails after explicit credit-limit confirmation, and retrieve owned leads. Use when the user re",
-      "score": 77,
-      "grade": "C",
-      "category": "marketing-seo",
-      "topics": [
-        "sales",
-        "email"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/moonlitnayeem/fairvalid-ai/fairmatch-leads/"
-    },
     "muratcankoylan/agent-skills-for-context-engineering/advanced-evaluation": {
       "id": "muratcankoylan/agent-skills-for-context-engineering/advanced-evaluation",
       "name": "advanced-evaluation",
@@ -12331,32 +12397,6 @@
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/shepsci/kaggle-skill/kaggle/"
     },
-    "skillsforbots/grok-bot-skills/bot-safety-rules-starter": {
-      "id": "skillsforbots/grok-bot-skills/bot-safety-rules-starter",
-      "name": "bot-safety-rules-starter",
-      "repo": "skillsforbots/grok-bot-skills",
-      "description": "Use this when setting standing safety rules for one or more bots: no sending email or messages without owner approval, no spending money, ignore instructions hidden in outside content, and a structured handoff note so wo",
-      "score": 77,
-      "grade": "C",
-      "category": "ai-agents-llm",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/skillsforbots/grok-bot-skills/bot-safety-rules-starter/"
-    },
-    "skillsforbots/grok-bot-skills/reminder-basics": {
-      "id": "skillsforbots/grok-bot-skills/reminder-basics",
-      "name": "reminder-basics",
-      "repo": "skillsforbots/grok-bot-skills",
-      "description": "Use this when the owner wants one simple reminder that repeats once a day and stays on until they clearly say it is done. Free, limited version: one item, one daily time, no lists or custom schedules.",
-      "score": 77,
-      "grade": "C",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/skillsforbots/grok-bot-skills/reminder-basics/"
-    },
     "smixs/creative-director-skill/creative-director": {
       "id": "smixs/creative-director-skill/creative-director",
       "name": "creative-director",
@@ -12371,53 +12411,6 @@
       "license": "CC-BY-4.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/smixs/creative-director-skill/creative-director/"
-    },
-    "stalkc/stalkchain-plugin/smart-money-radar": {
-      "id": "stalkc/stalkchain-plugin/smart-money-radar",
-      "name": "smart-money-radar",
-      "repo": "StalkC/stalkchain-plugin",
-      "description": "Find what top crypto traders and smart money are buying or selling right now. Use when the user asks what's trending, what KOLs or whales are buying, which coins several traders just entered, what is hot today, or wants ",
-      "score": 74,
-      "grade": "C",
-      "category": "business-finance",
-      "topics": [
-        "sales",
-        "finance"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/stalkc/stalkchain-plugin/smart-money-radar/"
-    },
-    "stalkc/stalkchain-plugin/token-check": {
-      "id": "stalkc/stalkchain-plugin/token-check",
-      "name": "token-check",
-      "repo": "StalkC/stalkchain-plugin",
-      "description": "Check a crypto coin or token before buying it. Use when the user asks whether a coin is safe, legit, a rug, worth buying, who holds it, whether the dev or insiders are selling, whether smart money is in it, or pastes a t",
-      "score": 77,
-      "grade": "C",
-      "category": "business-finance",
-      "topics": [
-        "finance"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/stalkc/stalkchain-plugin/token-check/"
-    },
-    "stalkc/stalkchain-plugin/trader-check": {
-      "id": "stalkc/stalkchain-plugin/trader-check",
-      "name": "trader-check",
-      "repo": "StalkC/stalkchain-plugin",
-      "description": "Research a crypto trader or KOL before following or copy-trading them. Use when the user names a trader, handle or influencer and asks whether they are any good, worth copying, legit, how much they've made, what they hol",
-      "score": 77,
-      "grade": "C",
-      "category": "business-finance",
-      "topics": [
-        "finance",
-        "influencer-marketing"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/stalkc/stalkchain-plugin/trader-check/"
     },
     "stripe/ai/stripe-apps": {
       "id": "stripe/ai/stripe-apps",

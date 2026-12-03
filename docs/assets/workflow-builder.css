@@ -144,6 +144,7 @@
 .home-wordmark { display: inline-flex; align-items: center; gap: 8px; padding: 3px 12px 3px 4px; border-radius: 9999px; background: var(--gold-fill); color: #0f1011; font: 700 15px/1.2 var(--sans); letter-spacing: -.01em; }
 .home-wordmark::before { content: ""; width: 22px; height: 22px; border-radius: 9999px; background: #1b1b1d url("suede-ai-logo-transparent.webp") center / 16px no-repeat; }
 .home-directory-name { font: 500 15px/1.2 var(--sans); letter-spacing: -.01em; color: var(--text); }
+.home-version { flex: none; padding: 3px 7px; border-radius: 9999px; background: var(--gold-fill); color: #0f1011; font: 700 11px/1.15 var(--sans); white-space: nowrap; }
 .home-headline { margin: 0 0 20px; max-width: 18ch; font: 600 clamp(40px, 5vw, 76px)/1.05 var(--display); letter-spacing: -.0375em; color: var(--ink); }
 .home-headline span { display: block; color: var(--muted); }
 .home-masthead .lead { max-width: 46ch; color: var(--muted); line-height: 1.55; }

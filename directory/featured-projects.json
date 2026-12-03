@@ -96,7 +96,7 @@
       "id": "costory",
       "published_at": "2026-10-19T20:40:16Z",
       "name": "Costory",
-      "repo": "costory-io/costory-finops-mcp-skills",
+      "repo": "costory-io/finops-skills",
       "kind": "Hosted MCP \u00b7 Four FinOps skills",
       "license": "Apache-2.0",
       "headline": "Understand your cloud bill and choose the next action.",
@@ -461,9 +461,31 @@
       "setup": "Use Empacer in the browser at app.empacer.com on a computer, phone or tablet, or on Android as Empacer for Business on Google Play. Empacer is a hosted service, so your requests and business details are handled by Empacer."
     },
     {
+      "id": "scrapeatlas",
+      "published_at": "2026-11-30T00:00:00Z",
+      "status": "pending",
+      "name": "Scrape Atlas",
+      "site": "https://scrapeatlas.com/mcp/",
+      "kind": "Hosted MCP \u00b7 Public social data",
+      "headline": "Research public social data from your MCP client.",
+      "summary": "Scrape Atlas is a hosted MCP server that retrieves public profiles, posts, videos and conversations for research, inside any compatible MCP client.",
+      "capabilities": [
+        {
+          "title": "Look up public profiles",
+          "description": "Retrieve public profile details for research."
+        },
+        {
+          "title": "Pull posts and videos",
+          "description": "Collect public posts, videos and conversations into your agent workflow."
+        }
+      ],
+      "setup": "Requires a Scrape Atlas account and a compatible MCP client, connected with the publisher\u2019s documented OAuth or customer-key setup. Successful retrievals, including partial results, consume account credits; paid access uses one-time credit top-ups. Follow source-platform terms and data-use permissions."
+    },
+    {
       "id": "berlin-job-search",
       "published_at": "2026-11-02T00:00:00Z",
       "status": "pending",
+      "claims": false,
       "name": "Berlin Job Search",
       "repo": "umutyesildal/berlin-job-search",
       "commit": "153a417c09391fac3f23cef1beb012e97bed1f79",
@@ -742,11 +764,11 @@
       "id": "govisit",
       "name": "GoVisit Agent Skills",
       "repo": "inhotel-io/govisit-toolkit",
-      "commit": "0b318f836fe1bb66ea45099d302e24fc0bd11d3d",
+      "commit": "b32a16693ec6beb70ac7066eb45fab3f817096eb",
       "kind": "Editorial feature \u00b7 Travel and place discovery",
       "license": "MIT",
       "headline": "Turn a travel question into a useful shortlist.",
-      "summary": "Explore destinations, local businesses and experiences with 22 focused agent skills. GoVisit brings published place profiles, visiting facts and destination collections into the conversation so you can compare options with source context.",
+      "summary": "Explore destinations, local businesses and experiences with 25 focused agent skills. GoVisit brings published place profiles, visiting facts and destination collections into the conversation so you can compare options with source context.",
       "capabilities": [
         {
           "title": "Find the right destination",
@@ -758,13 +780,13 @@
         },
         {
           "title": "Go deeper without starting over",
-          "description": "Explore curated collections, page FAQs and documentation through purpose-built readers."
+          "description": "Explore curated collections, page FAQs, blog articles, facility policies and documentation through purpose-built readers."
         }
       ],
-      "setup": "The 22 canonical skills use public HTTPS reads from govisit.ai without a GoVisit API key. Install the complete skill folders, including their JSON contracts. Toolkit files are MIT licensed; hosted access and returned data follow the GoVisit Data Use License. The listing covers the canonical skills, not duplicated plugin copies or the separate Floating Chat application.",
+      "setup": "The 25 listed skills use public HTTPS reads from govisit.ai without a GoVisit API key. Install the complete skill folders, including their JSON contracts. Toolkit files are MIT licensed; hosted access and returned data follow the GoVisit Data Use License. The listing covers the canonical skills except hotel availability search, and not the duplicated plugin copies or the separate Floating Chat application.",
       "workflow_url": "https://suedeai.directory/inhotel-io/govisit-toolkit/",
       "published_at": "2026-11-11T06:00:00Z",
-      "review": "directory/reviews/2026-11-11-govisit.md"
+      "review": "directory/reviews/2026-12-01-govisit.md"
     },
     {
       "id": "resume-tribunal",
@@ -888,12 +910,22 @@
       "name": "ASOScan",
       "kind": "Featured project",
       "repo": "ASOScan/aso-skills",
-      "commit": "026a04de63174b90ec1c14432dd845e86c1d9d6e",
+      "site": "https://asoscan.com/",
+      "links": [
+        { "label": "Skills page", "url": "https://asoscan.com/features/aso-skill" },
+        { "label": "Developer docs", "url": "https://asoscan.com/developers" },
+        { "label": "GitHub organization", "url": "https://github.com/ASOScan" },
+        { "label": "LinkedIn", "url": "https://www.linkedin.com/company/asoscan" },
+        { "label": "YouTube overview", "url": "https://www.youtube.com/watch?v=fX6WGVP2y-A" },
+        { "label": "Instagram", "url": "https://www.instagram.com/aso.scan" },
+        { "label": "TikTok", "url": "https://www.tiktok.com/@aso_scan" }
+      ],
+      "commit": "9981e4e96fd36983dccb1c768191393cdd06a789",
       "license": "MIT \u00b7 source files",
       "review": "directory/reviews/2026-11-17-asoscan.md",
       "headline": "Plan app-store growth with connected ASO research.",
-      "summary": "A nine-skill App Store and Google Play optimization collection covering setup, keywords, competitors, metadata and reviews.",
-      "setup": "Connected research requires ASOScan access and may consume credits. Owners can resolve conflicting credit guidance, use Apple\u2019s 100-byte keyword limit and align metadata score scales.",
+      "summary": "ASOScan is the complete App Store Optimization platform for the App Store and Google Play: keyword research and rank tracking, competitor intelligence, ratings and review analysis, listing audits and recommendations, with AI built into every part. The nine-skill pack brings the same data into Claude Code, Cursor and other AI agents, and ASOScan also runs as an app inside ChatGPT.",
+      "setup": "aso-fundamentals and asoscan-setup work without an API key. The seven data skills require an ASOScan API key, included with every paid plan and the 7-day free trial.",
       "capabilities": [
         {
           "title": "ASO workflows",

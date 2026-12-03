@@ -1,5 +1,5 @@
 {
- "costory-io/costory-finops-mcp-skills/bigquery": {
+ "costory-io/finops-skills/bigquery": {
   "text": "Connect the hosted Costory MCP at https://app-api.costory.io/mcp and complete browser OAuth with a Costory workspace with billing data connected. Installing the skill folder alone does not configure that connection. Follow the publisher's setup for your agent, then install the selected skill below.",
   "source": "https://docs.costory.io/features/mcp"
  },
@@ -35,15 +35,15 @@
   ],
   "source": "https://github.com/anthropics/skills/blob/main/README.md"
  },
- "costory-io/costory-finops-mcp-skills/cost-change-investigation": {
+ "costory-io/finops-skills/cost-change-investigation": {
   "text": "Connect the hosted Costory MCP at https://app-api.costory.io/mcp and complete browser OAuth with a Costory workspace with billing data connected. Installing the skill folder alone does not configure that connection. Follow the publisher's setup for your agent, then install the selected skill below.",
   "source": "https://docs.costory.io/features/mcp"
  },
- "costory-io/costory-finops-mcp-skills/costory-finops": {
+ "costory-io/finops-skills/costory-finops": {
   "text": "Connect the hosted Costory MCP at https://app-api.costory.io/mcp and complete browser OAuth with a Costory workspace with billing data connected. Installing the skill folder alone does not configure that connection. Follow the publisher's setup for your agent, then install the selected skill below.",
   "source": "https://docs.costory.io/features/mcp"
  },
- "costory-io/costory-finops-mcp-skills/virtual-dimensions": {
+ "costory-io/finops-skills/virtual-dimensions": {
   "text": "Connect the hosted Costory MCP at https://app-api.costory.io/mcp and complete browser OAuth with a Costory workspace with billing data connected. Installing the skill folder alone does not configure that connection. Follow the publisher's setup for your agent, then install the selected skill below.",
   "source": "https://docs.costory.io/features/mcp"
  },
@@ -237,6 +237,24 @@
  "inhotel-io/govisit-toolkit/govisit-search-places": {
   "notice": "GoVisit.ai by inHotel Sàrl (inhotel-io). MIT skill files; hosted API access and returned data have separate GoVisit terms.",
   "text": "Published by GoVisit.ai / inHotel Sàrl (inhotel-io). Requires HTTPS access to GoVisit’s hosted public read API; the publisher documents reads without a GoVisit API key. Skill files and bundled resources are MIT-licensed. Hosted service access and returned data follow the separate GoVisit Data Use License and source-specific terms, including attribution, retention and reuse limits. Affiliate/referral, OTA and marketplace uses require a separate agreement. These tools provide published discovery facts, not live prices, booking availability or editing authority. Network and tool permission depend on the assistant. Security scan: not scanned; runtime not independently tested by this directory. Destination-scoped place-name queries have a reported timeout in upstream issue #3; preserve the requested scope rather than silently broadening it.",
+  "source": "https://govisit.ai/en/docs/general/data-use-license",
+  "source_label": "Service and data terms"
+ },
+ "inhotel-io/govisit-toolkit/govisit-get-blog-post": {
+  "notice": "GoVisit.ai by inHotel Sàrl (inhotel-io). MIT skill files; hosted API access and returned data have separate GoVisit terms.",
+  "text": "Published by GoVisit.ai / inHotel Sàrl (inhotel-io). Requires HTTPS access to GoVisit’s hosted public read API; the publisher documents reads without a GoVisit API key. Skill files and bundled resources are MIT-licensed. Hosted service access and returned data follow the separate GoVisit Data Use License and source-specific terms, including attribution, retention and reuse limits. Affiliate/referral, OTA and marketplace uses require a separate agreement. These tools provide published discovery facts, not live prices, booking availability or editing authority. Network and tool permission depend on the assistant. Security scan: not scanned; runtime not independently tested by this directory.",
+  "source": "https://govisit.ai/en/docs/general/data-use-license",
+  "source_label": "Service and data terms"
+ },
+ "inhotel-io/govisit-toolkit/govisit-get-policies": {
+  "notice": "GoVisit.ai by inHotel Sàrl (inhotel-io). MIT skill files; hosted API access and returned data have separate GoVisit terms.",
+  "text": "Published by GoVisit.ai / inHotel Sàrl (inhotel-io). Requires HTTPS access to GoVisit’s hosted public read API; the publisher documents reads without a GoVisit API key. Skill files and bundled resources are MIT-licensed. Hosted service access and returned data follow the separate GoVisit Data Use License and source-specific terms, including attribution, retention and reuse limits. Affiliate/referral, OTA and marketplace uses require a separate agreement. These tools provide published discovery facts, not live prices, booking availability or editing authority. Network and tool permission depend on the assistant. Security scan: not scanned; runtime not independently tested by this directory.",
+  "source": "https://govisit.ai/en/docs/general/data-use-license",
+  "source_label": "Service and data terms"
+ },
+ "inhotel-io/govisit-toolkit/govisit-search-blog-posts": {
+  "notice": "GoVisit.ai by inHotel Sàrl (inhotel-io). MIT skill files; hosted API access and returned data have separate GoVisit terms.",
+  "text": "Published by GoVisit.ai / inHotel Sàrl (inhotel-io). Requires HTTPS access to GoVisit’s hosted public read API; the publisher documents reads without a GoVisit API key. Skill files and bundled resources are MIT-licensed. Hosted service access and returned data follow the separate GoVisit Data Use License and source-specific terms, including attribution, retention and reuse limits. Affiliate/referral, OTA and marketplace uses require a separate agreement. These tools provide published discovery facts, not live prices, booking availability or editing authority. Network and tool permission depend on the assistant. Security scan: not scanned; runtime not independently tested by this directory.",
   "source": "https://govisit.ai/en/docs/general/data-use-license",
   "source_label": "Service and data terms"
  },
@@ -438,5 +456,30 @@
  "aistudio12/socialmediascraper-skills/youtube-video-evidence-brief": {
   "text": "Requires a SocialMediaScraper account with a prepaid USD balance, connected by OAuth to the hosted MCP at https://socialmediascraper.org/mcp or with your own API key. Each data request is charged at that operation's price; the skill checks the quote against a spending cap you set first. It reads public social media data through SocialMediaScraper and does not post, message or sign in to social accounts; each platform's own terms still apply to how you use the results. Skill files are MIT; the SocialMediaScraper service has its own terms. Static review only; no runtime or security scan.",
   "source": "https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/youtube-video-evidence-brief/SKILL.md"
+ },
+ "costory-io/finops-skills/ai-coding-spend-per-developer": {
+  "text": "This standalone MIT skill works without a Costory account or MCP connection. Use Python 3 and the admin credentials for the providers you use. The collector reads Claude Code, Cursor and GitHub Copilot data. Supply seat prices and a team mapping. Codex seats can be supplied by CSV. Keep person-level exports local and share team totals.",
+  "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/ai-coding-spend-per-developer/SKILL.md"
+ },
+ "costory-io/finops-skills/bigquery-cost-audit": {
+  "text": "This standalone MIT skill works without a Costory account or MCP connection. Use the BigQuery console or bq CLI with permission to create query jobs and read regional INFORMATION_SCHEMA views. The four metadata queries can incur query charges. Check region and contract prices before acting on estimates.",
+  "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/bigquery-cost-audit/SKILL.md"
+ },
+ "costory-io/finops-skills/cloud-bill-jump": {
+  "text": "This standalone MIT skill works without a Costory account or MCP connection. Use read access to AWS CUR 2.0 in Athena, GCP billing exports in BigQuery, or a FOCUS export. Query jobs can incur charges. Athena needs a query-results location. Confirm a candidate cause against dated operational evidence.",
+  "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/cloud-bill-jump/SKILL.md"
+ },
+ "costory-io/finops-skills/cost-allocation-audit": {
+  "text": "This standalone MIT skill works without a Costory account or MCP connection. Read a CUR 2.0, GCP billing or FOCUS export. The shell helper prints SELECT queries for your warehouse. Use Python 3 on the exported rows to test first-match ownership rules and review shared costs with their owners.",
+  "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/cost-allocation-audit/SKILL.md"
+ },
+ "costory-io/finops-skills/llm-cost-allocation": {
+  "text": "This standalone MIT skill works without a Costory account or MCP connection. Use Python 3, the relevant provider’s organization admin key, pricing data and an optional team mapping. Prices can come from a local file or a pinned URL. The report labels estimated charges and any reconciliation gap.",
+  "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/llm-cost-allocation/SKILL.md"
+ },
+ "costory-io/finops-skills": {
+  "publisher": "Costory",
+  "text": "Five MIT skills work directly with your billing data and require no Costory account. The four Apache-2.0 workflows in the original Featured review use the hosted Costory MCP and a workspace with billing data connected.",
+  "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/README.md"
  }
 }

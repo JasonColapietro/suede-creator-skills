@@ -107,7 +107,16 @@ test('first-party reports and retained source inventories describe the exact rev
   }
   // The integrated README includes the current catalog and keywords. COPY.md
   // advertises the same count, and LICENSE retains the updated holder.
+  // Strip only the launch branch rule, the Costory redirects and the
+  // 2026-12-01 vercel.app alias redirects to recover the pinned configuration.
+  const originalRoutes = read('vercel.json').split('\n').filter(line =>
+    !line.includes('"review/open-geo-launch-demo"') && !line.includes('/costory-io/costory-finops-mcp-skills/') &&
+    !/"value": "suedeai-(skills|directory)\.vercel\.app"/.test(line)
+  ).join('\n');
+  assert.equal(sha256(originalRoutes), expected['vercel.json']);
   const postPin = {
+    // 2026-12-01: each project's vercel.app alias 308s to its own domain.
+    "vercel.json": "a330fa9eb777a26063bc449dba9a0bc7dddcdea64fbb3aa4472d30996f6b6b05",
     LICENSE: "390c500d0f8982eb7da3e40aa2c69568c633e0bf248ba2e3f00d093afd0706a1",
     "COPY.md": "03a6ccf9b75a44181d56636419515f4862c0b31a950da9de3025a1d814326844",
     // 2026-11-29: the listings block dropped the dead HOL registry entry.

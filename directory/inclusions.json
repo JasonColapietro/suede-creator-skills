@@ -5,7 +5,7 @@
   "appierun/appie-mcp",
   "aws/agent-toolkit-for-aws",
   "browser-use/browser-use",
-  "costory-io/costory-finops-mcp-skills",
+  "costory-io/finops-skills",
   "cwong5/extra-caffeine-mcp",
   "geekflare/geekflare-skills",
   "github/awesome-copilot",
@@ -889,10 +889,15 @@
   "MetcalfSolutions/Satori": [
    "satori"
   ],
-  "costory-io/costory-finops-mcp-skills": [
+  "costory-io/finops-skills": [
+   "ai-coding-spend-per-developer",
    "bigquery",
+   "bigquery-cost-audit",
+   "cloud-bill-jump",
+   "cost-allocation-audit",
    "cost-change-investigation",
    "costory-finops",
+   "llm-cost-allocation",
    "virtual-dimensions"
   ],
   "cwong5/extra-caffeine-mcp": [
@@ -1010,6 +1015,7 @@
    "resume-claim-guard"
   ],
   "inhotel-io/govisit-toolkit": [
+   "govisit-get-blog-post",
    "govisit-get-category-overview",
    "govisit-get-category-section",
    "govisit-get-collection-overview",
@@ -1021,6 +1027,7 @@
    "govisit-get-place-overview",
    "govisit-get-place-section",
    "govisit-get-place-visit-facts",
+   "govisit-get-policies",
    "govisit-get-statistics",
    "govisit-list-category-places",
    "govisit-list-collection-places",
@@ -1029,6 +1036,7 @@
    "govisit-list-destination-highlights",
    "govisit-list-destination-places",
    "govisit-list-related-places",
+   "govisit-search-blog-posts",
    "govisit-search-destinations",
    "govisit-search-documentation",
    "govisit-search-places"
@@ -1203,11 +1211,10 @@
   "MetcalfSolutions/Satori": [
    ".agents/skills/satori"
   ],
-  "costory-io/costory-finops-mcp-skills": [
-   "plugins/costory/skills/bigquery",
-   "plugins/costory/skills/cost-change-investigation",
-   "powers/costory/skills/costory-finops",
-   "plugins/costory/skills/virtual-dimensions"
+  "costory-io/finops-skills": [
+   "plugins/costory/skills",
+   "powers/costory/skills",
+   "plugins/finops-skills/skills"
   ],
   "JasonColapietro/suede-creator-skills": [
    "skills"
@@ -1251,13 +1258,13 @@
   ]
  },
  "citations": {
-  "costory-io/costory-finops-mcp-skills": [
+  "costory-io/finops-skills": [
    {
     "source": "TensorBlock/awesome-mcp-servers",
-    "commit": "9d8b67f2f48143e3576452a30fbe0a6b1a51e1a6",
+    "commit": "2abde3a2e2526296ad973e59ff17bcf376841fbc",
     "path": "docs/cloud-platforms--services.md",
     "target": "https://github.com/costory-io/costory-finops-mcp-skills",
-    "verified_at": "2026-10-22"
+    "verified_at": "2026-12-01"
    }
   ]
  },
@@ -1282,6 +1289,7 @@
    "."
   ],
   "inhotel-io/govisit-toolkit": [
+   "skills/govisit-get-blog-post",
    "skills/govisit-get-category-overview",
    "skills/govisit-get-category-section",
    "skills/govisit-get-collection-overview",
@@ -1293,6 +1301,7 @@
    "skills/govisit-get-place-overview",
    "skills/govisit-get-place-section",
    "skills/govisit-get-place-visit-facts",
+   "skills/govisit-get-policies",
    "skills/govisit-get-statistics",
    "skills/govisit-list-category-places",
    "skills/govisit-list-collection-places",
@@ -1301,6 +1310,7 @@
    "skills/govisit-list-destination-highlights",
    "skills/govisit-list-destination-places",
    "skills/govisit-list-related-places",
+   "skills/govisit-search-blog-posts",
    "skills/govisit-search-destinations",
    "skills/govisit-search-documentation",
    "skills/govisit-search-places"
@@ -1328,6 +1338,17 @@
    "skills/kling-ai",
    "skills/kling-ai-generate-image",
    "skills/kling-ai-generate-video"
+  ],
+  "costory-io/finops-skills": [
+   "plugins/costory/skills/bigquery",
+   "plugins/costory/skills/cost-change-investigation",
+   "powers/costory/skills/costory-finops",
+   "plugins/costory/skills/virtual-dimensions",
+   "plugins/finops-skills/skills/ai-coding-spend-per-developer",
+   "plugins/finops-skills/skills/bigquery-cost-audit",
+   "plugins/finops-skills/skills/cloud-bill-jump",
+   "plugins/finops-skills/skills/cost-allocation-audit",
+   "plugins/finops-skills/skills/llm-cost-allocation"
   ]
  },
  "install_contexts": {
@@ -1357,6 +1378,51 @@
    ],
    "source": "https://github.com/klingai-tech/claude-plugin/blob/5f666eb73567a40db598db54627b99324341ccd2/.mcp.json",
    "note": "Full plugin required; image and video skills inherit the core Global OAuth MCP connection."
+  },
+  "costory-io/finops-skills/ai-coding-spend-per-developer": {
+   "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/ai-coding-spend-per-developer/SKILL.md",
+   "note": "Use Python 3 and the admin credentials for the providers you use. The collector reads Claude Code, Cursor and GitHub Copilot data. Supply seat prices and a team mapping. Codex seats can be supplied by CSV. Keep person-level exports local and share team totals.",
+   "env_read": [
+    "ANTHROPIC_ADMIN_KEY",
+    "CURSOR_ADMIN_KEY",
+    "GITHUB_TOKEN"
+   ],
+   "hosts": [
+    "api.anthropic.com",
+    "api.cursor.com",
+    "api.github.com"
+   ]
+  },
+  "costory-io/finops-skills/bigquery-cost-audit": {
+   "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/bigquery-cost-audit/SKILL.md",
+   "note": "Use the BigQuery console or bq CLI with permission to create query jobs and read regional INFORMATION_SCHEMA views. The four metadata queries can incur query charges. Check region and contract prices before acting on estimates.",
+   "net": true
+  },
+  "costory-io/finops-skills/cloud-bill-jump": {
+   "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/cloud-bill-jump/SKILL.md",
+   "note": "Use read access to AWS CUR 2.0 in Athena, GCP billing exports in BigQuery, or a FOCUS export. Query jobs can incur charges. Athena needs a query-results location. Confirm a candidate cause against dated operational evidence.",
+   "net": true
+  },
+  "costory-io/finops-skills/cost-allocation-audit": {
+   "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/cost-allocation-audit/SKILL.md",
+   "note": "Read a CUR 2.0, GCP billing or FOCUS export. The shell helper prints SELECT queries for your warehouse. Use Python 3 on the exported rows to test first-match ownership rules and review shared costs with their owners."
+  },
+  "costory-io/finops-skills/llm-cost-allocation": {
+   "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/plugins/finops-skills/skills/llm-cost-allocation/SKILL.md",
+   "note": "Use Python 3, the relevant provider’s organization admin key, pricing data and an optional team mapping. Prices can come from a local file or a pinned URL. The report labels estimated charges and any reconciliation gap.",
+   "env_read": [
+    "ANTHROPIC_ADMIN_KEY",
+    "OPENAI_ADMIN_KEY"
+   ]
   }
+ },
+ "repository_aliases": {
+  "costory-io/costory-finops-mcp-skills": "costory-io/finops-skills"
+ },
+ "original_claim_paths": {
+  "costory-io/finops-skills/bigquery": "costory-io/costory-finops-mcp-skills/bigquery",
+  "costory-io/finops-skills/cost-change-investigation": "costory-io/costory-finops-mcp-skills/cost-change-investigation",
+  "costory-io/finops-skills/costory-finops": "costory-io/costory-finops-mcp-skills/costory-finops",
+  "costory-io/finops-skills/virtual-dimensions": "costory-io/costory-finops-mcp-skills/virtual-dimensions"
  }
 }

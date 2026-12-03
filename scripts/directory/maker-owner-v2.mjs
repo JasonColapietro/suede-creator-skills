@@ -52,7 +52,7 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
     || typeof store?.transact !== 'function' || typeof isModerator !== 'function') return null;
   const targets = new Map();
   for (const item of projects) {
-    if (item?.status === 'pending') continue;
+    if (item?.claims === false) continue;
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item?.id ?? '') || targets.has(item.id)) throw new Error('Invalid or duplicate maker listing ID');
     targets.set(item.id, Object.freeze({ id: item.id, kind: item.kind === 'skill' ? 'skill' : 'featured', name: item.name || item.id, repo: item.canonical_repo || item.repo || '', website: item.site || '', reviewUrl: /^directory\/reviews\/[a-zA-Z0-9._-]+\.md$/.test(item.review || '')
       ? 'https://github.com/JasonColapietro/suede-creator-skills/blob/main/' + item.review : null }));
@@ -80,11 +80,26 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
     if (!githubId(fact.owner?.id) || !['User', 'Organization'].includes(fact.owner.type)) return deny('ownership_not_verified');
     return fact;
   };
-  const claimant = async (listing, user, fact) => {
-    if (fact.owner.type === 'User') return fact.owner.id === user;
-    return typeof hasReviewedClaim === 'function' && await hasReviewedClaim({
-      listingId: listing.id, userId: user, repositoryId: fact.id, ownerId: fact.owner.id,
-    }) === true;
+  const claimStatus = async (listing, user, fact, ownerSession = null) => {
+    if (fact.owner.type === 'User') return fact.owner.id === user ? 'current' : 'stale';
+    const record = { listingId: listing.id, userId: user, repositoryId: fact.id, ownerId: fact.owner.id };
+    if (typeof store.orgClaimStatus !== 'function') {
+      return typeof hasReviewedClaim === 'function' && await hasReviewedClaim(record) === true ? 'current' : 'stale';
+    }
+    const proof = await store.orgClaimStatus(record);
+    if (proof === 'reviewed') return 'current';
+    if (proof === 'revoked') return 'stale';
+    if (proof === 'provider_denied') return ownerSession ? 'unavailable' : 'stale';
+    if (proof === 'expired' || proof === 'missing') return 'unavailable';
+    if (proof !== 'github_admin') throw new Error('Invalid organization claim status');
+    // Background review and export use durable evidence. Private owner actions
+    // also require the same GitHub proof on the session making the request.
+    if (!ownerSession || await github.sessionOrgAdmin?.(ownerSession.session, record) === true) return 'current';
+    return 'unavailable';
+  };
+  const requireOwner = async (session, listing, user, fact) => {
+    const status = await claimStatus(listing, user, fact, { session });
+    if (status !== 'current') return deny(status === 'unavailable' ? 'organization_verification_required' : 'ownership_not_verified');
   };
   const currentRepository = async (listing,bound) => {
     try { return await repository(listing,bound); } catch (error) {
@@ -103,12 +118,12 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
     if (editVersion(state)!==expected) return deny('edit_conflict');
   };
   const repoForClaim = async listing => repository(listing,(await read(listing.id)).state);
-  const inspect = async (listing, state) => {
+  const inspect = async (listing, state, ownerSession = null) => {
     if (!state) return { ownership:'unclaimed' };
     const fact = await currentRepository(listing,state);
     if (!fact || fact.id!==state.repoId) return {ownership:'unavailable'};
-    if (!activeOwner(state,state.owner,fact) || !(await claimant(listing,state.owner,fact))) return {ownership:'stale',fact};
-    return {ownership:'current',fact};
+    if (!activeOwner(state,state.owner,fact)) return {ownership:'stale',fact};
+    return { ownership: await claimStatus(listing, state.owner, fact, ownerSession), fact };
   };
   const bind = (listingId, user, fact) => store.transact(listingId, state => {
     if (state && !activeOwner(state, user, fact)) return deny('listing_already_claimed');
@@ -119,10 +134,21 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
   });
 
   return {
+    async organizationTarget(listingId) {
+      const listing = targets.get(listingId);
+      if (!listing) return deny('listing_not_found');
+      const { state } = await read(listingId);
+      const fact = await repository(listing, state);
+      const organization = fact.owner.login;
+      if (state && state.repoId !== fact.id) return deny('ownership_not_verified');
+      if (fact.owner.type !== 'Organization' || typeof organization !== 'string' || !/^[a-z0-9][a-z0-9-]*$/i.test(organization)
+        || !/^[\w.-]+\/[\w.-]+$/.test(fact.full_name) || fact.full_name.split('/')[0].toLowerCase() !== organization.toLowerCase()) return deny('ownership_not_verified');
+      return { listingId, repositoryId: fact.id, ownerId: fact.owner.id, organization };
+    },
     async get(session, listingId) {
       const { user, listing } = await context(session, listingId);
       const initial = await read(listingId);
-      const check = initial.state?.owner===user ? await inspect(listing,initial.state) : null;
+      const check = initial.state?.owner===user ? await inspect(listing,initial.state,{session}) : null;
       const latest = await read(listingId), state=latest.state;
       const claimed = Boolean(check?.ownership==='current' && initial.version===latest.version && activeOwner(state,user,check.fact));
       return { listing, claimed, editVersion:claimed ? editVersion(state) : null, form: blank(), canWithdraw: Boolean(claimed && state.approved?.profile), requests: claimed ? requestList(state) : [], moderator: !claimed && await isModerator(user) === true && state?.owner !== user, revision: claimed ? state.revision : null };
@@ -130,13 +156,13 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
     async claim(session, listingId) {
       const { user, listing } = await context(session, listingId);
       const fact = await repoForClaim(listing);
-      if (!(await claimant(listing, user, fact))) return deny('ownership_not_verified');
+      await requireOwner(session, listing, user, fact);
       return bind(listingId, user, fact);
     },
     async submit(session, listingId, input, expected) {
       const { user, listing } = await context(session, listingId);
       const fact = await repoForClaim(listing);
-      if (!(await claimant(listing, user, fact))) return deny('ownership_not_verified');
+      await requireOwner(session, listing, user, fact);
       return store.transact(listingId, state => {
         if (!activeOwner(state, user, fact)) return deny('ownership_not_verified');
         expectEdit(state,expected);
@@ -149,7 +175,7 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
     async withdraw(session, listingId, expected) {
       const {user,listing}=await context(session,listingId);
       const fact=await repoForClaim(listing);
-      if (!(await claimant(listing,user,fact))) return deny('ownership_not_verified');
+      await requireOwner(session, listing, user, fact);
       return store.transact(listingId,state=>{
         if (!activeOwner(state,user,fact)) return deny('ownership_not_verified');
         expectEdit(state,expected);
@@ -171,7 +197,7 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
       const current=await inspect(listing,snapshot.state);
       if(current.ownership!=='stale') return deny('recovery_conflict');
       const {fact}=current;
-      if(!(await claimant(listing,body.nominee,fact))) return deny('ownership_not_verified');
+      if (await claimStatus(listing, body.nominee, fact) !== 'current') return deny('ownership_not_verified');
       const version=nextSequence(snapshot.state);
       const next={owner:body.nominee,repoId:fact.id,githubOwnerId:fact.owner.id,githubOwnerType:fact.owner.type,
         sequence:version,editVersion:version,revision:null,approved:null};
@@ -203,7 +229,7 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
     async ask(session, listingId, body) {
       const { user, listing } = await context(session, listingId);
       const fact = await repoForClaim(listing);
-      if (!(await claimant(listing,user,fact))) return deny('ownership_not_verified');
+      await requireOwner(session, listing, user, fact);
       if (!exactObject(body,['kind','note']) || !requestKinds.includes(body.kind)) return deny('invalid_request');
       const note = noteText(body.note);
       return store.transact(listingId, state => {
@@ -222,7 +248,7 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
       const owner = await store.transact(listingId, state => ({result:state?.owner}));
       if (owner === user) return deny('self_review_forbidden');
       const fact = await repoForClaim(listing);
-      if (!githubId(owner) || !(await claimant(listing,owner,fact))) return deny('stale_request');
+      if (!githubId(owner) || await claimStatus(listing, owner, fact) !== 'current') return deny('stale_request');
       return store.transact(listingId, state => {
         const item=state?.requests?.[body.kind];
         if (!activeOwner(state,owner,fact) || !item || item.status !== 'pending' || item.version !== body.version) return deny('stale_request');
@@ -251,7 +277,7 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
       if (!['approve', 'reject'].includes(decision)) return deny('invalid_decision');
       const fact = await repoForClaim(listing);
       const owner = await store.transact(listingId, state => ({ result: state?.owner ?? null }));
-      if (!githubId(owner) || !(await claimant(listing, owner, fact))) return deny('stale_revision');
+      if (!githubId(owner) || await claimStatus(listing, owner, fact) !== 'current') return deny('stale_revision');
       if (owner === user) return deny('self_review_forbidden');
       return store.transact(listingId, state => {
         if (!state?.revision || !activeOwner(state, owner, fact) || state.revision.status !== 'pending' || state.revision.version !== version) {

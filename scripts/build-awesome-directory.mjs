@@ -333,6 +333,7 @@ ${p.commands.join('\n')}
 ` : p.skills ? `\nAccepted scope: **${p.skills.length} skills**. Follow each linked skill’s individual setup instructions.\n` : ''}
 ${[
   p.site ? link('Website', p.site) : '',
+  ...(p.links || []).map((item) => link(item.label, item.url.replaceAll('(', '%28').replaceAll(')', '%29'))),
   p.repo ? link('Repository', github(p.repo)) : '',
   isPending(p) ? `**${md(PENDING_LABEL)}**` : link('Intake review', `../${p.review}`),
   p.repo ? link(`${isPending(p) ? 'Source at' : 'Reviewed source'} ${p.commit.slice(0, 7)}`, `${github(p.repo)}/tree/${p.commit}`) : '',
