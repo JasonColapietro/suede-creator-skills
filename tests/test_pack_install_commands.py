@@ -29,6 +29,7 @@ class PackInstallCommands(unittest.TestCase):
 
     def test_readmes_install_exactly_the_named_skills_from_the_central_repository(self):
         packs = {"open-geo": OPEN_GEO, "rea": ["suede-reverse-engineer-anyone", "suede-app-rea"]}
+        catalog = (ROOT / "docs/skills/index.html").read_text()
         for pack, expected in packs.items():
             with self.subTest(pack=pack):
                 readme = (ROOT / "packs" / pack / "README.md").read_text()
@@ -37,6 +38,9 @@ class PackInstallCommands(unittest.TestCase):
                 self.assertEqual(args[:5], ["npx", "--yes", "skills@1.9.1", "add", "JasonColapietro/suede-creator-skills"])
                 selected = [name for flag, name in zip(args, args[1:]) if flag == "--skill"]
                 self.assertCountEqual(selected, expected)
+                guide = f"https://github.com/JasonColapietro/suede-creator-skills/tree/main/packs/{pack}#install"
+                [link] = re.findall(rf'<a href="{re.escape(guide)}">(.*?)</a>', catalog, re.DOTALL)
+                self.assertIn(f'<span class="pack-skill-count">{len(selected)} skills ↗</span>', link)
                 for name in selected:
                     manifest = (ROOT / "skills" / name / "SKILL.md").read_text()
                     self.assertIn(f"\nname: {name}\n", manifest)
