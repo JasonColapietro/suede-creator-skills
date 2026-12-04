@@ -153,13 +153,6 @@
     }
     .nav-links a:hover { color: var(--cream); }
     .nav-links a[aria-current="page"] { color: var(--gold); }
-    .nav-cta {
-      border: 1px solid var(--gold); border-radius: 4px;
-      padding: 8px 16px !important; color: var(--cream) !important;
-      background: rgba(200, 169, 110, 0.08);
-    }
-    .nav-cta:hover { background: rgba(200, 169, 110, 0.16); }
-
     /* padding-top only: the shorthand here used to reset .shell's 40px side
        padding, leaving the whole hero block 40px left of every section below. */
     .page-head { padding-top: 88px; }
@@ -539,12 +532,6 @@
     ::selection { background: #c8a96e; color: #080808; }
     html { scrollbar-color: #2e2c28 #0a0a0a; }
 
-    /* Cracked Devs tab: the one hot door in the nav */
-    .nav-cracked, .nav-links a.nav-cracked { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #c6625a; border: 1px solid rgba(198, 98, 90, 0.45); border-radius: 3px; padding: 4px 9px; background: rgba(139, 26, 26, 0.1); white-space: nowrap; animation: cracked-breathe 2.8s ease-in-out infinite; }
-    .nav-cracked:hover { color: #ffb3ab; border-color: #c6625a; }
-    @keyframes cracked-breathe { 0%, 100% { box-shadow: 0 0 0 rgba(198, 98, 90, 0); } 50% { box-shadow: 0 0 14px rgba(198, 98, 90, 0.35); } }
-    @media (prefers-reduced-motion: reduce) { .nav-cracked { animation: none; } }
-
     /* ============================================================
        Polish pass: material, depth, motion, ledger index, sticky toolbar.
        Grouped after the display retune so nothing above re-wins the cascade.
@@ -818,115 +805,57 @@
       .reveal, .reveal-group > .cell, .lanemap-bar, .to-top, .nav { transition: none; }
     }
   </style>
-  <link rel="preload" href="../assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../assets/fonts/fraunces-var-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/skills-premium.css">
-  <link rel="preload" href="../assets/fonts/bricolage-grotesque-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/skills-fly.css">
+  <link rel="stylesheet" href="../assets/directory.css">
+  <link rel="stylesheet" href="../assets/workflow-builder.css">
+  <link rel="stylesheet" href="../assets/pack-catalog.css">
+  <link rel="stylesheet" href="../assets/pack-masthead.css">
+  <script src="../assets/pack-matrix.js" defer></script>
 </head>
-<body class="skills-catalog premium-skills skills-fly">
+<body class="skills-catalog pack-catalog">
 <a class="skip-link" href="#main">Skip to content</a>
-<div class="noise-overlay" aria-hidden="true"></div>
 
 
-<nav class="nav" aria-label="Main navigation">
-  <div class="shell nav-inner">
+
+<header class="nav">
+  <nav class="shell nav-inner" aria-label="Main navigation">
     <a href="../" class="nav-logo" aria-label="Suede Skills home">
-      <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" width="28" height="28" onerror="this.style.display='none'">
+      <img src="../assets/suede-ai-logo-transparent.webp" alt="" width="28" height="28">
       <span class="nav-logo-wordmark">Suede <span>Skills</span></span>
     </a>
+    <a class="gh-star gh-star--nav" href="https://github.com/JasonColapietro/suede-creator-skills" target="_blank" rel="noopener" aria-label="Star JasonColapietro/suede-creator-skills on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="gh-star-icon" width="14" height="14"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg><span class="nav-star-label">Star</span><span class="gh-star-count" data-star-count hidden></span></a>
     <details class="nav-disclosure" open>
-      <summary class="nav-hamburger" aria-label="Open navigation menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </summary>
+      <summary class="nav-hamburger" aria-label="Open navigation menu"><span></span><span></span><span></span></summary>
       <div class="nav-links">
-      <a href="../">Home</a>
-      <a href="./" aria-current="page">Skills</a>
-      <a href="../directory/">Directory</a>
-      <a href="#changelog">Changelog</a>
-      <a href="../guide.html">Guide</a>
-      <a href="../book/">Book</a>
-      <a href="../blog/">Blog</a>
-      <a href="../copy.html">Copy Bank</a>
-      <a href="../cracked.html" class="nav-cracked">Cracked Devs</a>
-      <a class="nav-star" href="https://github.com/JasonColapietro/suede-creator-skills" target="_blank" rel="noopener" aria-label="Star JasonColapietro/suede-creator-skills on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="nav-star-icon"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg><span class="nav-star-label">Star</span><span class="nav-star-count" data-star-count hidden></span></a>
-      <a href="../plugins.html" class="nav-cta">Install</a>
-    </div>
+        <a href="./" aria-current="page">Skills</a>
+        <a href="#packs">Packs</a>
+        <a href="https://suedeai.directory/">Directory</a>
+        <details class="directory-more">
+          <summary>More <span aria-hidden="true">▾</span></summary>
+          <div class="directory-more-panel">
+            <a href="../">Home</a><a href="../guide.html">Guide</a><a href="../book/">Book</a>
+            <a href="../blog/">Blog</a><a href="../copy.html">Copy Bank</a><a href="#changelog">Changelog</a>
+          </div>
+        </details>
+        <a href="../cracked.html" class="nav-cracked">Cracked Devs</a>
+        <a href="../plugins.html" class="nav-cta">Install skills</a>
+      </div>
     </details>
-  </div>
-</nav>
+  </nav>
+</header>
 
 <main id="main" tabindex="-1">
-  <div class="shell page-head">
-    <p class="eyebrow">The Suede Skills catalog</p>
-    <h1>A workflow for your <em class="hero-risk">next move</em>.</h1>
-    <div class="hero-band">
-      <div class="hero-band-text">
-    <p class="lead">Find a workflow for search visibility, conversion, or business operations. Bring your page, product, or business brief; each skill explains the inputs it needs and the work it returns.</p>
-
-    <a id="hero-shiplog" data-status="prepared" href="#changelog" aria-label="Ship log. Prepared Nov 14 &middot; base 181d91f Public page audits with bounded network requests 695 commits &middot; 28 weeks &middot; read the full ship log -&gt;. Jump to the changelog.">
-      <span class="hero-spark" aria-hidden="true">
-        <span style="height:8%"></span>
-        <span style="height:0%"></span>
-        <span style="height:2%"></span>
-        <span style="height:3%"></span>
-        <span style="height:100%"></span>
-        <span style="height:37%"></span>
-        <span style="height:51%"></span>
-        <span style="height:43%"></span>
-        <span style="height:45%"></span>
-        <span style="height:22%"></span>
-        <span style="height:37%"></span>
-        <span style="height:66%"></span>
-        <span style="height:37%"></span>
-        <span style="height:46%"></span>
-        <span style="height:17%"></span>
-        <span style="height:57%"></span>
-        <span style="height:28%"></span>
-        <span style="height:8%"></span>
-        <span style="height:0%"></span>
-        <span style="height:22%"></span>
-        <span style="height:11%"></span>
-        <span style="height:77%"></span>
-        <span style="height:69%"></span>
-        <span style="height:65%"></span>
-        <span style="height:52%"></span>
-        <span style="height:31%"></span>
-        <span style="height:57%"></span>
-        <span style="height:82%"></span>
-      </span>
-      <span class="hero-shiplog-text">
-        <span class="hero-shiplog-top">Prepared Nov 14 <b>&middot; base 181d91f</b></span>
-        <span class="hero-shiplog-title">Public page audits with bounded network requests</span>
-        <span class="hero-shiplog-more">695 commits &middot; 28 weeks &middot; read the full ship log -&gt;</span>
-      </span>
-    </a>
-
+  <div class="shell pack-intro">
+    <header class="directory-hero home-masthead">
+      <div>
+        <h1><span class="home-wordmark">Suede</span> <span class="home-directory-name">Skills Catalog</span></h1>
+        <p class="home-headline">Find your next skill. <span>Choose your pack.</span></p>
+        <p class="lead">Browse Suede’s open-source skills for Claude Code, Codex and other agents. Install a single workflow or get a focused pack for search visibility or reverse engineering.</p>
+        <div class="home-actions"><a class="button" href="#catalog">Browse skills</a><a href="#packs">Explore packs</a></div>
       </div>
-      <details class="hero-band-term premium-install"><summary>Install the pack</summary>
-    <div class="term">
-      <div class="term-bar">
-        <span class="term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-        <b>claude code &middot; install the pack</b>
-      </div>
-      <div class="term-body">
-        <pre class="term-code" id="install-code"><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills
-<span class="prompt">$</span> /plugin install suede-skills@suede<span class="term-cursor" aria-hidden="true"></span></pre>
-        <button class="term-copy" type="button" data-copy aria-label="Copy install commands">Copy</button>
-      </div>
-    </div>
-    <p class="term-note">Codex installs the same pack natively with <code>codex plugin add suede-skills@suede-codex</code>; Cursor, Copilot, and Windsurf install through the skills CLI. Every path is on the <a href="../plugins.html">install page</a>, and every folder is readable first on <a href="https://github.com/JasonColapietro/suede-creator-skills" target="_blank" rel="noopener">★ Star Suede Skills on GitHub</a>.</p>
-      </details>
-    </div>
-
-    <div class="lanemap reveal">
-      <details class="premium-map" open><summary>Skills by specialty</summary>
-      <div class="lanemap-head">
-        <span class="lanemap-title">Where the weight sits</span>
-        <span class="lanemap-hint">Jump to a specialty</span>
-      </div>
+      <figure class="hero-figure home-snapshot pack-snapshot">
+        <figcaption><strong data-pack-total></strong> skills by specialty</figcaption>
+        <div class="pack-matrix" data-pack-matrix aria-hidden="true"></div>
+        <div class="pack-fallback">
       <div class="lanemap-scroll"><svg class="lanemap-svg" viewBox="0 0 1000 228" role="img" aria-labelledby="lanemap-t lanemap-d" xmlns="http://www.w3.org/2000/svg">
         <title id="lanemap-t">Skills per specialty</title>
         <desc id="lanemap-d">Ship 14, Craft 11, Get found 22, Demand channels 9, Revenue and retention 12, Strategy and rights 12.</desc>
@@ -970,29 +899,27 @@
           </a>
         </g>
       </svg></div>
-      </details>
-      <nav class="lanemap-jump" aria-label="Jump to a catalog specialty">
-        <a href="#spec-ship">Ship</a>
-        <a href="#spec-craft">Craft</a>
-        <a href="#spec-found">Get found</a>
-        <a href="#spec-demand">Demand channels</a>
-        <a href="#spec-revenue">Revenue &amp; retention</a>
-        <a href="#spec-position">Strategy &amp; rights</a>
-      </nav>
-    </div>
+        </div>
+        <nav class="pack-legend" aria-label="Jump to a catalog specialty">
+          <a href="#spec-ship"><i data-specialty="ship" aria-hidden="true"></i>Ship</a>
+          <a href="#spec-craft"><i data-specialty="craft" aria-hidden="true"></i>Craft</a>
+          <a href="#spec-found"><i data-specialty="found" aria-hidden="true"></i>Get found</a>
+          <a href="#spec-demand"><i data-specialty="demand" aria-hidden="true"></i>Demand channels</a>
+          <a href="#spec-revenue"><i data-specialty="revenue" aria-hidden="true"></i>Revenue &amp; retention</a>
+          <a href="#spec-position"><i data-specialty="position" aria-hidden="true"></i>Strategy &amp; rights</a>
+        </nav>
+      </figure>
+    </header>
   </div>
 
-
-
   <section class="shell" aria-labelledby="catalog">
-    <h2 id="catalog">Every skill, by specialty.</h2>
-    <details class="premium-catalog-notes"><summary>About the pack and its six specialties</summary>
-    <p class="lead">Choose a workflow for search visibility, customer acquisition, conversion, or business operations. Each skill is a plain-Markdown <code>SKILL.md</code> file you can inspect before your agent runs it. <strong>Six specialities:</strong> ship (14), craft (11), get found (22), demand channels (9), revenue &amp; retention (12), and strategy &amp; rights (12). Each splits into sub-lanes, and every row links to its deep docs and its source folder on GitHub. Bring your own page, product, or business brief.</p>
-    <p class="section-sub">Six specialities, each split into lanes. A row opens the skill's docs page; the folder link beside it opens the source on GitHub, so you can read the workflow before you install it.</p>
-    </details>
-
-    <div class="catalog-bar-sentinel" aria-hidden="true"></div>
-    <div class="catalog-bar catalog-filter" hidden>
+    <div class="catalog-filter directory-start">
+      <div class="workflow-builder">
+        <div class="workflow-intro">
+          <h2 id="catalog">Find a skill</h2>
+          <p>Search by task, skill name, or the outcome you want.</p>
+        </div>
+        <div class="pack-search-controls" hidden>
       <div class="filter-field">
         <label class="filter-label" for="catalog-search">Filter</label>
         <svg class="filter-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg>
@@ -1001,6 +928,40 @@
         <button class="filter-clear" type="button" aria-label="Clear the filter" hidden>&times;</button>
       </div>
       <span class="filter-count" id="filter-count" aria-live="polite">All skills</span>
+
+        </div>
+        <noscript><p><a href="#spec-ship">Browse all skills by specialty</a></p></noscript>
+      </div>
+      <section id="packs" class="home-topics pack-list" aria-labelledby="pack-heading">
+        <h3 id="pack-heading">Browse by pack</h3>
+        <ul>
+          <li><a href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/packs/open-geo#install"><span><strong>Open GEO</strong><small>Technical SEO, AI search and answer visibility</small></span><span class="pack-skill-count">23 skills ↗</span></a></li>
+          <li><a href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/packs/rea#install"><span><strong>REA</strong><small>Growth research and mobile app analysis</small></span><span class="pack-skill-count">2 skills ↗</span></a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="catalog-tools">
+      <details class="premium-install"><summary>Install the pack</summary>
+    <div class="term">
+      <div class="term-bar">
+        <span class="term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+        <b>claude code &middot; install the pack</b>
+      </div>
+      <div class="term-body">
+        <pre class="term-code" id="install-code"><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills
+<span class="prompt">$</span> /plugin install suede-skills@suede<span class="term-cursor" aria-hidden="true"></span></pre>
+        <button class="term-copy" type="button" data-copy aria-label="Copy install commands">Copy</button>
+      </div>
+    </div>
+    <p class="term-note">Codex installs the same pack natively with <code>codex plugin add suede-skills@suede-codex</code>; Cursor, Copilot, and Windsurf install through the skills CLI. Every path is on the <a href="../plugins.html">install page</a>, and every folder is readable first on <a href="https://github.com/JasonColapietro/suede-creator-skills" target="_blank" rel="noopener">★ Star Suede Skills on GitHub</a>.</p>
+      </details>
+    <details class="premium-catalog-notes"><summary>About the pack and its six specialties</summary>
+    <p class="lead">Choose a workflow for search visibility, customer acquisition, conversion, or business operations. Each skill is a plain-Markdown <code>SKILL.md</code> file you can inspect before your agent runs it. <strong>Six specialities:</strong> ship (14), craft (11), get found (22), demand channels (9), revenue &amp; retention (12), and strategy &amp; rights (12). Each splits into sub-lanes, and every row links to its deep docs and its source folder on GitHub. Bring your own page, product, or business brief.</p>
+    <p class="section-sub">Six specialities, each split into lanes. A row opens the skill's docs page; the folder link beside it opens the source on GitHub, so you can read the workflow before you install it.</p>
+    </details>
+    </div>
+    <div class="catalog-bar-sentinel" aria-hidden="true"></div>
+    <div class="catalog-bar">
       <nav class="catalog-chips" aria-label="Catalog specialties">
         <a href="#spec-ship">Ship</a>
         <a href="#spec-craft">Craft</a>
@@ -1262,6 +1223,43 @@
   </section>
 
   <section class="shell" id="changelog" aria-labelledby="changelog-headline">
+    <a id="hero-shiplog" data-status="prepared" href="#changelog" aria-label="Ship log. Prepared Nov 14 &middot; base 181d91f Public page audits with bounded network requests 695 commits &middot; 28 weeks &middot; read the full ship log -&gt;. Jump to the changelog.">
+      <span class="hero-spark" aria-hidden="true">
+        <span style="height:8%"></span>
+        <span style="height:0%"></span>
+        <span style="height:2%"></span>
+        <span style="height:3%"></span>
+        <span style="height:100%"></span>
+        <span style="height:37%"></span>
+        <span style="height:51%"></span>
+        <span style="height:43%"></span>
+        <span style="height:45%"></span>
+        <span style="height:22%"></span>
+        <span style="height:37%"></span>
+        <span style="height:66%"></span>
+        <span style="height:37%"></span>
+        <span style="height:46%"></span>
+        <span style="height:17%"></span>
+        <span style="height:57%"></span>
+        <span style="height:28%"></span>
+        <span style="height:8%"></span>
+        <span style="height:0%"></span>
+        <span style="height:22%"></span>
+        <span style="height:11%"></span>
+        <span style="height:77%"></span>
+        <span style="height:69%"></span>
+        <span style="height:65%"></span>
+        <span style="height:52%"></span>
+        <span style="height:31%"></span>
+        <span style="height:57%"></span>
+        <span style="height:82%"></span>
+      </span>
+      <span class="hero-shiplog-text">
+        <span class="hero-shiplog-top">Prepared Nov 14 <b>&middot; base 181d91f</b></span>
+        <span class="hero-shiplog-title">Public page audits with bounded network requests</span>
+        <span class="hero-shiplog-more">695 commits &middot; 28 weeks &middot; read the full ship log -&gt;</span>
+      </span>
+    </a>
     <div class="clog-grid">
       <div class="clog-rail reveal">
         <h2 id="changelog-headline">Changelog. Straight from main.</h2>
@@ -1657,7 +1655,7 @@
   })();
 </script>
 <script>
-  // Catalog toolbar. Progressive enhancement: without JS the bar stays hidden
+  // Catalog search. Progressive enhancement: without JS the input stays hidden
   // and the catalog renders as the full plain list. With JS: rows filter live
   // on name + description (every term must match), matches are highlighted,
   // empty lanes and specialties collapse, the query round-trips through ?q=,
@@ -1808,7 +1806,7 @@
     try { initial = new URLSearchParams(window.location.search).get("q") || ""; } catch (err) {}
     if (initial) input.value = initial;
     apply(false);
-    bar.hidden = false;
+    bar.querySelector(".pack-search-controls").hidden = false;
     document.body.classList.add("catalog-filter-ready");
   })();
 </script>
