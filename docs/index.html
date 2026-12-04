@@ -688,6 +688,63 @@
           "url": "https://skills.suedeai.ai/skills/suede-app-rea.html"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://skills.suedeai.ai/#faq",
+      "isPartOf": {
+        "@id": "https://skills.suedeai.ai/#website"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are Agent Skills?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agent Skills are SKILL.md folders that Claude Code and OpenAI Codex load on demand to follow a documented workflow. An installed skill costs your context its name and its description, and the body loads only when a request matches it, so the pack sits cheap and runs narrow. Original work in this pack is MIT licensed, and adapted components retain their upstream notices, including BSD-3-Clause terms for Graph of Thoughts. Every folder is plain Markdown you can read before you install it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I install the pack?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Claude Code, run /plugin marketplace add JasonColapietro/suede-creator-skills, then /plugin install suede-skills@suede. In Codex, run codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main, then codex plugin add suede-skills@suede-codex. The direct Codex skill installer remains available for one selected skill. Full paths live on the install page. Start with suede-seo-audit to review a page and get prioritized fixes, or suede-product-marketing to document your audience and positioning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with both Claude Code and Codex?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Each skill is a standard SKILL.md folder. Claude Code and Codex both install the full pack through their native plugin marketplaces. Cursor, Copilot, Windsurf, and other agents that read skills take the same pack through one npx skills add command; direct folder and single-skill installs remain available."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to run?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The skills inspect local files and pages and write local reports. They do not upload files by default and never request secrets. Original work is MIT licensed; adapted components retain their upstream notices. The pack is inspectable before you enable anything."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Claude Code skills should I install first for SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with suede-seo-audit for an A-F technical SEO and GEO audit with exact fixes, then suede-ai-seo to find gaps in AI citations from ChatGPT and Perplexity. Add suede-visibility-grader to grade a page before you promote it and suede-serp-research to map keywords to pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Suede run these SEO and GEO workflows for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The same methods power Suede SEO, Suede's SEO and GEO practice. To run AI agents on your own leads, calls and reports without code, use Suede Agent Studio."
+          }
+        }
+      ]
     }
   ]
 }
@@ -2834,6 +2891,10 @@
     .faq-item p code { color: #b6ff4d; font-size: 0.9em; }
     .faq-item p a { color: #b6ff4d; border-bottom: 1px solid rgba(182,255,77,0.3); }
     @media (max-width: 640px) { .faq-inner { padding: 0 24px; } }
+    .main-sites { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+    .main-sites li { border: 1px solid #312643; border-radius: 4px; background: #110d18; padding: 14px 18px; font-size: 15px; line-height: 1.6; color: #a39bb1; }
+    .main-sites a { color: #b6ff4d; font-weight: 600; border-bottom: 1px solid rgba(182,255,77,0.3); }
+    @media (min-width: 900px) { .main-sites { grid-template-columns: 1fr 1fr; } }
 
     /* ---- SCROLL REVEAL (progressive enhancement) ----
        Hidden state only applies once JS adds .js-on to <html>, so the
@@ -5808,6 +5869,21 @@ codex plugin add suede-skills@suede-codex</code>
   </div>
 </section>
 
+<!-- MAIN SITES -->
+<section id="suede-main-sites" aria-labelledby="main-sites-headline" style="background:#09070c;padding:72px 0 0;font-family:system-ui,-apple-system,sans-serif;">
+  <div class="faq-inner">
+    <h2 id="main-sites-headline" class="faq-headline reveal" style="margin-bottom:20px;">From skills to a business that runs on agents.</h2>
+    <ul class="main-sites reveal reveal-d1">
+      <li><a href="https://suedeai.ai/">Suede</a>: the company behind the pack, with AI search visibility, agent building and creator ownership under one roof.</li>
+      <li><a href="https://suedeai.ai/agents">Suede Agent Studio, the visual AI agent builder</a>: wire agents on a canvas, test every run, and launch workflows or pay-per-call x402 endpoints.</li>
+      <li><a href="https://suedeai.ai/agents/docs">Agent Studio help center</a>: guides for building, publishing and getting paid for agents.</li>
+      <li><a href="https://suedeai.ai/seo">Suede SEO and GEO services</a>: the practice that runs these audits on client sites and ships the fixes.</li>
+      <li><a href="https://suedeai.ai/books">The Claude Code Bible and the AI Operator Series</a>: Jason Colapietro's books on Claude, Claude Code, Codex and building an AI business.</li>
+      <li><a href="https://suedeai.ai/agents/founder">Jason Colapietro, founder of Suede</a>, and <a href="https://claude.suedeai.ai/">Claude Code Field Notes</a> on running coding agents in production.</li>
+    </ul>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section id="faq" style="background:#09070c;padding:84px 0;font-family:system-ui,-apple-system,sans-serif;">
   <div class="faq-inner">
@@ -5828,6 +5904,14 @@ codex plugin add suede-skills@suede-codex</code>
       <details class="faq-item">
         <summary><h3 class="faq-q">Is it safe to run?</h3></summary>
         <p>The skills inspect local files and pages and write local reports. They do not upload files by default and never request secrets. Original work is MIT licensed; adapted components retain their upstream notices. The pack is inspectable before you enable anything.</p>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="faq-q">Which Claude Code skills should I install first for SEO?</h3></summary>
+        <p>Start with <code>suede-seo-audit</code> for an A-F technical SEO and GEO audit with exact fixes, then <code>suede-ai-seo</code> to find gaps in AI citations from ChatGPT and Perplexity. Add <code>suede-visibility-grader</code> to grade a page before you promote it and <code>suede-serp-research</code> to map keywords to pages.</p>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="faq-q">Can Suede run these SEO and GEO workflows for me?</h3></summary>
+        <p>Yes. The same methods power <a href="https://suedeai.ai/seo">Suede SEO</a>, Suede's SEO and GEO practice. To run AI agents on your own leads, calls and reports without code, use <a href="https://suedeai.ai/agents">Suede Agent Studio</a>.</p>
       </details>
     </div>
   </div>
