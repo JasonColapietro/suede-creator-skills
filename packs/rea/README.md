@@ -2,6 +2,8 @@
 
 Use dated public evidence to reconstruct how a product or creator grew, or inspect a packaged mobile app to trace where a feature lives. The REA pack combines two skills from Suede Skills.
 
+[Install this pack](#install) · [Star Suede Skills on GitHub](https://github.com/JasonColapietro/suede-creator-skills)
+
 | Skill | Use it to |
 | --- | --- |
 | [Suede Reverse Engineer Anyone Skills](../../skills/suede-reverse-engineer-anyone/SKILL.md) | Build a timeline of launches, content and distribution from public sources. |
@@ -17,5 +19,3 @@ npx --yes skills@1.9.1 add JasonColapietro/suede-creator-skills --agent codex -y
 ```
 
 Start a fresh agent session in the project. Ask `suede-reverse-engineer-anyone` to trace a launch using dated public sources, or give `suede-app-rea` a local APK or IPA and ask which component declares a capability.
-
-[Star Suede Skills on GitHub](https://github.com/JasonColapietro/suede-creator-skills)

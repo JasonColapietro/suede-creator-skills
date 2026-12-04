@@ -1039,7 +1039,7 @@ const countChecks = [
   // The prose now describes the pack instead of counting it. What remains here
   // is the short list of surfaces where the number is the point: the homepage
   // description a searcher reads, the structured-data item total, the hero
-  // stat, the README badge, and the two graphics that render the figure as art.
+  // stat, the README badge, and the graphics that render the figure as art.
   // Those stay guarded. Everywhere else, do not add a count back — describe the
   // pack. The homepage title prints no number; it is pinned below the array.
   // The homepage description, repeated verbatim across the meta, og, and
@@ -1058,7 +1058,12 @@ const countChecks = [
   { file: "README.md", label: "skills badge alt text", re: /!\[Skills: (\d+)\]/, expected: totalSkillCount },
   // Baked into artwork, where a stale number cannot be spotted by reading the
   // page source.
-  { file: "docs/assets/readme/hero.svg", label: "hero graphic skill count", re: /letter-spacing="-12">(\d+)<\/text>/, expected: totalSkillCount },
+  ...["hero.svg", "hero-mobile.svg"].map(file => ({
+    file: `docs/assets/readme/${file}`,
+    label: "hero graphic skill count",
+    re: /<text\b[^>]*\bid="catalog-total"[^>]*>(\d+)<\/text>/,
+    expected: totalSkillCount,
+  })),
   { file: "docs/assets/og-image-v2.svg", label: "social card headline number", re: /letter-spacing="-18">(\d+)<\/text>/, expected: totalSkillCount },
 ];
 
