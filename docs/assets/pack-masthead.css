@@ -35,7 +35,7 @@ body.pack-catalog {
   background: var(--ink);
   color: var(--on-accent);
 }
-.pack-catalog .pack-cracked {
+.pack-catalog .nav-cracked {
   border: 1px dashed var(--gold-fill);
   border-radius: 999px;
   color: var(--gold-text);
