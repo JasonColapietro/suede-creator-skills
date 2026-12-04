@@ -1,0 +1,42 @@
+"""Check the two public install commands against their published memberships."""
+
+import re
+import shlex
+import unittest
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+# From the Open GEO SOURCE.lock revision linked in its pack README.
+OPEN_GEO = """
+suede-seo-audit suede-ai-seo suede-visibility-grader suede-programmatic-seo
+suede-content-strategy suede-directory-submissions suede-analytics suede-competitors
+suede-competitor-profiling suede-copy suede-site-alchemy suede-free-tools
+suede-public-relations suede-aso suede-image suede-marketing-loops suede-video
+suede-social suede-launch-packaging suede-newsroom suede-lead-magnets
+suede-product-marketing suede-ship-copy
+""".split()
+
+
+class PackInstallCommands(unittest.TestCase):
+    def test_both_packs_ask_for_stars_on_the_central_repository(self):
+        for pack in ("open-geo", "rea"):
+            with self.subTest(pack=pack):
+                readme = (ROOT / "packs" / pack / "README.md").read_text()
+                stars = re.findall(r"\[Star [^\]]+\]\(([^)]+)\)", readme)
+                self.assertEqual(stars, ["https://github.com/JasonColapietro/suede-creator-skills"])
+
+    def test_readmes_install_exactly_the_named_skills_from_the_central_repository(self):
+        packs = {"open-geo": OPEN_GEO, "rea": ["suede-reverse-engineer-anyone", "suede-app-rea"]}
+        for pack, expected in packs.items():
+            with self.subTest(pack=pack):
+                readme = (ROOT / "packs" / pack / "README.md").read_text()
+                [command] = re.findall(r"^```sh\n(.+?)\n```$", readme, re.MULTILINE | re.DOTALL)
+                args = shlex.split(command.replace("\\\n", " "))
+                self.assertEqual(args[:5], ["npx", "--yes", "skills@1.9.1", "add", "JasonColapietro/suede-creator-skills"])
+                selected = [name for flag, name in zip(args, args[1:]) if flag == "--skill"]
+                self.assertCountEqual(selected, expected)
+                for name in selected:
+                    manifest = (ROOT / "skills" / name / "SKILL.md").read_text()
+                    self.assertIn(f"\nname: {name}\n", manifest)

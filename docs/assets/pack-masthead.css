@@ -1,0 +1,124 @@
+/* The catalog shares its masthead, type and control styles with the directory. */
+body.pack-catalog {
+  --bg: var(--canvas);
+  --surface: var(--paper);
+  --card: var(--paper);
+  --cream: var(--ink);
+  --border: var(--line);
+  --gold: var(--gold-text);
+  --red-text: var(--gold-text);
+  background: var(--canvas);
+  color: var(--text);
+  font-family: var(--sans);
+}
+
+.pack-catalog .pack-intro { padding-top: 28px; }
+.pack-catalog .home-masthead { margin-bottom: 0; }
+.pack-catalog .home-masthead h1 { letter-spacing: normal; }
+.pack-catalog .home-actions > a:not(.button) {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 4px;
+}
+.pack-catalog .home-snapshot { align-self: center; }
+.pack-catalog .nav-logo-wordmark { letter-spacing: -.035em; }
+.pack-catalog .nav-inner { gap: 10px; }
+.pack-catalog .nav-disclosure { margin-left: auto; }
+.pack-catalog .nav-links { margin-left: auto; }
+.pack-catalog .nav-links a { text-decoration: none; }
+.pack-catalog .nav-links > .nav-cta {
+  background: var(--gold-fill);
+  color: var(--on-accent);
+}
+.pack-catalog .nav-links > .nav-cta:is(:hover, :focus-visible) {
+  background: var(--ink);
+  color: var(--on-accent);
+}
+.pack-catalog .pack-cracked {
+  border: 1px dashed var(--gold-fill);
+  border-radius: 999px;
+  color: var(--gold-text);
+}
+.pack-catalog .gh-star { color: var(--ink); text-decoration: none; }
+.pack-catalog .gh-star-icon { color: #e3b341; }
+.pack-catalog .gh-star:has([data-star-count]:not([hidden])) .nav-star-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.pack-catalog .directory-more { position: relative; }
+.pack-catalog .directory-more > summary {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  color: var(--muted);
+  cursor: pointer;
+  list-style: none;
+  font: 500 12px var(--mono);
+  text-transform: uppercase;
+}
+.pack-catalog .directory-more summary::-webkit-details-marker { display: none; }
+.pack-catalog .directory-more[open] > summary { color: var(--ink); }
+.pack-catalog .directory-more-panel {
+  position: absolute;
+  z-index: 2;
+  top: 100%;
+  right: 0;
+  min-width: 165px;
+  display: grid;
+  padding: 6px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.pack-matrix:not(:empty) {
+  display: grid;
+  grid-template-columns: repeat(16, minmax(0, 1fr));
+  gap: 3px;
+}
+.pack-snapshot:has(.pack-tile) .pack-fallback { display: none; }
+.pack-fallback .lanemap-svg { width: 100%; min-width: 0; }
+.pack-fallback .lanemap-label { fill: var(--ink); }
+.pack-fallback .lanemap-bar, .pack-fallback .lanemap-count { fill: var(--gold-fill); }
+.pack-snapshot [data-specialty="ship"] { --tile: #00ca52; }
+.pack-snapshot [data-specialty="craft"] { --tile: #50a8ff; }
+.pack-snapshot [data-specialty="found"] { --tile: #ffb200; }
+.pack-snapshot [data-specialty="demand"] { --tile: #e481fa; }
+.pack-snapshot [data-specialty="revenue"] { --tile: #ff7f66; }
+.pack-snapshot [data-specialty="position"] { --tile: #41d4c9; }
+.pack-tile {
+  aspect-ratio: 1;
+  background-color: var(--tile);
+}
+.pack-legend { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 12px; }
+.pack-legend a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted);
+  font: 12px/1.5 var(--sans);
+  text-decoration: none;
+}
+.pack-legend a:hover, .pack-legend a:focus-visible { color: var(--ink); text-decoration: underline; }
+.pack-legend i { width: 8px; height: 8px; background: var(--tile); }
+.pack-list strong { color: var(--ink); font-weight: 600; }
+.pack-list small { display: block; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.pack-list li a { gap: 16px; }
+.pack-catalog .pack-list li a > span:last-child { align-self: center; }
+.pack-catalog .pack-list li a:hover small { color: var(--text); }
+.pack-catalog #hero-shiplog { display: inline-flex; margin-bottom: 24px; }
+.pack-catalog .catalog-bar { z-index: 5; }
+.pack-catalog .catalog-bar[hidden], .pack-catalog [hidden] { display: none; }
+@media (max-width: 768px) {
+  .pack-catalog .directory-more-panel { position: static; border: 0; }
+  .pack-catalog .nav-links { max-height: calc(100dvh - var(--nav-h)); overflow-y: auto; }
+  .pack-catalog .pack-intro { padding-top: 12px; }
+  .pack-catalog .gh-star { margin-right: auto; }
+  .pack-catalog .nav-disclosure { margin-left: 0; }
+}
