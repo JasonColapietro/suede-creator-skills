@@ -21,15 +21,20 @@ suede-product-marketing suede-ship-copy
 
 class PackInstallCommands(unittest.TestCase):
     def test_both_packs_ask_for_stars_on_the_central_repository(self):
+        repo = "https://github.com/JasonColapietro/suede-creator-skills"
+        readme = (ROOT / "README.md").read_text()
+        [badge_target] = re.findall(r"\[!\[GitHub stars\]\([^)]+\)\]\(([^)]+)\)", readme)
+        self.assertEqual(badge_target, repo)
         for pack in ("open-geo", "rea"):
             with self.subTest(pack=pack):
                 readme = (ROOT / "packs" / pack / "README.md").read_text()
                 stars = re.findall(r"\[Star [^\]]+\]\(([^)]+)\)", readme)
-                self.assertEqual(stars, ["https://github.com/JasonColapietro/suede-creator-skills"])
+                self.assertEqual(stars, [repo])
 
     def test_readmes_install_exactly_the_named_skills_from_the_central_repository(self):
         packs = {"open-geo": OPEN_GEO, "rea": ["suede-reverse-engineer-anyone", "suede-app-rea"]}
         catalog = (ROOT / "docs/skills/index.html").read_text()
+        github_readme = (ROOT / "README.md").read_text()
         for pack, expected in packs.items():
             with self.subTest(pack=pack):
                 readme = (ROOT / "packs" / pack / "README.md").read_text()
@@ -41,6 +46,9 @@ class PackInstallCommands(unittest.TestCase):
                 guide = f"https://github.com/JasonColapietro/suede-creator-skills/tree/main/packs/{pack}#install"
                 [link] = re.findall(rf'<a href="{re.escape(guide)}">(.*?)</a>', catalog, re.DOTALL)
                 self.assertIn(f'<span class="pack-skill-count">{len(selected)} skills ↗</span>', link)
+                pack_link = f"(packs/{pack}/README.md#install)"
+                [row] = [line for line in github_readme.splitlines() if line.startswith("|") and pack_link in line]
+                self.assertEqual(row.strip("|").split("|")[-1].strip(), str(len(selected)))
                 for name in selected:
                     manifest = (ROOT / "skills" / name / "SKILL.md").read_text()
                     self.assertIn(f"\nname: {name}\n", manifest)

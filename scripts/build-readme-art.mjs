@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Generates the README artwork in docs/assets/readme/ from mcp/catalog.json:
 //
-//   hero.svg          wordmark, headline, install terminal, total skill count
+//   hero.svg and hero-mobile.svg  catalog masthead and specialty matrix in two layouts
 //   pack-map.svg      the six specialties with lane bars and every skill slug
 //   how-it-works.svg  request -> NOT FOR routing -> one specialist -> evidence
 //   ship-grade.svg    the suede-code A-F grade card (illustrative run)
@@ -70,9 +70,6 @@ function canvas() {
       .join(" ");
   return {
     used,
-    // text(font, attributes, content). `letter-spacing` is emitted last on
-    // purpose: the count guard in validate-skill-pack.mjs reads
-    // letter-spacing="-12">N</text> from hero.svg.
     text(font, a, content) {
       for (const ch of String(content)) used[font].add(ch);
       const { ls, ...rest } = a;
@@ -172,97 +169,71 @@ ${body}
 }
 
 // ---------------------------------------------------------------- hero.svg
-function hero() {
-  const W = 1200;
-  const H = 600;
+function hero(mobile = false) {
   const cv = canvas();
-  const x0 = 64;
-  const termX = x0;
-  const termY = 352;
-  const termW = 640;
-  const termH = 168;
-  const chipY = 548;
-  const chipGap = 10;
-  const chipW = (W - x0 * 2 - chipGap * (specialties.length - 1)) / specialties.length;
+  const width = mobile ? 440 : 1200;
+  const chartTop = mobile ? 279 : 94;
+  const columns = 16;
+  const pitch = 25;
+  const counts = specialties.map(({ key }) => skills.filter(skill => skill.specialty === key).length);
+  const matrixHeight = Math.ceil(TOTAL / columns) * pitch;
+  const legendY = matrixHeight + 66;
+  const height = Math.max(mobile ? 548 : 372, chartTop + legendY + Math.ceil(specialties.length / 2) * 25 + 12);
+  const colors = new Map([...fs.readFileSync(path.join(repoRoot, "docs/assets/pack-masthead.css"), "utf8")
+    .matchAll(/\[data-specialty="([^"]+)"\]\s*\{\s*--tile:\s*(#[0-9a-f]{6});/gi)]
+    .map(([, key, color]) => [key, color]));
+  const logo = fs.readFileSync(path.join(repoRoot, "docs/assets/favicon-64.png")).toString("base64");
 
-  const chips = specialties
-    .map((s, i) => {
-      const x = x0 + i * (chipW + chipGap);
-      return `
-    <g>
-      <rect x="${x}" y="${chipY - 26}" width="${chipW}" height="38" rx="4" fill="${C.surface}" fill-opacity="0.85" stroke="${C.border}"/>
-      ${cv.text("mono", { x: x + 14, y: chipY - 1, fill: C.gold, "font-size": 15, "font-weight": 600 }, String(s.count))}
-      ${cv.text("sans", { x: x + 42, y: chipY - 1, fill: C.text, "font-size": 14.5, "font-weight": 540 }, s.label)}
-    </g>`;
-    })
-    .join("");
+  let tile = 0;
+  const tiles = specialties.map(({ key, label }, index) => {
+    const color = colors.get(key);
+    if (!color) throw new Error(`Missing catalog color for specialty ${key}`);
+    const rects = [];
+    for (let i = 0; i < counts[index]; i++, tile++) {
+      rects.push(`<rect x="${(tile % columns) * pitch}" y="${Math.floor(tile / columns) * pitch}" width="22" height="22"/>`);
+    }
+    return `<g fill="${color}"><title>${esc(label)}: ${counts[index]}</title>${rects.join("")}</g>`;
+  }).join("\n    ");
 
-  const body = `${backdrop("h", W, H, { glowX: 0.86, glowY: 0.28, glow: 0.26 })}
-  <defs>
-    <linearGradient id="h-num" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="${C.goldHi}"/>
-      <stop offset="0.55" stop-color="${C.gold}"/>
-      <stop offset="1" stop-color="${C.goldLo}"/>
-    </linearGradient>
-  </defs>
+  const legend = specialties.map(({ key, label }, index) => {
+    const x = (index % 2) * 201;
+    const y = legendY + Math.floor(index / 2) * 25;
+    return `<rect x="${x}" y="${y - 10}" width="10" height="10" fill="${colors.get(key)}"/>
+    ${cv.text("sans", { x: x + 17, y, fill: "#d0d6e0", "font-size": 16 }, label)}`;
+  }).join("\n    ");
 
-  <!-- top bar -->
-  ${cv.text("sans", { x: x0, y: 66, fill: C.text, "font-size": 19, "font-weight": 700, ls: 5 }, "SUEDE")}
-  ${cv.text("sans", { x: x0 + 102, y: 66, fill: C.dim, "font-size": 13, "font-weight": 600, ls: 3.5 }, "SKILLS")}
-  <circle cx="${x0 + 89}" cy="60" r="2.5" fill="${C.gold}"/>
-  ${cv.text("mono", { x: W - x0, y: 66, fill: C.dim, "font-size": 12.5, "text-anchor": "end", ls: 2 }, "CLAUDE CODE · CODEX · HERMES · MCP")}
-  <path d="M${x0} 88H${W - x0}" stroke="${C.border}"/>
+  const body = `
+  <rect width="${width}" height="${height}" rx="12" fill="#010102"/>
+  <g transform="${mobile ? "translate(22 23) scale(.88)" : "translate(44 44)"}">
+    <rect width="268" height="44" rx="22" fill="#0f1011" stroke="#34343a"/>
+    <rect x="5" y="5" width="105" height="34" rx="17" fill="#d9ff5c"/>
+    <clipPath id="brand-icon"><circle cx="24" cy="22" r="12"/></clipPath>
+    <image x="12" y="10" width="24" height="24" clip-path="url(#brand-icon)" href="data:image/png;base64,${logo}"/>
+    ${cv.text("sans", { x: 43, y: 29, fill: "#010102", "font-size": 20, "font-weight": 700 }, "Suede")}
+    ${cv.text("sans", { x: 122, y: 29, fill: "#d0d6e0", "font-size": 20, "font-weight": 540 }, "Skills Catalog")}
+  </g>
+  <g class="hero-copy" transform="${mobile ? "translate(20 126)" : "translate(42 181)"}">
+    ${cv.text("sans", { x: 0, y: 0, fill: "#f7f8f8", "font-size": mobile ? 48 : 69, "font-weight": 600, ls: mobile ? -2.4 : -3.8 }, "Find your next skill.")}
+    ${cv.text("sans", { x: 0, y: mobile ? 53 : 77, fill: "#8a8f98", "font-size": mobile ? 48 : 69, "font-weight": 600, ls: mobile ? -2.4 : -3.8 }, "Choose your pack.")}
+  </g>
+  <g transform="${mobile ? "translate(22 219)" : "translate(44 322)"}">
+    ${cv.text("sans", { x: 0, y: 0, fill: "#b1b5bd", "font-size": mobile ? 17.5 : 23 }, "Open-source skills for Claude Code and Codex.")}
+  </g>
+  <g class="hero-graph" transform="translate(${mobile ? 22 : 758} ${chartTop})">
+    ${cv.text("sans", { id: "catalog-total", x: 0, y: 0, fill: "#f7f8f8", "font-size": mobile ? 38 : 50, "font-weight": 540, ls: -2.2 }, String(TOTAL))}
+    ${cv.text("sans", { x: String(TOTAL).length * (mobile ? 21 : 28) + 9, y: -2, fill: "#b1b5bd", "font-size": 19 }, "skills by specialty")}
+    <g transform="translate(0 24)">
+      ${tiles}
+    </g>
+    <g class="hero-legend">
+      ${legend}
+    </g>
+  </g>`;
 
-  <!-- headline -->
-  ${cv.text("display", { x: x0 - 3, y: 172, fill: C.text, "font-size": 66, "font-weight": 600, ls: -1.4 }, "The ship discipline")}
-  ${cv.spans({ x: x0 - 3, y: 246, fill: C.text, "font-size": 66, "font-weight": 600, "letter-spacing": -1.4 }, [
-    ["display", "your agent is "],
-    ["displayItalic", "missing.", { "font-weight": 500 }],
-  ])}
-  <rect x="${x0 + 370}" y="262" width="222" height="5" fill="${C.red}"/>
-
-  ${cv.text("sans", { x: x0, y: 300, fill: C.dim, "font-size": 19 }, "Open-source skills for SEO, copy, growth, code review and app delivery.")}
-  ${cv.text("sans", { x: x0, y: 326, fill: C.dim, "font-size": 19 }, "Readable instructions, one install, evidence in every output.")}
-
-  <!-- install terminal -->
-  <rect x="${termX}" y="${termY}" width="${termW}" height="${termH}" rx="8" fill="#0c0c0c" stroke="${C.border}"/>
-  <path d="M${termX} ${termY + 34}H${termX + termW}" stroke="${C.border}"/>
-  <circle cx="${termX + 20}" cy="${termY + 17}" r="5" fill="#2a2a2a"/>
-  <circle cx="${termX + 38}" cy="${termY + 17}" r="5" fill="#2a2a2a"/>
-  <circle cx="${termX + 56}" cy="${termY + 17}" r="5" fill="#2a2a2a"/>
-  ${cv.text("mono", { x: termX + termW / 2, y: termY + 22, fill: C.dim, "font-size": 12, "text-anchor": "middle", ls: 1 }, "claude code — install")}
-  ${cv.spans({ x: termX + 22, y: termY + 68, "font-size": 15.5 }, [
-    ["mono", "› ", { fill: C.gold }],
-    ["mono", "/plugin marketplace add JasonColapietro/suede-creator-skills", { fill: C.text }],
-  ])}
-  ${cv.spans({ x: termX + 22, y: termY + 98, "font-size": 15.5 }, [
-    ["mono", "› ", { fill: C.gold }],
-    ["mono", "/plugin install suede-skills@suede", { fill: C.text }],
-  ])}
-  ${cv.spans({ x: termX + 22, y: termY + 138, "font-size": 15.5 }, [
-    ["mono", "✓ ", { fill: C.gold }],
-    ["mono", `${TOTAL} skills loaded`, { fill: C.gold }],
-    ["mono", " · ready to route", { fill: C.dim }],
-  ])}
-  <rect class="cursor" x="${termX + 358}" y="${termY + 124}" width="9" height="18" fill="${C.gold}"/>
-
-  <!-- the count -->
-  ${cv.text("display", { x: W - x0 + 8, y: 438, fill: "url(#h-num)", "font-size": 280, "font-weight": 650, "text-anchor": "end", ls: -12 }, String(TOTAL))}
-  ${cv.text("mono", { x: W - x0, y: 486, fill: C.dim, "font-size": 13, "text-anchor": "end", ls: 3 }, `SKILLS · ${specialties.length} SPECIALTIES · MIT`)}
-
-  <!-- specialties -->
-${chips}`;
-
-  const css = `.cursor{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}`;
-  return svgDoc(
-    W,
-    H,
-    "Suede Skills",
-    `${TOTAL} open-source agent skills for Claude Code, Codex, Hermes and MCP clients across ${specialties.length} specialties. Install with /plugin marketplace add JasonColapietro/suede-creator-skills, then /plugin install suede-skills@suede.`,
-    body,
-    cv,
-    css
-  );
+  const breakdown = specialties.map(({ label }, i) => `${label}: ${counts[i]}`).join(", ");
+  return svgDoc(width, height, "Suede Skills Catalog",
+    `Find your next skill. Choose your pack. ${TOTAL} open-source skills. Each square represents one skill. ${breakdown}.`,
+    body, cv);
 }
 
 // ------------------------------------------------------------ pack-map.svg
@@ -514,6 +485,7 @@ ${rows}
 
 const outputs = {
   "hero.svg": hero(),
+  "hero-mobile.svg": hero(true),
   "pack-map.svg": packMap(),
   "how-it-works.svg": howItWorks(),
   "ship-grade.svg": shipGrade(),
@@ -533,11 +505,13 @@ function exampleAsk(skill) {
   return m[1].replace(/[.]$/, "");
 }
 function readmeCatalog() {
-  const out = [SKILLS_START, ""];
+  const jumps = specialties.map((s) => `[${s.label}](#spec-${s.key})`);
+  const out = [SKILLS_START, "", jumps.join(" · "), ""];
   for (const s of specialties) {
     const rows = skills.filter((k) => k.specialty === s.key);
     const laneOrder = s.lanes.map((l) => l.label);
     rows.sort((a, b) => laneOrder.indexOf(a.lane) - laneOrder.indexOf(b.lane) || a.name.localeCompare(b.name));
+    out.push(`<a name="spec-${s.key}"></a>`, "");
     out.push(`### ${s.label} · ${s.count}`, "", `*${s.summary}*`, "");
     out.push("| Skill | Lane | Try asking |", "|---|---|---|");
     for (const k of rows) {

@@ -93,9 +93,10 @@ test('first-party reports and retained source inventories describe the exact rev
     const skillSource = read(`${listing.dir}/SKILL.md`).match(/^---\r?\n([\s\S]+?)\r?\n---(?:\r?\n|$)/);
     assert.equal(load(skillSource?.[1] || '').description, listing.description, 'use the pinned skill metadata, not an invented listing description');
   }
-  // The catalog redesign updates the presentation guide after the December intake.
-  // The original DESIGN.md bytes are still verified against the source commit above.
+  // The catalog redesign updates two presentation files after the December intake.
+  // Their original bytes are still verified against the source commit above.
   expected['DESIGN.md'] = '93506c36751c8a2e52943749efb4709721a0cd1c3b99927c48f546a35558c1fb';
+  expected['README.md'] = '1ee8eb5486c57da63457b8cfe592c01bdc1b9e7eb9a28a7c7076fbc5738aa933';
   for (const [relative, digest] of Object.entries(expected)) {
     assert.equal(sha256(fs.readFileSync(path.join(root, relative))), digest, relative);
   }
