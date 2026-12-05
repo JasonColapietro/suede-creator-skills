@@ -46,3 +46,22 @@ test('distinct approved website-only edit stays visible, exact duplicate does no
   const same = await buildFeaturedMakerProjection(projects, async id => id === 'listed' ? websiteOnly('https://official.example.org/') : null);
   assert.equal(renderFeaturedMakerProfiles(initial, same, projects), initial);
 });
+
+test('every skill row on a repository page carries its claim link, including skills with their own page', async () => {
+  const { skillMakerRenderer } = await import('../scripts/directory/maker-projection-v2.mjs');
+  const targets = [
+    { id: 'skill-full', href: '/directory/owner/repo/alpha/', listingPath: 'owner/repo/alpha' },
+    { id: 'skill-compact', href: '/directory/owner/repo/#beta', listingPath: 'owner/repo/beta' },
+  ];
+  const row = (id, name) => `<tr id="${name}" data-id="${id}" data-score="90"><td class="name"><a href="${name}/">${name}</a></td><td>90</td></tr>`;
+  const repoPage = `<table>${row('owner/repo/alpha', 'alpha')}${row('owner/repo/beta', 'beta')}</table>`;
+  const renderer = skillMakerRenderer(targets, new Map(), true);
+  const repo = renderer.render('owner/repo/index.html', repoPage);
+  assert.match(repo, /<tr id="alpha"(?:(?!<\/tr>)[\s\S])*?href="\/maker\/\?id=skill-full" data-maker-claim[\s\S]*?<\/tr>/);
+  assert.match(repo, /<tr id="beta"(?:(?!<\/tr>)[\s\S])*?href="\/maker\/\?id=skill-compact" data-maker-claim[\s\S]*?<\/tr>/);
+  const full = renderer.render('owner/repo/alpha/index.html', '<div class="skill-actions listing-actions"></div><main></main>');
+  assert.match(full, /href="\/maker\/\?id=skill-full" data-maker-claim/);
+  assert.doesNotThrow(() => renderer.verify());
+  const hidden = skillMakerRenderer(targets, new Map(), false).render('owner/repo/index.html', repoPage);
+  assert.doesNotMatch(hidden, /data-maker-claim/);
+});
