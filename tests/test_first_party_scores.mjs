@@ -96,7 +96,7 @@ test('first-party reports and retained source inventories describe the exact rev
   // The catalog redesign updates two presentation files after the December intake.
   // Their original bytes are still verified against the source commit above.
   expected['DESIGN.md'] = '93506c36751c8a2e52943749efb4709721a0cd1c3b99927c48f546a35558c1fb';
-  expected['README.md'] = '1ee8eb5486c57da63457b8cfe592c01bdc1b9e7eb9a28a7c7076fbc5738aa933';
+  expected['README.md'] = '9b75bc40de9e488037c8fdedbd5d06615101b1f5b77602a6634a8ce53e1b2cde';
   for (const [relative, digest] of Object.entries(expected)) {
     assert.equal(sha256(fs.readFileSync(path.join(root, relative))), digest, relative);
   }
