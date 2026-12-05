@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Suede App REA Skills</title>
+    <meta name="description" content="Inspect a local Android APK or iOS IPA to find which component owns a feature, which permissions it declares, and where its code lives.">
+    <meta name="keywords" content="app rea skills, mobile app reverse engineering, Android APK analysis, iOS IPA analysis, DEX decompilation, Mach-O static analysis, Suede Skills">
+    <meta name="author" content="Jason Colapietro">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <link rel="canonical" href="https://skills.suedeai.ai/skills/suede-app-rea.html">
+    <link rel="icon" href="../assets/favicon-64.png" type="image/png">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Suede App REA Skills">
+    <meta property="og:description" content="Inspect a local Android APK or iOS IPA to find which component owns a feature, which permissions it declares, and where its code lives.">
+    <meta property="og:url" content="https://skills.suedeai.ai/skills/suede-app-rea.html">
+    <meta property="og:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Suede App REA Skills">
+    <meta name="twitter:description" content="Inspect a local Android APK or iOS IPA to find which component owns a feature, which permissions it declares, and where its code lives.">
+    <meta name="twitter:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://skills.suedeai.ai/skills/suede-app-rea.html#article",
+  "headline": "Suede App REA Skills",
+  "description": "Inspect a local Android APK or iOS IPA to find which component owns a feature, which permissions it declares, and where its code lives.",
+  "url": "https://skills.suedeai.ai/skills/suede-app-rea.html",
+  "author": {
+    "@type": "Person",
+    "@id": "https://suedeai.ai/founder#person",
+    "name": "Jason Colapietro"
+  },
+  "publisher": {
+    "@id": "https://suedeai.ai/#organization"
+  },
+  "license": "https://opensource.org/licenses/MIT",
+  "isPartOf": {
+    "@type": "SoftwareSourceCode",
+    "name": "Suede Skills",
+    "url": "https://skills.suedeai.ai/"
+  }
+}
+</script>
+    <link rel="preload" href="../assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../assets/site.css">
+    <link rel="stylesheet" href="../assets/skill.css">
+</head>
+  <body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="nav">
+      <nav class="shell nav-inner" aria-label="Main navigation">
+        <a href="../" class="nav-logo" aria-label="Suede Skills home">
+          <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" width="28" height="28" onerror="this.style.display='none'">
+          <span class="nav-logo-wordmark">Suede <span>Skills</span></span>
+        </a>
+        <details class="nav-disclosure" open>
+      <summary class="nav-hamburger" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </summary>
+      <div class="nav-links">
+          <a href="../">Home</a>
+          <a href="./">Skills</a>
+          <a href="../directory/">Directory</a>
+          <a href="../guide.html">Guide</a>
+          <a href="../book/">Book</a>
+          <a href="../blog/">Blog</a>
+          <a href="../copy.html">Copy Bank</a>
+      <a href="../cracked.html">Cracked Devs</a>
+          <a href="../plugins.html" class="nav-cta">Install</a>
+        </div>
+    </details>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1" class="shell">
+      <div class="eyebrow">/suede-app-rea &middot; Mobile app reverse engineering</div>
+      <h1><span class="h1-task">Suede App REA Skills</span></h1>
+      <p class="lead">Suede, the team behind Open GEO, Reverse Engineer Anyone, and the award-winning Suede SEO Skills, built App REA to help you trace a mobile feature to the code that shipped. Start with an Android APK or iOS IPA and follow the feature to its component, method, or native function in that release.</p>
+      <p><a class="button" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-app-rea">View skill folder</a> <a class="button secondary" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/packs/rea">Browse the REA pack</a> <a class="button secondary" href="../plugins.html">Install options</a></p>
+      <section>
+        <h2>When to choose App REA over Reverse Engineer Anyone</h2>
+        <p>Say you’re investigating photo sharing. To learn how people discovered the feature, use <a href="suede-reverse-engineer-anyone.html">Suede Reverse Engineer Anyone</a>. It lines up release dates, campaigns, reviews and growth so you can see which moves coincided with adoption.</p>
+        <p>To find out what happens when someone shares a photo into the app, choose <strong>Suede App REA</strong>. On Android, it can follow the image-sharing intent from the manifest to the activity that receives it. On iOS, it can identify the share extension and trace the handler in its executable. You get a place to open in the exact build you’re investigating.</p>
+        <p><strong>Try it on your build.</strong> “Which component receives a shared photo? Show me where it accepts the image, and cite the method or native address.”</p>
+      </section>
+      <section>
+        <h2>What you can inspect in a mobile build</h2>
+        <ul>
+          <li><strong>Android.</strong> Read the manifests in the base and split APKs. Use JADX to follow the relevant component through resources and DEX methods to the call that implements the feature.</li>
+          <li><strong>iOS.</strong> The bundled Python helper lists app, extension and framework bundles in an IPA. It reads XML and binary plists and reports each bundle’s declared executable, URL schemes and privacy declaration keys.</li>
+          <li><strong>Native code.</strong> For a selected Mach-O or ELF image, identify its architecture and inspect the function in Ghidra. The bundled Ghidra script looks up a function by symbol or entry address.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>What you get back</h2>
+        <p>Each finding includes the build’s SHA-256 and a location you can check, such as a bundle member, manifest field, DEX method or native address. For the camera question, the plist identifies who declares the purpose. A call site can show which action requests access.</p>
+        <p>The IPA inventory runs with Python 3 and its standard library. For code inspection, use your local JADX, LLVM or Ghidra installation according to the file type.</p>
+      </section>
+      <!-- related-skills:start (generated by scripts/build-related-skills.mjs) -->
+      <section aria-labelledby="related-skills-title">
+        <h2 id="related-skills-title">Related skills</h2>
+        <ul>
+          <li><a href="android-app-factory.html">Suede Android App Factory Skills</a>: Android app builder that takes a product idea to a Play Console release: Kotlin, Jetpack Compose, Play Billing, signing and a testing-track rollout.</li>
+          <li><a href="suede-play-release.html">Suede Google Play Release Skills</a>: Google Play release that proves the credential with a real API call, uploads to a testing track, promotes that exact versionCode and reads the track back.</li>
+          <li><a href="suede-workflow-skills.html">Suede Workflow Skills</a>: Workflow skills router that picks the one specialist for your outcome across copy, design, review, SEO, launch and growth, then loads only that skill.</li>
+        </ul>
+      </section>
+      <!-- related-skills:end -->
+      <section class="install-block" aria-labelledby="install-block-title">
+        <h2 id="install-block-title">Install this skill</h2>
+        <p class="install-lede">It ships inside the Suede Skills pack, so one install brings the whole pack and this skill with it. Claude Code takes two commands the first time and one after that; Codex installs the same pack natively.</p>
+        <div class="install-term">
+          <div class="install-term-bar">
+            <span class="install-term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <b>terminal &middot; install the pack</b>
+          </div>
+          <div class="install-row">
+            <div class="install-cmd">
+              <span class="install-label">Claude Code</span>
+              <pre class="install-code"><span class="install-prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills
+<span class="install-prompt">$</span> /plugin install suede-skills@suede</pre>
+            </div>
+            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Claude Code install commands">Copy</button>
+          </div>
+          <div class="install-row">
+            <div class="install-cmd">
+              <span class="install-label">Codex</span>
+              <pre class="install-code"><span class="install-prompt">$</span> codex plugin add suede-skills@suede-codex</pre>
+            </div>
+            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Codex install command">Copy</button>
+          </div>
+        </div>
+        <p class="install-status" role="status" aria-live="polite" data-install-status></p>
+        <p class="install-note">Cursor, Copilot, and Windsurf install through the skills CLI. Every path is on the <a href="../plugins.html">install page</a>, and every folder is readable first on <a href="https://github.com/JasonColapietro/suede-creator-skills" target="_blank" rel="noopener">★ Star Suede Skills on GitHub</a>.</p>
+      </section>
+    </main>
+    <section class="ship-strip" aria-label="Install the pack">
+      <div class="shell">
+        <p class="ship-strip-head">Proof is part of the release.</p>
+        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <div class="ship-strip-row">
+          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          <a href="../plugins.html">All install paths</a>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="shell">
+        <p class="footer-note">Suede App REA Skills is part of Suede Skills.</p>
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" width="24" height="24" onerror="this.style.display='none'">
+            <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+          </div>
+          <div class="footer-links">
+            <a href="https://x.com/johnnysuede" target="_blank" rel="noopener">@johnnysuede</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.ai" target="_blank" rel="noopener">suedeai.ai</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://github.com/JasonColapietro/suede-creator-skills" target="_blank" rel="noopener">★ Star Suede Skills on GitHub</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.ai/privacy" target="_blank" rel="noopener">Privacy</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.ai/contact" target="_blank" rel="noopener">Contact</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://companies.suedeai.app/" target="_blank" rel="noopener">AI companies</a>
+          </div>
+        </div>
+      </div>
+    <div class="trendshift-recognition" style="width:250px;max-width:100%;margin:24px auto;text-align:center"><p style="margin:0 0 8px;font-size:13px">Suede Skills on Trendshift</p><a href="https://trendshift.io/repositories/82031?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-82031" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/82031/daily?language=Python" alt="JasonColapietro%2Fsuede-creator-skills | Trendshift" width="250" height="55" loading="lazy" style="display:block;max-width:100%;height:auto"/></a></div>
+</footer>
+  <script>
+  // Mobile nav disclosure. The markup ships <details open> so a no-JS visit
+  // still reaches every link; this collapses it at mobile widths only and
+  // keeps the summary label in sync with the state.
+  (function () {
+    var box = document.querySelector('.nav-disclosure');
+    if (!box) return;
+    var summary = box.querySelector('summary');
+    var mq = window.matchMedia('(max-width: 768px)');
+    function collapseForViewport() { box.open = !mq.matches; }
+    function syncLabel() {
+      if (summary) summary.setAttribute('aria-label', box.open ? 'Close navigation menu' : 'Open navigation menu');
+    }
+    collapseForViewport();
+    syncLabel();
+    box.addEventListener('toggle', syncLabel);
+    if (mq.addEventListener) mq.addEventListener('change', collapseForViewport);
+    else if (mq.addListener) mq.addListener(collapseForViewport);
+    box.querySelectorAll('.nav-links a').forEach(function (link) {
+      link.addEventListener('click', function () { if (mq.matches) box.open = false; });
+    });
+  })();
+</script>
+<script>
+  // Progressive enhancement only: the commands are plain selectable text
+  // without JS. The button reports state twice -- its own accessible name for
+  // anyone focused on it, and the block's live region for anyone who is not.
+  document.querySelectorAll("[data-install-copy]").forEach(function (btn) {
+    var idleLabel = btn.getAttribute("aria-label");
+    btn.addEventListener("click", function () {
+      var row = btn.closest(".install-row");
+      var code = row && row.querySelector(".install-code");
+      var block = btn.closest(".install-block");
+      var status = block && block.querySelector("[data-install-status]");
+      if (!code || !navigator.clipboard) return;
+      navigator.clipboard.writeText(code.textContent.replace(/^\$ /gm, "").trim()).then(function () {
+        btn.textContent = "Copied";
+        btn.classList.add("copied");
+        btn.setAttribute("aria-label", idleLabel.replace(/^Copy /, "Copied ") + " to clipboard");
+        if (status) status.textContent = idleLabel.replace(/^Copy the /, "") + " copied to clipboard";
+        setTimeout(function () {
+          btn.textContent = "Copy";
+          btn.classList.remove("copied");
+          btn.setAttribute("aria-label", idleLabel);
+          if (status) status.textContent = "";
+        }, 2000);
+      });
+    });
+  });
+</script>
+</body>
+</html>

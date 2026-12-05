@@ -246,10 +246,10 @@ test("the hub declares Suede with sameAs, and the methodology names its author",
     for (const alias of ["https://suedeai.app/", "https://suedeai.agency/"]) {
       assert.ok(!publisher.sameAs.includes(alias), `${rel}: product/practice alias is not the company`);
     }
-    const app = graph.find((node) => node["@id"] === "https://agents.suedeai.ai/#app");
+    const app = graph.find((node) => node["@id"] === "https://suedeai.app/#app");
     assert.equal(app?.["@type"], "SoftwareApplication");
-    assert.equal(app.url, "https://agents.suedeai.ai");
-    assert.deepEqual(app.sameAs, ["https://suedeai.app/"]);
+    assert.equal(app.url, "https://suedeai.app");
+    assert.ok(!graph.some((node) => String(node["@id"]).startsWith("https://agents.suedeai.ai/#")), `${rel}: retired Studio ID`);
     assert.equal(app.publisher["@id"], publisher["@id"]);
     const practice = graph.find((node) => node["@id"] === "https://suedeai.agency/#suede-seo");
     assert.equal(practice?.["@type"], "ProfessionalService");

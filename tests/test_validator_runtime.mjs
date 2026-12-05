@@ -1106,8 +1106,10 @@ test("build-shiplog regenerates the commit-activity series on every ship-log sur
   const weekly = spoken[1].split(/,\s*(?:and\s*)?/).map(Number);
   assert.equal(weekly.length, weeks, "the spoken series must name every week");
   assert.equal(weekly.reduce((sum, n) => sum + n, 0), total, "the spoken series must total the advertised count");
-  // Normalized to the busiest week, so exactly one bar reaches full height.
-  assert.equal((chart.match(/style="height:100%"/g) || []).length, 1);
+  // Normalized to the busiest week, so a bar reaches full height for each week
+  // tied for busiest (two weeks can carry the same commit count).
+  const peak = Math.max(...weekly);
+  assert.equal((chart.match(/style="height:100%"/g) || []).length, weekly.filter((n) => n === peak).length);
 
   for (const relative of ["docs/index.html", "docs/skills/index.html", "docs/guide.html"]) {
     const card = fs.readFileSync(path.join(checkoutRoot, relative), "utf8").match(/id="hero-shiplog"[\s\S]*?<\/a>/)[0];

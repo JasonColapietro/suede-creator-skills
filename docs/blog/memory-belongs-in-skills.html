@@ -14,11 +14,12 @@
     <meta property="og:title" content="Your memory file is a tax you pay on every prompt">
     <meta property="og:description" content="Memory files load unconditionally, so every durable fact costs tokens and attention on every turn. Moving conditional knowledge into skills makes it cheaper and, unexpectedly, better.">
     <meta property="og:url" content="https://skills.suedeai.ai/blog/memory-belongs-in-skills.html">
-    <meta property="og:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <meta property="og:image" content="https://skills.suedeai.ai/assets/substack-anatomy/fig1-memory-tax.png">
+    <meta property="og:image:alt" content="Cumulative context cost over 100 prompts when knowledge lives in a memory file versus a conditionally loaded skill.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Your memory file is a tax you pay on every prompt">
     <meta name="twitter:description" content="Memory files load unconditionally, so every durable fact costs tokens and attention on every turn. Moving conditional knowledge into skills makes it cheaper and, unexpectedly, better.">
-    <meta name="twitter:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
+    <meta name="twitter:image" content="https://skills.suedeai.ai/assets/substack-anatomy/fig1-memory-tax.png">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -52,10 +53,8 @@
     },
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "138 Victorian Lane",
       "addressLocality": "Jupiter",
       "addressRegion": "FL",
-      "postalCode": "33458",
       "addressCountry": "US"
     },
     "hasMerchantReturnPolicy": {
@@ -78,7 +77,11 @@
     "CLAUDE.md",
     "prompt engineering"
   ],
-  "mainEntityOfPage": "https://skills.suedeai.ai/blog/memory-belongs-in-skills.html"
+  "mainEntityOfPage": "https://skills.suedeai.ai/blog/memory-belongs-in-skills.html",
+  "image": "https://skills.suedeai.ai/assets/substack-anatomy/fig1-memory-tax.png",
+  "isPartOf": {
+    "@id": "https://skills.suedeai.ai/blog/#blog"
+  }
 }
 </script>
     <link rel="preload" href="../assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -120,6 +123,7 @@
       <p class="post-meta">On moving durable knowledge out of the memory layer and into skills that only load when they apply.</p>
 
       <p class="lead">Every agent accumulates knowledge that ought to outlive the session: how this repo wants to be branched, which build command is the real one, the correction you made three weeks ago that you never want to make again. The default home for all of it is a memory file, and a memory file has one property that quietly ruins it. It loads on every turn.</p>
+      <figure style="margin:1.5rem 0"><img src="/assets/substack-anatomy/fig1-memory-tax.png" alt="Cumulative context cost over 100 prompts when knowledge lives in a memory file versus a conditionally loaded skill." width="2912" height="1632" loading="lazy" decoding="async" style="display:block;max-width:100%;height:auto"></figure>
 
       <h2>The tax</h2>
       <p>A memory file is unconditional. It costs the same whether you asked the agent to ship a release or fix a typo. Write 5,000 tokens of hard-won operating knowledge and you have signed up to pay 5,000 tokens on every prompt for the rest of the project, including the ones where none of it applies.</p>
@@ -186,6 +190,20 @@
             <a href="https://suedeai.ai/privacy" target="_blank" rel="noopener">Privacy</a>
             <span class="footer-divider" aria-hidden="true">|</span>
             <a href="https://suedeai.ai/contact" target="_blank" rel="noopener">Contact</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://companies.suedeai.app/" target="_blank" rel="noopener">AI companies</a>
           </div>
         </div>
       </div>

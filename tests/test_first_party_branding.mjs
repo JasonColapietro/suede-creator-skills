@@ -95,3 +95,14 @@ test('all active first-party sources, catalog entries, and public titles share t
   }
   assert.deepEqual(syncFirstPartyPublic(ROOT, { check: true }), []);
 });
+
+// Cross-site linking (2026-12-05): every footer on skills.suedeai.ai and
+// suedeai.directory links Suede Agent Studio and its four product clusters.
+test('footers link Suede Agent Studio and its four product clusters', () => {
+  const hrefs = ['https://suedeai.app/', ...['find', 'answer', 'sell', 'grow'].map(g => `https://suedeai.app/features#product-sites-${g}`)];
+  const sources = ['scripts/build-directory.mjs', 'scripts/build-listings.mjs', 'scripts/build-book-site.mjs', 'docs/index.html', 'docs/guide.html', 'docs/plugins.html'];
+  for (const file of sources) {
+    const body = read(path.join(ROOT, file));
+    for (const href of hrefs) assert.ok(body.includes(`href="${href}"`), `${file} misses ${href}`);
+  }
+});

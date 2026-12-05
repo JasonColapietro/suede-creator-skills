@@ -184,6 +184,20 @@ ${body}
             <a href="https://suedeai.ai/privacy" target="_blank" rel="noopener">Privacy</a>
             <span class="footer-divider" aria-hidden="true">|</span>
             <a href="https://suedeai.ai/contact" target="_blank" rel="noopener">Contact</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://companies.suedeai.app/" target="_blank" rel="noopener">AI companies</a>
           </div>
         </div>
       </div>
@@ -283,7 +297,7 @@ sources.forEach((page, index) => {
       publisher: {
         "alternateName": ["Suede Labs AI","Suede Labs","Suede AI"],
         "parentOrganization": {"@type":"Organization","@id":"https://jcinvestmentgroup.ventures/#organization","name":"JC Investment Group LLC","url":"https://jcinvestmentgroup.ventures/"},
-        "address": {"@type":"PostalAddress","streetAddress":"138 Victorian Lane","addressLocality":"Jupiter","addressRegion":"FL","postalCode":"33458","addressCountry":"US"},
+        "address": {"@type":"PostalAddress","addressLocality":"Jupiter","addressRegion":"FL","addressCountry":"US"},
         "hasMerchantReturnPolicy": {"@type":"MerchantReturnPolicy","@id":"https://suedeai.ai/terms#money-back-policy","name":"90-day money-back policy","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":90,"returnFees":"https://schema.org/FreeReturn","refundType":"https://schema.org/FullRefund","merchantReturnLink":"https://suedeai.ai/terms#money-back-policy"},
  "@type": "Organization", "@id": "https://suedeai.ai/#organization", name: "Suede", url: "https://suedeai.ai" },
       mainEntityOfPage: canonical,
@@ -407,7 +421,7 @@ written.set(
       publisher: {
         "alternateName": ["Suede Labs AI","Suede Labs","Suede AI"],
         "parentOrganization": {"@type":"Organization","@id":"https://jcinvestmentgroup.ventures/#organization","name":"JC Investment Group LLC","url":"https://jcinvestmentgroup.ventures/"},
-        "address": {"@type":"PostalAddress","streetAddress":"138 Victorian Lane","addressLocality":"Jupiter","addressRegion":"FL","postalCode":"33458","addressCountry":"US"},
+        "address": {"@type":"PostalAddress","addressLocality":"Jupiter","addressRegion":"FL","addressCountry":"US"},
         "hasMerchantReturnPolicy": {"@type":"MerchantReturnPolicy","@id":"https://suedeai.ai/terms#money-back-policy","name":"90-day money-back policy","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":90,"returnFees":"https://schema.org/FreeReturn","refundType":"https://schema.org/FullRefund","merchantReturnLink":"https://suedeai.ai/terms#money-back-policy"},
  "@type": "Organization", "@id": "https://suedeai.ai/#organization", name: "Suede", url: "https://suedeai.ai" },
       hasPart: sources.map((p, i) => ({

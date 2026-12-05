@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "BehiSecc/awesome-claude-skills",
+    "commit": "adf99015a0ad4dac11711c261f0f9b433e4215e7",
+    "raw_url": "https://raw.githubusercontent.com/BehiSecc/awesome-claude-skills/adf99015a0ad4dac11711c261f0f9b433e4215e7/README.md",
+    "document_sha256": "78f4ef90464fc29fbf1d31ca9bef572f4920afe8d2b4e8dd9b768c99be0c463d",
+    "fetched_at": "2026-12-03T22:40:47.757560+00:00"
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "commit": "be2a406907dbc61b73e6827ded415c96139d13a2",
+    "raw_url": "https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/be2a406907dbc61b73e6827ded415c96139d13a2/README.md",
+    "document_sha256": "e693f2701840f26fb04c3058d55215f2c6575fff7f1c197ada5b64e2f7ee0c12",
+    "fetched_at": "2026-12-03T22:40:47.688242+00:00"
+  },
+  {
+    "repo": "VoltAgent/awesome-agent-skills",
+    "commit": "e299ea59dfc94372b4d779c1de4fe98424a27782",
+    "raw_url": "https://raw.githubusercontent.com/VoltAgent/awesome-agent-skills/e299ea59dfc94372b4d779c1de4fe98424a27782/README.md",
+    "document_sha256": "7eaf3d09a13d74cad62b62a1835d7caba077a221acb3b618824eed9386c26635",
+    "fetched_at": "2026-12-03T22:40:47.705565+00:00"
+  },
+  {
+    "repo": "heilcheng/awesome-agent-skills",
+    "commit": "e683b1a8632cf7b30642161528c27d74ef63c973",
+    "raw_url": "https://raw.githubusercontent.com/heilcheng/awesome-agent-skills/e683b1a8632cf7b30642161528c27d74ef63c973/README.md",
+    "document_sha256": "da0d578ff12af7d71c43fc18baa56ba52587fc050752b106e521f517dbb76346",
+    "fetched_at": "2026-12-03T22:40:47.737322+00:00"
+  },
+  {
+    "repo": "hesreallyhim/awesome-claude-code",
+    "commit": "3a038869030370ae763d6ec59abf6598fa605a32",
+    "raw_url": "https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/3a038869030370ae763d6ec59abf6598fa605a32/README.md",
+    "document_sha256": "d5a9f47112bbc755d06b118595d7c5baf7ff72cb867510eb3275eb058ad288c3",
+    "fetched_at": "2026-12-03T22:40:48.292509+00:00"
+  },
+  {
+    "repo": "karanb192/awesome-claude-skills",
+    "commit": "4debdae27862d809e84f8e01a7e997b59201c664",
+    "raw_url": "https://raw.githubusercontent.com/karanb192/awesome-claude-skills/4debdae27862d809e84f8e01a7e997b59201c664/README.md",
+    "document_sha256": "f112e0d168b32709061d3817e2cdeb8411958dcc09d96250024fb30ed6e77386",
+    "fetched_at": "2026-12-03T22:40:48.437211+00:00"
+  },
+  {
+    "repo": "skillmatic-ai/awesome-agent-skills",
+    "commit": "cdf5ae3ff506e6f3737122bb9d24ac7d727cb6a0",
+    "raw_url": "https://raw.githubusercontent.com/skillmatic-ai/awesome-agent-skills/cdf5ae3ff506e6f3737122bb9d24ac7d727cb6a0/README.md",
+    "document_sha256": "2415c6138808b505533ab5bad33b02e336be1b22faaf230e962e967760b96aea",
+    "fetched_at": "2026-12-03T22:40:48.350702+00:00"
+  },
+  {
+    "repo": "travisvn/awesome-claude-skills",
+    "commit": "1da55aa810f206d3fe2005e7e3989b15a275d942",
+    "raw_url": "https://raw.githubusercontent.com/travisvn/awesome-claude-skills/1da55aa810f206d3fe2005e7e3989b15a275d942/README.md",
+    "document_sha256": "b15fa837edeb632f4a85871590df4dab64deec10af904d512a5ee12bce8773c9",
+    "fetched_at": "2026-12-03T22:40:48.488401+00:00"
+  }
+]

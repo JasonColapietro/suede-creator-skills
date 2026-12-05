@@ -14,7 +14,9 @@ const repo = 'JasonColapietro/suede-creator-skills';
 const datasetText = read('directory/skills.json');
 const data = JSON.parse(datasetText);
 const historicalReceipt = read('directory/intake/2026-10-31-interface-quality.json');
-const receiptText = read('directory/intake/2026-11-26-suede-skills.json');
+const novemberReceipt = read('directory/intake/2026-11-26-suede-skills.json');
+const appReaReceipt = read('directory/intake/2026-12-03-suede-skills.json');
+const receiptText = read('directory/intake/2026-12-03-integrated-suede-skills.json');
 const receipt = JSON.parse(receiptText);
 const updatePath = 'directory/intake/first-party-listing-updates.json';
 const updates = fs.existsSync(path.join(root, updatePath)) ? JSON.parse(read(updatePath)) : [];
@@ -50,10 +52,11 @@ test('every maintained first-party package has an actual directory score above 9
 
 test('first-party reports and retained source inventories describe the exact reviewed source', () => {
   assert.ok(own.length > 0, 'first-party reports require actual listings');
-  // This is dated evidence, not a manifest that gets rehashed against HEAD.
-  // Its detached source commit may not be retained in ordinary CI checkouts.
+  // Earlier intakes remain immutable even after their source revisions leave CI checkouts.
   assert.equal(sha256(historicalReceipt), '6083c907b8c72c9f609e5938c28d7fb2672ba29d226e20a14fcd05347b18107f');
-  assert.equal(sha256(receiptText), 'db40ed8a26881c2fc09be69f681f7a2b4b768605cadb301f2c6ac883ecddd57b');
+  assert.equal(sha256(novemberReceipt), 'db40ed8a26881c2fc09be69f681f7a2b4b768605cadb301f2c6ac883ecddd57b');
+  assert.equal(sha256(appReaReceipt), 'c1aeda1ed7a6c12d436294449df430cfa60b6f0b2f9e05786574c4adc3648165');
+  assert.equal(sha256(receiptText), '135ec8bcb98bf103d01f5961e7bcc64079a5a1b1a6078971ca8f5cf92f2575d8');
   assert.equal(receipt.external_before_sha256, receipt.external_after_sha256);
   assert.deepEqual(receipt.scope, active);
   assert.equal(git(['rev-parse', '--verify', receipt.source_revision + '^{commit}']).toString().trim(), receipt.source_revision);
@@ -61,6 +64,12 @@ test('first-party reports and retained source inventories describe the exact rev
   assert.equal(receipt.assessment_date, data.repos[repo].assessment_date);
   assert.equal(updated.size, updates.length, 'each accepted listing may have only one active update');
   const expected = { ...receipt.source_files };
+  const retained = git(['ls-tree', '-r', '--name-only', '-z', receipt.source_revision])
+    .toString().split('\0').filter(file => file && (file.startsWith('skills/') || !file.includes('/')));
+  assert.deepEqual(Object.keys(expected).sort(), retained.sort(), 'intake must inventory all root and skill files');
+  for (const [relative, digest] of Object.entries(expected)) {
+    assert.equal(sha256(git(['show', `${receipt.source_revision}:${relative}`])), digest, `pinned source ${relative}`);
+  }
   const covered = new Map();
   for (const update of updates) {
     const { listing, source_revision: revision, source_files: files } = update;
@@ -81,62 +90,13 @@ test('first-party reports and retained source inventories describe the exact rev
       assert.equal(sha256(git(['show', `${revision}:${relative}`])), digest, `updated pinned source ${relative}`);
       expected[relative] = digest;
     }
-    // These two files combine the pinned Graph work and the independent Suede
-    // brand refresh. Keep both historical receipts intact; verify their merged
-    // bytes separately. The remaining Graph files must be byte-exact to the pin.
-    // The README also changes for presentation alone after a pin: the
-    // 2026-11-26 visual refresh regenerated its artwork and skill catalog
-    // from mcp/catalog.json without touching any skill package, so its bytes
-    // are pinned here rather than rewriting the reviewed receipt.
-    const integrated = {
-      '7ed35b1c61bd86f0ec7490ff976000e9ddf7d24d': {
-        'README.md': '8bd8a7e858d4737023004c4f831f14fd66ab2d9d5a37f1bc49f9dfba7702d927',
-        'skills/suede-graph-flo-xr/CARD.md': 'e32ce4ae7c6f6b06c19a5dc9a1d6910a263e9234ecce6edb98b12b2f92757c3e',
-      },
-      '323547f6bf0253069e2a846d74d8fa07d523780e': {
-        'README.md': '64b0a87ec1bb262f8a1e195e45543e20ef4eb7afc2e97cfff9288c4c86a8d32f',
-      },
-    }[revision] || {};
-    for (const [relative, digest] of Object.entries(integrated)) {
-      if (!Object.hasOwn(files, relative)) continue;
-      assert.ok(receipt.source_file_refreshes?.[relative], 'branding refresh must be recorded: ' + relative);
-      expected[relative] = digest;
-    }
     const skillSource = read(`${listing.dir}/SKILL.md`).match(/^---\r?\n([\s\S]+?)\r?\n---(?:\r?\n|$)/);
     assert.equal(load(skillSource?.[1] || '').description, listing.description, 'use the pinned skill metadata, not an invented listing description');
   }
-  // The integrated README includes the current catalog and keywords. COPY.md
-  // advertises the same count, and LICENSE retains the updated holder.
-  // Strip only the launch branch rule, the Costory redirects and the
-  // 2026-12-01 vercel.app alias redirects to recover the pinned configuration.
-  const originalRoutes = read('vercel.json').split('\n').filter(line =>
-    !line.includes('"review/open-geo-launch-demo"') && !line.includes('/costory-io/costory-finops-mcp-skills/') &&
-    !/"value": "suedeai-(skills|directory)\.vercel\.app"/.test(line)
-  ).join('\n');
-  assert.equal(sha256(originalRoutes), expected['vercel.json']);
-  const postPin = {
-    // 2026-12-01: each project's vercel.app alias 308s to its own domain.
-    "vercel.json": "a330fa9eb777a26063bc449dba9a0bc7dddcdea64fbb3aa4472d30996f6b6b05",
-    LICENSE: "390c500d0f8982eb7da3e40aa2c69568c633e0bf248ba2e3f00d093afd0706a1",
-    "COPY.md": "03a6ccf9b75a44181d56636419515f4862c0b31a950da9de3025a1d814326844",
-    // 2026-11-29: the listings block dropped the dead HOL registry entry.
-    // 2026-11-30: the training-credentials link now points at the final
-    // suedeai.ai/seo/evidence URL instead of the seo.suedeai.ai redirect.
-    "README.md": "c4b40998d3774599b00d7d4508e7f70935e15fd766bbcb600b268a59a7d2f882",
-    // DESIGN.md records presentation only. The 2026-11-28/29 homepage
-    // restyles (megademo, then Linear) and the skills catalog Fly theme all
-    // extended it after the pin without touching any skill package.
-    "DESIGN.md": "90155234f81bffa9c291d9351d3d1eefee3afb9a0d2605b5382a25915230f0ea",
-    // NOTICE.md gained the Bricolage Grotesque font credit with that theme.
-    "NOTICE.md": "fc390a4845b13470638f26bc478152a9a6c4a695eb8fcff3e4e2129c3ee3636f",
-    // DISTRIBUTION.md lists third-party catalogs only. The 2026-11-29
-    // broken-link audit removed the HOL registry entry (its plugin page now
-    // 404s) without touching any skill package.
-    "DISTRIBUTION.md": "da3c29507e336819652ec6058fa648ad144c5feffc5b9d6e8c0e5787155f1169",
-  };
-  for (const [relative, digest] of Object.entries(postPin)) {
-    if (Object.hasOwn(expected, relative)) expected[relative] = digest;
-  }
+  // The catalog redesign updates two presentation files after the December intake.
+  // Their original bytes are still verified against the source commit above.
+  expected['DESIGN.md'] = '93506c36751c8a2e52943749efb4709721a0cd1c3b99927c48f546a35558c1fb';
+  expected['README.md'] = '9b75bc40de9e488037c8fdedbd5d06615101b1f5b77602a6634a8ce53e1b2cde';
   for (const [relative, digest] of Object.entries(expected)) {
     assert.equal(sha256(fs.readFileSync(path.join(root, relative))), digest, relative);
   }
@@ -155,6 +115,23 @@ test('first-party reports and retained source inventories describe the exact rev
     assert.equal(report.snapshot.id, data.snapshot_id);
     assert.equal(report.quality.score, skill.score);
     assert.ok(report.source.skill_md_url.includes(`/blob/${revision}/skills/${skill.name}/SKILL.md`));
+  }
+});
+
+test('the integrated intake preserves the reviewed SEO audit package and score', () => {
+  const archive = read('directory/intake/2026-12-03-reconciled-listing-updates.json');
+  assert.equal(archive, git(['show', `${receipt.source_revision}:${updatePath}`]).toString());
+  const [review] = JSON.parse(archive);
+  assert.deepEqual(review.scope, ['suede-seo-audit']);
+  assert.equal(review.source_revision, 'b51c849b17ab1d35de0477e8478dbcf4eef1cc92');
+  assert.equal(review.repository, repo);
+  assert.deepEqual(own.find(s => s.slug === review.listing.slug), review.listing);
+  assert.equal(review.listing.score, 96);
+  const integratedFiles = Object.fromEntries(Object.entries(receipt.source_files)
+    .filter(([relative]) => relative.startsWith(review.listing.dir + '/')));
+  assert.deepEqual(integratedFiles, review.source_files);
+  for (const [relative, digest] of Object.entries(review.source_files)) {
+    assert.equal(sha256(git(['show', `${review.source_revision}:${relative}`])), digest, relative);
   }
 });
 
