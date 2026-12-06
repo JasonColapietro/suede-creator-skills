@@ -1,115 +1,115 @@
 {
-  "date": "2026-11-29",
-  "since": "2026-11-22",
+  "date": "2026-12-06",
+  "since": "2026-11-29",
   "source": "https://api.github.com/search/repositories",
   "repos": [
     {
-      "repo": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "stars": 3048,
-      "created": "2026-11-25",
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to "
-    },
-    {
-      "repo": "DeadInternetStudios/100x-engineer-skill",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "stars": 1869,
-      "created": "2026-11-23",
-      "language": "JavaScript",
-      "license": "MIT",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
-    },
-    {
-      "repo": "erkamyaman/safe-anything",
-      "url": "https://github.com/erkamyaman/safe-anything",
-      "stars": 857,
-      "created": "2026-11-22",
+      "repo": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "stars": 10081,
+      "created": "2026-12-02",
       "language": "Rust",
+      "license": "GPL-3.0",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+    },
+    {
+      "repo": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "stars": 1142,
+      "created": "2026-12-04",
+      "language": null,
       "license": "MIT",
-      "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups."
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
     },
     {
-      "repo": "sol1560/Captae",
-      "url": "https://github.com/sol1560/Captae",
-      "stars": 774,
-      "created": "2026-11-26",
-      "language": "Rust",
-      "license": "AGPL-3.0",
-      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+      "repo": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "stars": 901,
+      "created": "2026-11-30",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "description": "Honeypots that hack the hacking agent back"
     },
     {
-      "repo": "clipy-recorder/clipy",
-      "url": "https://github.com/clipy-recorder/clipy",
-      "stars": 597,
-      "created": "2026-11-22",
+      "repo": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "stars": 845,
+      "created": "2026-11-30",
       "language": "Rust",
       "license": "Apache-2.0",
-      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it."
+      "description": "Truss is a programming language designed for agent-written software"
     },
     {
-      "repo": "Moh4696/inkworks-skill",
-      "url": "https://github.com/Moh4696/inkworks-skill",
-      "stars": 583,
-      "created": "2026-11-25",
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "stars": 759,
+      "created": "2026-12-03",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
+    },
+    {
+      "repo": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "stars": 688,
+      "created": "2026-11-29",
       "language": "JavaScript",
       "license": "MIT",
-      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet."
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server."
     },
     {
-      "repo": "erkamyaman/rea-games",
-      "url": "https://github.com/erkamyaman/rea-games",
-      "stars": 491,
-      "created": "2026-11-25",
-      "language": "JavaScript",
-      "license": "MIT",
-      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format."
+      "repo": "JamesDimachkie/make-the-film",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "stars": 590,
+      "created": "2026-11-29",
+      "language": null,
+      "license": "Apache-2.0",
+      "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief"
     },
     {
-      "repo": "agentnativeinc/v2",
-      "url": "https://github.com/agentnativeinc/v2",
-      "stars": 375,
-      "created": "2026-11-23",
-      "language": "Go",
-      "license": "MIT",
-      "description": "Version control for video projects made with coding agents"
-    },
-    {
-      "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "stars": 256,
-      "created": "2026-11-24",
+      "repo": "xuliang2024/wechat-notify-agent",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "stars": 505,
+      "created": "2026-11-30",
       "language": "Python",
       "license": "MIT",
-      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation."
+      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway"
     },
     {
-      "repo": "matheusmongarde/garimpo",
-      "url": "https://github.com/matheusmongarde/garimpo",
-      "stars": 248,
-      "created": "2026-11-24",
-      "language": "TypeScript",
+      "repo": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "stars": 435,
+      "created": "2026-12-04",
+      "language": "JavaScript",
       "license": "MIT",
-      "description": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou V"
+      "description": "An Agent Skill for making pixel art games and animations"
     },
     {
-      "repo": "mmrdaveloper-ui/aion-2-prompt-engineering",
-      "url": "https://github.com/mmrdaveloper-ui/aion-2-prompt-engineering",
-      "stars": 212,
-      "created": "2026-11-26",
+      "repo": "matheusmongarde/zapflow",
+      "url": "https://github.com/matheusmongarde/zapflow",
+      "stars": 389,
+      "created": "2026-12-02",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS."
+    },
+    {
+      "repo": "StarKnightt/golden-line",
+      "url": "https://github.com/StarKnightt/golden-line",
+      "stars": 301,
+      "created": "2026-11-29",
       "language": "HTML",
       "license": "MIT",
-      "description": "Aion 2 Prompt Engineering automation script for streamlined setup and prompt workflows"
+      "description": "An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet Next."
     },
     {
-      "repo": "thakordipak8347/antigravity-skills-engine",
-      "url": "https://github.com/thakordipak8347/antigravity-skills-engine",
-      "stars": 212,
-      "created": "2026-11-26",
-      "language": "HTML",
+      "repo": "hinderling/splat-to-model",
+      "url": "https://github.com/hinderling/splat-to-model",
+      "stars": 287,
+      "created": "2026-11-29",
+      "language": "Python",
       "license": null,
-      "description": ": Claude library with 16+ professional tracks for AI agents"
+      "description": "End-to-end workflow and template for turning 3D Gaussian Splats into photorealistic, collision-free Blender/Cycles 3D models using collaborating agents."
     }
   ]
 }
