@@ -6,7 +6,7 @@
     {
       "repo": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "stars": 10085,
+      "stars": 10535,
       "created": "2026-12-02",
       "language": "Rust",
       "license": "GPL-3.0",
@@ -15,7 +15,7 @@
     {
       "repo": "NebuSec/ArtexPot",
       "url": "https://github.com/NebuSec/ArtexPot",
-      "stars": 901,
+      "stars": 937,
       "created": "2026-11-30",
       "language": "Python",
       "license": "NOASSERTION",
@@ -24,7 +24,7 @@
     {
       "repo": "finiteloop/truss",
       "url": "https://github.com/finiteloop/truss",
-      "stars": 845,
+      "stars": 852,
       "created": "2026-11-30",
       "language": "Rust",
       "license": "Apache-2.0",
@@ -40,9 +40,18 @@
       "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
     },
     {
+      "repo": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "stars": 757,
+      "created": "2026-11-30",
+      "language": "Markdown",
+      "license": "MIT",
+      "description": "Making things with agents."
+    },
+    {
       "repo": "mocasus/unprompted",
       "url": "https://github.com/mocasus/unprompted",
-      "stars": 688,
+      "stars": 694,
       "created": "2026-11-29",
       "language": "JavaScript",
       "license": "MIT",
@@ -51,34 +60,34 @@
     {
       "repo": "JamesDimachkie/make-the-film",
       "url": "https://github.com/JamesDimachkie/make-the-film",
-      "stars": 590,
+      "stars": 610,
       "created": "2026-11-29",
       "language": null,
       "license": "Apache-2.0",
       "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief"
     },
     {
-      "repo": "xuliang2024/wechat-notify-agent",
-      "url": "https://github.com/xuliang2024/wechat-notify-agent",
-      "stars": 505,
-      "created": "2026-11-30",
-      "language": "Python",
-      "license": "MIT",
-      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway"
-    },
-    {
       "repo": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore",
-      "stars": 435,
+      "stars": 532,
       "created": "2026-12-04",
       "language": "JavaScript",
       "license": "MIT",
       "description": "An Agent Skill for making pixel art games and animations"
     },
     {
+      "repo": "xuliang2024/wechat-notify-agent",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "stars": 506,
+      "created": "2026-11-30",
+      "language": "Python",
+      "license": "MIT",
+      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway"
+    },
+    {
       "repo": "matheusmongarde/zapflow",
       "url": "https://github.com/matheusmongarde/zapflow",
-      "stars": 389,
+      "stars": 390,
       "created": "2026-12-02",
       "language": "JavaScript",
       "license": "MIT",
@@ -87,7 +96,7 @@
     {
       "repo": "StarKnightt/golden-line",
       "url": "https://github.com/StarKnightt/golden-line",
-      "stars": 301,
+      "stars": 305,
       "created": "2026-11-29",
       "language": "HTML",
       "license": "MIT",
@@ -96,20 +105,11 @@
     {
       "repo": "hinderling/splat-to-model",
       "url": "https://github.com/hinderling/splat-to-model",
-      "stars": 287,
+      "stars": 292,
       "created": "2026-11-29",
       "language": "Python",
       "license": null,
       "description": "End-to-end workflow and template for turning 3D Gaussian Splats into photorealistic, collision-free Blender/Cycles 3D models using collaborating agents."
-    },
-    {
-      "repo": "andylizf/open-daytona",
-      "url": "https://github.com/andylizf/open-daytona",
-      "stars": 284,
-      "created": "2026-11-29",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "description": "Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK."
     }
   ]
 }
