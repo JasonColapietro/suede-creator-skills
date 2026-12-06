@@ -18,7 +18,11 @@ const LURE = /\b(trainer|cheats?|crack(ed)?|keygen|activator|loader|injector|exe
 // Pirated-software installers name a paid product next to setup wording.
 const PAID_APP = /\b(adobe|acrobat|photoshop|illustrator|premiere|after effects|lightroom|autocad|sketchup|fl studio|ableton|microsoft office|office 365|filmora|capcut pro|coreldraw)\b/i;
 const INSTALLER = /\b(setup|installer|desktop app|full version|license key|portable|20\d\d desktop)\b/i;
+// Repo names that clone and star-farm campaigns reuse week after week from
+// fresh throwaway accounts (one copy at a time slips past the family rules).
+const KNOWN_CAMPAIGN = /^(github-copilot-app|ai--manus2\.0|blender-ai-(copilot|mcp)[\w-]*)$/i;
 export function isLikelyLure(repo) {
+  if (KNOWN_CAMPAIGN.test(repo.full_name.split('/')[1] || '')) return true;
   const text = `${repo.full_name.replace(/[-_]/g, ' ')} ${repo.description || ''}`;
   return LURE.test(text) || (PAID_APP.test(text) && INSTALLER.test(text)) || !(repo.description || '').trim();
 }

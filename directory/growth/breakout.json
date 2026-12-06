@@ -6,20 +6,11 @@
     {
       "repo": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "stars": 10081,
+      "stars": 10085,
       "created": "2026-12-02",
       "language": "Rust",
       "license": "GPL-3.0",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
-    },
-    {
-      "repo": "okimesem1983/blender-ai-mcp-addon",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "stars": 1142,
-      "created": "2026-12-04",
-      "language": null,
-      "license": "MIT",
-      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
     },
     {
       "repo": "NebuSec/ArtexPot",
@@ -110,6 +101,15 @@
       "language": "Python",
       "license": null,
       "description": "End-to-end workflow and template for turning 3D Gaussian Splats into photorealistic, collision-free Blender/Cycles 3D models using collaborating agents."
+    },
+    {
+      "repo": "andylizf/open-daytona",
+      "url": "https://github.com/andylizf/open-daytona",
+      "stars": 284,
+      "created": "2026-11-29",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK."
     }
   ]
 }
