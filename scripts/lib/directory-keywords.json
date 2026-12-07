@@ -5071,6 +5071,13 @@
   "grok sdk",
   "agent skills directory"
  ],
+ "directory/guides/best-claude-skills/index.html": [
+  "best claude skills",
+  "best claude code skills",
+  "top claude skills",
+  "claude skills ranked",
+  "best agent skills"
+ ],
  "directory/guides/best-seo-skills/index.html": [
   "best seo skills for claude code",
   "claude code seo skills",
@@ -10513,6 +10520,38 @@
   "resend skills",
   "developer tools agent skills",
   "SKILL.md"
+ ],
+ "directory/rising/archive/2026-11-08/index.html": [
+  "ai agent repos created 2026-11-01 to 2026-11-08",
+  "new github repos for ai agents",
+  "agent repositories"
+ ],
+ "directory/rising/archive/2026-11-15/index.html": [
+  "ai agent repos created 2026-11-08 to 2026-11-15",
+  "new github repos for ai agents",
+  "agent repositories"
+ ],
+ "directory/rising/archive/2026-11-22/index.html": [
+  "ai agent repos created 2026-11-15 to 2026-11-22",
+  "new github repos for ai agents",
+  "agent repositories"
+ ],
+ "directory/rising/archive/2026-11-29/index.html": [
+  "ai agent repos created 2026-11-22 to 2026-11-29",
+  "new github repos for ai agents",
+  "agent repositories"
+ ],
+ "directory/rising/archive/2026-12-06/index.html": [
+  "ai agent repos created 2026-11-29 to 2026-12-06",
+  "new github repos for ai agents",
+  "agent repositories"
+ ],
+ "directory/rising/archive/index.html": [
+  "trending github repos",
+  "top github repos",
+  "github repos for ai agents",
+  "new agent repositories",
+  "rising skills archive"
  ],
  "directory/rising/index.html": [
   "rising skills",

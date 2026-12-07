@@ -348,3 +348,55 @@ test('every issue explains its terms, welcomes first readers once and renders li
     });
   }
 });
+
+// ---- Rising Skills archive and the best Claude skills guide
+const pageOf = rel => read(`docs/${rel}index.html`);
+const titleOf = html => html.match(/<title>([^<]*)<\/title>/)[1].replace(/&amp;/g, '&');
+const history = fs.readdirSync(new URL('../directory/growth/breakout-history/', import.meta.url)).filter(f => f.endsWith('.json')).sort().reverse()
+  .map(f => JSON.parse(read(`directory/growth/breakout-history/${f}`)));
+const sitemapXml = read('docs/directory-sitemap.xml');
+
+function assertSeoPage(rel, phrase) {
+  const html = pageOf(rel);
+  const title = titleOf(html);
+  assert.ok(title.length <= 60, `${rel}: title is ${title.length} characters`);
+  assert.ok(title.toLowerCase().includes(phrase), `${rel}: title names ${phrase}`);
+  assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `${rel}: one H1`);
+  assert.ok(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)[1].toLowerCase().includes(phrase), `${rel}: H1 names ${phrase}`);
+  assert.equal(html.match(/<link rel="canonical" href="([^"]*)"/)[1], `https://suedeai.directory/${rel.replace(/^directory\//, '')}`, `${rel}: self canonical`);
+  assert.doesNotMatch(html, /noindex/, `${rel}: indexable`);
+  for (const [, block] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(block);
+  assert.ok(sitemapXml.includes(`<loc>https://skills.suedeai.ai/${rel}</loc>`), `${rel}: in the sitemap`);
+  return { html, title };
+}
+
+test('the Rising Skills archive keeps every recorded week, links from Rising and the guides, and is in the sitemap', () => {
+  assert.ok(history.length >= 5);
+  const hub = assertSeoPage('directory/rising/archive/', 'trending github repos');
+  assert.match(hub.html, /Top GitHub repos for AI agents/);
+  for (const w of history) {
+    const week = assertSeoPage(`directory/rising/archive/${w.date}/`, 'repos');
+    assert.ok(!/trending github repos/i.test(week.title), 'week pages do not repeat the archive target phrase');
+    assert.ok(hub.html.includes(`${w.date}/`), `hub links ${w.date}`);
+    for (const r of w.repos) assert.ok(week.html.includes(`>${r.repo}</a>`), `${w.date} lists ${r.repo}`);
+  }
+  assert.match(pageOf('directory/rising/'), /href="archive\/"/);
+  assert.match(pageOf('directory/rising/'), new RegExp(`${history[0].repos[0].repo}</a>`));
+});
+
+test('the best Claude skills guide ranks third-party skills by the directory score and is linked from related pages', () => {
+  const { html, title } = assertSeoPage('directory/guides/best-claude-skills/', 'best claude skills');
+  const rows = [...html.matchAll(/<tr><td class="num">(\d+)<\/td><td><a href="[^"]+">([^<]+)<\/a><\/td><td>([^<]+)<\/td><td class="num">(\d+) · ([A-D])<\/td>/g)];
+  assert.equal(rows.length, 25);
+  const scores = rows.map(r => +r[4]);
+  assert.deepEqual(scores, [...scores].sort((a, b) => b - a), 'ranked by score');
+  assert.ok(rows.every(r => !/^jasoncolapietro\/suede-creator-skills$|^suede-ai\//i.test(r[3])), 'no Suede skill ranks');
+  assert.equal(scores[0], Math.max(...snapshot.skills.filter(s => !/^jasoncolapietro\/suede-creator-skills$|^suede-ai\//i.test(s.repo)).map(s => s.score)));
+  assert.ok(!/—/.test(html.match(/<main[\s\S]*<\/main>/)?.[0] || html));
+  for (const rel of ['directory/', 'directory/guides/', 'directory/rising/']) assert.match(pageOf(rel), /guides\/best-claude-skills\//, `${rel} links the guide`);
+  // No other page uses the target phrase in its title.
+  const others = [];
+  const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = `${d}/${e.name}`; if (e.isDirectory()) walk(p); else if (e.name === 'index.html') { const t = fs.readFileSync(p, 'utf8').match(/<title>([^<]*)<\/title>/)?.[1] || ''; if (/best claude skills/i.test(t) && !p.includes('/guides/best-claude-skills/')) others.push(p); } } };
+  walk(new URL('../docs/directory', import.meta.url).pathname);
+  assert.deepEqual(others, [], title);
+});

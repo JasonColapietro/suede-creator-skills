@@ -20,6 +20,7 @@ import { fileURLToPath } from "node:url";
 import { SCORE_METHOD, qualityScore, scorePoints, letterGrade, listed, qualifies, badgePair, badgeMarkdown, badgeHtml, shieldSvg, listingTarget, promotionActive } from "./directory/badges.mjs";
 import { featuredProjectsHtml, featuredProjects, directoryMembers, directoryMembersHtml, newestPublishedFirst, isPending, pendingStatusHtml } from "./directory/featured.mjs";
 import { parseGuide, renderGuideBody } from "./directory/editorial.mjs";
+import { bestClaudeSkillsMarkdown } from "./directory/best-claude-skills.mjs";
 import { fitSentences } from "./directory/metadata.mjs";
 import { loadTaskConfig, planTasks, planAlternatives, isFirstParty, withArticle, TASK_GATE } from "./directory/task-pages.mjs";
 import { loadTopicConfig, planTopics, topicsBySkill, similarByTopic, TOPIC_GATE } from "./directory/topics.mjs";
@@ -172,7 +173,9 @@ const EDITORIAL_PAGES = (() => {
     if (g.title.length > 60) throw new Error(`pages.json: ${g.id} title over 60 characters`);
     if (g.meta_description.length < 70 || g.meta_description.length > 160) throw new Error(`pages.json: ${g.id} meta_description must be 70–160 characters`);
     if (!/^\d{4}-\d\d-\d\d$/.test(g.date_modified) || (g.status === "published" && !/^\d{4}-\d\d-\d\d$/.test(g.date_published || ""))) throw new Error(`pages.json: ${g.id} needs ISO dates once published`);
-    g.markdown = fs.readFileSync(path.join(repoRoot, g.source), "utf8");
+    // A guide with a `generator` is built from the dataset and written to its
+    // `source` file just before the guides render (see GUIDE_GENERATORS).
+    if (!g.generator) g.markdown = fs.readFileSync(path.join(repoRoot, g.source), "utf8");
   }
   return m;
 })();
@@ -3337,6 +3340,8 @@ ${guideLinksPanel(here, others, "More guides")}
   const jsonld = [article, bc.ld];
   if ((g.schema_types || []).includes("ItemList")) {
     if (!tableLinks.length) throw new Error(`${g.id}: ItemList needs a table of linked rows`);
+    const seenTargets = new Set();
+    tableLinks.splice(0, tableLinks.length, ...tableLinks.filter((t) => !seenTargets.has(t.target) && seenTargets.add(t.target)));
     jsonld.push({
       "@context": "https://schema.org",
       "@type": "ItemList",
@@ -3369,7 +3374,7 @@ function renderGuidesHub() {
   const guideLink = (id) => { const g = GUIDES.find((x) => x.id === id); return g ? `<a href="${rel(here, g.path)}">${esc(g.h1)}</a>` : null; };
   const start = [
     ["New to agent skills", "Learn where Claude Code, Codex and Cursor load skills and how a skill differs from an MCP server or a plugin.", [guideLink("install-agent-skills"), guideLink("skills-vs-mcp-servers")]],
-    ["Choosing skills for a job", "Start from a graded list for your task, then open the full skill pages to compare files, licenses and install routes.", [guideLink("best-seo-skills"), `<a href="${rel(here, TASKS_PATH)}">Shortlists by task</a>`, `<a href="${rel(here, TOPICS_PATH)}">Skills by topic</a>`, `<a href="${rel(here, STACKS_PATH)}">Recommended stacks</a>`]],
+    ["Choosing skills for a job", "Start from a graded list for your task, then open the full skill pages to compare files, licenses and install routes.", [guideLink("best-claude-skills"), guideLink("best-seo-skills"), `<a href="${rel(here, TASKS_PATH)}">Shortlists by task</a>`, `<a href="${rel(here, TOPICS_PATH)}">Skills by topic</a>`, `<a href="${rel(here, STACKS_PATH)}">Recommended stacks</a>`]],
     ["Publishing a skill", "Write a description that triggers and a README that answers, then earn a listing and a README badge. Listings and badges are free.", [guideLink("skill-ai-visibility"), `<a href="${rel(here, "directory/submit/")}">List your skill</a>`, `<a href="${rel(here, "directory/badges/")}">Quality badges</a>`]],
   ].map(([who, text, links]) => [who, text, links.filter(Boolean)]).filter(([, , links]) => links.length);
   const faq = faqBlock(here, [
@@ -5043,6 +5048,13 @@ if (fs.existsSync(path.join(repoRoot, 'directory/applications.json'))) {
   }));
 }
 renderCheck();
+for (const g of GUIDES.filter((x) => x.generator)) {
+  if (g.generator !== "best-claude-skills") throw new Error(`pages.json: ${g.id} names an unknown generator ${g.generator}`);
+  g.data_snapshot = data.generated;
+  g.markdown = bestClaudeSkillsMarkdown({ ranked: data.skills.filter((s) => !isFirstParty(s)).sort(byScore), categories, listing: (s) => listingTarget(s), name: displayName, snapshot: data.generated, h1: g.h1 });
+  const out = path.join(repoRoot, g.source);
+  if (!fs.existsSync(out) || fs.readFileSync(out, "utf8") !== g.markdown) fs.writeFileSync(out, g.markdown);
+}
 if (GUIDES.length) {
   renderGuidesHub();
   for (const g of GUIDES) renderGuide(g);

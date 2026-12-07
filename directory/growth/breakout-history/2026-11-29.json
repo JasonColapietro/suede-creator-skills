@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-29",
+  "since": "2026-11-22",
+  "source": "https://api.github.com/search/repositories",
+  "repos": [
+    {
+      "repo": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "stars": 3048,
+      "created": "2026-11-25",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to "
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "stars": 1869,
+      "created": "2026-11-23",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "stars": 857,
+      "created": "2026-11-22",
+      "language": "Rust",
+      "license": "MIT",
+      "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups."
+    },
+    {
+      "repo": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "stars": 774,
+      "created": "2026-11-26",
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+    },
+    {
+      "repo": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "stars": 597,
+      "created": "2026-11-22",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it."
+    },
+    {
+      "repo": "Moh4696/inkworks-skill",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "stars": 583,
+      "created": "2026-11-25",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet."
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "url": "https://github.com/erkamyaman/rea-games",
+      "stars": 491,
+      "created": "2026-11-25",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format."
+    },
+    {
+      "repo": "agentnativeinc/v2",
+      "url": "https://github.com/agentnativeinc/v2",
+      "stars": 375,
+      "created": "2026-11-23",
+      "language": "Go",
+      "license": "MIT",
+      "description": "Version control for video projects made with coding agents"
+    },
+    {
+      "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "stars": 256,
+      "created": "2026-11-24",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation."
+    },
+    {
+      "repo": "matheusmongarde/garimpo",
+      "url": "https://github.com/matheusmongarde/garimpo",
+      "stars": 248,
+      "created": "2026-11-24",
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou V"
+    },
+    {
+      "repo": "mmrdaveloper-ui/aion-2-prompt-engineering",
+      "url": "https://github.com/mmrdaveloper-ui/aion-2-prompt-engineering",
+      "stars": 212,
+      "created": "2026-11-26",
+      "language": "HTML",
+      "license": "MIT",
+      "description": "Aion 2 Prompt Engineering automation script for streamlined setup and prompt workflows"
+    },
+    {
+      "repo": "thakordipak8347/antigravity-skills-engine",
+      "url": "https://github.com/thakordipak8347/antigravity-skills-engine",
+      "stars": 212,
+      "created": "2026-11-26",
+      "language": "HTML",
+      "license": null,
+      "description": ": Claude library with 16+ professional tracks for AI agents"
+    }
+  ]
+}

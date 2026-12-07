@@ -331,6 +331,7 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
     "- [Find graded skills inside your agent](https://suedeai.directory/finder/): Installable read-only finder skill for Claude Code, Codex and Cursor.",
     "- [State of Agent Skills](https://suedeai.directory/state-of-agent-skills/): Snapshot-based quality report with downloadable data and chart; excludes Suede skills.",
     "- [Rising Skills](https://suedeai.directory/rising/): Five skills from the recorded weekly install snapshot, with scores and source links.",
+    "- [Trending GitHub repos for AI agents](https://suedeai.directory/rising/archive/): Weekly archive of new GitHub repositories for AI agents, ranked by stars.",
     ...llmsLines.map((l) => l.replace(OLD_DIR_RE, NEW)),
     "",
     `Suede's own skill pack, Suede Skills: ${OLD}/`,
