@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const FILE = path.join(root, 'directory/growth/breakout.json');
+const HISTORY = path.join(root, 'directory/growth/breakout-history');
 export const QUERIES = ['claude skills', 'agent skills', 'claude code', 'mcp server', 'ai agent', 'codex', 'cursor', 'n8n', 'ai automation', 'agentic'];
 
 // Lures that impersonate tools to spread malware share a look: game cheats,
@@ -82,6 +83,8 @@ async function search(q, since) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   if (process.argv.includes('--check')) {
     validateBreakout(JSON.parse(fs.readFileSync(FILE, 'utf8')));
+    const latest = path.join(HISTORY, `${JSON.parse(fs.readFileSync(FILE, 'utf8')).date}.json`);
+    if (!fs.existsSync(latest)) throw new Error('breakout-history is missing the latest week');
     console.log('breakout.json is valid');
   } else {
     const date = new Date().toISOString().slice(0, 10);
@@ -90,6 +93,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     for (const q of QUERIES) items.push(...await search(q, since));
     const doc = validateBreakout({ date, since, source: 'https://api.github.com/search/repositories', repos: pickBreakouts(items, { since }) });
     fs.writeFileSync(FILE, JSON.stringify(doc, null, 2) + '\n');
+    // Keep every week: the Rising Skills archive renders from this folder.
+    fs.mkdirSync(HISTORY, { recursive: true });
+    fs.writeFileSync(path.join(HISTORY, `${doc.date}.json`), JSON.stringify(doc, null, 2) + '\n');
     console.log(`Recorded ${doc.repos.length} breakout repositories created since ${since}.`);
   }
 }

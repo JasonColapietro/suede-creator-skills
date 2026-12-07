@@ -6,7 +6,14 @@
     <atom:link href="https://suedeai.directory/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New agent skill listings and guides from the Suede Skills Directory, a graded index of public Agent Skills for Claude Code, Codex and Cursor.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Best Claude skills: the highest-graded agent skills</title>
+      <link>https://suedeai.directory/guides/best-claude-skills/</link>
+      <guid isPermaLink="true">https://suedeai.directory/guides/best-claude-skills/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The best Claude skills ranked by Suede Skill Check score: the top 25 third-party skills and the top pick in each category, with licenses and sources.</description>
+    </item>
     <item>
       <title>New listing: ai-coding-spend-per-developer from costory-io/finops-skills</title>
       <link>https://suedeai.directory/costory-io/finops-skills/ai-coding-spend-per-developer/</link>
@@ -391,13 +398,6 @@
       <guid isPermaLink="true">https://suedeai.directory/skillsforbots/grok-bot-skills/reminder-basics/</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>Set one daily reminder that repeats until the owner clearly says the task is done. Suede Skill Check: 77/100, grade C.</description>
-    </item>
-    <item>
-      <title>New listing: smart-money-radar from StalkC/stalkchain-plugin</title>
-      <link>https://suedeai.directory/stalkc/stalkchain-plugin/smart-money-radar/</link>
-      <guid isPermaLink="true">https://suedeai.directory/stalkc/stalkchain-plugin/smart-money-radar/</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>List the coins that tracked crypto traders are buying or selling right now, as leads to research. Suede Skill Check: 74/100, grade C.</description>
     </item>
     <item>
       <title>Agent skills vs MCP servers vs plugins: which one do you need?</title>

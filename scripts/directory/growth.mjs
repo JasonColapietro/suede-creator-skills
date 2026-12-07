@@ -5,6 +5,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { isFirstParty } from './task-pages.mjs';
 import { starGains, validateStars } from './github-stars.mjs';
+import { loadBreakoutHistory, renderRisingArchive, ARCHIVE_PATH, ARCHIVE_TITLE } from './rising-archive.mjs';
 
 export function comparisonPairs(topics, installsFor, limit = 50, retained = null, skills = []) {
   const candidates = new Map();
@@ -214,6 +215,7 @@ ${finderFaq.html}`,
   files.set(`${finder}search.mjs`, fs.readFileSync(path.join(finderSource, 'scripts/search.mjs'), 'utf8'));
   files.set(`${finder}brief.mjs`, fs.readFileSync(path.join(finderSource, 'scripts/brief.mjs'), 'utf8'));
 
+  const history = loadBreakoutHistory(root);
   const risingHere = 'directory/rising/';
   const rising = thirdParty.filter(s => (installsFor(s)?.weekly?.at(-1) || 0) > 0)
     .sort((a, b) => installsFor(b).weekly.at(-1) - installsFor(a).weekly.at(-1) || a.id.localeCompare(b.id)).slice(0, 5);
@@ -234,11 +236,13 @@ ${finderFaq.html}`,
     description: 'Explore five rising agent skills with their quality scores, licenses and sources. Read the latest saved weekly install snapshot from the Vercel Skills CLI.',
     body: `<p class="lead">Five skills to explore next, with quality scores and source reports alongside recorded adoption.</p><p>Install snapshot: ${esc(installsDate || 'unavailable')}. Quality snapshot: ${esc(data.generated)}. “Rising” means installs in the final recorded week of the recorded CLI install history, not growth since your last visit.</p>
 <section class="panel"><h2>Top five in the recorded week</h2>${rising.length ? table(['Skill', 'Quality score', 'Weekly installs'], risingRows) : '<p>No weekly install history is available in this snapshot.</p>'}<p><a href="issue.md" download>Download this issue</a> · <a href="${rel(risingHere, 'directory/top/')}#rising">Explore the rising leaderboard</a></p></section>
-<section class="panel"><h2>Before you install a rising skill</h2><ol><li><b>Read what it does.</b> Open the listing and check that its description matches your task.</li><li><b>Check the license.</b> Most listed skills use an open license; some allow non-commercial use only or use the publisher\u2019s own terms.</li><li><b>Read the score report.</b> It shows the points earned for each component, from description quality to recent maintenance.</li><li><b>See what it touches.</b> A full skill page lists the scripts, credentials and outside hosts the skill uses before you install it.</li></ol><p>More ways to find skills: the <a href="${rel(risingHere, 'directory/new/')}">new and updated listings</a>, the <a href="${rel(risingHere, 'directory/state-of-agent-skills/')}">State of Agent Skills report</a> and the <a href="${rel(risingHere, 'directory/finder/')}">finder skill</a> for searching from inside your agent.</p></section>
+${history.length ? `<section class="panel" id="trending"><h2>Trending GitHub repos this week</h2><p>New repositories for AI agents created ${esc(history[0].since)} to ${esc(history[0].date)}, ranked by GitHub stars. They are too new to be graded, so read the source before you install.</p>${table(['Repository', 'Stars'], history[0].repos.slice(0, 5).map(r => [`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.repo)}</a>`, fmt(r.stars)]))}<p><a href="${rel(risingHere, ARCHIVE_PATH)}">${esc(ARCHIVE_TITLE)}</a> · <a href="${rel(risingHere, 'directory/guides/best-claude-skills/')}">Best Claude skills by score</a></p></section>
+` : ''}<section class="panel"><h2>Before you install a rising skill</h2><ol><li><b>Read what it does.</b> Open the listing and check that its description matches your task.</li><li><b>Check the license.</b> Most listed skills use an open license; some allow non-commercial use only or use the publisher\u2019s own terms.</li><li><b>Read the score report.</b> It shows the points earned for each component, from description quality to recent maintenance.</li><li><b>See what it touches.</b> A full skill page lists the scripts, credentials and outside hosts the skill uses before you install it.</li></ol><p>More ways to find skills: the <a href="${rel(risingHere, 'directory/new/')}">new and updated listings</a>, the <a href="${rel(risingHere, 'directory/state-of-agent-skills/')}">State of Agent Skills report</a> and the <a href="${rel(risingHere, 'directory/finder/')}">finder skill</a> for searching from inside your agent.</p></section>
 <section class="panel"><h2>Follow new skills</h2>${newsletter.signup_url ? `<p><a class="button" href="${esc(newsletter.signup_url)}">Get Rising Skills by email</a></p>` : '<p>Email signup is not open yet. Follow new listings and guides through the RSS feed.</p>'}<p><a href="${rel(risingHere, 'directory/feed.xml')}">Subscribe by RSS</a></p></section>
 ${risingFaq.html}`,
   });
 
+  renderRisingArchive({ history, emit, rel, esc, fmt, table, faqSection });
   renderBadgesHub({ data, emit, rel, esc, fmt, link, thirdParty, faqSection });
   const starsFile = path.join(root, 'directory/growth/github-stars.json');
   const stars = fs.existsSync(starsFile) ? validateStars(JSON.parse(fs.readFileSync(starsFile, 'utf8'))) : null;
