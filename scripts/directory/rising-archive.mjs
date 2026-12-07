@@ -7,6 +7,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { validateBreakout } from './breakout.mjs';
 
+// Same phrase guard as scripts/build-directory.mjs (see
+// tests/test_neutral_oss_positioning.py): a third-party description that
+// carries one is left blank rather than rendered.
+const REJECTED = /telegram|join discord|follow on x|airdrop|passport stamp|stampable|points-ready|future rewards|suede holder|suede-ready|suede intake|suede transfer|stamping api|passport signal|patented signing device|suede ambassador/i;
 export const ARCHIVE_PATH = 'directory/rising/archive/';
 export const weekPath = (date) => `${ARCHIVE_PATH}${date}/`;
 export const ARCHIVE_TITLE = 'Trending GitHub Repos for AI Agents: Weekly Archive';
@@ -32,7 +36,7 @@ export function renderRisingArchive({ history, emit, rel, esc, fmt, table, faqSe
   if (!history.length) return;
   const latest = history[0];
   const ext = (r) => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.repo)}</a>`;
-  const repoRows = (repos) => repos.map((r, i) => [String(i + 1), ext(r), fmt(r.stars), r.created ? esc(longDate(r.created)) : '', esc(r.language || ''), esc(r.license || ''), esc(r.description || '')]);
+  const repoRows = (repos) => repos.map((r, i) => [String(i + 1), ext(r), fmt(r.stars), r.created ? esc(longDate(r.created)) : '', esc(r.language || ''), esc(r.license || ''), esc(REJECTED.test(r.description || '') ? '' : r.description || '')]);
   const heads = ['#', 'Repository', 'Stars', 'Created', 'Language', 'License', 'Description'];
   const total = history.reduce((n, w) => n + w.repos.length, 0);
   const faq = faqSection(ARCHIVE_PATH, [
