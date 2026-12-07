@@ -22,6 +22,7 @@ import { featuredProjectsHtml, featuredProjects, directoryMembers, directoryMemb
 import { parseGuide, renderGuideBody } from "./directory/editorial.mjs";
 import { bestClaudeSkillsMarkdown } from "./directory/best-claude-skills.mjs";
 import { fitSentences } from "./directory/metadata.mjs";
+import { loadBreakoutHistory, ARCHIVE_PATH as RISING_ARCHIVE_PATH } from "./directory/rising-archive.mjs";
 import { loadTaskConfig, planTasks, planAlternatives, isFirstParty, withArticle, TASK_GATE } from "./directory/task-pages.mjs";
 import { loadTopicConfig, planTopics, topicsBySkill, similarByTopic, TOPIC_GATE } from "./directory/topics.mjs";
 import { LANES, FLAGS, laneById, flagById, costLane, skillFlags, planFacets } from "./directory/facets.mjs";
@@ -92,6 +93,8 @@ if (fs.existsSync(listingUpdatesPath)) {
 const categories = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "categories.json"), "utf8"));
 const GROWTH_FILE = path.join(repoRoot, 'directory/growth/full-pages.json');
 const GROWTH = fs.existsSync(GROWTH_FILE) ? JSON.parse(fs.readFileSync(GROWTH_FILE, 'utf8')) : null;
+// The Rising Skills archive exists only when growth.mjs has recorded weeks to render; link to it only then.
+const RISING_ARCHIVE = GROWTH && loadBreakoutHistory(repoRoot).length ? RISING_ARCHIVE_PATH : null;
 const FULL_PAGES = new Set(GROWTH?.skills || []);
 const NEWSLETTER_FILE = path.join(repoRoot, 'directory/growth/newsletter.json');
 const NEWSLETTER = fs.existsSync(NEWSLETTER_FILE) ? JSON.parse(fs.readFileSync(NEWSLETTER_FILE, 'utf8')) : { signup_url: null };
@@ -2734,7 +2737,7 @@ function renderHub() {
   const panes = [
     TOP_INSTALLED.length ? { id: "most-installed", label: "Most installed", rows: TOP_INSTALLED, metric: installMetric, note: `Installs recorded by the Vercel Skills CLI, read ${longDate(INSTALLS.fetched)}.`, foot: `<a href="${rel(here, TOP_PATH)}#most-installed">The 100 most installed skills</a>` } : null,
     { id: "highest-scores", label: "Highest scores", rows: TOP_SKILLS, metric: (s) => (installsFor(s) ? `<b>${compact(installsFor(s).installs)}</b> installs` : `cited by <b>${s.lists.length}</b>`), note: "Suede Skill Check scores, 0 to 99, from each skill's published files.", foot: `<a href="${rel(here, TOP_PATH)}#highest-scores">The top 100 by score</a>` },
-    RISING.length ? { id: "rising", label: "Rising this week", rows: RISING, metric: (s) => `${sparkline(installsFor(s).weekly)}<b>${compact(lastWeek(s))}</b> this week`, note: "Installs in the latest week the Vercel Skills CLI reports, among the skills it keeps history for.", foot: `<a href="${rel(here, TOP_PATH)}#rising">The 100 rising skills</a>` } : null,
+    RISING.length ? { id: "rising", label: "Rising this week", rows: RISING, metric: (s) => `${sparkline(installsFor(s).weekly)}<b>${compact(lastWeek(s))}</b> this week`, note: "Installs in the latest week the Vercel Skills CLI reports, among the skills it keeps history for.", foot: `<a href="${rel(here, TOP_PATH)}#rising">The 100 rising skills</a>${RISING_ARCHIVE ? ` &middot; <a href="${rel(here, RISING_ARCHIVE)}">Trending GitHub repos for AI agents, week by week</a>` : ""}` } : null,
     NEW_LISTINGS.length ? { id: "new-listings", label: "New", rows: NEW_LISTINGS, metric: (s) => `Listed ${longDate(s.listed_since)}`, note: `Skills first listed in the ${NEW_DAYS} days through ${longDate(BROWSE_DATE)}; the global source snapshot remains ${longDate(data.generated)}.`, foot: `<a href="${rel(here, NEW_PATH)}">All new and updated skills</a>` } : null,
     RECENTLY_UPDATED.length ? { id: "recently-updated", label: "Updated", rows: RECENTLY_UPDATED, metric: (s) => `Commit ${longDate(s.commit_date)}`, note: `Listed skills whose repository changed in the ${NEW_DAYS} days through ${longDate(BROWSE_DATE)}.`, foot: `<a href="${rel(here, NEW_PATH)}#updated-title">All recently updated skills</a>` } : null,
   ].filter(Boolean);
@@ -3374,7 +3377,7 @@ function renderGuidesHub() {
   const guideLink = (id) => { const g = GUIDES.find((x) => x.id === id); return g ? `<a href="${rel(here, g.path)}">${esc(g.h1)}</a>` : null; };
   const start = [
     ["New to agent skills", "Learn where Claude Code, Codex and Cursor load skills and how a skill differs from an MCP server or a plugin.", [guideLink("install-agent-skills"), guideLink("skills-vs-mcp-servers")]],
-    ["Choosing skills for a job", "Start from a graded list for your task, then open the full skill pages to compare files, licenses and install routes.", [guideLink("best-claude-skills"), guideLink("best-seo-skills"), `<a href="${rel(here, TASKS_PATH)}">Shortlists by task</a>`, `<a href="${rel(here, TOPICS_PATH)}">Skills by topic</a>`, `<a href="${rel(here, STACKS_PATH)}">Recommended stacks</a>`]],
+    ["Choosing skills for a job", "Start from a graded list for your task, then open the full skill pages to compare files, licenses and install routes.", [guideLink("best-claude-skills"), guideLink("best-seo-skills"), `<a href="${rel(here, TASKS_PATH)}">Shortlists by task</a>`, `<a href="${rel(here, TOPICS_PATH)}">Skills by topic</a>`, `<a href="${rel(here, STACKS_PATH)}">Recommended stacks</a>`, RISING_ARCHIVE ? `<a href="${rel(here, RISING_ARCHIVE)}">Trending GitHub repos for AI agents</a>` : null]],
     ["Publishing a skill", "Write a description that triggers and a README that answers, then earn a listing and a README badge. Listings and badges are free.", [guideLink("skill-ai-visibility"), `<a href="${rel(here, "directory/submit/")}">List your skill</a>`, `<a href="${rel(here, "directory/badges/")}">Quality badges</a>`]],
   ].map(([who, text, links]) => [who, text, links.filter(Boolean)]).filter(([, , links]) => links.length);
   const faq = faqBlock(here, [

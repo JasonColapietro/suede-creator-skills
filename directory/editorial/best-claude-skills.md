@@ -4,7 +4,7 @@ By [Jason Colapietro](https://suedeai.ai/founder), Founder and CEO of Suede.
 
 Reviewed from the directory snapshot of October 22, 2026.
 
-**Short answer:** the highest-graded Claude skill in the directory is `go-api-design` from eduardo-sl/go-agent-skills, at 95/100. The top 25 below are ranked by Suede Skill Check score, 0 to 99, across 3,897 third-party skills from 176 repositories. Claude Code, Codex and Cursor read the same Agent Skills format, so each pick installs from its source repository with one command.
+**Short answer:** the highest-graded Claude skill in the directory is `go-api-design` from eduardo-sl/go-agent-skills, at a score of 95 on the 0 to 99 scale. The top 25 below are ranked by Suede Skill Check score, 0 to 99, across 3,897 third-party skills from 176 repositories. Claude Code, Codex and Cursor read the same Agent Skills format, so each pick installs from its source repository with one command.
 
 ## What are the best Claude skills right now?
 
@@ -87,7 +87,7 @@ A Claude skill is a folder with a SKILL.md file that teaches Claude Code or anot
 
 ### Which Claude skill scores highest?
 
-`go-api-design` from eduardo-sl/go-agent-skills, at 95/100, in the October 22, 2026 snapshot.
+`go-api-design` from eduardo-sl/go-agent-skills, with a score of 95 on the 0 to 99 scale, in the October 22, 2026 snapshot.
 
 ### Are the best Claude skills free?
 
@@ -105,5 +105,5 @@ The directory re-reads its sources on each refresh and recomputes scores from th
 
 - The directory lists 3,897 third-party skills from 176 repositories (snapshot of October 22, 2026).
 - Grades across those skills: 120 A, 1,630 B, 1,399 C and 748 D.
-- The highest-scoring skill is `go-api-design` at 95/100.
+- The highest-scoring skill is `go-api-design` with a score of 95 on the 0 to 99 scale.
 - 25 of the top 25 skills list an open license.

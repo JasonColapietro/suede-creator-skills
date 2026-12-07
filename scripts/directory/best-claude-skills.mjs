@@ -42,7 +42,7 @@ export function bestClaudeSkillsMarkdown({ ranked, categories, listing, name, sn
   l.push(`# ${h1}`, '',
     'By [Jason Colapietro](https://suedeai.ai/founder), Founder and CEO of Suede.', '',
     `Reviewed from the directory snapshot of ${longDate(snapshot)}.`, '');
-  l.push(`**Short answer:** the highest-graded Claude skill in the directory is \`${best.name}\` from ${best.repo}, at ${best.score}/100. The top ${top.length} below are ranked by Suede Skill Check score, 0 to 99, across ${fmt(ranked.length)} third-party skills from ${fmt(repos)} repositories. Claude Code, Codex and Cursor read the same Agent Skills format, so each pick installs from its source repository with one command.`, '');
+  l.push(`**Short answer:** the highest-graded Claude skill in the directory is \`${best.name}\` from ${best.repo}, at a score of ${best.score} on the 0 to 99 scale. The top ${top.length} below are ranked by Suede Skill Check score, 0 to 99, across ${fmt(ranked.length)} third-party skills from ${fmt(repos)} repositories. Claude Code, Codex and Cursor read the same Agent Skills format, so each pick installs from its source repository with one command.`, '');
   l.push(`## What are the best Claude skills right now?`, '',
     `These are the ${top.length} highest-scoring third-party skills in the directory, in score order. Ties break by how many curated skill lists cite the repository. Suede's own skills are listed separately and never rank here.`, '',
     '| # | Skill | Repository | Score | What it does |', '| ---: | --- | --- | ---: | --- |', ...top.map(row), '',
@@ -61,7 +61,7 @@ export function bestClaudeSkillsMarkdown({ ranked, categories, listing, name, sn
     '### What are Claude skills?', '',
     'A Claude skill is a folder with a SKILL.md file that teaches Claude Code or another agent how to do one job, such as reviewing a pull request or auditing a page. The agent reads the skill\'s description to decide when to load it, then follows its instructions and any bundled scripts.', '',
     '### Which Claude skill scores highest?', '',
-    `\`${best.name}\` from ${best.repo}, at ${best.score}/100, in the ${longDate(snapshot)} snapshot.`, '',
+    `\`${best.name}\` from ${best.repo}, with a score of ${best.score} on the 0 to 99 scale, in the ${longDate(snapshot)} snapshot.`, '',
     '### Are the best Claude skills free?', '',
     open === top.length
       ? `Yes. All ${top.length} skills in the table list an open license, and each links to its source repository. Some call outside services that need your own account.`
@@ -73,7 +73,7 @@ export function bestClaudeSkillsMarkdown({ ranked, categories, listing, name, sn
   l.push('## Quotable facts', '',
     `- The directory lists ${fmt(ranked.length)} third-party skills from ${fmt(repos)} repositories (snapshot of ${longDate(snapshot)}).`,
     `- Grades across those skills: ${fmt(grades('A'))} A, ${fmt(grades('B'))} B, ${fmt(grades('C'))} C and ${fmt(grades('D'))} D.`,
-    `- The highest-scoring skill is \`${best.name}\` at ${best.score}/100.`,
+    `- The highest-scoring skill is \`${best.name}\` with a score of ${best.score} on the 0 to 99 scale.`,
     `- ${open} of the top ${top.length} skills list an open license.`, '');
   return l.join('\n');
 }
