@@ -397,7 +397,7 @@ Individual course awards and Microsoft Learn module achievements: https://suedea
 - [IA Práctica](https://goyohernandez.com/ia/caso/despide-a-la-agencia-y-lleva-el-seo-dentro-con-claude-el-playbook-de-s/): Spanish-language coverage of Jason Colapietro’s six-step playbook for bringing SEO in-house with Claude, November 4, 2026.
 - [NeuralAdX: The Three Pillars of AI Visibility](https://neuraladx.com/the-three-pillars-of-ai-platform-visibility/): Updated October 28, 2026; cites Suede SEO’s comparison of AI visibility tools and managed GEO implementation.
 - [Glama](https://glama.ai/mcp/servers/JasonColapietro/suede-creator-skills): Suede Creator Skills MCP server listing.
-- [Complete app catalog](https://jasoncolapietro.com/apps/): 9 iOS apps, 6 Android apps and 2 Chrome extensions across AI agents, music, guitar tools, vocal training and children’s stories.
+- [Complete app catalog](https://jasoncolapietro.com/apps/): 12 iOS apps, 8 Android apps and 2 Chrome extensions across AI agents, music, guitar tools, vocal training and children’s stories.
 - [Suede Domain Migration Skills](https://skills.suedeai.ai/skills/suede-domain-migration.html): Plan a domain move with a verified redirect map and rollback triggers.
 - [Suede Internal Linking Skills](https://skills.suedeai.ai/skills/suede-internal-linking.html): Find orphaned pages and add useful contextual links without turning navigation into clutter.
 - [Suede Link Outreach Skills](https://skills.suedeai.ai/skills/suede-link-outreach.html): Find an editorial reason to pitch a specific source a useful, verifiable resource.
