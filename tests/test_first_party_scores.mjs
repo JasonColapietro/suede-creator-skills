@@ -97,6 +97,8 @@ test('first-party reports and retained source inventories describe the exact rev
   // Their original bytes are still verified against the source commit above.
   expected['DESIGN.md'] = '93506c36751c8a2e52943749efb4709721a0cd1c3b99927c48f546a35558c1fb';
   expected['README.md'] = '9b75bc40de9e488037c8fdedbd5d06615101b1f5b77602a6634a8ce53e1b2cde';
+  // The 2026-12-09 founder app-count update (12 iOS apps) changed one line of COPY.md.
+  expected['COPY.md'] = '314d8ead9aa8d32a5e80f82155f49386fae3b77a8392f7de41eb280758da4b3c';
   for (const [relative, digest] of Object.entries(expected)) {
     assert.equal(sha256(fs.readFileSync(path.join(root, relative))), digest, relative);
   }
