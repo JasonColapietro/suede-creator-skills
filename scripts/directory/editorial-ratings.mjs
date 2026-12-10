@@ -1,5 +1,5 @@
 import { letterGrade } from './badges.mjs';
-// Editorial judgments are separate from reproducible graded-v2 measurements.
+// Editorial judgments are separate from reproducible graded-v3 measurements.
 // They never alter technical scores, eligibility, ranking or badge verification.
 export function editorialRating(skill, ratings) {
   const r = ratings[skill.id];

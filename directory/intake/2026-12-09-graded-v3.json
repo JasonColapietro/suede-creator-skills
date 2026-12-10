@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "change": "graded-v3-rubric",
+  "assessment_date": "2026-12-09",
+  "description": "Score method graded-v2 replaced by graded-v3: 18 points for valid frontmatter and 7 per graded check (67 total), description length 5 for 50-1,024 characters, boundary 3, example 2, depth 7 for 100+ words, references 1, scripts 1, recency 8/6/4, adoption 4 for any curated-list citation else 2, allowed-tools 1, compatibility 1. Every record was rescored from its existing published fields with scripts/directory/rescore.py; no repository was re-fetched. Grade bands are unchanged (A 90-99, B 80-89, C 70-79, D 0-69).",
+  "dataset_before_sha256": "ed0364f0c386ba3410709b0152c683afec0ed8f3bce13f6d75a1c862f602572e",
+  "dataset_after_sha256": "49eb8cfdc4b4b94838ecfbcdfe5de78dabbf8f3259c45ff796b043797508fbe0",
+  "skills": 3977,
+  "scores_changed": 3977,
+  "grades_before": {
+    "A": 200,
+    "B": 1630,
+    "C": 1399,
+    "D": 748
+  },
+  "grades_after": {
+    "A": 2433,
+    "B": 1503,
+    "C": 41
+  }
+}

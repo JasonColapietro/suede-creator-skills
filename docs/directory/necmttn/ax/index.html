@@ -30,7 +30,7 @@
         "name": "Necmttn/ax Agent Skills (11) | Suede",
         "description": "11 agent skills from Necmttn/ax, including ax-extract-workflow, ax-repo, dojo. Install steps, Suede Skill Check grades and a README badge.",
         "url": "https://skills.suedeai.ai/directory/necmttn/ax/",
-        "dateModified": "2026-12-06",
+        "dateModified": "2026-12-09",
         "isPartOf": {
           "@type": "CollectionPage",
           "@id": "https://skills.suedeai.ai/directory/#directory",
@@ -256,7 +256,7 @@
       </section>
       <section class="panel" id="collection-overview" aria-labelledby="collection-overview-title">
         <h2 id="collection-overview-title">What this collection offers</h2>
-        <p>11 listed skills; recorded scores 76–86/100. 10 full reviews with separate installation details. Scores describe the saved source snapshot, using the <a href="../../methodology/#score">Suede Skill Check</a>.</p>
+        <p>11 listed skills; recorded scores 86–94/100. 10 full reviews with separate installation details. Scores describe the saved source snapshot, using the <a href="../../methodology/#score">Suede Skill Check</a>.</p>
         <p>Coverage: <a href="../../ai-agents-llm/">AI Agents and LLM Engineering</a> (7) · <a href="../../developer-tools/">Developer Tools and Frameworks</a> (3) · <a href="../../writing-content/">Writing and Editing</a> (1).</p>
         <p class="muted">Snapshot: <time datetime="2026-10-22">October 22, 2026</time>. The checks measure published files, documentation and maintenance signals. Security scan: not scanned; this is not a runtime test.</p>
         <p><a href="#choose-skill">Choose a skill</a> · <a href="#collection-install">Install and verify</a> · <a href="#skills-title">All listed skills</a> · <a href="#collection-compare">Compare collections</a></p>
@@ -267,25 +267,25 @@
         <h2 id="choose-skill-title">Choose a skill for your task</h2>
         <p>Start with these 6 skills: the highest recorded score per category, then the highest remaining scores. The complete table below includes all 11 listings. Task descriptions come from the publisher; score explanations come from the saved report.</p>
         <article class="collection-choice" id="choice-tune">
-          <h3>tune <span class="grade grade-b">86/100 · B</span></h3>
+          <h3>tune <span class="grade grade-a">94/100 · A</span></h3>
           <p><b>Publisher's task description:</b> Retrospective on one coding session that proposes changes to the agent's environment (hooks, checks, steering files, tool access) and files each as an ax proposal. Reads the raw session log through a bundled ledger script, with ax as the second source and the ledger. Triggers when the user says &quot;environment retro&quot;, &quot;env retro&quot;, &quot;what should I change in my setup after this session&quot;, &quot;retro this session's tooling&quot;, or invokes /ax:tune. Use /ax:retro to triage the proposals it files.</p>
           <p>748 words in SKILL.md; 3 bundled files; includes a scripts folder. <a href="https://github.com/Necmttn/ax/blob/fca259c0f7accfdac756ac323924bde8732fd9c0/skills/tune/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/4); reference files (0/3).</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/3); reference files (0/1).</p>
           <details><summary>See all score components for tune</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
             <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>2 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>2 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>9 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>4 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>1 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
             </tbody>
           </table>
         </div>
@@ -297,88 +297,88 @@
         </div>
           <p><a href="tune/report.json" download>Download tune score report</a> · <a href="tune/">Read the full tune review and install guide</a></p>
         </article>
+        <article class="collection-choice" id="choice-ax-repo">
+          <h3>ax-repo <span class="grade grade-a">93/100 · A</span></h3>
+          <p><b>Publisher's task description:</b> Star the ax repo, file an issue / bug report, or fork-and-open-a-PR against github.com/Necmttn/ax on the user's behalf, by shelling out to the `gh` CLI. Triggers when the user says &quot;star ax&quot;, &quot;star the repo&quot;, &quot;I want to support ax&quot;, &quot;report this as an ax bug&quot;, &quot;file an ax issue&quot;, &quot;open an issue on ax&quot;, &quot;this looks like an ax bug&quot;, &quot;I want to contribute to ax&quot;, &quot;fix this in ax&quot;, &quot;open a PR against ax&quot;, or after an unhandled ax error when the user wants to report it. Acts only on an explicit user request - proactive star prompting is handled deterministically by the CLI (`ax star`), not this skill. Confirms before any account-mutating action (never stars without an explicit yes); falls back to a plain GitHub URL when `gh` is missing or unauthenticated. Do NOT auto-trigger on unrelated GitHub work or other repos.</p>
+          <p>1,000 words in SKILL.md; 1 bundled file. <a href="https://github.com/Necmttn/ax/blob/fca259c0f7accfdac756ac323924bde8732fd9c0/skills/ax-repo/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/3); reference files (0/1).</p>
+          <details><summary>See all score components for ax-repo</summary>
+        <div class="table-wrap">
+          <table class="facts">
+            <tbody>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>2 of 2</td></tr>
+            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
+            </tbody>
+          </table>
+        </div>
+          </details>
+          <p><a href="https://github.com/Necmttn/ax/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: AGPL-3.0 governs reuse and modification of these files.</p>
+        <div class="snippet">
+          <div class="snippet-head"><span>Select one skill: ax-repo</span><button type="button" class="snippet-copy" data-copy-target="collection-install-1">Copy</button></div>
+          <pre><code id="collection-install-1">npx skills add https://github.com/Necmttn/ax/tree/main/skills/ax-repo</code></pre>
+        </div>
+          <p><a href="ax-repo/report.json" download>Download ax-repo score report</a> · <a href="ax-repo/">Read the full ax-repo review and install guide</a></p>
+        </article>
         <article class="collection-choice" id="choice-release-announcement">
-          <h3>release-announcement <span class="grade grade-b">84/100 · B</span></h3>
+          <h3>release-announcement <span class="grade grade-a">93/100 · A</span></h3>
           <p><b>Publisher's task description:</b> Draft or revise ax release announcements and website changelog pages. Triggers when the user says &quot;write release notes&quot;, &quot;draft release announcement&quot;, &quot;prepare changelog&quot;, &quot;release page&quot;, &quot;version page&quot;, &quot;what changed in vX.Y.Z&quot;, &quot;generate announcement for vX.Y.Z&quot;, or asks for a release narrative. Uses Release Please range evidence, git changed files/commits, and ax sessions/recall to explain how the release got there. Do NOT trigger for ordinary commit messages or unrelated docs.</p>
           <p>521 words in SKILL.md; 1 bundled file. <a href="https://github.com/Necmttn/ax/blob/fca259c0f7accfdac756ac323924bde8732fd9c0/skills/release-announcement/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/4); reference files (0/3).</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/3); reference files (0/1).</p>
           <details><summary>See all score components for release-announcement</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
             <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>2 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>9 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>4 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
             </tbody>
           </table>
         </div>
           </details>
           <p><a href="https://github.com/Necmttn/ax/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: AGPL-3.0 governs reuse and modification of these files.</p>
         <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: release-announcement</span><button type="button" class="snippet-copy" data-copy-target="collection-install-1">Copy</button></div>
-          <pre><code id="collection-install-1">npx skills add https://github.com/Necmttn/ax/tree/main/skills/release-announcement</code></pre>
+          <div class="snippet-head"><span>Select one skill: release-announcement</span><button type="button" class="snippet-copy" data-copy-target="collection-install-2">Copy</button></div>
+          <pre><code id="collection-install-2">npx skills add https://github.com/Necmttn/ax/tree/main/skills/release-announcement</code></pre>
         </div>
           <p><a href="release-announcement/report.json" download>Download release-announcement score report</a> · <a href="release-announcement/">Read the full release-announcement review and install guide</a></p>
         </article>
-        <article class="collection-choice" id="choice-setup">
-          <h3>setup <span class="grade grade-b">84/100 · B</span></h3>
-          <p><b>Publisher's task description:</b> Install + verify ax (the agent experience layer). Triggers when the user says &quot;install ax&quot;, &quot;set up ax&quot;, &quot;ax not found&quot;, &quot;ax doctor&quot;, &quot;is ax running&quot;, &quot;fix ax install&quot;, &quot;first-time ax setup&quot;, or any setup question about the ax CLI / skills / daemon. Walks the install via the install.sh + … + first ingest, validates with `ax doctor`, and points the user at ax:retro (experiment loop) and ax:extract-workflow (reconstruct workflow behind shipped artifacts).</p>
-          <p>1,118 words in SKILL.md; 1 bundled file. <a href="https://github.com/Necmttn/ax/blob/fca259c0f7accfdac756ac323924bde8732fd9c0/skills/setup/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/4); reference files (0/3).</p>
-          <details><summary>See all score components for setup</summary>
-        <div class="table-wrap">
-          <table class="facts">
-            <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>3 of 3</td></tr>
-            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>9 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>4 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
-            </tbody>
-          </table>
-        </div>
-          </details>
-          <p><a href="https://github.com/Necmttn/ax/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: AGPL-3.0 governs reuse and modification of these files.</p>
-        <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: setup</span><button type="button" class="snippet-copy" data-copy-target="collection-install-2">Copy</button></div>
-          <pre><code id="collection-install-2">npx skills add https://github.com/Necmttn/ax/tree/main/skills/setup</code></pre>
-        </div>
-          <p><a href="setup/report.json" download>Download setup score report</a> · <a href="setup/">Read the full setup review and install guide</a></p>
-        </article>
         <article class="collection-choice" id="choice-ax-extract-workflow">
-          <h3>ax-extract-workflow <span class="grade grade-b">84/100 · B</span></h3>
+          <h3>ax-extract-workflow <span class="grade grade-a">93/100 · A</span></h3>
           <p><b>Publisher's task description:</b> Reconstruct the workflow behind a past artifact - &quot;what made X work&quot; / &quot;extract workflow from &lt;date|sha&gt;&quot; / &quot;how did we ship Y&quot;. Uses ax to find the relevant sessions and narrate the ordered skill arcs that produced the result. Triggers on &quot;what made X work&quot;, &quot;how did we build Y&quot;, &quot;extract workflow from &lt;date&gt;&quot;, &quot;extract workflow from &lt;sha&gt;&quot;, &quot;what was the workflow around &lt;topic&gt;&quot;, &quot;show me how I shipped &lt;feature&gt;&quot;, &quot;reconstruct the recipe for &lt;artifact&gt;&quot;. Do NOT fire on generic &quot;show recent activity&quot; - this skill is for reconstructing the workflow behind a specific artifact.</p>
           <p>669 words in SKILL.md; 1 bundled file. <a href="https://github.com/Necmttn/ax/blob/fca259c0f7accfdac756ac323924bde8732fd9c0/skills/ax-extract-workflow/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/4); reference files (0/3).</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/3); reference files (0/1).</p>
           <details><summary>See all score components for ax-extract-workflow</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
             <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>2 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>9 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>4 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
             </tbody>
           </table>
         </div>
@@ -390,67 +390,67 @@
         </div>
           <p><a href="ax-extract-workflow/report.json" download>Download ax-extract-workflow score report</a> · <a href="ax-extract-workflow/">Read the full ax-extract-workflow review and install guide</a></p>
         </article>
-        <article class="collection-choice" id="choice-retro-meta">
-          <h3>retro-meta <span class="grade grade-b">84/100 · B</span></h3>
-          <p><b>Publisher's task description:</b> Deep retro of retros - investigation pass that surfaces improvements across older retros and the current ax setup. External AI agent drives the reasoning with high thinking enabled. Triggers when user says &quot;deep retro&quot;, &quot;investigate ax&quot;, &quot;what should I fix in my setup&quot;, &quot;retro of retros&quot;, or invokes /ax:retro-meta. Use after `ax:retro` if proposals are sparse or you want broader exploration.</p>
-          <p>894 words in SKILL.md; 1 bundled file. <a href="https://github.com/Necmttn/ax/blob/fca259c0f7accfdac756ac323924bde8732fd9c0/skills/retro-meta/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/4); reference files (0/3).</p>
-          <details><summary>See all score components for retro-meta</summary>
+        <article class="collection-choice" id="choice-dojo">
+          <h3>dojo <span class="grade grade-a">93/100 · A</span></h3>
+          <p><b>Publisher's task description:</b> Surplus-quota training loop over the ax graph - the agent burns the remaining 5h/7d plan-quota window on self-improvement: locking pending verdicts, filling briefs, backtesting routing classes, minting proposals, running worktree experiments, and drafting upstream issue reports. Triggers when the user says &quot;/dojo&quot;, &quot;enter the dojo&quot;, &quot;dojo time&quot;, &quot;train overnight&quot;, &quot;burn my surplus quota&quot;, &quot;dream mode&quot; (legacy name), or invokes /loop /dojo. Requires ax (axctl) on PATH. ax uses embedded DuckDB; no database daemon is required. Do NOT auto-trigger on unrelated work or when the user merely mentions quotas.</p>
+          <p>925 words in SKILL.md; 1 bundled file. <a href="https://github.com/Necmttn/ax/blob/fca259c0f7accfdac756ac323924bde8732fd9c0/skills/dojo/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/3); reference files (0/1).</p>
+          <details><summary>See all score components for dojo</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
             <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>2 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>9 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>4 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
             </tbody>
           </table>
         </div>
           </details>
           <p><a href="https://github.com/Necmttn/ax/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: AGPL-3.0 governs reuse and modification of these files.</p>
         <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: retro-meta</span><button type="button" class="snippet-copy" data-copy-target="collection-install-4">Copy</button></div>
-          <pre><code id="collection-install-4">npx skills add https://github.com/Necmttn/ax/tree/main/skills/retro-meta</code></pre>
+          <div class="snippet-head"><span>Select one skill: dojo</span><button type="button" class="snippet-copy" data-copy-target="collection-install-4">Copy</button></div>
+          <pre><code id="collection-install-4">npx skills add https://github.com/Necmttn/ax/tree/main/skills/dojo</code></pre>
         </div>
-          <p><a href="retro-meta/report.json" download>Download retro-meta score report</a> · <a href="retro-meta/">Read the full retro-meta review and install guide</a></p>
+          <p><a href="dojo/report.json" download>Download dojo score report</a> · <a href="dojo/">Read the full dojo review and install guide</a></p>
         </article>
-        <article class="collection-choice" id="choice-ship-checklist">
-          <h3>ship-checklist <span class="grade grade-b">84/100 · B</span></h3>
-          <p><b>Publisher's task description:</b> Definition-of-done checklist for shipping a new write, signal, table, edge, or query to the ax graph. Use when adding a SurrealDB table/edge/field, an ingest derive-stage, a new analytic query, or any new ax capability - before opening the PR. Ensures every write gets an on-demand read AND a proactive (agent-facing) read AND docs/distribution, not just the write. Triggers on &quot;ship&quot;, &quot;new signal&quot;, &quot;new table/edge&quot;, &quot;new lens/query&quot;, &quot;wire this up&quot;, &quot;is this done&quot;, or finishing an ax feature branch.</p>
-          <p>532 words in SKILL.md; 1 bundled file. <a href="https://github.com/Necmttn/ax/blob/fca259c0f7accfdac756ac323924bde8732fd9c0/skills/ship-checklist/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/4); reference files (0/3).</p>
-          <details><summary>See all score components for ship-checklist</summary>
+        <article class="collection-choice" id="choice-efficient-dispatch">
+          <h3>efficient-dispatch <span class="grade grade-a">93/100 · A</span></h3>
+          <p><b>Publisher's task description:</b> Model-routing orchestration for any expensive frontier model (Fable, Opus, GPT-5.x) - the main model keeps judgment and Q&amp;A review, mechanical subagent dispatches carry an explicit cheaper model, and ax measures whether the routing actually worked. Use when orchestrating codebase-heavy or token-heavy work with subagents, when dispatching Agent tasks without a model, when the user says &quot;route to cheaper models&quot;, &quot;efficient dispatch&quot;, &quot;optimize model spend&quot;, or asks where their token spend goes. Pairs with the route-dispatch hook (deterministic backstop) and `ax dispatches` (evidence). Do NOT fire on single-shot questions or tiny tasks with no dispatching.</p>
+          <p>1,017 words in SKILL.md; 1 bundled file. <a href="https://github.com/Necmttn/ax/blob/fca259c0f7accfdac756ac323924bde8732fd9c0/skills/efficient-dispatch/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/3); reference files (0/1).</p>
+          <details><summary>See all score components for efficient-dispatch</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
             <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>2 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>9 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>4 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
             </tbody>
           </table>
         </div>
           </details>
           <p><a href="https://github.com/Necmttn/ax/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: AGPL-3.0 governs reuse and modification of these files.</p>
         <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: ship-checklist</span><button type="button" class="snippet-copy" data-copy-target="collection-install-5">Copy</button></div>
-          <pre><code id="collection-install-5">npx skills add https://github.com/Necmttn/ax/tree/main/skills/ship-checklist</code></pre>
+          <div class="snippet-head"><span>Select one skill: efficient-dispatch</span><button type="button" class="snippet-copy" data-copy-target="collection-install-5">Copy</button></div>
+          <pre><code id="collection-install-5">npx skills add https://github.com/Necmttn/ax/tree/main/skills/efficient-dispatch</code></pre>
         </div>
-          <p><a href="ship-checklist/report.json" download>Download ship-checklist score report</a> · <a href="ship-checklist/">Read the full ship-checklist review and install guide</a></p>
+          <p><a href="efficient-dispatch/report.json" download>Download efficient-dispatch score report</a> · <a href="efficient-dispatch/">Read the full efficient-dispatch review and install guide</a></p>
         </article>
       </section>
       <section class="panel" id="collection-install" aria-labelledby="collection-install-title">
@@ -471,17 +471,22 @@
           <table class="skill-table" id="repo-skills" data-filter-group="repo-skills">
             <thead><tr><th scope="col">Skill</th><th scope="col">Category</th><th scope="col">What it does</th></tr></thead>
             <tbody>
-            <tr id="ax-extract-workflow" data-id="necmttn/ax/ax-extract-workflow" data-name="ax-extract-workflow" data-score="84" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="ax-extract-workflow/">ax-extract-workflow</a> <span class="grade grade-b" title="Suede Skill Check: 84/100, grade B">84/100 · B</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="ax-extract-workflow/#badge">Get badges</a></p>Reconstructs the workflow behind a past artifact by using ax to find relevant sessions and narrate the ordered skill arcs that produced it.<p class="row-report"><a href="ax-extract-workflow/report.json" download="ax-extract-workflow-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=ax-extract-workflow&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fax-extract-workflow%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fax-extract-workflow%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="ax-repo" data-id="necmttn/ax/ax-repo" data-name="ax-repo" data-score="82" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="ax-repo/">ax-repo</a> <span class="grade grade-b" title="Suede Skill Check: 82/100, grade B">82/100 · B</span></td><td class="meta"><a href="../../developer-tools/">Dev tools</a></td><td class="desc"><p><a href="ax-repo/#badge">Get badges</a></p>Stars the ax repo, files issues or bug reports, or forks it and opens pull requests using the gh CLI on the user's behalf.<p class="row-report"><a href="ax-repo/report.json" download="ax-repo-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=ax-repo&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fax-repo%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fax-repo%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="dojo" data-id="necmttn/ax/dojo" data-name="dojo" data-score="82" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="dojo/">dojo</a> <span class="grade grade-b" title="Suede Skill Check: 82/100, grade B">82/100 · B</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="dojo/#badge">Get badges</a></p>Runs a self-improvement loop over the ax graph using surplus plan quota, locking pending verdicts, backtesting routing classes, and drafting upstream issue reports.<p class="row-report"><a href="dojo/report.json" download="dojo-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=dojo&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fdojo%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fdojo%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="efficient-dispatch" data-id="necmttn/ax/efficient-dispatch" data-name="efficient-dispatch" data-score="82" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="efficient-dispatch/">efficient-dispatch</a> <span class="grade grade-b" title="Suede Skill Check: 82/100, grade B">82/100 · B</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="efficient-dispatch/#badge">Get badges</a></p>Routes mechanical subagent work to an explicit cheaper model while the main frontier model keeps judgment and review, and ax measures whether routing worked.<p class="row-report"><a href="efficient-dispatch/report.json" download="efficient-dispatch-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=efficient-dispatch&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fefficient-dispatch%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fefficient-dispatch%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="release-announcement" data-id="necmttn/ax/release-announcement" data-name="release-announcement" data-score="84" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="release-announcement/">release-announcement</a> <span class="grade grade-b" title="Suede Skill Check: 84/100, grade B">84/100 · B</span></td><td class="meta"><a href="../../writing-content/">Writing</a></td><td class="desc"><p><a href="release-announcement/#badge">Get badges</a></p>Drafts or revises ax release announcements and website changelog pages using Release Please range evidence, git commits, and ax sessions.<p class="row-report"><a href="release-announcement/report.json" download="release-announcement-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=release-announcement&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Frelease-announcement%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Frelease-announcement%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="retro" data-id="necmttn/ax/retro" data-name="retro" data-score="82" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="retro/">retro</a> <span class="grade grade-b" title="Suede Skill Check: 82/100, grade B">82/100 · B</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="retro/#badge">Get badges</a></p>Walks the user through an ax retrospective, triaging open proposals, confirming or overriding pending verdicts, and reviewing recent harness-hook effectiveness signals.<p class="row-report"><a href="retro/report.json" download="retro-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=retro&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fretro%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fretro%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="retro-meta" data-id="necmttn/ax/retro-meta" data-name="retro-meta" data-score="84" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="retro-meta/">retro-meta</a> <span class="grade grade-b" title="Suede Skill Check: 84/100, grade B">84/100 · B</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="retro-meta/#badge">Get badges</a></p>Runs a deep retrospective across older ax retros and the current ax setup to surface improvements, with an external AI agent driving the reasoning.<p class="row-report"><a href="retro-meta/report.json" download="retro-meta-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=retro-meta&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fretro-meta%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fretro-meta%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="setup" data-id="necmttn/ax/setup" data-name="setup" data-score="84" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only runs-commands" data-featured="1"><td class="name"><a href="setup/">setup</a> <span class="grade grade-b" title="Suede Skill Check: 84/100, grade B">84/100 · B</span></td><td class="meta"><a href="../../developer-tools/">Dev tools</a></td><td class="desc"><p><a href="setup/#badge">Get badges</a></p>Installs and verifies ax, the agent experience layer, walking through install.sh, and the first ingest, validating with ax doctor.<p class="row-report"><a href="setup/report.json" download="setup-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=setup&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fsetup%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fsetup%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="ship-checklist" data-id="necmttn/ax/ship-checklist" data-name="ship-checklist" data-score="84" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="ship-checklist/">ship-checklist</a> <span class="grade grade-b" title="Suede Skill Check: 84/100, grade B">84/100 · B</span></td><td class="meta"><a href="../../developer-tools/">Dev tools</a></td><td class="desc"><p><a href="ship-checklist/#badge">Get badges</a></p>Provides a definition-of-done checklist for shipping a new write, signal, table, edge, or query to the ax graph, covering reads, docs, and distribution.<p class="row-report"><a href="ship-checklist/report.json" download="ship-checklist-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=ship-checklist&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fship-checklist%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fship-checklist%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="tune" data-id="necmttn/ax/tune" data-name="tune" data-score="86" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible scripts no-setup" data-featured="1"><td class="name"><a href="tune/">tune</a> <span class="grade grade-b" title="Suede Skill Check: 86/100, grade B">86/100 · B</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="tune/#badge">Get badges</a></p>Reviews one coding session and proposes changes to the agent's hooks, checks, steering files, and tool access, filing each as an ax proposal.<p class="row-report"><a href="tune/report.json" download="tune-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=tune&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Ftune%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Ftune%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="ax-narrate" data-id="necmttn/ax/ax-narrate" data-name="ax-narrate" data-score="76" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="markdown-only" data-featured="0"><td class="name"><a href="https://github.com/Necmttn/ax/tree/main/skills/narrate" target="_blank" rel="noopener">ax-narrate</a> <span class="grade grade-c" title="Suede Skill Check: 76/100, grade C">76/100 · C</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="../../submit/#improve">Improve this score</a></p>Write the agent-generated narration of the current session - the reviewable story of what changed, including what never reaches a PR (user…<p class="row-report"><a href="ax-narrate/report.json" download="ax-narrate-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=ax-narrate&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2F%23ax-narrate%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fax-narrate%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="ax-extract-workflow" data-id="necmttn/ax/ax-extract-workflow" data-name="ax-extract-workflow" data-score="93" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="ax-extract-workflow/">ax-extract-workflow</a> <span class="grade grade-a" title="Suede Skill Check: 93/100, grade A">93/100 · A</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="ax-extract-workflow/#badge">Get badges</a></p>Reconstructs the workflow behind a past artifact by using ax to find relevant sessions and narrate the ordered skill arcs that produced it.<p class="row-report"><a href="ax-extract-workflow/report.json" download="ax-extract-workflow-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=ax-extract-workflow&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fax-extract-workflow%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fax-extract-workflow%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="ax-repo" data-id="necmttn/ax/ax-repo" data-name="ax-repo" data-score="93" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="ax-repo/">ax-repo</a> <span class="grade grade-a" title="Suede Skill Check: 93/100, grade A">93/100 · A</span></td><td class="meta"><a href="../../developer-tools/">Dev tools</a></td><td class="desc"><p><a href="ax-repo/#badge">Get badges</a></p>Stars the ax repo, files issues or bug reports, or forks it and opens pull requests using the gh CLI on the user's behalf.<p class="row-report"><a href="ax-repo/report.json" download="ax-repo-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=ax-repo&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fax-repo%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fax-repo%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="dojo" data-id="necmttn/ax/dojo" data-name="dojo" data-score="93" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="dojo/">dojo</a> <span class="grade grade-a" title="Suede Skill Check: 93/100, grade A">93/100 · A</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="dojo/#badge">Get badges</a></p>Runs a self-improvement loop over the ax graph using surplus plan quota, locking pending verdicts, backtesting routing classes, and drafting upstream issue reports.<p class="row-report"><a href="dojo/report.json" download="dojo-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=dojo&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fdojo%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fdojo%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="efficient-dispatch" data-id="necmttn/ax/efficient-dispatch" data-name="efficient-dispatch" data-score="93" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="efficient-dispatch/">efficient-dispatch</a> <span class="grade grade-a" title="Suede Skill Check: 93/100, grade A">93/100 · A</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="efficient-dispatch/#badge">Get badges</a></p>Routes mechanical subagent work to an explicit cheaper model while the main frontier model keeps judgment and review, and ax measures whether routing worked.<p class="row-report"><a href="efficient-dispatch/report.json" download="efficient-dispatch-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=efficient-dispatch&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fefficient-dispatch%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fefficient-dispatch%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="release-announcement" data-id="necmttn/ax/release-announcement" data-name="release-announcement" data-score="93" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="release-announcement/">release-announcement</a> <span class="grade grade-a" title="Suede Skill Check: 93/100, grade A">93/100 · A</span></td><td class="meta"><a href="../../writing-content/">Writing</a></td><td class="desc"><p><a href="release-announcement/#badge">Get badges</a></p>Drafts or revises ax release announcements and website changelog pages using Release Please range evidence, git commits, and ax sessions.<p class="row-report"><a href="release-announcement/report.json" download="release-announcement-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=release-announcement&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Frelease-announcement%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Frelease-announcement%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="retro" data-id="necmttn/ax/retro" data-name="retro" data-score="93" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="retro/">retro</a> <span class="grade grade-a" title="Suede Skill Check: 93/100, grade A">93/100 · A</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="retro/#badge">Get badges</a></p>Walks the user through an ax retrospective, triaging open proposals, confirming or overriding pending verdicts, and reviewing recent harness-hook effectiveness signals.<p class="row-report"><a href="retro/report.json" download="retro-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=retro&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fretro%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fretro%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="retro-meta" data-id="necmttn/ax/retro-meta" data-name="retro-meta" data-score="93" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="retro-meta/">retro-meta</a> <span class="grade grade-a" title="Suede Skill Check: 93/100, grade A">93/100 · A</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="retro-meta/#badge">Get badges</a></p>Runs a deep retrospective across older ax retros and the current ax setup to surface improvements, with an external AI agent driving the reasoning.<p class="row-report"><a href="retro-meta/report.json" download="retro-meta-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=retro-meta&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fretro-meta%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fretro-meta%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="setup" data-id="necmttn/ax/setup" data-name="setup" data-score="93" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only runs-commands" data-featured="1"><td class="name"><a href="setup/">setup</a> <span class="grade grade-a" title="Suede Skill Check: 93/100, grade A">93/100 · A</span></td><td class="meta"><a href="../../developer-tools/">Dev tools</a></td><td class="desc"><p><a href="setup/#badge">Get badges</a></p>Installs and verifies ax, the agent experience layer, walking through install.sh, and the first ingest, validating with ax doctor.<p class="row-report"><a href="setup/report.json" download="setup-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=setup&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fsetup%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fsetup%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="ship-checklist" data-id="necmttn/ax/ship-checklist" data-name="ship-checklist" data-score="93" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="ship-checklist/">ship-checklist</a> <span class="grade grade-a" title="Suede Skill Check: 93/100, grade A">93/100 · A</span></td><td class="meta"><a href="../../developer-tools/">Dev tools</a></td><td class="desc"><p><a href="ship-checklist/#badge">Get badges</a></p>Provides a definition-of-done checklist for shipping a new write, signal, table, edge, or query to the ax graph, covering reads, docs, and distribution.<p class="row-report"><a href="ship-checklist/report.json" download="ship-checklist-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=ship-checklist&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fship-checklist%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fship-checklist%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="tune" data-id="necmttn/ax/tune" data-name="tune" data-score="94" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="full-page badge-eligible scripts no-setup" data-featured="1"><td class="name"><a href="tune/">tune</a> <span class="grade grade-a" title="Suede Skill Check: 94/100, grade A">94/100 · A</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="tune/#badge">Get badges</a></p>Reviews one coding session and proposes changes to the agent's hooks, checks, steering files, and tool access, filing each as an ax proposal.<p class="row-report"><a href="tune/report.json" download="tune-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=tune&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Ftune%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Ftune%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="ax-narrate" data-id="necmttn/ax/ax-narrate" data-name="ax-narrate" data-score="86" data-updated="2026-10-07" data-listed="2026-10-19" data-cited="3" data-lane="free-open-source" data-flags="badge-eligible markdown-only" data-featured="0"><td class="name"><a href="https://github.com/Necmttn/ax/tree/main/skills/narrate" target="_blank" rel="noopener">ax-narrate</a> <span class="grade grade-b" title="Suede Skill Check: 86/100, grade B">86/100 · B</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><details class="row-badges"><summary>Get badges</summary><div class="shield-pair"><a href="https://skills.suedeai.ai/directory/necmttn/ax/#ax-narrate"><img src="/directory/necmttn/ax/ax-narrate/score.svg" alt="Suede Skill Check: 86/100" width="160" height="175" loading="lazy"></a><a href="https://skills.suedeai.ai/directory/necmttn/ax/#ax-narrate"><img src="/directory/necmttn/ax/ax-narrate/badge.svg" alt="Suede Skill Check: Grade B" width="160" height="175" loading="lazy"></a></div>
+        <p>Choose the numeric badge, the letter badge, or both. Each links to this skill’s Suede listing; either valid linked badge can qualify for the feature offer.</p>
+        <div class="snippet"><div class="snippet-head"><span>Website HTML</span><button type="button" class="snippet-copy" data-copy-target="badge-ax-narrate-html">Copy both badges</button></div><pre><code id="badge-ax-narrate-html">&lt;a href=&quot;https://skills.suedeai.ai/directory/necmttn/ax/#ax-narrate&quot;&gt;&lt;img src=&quot;https://skills.suedeai.ai/directory/necmttn/ax/ax-narrate/score.svg&quot; alt=&quot;Suede Skill Check: 86/100&quot; width=&quot;160&quot; height=&quot;175&quot;&gt;&lt;/a&gt;
+&lt;a href=&quot;https://skills.suedeai.ai/directory/necmttn/ax/#ax-narrate&quot;&gt;&lt;img src=&quot;https://skills.suedeai.ai/directory/necmttn/ax/ax-narrate/badge.svg&quot; alt=&quot;Suede Skill Check: Grade B&quot; width=&quot;160&quot; height=&quot;175&quot;&gt;&lt;/a&gt;</code></pre></div>
+        <div class="snippet"><div class="snippet-head"><span>README Markdown</span><button type="button" class="snippet-copy" data-copy-target="badge-ax-narrate-md">Copy both badges</button></div><pre><code id="badge-ax-narrate-md">[![Suede Skill Check: 86/100](https://skills.suedeai.ai/directory/necmttn/ax/ax-narrate/score.svg)](https://skills.suedeai.ai/directory/necmttn/ax/#ax-narrate)
+[![Suede Skill Check: Grade B](https://skills.suedeai.ai/directory/necmttn/ax/ax-narrate/badge.svg)](https://skills.suedeai.ai/directory/necmttn/ax/#ax-narrate)</code></pre></div></details>Write the agent-generated narration of the current session - the reviewable story of what changed, including what never reaches a PR (user…<p class="row-report"><a href="ax-narrate/report.json" download="ax-narrate-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FNecmttn%2Fax&amp;skill-scope=ax-narrate&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2F%23ax-narrate%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fnecmttn%2Fax%2Fax-narrate%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
             </tbody>
           </table>
         </div>

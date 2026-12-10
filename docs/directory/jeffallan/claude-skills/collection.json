@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/jeffallan/claude-skills/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "b7508eadb052481cbf77760fdc5abc51",
-    "dataset_sha256": "ed0364f0c386ba3410709b0152c683afec0ed8f3bce13f6d75a1c862f602572e"
+    "id": "79555903eb4a441fab52216d0f716499",
+    "dataset_sha256": "49eb8cfdc4b4b94838ecfbcdfe5de78dabbf8f3259c45ff796b043797508fbe0"
   },
   "listed_skill_count": 67,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -27,14 +27,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/chaos-engineer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -45,13 +45,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -63,37 +63,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -132,14 +132,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/cloud-architect/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -150,13 +150,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -168,37 +168,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -237,31 +237,31 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/code-reviewer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 93,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -273,37 +273,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -342,14 +342,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/devops-engineer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -360,13 +360,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -378,37 +378,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -447,14 +447,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/kotlin-specialist/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -465,13 +465,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -483,37 +483,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -552,14 +552,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/kubernetes-specialist/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -570,13 +570,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -588,37 +588,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -657,14 +657,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/laravel-specialist/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -675,13 +675,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -693,37 +693,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -762,14 +762,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/microservices-architect/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -780,13 +780,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -798,37 +798,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -867,14 +867,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/monitoring-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -885,13 +885,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -903,37 +903,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -972,14 +972,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/nestjs-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -990,13 +990,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1008,37 +1008,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1077,14 +1077,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/nextjs-developer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1095,13 +1095,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1113,37 +1113,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1182,14 +1182,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/pandas-pro/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1200,13 +1200,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1218,37 +1218,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1287,14 +1287,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/angular-architect/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1305,13 +1305,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1323,37 +1323,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1392,14 +1392,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/api-designer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1410,13 +1410,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1428,37 +1428,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1497,14 +1497,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/architecture-designer/SKILL.md"
       },
       "quality": {
-        "score": 81,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1515,55 +1515,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1602,14 +1602,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/atlassian-mcp/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1620,13 +1620,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1638,37 +1638,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1707,14 +1707,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/cli-developer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1725,13 +1725,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1743,37 +1743,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1812,14 +1812,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/code-documenter/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1830,13 +1830,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1848,37 +1848,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1917,14 +1917,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/cpp-pro/SKILL.md"
       },
       "quality": {
-        "score": 81,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1935,55 +1935,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2022,14 +2022,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/csharp-developer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2040,13 +2040,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -2058,37 +2058,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2127,14 +2127,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/database-optimizer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2145,13 +2145,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -2163,37 +2163,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2232,14 +2232,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/debugging-wizard/SKILL.md"
       },
       "quality": {
-        "score": 81,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2250,55 +2250,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2337,14 +2337,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/django-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2355,13 +2355,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -2373,37 +2373,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2442,14 +2442,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/django-storages-s3/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2460,13 +2460,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -2478,37 +2478,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2547,14 +2547,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/dotnet-core-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2565,13 +2565,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -2583,37 +2583,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2652,14 +2652,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/embedded-systems/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2670,13 +2670,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -2688,37 +2688,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2757,14 +2757,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/fastapi-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2775,13 +2775,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -2793,37 +2793,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2862,14 +2862,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/feature-forge/SKILL.md"
       },
       "quality": {
-        "score": 81,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2880,55 +2880,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2967,14 +2967,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/fine-tuning-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2985,13 +2985,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -3003,37 +3003,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3072,14 +3072,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/flutter-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3090,13 +3090,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -3108,37 +3108,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3177,31 +3177,31 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/fullstack-guardian/SKILL.md"
       },
       "quality": {
-        "score": 80,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -3213,37 +3213,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3282,14 +3282,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/game-developer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3300,13 +3300,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -3318,37 +3318,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3387,14 +3387,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/golang-pro/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3405,13 +3405,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -3423,37 +3423,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3492,14 +3492,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/graphql-architect/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3510,13 +3510,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -3528,37 +3528,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3597,14 +3597,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/java-architect/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3615,13 +3615,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -3633,37 +3633,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3702,14 +3702,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/javascript-pro/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3720,13 +3720,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -3738,37 +3738,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3807,14 +3807,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/legacy-modernizer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3825,13 +3825,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -3843,37 +3843,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3912,14 +3912,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/mcp-developer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3930,13 +3930,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -3948,37 +3948,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4017,31 +4017,31 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/ml-pipeline/SKILL.md"
       },
       "quality": {
-        "score": 82,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -4053,37 +4053,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4122,14 +4122,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/php-pro/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4140,13 +4140,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -4158,37 +4158,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4227,14 +4227,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/playwright-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4245,13 +4245,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -4263,37 +4263,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4332,14 +4332,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/postgres-pro/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4350,13 +4350,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -4368,37 +4368,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4437,14 +4437,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/prompt-engineer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4455,13 +4455,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -4473,37 +4473,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4542,14 +4542,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/python-pro/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4560,13 +4560,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -4578,37 +4578,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4647,14 +4647,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/rag-architect/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4665,13 +4665,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -4683,37 +4683,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4752,14 +4752,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/rails-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4770,13 +4770,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -4788,37 +4788,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4857,14 +4857,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/react-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4875,13 +4875,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -4893,37 +4893,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4962,14 +4962,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/react-native-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4980,13 +4980,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -4998,37 +4998,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5067,31 +5067,31 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/rust-engineer/SKILL.md"
       },
       "quality": {
-        "score": 82,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -5103,37 +5103,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5172,14 +5172,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/salesforce-developer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -5190,13 +5190,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -5208,37 +5208,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5277,14 +5277,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/secure-code-guardian/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -5295,13 +5295,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -5313,37 +5313,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5382,14 +5382,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/security-reviewer/SKILL.md"
       },
       "quality": {
-        "score": 86,
-        "grade": "B",
+        "score": 93,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -5400,13 +5400,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -5418,37 +5418,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5487,31 +5487,31 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/shopify-expert/SKILL.md"
       },
       "quality": {
-        "score": 82,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -5523,37 +5523,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5592,14 +5592,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/spark-engineer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -5610,13 +5610,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -5628,37 +5628,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5697,14 +5697,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/spec-miner/SKILL.md"
       },
       "quality": {
-        "score": 83,
-        "grade": "B",
+        "score": 93,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -5715,55 +5715,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5802,14 +5802,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/spring-boot-engineer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -5820,13 +5820,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -5838,37 +5838,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5907,14 +5907,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/sql-pro/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -5925,13 +5925,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -5943,37 +5943,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6012,14 +6012,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/sre-engineer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -6030,13 +6030,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -6048,37 +6048,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6117,14 +6117,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/swift-expert/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -6135,13 +6135,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -6153,37 +6153,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6222,14 +6222,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/terraform-engineer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -6240,13 +6240,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -6258,37 +6258,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6327,14 +6327,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/test-master/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -6345,13 +6345,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -6363,37 +6363,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6432,14 +6432,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/the-fool/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -6450,13 +6450,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -6468,37 +6468,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6537,14 +6537,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/typescript-pro/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -6555,13 +6555,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -6573,37 +6573,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6642,14 +6642,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/vue-expert/SKILL.md"
       },
       "quality": {
-        "score": 81,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -6660,55 +6660,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6747,14 +6747,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/vue-expert-js/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -6765,13 +6765,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -6783,37 +6783,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6852,14 +6852,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/websocket-engineer/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -6870,13 +6870,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -6888,37 +6888,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6957,14 +6957,14 @@
         "skill_md_url": "https://github.com/jeffallan/claude-skills/blob/36f3fe8052da7c57083783268c6ea3265d075265/skills/wordpress-pro/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -6975,13 +6975,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -6993,37 +6993,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
+            "max": 4,
             "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],

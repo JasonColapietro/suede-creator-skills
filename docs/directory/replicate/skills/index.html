@@ -30,7 +30,7 @@
         "name": "replicate/skills Agent Skills (7) | Suede",
         "description": "7 agent skills from replicate/skills, including build-models, prompt-images, prompt-videos. Install steps, Suede Skill Check grades and a README badge.",
         "url": "https://skills.suedeai.ai/directory/replicate/skills/",
-        "dateModified": "2026-12-06",
+        "dateModified": "2026-12-09",
         "isPartOf": {
           "@type": "CollectionPage",
           "@id": "https://skills.suedeai.ai/directory/#directory",
@@ -237,7 +237,7 @@
       </section>
       <section class="panel" id="collection-overview" aria-labelledby="collection-overview-title">
         <h2 id="collection-overview-title">What this collection offers</h2>
-        <p>7 listed skills; recorded scores 57–72/100. 4 full reviews with separate installation details. Scores describe the saved source snapshot, using the <a href="../../methodology/#score">Suede Skill Check</a>.</p>
+        <p>7 listed skills; recorded scores 82–91/100. 4 full reviews with separate installation details. Scores describe the saved source snapshot, using the <a href="../../methodology/#score">Suede Skill Check</a>.</p>
         <p>Coverage: <a href="../../ai-agents-llm/">AI Agents and LLM Engineering</a> (4) · <a href="../../media-creative/">Video, Image, Audio and Creative</a> (2) · <a href="../../devops-cloud/">DevOps and Cloud</a> (1).</p>
         <p class="muted">Snapshot: <time datetime="2026-10-22">October 22, 2026</time>. The checks measure published files, documentation and maintenance signals. Security scan: not scanned; this is not a runtime test.</p>
         <p><a href="#choose-skill">Choose a skill</a> · <a href="#collection-install">Install and verify</a> · <a href="#skills-title">All listed skills</a> · <a href="#collection-compare">Compare collections</a></p>
@@ -247,88 +247,57 @@
       <section class="panel" id="choose-skill" aria-labelledby="choose-skill-title">
         <h2 id="choose-skill-title">Choose a skill for your task</h2>
         <p>Start with these 6 skills: the highest recorded score per category, then the highest remaining scores. The complete table below includes all 7 listings. Task descriptions come from the publisher; score explanations come from the saved report.</p>
-        <article class="collection-choice" id="choice-prompt-images">
-          <h3>prompt-images <span class="grade grade-c">72/100 · C</span></h3>
-          <p><b>Publisher's task description:</b> Prompting techniques for AI image generation and editing models on Replicate. Use when writing prompts for image models or building image generation features.</p>
-          <p>1,794 words in SKILL.md; 1 bundled file. <a href="https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/prompt-images/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, instruction depth and description length. Largest point gaps: recent maintenance (3/9); curated-list citations (1/7).</p>
-          <details><summary>See all score components for prompt-images</summary>
-        <div class="table-wrap">
-          <table class="facts">
-            <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>3 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>1 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
-            </tbody>
-          </table>
-        </div>
-          </details>
-          <p><a href="https://github.com/replicate/skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: Apache-2.0 governs reuse and modification of these files.</p>
-        <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: prompt-images</span><button type="button" class="snippet-copy" data-copy-target="collection-install-0">Copy</button></div>
-          <pre><code id="collection-install-0">npx skills add https://github.com/replicate/skills/tree/main/skills/prompt-images</code></pre>
-        </div>
-          <p><a href="prompt-images/report.json" download>Download prompt-images score report</a> · <a href="prompt-images/">Read the full prompt-images review and install guide</a></p>
-        </article>
         <article class="collection-choice" id="choice-build-models">
-          <h3>build-models <span class="grade grade-c">71/100 · C</span></h3>
+          <h3>build-models <span class="grade grade-a">91/100 · A</span></h3>
           <p><b>Publisher's task description:</b> Package and build custom AI models with Cog for deployment on Replicate. Use when creating a cog.yaml or predict.py, defining model inputs and outputs, loading model weights at setup time, building Docker images for ML models, serving locally with cog serve or cog predict, or porting a HuggingFace, GitHub, or ComfyUI model to run on Replicate. Trigger on phrases like &quot;build a model&quot;, &quot;package a model&quot;, &quot;create a Cog model&quot;, &quot;wrap a model&quot;, &quot;containerize an AI model&quot;, &quot;predict.py&quot;, &quot;cog.yaml&quot;, &quot;BasePredictor&quot;, or &quot;Cog container&quot;, and when referencing cog.run, github.com/replicate/cog, or github.com/replicate/cog-examples. Covers GPU and CUDA setup, pget for fast weight downloads, async predictors with continuous batching, streaming outputs, and cold-boot optimization for image, video, audio, and LLM models. For pushing built models to Replicate, see publish-models. For running existing models, see run-models.</p>
           <p>1,478 words in SKILL.md; 1 bundled file. <a href="https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/build-models/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, instruction depth and example request. Largest point gaps: recent maintenance (3/9); curated-list citations (1/7).</p>
+          <p><b>Score evidence:</b> Full points for structural checks, instruction depth and description length. Largest point gaps: boundary clause (0/3); recent maintenance (6/8).</p>
           <details><summary>See all score components for build-models</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>1 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>2 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>3 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>1 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>6 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
             </tbody>
           </table>
         </div>
           </details>
           <p><a href="https://github.com/replicate/skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: Apache-2.0 governs reuse and modification of these files.</p>
         <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: build-models</span><button type="button" class="snippet-copy" data-copy-target="collection-install-1">Copy</button></div>
-          <pre><code id="collection-install-1">npx skills add https://github.com/replicate/skills/tree/main/skills/build-models</code></pre>
+          <div class="snippet-head"><span>Select one skill: build-models</span><button type="button" class="snippet-copy" data-copy-target="collection-install-0">Copy</button></div>
+          <pre><code id="collection-install-0">npx skills add https://github.com/replicate/skills/tree/main/skills/build-models</code></pre>
         </div>
           <p><a href="build-models/report.json" download>Download build-models score report</a> · <a href="build-models/">Read the full build-models review and install guide</a></p>
         </article>
         <article class="collection-choice" id="choice-publish-models">
-          <h3>publish-models <span class="grade grade-c">71/100 · C</span></h3>
+          <h3>publish-models <span class="grade grade-a">91/100 · A</span></h3>
           <p><b>Publisher's task description:</b> Push and publish custom AI models to Replicate, and set up CI/CD for releasing new model versions safely. Use when running cog push, deploying a model to Replicate, releasing a new version, validating a model with cog-safe-push before publishing, configuring a Replicate deployment, setting up GitHub Actions for model releases, or porting a community model to an official one. Trigger on phrases like &quot;push a model to Replicate&quot;, &quot;publish a model&quot;, &quot;deploy a model&quot;, &quot;release a new version&quot;, &quot;cog push&quot;, &quot;cog-safe-push&quot;, &quot;model CI&quot;, &quot;r8.im&quot;, or &quot;schema compatibility&quot;, and when referencing github.com/replicate/cog-safe-push or github.com/replicate/model-ci-template. Covers cog push, the full cog-safe-push config (test cases, fuzz, deployment, official_model), GitHub Actions patterns, multi-model matrix pushes, and post-publish monitoring. Assumes you already have a working Cog project; see build-models if you need to package one first.</p>
           <p>1,220 words in SKILL.md; 1 bundled file. <a href="https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/publish-models/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, instruction depth and example request. Largest point gaps: recent maintenance (3/9); curated-list citations (1/7).</p>
+          <p><b>Score evidence:</b> Full points for structural checks, instruction depth and description length. Largest point gaps: boundary clause (0/3); recent maintenance (6/8).</p>
           <details><summary>See all score components for publish-models</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>1 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>2 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>3 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>1 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>6 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
             </tbody>
           </table>
         </div>
@@ -336,31 +305,62 @@
           <p><a href="https://github.com/replicate/skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: Apache-2.0 governs reuse and modification of these files.</p>
           <ul><li>Named environment variables: <code>REPLICATE_API_TOKEN</code>, <code>ANTHROPIC_API_KEY</code>, <code>COG_TOKEN</code>.</li></ul>
         <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: publish-models</span><button type="button" class="snippet-copy" data-copy-target="collection-install-2">Copy</button></div>
-          <pre><code id="collection-install-2">npx skills add https://github.com/replicate/skills/tree/main/skills/publish-models</code></pre>
+          <div class="snippet-head"><span>Select one skill: publish-models</span><button type="button" class="snippet-copy" data-copy-target="collection-install-1">Copy</button></div>
+          <pre><code id="collection-install-1">npx skills add https://github.com/replicate/skills/tree/main/skills/publish-models</code></pre>
         </div>
           <p><a href="publish-models/report.json" download>Download publish-models score report</a> · <a href="publish-models/">Read the full publish-models review and install guide</a></p>
         </article>
+        <article class="collection-choice" id="choice-prompt-images">
+          <h3>prompt-images <span class="grade grade-b">89/100 · B</span></h3>
+          <p><b>Publisher's task description:</b> Prompting techniques for AI image generation and editing models on Replicate. Use when writing prompts for image models or building image generation features.</p>
+          <p>1,794 words in SKILL.md; 1 bundled file. <a href="https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/prompt-images/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
+          <p><b>Score evidence:</b> Full points for structural checks, instruction depth and description length. Largest point gaps: boundary clause (0/3); example request (0/2).</p>
+          <details><summary>See all score components for prompt-images</summary>
+        <div class="table-wrap">
+          <table class="facts">
+            <tbody>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>6 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
+            </tbody>
+          </table>
+        </div>
+          </details>
+          <p><a href="https://github.com/replicate/skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: Apache-2.0 governs reuse and modification of these files.</p>
+        <div class="snippet">
+          <div class="snippet-head"><span>Select one skill: prompt-images</span><button type="button" class="snippet-copy" data-copy-target="collection-install-2">Copy</button></div>
+          <pre><code id="collection-install-2">npx skills add https://github.com/replicate/skills/tree/main/skills/prompt-images</code></pre>
+        </div>
+          <p><a href="prompt-images/report.json" download>Download prompt-images score report</a> · <a href="prompt-images/">Read the full prompt-images review and install guide</a></p>
+        </article>
         <article class="collection-choice" id="choice-prompt-videos">
-          <h3>prompt-videos <span class="grade grade-c">70/100 · C</span></h3>
+          <h3>prompt-videos <span class="grade grade-b">89/100 · B</span></h3>
           <p><b>Publisher's task description:</b> Prompting techniques for AI video generation models on Replicate. Use when writing prompts for video models or building video generation features.</p>
           <p>2,451 words in SKILL.md; 1 bundled file. <a href="https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/prompt-videos/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks and instruction depth. Largest point gaps: recent maintenance (3/9); curated-list citations (1/7).</p>
+          <p><b>Score evidence:</b> Full points for structural checks, instruction depth and description length. Largest point gaps: boundary clause (0/3); example request (0/2).</p>
           <details><summary>See all score components for prompt-videos</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>3 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>3 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>1 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>6 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
             </tbody>
           </table>
         </div>
@@ -372,67 +372,67 @@
         </div>
           <p><a href="prompt-videos/report.json" download>Download prompt-videos score report</a> · <a href="prompt-videos/">Read the full prompt-videos review and install guide</a></p>
         </article>
-        <article class="collection-choice" id="choice-run-models">
-          <h3>run-models <span class="grade grade-d">60/100 · D</span></h3>
-          <p><b>Publisher's task description:</b> Run AI models on Replicate via predictions, webhooks, and streaming.</p>
-          <p>533 words in SKILL.md; 1 bundled file. <a href="https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/run-models/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for instruction depth. Largest point gaps: structural checks (48/56); recent maintenance (3/9).</p>
-          <details><summary>See all score components for run-models</summary>
-        <div class="table-wrap">
-          <table class="facts">
-            <tbody>
-            <tr><th scope="row">Structural checks</th><td>48 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>1 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>3 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>1 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
-            </tbody>
-          </table>
-        </div>
-          </details>
-          <p><a href="https://github.com/replicate/skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: Apache-2.0 governs reuse and modification of these files.</p>
-        <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: run-models</span><button type="button" class="snippet-copy" data-copy-target="collection-install-4">Copy</button></div>
-          <pre><code id="collection-install-4">npx skills add https://github.com/replicate/skills/tree/main/skills/run-models</code></pre>
-        </div>
-          <p><a href="run-models/report.json" download>Download run-models score report</a> · <a href="https://github.com/replicate/skills/tree/main/skills/run-models" target="_blank" rel="noopener">Browse the skill's source folder</a></p>
-        </article>
         <article class="collection-choice" id="choice-compare-models">
-          <h3>compare-models <span class="grade grade-d">57/100 · D</span></h3>
+          <h3>compare-models <span class="grade grade-b">82/100 · B</span></h3>
           <p><b>Publisher's task description:</b> Compare Replicate models by cost, speed, quality, and capabilities.</p>
           <p>308 words in SKILL.md; 1 bundled file. <a href="https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/compare-models/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Points are itemized in the report. Largest point gaps: structural checks (48/56); recent maintenance (3/9).</p>
+          <p><b>Score evidence:</b> Full points for instruction depth, description length and curated-list citations. Largest point gaps: structural checks (60/67); boundary clause (0/3).</p>
           <details><summary>See all score components for compare-models</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>48 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>1 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Instruction depth</th><td>4 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>3 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>1 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Structural checks</th><td>60 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>6 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
             </tbody>
           </table>
         </div>
           </details>
           <p><a href="https://github.com/replicate/skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: Apache-2.0 governs reuse and modification of these files.</p>
         <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: compare-models</span><button type="button" class="snippet-copy" data-copy-target="collection-install-5">Copy</button></div>
-          <pre><code id="collection-install-5">npx skills add https://github.com/replicate/skills/tree/main/skills/compare-models</code></pre>
+          <div class="snippet-head"><span>Select one skill: compare-models</span><button type="button" class="snippet-copy" data-copy-target="collection-install-4">Copy</button></div>
+          <pre><code id="collection-install-4">npx skills add https://github.com/replicate/skills/tree/main/skills/compare-models</code></pre>
         </div>
           <p><a href="compare-models/report.json" download>Download compare-models score report</a> · <a href="https://github.com/replicate/skills/tree/main/skills/compare-models" target="_blank" rel="noopener">Browse the skill's source folder</a></p>
+        </article>
+        <article class="collection-choice" id="choice-find-models">
+          <h3>find-models <span class="grade grade-b">82/100 · B</span></h3>
+          <p><b>Publisher's task description:</b> Find AI models on Replicate using search and curated collections.</p>
+          <p>429 words in SKILL.md; 1 bundled file. <a href="https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/find-models/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
+          <p><b>Score evidence:</b> Full points for instruction depth, description length and curated-list citations. Largest point gaps: structural checks (60/67); boundary clause (0/3).</p>
+          <details><summary>See all score components for find-models</summary>
+        <div class="table-wrap">
+          <table class="facts">
+            <tbody>
+            <tr><th scope="row">Structural checks</th><td>60 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>6 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
+            </tbody>
+          </table>
+        </div>
+          </details>
+          <p><a href="https://github.com/replicate/skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: Apache-2.0 governs reuse and modification of these files.</p>
+        <div class="snippet">
+          <div class="snippet-head"><span>Select one skill: find-models</span><button type="button" class="snippet-copy" data-copy-target="collection-install-5">Copy</button></div>
+          <pre><code id="collection-install-5">npx skills add https://github.com/replicate/skills/tree/main/skills/find-models</code></pre>
+        </div>
+          <p><a href="find-models/report.json" download>Download find-models score report</a> · <a href="https://github.com/replicate/skills/tree/main/skills/find-models" target="_blank" rel="noopener">Browse the skill's source folder</a></p>
         </article>
       </section>
       <section class="panel" id="collection-install" aria-labelledby="collection-install-title">
@@ -453,13 +453,28 @@
           <table class="skill-table" id="repo-skills" data-filter-group="repo-skills">
             <thead><tr><th scope="col">Skill</th><th scope="col">Category</th><th scope="col">What it does</th></tr></thead>
             <tbody>
-            <tr id="build-models" data-id="replicate/skills/build-models" data-name="build-models" data-score="71" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official full-page markdown-only no-setup" data-featured="1"><td class="name"><a href="build-models/">build-models</a> <span class="grade grade-c" title="Suede Skill Check: 71/100, grade C">71/100 · C</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="build-models/#badge">Improve this score</a></p>Packages and builds custom AI models with Cog for deployment on Replicate, including cog.yaml, predict.py, model inputs and outputs, and Docker images.<p class="row-report"><a href="build-models/report.json" download="build-models-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=build-models&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fbuild-models%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fbuild-models%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="prompt-images" data-id="replicate/skills/prompt-images" data-name="prompt-images" data-score="72" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official full-page markdown-only no-setup" data-featured="1"><td class="name"><a href="prompt-images/">prompt-images</a> <span class="grade grade-c" title="Suede Skill Check: 72/100, grade C">72/100 · C</span></td><td class="meta"><a href="../../media-creative/">Media</a></td><td class="desc"><p><a href="prompt-images/#badge">Improve this score</a></p>Teaches prompting techniques for AI image generation and editing models on Replicate, for writing prompts or building image generation features.<p class="row-report"><a href="prompt-images/report.json" download="prompt-images-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=prompt-images&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fprompt-images%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fprompt-images%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="prompt-videos" data-id="replicate/skills/prompt-videos" data-name="prompt-videos" data-score="70" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official full-page markdown-only no-setup" data-featured="1"><td class="name"><a href="prompt-videos/">prompt-videos</a> <span class="grade grade-c" title="Suede Skill Check: 70/100, grade C">70/100 · C</span></td><td class="meta"><a href="../../media-creative/">Media</a></td><td class="desc"><p><a href="prompt-videos/#badge">Improve this score</a></p>Teaches prompting techniques for AI video generation models on Replicate, for writing prompts or building video generation features.<p class="row-report"><a href="prompt-videos/report.json" download="prompt-videos-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=prompt-videos&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fprompt-videos%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fprompt-videos%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="publish-models" data-id="replicate/skills/publish-models" data-name="publish-models" data-score="71" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-with-service" data-flags="official full-page markdown-only api-key runs-commands" data-featured="1"><td class="name"><a href="publish-models/">publish-models</a> <span class="grade grade-c" title="Suede Skill Check: 71/100, grade C">71/100 · C</span></td><td class="meta"><a href="../../devops-cloud/">DevOps</a></td><td class="desc"><p><a href="publish-models/#badge">Improve this score</a></p>Pushes and publishes custom AI models to Replicate and sets up CI/CD for releasing new model versions safely, including cog-safe-push validation.<p class="row-report"><a href="publish-models/report.json" download="publish-models-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=publish-models&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fpublish-models%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fpublish-models%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="compare-models" data-id="replicate/skills/compare-models" data-name="compare-models" data-score="57" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official markdown-only" data-featured="0"><td class="name"><a href="https://github.com/replicate/skills/tree/main/skills/compare-models" target="_blank" rel="noopener">compare-models</a> <span class="grade grade-d" title="Suede Skill Check: 57/100, grade D">57/100 · D</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="../../submit/#improve">Improve this score</a></p>Compare Replicate models by cost, speed, quality, and capabilities.<p class="row-report"><a href="compare-models/report.json" download="compare-models-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=compare-models&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2F%23compare-models%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fcompare-models%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="find-models" data-id="replicate/skills/find-models" data-name="find-models" data-score="57" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official markdown-only" data-featured="0"><td class="name"><a href="https://github.com/replicate/skills/tree/main/skills/find-models" target="_blank" rel="noopener">find-models</a> <span class="grade grade-d" title="Suede Skill Check: 57/100, grade D">57/100 · D</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="../../submit/#improve">Improve this score</a></p>Find AI models on Replicate using search and curated collections.<p class="row-report"><a href="find-models/report.json" download="find-models-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=find-models&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2F%23find-models%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Ffind-models%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="run-models" data-id="replicate/skills/run-models" data-name="run-models" data-score="60" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official markdown-only" data-featured="0"><td class="name"><a href="https://github.com/replicate/skills/tree/main/skills/run-models" target="_blank" rel="noopener">run-models</a> <span class="grade grade-d" title="Suede Skill Check: 60/100, grade D">60/100 · D</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="../../submit/#improve">Improve this score</a></p>Run AI models on Replicate via predictions, webhooks, and streaming.<p class="row-report"><a href="run-models/report.json" download="run-models-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=run-models&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2F%23run-models%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Frun-models%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="build-models" data-id="replicate/skills/build-models" data-name="build-models" data-score="91" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="build-models/">build-models</a> <span class="grade grade-a" title="Suede Skill Check: 91/100, grade A">91/100 · A</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><p><a href="build-models/#badge">Get badges</a></p>Packages and builds custom AI models with Cog for deployment on Replicate, including cog.yaml, predict.py, model inputs and outputs, and Docker images.<p class="row-report"><a href="build-models/report.json" download="build-models-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=build-models&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fbuild-models%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fbuild-models%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="prompt-images" data-id="replicate/skills/prompt-images" data-name="prompt-images" data-score="89" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="prompt-images/">prompt-images</a> <span class="grade grade-b" title="Suede Skill Check: 89/100, grade B">89/100 · B</span></td><td class="meta"><a href="../../media-creative/">Media</a></td><td class="desc"><p><a href="prompt-images/#badge">Get badges</a></p>Teaches prompting techniques for AI image generation and editing models on Replicate, for writing prompts or building image generation features.<p class="row-report"><a href="prompt-images/report.json" download="prompt-images-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=prompt-images&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fprompt-images%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fprompt-images%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="prompt-videos" data-id="replicate/skills/prompt-videos" data-name="prompt-videos" data-score="89" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official full-page badge-eligible markdown-only no-setup" data-featured="1"><td class="name"><a href="prompt-videos/">prompt-videos</a> <span class="grade grade-b" title="Suede Skill Check: 89/100, grade B">89/100 · B</span></td><td class="meta"><a href="../../media-creative/">Media</a></td><td class="desc"><p><a href="prompt-videos/#badge">Get badges</a></p>Teaches prompting techniques for AI video generation models on Replicate, for writing prompts or building video generation features.<p class="row-report"><a href="prompt-videos/report.json" download="prompt-videos-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=prompt-videos&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fprompt-videos%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fprompt-videos%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="publish-models" data-id="replicate/skills/publish-models" data-name="publish-models" data-score="91" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-with-service" data-flags="official full-page badge-eligible markdown-only api-key runs-commands" data-featured="1"><td class="name"><a href="publish-models/">publish-models</a> <span class="grade grade-a" title="Suede Skill Check: 91/100, grade A">91/100 · A</span></td><td class="meta"><a href="../../devops-cloud/">DevOps</a></td><td class="desc"><p><a href="publish-models/#badge">Get badges</a></p>Pushes and publishes custom AI models to Replicate and sets up CI/CD for releasing new model versions safely, including cog-safe-push validation.<p class="row-report"><a href="publish-models/report.json" download="publish-models-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=publish-models&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fpublish-models%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fpublish-models%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="compare-models" data-id="replicate/skills/compare-models" data-name="compare-models" data-score="82" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official badge-eligible markdown-only" data-featured="0"><td class="name"><a href="https://github.com/replicate/skills/tree/main/skills/compare-models" target="_blank" rel="noopener">compare-models</a> <span class="grade grade-b" title="Suede Skill Check: 82/100, grade B">82/100 · B</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><details class="row-badges"><summary>Get badges</summary><div class="shield-pair"><a href="https://skills.suedeai.ai/directory/replicate/skills/#compare-models"><img src="/directory/replicate/skills/compare-models/score.svg" alt="Suede Skill Check: 82/100" width="160" height="175" loading="lazy"></a><a href="https://skills.suedeai.ai/directory/replicate/skills/#compare-models"><img src="/directory/replicate/skills/compare-models/badge.svg" alt="Suede Skill Check: Grade B" width="160" height="175" loading="lazy"></a></div>
+        <p>Choose the numeric badge, the letter badge, or both. Each links to this skill’s Suede listing; either valid linked badge can qualify for the feature offer.</p>
+        <div class="snippet"><div class="snippet-head"><span>Website HTML</span><button type="button" class="snippet-copy" data-copy-target="badge-compare-models-html">Copy both badges</button></div><pre><code id="badge-compare-models-html">&lt;a href=&quot;https://skills.suedeai.ai/directory/replicate/skills/#compare-models&quot;&gt;&lt;img src=&quot;https://skills.suedeai.ai/directory/replicate/skills/compare-models/score.svg&quot; alt=&quot;Suede Skill Check: 82/100&quot; width=&quot;160&quot; height=&quot;175&quot;&gt;&lt;/a&gt;
+&lt;a href=&quot;https://skills.suedeai.ai/directory/replicate/skills/#compare-models&quot;&gt;&lt;img src=&quot;https://skills.suedeai.ai/directory/replicate/skills/compare-models/badge.svg&quot; alt=&quot;Suede Skill Check: Grade B&quot; width=&quot;160&quot; height=&quot;175&quot;&gt;&lt;/a&gt;</code></pre></div>
+        <div class="snippet"><div class="snippet-head"><span>README Markdown</span><button type="button" class="snippet-copy" data-copy-target="badge-compare-models-md">Copy both badges</button></div><pre><code id="badge-compare-models-md">[![Suede Skill Check: 82/100](https://skills.suedeai.ai/directory/replicate/skills/compare-models/score.svg)](https://skills.suedeai.ai/directory/replicate/skills/#compare-models)
+[![Suede Skill Check: Grade B](https://skills.suedeai.ai/directory/replicate/skills/compare-models/badge.svg)](https://skills.suedeai.ai/directory/replicate/skills/#compare-models)</code></pre></div></details>Compare Replicate models by cost, speed, quality, and capabilities.<p class="row-report"><a href="compare-models/report.json" download="compare-models-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=compare-models&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2F%23compare-models%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Fcompare-models%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="find-models" data-id="replicate/skills/find-models" data-name="find-models" data-score="82" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official badge-eligible markdown-only" data-featured="0"><td class="name"><a href="https://github.com/replicate/skills/tree/main/skills/find-models" target="_blank" rel="noopener">find-models</a> <span class="grade grade-b" title="Suede Skill Check: 82/100, grade B">82/100 · B</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><details class="row-badges"><summary>Get badges</summary><div class="shield-pair"><a href="https://skills.suedeai.ai/directory/replicate/skills/#find-models"><img src="/directory/replicate/skills/find-models/score.svg" alt="Suede Skill Check: 82/100" width="160" height="175" loading="lazy"></a><a href="https://skills.suedeai.ai/directory/replicate/skills/#find-models"><img src="/directory/replicate/skills/find-models/badge.svg" alt="Suede Skill Check: Grade B" width="160" height="175" loading="lazy"></a></div>
+        <p>Choose the numeric badge, the letter badge, or both. Each links to this skill’s Suede listing; either valid linked badge can qualify for the feature offer.</p>
+        <div class="snippet"><div class="snippet-head"><span>Website HTML</span><button type="button" class="snippet-copy" data-copy-target="badge-find-models-html">Copy both badges</button></div><pre><code id="badge-find-models-html">&lt;a href=&quot;https://skills.suedeai.ai/directory/replicate/skills/#find-models&quot;&gt;&lt;img src=&quot;https://skills.suedeai.ai/directory/replicate/skills/find-models/score.svg&quot; alt=&quot;Suede Skill Check: 82/100&quot; width=&quot;160&quot; height=&quot;175&quot;&gt;&lt;/a&gt;
+&lt;a href=&quot;https://skills.suedeai.ai/directory/replicate/skills/#find-models&quot;&gt;&lt;img src=&quot;https://skills.suedeai.ai/directory/replicate/skills/find-models/badge.svg&quot; alt=&quot;Suede Skill Check: Grade B&quot; width=&quot;160&quot; height=&quot;175&quot;&gt;&lt;/a&gt;</code></pre></div>
+        <div class="snippet"><div class="snippet-head"><span>README Markdown</span><button type="button" class="snippet-copy" data-copy-target="badge-find-models-md">Copy both badges</button></div><pre><code id="badge-find-models-md">[![Suede Skill Check: 82/100](https://skills.suedeai.ai/directory/replicate/skills/find-models/score.svg)](https://skills.suedeai.ai/directory/replicate/skills/#find-models)
+[![Suede Skill Check: Grade B](https://skills.suedeai.ai/directory/replicate/skills/find-models/badge.svg)](https://skills.suedeai.ai/directory/replicate/skills/#find-models)</code></pre></div></details>Find AI models on Replicate using search and curated collections.<p class="row-report"><a href="find-models/report.json" download="find-models-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=find-models&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2F%23find-models%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Ffind-models%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="run-models" data-id="replicate/skills/run-models" data-name="run-models" data-score="82" data-updated="2026-06-04" data-listed="2026-10-19" data-cited="1" data-lane="free-open-source" data-flags="official badge-eligible markdown-only" data-featured="0"><td class="name"><a href="https://github.com/replicate/skills/tree/main/skills/run-models" target="_blank" rel="noopener">run-models</a> <span class="grade grade-b" title="Suede Skill Check: 82/100, grade B">82/100 · B</span></td><td class="meta"><a href="../../ai-agents-llm/">AI agents</a></td><td class="desc"><details class="row-badges"><summary>Get badges</summary><div class="shield-pair"><a href="https://skills.suedeai.ai/directory/replicate/skills/#run-models"><img src="/directory/replicate/skills/run-models/score.svg" alt="Suede Skill Check: 82/100" width="160" height="175" loading="lazy"></a><a href="https://skills.suedeai.ai/directory/replicate/skills/#run-models"><img src="/directory/replicate/skills/run-models/badge.svg" alt="Suede Skill Check: Grade B" width="160" height="175" loading="lazy"></a></div>
+        <p>Choose the numeric badge, the letter badge, or both. Each links to this skill’s Suede listing; either valid linked badge can qualify for the feature offer.</p>
+        <div class="snippet"><div class="snippet-head"><span>Website HTML</span><button type="button" class="snippet-copy" data-copy-target="badge-run-models-html">Copy both badges</button></div><pre><code id="badge-run-models-html">&lt;a href=&quot;https://skills.suedeai.ai/directory/replicate/skills/#run-models&quot;&gt;&lt;img src=&quot;https://skills.suedeai.ai/directory/replicate/skills/run-models/score.svg&quot; alt=&quot;Suede Skill Check: 82/100&quot; width=&quot;160&quot; height=&quot;175&quot;&gt;&lt;/a&gt;
+&lt;a href=&quot;https://skills.suedeai.ai/directory/replicate/skills/#run-models&quot;&gt;&lt;img src=&quot;https://skills.suedeai.ai/directory/replicate/skills/run-models/badge.svg&quot; alt=&quot;Suede Skill Check: Grade B&quot; width=&quot;160&quot; height=&quot;175&quot;&gt;&lt;/a&gt;</code></pre></div>
+        <div class="snippet"><div class="snippet-head"><span>README Markdown</span><button type="button" class="snippet-copy" data-copy-target="badge-run-models-md">Copy both badges</button></div><pre><code id="badge-run-models-md">[![Suede Skill Check: 82/100](https://skills.suedeai.ai/directory/replicate/skills/run-models/score.svg)](https://skills.suedeai.ai/directory/replicate/skills/#run-models)
+[![Suede Skill Check: Grade B](https://skills.suedeai.ai/directory/replicate/skills/run-models/badge.svg)](https://skills.suedeai.ai/directory/replicate/skills/#run-models)</code></pre></div></details>Run AI models on Replicate via predictions, webhooks, and streaming.<p class="row-report"><a href="run-models/report.json" download="run-models-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Freplicate%2Fskills&amp;skill-scope=run-models&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2F%23run-models%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Freplicate%2Fskills%2Frun-models%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
             </tbody>
           </table>
         </div>
@@ -471,7 +486,7 @@
       </section>
       <section class="panel badge-panel" id="badge" aria-labelledby="badge-title">
         <h2 id="badge-title">Show the listing in your README</h2>
-        <p>This general badge links to the repository listing. Each skill keeps its own score and grade; skills scoring 80–99 add a numeric and a letter quality badge. Choose <b>Improve this score</b> in the skill table to request a fresh review.</p>
+        <p>This general badge links to the repository listing. For the two quality badges and feature offer, choose <b>Get badges</b> beside a skill below. Each skill keeps its own score and grade.</p>
         <p class="badge-preview"><img src="badge.svg" alt="Suede Skills Directory: listed" width="193" height="20"></p>
         <div class="snippet">
           <div class="snippet-head"><span>Markdown</span><button type="button" class="snippet-copy" data-copy-target="badge-md">Copy</button></div>

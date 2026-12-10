@@ -85,39 +85,44 @@ def days_ago(n):
 
 
 class GradedScoreTests(unittest.TestCase):
-    def test_no_signals_scores_zero_and_every_signal_is_capped_at_99(self):
-        self.assertEqual(score(), 0)
+    # graded-v3: the defaults earn only the floors every listing gets: 18 for
+    # frontmatter, 3 for depth, 4 for recency and 2 for adoption.
+    BASE = 18 + 3 + 4 + 2
+
+    def test_defaults_score_the_floor_and_every_signal_is_capped_at_99(self):
+        self.assertEqual(score(), self.BASE)
         desc = 'Use when drafting release notes, e.g. "summarize this diff". Not for marketing copy. ' * 2
         best = dict(checks="11111111", description=desc, words=1200, kinds="rsa", commit_date=GENERATED,
-                    lists=["a", "b", "c", "d"], allowed_tools="Read Bash", compatibility="Claude Code")
-        self.assertTrue(150 <= len(desc) <= 600)
+                    lists=["a"], allowed_tools="Read Bash", compatibility="Claude Code")
         self.assertEqual(score(**best), 99, "raw maximum is 100; the scale tops out at 99")
         self.assertEqual(grade.letter_grade(score(**best)), "A")
         best.pop("compatibility")
+        self.assertEqual(score(**best), 99)
+        best.pop("allowed_tools")
         self.assertEqual(score(**best), 98)
 
-    def test_each_graded_check_is_worth_eight_and_frontmatter_none(self):
-        self.assertEqual(score(checks="00000000"), 0)
+    def test_frontmatter_is_worth_eighteen_and_each_graded_check_seven(self):
+        self.assertEqual(score(checks="00000000"), self.BASE - 18)
         for i in range(1, 8):
             with self.subTest(check=grade.CHECKS[i][0]):
-                self.assertEqual(score(checks="1" + "0" * (i - 1) + "1" + "0" * (7 - i)), 8)
-        self.assertEqual(score(checks="11111111"), 56)
-        self.assertEqual(score(checks="01111111"), 56)
+                self.assertEqual(score(checks="1" + "0" * (i - 1) + "1" + "0" * (7 - i)), self.BASE + 7)
+        self.assertEqual(score(checks="11111111"), self.BASE + 49)
+        self.assertEqual(score(checks="01111111"), self.BASE - 18 + 49)
 
     def test_description_length_bands_count_code_points(self):
-        for n, pts in [(0, 0), (49, 0), (50, 1), (99, 1), (100, 3), (149, 3), (150, 5), (600, 5),
-                       (601, 3), (900, 3), (901, 1), (1024, 1), (1025, 0)]:
+        for n, pts in [(0, 0), (19, 0), (20, 3), (49, 3), (50, 5), (600, 5), (1024, 5), (1025, 3)]:
             with self.subTest(n=n):
-                self.assertEqual(score(description="x" * n), pts)
+                self.assertEqual(score(description="x" * n), self.BASE + pts)
         # Code points, not UTF-16 units: JavaScript must use [...desc].length.
-        self.assertEqual(score(description="\U0001F600" * 150), 5)
+        self.assertEqual(score(description="\U0001F600" * 50), self.BASE + 5)
+        self.assertEqual(score(description="\U0001F600" * 1024), self.BASE + 5)
 
     def test_boundary_clause_hits_and_misses(self):
         for text in ["Not for billing.", "NOT FOR: invoices", "Do not use on prod.", "Don't use for drafts.",
                      "dont use for drafts", "Not intended for clinical use.", "Use the pdf skill instead.",
                      "For big files use a streaming parser instead"]:
             with self.subTest(text=text):
-                self.assertEqual(signal(text), 4)
+                self.assertEqual(signal(text), 3)
         for text in ["Notable for speed.", "Do not user-test.", "Use it. Instead, try the CLI.",
                      "Cannot format.", "Use " + "x" * 61 + " instead"]:
             with self.subTest(text=text):
@@ -128,40 +133,38 @@ class GradedScoreTests(unittest.TestCase):
                      "Say \u2018fix it now\u2019.", '"abc"', '"' + "x" * 60 + '"',
                      "when the user says 'let's work on a track.'", 'says "my Newton iterations aren\'t converging."']:
             with self.subTest(text=text):
-                self.assertEqual(signal(text), 3)
+                self.assertEqual(signal(text), 2)
         for text in ['"ab"', '"' + "x" * 61 + '"', 'An "unclosed quote', "Don't panic.", "No quotes at all",
                      "It doesn't fit the user's needs.", "it's working, what's next", "a 'quote'd word"]:
             with self.subTest(text=text):
                 self.assertEqual(signal(text), 0)
 
     def test_body_word_bands(self):
-        for w, pts in [(0, 0), (99, 0), (100, 1), (249, 1), (250, 4), (499, 4), (500, 7), (3000, 7),
-                       (3001, 4), (4500, 4), (4501, 1), (100000, 1)]:
+        for w, pts in [(0, 3), (99, 3), (100, 7), (3000, 7), (100000, 7)]:
             with self.subTest(words=w):
-                self.assertEqual(score(words=w), pts)
+                self.assertEqual(score(words=w), self.BASE - 3 + pts)
 
     def test_reference_and_script_files(self):
-        for kinds, pts in [("", 0), ("a", 0), ("r", 3), ("s", 2), ("rs", 5), ("rsa", 5)]:
+        for kinds, pts in [("", 0), ("a", 0), ("r", 1), ("s", 1), ("rs", 2), ("rsa", 2)]:
             with self.subTest(kinds=kinds):
-                self.assertEqual(score(kinds=kinds), pts)
+                self.assertEqual(score(kinds=kinds), self.BASE + pts)
 
     def test_recency_boundary_days(self):
-        for n, pts in [(-3, 9), (0, 9), (30, 9), (31, 6), (90, 6), (91, 3), (180, 3), (181, 1),
-                       (365, 1), (366, 0), (2000, 0)]:
+        for n, pts in [(-3, 8), (0, 8), (90, 8), (91, 6), (365, 6), (366, 4), (2000, 4)]:
             with self.subTest(days=n):
-                self.assertEqual(score(commit_date=days_ago(n)), pts)
-        self.assertEqual(score(commit_date=days_ago(30) + "T23:59:59+00:00"), 9, "whole calendar days")
+                self.assertEqual(score(commit_date=days_ago(n)), self.BASE - 4 + pts)
+        self.assertEqual(score(commit_date=days_ago(90) + "T23:59:59+00:00"), self.BASE + 4, "whole calendar days")
 
     def test_adoption_bands(self):
-        for n, pts in [(0, 0), (1, 1), (2, 3), (3, 4), (4, 7), (8, 7)]:
+        for n, pts in [(0, 2), (1, 4), (2, 4), (8, 4)]:
             with self.subTest(lists=n):
-                self.assertEqual(score(lists=[f"list-{i}" for i in range(n)]), pts)
+                self.assertEqual(score(lists=[f"list-{i}" for i in range(n)]), self.BASE - 2 + pts)
 
     def test_declared_tools_and_compatibility(self):
-        self.assertEqual(score(allowed_tools="Read"), 2)
-        self.assertEqual(score(compatibility="Requires Python 3.11"), 2)
-        self.assertEqual(score(allowed_tools="Read", compatibility="Claude Code"), 4)
-        self.assertEqual(score(allowed_tools="", compatibility=None), 0)
+        self.assertEqual(score(allowed_tools="Read"), self.BASE + 1)
+        self.assertEqual(score(compatibility="Requires Python 3.11"), self.BASE + 1)
+        self.assertEqual(score(allowed_tools="Read", compatibility="Claude Code"), self.BASE + 2)
+        self.assertEqual(score(allowed_tools="", compatibility=None), self.BASE)
 
     def test_unscored_and_invalid_inputs(self):
         self.assertIsNone(grade.quality_score(None, None, GENERATED))
@@ -202,7 +205,7 @@ class ListingGateTests(unittest.TestCase):
         self.assertTrue(grade.structural_pass(checks) and grade.eligible(checks))
         self.assertFalse(grade.all_checks_pass(checks))
         low = score(checks="11011111")
-        self.assertEqual(low, 48)
+        self.assertEqual(low, 27 + 42)
         self.assertEqual(grade.grade(checks, low), "D")
 
     def test_letter_boundaries_and_invalid_scores(self):
@@ -275,9 +278,9 @@ class RescoreTests(unittest.TestCase):
         result, before, after, dataset_text = self.run_rescore(self.dataset())
         self.assertEqual(result.returncode, 0, result.stderr)
         data = json.loads(after)
-        self.assertEqual(data["skills"][0]["score"], 56 + 7 + 9 + 1)
-        self.assertEqual(data["skills"][0]["grade"], "C")
-        self.assertEqual(data["score_method"], "graded-v2")
+        self.assertEqual(data["skills"][0]["score"], 67 + 3 + 7 + 8 + 4)
+        self.assertEqual(data["skills"][0]["grade"], "B")
+        self.assertEqual(data["score_method"], "graded-v3")
         self.assertRegex(data["snapshot_id"], r"^[a-f0-9]{32}$")
         self.assertNotEqual(data["snapshot_id"], "a" * 32)
         self.assertEqual(data["generated"], GENERATED)

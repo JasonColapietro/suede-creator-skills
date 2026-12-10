@@ -4,10 +4,10 @@
   "scope": "Third-party listed skills; Suede excluded",
   "total": 3897,
   "grades": {
-    "A": 120,
-    "B": 1630,
-    "C": 1399,
-    "D": 748
+    "A": 2353,
+    "B": 1503,
+    "C": 41,
+    "D": 0
   },
   "cost_lanes": [
     [
@@ -95,70 +95,70 @@
   ],
   "components": [
     {
-      "name": "Curated-list citations",
-      "max": 7,
-      "missing": 3678,
-      "lost": 18094
-    },
-    {
       "name": "Boundary clause",
-      "max": 4,
+      "max": 3,
       "missing": 3385,
-      "lost": 13540
+      "lost": 10155
     },
     {
       "name": "Structural checks",
-      "max": 56,
+      "max": 67,
       "missing": 1320,
-      "lost": 10560
+      "lost": 9240
     },
     {
       "name": "Example request",
-      "max": 3,
+      "max": 2,
       "missing": 2918,
-      "lost": 8754
+      "lost": 5836
     },
     {
       "name": "Compatibility declared",
-      "max": 2,
+      "max": 1,
       "missing": 3369,
-      "lost": 6738
+      "lost": 3369
     },
     {
       "name": "Tool permissions declared",
-      "max": 2,
+      "max": 1,
       "missing": 3339,
-      "lost": 6678
+      "lost": 3339
     },
     {
       "name": "Bundled scripts",
-      "max": 2,
+      "max": 1,
       "missing": 3230,
-      "lost": 6460
+      "lost": 3230
     },
     {
       "name": "Reference files",
-      "max": 3,
+      "max": 1,
       "missing": 2064,
-      "lost": 6192
+      "lost": 2064
+    },
+    {
+      "name": "Curated-list citations",
+      "max": 4,
+      "missing": 857,
+      "lost": 1714
+    },
+    {
+      "name": "Recent maintenance",
+      "max": 8,
+      "missing": 546,
+      "lost": 1092
     },
     {
       "name": "Instruction depth",
       "max": 7,
-      "missing": 1072,
-      "lost": 4524
-    },
-    {
-      "name": "Recent maintenance",
-      "max": 9,
-      "missing": 826,
-      "lost": 4366
+      "missing": 117,
+      "lost": 468
     },
     {
       "name": "Description length",
       "max": 5,
-      "missing": 1291,
-      "lost": 3687
+      "missing": 9,
+      "lost": 18
     }
   ],
   "top_ten_overlap": 0

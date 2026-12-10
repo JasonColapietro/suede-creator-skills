@@ -176,7 +176,7 @@ sources stop publication. Curation requires receipts from the snapshot date,
 deduplicates source repositories and publishes the evidence with the listing.
 These citations share the existing rubric but do not expand the discovery pool.
 
-`score_method: "graded-v2"` adds `score` (integer 0–99) to each record. The
+`score_method: "graded-v3"` adds `score` (integer 0–99) to each record. The
 score is computed only from published fields (the record, its repository's
 `commit_date` and `lists` in `repos`, and the snapshot's `generated` date), so
 `scripts/directory/grade.py` (`quality_score`) and
@@ -185,17 +185,18 @@ score is computed only from published fields (the record, its repository's
 
 | Component | Points |
 | --- | --- |
-| Each of the seven graded checks after required frontmatter | 8 each, 56 total |
-| Description length in code points | 5 for 150–600; 3 for 100–900; 1 for 50–1024; else 0 |
-| Description states a boundary (`not for`, `do not use`, `use … instead`) | 4 |
-| Description quotes an example phrase (3–60 characters in quotation marks) | 3 |
-| Body depth by word count | 7 for 500–3,000; 4 for 250–4,500; 1 for 100 or more; else 0 |
-| Bundles reference files | 3 |
-| Bundles scripts | 2 |
-| Recency: days from the repository's last commit to the snapshot date | 9 within 30; 6 within 90; 3 within 180; 1 within 365; else 0 |
-| Adoption: number of curated lists citing the repository | 7 for four or more; 4 for three; 3 for two; 1 for one; else 0 |
-| Declares `allowed-tools` | 2 |
-| Declares `compatibility` | 2 |
+| Required frontmatter parses | 18 |
+| Each of the seven graded checks after required frontmatter | 7 each, 49 total |
+| Description length in code points | 5 for 50–1024; 3 for 20 or more; else 0 |
+| Description states a boundary (`not for`, `do not use`, `use … instead`) | 3 |
+| Description quotes an example phrase (3–60 characters in quotation marks) | 2 |
+| Body depth by word count | 7 for 100 or more; else 3 |
+| Bundles reference files | 1 |
+| Bundles scripts | 1 |
+| Recency: days from the repository's last commit to the snapshot date | 8 within 90; 6 within 365; else 4 |
+| Adoption: curated lists citing the repository | 4 for one or more; else 2 |
+| Declares `allowed-tools` | 1 |
+| Declares `compatibility` | 1 |
 
 The raw maximum is 100. The published score is `min(raw, 99)`: 100 is reserved,
 because structural evidence cannot show that a skill is perfect. Missing check
@@ -315,7 +316,7 @@ copyright and license attribution in `NOTICE.md` and their traveling licenses.
 
 For a source-improvement draft, use a separate **clean committed checkout** of
 the proposed source revision. The command below reads source files without
-executing them and invokes the existing parser, curator and graded-v2 rubric.
+executing them and invokes the existing parser, curator and graded-v3 rubric.
 Parsing uses an archive of the committed tree; ignored local references,
 scripts or assets cannot affect scores or installation facts.
 Replace the revision and branch with the actual reviewed draft commit/ref:

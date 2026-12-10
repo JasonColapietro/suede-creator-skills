@@ -127,8 +127,15 @@ test('the integrated intake preserves the reviewed SEO audit package and score',
   assert.deepEqual(review.scope, ['suede-seo-audit']);
   assert.equal(review.source_revision, 'b51c849b17ab1d35de0477e8478dbcf4eef1cc92');
   assert.equal(review.repository, repo);
-  assert.deepEqual(own.find(s => s.slug === review.listing.slug), review.listing);
+  // The archived review keeps its graded-v2 score; the catalog row carries the
+  // same listing rescored with the current method.
+  const { score: _score, grade: _grade, ...reviewed } = review.listing;
+  const current = own.find(s => s.slug === review.listing.slug);
+  const { score, grade, ...listed } = current;
+  assert.deepEqual(listed, reviewed);
   assert.equal(review.listing.score, 96);
+  assert.equal(score, qualityScore(current, data.repos[repo], data.generated));
+  assert.equal(grade, 'A');
   const integratedFiles = Object.fromEntries(Object.entries(receipt.source_files)
     .filter(([relative]) => relative.startsWith(review.listing.dir + '/')));
   assert.deepEqual(integratedFiles, review.source_files);

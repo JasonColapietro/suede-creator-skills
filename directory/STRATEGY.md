@@ -24,7 +24,7 @@ Research ran on October 23, 2026 with web search. The live directory and suedeai
 
 ### What the directory already does better
 
-- A published, recomputable 0–99 score (graded-v2) with every component listed. Nobody else publishes a reproducible quality rubric.
+- A published, recomputable 0–99 score (graded-v3) with every component listed. Nobody else publishes a reproducible quality rubric.
 - "Before you install" panels that list scripts, credentials, outside hosts and MCP usage per skill.
 - Website and README badges with placement verification and a ledger.
 - Editorial intake reviews pinned to a commit.

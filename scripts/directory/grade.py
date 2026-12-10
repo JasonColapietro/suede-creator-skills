@@ -1,5 +1,5 @@
 """The Suede Skill Check: eight structural checks on a parsed SKILL.md record,
-and the graded quality score (score_method "graded-v2") of a published listing.
+and the graded quality score (score_method "graded-v3") of a published listing.
 
 Published on skills.suedeai.ai/directory/methodology/. Imported by curate.py;
 run directly to print the score distribution of a published skills.json.
@@ -13,7 +13,7 @@ import sys
 
 # The snapshot date, so a rebuild of an old snapshot grades "maintained" the same way.
 NOW = dt.datetime.fromisoformat(os.environ.get("SUEDE_DIRECTORY_DATE", dt.date.today().isoformat())).replace(tzinfo=dt.timezone.utc)
-SCORE_METHOD = "graded-v2"
+SCORE_METHOD = "graded-v3"
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}")
 NAME_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 WHEN_RE = re.compile(
@@ -113,27 +113,27 @@ def quality_score(rec, repo, generated):
     checks = rec.get("checks")
     if type(checks) is not str or len(checks) != len(CHECKS) or set(checks) - {"0", "1"}:
         raise ValueError("checks must be a string of one 0/1 per check")
-    pts = 8 * _graded(checks)
+    pts = (18 if checks[0] == "1" else 0) + 7 * _graded(checks)
     desc = rec.get("description") or ""
     n = len(desc)
-    pts += 5 if 150 <= n <= 600 else 3 if 100 <= n <= 900 else 1 if 50 <= n <= 1024 else 0
-    pts += 4 if BOUNDARY_RE.search(desc) else 0
-    pts += 3 if EXAMPLE_RE.search(desc) else 0
+    pts += 5 if 50 <= n <= 1024 else 3 if n >= 20 else 0
+    pts += 3 if BOUNDARY_RE.search(desc) else 0
+    pts += 2 if EXAMPLE_RE.search(desc) else 0
     size = rec.get("size")
     if type(size) is not list or len(size) < 2 or type(size[1]) is not int:
         raise ValueError("size must be [body_lines, body_words, file_count]")
     w = size[1]
-    pts += 7 if 500 <= w <= 3000 else 4 if 250 <= w <= 4500 else 1 if w >= 100 else 0
+    pts += 7 if w >= 100 else 3
     kinds = rec.get("kinds") or ""
-    pts += (3 if "r" in kinds else 0) + (2 if "s" in kinds else 0)
+    pts += (1 if "r" in kinds else 0) + (1 if "s" in kinds else 0)
     snapshot, commit = _date(generated), _date(repo.get("commit_date"))
     if snapshot is None or commit is None:
         raise ValueError("generated and commit_date must start with a YYYY-MM-DD date")
     days = (snapshot - commit).days
-    pts += 9 if days <= 30 else 6 if days <= 90 else 3 if days <= 180 else 1 if days <= 365 else 0
+    pts += 8 if days <= 90 else 6 if days <= 365 else 4
     lists = len(repo.get("lists") or [])
-    pts += 7 if lists >= 4 else 4 if lists == 3 else 3 if lists == 2 else 1 if lists == 1 else 0
-    pts += (2 if rec.get("allowed_tools") else 0) + (2 if rec.get("compatibility") else 0)
+    pts += 4 if lists >= 1 else 2
+    pts += (1 if rec.get("allowed_tools") else 0) + (1 if rec.get("compatibility") else 0)
     return min(pts, 99)
 
 

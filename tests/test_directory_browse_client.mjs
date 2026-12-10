@@ -102,7 +102,7 @@ const hubPage = shell('Skills directory', `
   </section>
 `);
 
-const record = (name, score, extra) => ({ id: 'owner/repo/' + name, name, slug: name, repo: 'owner/repo', description: 'Does ' + name, category: 'marketing-seo', label: 'Marketing', license: 'MIT', grade: gradeOf(score), score, href: '/directory/owner/repo/' + name + '/', full: true, report: '/directory/owner/repo/' + name + '/report.json', snapshot: '2026-10-22', method: 'graded-v2', ...extra });
+const record = (name, score, extra) => ({ id: 'owner/repo/' + name, name, slug: name, repo: 'owner/repo', description: 'Does ' + name, category: 'marketing-seo', label: 'Marketing', license: 'MIT', grade: gradeOf(score), score, href: '/directory/owner/repo/' + name + '/', full: true, report: '/directory/owner/repo/' + name + '/report.json', snapshot: '2026-10-22', method: 'graded-v3', ...extra });
 const searchIndex = [
   record('alpha-audit', 72, { lane: 'free-open-source', flags: ['scripts', 'official'], topics: ['seo'], listed: '2026-05-01', updated: '2026-10-30' }),
   record('beta-build', 91, { lane: 'free-with-service', flags: ['mcp'], topics: ['react'], listed: '2026-10-01', updated: '2026-10-20' }),
