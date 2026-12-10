@@ -3,6 +3,9 @@ import fs from 'node:fs';
 export const BASE = 'https://skills.suedeai.ai';
 export const CHECK_IDS = ['frontmatter', 'name_format', 'name_matches_folder', 'description_length', 'description_trigger', 'concise_body', 'license', 'maintained'];
 export const SCORE_METHOD = 'graded-v2';
+// Grade bands (2026-12-09): A 80-99, B 65-79, C 55-64, D 0-54. Shields start at grade B.
+export const GRADE_MIN = { A: 80, B: 65, C: 55 };
+export const SHIELD_MIN = GRADE_MIN.B;
 // Python re.I semantics: \b over Unicode \w ([\p{L}\p{N}_]); "i" also matches U+0130/U+0131; /u counts code points.
 const W = '[\\p{L}\\p{N}_]', I = '[i\\u0130\\u0131]';
 const BOUNDARY = new RegExp(`(?<!${W})(not for|do not use|don'?t use|not ${I}ntended for|use [^.]{0,60}(?<!${W})${I}nstead)(?!${W})`, 'iu');
@@ -12,7 +15,7 @@ const declared = (v) => v != null && v !== false && v !== 0 && v !== '' && !(typ
 export function letterGrade(score) {
   if (score === null) return null;
   if (!Number.isInteger(score) || score < 0 || score > 99) throw new Error('Quality score must be an integer from 0 to 99');
-  return score >= 90 ? 'A' : score >= 80 ? 'B' : score >= 70 ? 'C' : 'D';
+  return score >= GRADE_MIN.A ? 'A' : score >= GRADE_MIN.B ? 'B' : score >= GRADE_MIN.C ? 'C' : 'D';
 }
 export function structuralPass(checks) {
   const b = bits(checks);
@@ -45,7 +48,7 @@ export function listed(s) {
   return structuralPass(s.checks) && bits(s.checks)[CHECK_IDS.indexOf('license')];
 }
 export function qualifies(s) {
-  return listed(s) && Number.isInteger(s.score) && s.score >= 80 && s.score <= 99 && letterGrade(s.score) === s.grade;
+  return listed(s) && Number.isInteger(s.score) && s.score >= SHIELD_MIN && s.score <= 99 && letterGrade(s.score) === s.grade;
 }
 const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'skill';
 export function listingTarget(s) {

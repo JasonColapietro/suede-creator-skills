@@ -96,7 +96,7 @@ test('finder is distributed with matching source and email availability is truth
 test('badge hub counts eligible third-party skills and links every repository it ranks', () => {
   const rows = snapshot.skills.filter(s => !/^jasoncolapietro\/suede-creator-skills$|^suede-ai\//i.test(s.repo));
   const stats = badgeHubStats(rows);
-  assert.equal(stats.eligible, rows.filter(s => s.score >= 80 && s.score <= 99).length);
+  assert.equal(stats.eligible, rows.filter(s => s.score >= 65 && s.score <= 99).length);
   assert.equal(stats.gradeA + stats.gradeB, stats.eligible);
   assert.ok(stats.repos.every(r => !/suede/i.test(r.repo)));
   const html = read('docs/directory/badges/index.html');

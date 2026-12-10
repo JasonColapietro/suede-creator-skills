@@ -329,7 +329,7 @@ const skills = data.skills.map((baseline) => {
     allowed_tools: c.allowed_tools || null,
     compatibility: c.compatibility || null,
     install: c.install || null,
-    shielded: c.score >= 80,
+    shielded: c.score >= 65,
   };
 });
 const byId = new Map(skills.map((s) => [s.id, s]));

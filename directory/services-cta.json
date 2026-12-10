@@ -191,7 +191,7 @@
         {
           "id": "b-feature",
           "headline": "Publishers: get featured",
-          "body": "Skills scoring 80–99 can display a quality shield. While the feature offer is open, a verified badge can earn a featured placement.",
+          "body": "Skills scoring 65–99 can display a quality shield. While the feature offer is open, a verified badge can earn a featured placement.",
           "button": "Request badge verification",
           "url": "https://skills.suedeai.ai/directory/submit/?utm_source=skills.suedeai.ai&utm_medium=directory&utm_campaign=publisher-claim&utm_content=b-feature"
         }

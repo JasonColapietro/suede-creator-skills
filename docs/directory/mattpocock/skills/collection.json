@@ -5,7 +5,7 @@
   "snapshot": {
     "date": "2026-10-22",
     "id": "b7508eadb052481cbf77760fdc5abc51",
-    "dataset_sha256": "ed0364f0c386ba3410709b0152c683afec0ed8f3bce13f6d75a1c862f602572e"
+    "dataset_sha256": "5a4b915e5655af1fde9a97ec99af337382ad3cf7f328d7df7ec52b6ee19fdc0e"
   },
   "listed_skill_count": 30,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -28,7 +28,7 @@
       },
       "quality": {
         "score": 66,
-        "grade": "D",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -133,7 +133,7 @@
       },
       "quality": {
         "score": 81,
-        "grade": "B",
+        "grade": "A",
         "components": [
           {
             "id": "structure",
@@ -238,7 +238,7 @@
       },
       "quality": {
         "score": 78,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -343,7 +343,7 @@
       },
       "quality": {
         "score": 83,
-        "grade": "B",
+        "grade": "A",
         "components": [
           {
             "id": "structure",
@@ -448,7 +448,7 @@
       },
       "quality": {
         "score": 75,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -553,7 +553,7 @@
       },
       "quality": {
         "score": 77,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -658,7 +658,7 @@
       },
       "quality": {
         "score": 59,
-        "grade": "D",
+        "grade": "C",
         "components": [
           {
             "id": "structure",
@@ -763,7 +763,7 @@
       },
       "quality": {
         "score": 61,
-        "grade": "D",
+        "grade": "C",
         "components": [
           {
             "id": "structure",
@@ -868,7 +868,7 @@
       },
       "quality": {
         "score": 78,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -973,7 +973,7 @@
       },
       "quality": {
         "score": 60,
-        "grade": "D",
+        "grade": "C",
         "components": [
           {
             "id": "structure",
@@ -1078,7 +1078,7 @@
       },
       "quality": {
         "score": 59,
-        "grade": "D",
+        "grade": "C",
         "components": [
           {
             "id": "structure",
@@ -1183,7 +1183,7 @@
       },
       "quality": {
         "score": 63,
-        "grade": "D",
+        "grade": "C",
         "components": [
           {
             "id": "structure",
@@ -1288,7 +1288,7 @@
       },
       "quality": {
         "score": 68,
-        "grade": "D",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -1393,7 +1393,7 @@
       },
       "quality": {
         "score": 75,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -1498,7 +1498,7 @@
       },
       "quality": {
         "score": 65,
-        "grade": "D",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -1603,7 +1603,7 @@
       },
       "quality": {
         "score": 75,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -1708,7 +1708,7 @@
       },
       "quality": {
         "score": 71,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -1813,7 +1813,7 @@
       },
       "quality": {
         "score": 75,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -1918,7 +1918,7 @@
       },
       "quality": {
         "score": 70,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -2023,7 +2023,7 @@
       },
       "quality": {
         "score": 75,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -2128,7 +2128,7 @@
       },
       "quality": {
         "score": 79,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -2233,7 +2233,7 @@
       },
       "quality": {
         "score": 66,
-        "grade": "D",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -2338,7 +2338,7 @@
       },
       "quality": {
         "score": 63,
-        "grade": "D",
+        "grade": "C",
         "components": [
           {
             "id": "structure",
@@ -2443,7 +2443,7 @@
       },
       "quality": {
         "score": 65,
-        "grade": "D",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -2548,7 +2548,7 @@
       },
       "quality": {
         "score": 70,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -2653,7 +2653,7 @@
       },
       "quality": {
         "score": 68,
-        "grade": "D",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -2758,7 +2758,7 @@
       },
       "quality": {
         "score": 59,
-        "grade": "D",
+        "grade": "C",
         "components": [
           {
             "id": "structure",
@@ -2863,7 +2863,7 @@
       },
       "quality": {
         "score": 70,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -2968,7 +2968,7 @@
       },
       "quality": {
         "score": 78,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",
@@ -3073,7 +3073,7 @@
       },
       "quality": {
         "score": 76,
-        "grade": "C",
+        "grade": "B",
         "components": [
           {
             "id": "structure",

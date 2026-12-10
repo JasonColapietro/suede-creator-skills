@@ -142,7 +142,7 @@ def letter_grade(score):
         return None
     if type(score) is not int or not 0 <= score <= 99:
         raise ValueError("Quality score must be an integer from 0 to 99")
-    return "A" if score >= 90 else "B" if score >= 80 else "C" if score >= 70 else "D"
+    return "A" if score >= 80 else "B" if score >= 65 else "C" if score >= 55 else "D"
 
 
 def grade(res, score):

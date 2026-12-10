@@ -4,7 +4,7 @@ import { editorialRating } from '../scripts/directory/editorial-ratings.mjs';
 test('owner editorial rating preserves independently computed grade and score', () => {
  const s = {id:'klingai-tech/claude-plugin/kling-ai',score:72,grade:'C'};
  const r=editorialRating(s,{[s.id]:{score:88,date:'2026-11-14',basis:'Owner editorial assessment',source_revision:'f470369fb0c275edcd1f10eae23341fb0a8773ec'}});
- assert.equal(r.score,88); assert.equal(r.grade,'B'); assert.equal(s.score,72); assert.equal(s.grade,'C');
+ assert.equal(r.score,88); assert.equal(r.grade,'A'); assert.equal(s.score,72); assert.equal(s.grade,'C');
  assert.equal(editorialRating({id:'unrelated/skill'},{}),null);
 });
 test('editorial records require traceable valid metadata', () => {
@@ -29,7 +29,7 @@ test('published Kling rows and reports distinguish editorial ratings from measur
  for(const [slug,score,computed] of [['kling-ai',88,72],['kling-ai-generate-image',89,80],["kling-ai-generate-video",88,72]]) {
   const report=JSON.parse(readFileSync(`docs/directory/klingai-tech/claude-plugin/${slug}/report.json`,'utf8'));
   assert.equal(report.editorial_rating.score,score);assert.equal(report.quality.score,computed);
-  assert.match(html,new RegExp(`${score}/100 · B · Editorial`));
+  assert.match(html,new RegExp(`${score}/100 · A · Editorial`));
  }
  assert.match(readFileSync('docs/assets/directory.js','utf8'),/skill\.editorial_rating/);
 });

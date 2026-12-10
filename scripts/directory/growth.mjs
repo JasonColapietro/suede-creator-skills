@@ -253,7 +253,7 @@ ${risingFaq.html}`,
 // One page to send a publisher: what the quality badges are, who earns them,
 // where to copy the snippet, and the repositories with the most eligible skills.
 export function badgeHubStats(skills) {
-  const eligible = skills.filter(s => Number.isInteger(s.score) && s.score >= 80 && s.score <= 99 && ['A', 'B'].includes(s.grade));
+  const eligible = skills.filter(s => Number.isInteger(s.score) && s.score >= 65 && s.score <= 99 && ['A', 'B'].includes(s.grade));
   const byRepo = new Map();
   for (const s of eligible) {
     const r = byRepo.get(s.repo) || { repo: s.repo, count: 0, best: null };
@@ -281,8 +281,8 @@ function renderBadgesHub({ data, emit, rel, esc, fmt, link, thirdParty, faqSecti
     keywords: ['agent skill badge', 'Claude Code skill badge', 'Suede Skill Check badge', 'README quality badge'],
     description: `${fmt(st.eligible)} listed agent skills qualify for a Suede Skill Check badge. Show your score on your website or in your README and link readers to the full report.`,
     body: `<p class="lead">Show readers your skill’s Suede Skill Check score on your website or in your README. Each badge links to your listing, with the score breakdown, license, source and install command.</p>
-<section class="panel"><h2>Two shields for skills scoring 80–99</h2><p class="shield-pair"><img src="${rel(here, 'directory/badges/grade-a.svg')}" alt="Suede Skill Check: Grade A" width="160" height="175" loading="lazy"> <img src="${rel(here, 'directory/badges/grade-b.svg')}" alt="Suede Skill Check: Grade B" width="160" height="175" loading="lazy"></p>
-<p>Grade A (90–99) shows a gold shield; grade B (80–89) shows the standard shield. Each skill also gets a numeric score shield. In the ${esc(data.generated)} snapshot, ${fmt(st.eligible)} third-party skills qualify: ${fmt(st.gradeA)} at grade A and ${fmt(st.gradeB)} at grade B, across ${fmt(st.repos.length)} repositories.</p></section>
+<section class="panel"><h2>Two shields for skills scoring 65–99</h2><p class="shield-pair"><img src="${rel(here, 'directory/badges/grade-a.svg')}" alt="Suede Skill Check: Grade A" width="160" height="175" loading="lazy"> <img src="${rel(here, 'directory/badges/grade-b.svg')}" alt="Suede Skill Check: Grade B" width="160" height="175" loading="lazy"></p>
+<p>Grade A (80–99) shows a gold shield; grade B (65–79) shows the standard shield. Each skill also gets a numeric score shield. In the ${esc(data.generated)} snapshot, ${fmt(st.eligible)} third-party skills qualify: ${fmt(st.gradeA)} at grade A and ${fmt(st.gradeB)} at grade B, across ${fmt(st.repos.length)} repositories.</p></section>
 <section class="panel" id="get"><h2>Add your badge in three steps</h2><ol>
 <li><b>Find your skill.</b> Search the <a href="${rel(here, 'directory/')}">directory</a> or run the <a href="${rel(here, 'directory/check/')}">free skill check</a> with your repository URL.</li>
 <li><b>Copy the snippet.</b> Every eligible listing has a Badge section with Markdown and HTML for the score shield, the grade shield, or both.</li>

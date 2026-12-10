@@ -110,7 +110,7 @@ if (typeof PROMOTION.enabled !== "boolean" || !PROMOTION.verifications || typeof
 // Template copy lives in promotion.json; a file without it (a test fixture)
 // falls back to the same facts in plain words.
 PROMOTION.copy = {
-  offer_long: "Add either quality badge to your official website and link it to your Suede listing. A repository or skill README also qualifies. Send us the page URL or README path. Once Suede verifies the badge, skills scoring 80–99 can receive a featured placement while the offer is open.",
+  offer_long: "Add either quality badge to your official website and link it to your Suede listing. A repository or skill README also qualifies. Send us the page URL or README path. Once Suede verifies the badge, skills scoring 65–99 can receive a featured placement while the offer is open.",
   partners_intro: "These publishers display a quality badge linked to their listing on their website or in their README. Suede verified each placement.",
   button: "Request badge verification",
   ...(PROMOTION.copy || {}),
@@ -358,7 +358,7 @@ data.skills = data.skills.map((base) => {
     compatibility: c.compatibility || null,
     install: c.install || null,
     score_parts: parts,
-    // Quality shields (numeric and letter) are for listed skills scoring 80-99.
+    // Quality shields (numeric and letter) are for listed skills scoring 65-99.
     shielded: qualifies(c),
   };
 });
@@ -507,7 +507,7 @@ for (const root of ["trust", "stacks", "compare", "api", "publishers", "mcp-serv
 
 const featured = data.skills.filter((s) => s.featured);
 // Live score distribution, quoted on the methodology page and in llms.txt.
-const GRADE_BANDS = [["A", "90–99"], ["B", "80–89"], ["C", "70–79"], ["D", "0–69"]];
+const GRADE_BANDS = [["A", "80–99"], ["B", "65–79"], ["C", "55–64"], ["D", "0–54"]];
 const dist = (() => {
   const scores = data.skills.map((s) => s.score).sort((a, b) => a - b);
   const mid = scores.length >> 1;
@@ -1045,7 +1045,7 @@ function badgeBlock(here, { badgePath, value, target, heading, lede }) {
 // The two badges always point to the skill's listing, including a repository
 // table anchor when the editorial rules have not awarded a full skill page.
 function qualityBadgeContent(s, suffix = "") {
-  if (!s.shielded) throw new Error(`${s.id} has no quality shields: only listed skills scoring 80–99 get them`);
+  if (!s.shielded) throw new Error(`${s.id} has no quality shields: only listed skills scoring 65–99 get them`);
   const id = `badge${suffix}`;
   return `<div class="shield-pair">${badgePair(s).map((b) => `<a href="${listingTarget(s)}"><img src="${b.src.replace(BASE, "")}" alt="${esc(b.alt)}" width="160" height="175" loading="lazy"></a>`).join("")}</div>
         <p>Choose the numeric badge, the letter badge, or both. Each links to this skill’s Suede listing; either valid linked badge can qualify for the feature offer.</p>
@@ -1068,7 +1068,7 @@ function improveBlock(here, s) {
     value: "listed",
     target: listingTarget(s),
     heading: `Show the listing and raise the score`,
-    lede: `${esc(displayName(s))} is listed with ${s.score}/100 · ${s.grade}. This badge links to its Suede listing. Skills scoring 80–99 add a numeric and a letter quality shield${open.length ? `; the largest open points for ${esc(displayName(s))} are ${listPhrase(open.map((p) => `${esc(p.label.toLowerCase())} (${p.max - p.points})`))}` : ""}. <a href="${rel(here, "directory/submit/")}#improve">Send your repository and the points you want to raise</a>, then request a fresh review after updating the skill.${publisherGuideLine(here)}`,
+    lede: `${esc(displayName(s))} is listed with ${s.score}/100 · ${s.grade}. This badge links to its Suede listing. Skills scoring 65–99 add a numeric and a letter quality shield${open.length ? `; the largest open points for ${esc(displayName(s))} are ${listPhrase(open.map((p) => `${esc(p.label.toLowerCase())} (${p.max - p.points})`))}` : ""}. <a href="${rel(here, "directory/submit/")}#improve">Send your repository and the points you want to raise</a>, then request a fresh review after updating the skill.${publisherGuideLine(here)}`,
   });
 }
 const listingActions = '<div class="skill-actions listing-actions"><a class="button secondary" href="#badge">Get badges</a></div>';
@@ -2006,7 +2006,7 @@ ${badgeBlock(here, {
   heading: "Show the listing in your README",
   lede: r.skills.some((s) => s.shielded)
     ? `This general badge links to the repository listing. For the two quality badges and feature offer, choose <b>Get badges</b> beside a skill below. Each skill keeps its own score and grade.`
-    : `This general badge links to the repository listing. Each skill keeps its own score and grade; skills scoring 80–99 add a numeric and a letter quality badge. Choose <b>Improve this score</b> in the skill table to request a fresh review.`,
+    : `This general badge links to the repository listing. Each skill keeps its own score and grade; skills scoring 65–99 add a numeric and a letter quality badge. Choose <b>Improve this score</b> in the skill table to request a fresh review.`,
 })}
 ${promotionOffer(here)}
 ${campaignPanel(here, publisherClaim(here))}
@@ -2671,7 +2671,7 @@ function bestSkillsAnswer() {
     picks.push(s);
     if (picks.length === 3) break;
   }
-  return `The directory ranks ${fmt(data.skills.length)} public Claude Code skills by the Suede Skill Check, a 0 to 99 score for structure, description quality, instruction depth, bundled files, maintenance and curated-list citations. ${fmt(dist.grades.A)} skills earn grade A (90 to 99). In the ${longDate(data.generated)} snapshot the highest-scoring skills with full pages include ${listPhrase(picks.map((s) => `${displayName(s)} from ${s.repo} (${s.score}/100)`))}. The best skill for a task depends on the job, so each category directory lists its own top scores.`;
+  return `The directory ranks ${fmt(data.skills.length)} public Claude Code skills by the Suede Skill Check, a 0 to 99 score for structure, description quality, instruction depth, bundled files, maintenance and curated-list citations. ${fmt(dist.grades.A)} skills earn grade A (80 to 99). In the ${longDate(data.generated)} snapshot the highest-scoring skills with full pages include ${listPhrase(picks.map((s) => `${displayName(s)} from ${s.repo} (${s.score}/100)`))}. The best skill for a task depends on the job, so each category directory lists its own top scores.`;
 }
 
 const FAQ = [
@@ -2912,7 +2912,7 @@ ${badgeBlock(here, {
   value: "listed",
   target: DIR_URL,
   heading: "For skill authors: show your listing",
-  lede: `Every skill scoring 80–99 has two README shields: its numeric quality score and its A/B grade. Both link to its Suede listing. Find <b>Get badges</b> on a repository page or <b>README badge</b> on a full skill page. <a href="${rel(here, "directory/submit/")}">Request a listing</a> if your skill is not here yet, or <a href="${rel(here, CHECK_PATH)}">run the free Skill AI-visibility check</a> to see the points your skill can still earn.`,
+  lede: `Every skill scoring 65–99 has two README shields: its numeric quality score and its A/B grade. Both link to its Suede listing. Find <b>Get badges</b> on a repository page or <b>README badge</b> on a full skill page. <a href="${rel(here, "directory/submit/")}">Request a listing</a> if your skill is not here yet, or <a href="${rel(here, CHECK_PATH)}">run the free Skill AI-visibility check</a> to see the points your skill can still earn.`,
 })}
 ${promotionOffer(here)}
 ${promotionSection(here, promoted)}
@@ -3091,7 +3091,7 @@ ${gradeRows}
             </tbody>
           </table>
         </div>
-        <p>Across ${fmt(total)} listed skills, the highest score is ${dist.max} and the median is ${dist.median}. ${dist.top ? `${plural(dist.top, "listed skill")} ${dist.top === 1 ? "scores" : "score"} 96–${SCORE_CAP}` : `No listed skill scores 96–${SCORE_CAP}`}, and ${fmt(dist.shielded)} score 80–${SCORE_CAP} and carry the quality shields. Failed required frontmatter receives grade F and is not listed.</p>
+        <p>Across ${fmt(total)} listed skills, the highest score is ${dist.max} and the median is ${dist.median}. ${dist.top ? `${plural(dist.top, "listed skill")} ${dist.top === 1 ? "scores" : "score"} 96–${SCORE_CAP}` : `No listed skill scores 96–${SCORE_CAP}`}, and ${fmt(dist.shielded)} score 65–${SCORE_CAP} and carry the quality shields. Failed required frontmatter receives grade F and is not listed.</p>
         <p>The score measures the recorded SKILL.md structure and description, instruction depth, bundled files, license declaration, maintenance and citation evidence. It does not measure runtime performance. Frontmatter is a separate required gate; a declared license and all listing-policy rules still apply.</p>
         <h3>Security scan status is separate</h3>
         <p>External directory skills are marked <b>not scanned</b>. The HOL/Cisco CI scanners run on Suede’s own repository; their results do not certify the external repositories listed here. The shields’ “Suede Certified” label refers to the published structural quality check. A security result needs its own per-skill scan evidence.</p>
@@ -3099,7 +3099,7 @@ ${gradeRows}
       <section class="panel" aria-labelledby="authors-title">
         <h2 id="authors-title">Website and README badges for the feature offer</h2>
         <p>Some listings also show a separately labeled owner editorial rating. It does not replace the reproducible Skill Check score, change its component totals, or establish badge verification.</p>
-        <p>Skills scoring 80–${SCORE_CAP} receive separate numeric and A/B shields, each linking to their actual Suede listing. Scores from 90–${SCORE_CAP} and grade A use gold; scores from 80–89 and grade B use cool metallic styling. The Suede S remains the main mark on both shields. Every listed skill, at any score, keeps its listing badge, and its existing <code>badge.svg</code> and <code>score.svg</code> links keep working.</p>
+        <p>Skills scoring 65–${SCORE_CAP} receive separate numeric and A/B shields, each linking to their actual Suede listing. Scores from 80–${SCORE_CAP} and grade A use gold; scores from 65–79 and grade B use cool metallic styling. The Suede S remains the main mark on both shields. Every listed skill, at any score, keeps its listing badge, and its existing <code>badge.svg</code> and <code>score.svg</code> links keep working.</p>
         <p>Display the numeric or letter badge on your official website or in a repository or skill README. Link it to your Suede listing. Suede checks that the badge is visible and links to the right listing before activating a placement. An unverified request, no valid linked badge or failed fetch cannot activate promotion. Verification is checked again after a dataset refresh. Existing editorial full pages keep their separate rules.</p>
         ${promotionOffer(here)}
         <p><b>Scored below 80?</b> We welcome authors who want help improving their skills. Each full skill page lists its points by component. <a href="${rel(here, "directory/submit/")}#improve">Send your repository and the points you want to raise</a>, then request a new review after updating the skill.</p>
@@ -3200,7 +3200,7 @@ function renderSubmit() {
           <li><b>Publish the skill</b> in a public GitHub repository as a folder with a SKILL.md, a license and a description that says when to use it.</li>
           <li><b>Open a listing request</b> with the repository URL. One request can cover the repository or specific named skills; a request naming selected skills covers only those accepted names.</li>
           <li><b>The request is reviewed by hand.</b> An accepted repository is read at the next directory refresh and runs through the <a href="${rel(here, "directory/methodology/")}">Suede Skill Check</a> and the listing rules. Skills that pass the frontmatter check, declare a license and pass at least six of seven graded checks are listed with their quality score and grade.</li>
-          <li><b>Add either badge.</b> Listed skills scoring 80–99 get two shields: a numeric score and an A/B grade, each linking to their Suede listing. Choose either badge or both from the listing${GROWTH ? ` (<a href="${rel(here, "directory/badges/")}">how badges work</a>)` : ""} and embed it on your website or in your README. Include the live page URL or README path when you request verification.</li>
+          <li><b>Add either badge.</b> Listed skills scoring 65–99 get two shields: a numeric score and an A/B grade, each linking to their Suede listing. Choose either badge or both from the listing${GROWTH ? ` (<a href="${rel(here, "directory/badges/")}">how badges work</a>)` : ""} and embed it on your website or in your README. Include the live page URL or README path when you request verification.</li>
         </ol>
       </section>
       <section class="panel" id="badge-verification" aria-labelledby="verify-badge-title">
@@ -5101,7 +5101,7 @@ if (GROWTH_MODULE) GROWTH_MODULE.renderGrowth({ root: repoRoot, files, data, pag
   qualityBadgeBlock, listingActions, installSection, factsTable, skillTitle, servicesCta, publisherClaim, installsFor, installsDate: INSTALLS?.fetched,
   topics: TOPICS, comparisonPlan: COMPARISON_PLAN, newsletter: NEWSLETTER, skillReport });
 for (const s of data.skills) files.set(`${skillPath(s)}report.json`, JSON.stringify(skillReport(s)) + "\n");
-// Quality shields only for listed skills scoring 80-99. A listed skill below
+// Quality shields only for listed skills scoring 65-99. A listed skill below
 // 80 keeps valid badge.svg and score.svg URLs, which serve the general listing
 // badge (the repository-level badge.svg) until its score qualifies.
 const listingBadge = badgeSvg("listed").svg;
@@ -5124,7 +5124,7 @@ verifyInternalLinks();
 
 // llms.txt carries one line about the directory, with live counts.
 const llmsPath = path.join(docsRoot, "llms.txt");
-const llmsLine = `- [Agent Skills Directory](${DIR_URL}): A curated index of ${fmt(data.skills.length)} public Agent Skills (${openPct}% under an open-source or open-content license) from ${repos.size} other GitHub repositories, in ${categories.length} category directories. Every listing links to the author's repository, passes the Suede Skill Check's structural listing gate, shows a 0–99 quality score and letter grade, and states its license; the ${fmt(dist.shielded)} skills scoring 80–99 offer numeric and letter README badges (either valid linked badge can qualify for verified promotion); security scan status is separately marked not scanned; full skill pages summarize the scripts, credentials and network calls found in the skill's files; [how skills are listed](${DIR_URL}methodology/). Edited by Jason Colapietro, Suede. Category directories:`;
+const llmsLine = `- [Agent Skills Directory](${DIR_URL}): A curated index of ${fmt(data.skills.length)} public Agent Skills (${openPct}% under an open-source or open-content license) from ${repos.size} other GitHub repositories, in ${categories.length} category directories. Every listing links to the author's repository, passes the Suede Skill Check's structural listing gate, shows a 0–99 quality score and letter grade, and states its license; the ${fmt(dist.shielded)} skills scoring 65–99 offer numeric and letter README badges (either valid linked badge can qualify for verified promotion); security scan status is separately marked not scanned; full skill pages summarize the scripts, credentials and network calls found in the skill's files; [how skills are listed](${DIR_URL}methodology/). Edited by Jason Colapietro, Suede. Category directories:`;
 // Under it, one indented line per category hub, so an answer engine can cite
 // the page that matches a query ("SEO skills for Claude") instead of the hub.
 const llmsCategoryLines = categories.map((c) => `  - [${c.seo_title}](${url(catPath(c.slug))}): ${fmt(skillsByCat.get(c.slug).length)} listed ${c.short} skills.`);

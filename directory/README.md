@@ -199,8 +199,8 @@ score is computed only from published fields (the record, its repository's
 
 The raw maximum is 100. The published score is `min(raw, 99)`: 100 is reserved,
 because structural evidence cannot show that a skill is perfect. Missing check
-evidence earns zero points for that check. A = 90–99, B = 80–89, C = 70–79,
-D = 0–69. Failed frontmatter is F and ineligible regardless of numeric score.
+evidence earns zero points for that check. A = 80–99, B = 65–79, C = 55–64,
+D = 0–54. Failed frontmatter is F and ineligible regardless of numeric score.
 Fetch failures are unscored (`None` in the grader), never a measured zero; the
 refresh aborts before replacing the published snapshot. The score measures
 structural evidence, not runtime performance. The replaced `seven-checks-v1`
@@ -234,13 +234,13 @@ scans Suede's repository only; it supplies no security result for external
 listings. Introducing per-skill security results requires a reviewed evidence
 pipeline. The builder rejects unsupported security status claims.
 
-Every listed skill scoring 80–99 offers two linked quality shields: numeric and
+Every listed skill scoring 65–99 offers two linked quality shields: numeric and
 letter grade. Both links point to its full skill page, or its repository-page
 row when it has no full page. Authors may display either badge or both; one
 valid linked badge is enough to request promotion verification.
 `scripts/directory/badges.mjs` owns validation, URLs, snippets and SVG
-generation. The supplied Suede S paths are preserved. Grade A and scores 90–99
-are gold; B and 80–89 are cool metallic. Per-skill `badge.svg` and `score.svg`
+generation. The supplied Suede S paths are preserved. Grade A and scores 80–99
+are gold; B and 65–79 are cool metallic. Per-skill `badge.svg` and `score.svg`
 URLs update on each build, including skills without a full HTML page, and stay
 valid for every listed skill: a listed skill scoring below 80 receives the
 general listing badge at those paths, and its page offers the route to improve
@@ -254,7 +254,7 @@ into an invented grade.
 
 This offer is separate from `featured` in `skills.json`, which controls existing
 editorial full pages and their cap/stickiness rules. Nothing receives a badge
-partner placement merely by scoring 80–99 or receiving an editorial page.
+partner placement merely by scoring 65–99 or receiving an editorial page.
 
 `promotion.json` is the admin control and verification ledger:
 

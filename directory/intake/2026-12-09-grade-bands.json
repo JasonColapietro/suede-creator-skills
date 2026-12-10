@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "change": "grade-bands-2026-12-09",
+  "assessment_date": "2026-12-09",
+  "description": "Letter-grade bands moved to A 80-99, B 65-79, C 55-64, D 0-54; README shields start at grade B (65). Numeric scores and the graded-v2 rubric are unchanged; only each record's grade letter was recomputed from its existing score.",
+  "dataset_before_sha256": "ed0364f0c386ba3410709b0152c683afec0ed8f3bce13f6d75a1c862f602572e",
+  "dataset_after_sha256": "5a4b915e5655af1fde9a97ec99af337382ad3cf7f328d7df7ec52b6ee19fdc0e",
+  "scores_changed": 0,
+  "grades_changed": 3711
+}

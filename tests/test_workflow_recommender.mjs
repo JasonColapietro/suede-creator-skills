@@ -125,7 +125,7 @@ test('keeps restricted licenses, flags, null install commands and actual quality
   assert.equal(spreadsheet.license, 'Proprietary');
   assert.equal(spreadsheet.install, null);
   assert.equal(spreadsheet.score, 85);
-  assert.equal(spreadsheet.grade, 'B');
+  assert.equal(spreadsheet.grade, 'A');
   assert.ok(spreadsheet.flags.includes('scripts'));
   assert.equal(spreadsheet.lane, 'restricted');
 });

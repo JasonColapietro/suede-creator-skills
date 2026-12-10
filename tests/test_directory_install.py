@@ -62,7 +62,7 @@ class DirectoryInstallTests(unittest.TestCase):
         # graded-v2 scores read the repository's commit date and citations, so
         # each fixture keeps its template's repository facts and its score.
         template = next(s for s in data["skills"] if s.get("featured") and s["license"] == "MIT" and s["grade"] == "A")
-        low = next(s for s in data["skills"] if s.get("featured") and s["license"] == "MIT" and s["score"] < 80)
+        low = next(s for s in data["skills"] if s.get("featured") and s["license"] == "MIT" and s["score"] < 65)
         cls.score = template["score"]
         cls.low_score, cls.low_grade = low["score"], low["grade"]
         cls.paths = [
@@ -119,7 +119,7 @@ class DirectoryInstallTests(unittest.TestCase):
         home = (self.root / 'docs/directory/index.html').read_text()
         self.assertNotIn('id="badge-partners"', home)
 
-    def test_skills_below_80_keep_badge_urls_without_quality_shields(self):
+    def test_skills_below_65_keep_badge_urls_without_quality_shields(self):
         listing = (self.root / 'docs/directory/badge.svg').read_text()
         self.assertIn('Suede Skills Directory: listed', listing)
         for name in ('low-page', 'low-row'):

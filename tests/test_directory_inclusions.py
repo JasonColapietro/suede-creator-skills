@@ -180,9 +180,9 @@ class DirectoryInclusionTests(unittest.TestCase):
         by_name = {s["name"]: s for s in data["skills"]}
         self.assertNotIn("five-of-seven", by_name)
         # 7 checks x 8, description 50-99 chars 1, 100 body words 1, commit on the snapshot day 9.
-        self.assertEqual({(s["score"], s["grade"]) for n, s in by_name.items() if n != "six-of-seven"}, {(67, "D")})
+        self.assertEqual({(s["score"], s["grade"]) for n, s in by_name.items() if n != "six-of-seven"}, {(67, "B")})
         # Six of seven stays listed below 80, but only all seven earn a page.
-        self.assertEqual((by_name["six-of-seven"]["score"], by_name["six-of-seven"]["grade"]), (59, "D"))
+        self.assertEqual((by_name["six-of-seven"]["score"], by_name["six-of-seven"]["grade"]), (59, "C"))
         self.assertNotIn("featured", by_name["six-of-seven"])
         self.assertTrue(by_name["existing-skill"]["featured"])
 

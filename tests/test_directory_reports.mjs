@@ -48,7 +48,7 @@ test('every listed skill exports a verifiable report tied to the saved evidence 
     for (const badge of report.badges) {
       const svg = read('docs' + new URL(badge.src).pathname);
       if (badge.kind === 'score') assert.ok(svg.includes(entry.score + ' / 100'));
-      if (entry.score < 80) assert.equal(badge.kind, 'listing');
+      if (entry.score < 65) assert.equal(badge.kind, 'listing');
     }
   }
 });

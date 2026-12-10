@@ -477,8 +477,8 @@ if (browser) {
     const installs = Number.isFinite(skill.installs) && skill.installs > 0 ? ' · ' + compactCount(skill.installs) + ' recorded CLI installs' : '';
     body.append(meta, heading, node('p', '', skill.description), node('p', 'result-foot', skill.license + ' · ' + (skill.full ? 'Full skill page' : 'Repository listing') + installs));
     const quality = node('div', 'result-quality');
-    // Quality shields exist only for listed skills scoring 80-99.
-    if (skill.score >= 80) {
+    // Quality shields exist only for listed skills scoring 65-99.
+    if (skill.score >= 65) {
       const shield = node('img', 'result-shield');
       shield.src = 'badges/score-' + skill.score + '.svg';
       shield.alt = 'Suede S shield';

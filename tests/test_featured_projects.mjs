@@ -115,7 +115,7 @@ test('a newly published project comes first after the pinned Kling AI Global acr
   }
 });
 
-test('Geekflare has one pinned 80/B listing, an editorial feature and accurate service disclosures', () => {
+test('Geekflare has one pinned 80/A listing, an editorial feature and accurate service disclosures', () => {
   const repo = 'geekflare/geekflare-skills';
   const revision = 'b2429403c4b7e4f8f2a55773b161ef19643cd12b';
   const catalog = JSON.parse(read('directory/skills.json'));
@@ -131,7 +131,7 @@ test('Geekflare has one pinned 80/B listing, an editorial feature and accurate s
   const [record] = records;
   assert.equal(record.dir, 'skills/geekflare');
   assert.equal(record.score, 80);
-  assert.equal(record.grade, 'B');
+  assert.equal(record.grade, 'A');
   assert.equal(record.score, qualityScore(record, catalog.repos[repo], '2026-10-30'));
   assert.equal(record.license, 'MIT');
   assert.equal(record.checks, '11111111');
@@ -396,13 +396,13 @@ test('Opsibyte publishes only six accepted upstream skills with current grades a
     assert.equal(record.security_scan_status, 'not_scanned');
     assert.equal(record.score, assessed.score);
     assert.equal(record.score, qualityScore(record, catalog.repos[project.repo], catalog.generated));
-    assert.equal(record.grade, 'C');
+    assert.equal(record.grade, 'B');
     assert.equal(record.license, 'MIT');
     assert.ok(record.featured);
     const folder = `docs/directory/melmayssonowen/agent-skills/${record.slug}/`;
     const report = JSON.parse(read(folder + 'report.json'));
     assert.equal(report.source.revision, evidence.revision);
-    assert.deepEqual(report.badges.map((b) => b.kind), ['listing']);
+    assert.deepEqual(report.badges.map((b) => b.kind), ['score', 'grade']);
     assert.ok(feature.includes(`href="../melmayssonowen/agent-skills/${record.slug}/"`));
     assert.match(read(folder + 'index.html'), /Before you install/);
   }
@@ -472,7 +472,7 @@ test('Costory features the four requested upstream skills with their source-deri
     assert.deepEqual(report.supplementary_citations, evidence);
     assert.deepEqual(report.badges.map((badge) => badge.kind), ['score', 'grade']);
     assert.ok(listing.includes(`https://github.com/${evidence[0].source}/blob/${evidence[0].commit}/${evidence[0].path}`));
-    assert.match(read(`docs/directory/${project.repo}/${record.slug}/badge.svg`), /Suede Skill Check: Grade B/);
+    assert.match(read(`docs/directory/${project.repo}/${record.slug}/badge.svg`), /Suede Skill Check: Grade A/);
   }
 });
 
@@ -658,7 +658,7 @@ test('November 9 editorial features preserve authentic scores and their catalog 
     assert.deepEqual([...inclusions.skills[repo]].sort(), record.skills.map((s) => s.name).sort());
     const listed = catalog.skills.filter((s) => s.repo === repo);
     assert.equal(listed.length, count);
-    assert.ok(listed.every((s) => s.score === score && s.grade === 'C'));
+    assert.ok(listed.every((s) => s.score === score && s.grade === 'B'));
     const project = data.projects.find((p) => p.repo === repo);
     assert.equal(project.commit, record.commit);
     assert.ok(project.capabilities.length === count);

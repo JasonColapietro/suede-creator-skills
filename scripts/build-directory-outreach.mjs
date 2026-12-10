@@ -13,7 +13,7 @@ const absolute = p => `https://suedeai.directory${p.replace(/^\/directory/, '')}
 const queuePath = path.join(root, 'directory/growth/badge-outreach.json');
 const recorded = new Map((fs.existsSync(queuePath) ? JSON.parse(fs.readFileSync(queuePath, 'utf8')) : []).map(q => [q.repo, q.status]));
 const groups = new Map();
-for (const s of index.filter(s => s.score >= 80 && !isFirstParty(s))) {
+for (const s of index.filter(s => s.score >= 65 && !isFirstParty(s))) {
   if (!groups.has(s.repo)) groups.set(s.repo, []);
   groups.get(s.repo).push(s);
 }

@@ -61,11 +61,11 @@ The highest-scoring skill in each of the directory's 16 categories, so you can s
 | [iso-standards-readiness](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/iso-standards-readiness/) | Business, Sales and Finance | K-Dense-AI/claude-scientific-skills | 91 · A |
 | [docx](https://skills.suedeai.ai/directory/anthropics/skills/docx/) | Documents and Office Files | anthropics/skills | 91 · A |
 | [transcriptapi](https://skills.suedeai.ai/directory/zeropointrepo/youtube-skills/transcriptapi/) | Productivity and Knowledge Work | ZeroPointRepo/youtube-skills | 90 · A |
-| [auteur](https://skills.suedeai.ai/directory/agiwhitelist/auteur/auteur/) | Frontend and Design | agiwhitelist/auteur | 89 · B |
+| [auteur](https://skills.suedeai.ai/directory/agiwhitelist/auteur/auteur/) | Frontend and Design | agiwhitelist/auteur | 89 · A |
 
 ## How are the best Claude skills ranked?
 
-Every listed skill gets a [Suede Skill Check score](https://skills.suedeai.ai/directory/methodology/) from 0 to 99. The score adds points for passing the structural checks, a clear trigger description, a stated boundary, instruction depth, bundled references and scripts, recent commits, citations from curated lists, and declared tool permissions. A is 90 to 99, B is 80 to 89, C is 70 to 79 and D is below 70. In this snapshot 120 of 3,897 third-party skills earn an A.
+Every listed skill gets a [Suede Skill Check score](https://skills.suedeai.ai/directory/methodology/) from 0 to 99. The score adds points for passing the structural checks, a clear trigger description, a stated boundary, instruction depth, bundled references and scripts, recent commits, citations from curated lists, and declared tool permissions. A is 80 to 99, B is 65 to 79, C is 55 to 64 and D is below 55. In this snapshot 1,750 of 3,897 third-party skills earn an A.
 
 The score measures the evidence in the skill's published files. It does not measure how a skill performs in your project, so read each SKILL.md and check which outside services it calls before you install it.
 
@@ -104,6 +104,6 @@ The directory re-reads its sources on each refresh and recomputes scores from th
 ## Quotable facts
 
 - The directory lists 3,897 third-party skills from 176 repositories (snapshot of October 22, 2026).
-- Grades across those skills: 120 A, 1,630 B, 1,399 C and 748 D.
+- Grades across those skills: 1,750 A, 1,824 B, 257 C and 66 D.
 - The highest-scoring skill is `go-api-design` with a score of 95 on the 0 to 99 scale.
 - 25 of the top 25 skills list an open license.

@@ -52,8 +52,8 @@ test('recency and adoption use whole-day and list-count boundaries', () => {
   assert.throws(() => pts({}, { commit_date: 'unknown' }));
 });
 test('letter grades run 0-99 and 100 is invalid', () => {
-  for (const [n, g] of [[0,'D'], [69,'D'], [70,'C'], [79,'C'], [80,'B'], [89,'B'], [90,'A'], [99,'A']]) assert.equal(letterGrade(n), g);
-  for (const n of [100, -1, 101, NaN, 90.5, '90', undefined, true]) assert.throws(() => letterGrade(n));
+  for (const [n, g] of [[0,'D'], [54,'D'], [55,'C'], [64,'C'], [65,'B'], [79,'B'], [80,'A'], [99,'A']]) assert.equal(letterGrade(n), g);
+  for (const n of [100, -1, 101, NaN, 80.5, '80', undefined, true]) assert.throws(() => letterGrade(n));
   assert.equal(letterGrade(null), null);
 });
 test('listing is structural and independent of the numeric score', () => {
@@ -63,22 +63,22 @@ test('listing is structural and independent of the numeric score', () => {
   }
   assert.equal(structuralPass('11111101'), true);
   assert.equal(listed({ checks: '11111101' }), false, 'license still required');
-  const low = { ...skill, checks: '11111110', score: 72, grade: 'C' };
+  const low = { ...skill, checks: '11111110', score: 60, grade: 'C' };
   assert.equal(pts({ checks: low.checks }) < 80, true);
   assert.equal(listed(low), true);
   assert.equal(qualifies(low), false);
   assert.throws(() => badgePair(low));
   assert.throws(() => badgeMarkdown(low));
-  assert.equal(qualifies({ ...skill, checks: '11111110', score: 86, grade: 'B' }), true);
-  assert.equal(qualifies({ ...skill, checks: '11111100', score: 86, grade: 'B' }), false);
-  for (const patch of [{ score: 100 }, { score: 86 }, { score: 79, grade: 'C' }, { score: '95' }, { score: null }]) assert.equal(qualifies({ ...skill, ...patch }), false);
+  assert.equal(qualifies({ ...skill, checks: '11111110', score: 76, grade: 'B' }), true);
+  assert.equal(qualifies({ ...skill, checks: '11111100', score: 76, grade: 'B' }), false);
+  for (const patch of [{ score: 100 }, { score: 76 }, { score: 64, grade: 'C' }, { score: '95' }, { score: null }]) assert.equal(qualifies({ ...skill, ...patch }), false);
 });
-test('numeric and letter shields use preserved mark, gold at 90, and validated values', () => {
+test('numeric and letter shields use preserved mark, gold at 80, and validated values', () => {
   for (const kind of ['score', 'grade']) {
-    assert.match(shieldSvg(89, kind), /#c9bff3/);
-    assert.match(shieldSvg(90, kind), /#ebc96d/);
+    assert.match(shieldSvg(79, kind), /#c9bff3/);
+    assert.match(shieldSvg(80, kind), /#ebc96d/);
     assert.match(shieldSvg(99, kind), /M86.40 202.96A113.10/);
-    assert.throws(() => shieldSvg(79, kind));
+    assert.throws(() => shieldSvg(64, kind));
     assert.throws(() => shieldSvg(100, kind));
   }
   assert.match(shieldSvg(86, 'score'), />86 \/ 100<\/text>/);
@@ -97,13 +97,13 @@ test('promotion requires verified badge evidence, current score, gates, and admi
   const active = (s = skill, r = verified, c = config) => promotionActive(s, r, c, snapshot, now);
   assert.equal(active(), true);
   assert.equal(active(skill, null), false);
-  for (const patch of [{status:'pending'}, {badges:[]}, {score:86}, {repo:'other/skills'}, {target:'https://example.com'}, {commit:null}, {verified_at:'2026-10-16T12:00:00Z'}, {verified_at:'2026-10-18T12:00:00Z'}, {readme_path:'SKILL.md'}]) assert.equal(active(skill, {...verified,...patch}),false);
+  for (const patch of [{status:'pending'}, {badges:[]}, {score:76}, {repo:'other/skills'}, {target:'https://example.com'}, {commit:null}, {verified_at:'2026-10-16T12:00:00Z'}, {verified_at:'2026-10-18T12:00:00Z'}, {readme_path:'SKILL.md'}]) assert.equal(active(skill, {...verified,...patch}),false);
   assert.equal(active(skill, verified, { ...config, enabled: false }), false);
   assert.equal(active(skill, verified, { ...config, ends_at: '2026-10-17T12:00:00Z' }), false);
   assert.equal(active(skill, verified, { ...config, ends_at: 'invalid' }), false);
-  for (const patch of [{checks:'01111111'}, {checks:'11111101',score:86,grade:'B'}, {score:null}, {score:100}, {score:86}, {checks:'11111110',score:72,grade:'C'}]) assert.equal(active({...skill,...patch}),false);
-  const b = { ...skill, checks: '11111110', score: 86, grade: 'B' };
-  assert.equal(active(b, { ...verified, score: 86, badges: badgePair(b).map((x) => x.src) }), true);
+  for (const patch of [{checks:'01111111'}, {checks:'11111101',score:76,grade:'B'}, {score:null}, {score:100}, {score:76}, {checks:'11111110',score:60,grade:'C'}]) assert.equal(active({...skill,...patch}),false);
+  const b = { ...skill, checks: '11111110', score: 76, grade: 'B' };
+  assert.equal(active(b, { ...verified, score: 76, badges: badgePair(b).map((x) => x.src) }), true);
 });
 test('either numeric or letter badge qualifies, while invalid targets and stale evidence do not', () => {
   for (const badges of [[verified.badges[0]], [verified.badges[1]], verified.badges]) {

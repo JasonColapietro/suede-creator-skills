@@ -26,10 +26,10 @@ The published quality scale is **0–99**. The rubric totals **100 points**; pub
 
 | Quality score / 100 | Accepted skills | Browse |
 | --- | ---: | --- |
-| **90–99 · A** | 200 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
-| **80–89 · B** | 1,630 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
-| **70–79 · C** | 1,399 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
-| **0–69 · D** | 748 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=D) |
+| **80–99 · A** | 1,830 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
+| **65–79 · B** | 1,824 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
+| **55–64 · C** | 257 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
+| **0–54 · D** | 66 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=D) |
 
 For GitHub browsing, choose a category below. Numeric scores lead every listing, with higher-scoring skills first within each publisher. The category ranges describe individual skill scores, not a repository grade.
 
@@ -109,7 +109,7 @@ Practical guides by Jason Colapietro, built on the directory’s published data.
 
 ## Add your badge
 
-Is your skill listed here? Show it. Every listed skill and repository has a badge that links readers to its Suede listing, and skills scoring 80–99 also get numeric and letter quality shields. Copy the snippet from your own listing page so the badge points at your listing; the general version is:
+Is your skill listed here? Show it. Every listed skill and repository has a badge that links readers to its Suede listing, and skills scoring 65–99 also get numeric and letter quality shields. Copy the snippet from your own listing page so the badge points at your listing; the general version is:
 
 ```md
 [![Listed in the Agent Skills Directory by Suede](https://skills.suedeai.ai/directory/badge.svg)](https://skills.suedeai.ai/directory/)
@@ -121,7 +121,7 @@ Then [request badge verification](https://skills.suedeai.ai/directory/submit/). 
 
 - **Skill name** opens its upstream `SKILL.md`. Publisher headings link to the source repository and team.
 - **Description** uses the saved editorial summary when available, otherwise a short excerpt from the publisher’s saved description. Open **Suede** for the complete record and installation guidance.
-- **Score / 100 · grade** is recomputed from the saved evidence using the existing [Suede Skill Check](https://skills.suedeai.ai/directory/methodology/). Published scores range from 0 to 99; 100 is reserved. A = 90–99, B = 80–89, C = 70–79, D = 0–69. Listing eligibility and quality-badge eligibility remain separate.
+- **Score / 100 · grade** is recomputed from the saved evidence using the existing [Suede Skill Check](https://skills.suedeai.ai/directory/methodology/). Published scores range from 0 to 99; 100 is reserved. A = 80–99, B = 65–79, C = 55–64, D = 0–54. Listing eligibility and quality-badge eligibility remain separate.
 - **License: … (review terms)** identifies entries whose recorded license is not an open license. Check the source license and publisher’s supported install route before copying.
 
 Scores measure structural evidence, not runtime performance. External listings have security status `not_scanned`; Suede’s own CI scan supplies no security result for them. Read the source, permissions and prerequisites before enabling a skill. Use the project-specific route for plugins that require hooks or an engine; [CoalWash’s complete plugin setup](featured.md#coalwash) preserves those components.
@@ -148,7 +148,7 @@ The [publisher index](publishers.md) credits every listed repository and its own
 
 Accepted listing requests also enter through the [inclusion register](../directory/inclusions.json). Descriptions and scores come from [the saved dataset](../directory/skills.json); category copy comes from [the category definitions](../directory/categories.json). Upstream skills retain their own licenses and authorship.
 
-Dataset SHA-256: `ed0364f0c386ba3410709b0152c683afec0ed8f3bce13f6d75a1c862f602572e`.
+Dataset SHA-256: `5a4b915e5655af1fde9a97ec99af337382ad3cf7f328d7df7ec52b6ee19fdc0e`.
 
 ## Contribute and update
 

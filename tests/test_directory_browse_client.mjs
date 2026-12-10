@@ -17,7 +17,7 @@ assert.ok(!/<\/script/i.test(script), 'the script can be inlined');
 
 const origin = 'https://suede.test';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const gradeOf = (score) => (score >= 90 ? 'A' : score >= 80 ? 'B' : score >= 70 ? 'C' : 'D');
+const gradeOf = (score) => (score >= 80 ? 'A' : score >= 65 ? 'B' : score >= 55 ? 'C' : 'D');
 
 // Six rows: three in the main table, three behind the "more" details.
 const skills = [

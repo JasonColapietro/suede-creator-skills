@@ -206,8 +206,8 @@ class ListingGateTests(unittest.TestCase):
         self.assertEqual(grade.grade(checks, low), "D")
 
     def test_letter_boundaries_and_invalid_scores(self):
-        for value, letter in [(0, 'D'), (69, 'D'), (70, 'C'), (79, 'C'),
-                              (80, 'B'), (89, 'B'), (90, 'A'), (99, 'A')]:
+        for value, letter in [(0, 'D'), (54, 'D'), (55, 'C'), (64, 'C'),
+                              (65, 'B'), (79, 'B'), (80, 'A'), (99, 'A')]:
             self.assertEqual(grade.letter_grade(value), letter)
         self.assertIsNone(grade.letter_grade(None))
         for invalid in (-1, 100, 101, 89.5, True, '90'):
@@ -276,7 +276,7 @@ class RescoreTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         data = json.loads(after)
         self.assertEqual(data["skills"][0]["score"], 56 + 7 + 9 + 1)
-        self.assertEqual(data["skills"][0]["grade"], "C")
+        self.assertEqual(data["skills"][0]["grade"], "B")
         self.assertEqual(data["score_method"], "graded-v2")
         self.assertRegex(data["snapshot_id"], r"^[a-f0-9]{32}$")
         self.assertNotEqual(data["snapshot_id"], "a" * 32)

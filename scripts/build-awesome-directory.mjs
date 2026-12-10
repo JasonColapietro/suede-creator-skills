@@ -120,7 +120,7 @@ export function generateCatalog(inputs) {
   const pendingCount = editorial.projects.filter(isPending).length;
   const stamp = `Snapshot: **${data.generated}** · Scores: **${SCORE_METHOD}** · [How scores work](${SITE}methodology/).`;
   const range = (skills) => `${Math.min(...skills.map((s) => s.score))}–${Math.max(...skills.map((s) => s.score))}`;
-  const bands = [['90–99', 'A'], ['80–89', 'B'], ['70–79', 'C'], ['0–69', 'D']];
+  const bands = [['80–99', 'A'], ['65–79', 'B'], ['55–64', 'C'], ['0–54', 'D']];
   const categoryRows = categories.map((c) => {
     const skills = data.skills.filter((s) => s.category === c.slug);
     return `| ${link(c.title, `categories/${c.slug}.md`)} | **${range(skills)} / 100** | ${number(skills.length)} | ${new Set(skills.map((s) => s.repo)).size} |`;
@@ -178,7 +178,7 @@ ${guides.map((g) => `- **${link(g.h1, guideHref(g))}**: ${md(g.meta_description)
 ` : ''}
 ## Add your badge
 
-Is your skill listed here? Show it. Every listed skill and repository has a badge that links readers to its Suede listing, and skills scoring 80–99 also get numeric and letter quality shields. Copy the snippet from your own listing page so the badge points at your listing; the general version is:
+Is your skill listed here? Show it. Every listed skill and repository has a badge that links readers to its Suede listing, and skills scoring 65–99 also get numeric and letter quality shields. Copy the snippet from your own listing page so the badge points at your listing; the general version is:
 
 \`\`\`md
 ${badgeSnippet}
@@ -190,7 +190,7 @@ Then [request badge verification](${SITE}submit/). While the feature offer is op
 
 - **Skill name** opens its upstream \`SKILL.md\`. Publisher headings link to the source repository and team.
 - **Description** uses the saved editorial summary when available, otherwise a short excerpt from the publisher’s saved description. Open **Suede** for the complete record and installation guidance.
-- **Score / 100 · grade** is recomputed from the saved evidence using the existing [Suede Skill Check](${SITE}methodology/). Published scores range from 0 to 99; 100 is reserved. A = 90–99, B = 80–89, C = 70–79, D = 0–69. Listing eligibility and quality-badge eligibility remain separate.
+- **Score / 100 · grade** is recomputed from the saved evidence using the existing [Suede Skill Check](${SITE}methodology/). Published scores range from 0 to 99; 100 is reserved. A = 80–99, B = 65–79, C = 55–64, D = 0–54. Listing eligibility and quality-badge eligibility remain separate.
 - **License: … (review terms)** identifies entries whose recorded license is not an open license. Check the source license and publisher’s supported install route before copying.
 
 Scores measure structural evidence, not runtime performance. External listings have security status \`not_scanned\`; Suede’s own CI scan supplies no security result for them. Read the source, permissions and prerequisites before enabling a skill. Use the project-specific route for plugins that require hooks or an engine; [CoalWash’s complete plugin setup](featured.md#coalwash) preserves those components.
