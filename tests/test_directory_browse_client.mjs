@@ -304,8 +304,8 @@ test('the saved page renders the saved rows with Markdown export; remove and cle
   const rows = page.locator('[data-saved-table] tbody tr');
   assert.equal(await rows.count(), 2);
   assert.deepEqual(await page.locator('[data-saved-table] tbody tr').evaluateAll((trs) => trs.map((tr) => [...tr.cells].map((td) => td.textContent.trim()))), [
-    ['gamma-guide', '85/100', 'B', 'Marketing', 'MIT', 'owner/repo', 'Remove'],
-    ['eta-extra', '83/100', 'B', 'Marketing', 'Apache-2.0', 'owner/repo', 'Remove'],
+    ['gamma-guide', '85/100', 'A', 'Marketing', 'MIT', 'owner/repo', 'Remove'],
+    ['eta-extra', '83/100', 'A', 'Marketing', 'Apache-2.0', 'owner/repo', 'Remove'],
   ]);
   assert.equal(await rows.first().locator('a').first().getAttribute('href'), '/directory/owner/repo/gamma-guide/');
   assert.equal(await rows.first().locator('td.meta a').getAttribute('href'), 'https://github.com/owner/repo');
@@ -313,7 +313,7 @@ test('the saved page renders the saved rows with Markdown export; remove and cle
   assert.ok(await page.locator('[data-saved-clear]').isVisible());
   assert.ok(await page.locator('[data-saved-export]').isVisible());
   const markdown = await page.locator('#saved-markdown').textContent();
-  assert.ok(markdown.startsWith('# Saved skills\n\n- [gamma-guide](https://suede.test/directory/owner/repo/gamma-guide/) · 85/100 · B · MIT · owner/repo · Marketing\n- [eta-extra](https://suede.test/directory/marketing-seo/eta-extra/) · 83/100 · B · Apache-2.0 · owner/repo · Marketing'), markdown);
+  assert.ok(markdown.startsWith('# Saved skills\n\n- [gamma-guide](https://suede.test/directory/owner/repo/gamma-guide/) · 85/100 · A · MIT · owner/repo · Marketing\n- [eta-extra](https://suede.test/directory/marketing-seo/eta-extra/) · 83/100 · A · Apache-2.0 · owner/repo · Marketing'), markdown);
   assert.ok(!markdown.includes('\u2014'), 'no em dash in the export');
   await page.locator('[data-saved-export] > summary').click();
   await page.locator('[data-copy-target="saved-markdown"]').click();
