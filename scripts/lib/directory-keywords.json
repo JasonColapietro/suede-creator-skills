@@ -442,6 +442,12 @@
   "AI agent agent skills",
   "SKILL.md"
  ],
+ "directory/anthropics/skills/pdf/alternatives/index.html": [
+  "pdf alternatives",
+  "pdf skill alternatives",
+  "skills like pdf",
+  "PDF skills for claude code"
+ ],
  "directory/anthropics/skills/pdf/index.html": [
   "pdf skill by anthropics",
   "pdf skill",
@@ -517,6 +523,12 @@
   "anthropics skills",
   "document and office file agent skills",
   "SKILL.md"
+ ],
+ "directory/antonbabenko/terraform-skill/terraform-skill/alternatives/index.html": [
+  "terraform-skill alternatives",
+  "terraform-skill skill alternatives",
+  "skills like terraform-skill",
+  "Terraform skills for claude code"
  ],
  "directory/antonbabenko/terraform-skill/terraform-skill/index.html": [
   "terraform-skill skill by antonbabenko",
@@ -633,6 +645,12 @@
   "apollographql skills",
   "developer tools agent skills",
   "SKILL.md"
+ ],
+ "directory/apollographql/skills/graphos-factory/alternatives/index.html": [
+  "graphos-factory alternatives",
+  "graphos-factory skill alternatives",
+  "skills like graphos-factory",
+  "Git skills for claude code"
  ],
  "directory/apollographql/skills/graphos-factory/index.html": [
   "graphos-factory skill by apollographql",
@@ -1180,6 +1198,12 @@
   "AI agent agent skills",
   "SKILL.md"
  ],
+ "directory/buildshipgrowrepeat/nextjs-sanity-blog-skill/building-blog/alternatives/index.html": [
+  "building-blog alternatives",
+  "building-blog skill alternatives",
+  "skills like building-blog",
+  "React skills for claude code"
+ ],
  "directory/buildshipgrowrepeat/nextjs-sanity-blog-skill/building-blog/index.html": [
   "building-blog skill by BuildShipGrowRepeat",
   "building-blog skill",
@@ -1202,6 +1226,12 @@
   "check my claude skill",
   "skill description best practices"
  ],
+ "directory/cloudflare/security-audit-skill/security-audit/alternatives/index.html": [
+  "security-audit alternatives",
+  "security-audit skill alternatives",
+  "skills like security-audit",
+  "security audit skills for claude code"
+ ],
  "directory/cloudflare/security-audit-skill/security-audit/index.html": [
   "security-audit skill by cloudflare",
   "security-audit skill",
@@ -1215,6 +1245,12 @@
   "agents-sdk skill by cloudflare/skills",
   "ai-agents-llm skills",
   "agent skill assessment"
+ ],
+ "directory/cloudflare/skills/basin/alternatives/index.html": [
+  "basin alternatives",
+  "basin skill alternatives",
+  "skills like basin",
+  "SQL skills for claude code"
  ],
  "directory/cloudflare/skills/basin/index.html": [
   "basin skill by cloudflare",
@@ -2834,6 +2870,12 @@
   "business and finance agent skills",
   "SKILL.md"
  ],
+ "directory/emblemcompany/agent-skills/emblem-ai-react/alternatives/index.html": [
+  "emblem-ai-react alternatives",
+  "emblem-ai-react skill alternatives",
+  "skills like emblem-ai-react",
+  "React skills for claude code"
+ ],
  "directory/emblemcompany/agent-skills/emblem-ai-react/index.html": [
   "emblem-ai-react skill by EmblemCompany",
   "emblem-ai-react skill",
@@ -3020,6 +3062,12 @@
   "expo skills",
   "developer tools agent skills",
   "SKILL.md"
+ ],
+ "directory/expo/skills/expo-design-system/alternatives/index.html": [
+  "expo-design-system alternatives",
+  "expo-design-system skill alternatives",
+  "skills like expo-design-system",
+  "UI design skills for claude code"
  ],
  "directory/expo/skills/expo-design-system/index.html": [
   "expo-design-system skill by expo",
@@ -3315,6 +3363,12 @@
   "firebase skills",
   "developer tools agent skills",
   "SKILL.md"
+ ],
+ "directory/firebase/skills/firebase-security-rules-auditor/alternatives/index.html": [
+  "firebase-security-rules-auditor alternatives",
+  "firebase-security-rules-auditor skill alternatives",
+  "skills like firebase-security-rules-auditor",
+  "security audit skills for claude code"
  ],
  "directory/firebase/skills/firebase-security-rules-auditor/index.html": [
   "firebase-security-rules-auditor skill by firebase",
@@ -3680,6 +3734,14 @@
   "MCP server skills for codex",
   "best claude skills for MCP servers"
  ],
+ "directory/for/pdf/index.html": [
+  "claude code skills for PDF",
+  "best PDF skills for claude code",
+  "PDF claude skills",
+  "PDF agent skills",
+  "PDF skills for codex",
+  "best claude skills for PDF"
+ ],
  "directory/for/playwright/index.html": [
   "claude code skills for Playwright and browser testing",
   "best browser testing skills for claude code",
@@ -3728,6 +3790,14 @@
   "SEO skills for codex",
   "best claude skills for SEO"
  ],
+ "directory/for/spreadsheets/index.html": [
+  "claude code skills for Excel and spreadsheets",
+  "best spreadsheet skills for claude code",
+  "spreadsheet claude skills",
+  "spreadsheet agent skills",
+  "spreadsheet skills for codex",
+  "best claude skills for Excel and spreadsheets"
+ ],
  "directory/for/sql/index.html": [
   "claude code skills for SQL and databases",
   "best SQL skills for claude code",
@@ -3751,6 +3821,14 @@
   "UI design agent skills",
   "UI design skills for codex",
   "best claude skills for UI design"
+ ],
+ "directory/for/unit-testing/index.html": [
+  "claude code skills for unit testing and TDD",
+  "best unit testing skills for claude code",
+  "unit testing claude skills",
+  "unit testing agent skills",
+  "unit testing skills for codex",
+  "best claude skills for unit testing and TDD"
  ],
  "directory/for/video/index.html": [
   "claude code skills for video",
@@ -3964,6 +4042,12 @@
   "getsentry skills",
   "security agent skills",
   "SKILL.md"
+ ],
+ "directory/getsentry/skills/doc-coauthoring/alternatives/index.html": [
+  "doc-coauthoring alternatives",
+  "doc-coauthoring skill alternatives",
+  "skills like doc-coauthoring",
+  "documentation skills for claude code"
  ],
  "directory/getsentry/skills/doc-coauthoring/index.html": [
   "doc-coauthoring skill by getsentry",
@@ -4941,6 +5025,12 @@
   "marketing and SEO agent skills",
   "SKILL.md"
  ],
+ "directory/gooseworks-ai/goose-skills/create-creator-takes-h3/alternatives/index.html": [
+  "create-creator-takes-h3 alternatives",
+  "create-creator-takes-h3 skill alternatives",
+  "skills like create-creator-takes-h3",
+  "video skills for claude code"
+ ],
  "directory/gooseworks-ai/goose-skills/create-creator-takes-h3/index.html": [
   "create-creator-takes-h3 skill by gooseworks-ai",
   "create-creator-takes-h3 skill",
@@ -5509,6 +5599,12 @@
   "data and database agent skills",
   "SKILL.md"
  ],
+ "directory/honeydew-ai/honeydew-ai-coding-agents-plugins/query-debugging/alternatives/index.html": [
+  "query-debugging alternatives",
+  "query-debugging skill alternatives",
+  "skills like query-debugging",
+  "SQL skills for claude code"
+ ],
  "directory/honeydew-ai/honeydew-ai-coding-agents-plugins/query-debugging/index.html": [
   "query-debugging skill by honeydew-ai",
   "query-debugging skill",
@@ -5517,6 +5613,12 @@
   "honeydew-ai skills",
   "data and database agent skills",
   "SKILL.md"
+ ],
+ "directory/honeydew-ai/honeydew-ai-coding-agents-plugins/query/alternatives/index.html": [
+  "query alternatives",
+  "query skill alternatives",
+  "skills like query",
+  "data analysis skills for claude code"
  ],
  "directory/honeydew-ai/honeydew-ai-coding-agents-plugins/query/index.html": [
   "query skill by honeydew-ai",
@@ -5585,6 +5687,12 @@
   "HUANGCHIHHUNGLeo skills",
   "video image and audio agent skills",
   "SKILL.md"
+ ],
+ "directory/huangchihhungleo/claude-real-video/claude-real-video/alternatives/index.html": [
+  "claude-real-video alternatives",
+  "claude-real-video skill alternatives",
+  "skills like claude-real-video",
+  "video skills for claude code"
  ],
  "directory/huangchihhungleo/claude-real-video/claude-real-video/index.html": [
   "claude-real-video skill by HUANGCHIHHUNGLeo",
@@ -7510,6 +7618,12 @@
   "security agent skills",
   "SKILL.md"
  ],
+ "directory/mcollina/skills/octocat/alternatives/index.html": [
+  "octocat alternatives",
+  "octocat skill alternatives",
+  "skills like octocat",
+  "Git skills for claude code"
+ ],
  "directory/mcollina/skills/octocat/index.html": [
   "octocat skill by mcollina",
   "octocat skill",
@@ -7773,6 +7887,12 @@
   "developer tools agent skills",
   "SKILL.md"
  ],
+ "directory/mhattingpete/claude-skills-marketplace/codebase-documenter/alternatives/index.html": [
+  "codebase-documenter alternatives",
+  "codebase-documenter skill alternatives",
+  "skills like codebase-documenter",
+  "documentation skills for claude code"
+ ],
  "directory/mhattingpete/claude-skills-marketplace/codebase-documenter/index.html": [
   "codebase-documenter skill by mhattingpete",
   "codebase-documenter skill",
@@ -7790,6 +7910,12 @@
   "mhattingpete skills",
   "AI agent agent skills",
   "SKILL.md"
+ ],
+ "directory/mhattingpete/claude-skills-marketplace/dashboard-creator/alternatives/index.html": [
+  "dashboard-creator alternatives",
+  "dashboard-creator skill alternatives",
+  "skills like dashboard-creator",
+  "data analysis skills for claude code"
  ],
  "directory/mhattingpete/claude-skills-marketplace/dashboard-creator/index.html": [
   "dashboard-creator skill by mhattingpete",
@@ -7834,6 +7960,12 @@
   "claude-skills-marketplace claude skills",
   "developer tools agent skills",
   "agent skills directory"
+ ],
+ "directory/mhattingpete/claude-skills-marketplace/technical-doc-creator/alternatives/index.html": [
+  "technical-doc-creator alternatives",
+  "technical-doc-creator skill alternatives",
+  "skills like technical-doc-creator",
+  "documentation skills for claude code"
  ],
  "directory/mhattingpete/claude-skills-marketplace/technical-doc-creator/index.html": [
   "technical-doc-creator skill by mhattingpete",
@@ -7914,6 +8046,12 @@
   "michalparkola skills",
   "productivity agent skills",
   "SKILL.md"
+ ],
+ "directory/michalparkola/tapestry-skills-for-claude-code/youtube-transcript/alternatives/index.html": [
+  "youtube-transcript by michalparkola alternatives",
+  "youtube-transcript skill alternatives michalparkola",
+  "skills like youtube-transcript by michalparkola",
+  "video skills for claude code"
  ],
  "directory/michalparkola/tapestry-skills-for-claude-code/youtube-transcript/index.html": [
   "youtube-transcript skill by michalparkola",
@@ -8081,6 +8219,12 @@
   "document and office file agent skills",
   "SKILL.md"
  ],
+ "directory/minimax-ai/skills/flutter-dev/alternatives/index.html": [
+  "flutter-dev alternatives",
+  "flutter-dev skill alternatives",
+  "skills like flutter-dev",
+  "Flutter skills for claude code"
+ ],
  "directory/minimax-ai/skills/flutter-dev/index.html": [
   "flutter-dev skill by MiniMax-AI",
   "flutter-dev skill",
@@ -8106,6 +8250,12 @@
   "skills claude skills",
   "document and office file agent skills",
   "agent skills directory"
+ ],
+ "directory/minimax-ai/skills/ios-application-dev/alternatives/index.html": [
+  "ios-application-dev alternatives",
+  "ios-application-dev skill alternatives",
+  "skills like ios-application-dev",
+  "iOS skills for claude code"
  ],
  "directory/minimax-ai/skills/ios-application-dev/index.html": [
   "ios-application-dev skill by MiniMax-AI",
@@ -8143,6 +8293,12 @@
   "video image and audio agent skills",
   "SKILL.md"
  ],
+ "directory/minimax-ai/skills/minimax-pdf/alternatives/index.html": [
+  "minimax-pdf alternatives",
+  "minimax-pdf skill alternatives",
+  "skills like minimax-pdf",
+  "PDF skills for claude code"
+ ],
  "directory/minimax-ai/skills/minimax-pdf/index.html": [
   "minimax-pdf skill by MiniMax-AI",
   "minimax-pdf skill",
@@ -8160,6 +8316,12 @@
   "MiniMax-AI skills",
   "document and office file agent skills",
   "SKILL.md"
+ ],
+ "directory/minimax-ai/skills/react-native-dev/alternatives/index.html": [
+  "react-native-dev alternatives",
+  "react-native-dev skill alternatives",
+  "skills like react-native-dev",
+  "React skills for claude code"
  ],
  "directory/minimax-ai/skills/react-native-dev/index.html": [
   "react-native-dev skill by MiniMax-AI",
@@ -8257,6 +8419,12 @@
   "fairvalid-ai claude skills",
   "marketing and SEO agent skills",
   "agent skills directory"
+ ],
+ "directory/mrhy7176/cloudgpu-agent-skills/cloudgpu-ai-short-drama/alternatives/index.html": [
+  "cloudgpu-ai-short-drama alternatives",
+  "cloudgpu-ai-short-drama skill alternatives",
+  "skills like cloudgpu-ai-short-drama",
+  "video skills for claude code"
  ],
  "directory/mrhy7176/cloudgpu-agent-skills/cloudgpu-ai-short-drama/index.html": [
   "cloudgpu-ai-short-drama skill by mrhy7176",
@@ -8555,6 +8723,12 @@
   "productivity agent skills",
   "SKILL.md"
  ],
+ "directory/neolabhq/context-engineering-kit/git-notes/alternatives/index.html": [
+  "git-notes alternatives",
+  "git-notes skill alternatives",
+  "skills like git-notes",
+  "Git skills for claude code"
+ ],
  "directory/neolabhq/context-engineering-kit/git-notes/index.html": [
   "git-notes skill by NeoLabHQ",
   "git-notes skill",
@@ -8590,6 +8764,12 @@
   "AI agent agent skills",
   "SKILL.md"
  ],
+ "directory/neolabhq/context-engineering-kit/review-local-changes/alternatives/index.html": [
+  "review-local-changes alternatives",
+  "review-local-changes skill alternatives",
+  "skills like review-local-changes",
+  "code review skills for claude code"
+ ],
  "directory/neolabhq/context-engineering-kit/review-local-changes/index.html": [
   "review-local-changes skill by NeoLabHQ",
   "review-local-changes skill",
@@ -8598,6 +8778,12 @@
   "NeoLabHQ skills",
   "code review agent skills",
   "SKILL.md"
+ ],
+ "directory/neolabhq/context-engineering-kit/review-pr/alternatives/index.html": [
+  "review-pr alternatives",
+  "review-pr skill alternatives",
+  "skills like review-pr",
+  "code review skills for claude code"
  ],
  "directory/neolabhq/context-engineering-kit/review-pr/index.html": [
   "review-pr skill by NeoLabHQ",
@@ -8634,6 +8820,12 @@
   "NeoLabHQ skills",
   "AI agent agent skills",
   "SKILL.md"
+ ],
+ "directory/neolabhq/context-engineering-kit/traiage-review/alternatives/index.html": [
+  "traiage-review alternatives",
+  "traiage-review skill alternatives",
+  "skills like traiage-review",
+  "code review skills for claude code"
  ],
  "directory/neolabhq/context-engineering-kit/traiage-review/index.html": [
   "traiage-review skill by NeoLabHQ",
@@ -8745,6 +8937,12 @@
   "frontend-design skills",
   "agent skill assessment"
  ],
+ "directory/nowork-studio/notfair/backlink-audit/alternatives/index.html": [
+  "backlink-audit alternatives",
+  "backlink-audit skill alternatives",
+  "skills like backlink-audit",
+  "SEO skills for claude code"
+ ],
  "directory/nowork-studio/notfair/backlink-audit/index.html": [
   "backlink-audit skill by nowork-studio",
   "backlink-audit skill",
@@ -8772,6 +8970,12 @@
   "marketing and SEO agent skills",
   "SKILL.md"
  ],
+ "directory/nowork-studio/notfair/content-writer/alternatives/index.html": [
+  "content-writer alternatives",
+  "content-writer skill alternatives",
+  "skills like content-writer",
+  "SEO skills for claude code"
+ ],
  "directory/nowork-studio/notfair/content-writer/index.html": [
   "content-writer skill by nowork-studio",
   "content-writer skill",
@@ -8780,6 +8984,12 @@
   "nowork-studio skills",
   "marketing and SEO agent skills",
   "SKILL.md"
+ ],
+ "directory/nowork-studio/notfair/ecommerce-seo/alternatives/index.html": [
+  "ecommerce-seo alternatives",
+  "ecommerce-seo skill alternatives",
+  "skills like ecommerce-seo",
+  "SEO skills for claude code"
  ],
  "directory/nowork-studio/notfair/ecommerce-seo/index.html": [
   "ecommerce-seo skill by nowork-studio",
@@ -8826,6 +9036,12 @@
   "marketing and SEO agent skills",
   "SKILL.md"
  ],
+ "directory/nowork-studio/notfair/hreflang-international/alternatives/index.html": [
+  "hreflang-international alternatives",
+  "hreflang-international skill alternatives",
+  "skills like hreflang-international",
+  "SEO skills for claude code"
+ ],
  "directory/nowork-studio/notfair/hreflang-international/index.html": [
   "hreflang-international skill by nowork-studio",
   "hreflang-international skill",
@@ -8834,6 +9050,12 @@
   "nowork-studio skills",
   "marketing and SEO agent skills",
   "SKILL.md"
+ ],
+ "directory/nowork-studio/notfair/image-seo/alternatives/index.html": [
+  "image-seo alternatives",
+  "image-seo skill alternatives",
+  "skills like image-seo",
+  "SEO skills for claude code"
  ],
  "directory/nowork-studio/notfair/image-seo/index.html": [
   "image-seo skill by nowork-studio",
@@ -9333,6 +9555,12 @@
   "AI agent agent skills",
   "agent skills directory"
  ],
+ "directory/obra/superpowers-lab/using-tmux-for-interactive-commands/alternatives/index.html": [
+  "using-tmux-for-interactive-commands alternatives",
+  "using-tmux-for-interactive-commands skill alternatives",
+  "skills like using-tmux-for-interactive-commands",
+  "Git skills for claude code"
+ ],
  "directory/obra/superpowers-lab/using-tmux-for-interactive-commands/index.html": [
   "using-tmux-for-interactive-commands skill by obra",
   "using-tmux-for-interactive-commands skill",
@@ -9414,6 +9642,12 @@
   "obra skills",
   "code review agent skills",
   "SKILL.md"
+ ],
+ "directory/obra/superpowers/requesting-code-review/alternatives/index.html": [
+  "requesting-code-review alternatives",
+  "requesting-code-review skill alternatives",
+  "skills like requesting-code-review",
+  "code review skills for claude code"
  ],
  "directory/obra/superpowers/requesting-code-review/index.html": [
   "requesting-code-review skill by obra",
@@ -9501,6 +9735,12 @@
   "octav-api-skill claude skills",
   "business and finance agent skills",
   "agent skills directory"
+ ],
+ "directory/ohad6k/emulo/design/alternatives/index.html": [
+  "design alternatives",
+  "design skill alternatives",
+  "skills like design",
+  "UI design skills for claude code"
  ],
  "directory/ohad6k/emulo/design/index.html": [
   "design skill by ohad6k",
@@ -9824,6 +10064,12 @@
   "business and finance agent skills",
   "SKILL.md"
  ],
+ "directory/phuryn/pm-skills/sql-queries/alternatives/index.html": [
+  "sql-queries alternatives",
+  "sql-queries skill alternatives",
+  "skills like sql-queries",
+  "SQL skills for claude code"
+ ],
  "directory/phuryn/pm-skills/sql-queries/index.html": [
   "sql-queries skill by phuryn",
   "sql-queries skill",
@@ -10041,6 +10287,12 @@
   "productivity skills for codex",
   "best productivity skills",
   "agent skills directory"
+ ],
+ "directory/pspdfkit-labs/nutrient-agent-skill/nutrient-document-processing/alternatives/index.html": [
+  "nutrient-document-processing alternatives",
+  "nutrient-document-processing skill alternatives",
+  "skills like nutrient-document-processing",
+  "PDF skills for claude code"
  ],
  "directory/pspdfkit-labs/nutrient-agent-skill/nutrient-document-processing/index.html": [
   "nutrient-document-processing skill by PSPDFKit-labs",
@@ -10358,6 +10610,12 @@
   "DevOps and cloud agent skills",
   "SKILL.md"
  ],
+ "directory/redis/agent-skills/redis-search/alternatives/index.html": [
+  "redis-search alternatives",
+  "redis-search skill alternatives",
+  "skills like redis-search",
+  "RAG skills for claude code"
+ ],
  "directory/redis/agent-skills/redis-search/index.html": [
   "redis-search skill by redis",
   "redis-search skill",
@@ -10366,6 +10624,12 @@
   "redis skills",
   "data and database agent skills",
   "SKILL.md"
+ ],
+ "directory/redis/agent-skills/redis-security/alternatives/index.html": [
+  "redis-security alternatives",
+  "redis-security skill alternatives",
+  "skills like redis-security",
+  "security audit skills for claude code"
  ],
  "directory/redis/agent-skills/redis-security/index.html": [
   "redis-security skill by redis",
@@ -10425,6 +10689,12 @@
   "replicate skills",
   "video image and audio agent skills",
   "SKILL.md"
+ ],
+ "directory/replicate/skills/prompt-videos/alternatives/index.html": [
+  "prompt-videos alternatives",
+  "prompt-videos skill alternatives",
+  "skills like prompt-videos",
+  "video skills for claude code"
  ],
  "directory/replicate/skills/prompt-videos/index.html": [
   "prompt-videos skill by replicate",
@@ -11104,6 +11374,12 @@
   "AI agent agent skills",
   "SKILL.md"
  ],
+ "directory/swarmclawai/swarmclaw/github/alternatives/index.html": [
+  "github alternatives",
+  "github skill alternatives",
+  "skills like github",
+  "Git skills for claude code"
+ ],
  "directory/swarmclawai/swarmclaw/github/index.html": [
   "github skill by swarmclawai",
   "github skill",
@@ -11129,6 +11405,12 @@
   "swarmclawai skills",
   "video image and audio agent skills",
   "SKILL.md"
+ ],
+ "directory/swarmclawai/swarmclaw/nano-pdf/alternatives/index.html": [
+  "nano-pdf alternatives",
+  "nano-pdf skill alternatives",
+  "skills like nano-pdf",
+  "PDF skills for claude code"
  ],
  "directory/swarmclawai/swarmclaw/nano-pdf/index.html": [
   "nano-pdf skill by swarmclawai",
@@ -13169,9 +13451,9 @@
   "SKILL.md"
  ],
  "directory/tubeagentkit/youtube-transcript-skills/youtube-transcript/alternatives/index.html": [
-  "youtube-transcript alternatives",
-  "youtube-transcript skill alternatives",
-  "skills like youtube-transcript",
+  "youtube-transcript by tubeagentkit alternatives",
+  "youtube-transcript skill alternatives tubeagentkit",
+  "skills like youtube-transcript by tubeagentkit",
   "video skills for claude code"
  ],
  "directory/tubeagentkit/youtube-transcript-skills/youtube-transcript/index.html": [
@@ -13557,6 +13839,12 @@
   "Mind-Cloning-Engineering claude skills",
   "AI agent agent skills",
   "agent skills directory"
+ ],
+ "directory/zarazhangrui/frontend-slides/frontend-slides/alternatives/index.html": [
+  "frontend-slides alternatives",
+  "frontend-slides skill alternatives",
+  "skills like frontend-slides",
+  "presentation skills for claude code"
  ],
  "directory/zarazhangrui/frontend-slides/frontend-slides/index.html": [
   "frontend-slides skill by zarazhangrui",

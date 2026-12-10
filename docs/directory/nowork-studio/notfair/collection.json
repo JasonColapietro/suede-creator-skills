@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/nowork-studio/notfair/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "b7508eadb052481cbf77760fdc5abc51",
-    "dataset_sha256": "ed0364f0c386ba3410709b0152c683afec0ed8f3bce13f6d75a1c862f602572e"
+    "id": "79555903eb4a441fab52216d0f716499",
+    "dataset_sha256": "49eb8cfdc4b4b94838ecfbcdfe5de78dabbf8f3259c45ff796b043797508fbe0"
   },
   "listed_skill_count": 48,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -27,73 +27,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/backlink-audit/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -132,73 +132,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/competitor-pages/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -237,14 +237,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/content-planner/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -255,55 +255,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -342,14 +342,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/content-writer/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -360,55 +360,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -447,73 +447,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/ecommerce-seo/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -552,73 +552,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/gemini/SKILL.md"
       },
       "quality": {
-        "score": 74,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -657,73 +657,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/geo-optimizer/SKILL.md"
       },
       "quality": {
-        "score": 74,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -762,14 +762,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/google-ads-copy/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -780,55 +780,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -867,14 +867,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/google-ads-landing/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -885,55 +885,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -972,73 +972,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/hreflang-international/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1077,73 +1077,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/image-seo/SKILL.md"
       },
       "quality": {
-        "score": 74,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1182,14 +1182,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/keyword-research/SKILL.md"
       },
       "quality": {
-        "score": 80,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1200,55 +1200,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1287,14 +1287,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/broken-link-checker/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1305,55 +1305,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1392,14 +1392,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/gohighlevel/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1410,55 +1410,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1497,14 +1497,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/google-ads/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1515,55 +1515,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1602,14 +1602,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/google-ads-assets/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1620,55 +1620,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1707,14 +1707,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/google-ads-audit/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1725,55 +1725,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1812,14 +1812,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/google-analytics/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1830,55 +1830,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1917,73 +1917,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/local-seo/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2022,14 +2022,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/meta-ads/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2040,55 +2040,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2127,14 +2127,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/meta-ads-audit/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2145,55 +2145,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2232,14 +2232,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/meta-ads-creative/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2250,55 +2250,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2337,14 +2337,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/meta-tags-optimizer/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2355,55 +2355,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2442,14 +2442,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2460,55 +2460,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2547,14 +2547,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-amazon/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2565,55 +2565,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2652,14 +2652,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-chatgpt/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2670,55 +2670,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2757,14 +2757,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-creative/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2775,55 +2775,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2862,14 +2862,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-guide/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2880,55 +2880,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2967,14 +2967,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-integrations/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -2985,55 +2985,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3072,14 +3072,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-launch/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3090,55 +3090,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3177,14 +3177,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-linkedin/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3195,55 +3195,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3282,14 +3282,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-optimize/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3300,55 +3300,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3387,14 +3387,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-reddit/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3405,55 +3405,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3492,14 +3492,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-review/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3510,55 +3510,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3597,14 +3597,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-setup/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3615,55 +3615,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3702,14 +3702,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-tiktok/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3720,55 +3720,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3807,14 +3807,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/paid-ads-x/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -3825,55 +3825,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3912,73 +3912,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/programmatic-seo/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4017,14 +4017,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/schema-markup-generator/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4035,55 +4035,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4122,14 +4122,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/search-console/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4140,55 +4140,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4227,73 +4227,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/seo-analysis/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4332,73 +4332,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/seo-drift/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4437,73 +4437,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/seo-page/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4542,14 +4542,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/setup-cms/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4560,55 +4560,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4647,73 +4647,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/sitemap-audit/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4752,73 +4752,73 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/sxo/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4857,14 +4857,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/upgrade/SKILL.md"
       },
       "quality": {
-        "score": 76,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4875,55 +4875,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4962,14 +4962,14 @@
         "skill_md_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/wordpress/SKILL.md"
       },
       "quality": {
-        "score": 73,
-        "grade": "C",
+        "score": 87,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -4980,55 +4980,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],

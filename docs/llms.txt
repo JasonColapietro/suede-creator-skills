@@ -19,7 +19,7 @@ Runner for Suede Graph Flo XR: the bundled Suede Thought Graph workflow runs on 
 - [Overview](https://skills.suedeai.ai/): The landing page. Two commands to install, the whole catalog, the FAQ, and the proof links behind each claim.
 - [Full guide](https://skills.suedeai.ai/guide.html): The chain end to end. Plan the change, build it in lanes, grade the diff A to F where the weakest lane caps the grade, strip the slop out of the copy, then ship. Also covers the MCP server, install paths, and the FAQ; the complete list is on the skill index above.
 - [Skill index](https://skills.suedeai.ai/skills/): Browse every skill.
-- [Agent Skills Directory](https://skills.suedeai.ai/directory/): A curated index of 3,977 public Agent Skills (97% under an open-source or open-content license) from 177 other GitHub repositories, in 16 category directories. Every listing links to the author's repository, passes the Suede Skill Check's structural listing gate, shows a 0–99 quality score and letter grade, and states its license; the 1,830 skills scoring 80–99 offer numeric and letter README badges (either valid linked badge can qualify for verified promotion); security scan status is separately marked not scanned; full skill pages summarize the scripts, credentials and network calls found in the skill's files; [how skills are listed](https://skills.suedeai.ai/directory/methodology/). Edited by Jason Colapietro, Suede. Category directories:
+- [Agent Skills Directory](https://skills.suedeai.ai/directory/): A curated index of 3,977 public Agent Skills (97% under an open-source or open-content license) from 177 other GitHub repositories, in 16 category directories. Every listing links to the author's repository, passes the Suede Skill Check's structural listing gate, shows a 0–99 quality score and letter grade, and states its license; the 3,936 skills scoring 80–99 offer numeric and letter README badges (either valid linked badge can qualify for verified promotion); security scan status is separately marked not scanned; full skill pages summarize the scripts, credentials and network calls found in the skill's files; [how skills are listed](https://skills.suedeai.ai/directory/methodology/). Edited by Jason Colapietro, Suede. Category directories:
   - [AI Agent and LLM Engineering Skills for Claude and Codex](https://skills.suedeai.ai/directory/ai-agents-llm/): 609 listed AI agent skills.
   - [Developer Tool and Framework Skills for Claude and Codex](https://skills.suedeai.ai/directory/developer-tools/): 551 listed developer tools skills.
   - [Marketing and SEO Skills for Claude Code and Codex](https://skills.suedeai.ai/directory/marketing-seo/): 390 listed marketing and SEO skills.
@@ -36,28 +36,31 @@ Runner for Suede Graph Flo XR: the bundled Suede Thought Graph workflow runs on 
   - [Writing and Editing Skills for Claude Code and Codex](https://skills.suedeai.ai/directory/writing-content/): 118 listed writing and editing skills.
   - [Code Review and Code Quality Skills for Claude and Codex](https://skills.suedeai.ai/directory/code-review-quality/): 94 listed code review skills.
   - [Document and Office File Skills for Claude Code and Codex](https://skills.suedeai.ai/directory/documents-office/): 55 listed document and office file skills.
-- [Claude Code skills by task](https://skills.suedeai.ai/directory/for/): 21 graded shortlists, one per task, each with a comparison table and answers on install, licenses and agent support:
-  - [Best Claude Code skills for presentations](https://skills.suedeai.ai/directory/for/presentations/): slidewright from tronghieu/agent-skills leads at 90/100; 15 skills compared.
-  - [Best Claude Code skills for Playwright and browser testing](https://skills.suedeai.ai/directory/for/playwright/): cypress-skill from LambdaTest/agent-skills leads at 86/100; 15 skills compared.
-  - [Best Claude Code skills for Terraform](https://skills.suedeai.ai/directory/for/terraform/): agent-platform-alert-configuration from google/skills leads at 89/100; 13 skills compared.
-  - [Best Claude Code skills for SEO](https://skills.suedeai.ai/directory/for/seo/): seo-dataforseo from AgriciDaniel/claude-seo leads at 88/100; 15 skills compared.
-  - [Best Claude Code skills for code review](https://skills.suedeai.ai/directory/for/code-review/): go-concurrency-review from eduardo-sl/go-agent-skills leads at 95/100; 15 skills compared.
-  - [Best Claude Code skills for Git and pull requests](https://skills.suedeai.ai/directory/for/git/): pr-improver from trailofbits/skills leads at 93/100; 15 skills compared.
-  - [Best Claude Code skills for MCP servers](https://skills.suedeai.ai/directory/for/mcp-servers/): mcp-builder from anthropics/skills leads at 89/100; 15 skills compared.
-  - [Best Claude Code skills for data analysis](https://skills.suedeai.ai/directory/for/data-analysis/): scientific-visualization from K-Dense-AI/claude-scientific-skills leads at 89/100; 12 skills compared.
-  - [Best Claude Code skills for Kubernetes](https://skills.suedeai.ai/directory/for/kubernetes/): gke-ai-troubleshooting-jobset-interruption from google/skills leads at 89/100; 15 skills compared.
-  - [Best Claude Code skills for AWS](https://skills.suedeai.ai/directory/for/aws/): agents-deploy from aws/agent-toolkit-for-aws leads at 89/100; 15 skills compared.
-  - [Best Claude Code skills for security audits](https://skills.suedeai.ai/directory/for/security-audits/): codeql from trailofbits/skills leads at 92/100; 15 skills compared.
-  - [Best Claude Code skills for email](https://skills.suedeai.ai/directory/for/email/): cold-email from coreyhaines31/marketingskills leads at 88/100; 15 skills compared.
-  - [Best Claude Code skills for video](https://skills.suedeai.ai/directory/for/video/): youtube-api from ZeroPointRepo/youtube-skills leads at 90/100; 15 skills compared.
-  - [Best Claude Code skills for iOS and Swift](https://skills.suedeai.ai/directory/for/ios/): expo-migrate-module from expo/skills leads at 87/100; 15 skills compared.
-  - [Best Claude Code skills for Flutter and Dart](https://skills.suedeai.ai/directory/for/flutter/): dart-build-cli-app from flutter/skills leads at 84/100; 7 skills compared.
-  - [Best Claude Code skills for React and Next.js](https://skills.suedeai.ai/directory/for/react/): scaffold-nextjs from mblode/agent-skills leads at 89/100; 15 skills compared.
-  - [Best Claude Code skills for RAG and vector search](https://skills.suedeai.ai/directory/for/rag/): google-cloud-solution-rag-enterprise-search-gke-sqldb from google/skills leads at 87/100; 15 skills compared.
-  - [Best Claude Code skills for LLM evals](https://skills.suedeai.ai/directory/for/llm-evals/): advanced-evaluation from muratcankoylan/Agent-Skills-for-Context-Engineering leads at 86/100; 15 skills compared.
-  - [Best Claude Code skills for SQL and databases](https://skills.suedeai.ai/directory/for/sql/): go-database from eduardo-sl/go-agent-skills leads at 95/100; 15 skills compared.
-  - [Best Claude Code skills for technical documentation](https://skills.suedeai.ai/directory/for/documentation/): go-documentation from eduardo-sl/go-agent-skills leads at 95/100; 15 skills compared.
-  - [Best Claude Code skills for UI design](https://skills.suedeai.ai/directory/for/ui-design/): ui-verification from mblode/agent-skills leads at 89/100; 15 skills compared.
+- [Claude Code skills by task](https://skills.suedeai.ai/directory/for/): 24 graded shortlists, one per task, each with a comparison table and answers on install, licenses and agent support:
+  - [Best Claude Code skills for PDF](https://skills.suedeai.ai/directory/for/pdf/): liteparse from K-Dense-AI/claude-scientific-skills leads at 95/100; 12 skills compared.
+  - [Best Claude Code skills for Excel and spreadsheets](https://skills.suedeai.ai/directory/for/spreadsheets/): xlsx from anthropics/skills leads at 94/100; 10 skills compared.
+  - [Best Claude Code skills for presentations](https://skills.suedeai.ai/directory/for/presentations/): slidewright from tronghieu/agent-skills leads at 98/100; 15 skills compared.
+  - [Best Claude Code skills for Playwright and browser testing](https://skills.suedeai.ai/directory/for/playwright/): cypress-author from cypress-io/ai-toolkit leads at 95/100; 15 skills compared.
+  - [Best Claude Code skills for Terraform](https://skills.suedeai.ai/directory/for/terraform/): agent-platform-alert-configuration from google/skills leads at 97/100; 13 skills compared.
+  - [Best Claude Code skills for SEO](https://skills.suedeai.ai/directory/for/seo/): seo-dataforseo from AgriciDaniel/claude-seo leads at 95/100; 15 skills compared.
+  - [Best Claude Code skills for code review](https://skills.suedeai.ai/directory/for/code-review/): go-concurrency-review from eduardo-sl/go-agent-skills leads at 99/100; 15 skills compared.
+  - [Best Claude Code skills for Git and pull requests](https://skills.suedeai.ai/directory/for/git/): git-commit from eduardo-sl/go-agent-skills leads at 98/100; 15 skills compared.
+  - [Best Claude Code skills for MCP servers](https://skills.suedeai.ai/directory/for/mcp-servers/): api-gateway-mcp-server from google/skills leads at 96/100; 15 skills compared.
+  - [Best Claude Code skills for data analysis](https://skills.suedeai.ai/directory/for/data-analysis/): data-scientist from tronghieu/agent-skills leads at 95/100; 12 skills compared.
+  - [Best Claude Code skills for Kubernetes](https://skills.suedeai.ai/directory/for/kubernetes/): gke-upgrades from google/skills leads at 97/100; 15 skills compared.
+  - [Best Claude Code skills for AWS](https://skills.suedeai.ai/directory/for/aws/): aws-sst-development from zxkane/aws-skills leads at 96/100; 15 skills compared.
+  - [Best Claude Code skills for security audits](https://skills.suedeai.ai/directory/for/security-audits/): codeql from trailofbits/skills leads at 96/100; 15 skills compared.
+  - [Best Claude Code skills for email](https://skills.suedeai.ai/directory/for/email/): cold-email from coreyhaines31/marketingskills leads at 94/100; 15 skills compared.
+  - [Best Claude Code skills for video](https://skills.suedeai.ai/directory/for/video/): video-transcript from ZeroPointRepo/youtube-skills leads at 96/100; 15 skills compared.
+  - [Best Claude Code skills for iOS and Swift](https://skills.suedeai.ai/directory/for/ios/): eas-simulator from expo/skills leads at 98/100; 15 skills compared.
+  - [Best Claude Code skills for Flutter and Dart](https://skills.suedeai.ai/directory/for/flutter/): dart-use-path-package from flutter/skills leads at 94/100; 7 skills compared.
+  - [Best Claude Code skills for React and Next.js](https://skills.suedeai.ai/directory/for/react/): scaffold-nextjs from mblode/agent-skills leads at 95/100; 15 skills compared.
+  - [Best Claude Code skills for RAG and vector search](https://skills.suedeai.ai/directory/for/rag/): google-cloud-solution-rag-enterprise-search-gke-sqldb from google/skills leads at 95/100; 15 skills compared.
+  - [Best Claude Code skills for LLM evals](https://skills.suedeai.ai/directory/for/llm-evals/): huggingface-community-evals from huggingface/skills leads at 95/100; 15 skills compared.
+  - [Best Claude Code skills for SQL and databases](https://skills.suedeai.ai/directory/for/sql/): go-database from eduardo-sl/go-agent-skills leads at 99/100; 15 skills compared.
+  - [Best Claude Code skills for technical documentation](https://skills.suedeai.ai/directory/for/documentation/): go-documentation from eduardo-sl/go-agent-skills leads at 99/100; 15 skills compared.
+  - [Best Claude Code skills for UI design](https://skills.suedeai.ai/directory/for/ui-design/): auteur from agiwhitelist/auteur leads at 99/100; 15 skills compared.
+  - [Best Claude Code skills for unit testing and TDD](https://skills.suedeai.ai/directory/for/unit-testing/): jest-skill from LambdaTest/agent-skills leads at 94/100; 11 skills compared.
 - [Agent skills by topic](https://skills.suedeai.ai/directory/topics/): 192 topic pages in 12 groups, each listing every matching skill with its score, license and source:
   - [Customer Service skills](https://skills.suedeai.ai/directory/topics/customer-service/): 7 listed skills.
   - [Sales skills](https://skills.suedeai.ai/directory/topics/sales/): 70 listed skills.

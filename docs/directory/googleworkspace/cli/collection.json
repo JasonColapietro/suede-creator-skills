@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/googleworkspace/cli/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "b7508eadb052481cbf77760fdc5abc51",
-    "dataset_sha256": "ed0364f0c386ba3410709b0152c683afec0ed8f3bce13f6d75a1c862f602572e"
+    "id": "79555903eb4a441fab52216d0f716499",
+    "dataset_sha256": "49eb8cfdc4b4b94838ecfbcdfe5de78dabbf8f3259c45ff796b043797508fbe0"
   },
   "listed_skill_count": 74,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -27,73 +27,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-admin-reports/SKILL.md"
       },
       "quality": {
-        "score": 57,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -132,73 +132,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-calendar-agenda/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -237,31 +237,31 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-classroom/SKILL.md"
       },
       "quality": {
-        "score": 60,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -273,37 +273,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -342,31 +342,31 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-drive/SKILL.md"
       },
       "quality": {
-        "score": 60,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -378,37 +378,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -447,73 +447,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-drive-upload/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -552,73 +552,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-events-renew/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -657,73 +657,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-events-subscribe/SKILL.md"
       },
       "quality": {
-        "score": 57,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -762,73 +762,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-gmail-read/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -867,73 +867,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-gmail-reply/SKILL.md"
       },
       "quality": {
-        "score": 57,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -972,73 +972,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-gmail-reply-all/SKILL.md"
       },
       "quality": {
-        "score": 57,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1077,73 +1077,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-gmail-triage/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1182,73 +1182,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-gmail-watch/SKILL.md"
       },
       "quality": {
-        "score": 57,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1287,73 +1287,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-modelarmor/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1392,73 +1392,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-modelarmor-create-template/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1497,73 +1497,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-modelarmor-sanitize-prompt/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1602,73 +1602,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-modelarmor-sanitize-response/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1707,73 +1707,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-script-push/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1812,73 +1812,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-shared/SKILL.md"
       },
       "quality": {
-        "score": 57,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1917,73 +1917,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-workflow/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2022,73 +2022,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-workflow-email-to-task/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2127,73 +2127,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-workflow-file-announce/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2232,73 +2232,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-workflow-meeting-prep/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2337,73 +2337,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-workflow-standup-report/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2442,73 +2442,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-workflow-weekly-digest/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2547,73 +2547,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-content-creator/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2652,73 +2652,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-customer-support/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2757,73 +2757,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-event-coordinator/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2862,73 +2862,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-exec-assistant/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2967,73 +2967,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-hr-coordinator/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3072,73 +3072,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-it-admin/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3177,73 +3177,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-project-manager/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3282,73 +3282,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-researcher/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3387,73 +3387,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-sales-ops/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3492,73 +3492,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-team-lead/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3597,73 +3597,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-backup-sheet-as-csv/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3702,73 +3702,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-batch-invite-to-event/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3807,73 +3807,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-block-focus-time/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -3912,73 +3912,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-bulk-download-folder/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4017,73 +4017,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-compare-sheet-tabs/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4122,73 +4122,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-copy-sheet-for-new-month/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4227,73 +4227,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-create-classroom-course/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4332,73 +4332,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-create-doc-from-template/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4437,73 +4437,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-create-events-from-sheet/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4542,73 +4542,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-create-expense-tracker/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4647,73 +4647,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-create-feedback-form/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4752,73 +4752,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-create-gmail-filter/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4857,73 +4857,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-create-meet-space/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -4962,73 +4962,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-create-presentation/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5067,73 +5067,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-create-shared-drive/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5172,73 +5172,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-create-task-list/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5277,73 +5277,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-create-vacation-responder/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5382,73 +5382,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-draft-email-from-doc/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5487,73 +5487,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-email-drive-link/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5592,73 +5592,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-find-free-time/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5697,73 +5697,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-find-large-files/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5802,73 +5802,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-forward-labeled-emails/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -5907,73 +5907,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-generate-report-from-sheet/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6012,73 +6012,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-label-and-archive-emails/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6117,73 +6117,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-log-deal-update/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6222,73 +6222,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-organize-drive-folder/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6327,73 +6327,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-plan-weekly-schedule/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6432,73 +6432,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-post-mortem-setup/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6537,73 +6537,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-reschedule-meeting/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6642,73 +6642,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-review-meet-participants/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6747,73 +6747,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-review-overdue-tasks/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6852,73 +6852,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-save-email-attachments/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -6957,73 +6957,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-save-email-to-doc/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -7062,73 +7062,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-schedule-recurring-event/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -7167,73 +7167,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-send-team-announcement/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -7272,73 +7272,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-share-doc-and-notify/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -7377,73 +7377,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-share-event-materials/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -7482,73 +7482,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-share-folder-with-team/SKILL.md"
       },
       "quality": {
-        "score": 54,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -7587,73 +7587,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-sync-contacts-to-sheet/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -7692,73 +7692,73 @@
         "skill_md_url": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/recipe-watch-drive-changes/SKILL.md"
       },
       "quality": {
-        "score": 53,
-        "grade": "D",
+        "score": 78,
+        "grade": "C",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 1
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],

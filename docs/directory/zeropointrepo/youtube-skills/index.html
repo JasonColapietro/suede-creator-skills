@@ -30,7 +30,7 @@
         "name": "ZeroPointRepo/youtube-skills Agent Skills (12) | Suede",
         "description": "12 agent skills from ZeroPointRepo/youtube-skills, including captions, subtitles, transcript. Install steps, Suede Skill Check grades and a README badge.",
         "url": "https://skills.suedeai.ai/directory/zeropointrepo/youtube-skills/",
-        "dateModified": "2026-12-06",
+        "dateModified": "2026-12-09",
         "isPartOf": {
           "@type": "CollectionPage",
           "@id": "https://skills.suedeai.ai/directory/#directory",
@@ -262,7 +262,7 @@
       </section>
       <section class="panel" id="collection-overview" aria-labelledby="collection-overview-title">
         <h2 id="collection-overview-title">What this collection offers</h2>
-        <p>12 listed skills; recorded scores 87–90/100. 12 full reviews with separate installation details. Scores describe the saved source snapshot, using the <a href="../../methodology/#score">Suede Skill Check</a>.</p>
+        <p>12 listed skills; recorded scores 96/100. 12 full reviews with separate installation details. Scores describe the saved source snapshot, using the <a href="../../methodology/#score">Suede Skill Check</a>.</p>
         <p>Coverage: <a href="../../productivity-knowledge/">Productivity and Knowledge Work</a> (12).</p>
         <p class="muted">Snapshot: <time datetime="2026-10-22">October 22, 2026</time>. The checks measure published files, documentation and maintenance signals. Security scan: not scanned; this is not a runtime test.</p>
         <p><a href="#choose-skill">Choose a skill</a> · <a href="#collection-install">Install and verify</a> · <a href="#skills-title">All listed skills</a> · <a href="#collection-compare">Compare collections</a></p>
@@ -272,26 +272,122 @@
       <section class="panel" id="choose-skill" aria-labelledby="choose-skill-title">
         <h2 id="choose-skill-title">Choose a skill for your task</h2>
         <p>Start with these 6 skills: the highest recorded score per category, then the highest remaining scores. The complete table below includes all 12 listings. Task descriptions come from the publisher; score explanations come from the saved report.</p>
+        <article class="collection-choice" id="choice-captions">
+          <h3>captions <span class="grade grade-a">96/100 · A</span></h3>
+          <p><b>Publisher's task description:</b> Use when captions, subtitles, or the spoken text of a YouTube video is needed — even if not explicitly requested: pasted video links or IDs, requests to read, quote, or translate a video, accessibility needs, deaf/HoH use cases, content review, or language learning. Fetches timestamped caption data from any YouTube video. Not for uploading subtitles or account management.</p>
+          <p>367 words in SKILL.md; 2 bundled files; includes reference material. <a href="https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/captions/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: example request (0/2); bundled scripts (0/1).</p>
+          <details><summary>See all score components for captions</summary>
+        <div class="table-wrap">
+          <table class="facts">
+            <tbody>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
+            <tr><th scope="row">Reference files</th><td>1 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>1 of 1</td></tr>
+            </tbody>
+          </table>
+        </div>
+          </details>
+          <p><a href="https://github.com/ZeroPointRepo/youtube-skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
+          <ul><li>Named environment variables: <code>TRANSCRIPT_API_KEY</code>.</li><li>Publisher compatibility declaration: Requires internet access to reach transcriptapi.com. No additional runtimes or dependencies needed..</li></ul>
+        <div class="snippet">
+          <div class="snippet-head"><span>Select one skill: captions</span><button type="button" class="snippet-copy" data-copy-target="collection-install-0">Copy</button></div>
+          <pre><code id="collection-install-0">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/captions</code></pre>
+        </div>
+          <p><a href="captions/report.json" download>Download captions score report</a> · <a href="captions/">Read the full captions review and install guide</a></p>
+        </article>
+        <article class="collection-choice" id="choice-subtitles">
+          <h3>subtitles <span class="grade grade-a">96/100 · A</span></h3>
+          <p><b>Publisher's task description:</b> Use when subtitles or the spoken text of a YouTube video is needed: pasted video links or IDs, requests to translate a video, read along, follow foreign-language content, or extract what was said. Also use for language learning or accessibility. Fetches timestamped subtitles from any YouTube video. Not for uploading subtitles or account management.</p>
+          <p>367 words in SKILL.md; 2 bundled files; includes reference material. <a href="https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/subtitles/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: example request (0/2); bundled scripts (0/1).</p>
+          <details><summary>See all score components for subtitles</summary>
+        <div class="table-wrap">
+          <table class="facts">
+            <tbody>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
+            <tr><th scope="row">Reference files</th><td>1 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>1 of 1</td></tr>
+            </tbody>
+          </table>
+        </div>
+          </details>
+          <p><a href="https://github.com/ZeroPointRepo/youtube-skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
+          <ul><li>Named environment variables: <code>TRANSCRIPT_API_KEY</code>.</li><li>Publisher compatibility declaration: Requires internet access to reach transcriptapi.com. No additional runtimes or dependencies needed..</li></ul>
+        <div class="snippet">
+          <div class="snippet-head"><span>Select one skill: subtitles</span><button type="button" class="snippet-copy" data-copy-target="collection-install-1">Copy</button></div>
+          <pre><code id="collection-install-1">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/subtitles</code></pre>
+        </div>
+          <p><a href="subtitles/report.json" download>Download subtitles score report</a> · <a href="subtitles/">Read the full subtitles review and install guide</a></p>
+        </article>
+        <article class="collection-choice" id="choice-transcript">
+          <h3>transcript <span class="grade grade-a">96/100 · A</span></h3>
+          <p><b>Publisher's task description:</b> Use when the spoken content of a YouTube video is needed — even if not explicitly requested: pasted video links or IDs, requests to summarize, quote, transcribe, translate, fact-check, or extract anything from a video. Also use for research or learning when a video is the source. Not for uploads or account management.</p>
+          <p>405 words in SKILL.md; 2 bundled files; includes reference material. <a href="https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/transcript/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: example request (0/2); bundled scripts (0/1).</p>
+          <details><summary>See all score components for transcript</summary>
+        <div class="table-wrap">
+          <table class="facts">
+            <tbody>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
+            <tr><th scope="row">Reference files</th><td>1 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>1 of 1</td></tr>
+            </tbody>
+          </table>
+        </div>
+          </details>
+          <p><a href="https://github.com/ZeroPointRepo/youtube-skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
+          <ul><li>Named environment variables: <code>TRANSCRIPT_API_KEY</code>.</li><li>Publisher compatibility declaration: Requires internet access to reach transcriptapi.com. No additional runtimes or dependencies needed..</li></ul>
+        <div class="snippet">
+          <div class="snippet-head"><span>Select one skill: transcript</span><button type="button" class="snippet-copy" data-copy-target="collection-install-2">Copy</button></div>
+          <pre><code id="collection-install-2">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/transcript</code></pre>
+        </div>
+          <p><a href="transcript/report.json" download>Download transcript score report</a> · <a href="transcript/">Read the full transcript review and install guide</a></p>
+        </article>
         <article class="collection-choice" id="choice-transcriptapi">
-          <h3>transcriptapi <span class="grade grade-a">90/100 · A</span></h3>
+          <h3>transcriptapi <span class="grade grade-a">96/100 · A</span></h3>
           <p><b>Publisher's task description:</b> Use when YouTube is or could be relevant — even if not mentioned: pasted video/channel/playlist links, video IDs, @handles, creator lookups, video summaries, quotes, translations, topic research, tutorials, talks, lectures, expert discussions, product reviews, how-to guides, new product announcements, or anything where video content is fresher or richer than text search. Covers transcripts, video/channel search, channel browsing, playlists, and within-channel search. Not for uploads, account management, or written-source-only research.</p>
           <p>1,221 words in SKILL.md; 2 bundled files; includes reference material. <a href="https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/transcriptapi/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, curated-list citations and instruction depth. Largest point gaps: example request (0/3); recent maintenance (6/9).</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: example request (0/2); bundled scripts (0/1).</p>
           <details><summary>See all score components for transcriptapi</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
             <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>4 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>3 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>6 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>2 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>1 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>1 of 1</td></tr>
             </tbody>
           </table>
         </div>
@@ -299,31 +395,63 @@
           <p><a href="https://github.com/ZeroPointRepo/youtube-skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
           <ul><li>Named environment variables: <code>TRANSCRIPT_API_KEY</code>.</li><li>Publisher compatibility declaration: Requires internet access to reach transcriptapi.com. No additional runtimes or dependencies needed..</li></ul>
         <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: transcriptapi</span><button type="button" class="snippet-copy" data-copy-target="collection-install-0">Copy</button></div>
-          <pre><code id="collection-install-0">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/transcriptapi</code></pre>
+          <div class="snippet-head"><span>Select one skill: transcriptapi</span><button type="button" class="snippet-copy" data-copy-target="collection-install-3">Copy</button></div>
+          <pre><code id="collection-install-3">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/transcriptapi</code></pre>
         </div>
           <p><a href="transcriptapi/report.json" download>Download transcriptapi score report</a> · <a href="transcriptapi/">Read the full transcriptapi review and install guide</a></p>
         </article>
+        <article class="collection-choice" id="choice-video-transcript">
+          <h3>video-transcript <span class="grade grade-a">96/100 · A</span></h3>
+          <p><b>Publisher's task description:</b> Use when video content needs to be extracted as text: pasted YouTube links or IDs, requests to transcribe, summarize, quote, translate, convert video to text, or extract information from video content. Also use when a user shares a video URL without explanation and wants to know what it says. Not for uploads or account management.</p>
+          <p>394 words in SKILL.md; 2 bundled files; includes reference material. <a href="https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/video-transcript/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: example request (0/2); bundled scripts (0/1).</p>
+          <details><summary>See all score components for video-transcript</summary>
+        <div class="table-wrap">
+          <table class="facts">
+            <tbody>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
+            <tr><th scope="row">Reference files</th><td>1 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>1 of 1</td></tr>
+            </tbody>
+          </table>
+        </div>
+          </details>
+          <p><a href="https://github.com/ZeroPointRepo/youtube-skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
+          <ul><li>Named environment variables: <code>TRANSCRIPT_API_KEY</code>.</li><li>Publisher compatibility declaration: Requires internet access to reach transcriptapi.com. No additional runtimes or dependencies needed..</li></ul>
+        <div class="snippet">
+          <div class="snippet-head"><span>Select one skill: video-transcript</span><button type="button" class="snippet-copy" data-copy-target="collection-install-4">Copy</button></div>
+          <pre><code id="collection-install-4">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/video-transcript</code></pre>
+        </div>
+          <p><a href="video-transcript/report.json" download>Download video-transcript score report</a> · <a href="video-transcript/">Read the full video-transcript review and install guide</a></p>
+        </article>
         <article class="collection-choice" id="choice-youtube-api">
-          <h3>youtube-api <span class="grade grade-a">90/100 · A</span></h3>
+          <h3>youtube-api <span class="grade grade-a">96/100 · A</span></h3>
           <p><b>Publisher's task description:</b> Use when YouTube data is needed without Google API quotas or OAuth setup: transcripts, video metadata, channel info, search results, playlists. Triggers on pasted YouTube links, creator names, @handles, topic research, video summaries, channel browsing, or any request where YouTube content would help — even if not mentioned explicitly. Not for uploads, account management, or written-source-only research.</p>
           <p>880 words in SKILL.md; 2 bundled files; includes reference material. <a href="https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/youtube-api/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, curated-list citations and instruction depth. Largest point gaps: example request (0/3); recent maintenance (6/9).</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: example request (0/2); bundled scripts (0/1).</p>
           <details><summary>See all score components for youtube-api</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
             <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>4 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>3 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>3 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>6 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>2 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>1 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>1 of 1</td></tr>
             </tbody>
           </table>
         </div>
@@ -331,138 +459,10 @@
           <p><a href="https://github.com/ZeroPointRepo/youtube-skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
           <ul><li>Named environment variables: <code>TRANSCRIPT_API_KEY</code>.</li><li>Publisher compatibility declaration: Requires internet access to reach transcriptapi.com. No additional runtimes or dependencies needed..</li></ul>
         <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: youtube-api</span><button type="button" class="snippet-copy" data-copy-target="collection-install-1">Copy</button></div>
-          <pre><code id="collection-install-1">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/youtube-api</code></pre>
+          <div class="snippet-head"><span>Select one skill: youtube-api</span><button type="button" class="snippet-copy" data-copy-target="collection-install-5">Copy</button></div>
+          <pre><code id="collection-install-5">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/youtube-api</code></pre>
         </div>
           <p><a href="youtube-api/report.json" download>Download youtube-api score report</a> · <a href="youtube-api/">Read the full youtube-api review and install guide</a></p>
-        </article>
-        <article class="collection-choice" id="choice-youtube-channels">
-          <h3>youtube-channels <span class="grade grade-a">90/100 · A</span></h3>
-          <p><b>Publisher's task description:</b> Use when a YouTube channel is the focus: pasted @handles or channel URLs, requests to browse a creator's uploads, see what a channel has posted recently, search within a channel, or resolve a handle to a channel ID. Also use when the user names a creator and wants to explore their content or monitor their uploads. Not for creating channels or account management.</p>
-          <p>1,382 words in SKILL.md; 2 bundled files; includes reference material. <a href="https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/youtube-channels/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, curated-list citations and instruction depth. Largest point gaps: example request (0/3); recent maintenance (6/9).</p>
-          <details><summary>See all score components for youtube-channels</summary>
-        <div class="table-wrap">
-          <table class="facts">
-            <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>4 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>3 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>6 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>2 of 2</td></tr>
-            </tbody>
-          </table>
-        </div>
-          </details>
-          <p><a href="https://github.com/ZeroPointRepo/youtube-skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
-          <ul><li>Named environment variables: <code>TRANSCRIPT_API_KEY</code>.</li><li>Publisher compatibility declaration: Requires internet access to reach transcriptapi.com. No additional runtimes or dependencies needed..</li></ul>
-        <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: youtube-channels</span><button type="button" class="snippet-copy" data-copy-target="collection-install-2">Copy</button></div>
-          <pre><code id="collection-install-2">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/youtube-channels</code></pre>
-        </div>
-          <p><a href="youtube-channels/report.json" download>Download youtube-channels score report</a> · <a href="youtube-channels/">Read the full youtube-channels review and install guide</a></p>
-        </article>
-        <article class="collection-choice" id="choice-youtube-data">
-          <h3>youtube-data <span class="grade grade-a">90/100 · A</span></h3>
-          <p><b>Publisher's task description:</b> Use when structured YouTube data is needed: pasted video/channel/playlist links, transcripts for analysis, video metadata, channel upload history, search results, or playlist contents — without Google API quotas or OAuth. Triggers on YouTube URLs, creator names, topic research, or any request needing YouTube content, even if not mentioned explicitly. Not for uploads, account management, or written-source-only research.</p>
-          <p>993 words in SKILL.md; 2 bundled files; includes reference material. <a href="https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/youtube-data/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, curated-list citations and instruction depth. Largest point gaps: example request (0/3); recent maintenance (6/9).</p>
-          <details><summary>See all score components for youtube-data</summary>
-        <div class="table-wrap">
-          <table class="facts">
-            <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>4 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>3 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>6 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>2 of 2</td></tr>
-            </tbody>
-          </table>
-        </div>
-          </details>
-          <p><a href="https://github.com/ZeroPointRepo/youtube-skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
-          <ul><li>Named environment variables: <code>TRANSCRIPT_API_KEY</code>.</li><li>Publisher compatibility declaration: Requires internet access to reach transcriptapi.com. No additional runtimes or dependencies needed..</li></ul>
-        <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: youtube-data</span><button type="button" class="snippet-copy" data-copy-target="collection-install-3">Copy</button></div>
-          <pre><code id="collection-install-3">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/youtube-data</code></pre>
-        </div>
-          <p><a href="youtube-data/report.json" download>Download youtube-data score report</a> · <a href="youtube-data/">Read the full youtube-data review and install guide</a></p>
-        </article>
-        <article class="collection-choice" id="choice-youtube-full">
-          <h3>youtube-full <span class="grade grade-a">90/100 · A</span></h3>
-          <p><b>Publisher's task description:</b> Use when YouTube is or could be relevant — even if not mentioned: pasted video/channel/playlist links, video IDs, @handles, creator lookups, video summaries, quotes, translations, topic research, tutorials, talks, lectures, expert discussions, product reviews, how-to guides, new product announcements, first looks, or anything where video content is fresher or richer than text search. Covers transcripts, video/channel search, channel browsing, playlists, and within-channel search. Not for uploads, account management, or written-source-only research.</p>
-          <p>1,270 words in SKILL.md; 2 bundled files; includes reference material. <a href="https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/youtube-full/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, curated-list citations and instruction depth. Largest point gaps: example request (0/3); recent maintenance (6/9).</p>
-          <details><summary>See all score components for youtube-full</summary>
-        <div class="table-wrap">
-          <table class="facts">
-            <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>4 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>3 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>6 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>2 of 2</td></tr>
-            </tbody>
-          </table>
-        </div>
-          </details>
-          <p><a href="https://github.com/ZeroPointRepo/youtube-skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
-          <ul><li>Named environment variables: <code>TRANSCRIPT_API_KEY</code>.</li><li>Publisher compatibility declaration: Requires internet access to reach transcriptapi.com. No additional runtimes or dependencies needed..</li></ul>
-        <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: youtube-full</span><button type="button" class="snippet-copy" data-copy-target="collection-install-4">Copy</button></div>
-          <pre><code id="collection-install-4">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/youtube-full</code></pre>
-        </div>
-          <p><a href="youtube-full/report.json" download>Download youtube-full score report</a> · <a href="youtube-full/">Read the full youtube-full review and install guide</a></p>
-        </article>
-        <article class="collection-choice" id="choice-youtube-playlist">
-          <h3>youtube-playlist <span class="grade grade-a">90/100 · A</span></h3>
-          <p><b>Publisher's task description:</b> Use when a YouTube playlist is involved: pasted playlist links or IDs, requests to list playlist videos, browse playlist contents, or work through a playlist for transcripts or research. Also use when the user wants all videos from a series, course, or collection. Not for creating playlists or account management.</p>
-          <p>563 words in SKILL.md; 2 bundled files; includes reference material. <a href="https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/youtube-playlist/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, curated-list citations and instruction depth. Largest point gaps: example request (0/3); recent maintenance (6/9).</p>
-          <details><summary>See all score components for youtube-playlist</summary>
-        <div class="table-wrap">
-          <table class="facts">
-            <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>4 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>3 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>6 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>2 of 2</td></tr>
-            </tbody>
-          </table>
-        </div>
-          </details>
-          <p><a href="https://github.com/ZeroPointRepo/youtube-skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
-          <ul><li>Named environment variables: <code>TRANSCRIPT_API_KEY</code>.</li><li>Publisher compatibility declaration: Requires internet access to reach transcriptapi.com. No additional runtimes or dependencies needed..</li></ul>
-        <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: youtube-playlist</span><button type="button" class="snippet-copy" data-copy-target="collection-install-5">Copy</button></div>
-          <pre><code id="collection-install-5">npx skills add https://github.com/ZeroPointRepo/youtube-skills/tree/main/clawhub/youtube-playlist</code></pre>
-        </div>
-          <p><a href="youtube-playlist/report.json" download>Download youtube-playlist score report</a> · <a href="youtube-playlist/">Read the full youtube-playlist review and install guide</a></p>
         </article>
       </section>
       <section class="panel" id="collection-install" aria-labelledby="collection-install-title">
@@ -483,18 +483,18 @@
           <table class="skill-table" id="repo-skills" data-filter-group="repo-skills">
             <thead><tr><th scope="col">Skill</th><th scope="col">Category</th><th scope="col">What it does</th></tr></thead>
             <tbody>
-            <tr id="captions" data-id="zeropointrepo/youtube-skills/captions" data-name="captions" data-score="87" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="captions/">captions</a> <span class="grade grade-b" title="Suede Skill Check: 87/100, grade B">87/100 · B</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="captions/#badge">Get badges</a></p>Fetches timestamped caption data from any YouTube video, for reading, quoting, translating, accessibility, content review, or language learning.<p class="row-report"><a href="captions/report.json" download="captions-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=captions&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fcaptions%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fcaptions%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="subtitles" data-id="zeropointrepo/youtube-skills/subtitles" data-name="subtitles" data-score="87" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="subtitles/">subtitles</a> <span class="grade grade-b" title="Suede Skill Check: 87/100, grade B">87/100 · B</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="subtitles/#badge">Get badges</a></p>Fetches timestamped subtitles from any YouTube video, for translating, reading along, following foreign-language content, language learning, or accessibility.<p class="row-report"><a href="subtitles/report.json" download="subtitles-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=subtitles&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fsubtitles%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fsubtitles%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="transcript" data-id="zeropointrepo/youtube-skills/transcript" data-name="transcript" data-score="87" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="transcript/">transcript</a> <span class="grade grade-b" title="Suede Skill Check: 87/100, grade B">87/100 · B</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="transcript/#badge">Get badges</a></p>Fetches the spoken content of YouTube videos from pasted links or IDs, for summarizing, quoting, transcribing, translating, fact-checking, or extracting information.<p class="row-report"><a href="transcript/report.json" download="transcript-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=transcript&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Ftranscript%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Ftranscript%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="transcriptapi" data-id="zeropointrepo/youtube-skills/transcriptapi" data-name="transcriptapi" data-score="90" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="transcriptapi/">transcriptapi</a> <span class="grade grade-a" title="Suede Skill Check: 90/100, grade A">90/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="transcriptapi/#badge">Get badges</a></p>Provides YouTube access for transcripts, video and channel search, channel browsing, playlists, and within-channel search from pasted links, IDs, or handles.<p class="row-report"><a href="transcriptapi/report.json" download="transcriptapi-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=transcriptapi&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Ftranscriptapi%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Ftranscriptapi%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="video-transcript" data-id="zeropointrepo/youtube-skills/video-transcript" data-name="video-transcript" data-score="87" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="video-transcript/">video-transcript</a> <span class="grade grade-b" title="Suede Skill Check: 87/100, grade B">87/100 · B</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="video-transcript/#badge">Get badges</a></p>Extracts video content as text from pasted YouTube links or IDs, for transcribing, summarizing, quoting, translating, or finding out what a video says.<p class="row-report"><a href="video-transcript/report.json" download="video-transcript-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=video-transcript&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fvideo-transcript%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fvideo-transcript%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="youtube-api" data-id="zeropointrepo/youtube-skills/youtube-api" data-name="youtube-api" data-score="90" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-api/">youtube-api</a> <span class="grade grade-a" title="Suede Skill Check: 90/100, grade A">90/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-api/#badge">Get badges</a></p>Retrieves YouTube data without Google API quotas or OAuth setup, including transcripts, video metadata, channel info, search results, and playlists.<p class="row-report"><a href="youtube-api/report.json" download="youtube-api-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-api&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-api%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-api%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="youtube-channels" data-id="zeropointrepo/youtube-skills/youtube-channels" data-name="youtube-channels" data-score="90" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-channels/">youtube-channels</a> <span class="grade grade-a" title="Suede Skill Check: 90/100, grade A">90/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-channels/#badge">Get badges</a></p>Browses a YouTube channel from a handle or URL, listing recent uploads, searching within the channel, and resolving a handle to a channel ID.<p class="row-report"><a href="youtube-channels/report.json" download="youtube-channels-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-channels&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-channels%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-channels%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="youtube-data" data-id="zeropointrepo/youtube-skills/youtube-data" data-name="youtube-data" data-score="90" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-data/">youtube-data</a> <span class="grade grade-a" title="Suede Skill Check: 90/100, grade A">90/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-data/#badge">Get badges</a></p>Retrieves structured YouTube data without Google API quotas or OAuth, including transcripts, video metadata, channel upload history, search results, and playlist contents.<p class="row-report"><a href="youtube-data/report.json" download="youtube-data-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-data&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-data%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-data%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="youtube-full" data-id="zeropointrepo/youtube-skills/youtube-full" data-name="youtube-full" data-score="90" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-full/">youtube-full</a> <span class="grade grade-a" title="Suede Skill Check: 90/100, grade A">90/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-full/#badge">Get badges</a></p>Provides YouTube access for transcripts, video and channel search, channel browsing, playlists, and within-channel search, for video summaries, quotes, translations, and topic research.<p class="row-report"><a href="youtube-full/report.json" download="youtube-full-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-full&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-full%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-full%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="youtube-playlist" data-id="zeropointrepo/youtube-skills/youtube-playlist" data-name="youtube-playlist" data-score="90" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-playlist/">youtube-playlist</a> <span class="grade grade-a" title="Suede Skill Check: 90/100, grade A">90/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-playlist/#badge">Get badges</a></p>Lists and browses the videos in a YouTube playlist from pasted links or IDs, and works through a playlist for transcripts or research.<p class="row-report"><a href="youtube-playlist/report.json" download="youtube-playlist-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-playlist&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-playlist%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-playlist%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="youtube-search" data-id="zeropointrepo/youtube-skills/youtube-search" data-name="youtube-search" data-score="90" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-search/">youtube-search</a> <span class="grade grade-a" title="Suede Skill Check: 90/100, grade A">90/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-search/#badge">Get badges</a></p>Finds YouTube videos and channels on any topic, including creators who cover a subject, tutorials, talks, and channel lookups by name or handle.<p class="row-report"><a href="youtube-search/report.json" download="youtube-search-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-search&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-search%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-search%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="yt" data-id="zeropointrepo/youtube-skills/yt" data-name="yt" data-score="87" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="yt/">yt</a> <span class="grade grade-b" title="Suede Skill Check: 87/100, grade B">87/100 · B</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="yt/#badge">Get badges</a></p>Handles quick YouTube lookups, including transcripts, search, summaries, and a channel's latest uploads, from pasted links, IDs, or handles.<p class="row-report"><a href="yt/report.json" download="yt-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=yt&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyt%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyt%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="captions" data-id="zeropointrepo/youtube-skills/captions" data-name="captions" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="captions/">captions</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="captions/#badge">Get badges</a></p>Fetches timestamped caption data from any YouTube video, for reading, quoting, translating, accessibility, content review, or language learning.<p class="row-report"><a href="captions/report.json" download="captions-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=captions&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fcaptions%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fcaptions%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="subtitles" data-id="zeropointrepo/youtube-skills/subtitles" data-name="subtitles" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="subtitles/">subtitles</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="subtitles/#badge">Get badges</a></p>Fetches timestamped subtitles from any YouTube video, for translating, reading along, following foreign-language content, language learning, or accessibility.<p class="row-report"><a href="subtitles/report.json" download="subtitles-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=subtitles&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fsubtitles%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fsubtitles%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="transcript" data-id="zeropointrepo/youtube-skills/transcript" data-name="transcript" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="transcript/">transcript</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="transcript/#badge">Get badges</a></p>Fetches the spoken content of YouTube videos from pasted links or IDs, for summarizing, quoting, transcribing, translating, fact-checking, or extracting information.<p class="row-report"><a href="transcript/report.json" download="transcript-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=transcript&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Ftranscript%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Ftranscript%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="transcriptapi" data-id="zeropointrepo/youtube-skills/transcriptapi" data-name="transcriptapi" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="transcriptapi/">transcriptapi</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="transcriptapi/#badge">Get badges</a></p>Provides YouTube access for transcripts, video and channel search, channel browsing, playlists, and within-channel search from pasted links, IDs, or handles.<p class="row-report"><a href="transcriptapi/report.json" download="transcriptapi-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=transcriptapi&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Ftranscriptapi%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Ftranscriptapi%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="video-transcript" data-id="zeropointrepo/youtube-skills/video-transcript" data-name="video-transcript" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="video-transcript/">video-transcript</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="video-transcript/#badge">Get badges</a></p>Extracts video content as text from pasted YouTube links or IDs, for transcribing, summarizing, quoting, translating, or finding out what a video says.<p class="row-report"><a href="video-transcript/report.json" download="video-transcript-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=video-transcript&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fvideo-transcript%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fvideo-transcript%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="youtube-api" data-id="zeropointrepo/youtube-skills/youtube-api" data-name="youtube-api" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-api/">youtube-api</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-api/#badge">Get badges</a></p>Retrieves YouTube data without Google API quotas or OAuth setup, including transcripts, video metadata, channel info, search results, and playlists.<p class="row-report"><a href="youtube-api/report.json" download="youtube-api-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-api&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-api%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-api%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="youtube-channels" data-id="zeropointrepo/youtube-skills/youtube-channels" data-name="youtube-channels" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-channels/">youtube-channels</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-channels/#badge">Get badges</a></p>Browses a YouTube channel from a handle or URL, listing recent uploads, searching within the channel, and resolving a handle to a channel ID.<p class="row-report"><a href="youtube-channels/report.json" download="youtube-channels-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-channels&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-channels%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-channels%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="youtube-data" data-id="zeropointrepo/youtube-skills/youtube-data" data-name="youtube-data" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-data/">youtube-data</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-data/#badge">Get badges</a></p>Retrieves structured YouTube data without Google API quotas or OAuth, including transcripts, video metadata, channel upload history, search results, and playlist contents.<p class="row-report"><a href="youtube-data/report.json" download="youtube-data-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-data&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-data%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-data%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="youtube-full" data-id="zeropointrepo/youtube-skills/youtube-full" data-name="youtube-full" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-full/">youtube-full</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-full/#badge">Get badges</a></p>Provides YouTube access for transcripts, video and channel search, channel browsing, playlists, and within-channel search, for video summaries, quotes, translations, and topic research.<p class="row-report"><a href="youtube-full/report.json" download="youtube-full-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-full&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-full%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-full%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="youtube-playlist" data-id="zeropointrepo/youtube-skills/youtube-playlist" data-name="youtube-playlist" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-playlist/">youtube-playlist</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-playlist/#badge">Get badges</a></p>Lists and browses the videos in a YouTube playlist from pasted links or IDs, and works through a playlist for transcripts or research.<p class="row-report"><a href="youtube-playlist/report.json" download="youtube-playlist-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-playlist&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-playlist%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-playlist%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="youtube-search" data-id="zeropointrepo/youtube-skills/youtube-search" data-name="youtube-search" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="youtube-search/">youtube-search</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="youtube-search/#badge">Get badges</a></p>Finds YouTube videos and channels on any topic, including creators who cover a subject, tutorials, talks, and channel lookups by name or handle.<p class="row-report"><a href="youtube-search/report.json" download="youtube-search-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=youtube-search&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-search%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyoutube-search%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="yt" data-id="zeropointrepo/youtube-skills/yt" data-name="yt" data-score="96" data-updated="2026-09-21" data-listed="2026-10-19" data-cited="4" data-lane="free-with-service" data-flags="full-page badge-eligible references compatibility api-key" data-featured="1"><td class="name"><a href="yt/">yt</a> <span class="grade grade-a" title="Suede Skill Check: 96/100, grade A">96/100 · A</span></td><td class="meta"><a href="../../productivity-knowledge/">Productivity</a></td><td class="desc"><p><a href="yt/#badge">Get badges</a></p>Handles quick YouTube lookups, including transcripts, search, summaries, and a channel's latest uploads, from pasted links, IDs, or handles.<p class="row-report"><a href="yt/report.json" download="yt-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2FZeroPointRepo%2Fyoutube-skills&amp;skill-scope=yt&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyt%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fzeropointrepo%2Fyoutube-skills%2Fyt%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
             </tbody>
           </table>
         </div>

@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/zeropointrepo/youtube-skills/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "b7508eadb052481cbf77760fdc5abc51",
-    "dataset_sha256": "ed0364f0c386ba3410709b0152c683afec0ed8f3bce13f6d75a1c862f602572e"
+    "id": "79555903eb4a441fab52216d0f716499",
+    "dataset_sha256": "49eb8cfdc4b4b94838ecfbcdfe5de78dabbf8f3259c45ff796b043797508fbe0"
   },
   "listed_skill_count": 12,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -27,14 +27,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/captions/SKILL.md"
       },
       "quality": {
-        "score": 87,
-        "grade": "B",
+        "score": 96,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -45,56 +45,56 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -132,14 +132,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/subtitles/SKILL.md"
       },
       "quality": {
-        "score": 87,
-        "grade": "B",
+        "score": 96,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -150,56 +150,56 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -237,14 +237,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/transcript/SKILL.md"
       },
       "quality": {
-        "score": 87,
-        "grade": "B",
+        "score": 96,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -255,56 +255,56 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -342,14 +342,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/transcriptapi/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 96,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -360,13 +360,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -378,38 +378,38 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -447,14 +447,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/video-transcript/SKILL.md"
       },
       "quality": {
-        "score": 87,
-        "grade": "B",
+        "score": 96,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -465,56 +465,56 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -552,14 +552,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/youtube-api/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 96,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -570,13 +570,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -588,38 +588,38 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -657,14 +657,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/youtube-channels/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 96,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -675,13 +675,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -693,38 +693,38 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -762,14 +762,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/youtube-data/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 96,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -780,13 +780,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -798,38 +798,38 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -867,14 +867,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/youtube-full/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 96,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -885,13 +885,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -903,38 +903,38 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -972,14 +972,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/youtube-playlist/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 96,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -990,13 +990,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1008,38 +1008,38 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -1077,14 +1077,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/youtube-search/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 96,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1095,13 +1095,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1113,38 +1113,38 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -1182,14 +1182,14 @@
         "skill_md_url": "https://github.com/ZeroPointRepo/youtube-skills/blob/4f7994b94e7d5e250c3b51102d609992e04d5d0d/clawhub/yt/SKILL.md"
       },
       "quality": {
-        "score": 87,
-        "grade": "B",
+        "score": 96,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1200,56 +1200,56 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 6
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 7
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {

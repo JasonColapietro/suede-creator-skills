@@ -31,7 +31,7 @@
         "headline": "How skills are listed and graded",
         "description": "How the Suede Skills Directory grades agent skills: source lists, the Suede Skill Check, the 0–99 quality score, letter grades and listing rules.",
         "url": "https://skills.suedeai.ai/directory/methodology/",
-        "dateModified": "2026-12-06",
+        "dateModified": "2026-12-09",
         "inLanguage": "en",
         "isPartOf": {
           "@type": "CollectionPage",
@@ -255,17 +255,17 @@
           <table class="checks">
             <thead><tr><th scope="col">Component</th><th scope="col">Points</th><th scope="col">How the points are earned</th></tr></thead>
             <tbody>
-            <tr><td>Structural checks</td><td>56</td><td>8 points for each of the seven graded checks</td></tr>
-            <tr><td>Description length</td><td>5</td><td>5 for 150–600 characters; 3 for 100–900; 1 for 50–1,024</td></tr>
-            <tr><td>Boundary clause</td><td>4</td><td>4 when the description says when not to use the skill (“Not for …”, “Do not use …”, “Use … instead”)</td></tr>
-            <tr><td>Example request</td><td>3</td><td>3 when the description quotes an example request (3–60 characters in quotation marks)</td></tr>
-            <tr><td>Instruction depth</td><td>7</td><td>7 for a SKILL.md body of 500–3,000 words; 4 for 250–4,500; 1 for 100 or more</td></tr>
-            <tr><td>Reference files</td><td>3</td><td>3 when the skill folder ships a references/, reference/ or docs/ folder</td></tr>
-            <tr><td>Bundled scripts</td><td>2</td><td>2 when the skill folder ships a scripts/ folder</td></tr>
-            <tr><td>Recent maintenance</td><td>9</td><td>9 for a repository commit within 30 days of the snapshot; 6 within 90; 3 within 180; 1 within 365</td></tr>
-            <tr><td>Curated-list citations</td><td>7</td><td>7 for a repository cited by four or more curated lists; 4 for three; 3 for two; 1 for one</td></tr>
-            <tr><td>Tool permissions declared</td><td>2</td><td>2 when the frontmatter declares allowed-tools</td></tr>
-            <tr><td>Compatibility declared</td><td>2</td><td>2 when the frontmatter declares compatibility</td></tr>
+            <tr><td>Structural checks</td><td>67</td><td>18 for valid frontmatter, plus 7 for each of the seven graded checks</td></tr>
+            <tr><td>Description length</td><td>5</td><td>5 for 50–1,024 characters; 3 for 20 or more</td></tr>
+            <tr><td>Boundary clause</td><td>3</td><td>3 when the description says when not to use the skill (“Not for …”, “Do not use …”, “Use … instead”)</td></tr>
+            <tr><td>Example request</td><td>2</td><td>2 when the description quotes an example request (3–60 characters in quotation marks)</td></tr>
+            <tr><td>Instruction depth</td><td>7</td><td>7 for a SKILL.md body of 100 words or more; 3 below that</td></tr>
+            <tr><td>Reference files</td><td>1</td><td>1 when the skill folder ships a references/, reference/ or docs/ folder</td></tr>
+            <tr><td>Bundled scripts</td><td>1</td><td>1 when the skill folder ships a scripts/ folder</td></tr>
+            <tr><td>Recent maintenance</td><td>8</td><td>8 for a repository commit within 90 days of the snapshot; 6 within 365; 4 otherwise</td></tr>
+            <tr><td>Curated-list citations</td><td>4</td><td>4 for a repository cited by a curated list; 2 otherwise</td></tr>
+            <tr><td>Tool permissions declared</td><td>1</td><td>1 when the frontmatter declares allowed-tools</td></tr>
+            <tr><td>Compatibility declared</td><td>1</td><td>1 when the frontmatter declares compatibility</td></tr>
             </tbody>
           </table>
         </div>
@@ -275,14 +275,14 @@
           <table class="checks">
             <thead><tr><th scope="col">Grade</th><th scope="col">Score</th><th scope="col">Listed skills</th></tr></thead>
             <tbody>
-            <tr><td><span class="grade grade-a">A</span></td><td>90–99</td><td>200</td></tr>
-            <tr><td><span class="grade grade-b">B</span></td><td>80–89</td><td>1,630</td></tr>
-            <tr><td><span class="grade grade-c">C</span></td><td>70–79</td><td>1,399</td></tr>
-            <tr><td><span class="grade grade-d">D</span></td><td>0–69</td><td>748</td></tr>
+            <tr><td><span class="grade grade-a">A</span></td><td>90–99</td><td>2,433</td></tr>
+            <tr><td><span class="grade grade-b">B</span></td><td>80–89</td><td>1,503</td></tr>
+            <tr><td><span class="grade grade-c">C</span></td><td>70–79</td><td>41</td></tr>
+            <tr><td><span class="grade grade-d">D</span></td><td>0–69</td><td>0</td></tr>
             </tbody>
           </table>
         </div>
-        <p>Across 3,977 listed skills, the highest score is 96 and the median is 79. 12 listed skills score 96–99, and 1,830 score 80–99 and carry the quality shields. Failed required frontmatter receives grade F and is not listed.</p>
+        <p>Across 3,977 listed skills, the highest score is 99 and the median is 91. 321 listed skills score 96–99, and 3,936 score 80–99 and carry the quality shields. Failed required frontmatter receives grade F and is not listed.</p>
         <p>The score measures the recorded SKILL.md structure and description, instruction depth, bundled files, license declaration, maintenance and citation evidence. It does not measure runtime performance. Frontmatter is a separate required gate; a declared license and all listing-policy rules still apply.</p>
         <h3>Security scan status is separate</h3>
         <p>External directory skills are marked <b>not scanned</b>. The HOL/Cisco CI scanners run on Suede’s own repository; their results do not certify the external repositories listed here. The shields’ “Suede Certified” label refers to the published structural quality check. A security result needs its own per-skill scan evidence.</p>

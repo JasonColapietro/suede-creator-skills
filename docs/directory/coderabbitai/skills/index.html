@@ -30,7 +30,7 @@
         "name": "coderabbitai/skills Agent Skills (2) | Suede",
         "description": "2 agent skills from coderabbitai/skills, including code-review, autofix. Install steps, Suede Skill Check grades and a README badge.",
         "url": "https://skills.suedeai.ai/directory/coderabbitai/skills/",
-        "dateModified": "2026-12-06",
+        "dateModified": "2026-12-09",
         "isPartOf": {
           "@type": "CollectionPage",
           "@id": "https://skills.suedeai.ai/directory/#directory",
@@ -207,7 +207,7 @@
       </section>
       <section class="panel" id="collection-overview" aria-labelledby="collection-overview-title">
         <h2 id="collection-overview-title">What this collection offers</h2>
-        <p>2 listed skills; recorded scores 70–83/100. 1 full review with separate installation details. Scores describe the saved source snapshot, using the <a href="../../methodology/#score">Suede Skill Check</a>.</p>
+        <p>2 listed skills; recorded scores 84–92/100. 1 full review with separate installation details. Scores describe the saved source snapshot, using the <a href="../../methodology/#score">Suede Skill Check</a>.</p>
         <p>Coverage: <a href="../../code-review-quality/">Code Review and Code Quality</a> (2).</p>
         <p class="muted">Snapshot: <time datetime="2026-10-22">October 22, 2026</time>. The checks measure published files, documentation and maintenance signals. Security scan: not scanned; this is not a runtime test.</p>
         <p><a href="#choose-skill">Choose a skill</a> · <a href="#collection-install">Install and verify</a> · <a href="#skills-title">All listed skills</a> · <a href="#collection-compare">Compare collections</a></p>
@@ -218,25 +218,25 @@
         <h2 id="choose-skill-title">Choose a skill for your task</h2>
         <p>Every listed skill in this collection is explained below. Task descriptions come from the publisher; score explanations come from the saved report.</p>
         <article class="collection-choice" id="choice-code-review">
-          <h3>code-review <span class="grade grade-b">83/100 · B</span></h3>
+          <h3>code-review <span class="grade grade-a">92/100 · A</span></h3>
           <p><b>Publisher's task description:</b> Run CodeRabbit CLI reviews, retrieve saved local or GitHub PR fix prompts, and interpret CodeRabbit authentication and review output. Use for CodeRabbit review commands, committed/uncommitted or directory scopes, and CodeRabbit runbooks. Default code-review skill: also trigger for explicit code/PR/quality/security review requests or when a review is needed.</p>
           <p>960 words in SKILL.md; 3 bundled files; includes reference material. <a href="https://github.com/coderabbitai/skills/blob/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/skills/code-review/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/4); curated-list citations (3/7).</p>
+          <p><b>Score evidence:</b> Full points for structural checks, recent maintenance and instruction depth. Largest point gaps: boundary clause (0/3); example request (0/2).</p>
           <details><summary>See all score components for code-review</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>56 of 56</td></tr>
+            <tr><th scope="row">Structural checks</th><td>67 of 67</td></tr>
             <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>3 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>9 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>3 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>1 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
             </tbody>
           </table>
         </div>
@@ -249,25 +249,25 @@
           <p><a href="code-review/report.json" download>Download code-review score report</a> · <a href="code-review/">Read the full code-review review and install guide</a></p>
         </article>
         <article class="collection-choice" id="choice-autofix">
-          <h3>autofix <span class="grade grade-c">70/100 · C</span></h3>
+          <h3>autofix <span class="grade grade-b">84/100 · B</span></h3>
           <p><b>Publisher's task description:</b> Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts directly</p>
           <p>1,658 words in SKILL.md; 2 bundled files. <a href="https://github.com/coderabbitai/skills/blob/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/skills/autofix/SKILL.md" target="_blank" rel="noopener">Read the assessed SKILL.md</a>.</p>
-          <p><b>Score evidence:</b> Full points for recent maintenance and instruction depth. Largest point gaps: structural checks (48/56); boundary clause (0/4).</p>
+          <p><b>Score evidence:</b> Full points for recent maintenance, instruction depth and description length. Largest point gaps: structural checks (60/67); boundary clause (0/3).</p>
           <details><summary>See all score components for autofix</summary>
         <div class="table-wrap">
           <table class="facts">
             <tbody>
-            <tr><th scope="row">Structural checks</th><td>48 of 56</td></tr>
-            <tr><th scope="row">Description length</th><td>3 of 5</td></tr>
-            <tr><th scope="row">Boundary clause</th><td>0 of 4</td></tr>
-            <tr><th scope="row">Example request</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Structural checks</th><td>60 of 67</td></tr>
+            <tr><th scope="row">Description length</th><td>5 of 5</td></tr>
+            <tr><th scope="row">Boundary clause</th><td>0 of 3</td></tr>
+            <tr><th scope="row">Example request</th><td>0 of 2</td></tr>
             <tr><th scope="row">Instruction depth</th><td>7 of 7</td></tr>
-            <tr><th scope="row">Reference files</th><td>0 of 3</td></tr>
-            <tr><th scope="row">Bundled scripts</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Recent maintenance</th><td>9 of 9</td></tr>
-            <tr><th scope="row">Curated-list citations</th><td>3 of 7</td></tr>
-            <tr><th scope="row">Tool permissions declared</th><td>0 of 2</td></tr>
-            <tr><th scope="row">Compatibility declared</th><td>0 of 2</td></tr>
+            <tr><th scope="row">Reference files</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Bundled scripts</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Recent maintenance</th><td>8 of 8</td></tr>
+            <tr><th scope="row">Curated-list citations</th><td>4 of 4</td></tr>
+            <tr><th scope="row">Tool permissions declared</th><td>0 of 1</td></tr>
+            <tr><th scope="row">Compatibility declared</th><td>0 of 1</td></tr>
             </tbody>
           </table>
         </div>
@@ -298,8 +298,13 @@
           <table class="skill-table" id="repo-skills" data-filter-group="repo-skills">
             <thead><tr><th scope="col">Skill</th><th scope="col">Category</th><th scope="col">What it does</th></tr></thead>
             <tbody>
-            <tr id="code-review" data-id="coderabbitai/skills/code-review" data-name="code-review" data-score="83" data-updated="2026-10-14" data-listed="2026-10-19" data-cited="2" data-lane="free-open-source" data-flags="official full-page badge-eligible references no-setup" data-featured="1"><td class="name"><a href="code-review/">code-review</a> <span class="grade grade-b" title="Suede Skill Check: 83/100, grade B">83/100 · B</span></td><td class="meta"><a href="../../code-review-quality/">Code quality</a></td><td class="desc"><p><a href="code-review/#badge">Get badges</a></p>Runs CodeRabbit CLI reviews, retrieves saved local or GitHub PR fix prompts, and interprets CodeRabbit authentication and review output.<p class="row-report"><a href="code-review/report.json" download="code-review-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Fcoderabbitai%2Fskills&amp;skill-scope=code-review&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fcoderabbitai%2Fskills%2Fcode-review%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fcoderabbitai%2Fskills%2Fcode-review%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
-            <tr id="autofix" data-id="coderabbitai/skills/autofix" data-name="autofix" data-score="70" data-updated="2026-10-14" data-listed="2026-10-19" data-cited="2" data-lane="free-open-source" data-flags="official" data-featured="0"><td class="name"><a href="https://github.com/coderabbitai/skills/tree/main/skills/autofix" target="_blank" rel="noopener">autofix</a> <span class="grade grade-c" title="Suede Skill Check: 70/100, grade C">70/100 · C</span></td><td class="meta"><a href="../../code-review-quality/">Code quality</a></td><td class="desc"><p><a href="../../submit/#improve">Improve this score</a></p>Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts directly<p class="row-report"><a href="autofix/report.json" download="autofix-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Fcoderabbitai%2Fskills&amp;skill-scope=autofix&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fcoderabbitai%2Fskills%2F%23autofix%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fcoderabbitai%2Fskills%2Fautofix%2Freport.json%0ASnapshot%3A+2026-10-22+%28b7508eadb052481cbf77760fdc5abc51%29%3B+methodology%3A+graded-v2%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="code-review" data-id="coderabbitai/skills/code-review" data-name="code-review" data-score="92" data-updated="2026-10-14" data-listed="2026-10-19" data-cited="2" data-lane="free-open-source" data-flags="official full-page badge-eligible references no-setup" data-featured="1"><td class="name"><a href="code-review/">code-review</a> <span class="grade grade-a" title="Suede Skill Check: 92/100, grade A">92/100 · A</span></td><td class="meta"><a href="../../code-review-quality/">Code quality</a></td><td class="desc"><p><a href="code-review/#badge">Get badges</a></p>Runs CodeRabbit CLI reviews, retrieves saved local or GitHub PR fix prompts, and interprets CodeRabbit authentication and review output.<p class="row-report"><a href="code-review/report.json" download="code-review-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Fcoderabbitai%2Fskills&amp;skill-scope=code-review&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fcoderabbitai%2Fskills%2Fcode-review%2F%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fcoderabbitai%2Fskills%2Fcode-review%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
+            <tr id="autofix" data-id="coderabbitai/skills/autofix" data-name="autofix" data-score="84" data-updated="2026-10-14" data-listed="2026-10-19" data-cited="2" data-lane="free-open-source" data-flags="official badge-eligible" data-featured="0"><td class="name"><a href="https://github.com/coderabbitai/skills/tree/main/skills/autofix" target="_blank" rel="noopener">autofix</a> <span class="grade grade-b" title="Suede Skill Check: 84/100, grade B">84/100 · B</span></td><td class="meta"><a href="../../code-review-quality/">Code quality</a></td><td class="desc"><details class="row-badges"><summary>Get badges</summary><div class="shield-pair"><a href="https://skills.suedeai.ai/directory/coderabbitai/skills/#autofix"><img src="/directory/coderabbitai/skills/autofix/score.svg" alt="Suede Skill Check: 84/100" width="160" height="175" loading="lazy"></a><a href="https://skills.suedeai.ai/directory/coderabbitai/skills/#autofix"><img src="/directory/coderabbitai/skills/autofix/badge.svg" alt="Suede Skill Check: Grade B" width="160" height="175" loading="lazy"></a></div>
+        <p>Choose the numeric badge, the letter badge, or both. Each links to this skill’s Suede listing; either valid linked badge can qualify for the feature offer.</p>
+        <div class="snippet"><div class="snippet-head"><span>Website HTML</span><button type="button" class="snippet-copy" data-copy-target="badge-autofix-html">Copy both badges</button></div><pre><code id="badge-autofix-html">&lt;a href=&quot;https://skills.suedeai.ai/directory/coderabbitai/skills/#autofix&quot;&gt;&lt;img src=&quot;https://skills.suedeai.ai/directory/coderabbitai/skills/autofix/score.svg&quot; alt=&quot;Suede Skill Check: 84/100&quot; width=&quot;160&quot; height=&quot;175&quot;&gt;&lt;/a&gt;
+&lt;a href=&quot;https://skills.suedeai.ai/directory/coderabbitai/skills/#autofix&quot;&gt;&lt;img src=&quot;https://skills.suedeai.ai/directory/coderabbitai/skills/autofix/badge.svg&quot; alt=&quot;Suede Skill Check: Grade B&quot; width=&quot;160&quot; height=&quot;175&quot;&gt;&lt;/a&gt;</code></pre></div>
+        <div class="snippet"><div class="snippet-head"><span>README Markdown</span><button type="button" class="snippet-copy" data-copy-target="badge-autofix-md">Copy both badges</button></div><pre><code id="badge-autofix-md">[![Suede Skill Check: 84/100](https://skills.suedeai.ai/directory/coderabbitai/skills/autofix/score.svg)](https://skills.suedeai.ai/directory/coderabbitai/skills/#autofix)
+[![Suede Skill Check: Grade B](https://skills.suedeai.ai/directory/coderabbitai/skills/autofix/badge.svg)](https://skills.suedeai.ai/directory/coderabbitai/skills/#autofix)</code></pre></div></details>Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts directly<p class="row-report"><a href="autofix/report.json" download="autofix-suede-report-2026-10-22.json">Download report</a> · <a href="https://github.com/JasonColapietro/suede-creator-skills/issues/new?template=directory-listing.yml&amp;request=Recheck+my+updated+skill&amp;repository=https%3A%2F%2Fgithub.com%2Fcoderabbitai%2Fskills&amp;skill-scope=autofix&amp;details=Listing%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fcoderabbitai%2Fskills%2F%23autofix%0APrevious+report%3A+https%3A%2F%2Fskills.suedeai.ai%2Fdirectory%2Fcoderabbitai%2Fskills%2Fautofix%2Freport.json%0ASnapshot%3A+2026-10-22+%2879555903eb4a441fab52216d0f716499%29%3B+methodology%3A+graded-v3%0A%0AUpdated+source+commit+or+PR%3A%0AChanges+to+review%3A%0A" target="_blank" rel="noopener">Request a fresh review</a></p></td></tr>
             </tbody>
           </table>
         </div>

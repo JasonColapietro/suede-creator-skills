@@ -6,9 +6,9 @@
 
 Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an agent the libraries and procedures to read, create and edit office documents that open cleanly in the apps people use.
 
-**55 accepted skills · 22 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v2** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**55 accepted skills · 22 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
-**Compare on the 0–99 quality scale:** this category’s verified scores span **53–91 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=documents-office&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
+**Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=documents-office&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
 [Read the score and license key](../README.md#read-a-listing). Descriptions are saved summaries or excerpts; full details and setup are on each Suede listing.
 
@@ -46,7 +46,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/anthropics/claude-plugins-official) · Publisher: [anthropics](https://github.com/anthropics) · [Suede listing](https://skills.suedeai.ai/directory/anthropics/claude-plugins-official/)
 
-- **84/100 · B** · [math-olympiad](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/math-olympiad/skills/math-olympiad/SKILL.md): Solve competition math problems (IMO, Putnam, USAMO, AIME) with adversarial verification that catches the errors self-verification misses. [Suede](https://skills.suedeai.ai/directory/anthropics/claude-plugins-official/#math-olympiad)
+- **95/100 · A** · [math-olympiad](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/math-olympiad/skills/math-olympiad/SKILL.md): Solve competition math problems (IMO, Putnam, USAMO, AIME) with adversarial verification that catches the errors self-verification misses. [Suede](https://skills.suedeai.ai/directory/anthropics/claude-plugins-official/#math-olympiad)
 
 <a id="anthropics--skills"></a>
 
@@ -54,10 +54,10 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/anthropics/skills) · Publisher: [anthropics](https://github.com/anthropics) · [Suede listing](https://skills.suedeai.ai/directory/anthropics/skills/)
 
-- **91/100 · A** · [docx](https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md): Creates, reads, edits, and manipulates Word documents and templates, including formatting, tables of contents, tracked changes, comments, images, and find-and-replace. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/docx/) · License: Proprietary (review terms)
-- **87/100 · B** · [pptx](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md): Creates, reads, edits, and combines PowerPoint decks and templates, including speaker notes, comments, and layouts, for any task involving a .pptx or .potx file. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/pptx/) · License: Proprietary (review terms)
-- **86/100 · B** · [pdf](https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md): Handles PDF tasks including extracting text and tables, merging, splitting, watermarking, creating PDFs, filling forms, extracting images, and running OCR on scanned files. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/pdf/) · License: Proprietary (review terms)
-- **85/100 · B** · [xlsx](https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md): Opens, edits, creates, and converts spreadsheet files such as .xlsx and .csv, including formulas, formatting, charts, and cleaning messy tabular data. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/xlsx/) · License: Proprietary (review terms)
+- **97/100 · A** · [docx](https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md): Creates, reads, edits, and manipulates Word documents and templates, including formatting, tables of contents, tracked changes, comments, images, and find-and-replace. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/docx/) · License: Proprietary (review terms)
+- **94/100 · A** · [pptx](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md): Creates, reads, edits, and combines PowerPoint decks and templates, including speaker notes, comments, and layouts, for any task involving a .pptx or .potx file. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/pptx/) · License: Proprietary (review terms)
+- **94/100 · A** · [xlsx](https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md): Opens, edits, creates, and converts spreadsheet files such as .xlsx and .csv, including formulas, formatting, charts, and cleaning messy tabular data. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/xlsx/) · License: Proprietary (review terms)
+- **92/100 · A** · [pdf](https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md): Handles PDF tasks including extracting text and tables, merging, splitting, watermarking, creating PDFs, filling forms, extracting images, and running OCR on scanned files. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/pdf/) · License: Proprietary (review terms)
 
 <a id="firecrawl--skills"></a>
 
@@ -65,7 +65,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/firecrawl/skills) · Publisher: [firecrawl](https://github.com/firecrawl) · [Suede listing](https://skills.suedeai.ai/directory/firecrawl/skills/)
 
-- **71/100 · C** · [firecrawl-parse](https://github.com/firecrawl/skills/blob/main/skills/core/firecrawl-parse/SKILL.md): Convert a local file (PDF, DOCX, XLSX, HTML, …) to markdown, or answer questions about its content. [Suede](https://skills.suedeai.ai/directory/firecrawl/skills/#firecrawl-parse)
+- **90/100 · A** · [firecrawl-parse](https://github.com/firecrawl/skills/blob/main/skills/core/firecrawl-parse/SKILL.md): Convert a local file (PDF, DOCX, XLSX, HTML, …) to markdown, or answer questions about its content. [Suede](https://skills.suedeai.ai/directory/firecrawl/skills/#firecrawl-parse)
 
 <a id="garrytan--gstack"></a>
 
@@ -73,7 +73,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/garrytan/gstack) · Publisher: [garrytan](https://github.com/garrytan) · [Suede listing](https://skills.suedeai.ai/directory/garrytan/gstack/)
 
-- **70/100 · C** · [make-pdf](https://github.com/garrytan/gstack/blob/main/make-pdf/SKILL.md): Turn any markdown file into a publication-quality PDF. (gstack) [Suede](https://skills.suedeai.ai/directory/garrytan/gstack/#make-pdf)
+- **85/100 · B** · [make-pdf](https://github.com/garrytan/gstack/blob/main/make-pdf/SKILL.md): Turn any markdown file into a publication-quality PDF. (gstack) [Suede](https://skills.suedeai.ai/directory/garrytan/gstack/#make-pdf)
 
 <a id="getsentry--skills"></a>
 
@@ -81,7 +81,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/getsentry/skills) · Publisher: [getsentry](https://github.com/getsentry) · [Suede listing](https://skills.suedeai.ai/directory/getsentry/skills/)
 
-- **84/100 · B** · [presentation-creator](https://github.com/getsentry/skills/blob/main/skills/presentation-creator/SKILL.md): Creates data-driven presentation slides with React, Vite, and Recharts in Sentry branding, scaffolding a slide-based app with charts, animations, and single-file HTML output. [Suede](https://skills.suedeai.ai/directory/getsentry/skills/presentation-creator/)
+- **94/100 · A** · [presentation-creator](https://github.com/getsentry/skills/blob/main/skills/presentation-creator/SKILL.md): Creates data-driven presentation slides with React, Vite, and Recharts in Sentry branding, scaffolding a slide-based app with charts, animations, and single-file HTML output. [Suede](https://skills.suedeai.ai/directory/getsentry/skills/presentation-creator/)
 
 <a id="github--awesome-copilot"></a>
 
@@ -89,17 +89,17 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/github/awesome-copilot) · Publisher: [github](https://github.com/github) · [Suede listing](https://skills.suedeai.ai/directory/github/awesome-copilot/)
 
-- **81/100 · B** · [convert-excel-to-md](https://github.com/github/awesome-copilot/blob/main/skills/convert-excel-to-md/SKILL.md): Converts Excel (.xlsx) workbooks into Markdown so their contents can be accurately analyzed, summarized, searched, or extracted from. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#convert-excel-to-md)
-- **81/100 · B** · [convert-pdf-to-md](https://github.com/github/awesome-copilot/blob/main/skills/convert-pdf-to-md/SKILL.md): Converts PDF (.pdf) documents into Markdown so their contents can be accurately analyzed, summarized, searched, or extracted from. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#convert-pdf-to-md)
-- **81/100 · B** · [convert-word-to-md](https://github.com/github/awesome-copilot/blob/main/skills/convert-word-to-md/SKILL.md): Converts Word (.docx) documents into Markdown so their contents can be accurately analyzed, summarized, searched, or extracted from. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#convert-word-to-md)
-- **80/100 · B** · [pdftk-server](https://github.com/github/awesome-copilot/blob/main/skills/pdftk-server/SKILL.md): Skill for using the command-line tool pdftk (PDFtk Server) for working with PDF files. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#pdftk-server)
-- **79/100 · C** · [publish-to-pages](https://github.com/github/awesome-copilot/blob/main/skills/publish-to-pages/SKILL.md): Publish presentations and web content to GitHub Pages. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#publish-to-pages)
-- **77/100 · C** · [eyeball](https://github.com/github/awesome-copilot/blob/main/skills/eyeball/SKILL.md): Document analysis with inline source screenshots. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#eyeball)
-- **77/100 · C** · [lean-comments](https://github.com/github/awesome-copilot/blob/main/skills/lean-comments/SKILL.md): Audits, writes, and refines maintained first-party source-code comments and declaration-level documentation across languages. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#lean-comments)
-- **69/100 · D** · [exam-ready](https://github.com/github/awesome-copilot/blob/main/skills/exam-ready/SKILL.md): Activate this skill when a student provides study material (PDF or pasted notes) and a syllabus, and wants to prepare for an exam. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#exam-ready)
-- **66/100 · D** · [md-to-docx](https://github.com/github/awesome-copilot/blob/main/skills/md-to-docx/SKILL.md): Convert Markdown files to professionally formatted Word (.docx) documents with embedded PNG images — pure JavaScript, no external tools required [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#md-to-docx)
-- **65/100 · D** · [doc-and-modernize](https://github.com/github/awesome-copilot/blob/main/skills/doc-and-modernize/SKILL.md): Two related workflows for a locally-cloned codebase, in one skill. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#doc-and-modernize)
-- **64/100 · D** · [drawio](https://github.com/github/awesome-copilot/blob/main/skills/drawio/SKILL.md): Generate draw.io diagrams as .drawio files and export to PNG/SVG/PDF with embedded XML [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#drawio)
+- **93/100 · A** · [convert-excel-to-md](https://github.com/github/awesome-copilot/blob/main/skills/convert-excel-to-md/SKILL.md): Converts Excel (.xlsx) workbooks into Markdown so their contents can be accurately analyzed, summarized, searched, or extracted from. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#convert-excel-to-md)
+- **93/100 · A** · [convert-pdf-to-md](https://github.com/github/awesome-copilot/blob/main/skills/convert-pdf-to-md/SKILL.md): Converts PDF (.pdf) documents into Markdown so their contents can be accurately analyzed, summarized, searched, or extracted from. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#convert-pdf-to-md)
+- **93/100 · A** · [convert-word-to-md](https://github.com/github/awesome-copilot/blob/main/skills/convert-word-to-md/SKILL.md): Converts Word (.docx) documents into Markdown so their contents can be accurately analyzed, summarized, searched, or extracted from. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#convert-word-to-md)
+- **90/100 · A** · [pdftk-server](https://github.com/github/awesome-copilot/blob/main/skills/pdftk-server/SKILL.md): Skill for using the command-line tool pdftk (PDFtk Server) for working with PDF files. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#pdftk-server)
+- **90/100 · A** · [publish-to-pages](https://github.com/github/awesome-copilot/blob/main/skills/publish-to-pages/SKILL.md): Publish presentations and web content to GitHub Pages. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#publish-to-pages)
+- **89/100 · B** · [eyeball](https://github.com/github/awesome-copilot/blob/main/skills/eyeball/SKILL.md): Document analysis with inline source screenshots. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#eyeball)
+- **89/100 · B** · [lean-comments](https://github.com/github/awesome-copilot/blob/main/skills/lean-comments/SKILL.md): Audits, writes, and refines maintained first-party source-code comments and declaration-level documentation across languages. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#lean-comments)
+- **85/100 · B** · [doc-and-modernize](https://github.com/github/awesome-copilot/blob/main/skills/doc-and-modernize/SKILL.md): Two related workflows for a locally-cloned codebase, in one skill. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#doc-and-modernize)
+- **83/100 · B** · [drawio](https://github.com/github/awesome-copilot/blob/main/skills/drawio/SKILL.md): Generate draw.io diagrams as .drawio files and export to PNG/SVG/PDF with embedded XML [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#drawio)
+- **83/100 · B** · [md-to-docx](https://github.com/github/awesome-copilot/blob/main/skills/md-to-docx/SKILL.md): Convert Markdown files to professionally formatted Word (.docx) documents with embedded PNG images — pure JavaScript, no external tools required [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#md-to-docx)
+- **82/100 · B** · [exam-ready](https://github.com/github/awesome-copilot/blob/main/skills/exam-ready/SKILL.md): Activate this skill when a student provides study material (PDF or pasted notes) and a syllabus, and wants to prepare for an exam. [Suede](https://skills.suedeai.ai/directory/github/awesome-copilot/#exam-ready)
 
 <a id="googleworkspace--cli"></a>
 
@@ -107,14 +107,14 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/googleworkspace/cli) · Publisher: [googleworkspace](https://github.com/googleworkspace) · [Suede listing](https://skills.suedeai.ai/directory/googleworkspace/cli/)
 
-- **54/100 · D** · [recipe-create-doc-from-template](https://github.com/googleworkspace/cli/blob/main/skills/recipe-create-doc-from-template/SKILL.md): Copy a Google Docs template, fill in content, and share with collaborators. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-create-doc-from-template)
-- **54/100 · D** · [recipe-create-expense-tracker](https://github.com/googleworkspace/cli/blob/main/skills/recipe-create-expense-tracker/SKILL.md): Set up a Google Sheets spreadsheet for tracking expenses with headers and initial entries. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-create-expense-tracker)
-- **54/100 · D** · [recipe-generate-report-from-sheet](https://github.com/googleworkspace/cli/blob/main/skills/recipe-generate-report-from-sheet/SKILL.md): Read data from a Google Sheet and create a formatted Google Docs report. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-generate-report-from-sheet)
-- **53/100 · D** · [recipe-backup-sheet-as-csv](https://github.com/googleworkspace/cli/blob/main/skills/recipe-backup-sheet-as-csv/SKILL.md): Export a Google Sheets spreadsheet as a CSV file for local backup or processing. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-backup-sheet-as-csv)
-- **53/100 · D** · [recipe-compare-sheet-tabs](https://github.com/googleworkspace/cli/blob/main/skills/recipe-compare-sheet-tabs/SKILL.md): Read data from two tabs in a Google Sheet to compare and identify differences. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-compare-sheet-tabs)
-- **53/100 · D** · [recipe-copy-sheet-for-new-month](https://github.com/googleworkspace/cli/blob/main/skills/recipe-copy-sheet-for-new-month/SKILL.md): Duplicate a Google Sheets template tab for a new month of tracking. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-copy-sheet-for-new-month)
-- **53/100 · D** · [recipe-create-feedback-form](https://github.com/googleworkspace/cli/blob/main/skills/recipe-create-feedback-form/SKILL.md): Create a Google Form for feedback and share it via Gmail. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-create-feedback-form)
-- **53/100 · D** · [recipe-create-presentation](https://github.com/googleworkspace/cli/blob/main/skills/recipe-create-presentation/SKILL.md): Create a new Google Slides presentation and add initial slides. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-create-presentation)
+- **82/100 · B** · [recipe-create-doc-from-template](https://github.com/googleworkspace/cli/blob/main/skills/recipe-create-doc-from-template/SKILL.md): Copy a Google Docs template, fill in content, and share with collaborators. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-create-doc-from-template)
+- **82/100 · B** · [recipe-create-expense-tracker](https://github.com/googleworkspace/cli/blob/main/skills/recipe-create-expense-tracker/SKILL.md): Set up a Google Sheets spreadsheet for tracking expenses with headers and initial entries. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-create-expense-tracker)
+- **82/100 · B** · [recipe-generate-report-from-sheet](https://github.com/googleworkspace/cli/blob/main/skills/recipe-generate-report-from-sheet/SKILL.md): Read data from a Google Sheet and create a formatted Google Docs report. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-generate-report-from-sheet)
+- **78/100 · C** · [recipe-backup-sheet-as-csv](https://github.com/googleworkspace/cli/blob/main/skills/recipe-backup-sheet-as-csv/SKILL.md): Export a Google Sheets spreadsheet as a CSV file for local backup or processing. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-backup-sheet-as-csv)
+- **78/100 · C** · [recipe-compare-sheet-tabs](https://github.com/googleworkspace/cli/blob/main/skills/recipe-compare-sheet-tabs/SKILL.md): Read data from two tabs in a Google Sheet to compare and identify differences. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-compare-sheet-tabs)
+- **78/100 · C** · [recipe-copy-sheet-for-new-month](https://github.com/googleworkspace/cli/blob/main/skills/recipe-copy-sheet-for-new-month/SKILL.md): Duplicate a Google Sheets template tab for a new month of tracking. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-copy-sheet-for-new-month)
+- **78/100 · C** · [recipe-create-feedback-form](https://github.com/googleworkspace/cli/blob/main/skills/recipe-create-feedback-form/SKILL.md): Create a Google Form for feedback and share it via Gmail. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-create-feedback-form)
+- **78/100 · C** · [recipe-create-presentation](https://github.com/googleworkspace/cli/blob/main/skills/recipe-create-presentation/SKILL.md): Create a new Google Slides presentation and add initial slides. [Suede](https://skills.suedeai.ai/directory/googleworkspace/cli/#recipe-create-presentation)
 
 <a id="gooseworks-ai--goose-skills"></a>
 
@@ -122,7 +122,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/gooseworks-ai/goose-skills) · Publisher: [gooseworks-ai](https://github.com/gooseworks-ai) · [Suede listing](https://skills.suedeai.ai/directory/gooseworks-ai/goose-skills/)
 
-- **66/100 · D** · [pdf-processor](https://github.com/gooseworks-ai/goose-skills/blob/main/skills/research-tools/capabilities/pdf-processor/SKILL.md): Process PDFs - extract text, tables, and structured data from documents [Suede](https://skills.suedeai.ai/directory/gooseworks-ai/goose-skills/#pdf-processor)
+- **84/100 · B** · [pdf-processor](https://github.com/gooseworks-ai/goose-skills/blob/main/skills/research-tools/capabilities/pdf-processor/SKILL.md): Process PDFs - extract text, tables, and structured data from documents [Suede](https://skills.suedeai.ai/directory/gooseworks-ai/goose-skills/#pdf-processor)
 
 <a id="infrasity-labs--dev-gtm-claude-skills"></a>
 
@@ -130,7 +130,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/infrasity-labs/dev-gtm-claude-skills) · Publisher: [infrasity-labs](https://github.com/infrasity-labs) · [Suede listing](https://skills.suedeai.ai/directory/infrasity-labs/dev-gtm-claude-skills/)
 
-- **59/100 · D** · [presentation-deck](https://github.com/infrasity-labs/dev-gtm-claude-skills/blob/main/product-designers/presentation-deck/SKILL.md): Structure compelling design presentations for stakeholders, reviews, and showcases. [Suede](https://skills.suedeai.ai/directory/infrasity-labs/dev-gtm-claude-skills/#presentation-deck)
+- **82/100 · B** · [presentation-deck](https://github.com/infrasity-labs/dev-gtm-claude-skills/blob/main/product-designers/presentation-deck/SKILL.md): Structure compelling design presentations for stakeholders, reviews, and showcases. [Suede](https://skills.suedeai.ai/directory/infrasity-labs/dev-gtm-claude-skills/#presentation-deck)
 
 <a id="k-dense-ai--claude-scientific-skills"></a>
 
@@ -138,10 +138,10 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/K-Dense-AI/claude-scientific-skills) · Publisher: [K-Dense-AI](https://github.com/K-Dense-AI) · [Suede listing](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/)
 
-- **89/100 · B** · [liteparse](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/liteparse/SKILL.md): Local document and PDF parsing that returns spatial text with bounding boxes. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#liteparse)
-- **81/100 · B** · [pptx-posters](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pptx-posters/SKILL.md): Creates and audits editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content and assets. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#pptx-posters)
-- **81/100 · B** · [scientific-slides](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scientific-slides/SKILL.md): Builds slide decks and presentations for research talks. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#scientific-slides)
-- **79/100 · C** · [markitdown](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/markitdown/SKILL.md): Converts heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#markitdown)
+- **95/100 · A** · [liteparse](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/liteparse/SKILL.md): Local document and PDF parsing that returns spatial text with bounding boxes. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#liteparse)
+- **88/100 · B** · [pptx-posters](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pptx-posters/SKILL.md): Creates and audits editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content and assets. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#pptx-posters)
+- **88/100 · B** · [scientific-slides](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scientific-slides/SKILL.md): Builds slide decks and presentations for research talks. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#scientific-slides)
+- **87/100 · B** · [markitdown](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/markitdown/SKILL.md): Converts heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#markitdown)
 
 <a id="mattpocock--skills"></a>
 
@@ -149,7 +149,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/mattpocock/skills) · Publisher: [mattpocock](https://github.com/mattpocock) · [Suede listing](https://skills.suedeai.ai/directory/mattpocock/skills/)
 
-- **70/100 · C** · [setup-matt-pocock-skills](https://github.com/mattpocock/skills/blob/main/skills/engineering/setup-matt-pocock-skills/SKILL.md): Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. [Suede](https://skills.suedeai.ai/directory/mattpocock/skills/#setup-matt-pocock-skills)
+- **84/100 · B** · [setup-matt-pocock-skills](https://github.com/mattpocock/skills/blob/main/skills/engineering/setup-matt-pocock-skills/SKILL.md): Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. [Suede](https://skills.suedeai.ai/directory/mattpocock/skills/#setup-matt-pocock-skills)
 
 <a id="mblode--agent-skills"></a>
 
@@ -157,7 +157,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/mblode/agent-skills) · Publisher: [mblode](https://github.com/mblode) · [Suede listing](https://skills.suedeai.ai/directory/mblode/agent-skills/)
 
-- **87/100 · B** · [presentation-creator](https://github.com/mblode/agent-skills/blob/main/skills/presentation-creator/SKILL.md): Builds decks with a story spine, house visual system, setting-specific density, and speaker notes. [Suede](https://skills.suedeai.ai/directory/mblode/agent-skills/#presentation-creator)
+- **94/100 · A** · [presentation-creator](https://github.com/mblode/agent-skills/blob/main/skills/presentation-creator/SKILL.md): Builds decks with a story spine, house visual system, setting-specific density, and speaker notes. [Suede](https://skills.suedeai.ai/directory/mblode/agent-skills/#presentation-creator)
 
 <a id="minimax-ai--skills"></a>
 
@@ -165,15 +165,15 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/MiniMax-AI/skills) · Publisher: [MiniMax-AI](https://github.com/MiniMax-AI) · [Suede listing](https://skills.suedeai.ai/directory/minimax-ai/skills/)
 
-- **76/100 · C** · [minimax-docx](https://github.com/MiniMax-AI/skills/blob/main/skills/minimax-docx/SKILL.md): Creates, edits, and formats Word DOCX documents with the OpenXML SDK for .NET, including filling existing documents and applying templates with XSD validation. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/minimax-docx/)
-- **76/100 · C** · [minimax-xlsx](https://github.com/MiniMax-AI/skills/blob/main/skills/minimax-xlsx/SKILL.md): Opens, creates, reads, analyzes, edits, and validates Excel and CSV spreadsheet files, including formula recalculation, editing without format loss, and financial formatting standards. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/minimax-xlsx/)
-- **73/100 · C** · [minimax-pdf](https://github.com/MiniMax-AI/skills/blob/main/skills/minimax-pdf/SKILL.md): Creates PDFs from scratch, fills in PDF form fields, and reformats existing documents when visual quality and design identity matter. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/minimax-pdf/)
-- **70/100 · C** · [color-font-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/color-font-skill/SKILL.md): Choose presentation-ready color palettes and font pairings for PPT/design tasks. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#color-font-skill)
-- **70/100 · C** · [design-style-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/design-style-skill/SKILL.md): Selects a consistent visual design system for PPT slides using Sharp, Soft, Rounded, or Pill radius and spacing style recipes. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/design-style-skill/)
-- **70/100 · C** · [ppt-editing-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/ppt-editing-skill/SKILL.md): Edit existing PowerPoint files or templates with XML-safe workflows. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#ppt-editing-skill) · License: Proprietary (review terms)
-- **70/100 · C** · [slide-making-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/slide-making-skill/SKILL.md): Implement single-slide PowerPoint pages with PptxGenJS. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#slide-making-skill)
-- **65/100 · D** · [pptx-generator](https://github.com/MiniMax-AI/skills/blob/main/skills/pptx-generator/SKILL.md): Generate, edit, and read PowerPoint presentations. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#pptx-generator)
-- **62/100 · D** · [ppt-orchestra-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/ppt-orchestra-skill/SKILL.md): Plan and orchestrate multi-slide PowerPoint creation from scratch. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#ppt-orchestra-skill) · License: Proprietary (review terms)
+- **93/100 · A** · [minimax-docx](https://github.com/MiniMax-AI/skills/blob/main/skills/minimax-docx/SKILL.md): Creates, edits, and formats Word DOCX documents with the OpenXML SDK for .NET, including filling existing documents and applying templates with XSD validation. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/minimax-docx/)
+- **93/100 · A** · [minimax-xlsx](https://github.com/MiniMax-AI/skills/blob/main/skills/minimax-xlsx/SKILL.md): Opens, creates, reads, analyzes, edits, and validates Excel and CSV spreadsheet files, including formula recalculation, editing without format loss, and financial formatting standards. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/minimax-xlsx/)
+- **92/100 · A** · [minimax-pdf](https://github.com/MiniMax-AI/skills/blob/main/skills/minimax-pdf/SKILL.md): Creates PDFs from scratch, fills in PDF form fields, and reformats existing documents when visual quality and design identity matter. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/minimax-pdf/)
+- **89/100 · B** · [color-font-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/color-font-skill/SKILL.md): Choose presentation-ready color palettes and font pairings for PPT/design tasks. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#color-font-skill)
+- **89/100 · B** · [design-style-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/design-style-skill/SKILL.md): Selects a consistent visual design system for PPT slides using Sharp, Soft, Rounded, or Pill radius and spacing style recipes. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/design-style-skill/)
+- **89/100 · B** · [ppt-editing-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/ppt-editing-skill/SKILL.md): Edit existing PowerPoint files or templates with XML-safe workflows. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#ppt-editing-skill) · License: Proprietary (review terms)
+- **89/100 · B** · [slide-making-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/slide-making-skill/SKILL.md): Implement single-slide PowerPoint pages with PptxGenJS. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#slide-making-skill)
+- **83/100 · B** · [pptx-generator](https://github.com/MiniMax-AI/skills/blob/main/skills/pptx-generator/SKILL.md): Generate, edit, and read PowerPoint presentations. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#pptx-generator)
+- **82/100 · B** · [ppt-orchestra-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/ppt-orchestra-skill/SKILL.md): Plan and orchestrate multi-slide PowerPoint creation from scratch. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#ppt-orchestra-skill) · License: Proprietary (review terms)
 
 <a id="nextlevelbuilder--ui-ux-pro-max-skill"></a>
 
@@ -181,7 +181,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · Publisher: [nextlevelbuilder](https://github.com/nextlevelbuilder) · [Suede listing](https://skills.suedeai.ai/directory/nextlevelbuilder/ui-ux-pro-max-skill/)
 
-- **65/100 · D** · [slides](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/slides/SKILL.md): Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. [Suede](https://skills.suedeai.ai/directory/nextlevelbuilder/ui-ux-pro-max-skill/#slides)
+- **85/100 · B** · [slides](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/slides/SKILL.md): Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. [Suede](https://skills.suedeai.ai/directory/nextlevelbuilder/ui-ux-pro-max-skill/#slides)
 
 <a id="openai--skills"></a>
 
@@ -189,7 +189,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/openai/skills) · Publisher: [openai](https://github.com/openai) · [Suede listing](https://skills.suedeai.ai/directory/openai/skills/)
 
-- **71/100 · C** · [pdf](https://github.com/openai/skills/blob/main/skills/.curated/pdf/SKILL.md): Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as \`reportlab\`, \`pdfplumber\`, and \`pypdf\` for generation and… [Suede](https://skills.suedeai.ai/directory/openai/skills/#pdf)
+- **89/100 · B** · [pdf](https://github.com/openai/skills/blob/main/skills/.curated/pdf/SKILL.md): Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as \`reportlab\`, \`pdfplumber\`, and \`pypdf\` for generation and… [Suede](https://skills.suedeai.ai/directory/openai/skills/#pdf)
 
 <a id="orchestra-research--ai-research-skills"></a>
 
@@ -197,7 +197,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/Orchestra-Research/AI-Research-SKILLs) · Publisher: [Orchestra-Research](https://github.com/Orchestra-Research) · [Suede listing](https://skills.suedeai.ai/directory/orchestra-research/ai-research-skills/)
 
-- **77/100 · C** · [presenting-conference-talks](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/20-ml-paper-writing/presenting-conference-talks/SKILL.md): Generates conference presentation slides (Beamer LaTeX PDF and editable PPTX) from a compiled paper with speaker notes and talk script. [Suede](https://skills.suedeai.ai/directory/orchestra-research/ai-research-skills/#presenting-conference-talks)
+- **90/100 · A** · [presenting-conference-talks](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/20-ml-paper-writing/presenting-conference-talks/SKILL.md): Generates conference presentation slides (Beamer LaTeX PDF and editable PPTX) from a compiled paper with speaker notes and talk script. [Suede](https://skills.suedeai.ai/directory/orchestra-research/ai-research-skills/#presenting-conference-talks)
 
 <a id="product-on-purpose--pm-skills"></a>
 
@@ -205,7 +205,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/product-on-purpose/pm-skills) · Publisher: [product-on-purpose](https://github.com/product-on-purpose) · [Suede listing](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/)
 
-- **75/100 · C** · [utility-slideshow-creator](https://github.com/product-on-purpose/pm-skills/blob/main/skills/utility-slideshow-creator/SKILL.md): Generates professional presentations from a JSON deck specification using 18 slide types with dark/light variants, content-to-layout decision logic, and calibrated character limits. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#utility-slideshow-creator)
+- **85/100 · B** · [utility-slideshow-creator](https://github.com/product-on-purpose/pm-skills/blob/main/skills/utility-slideshow-creator/SKILL.md): Generates professional presentations from a JSON deck specification using 18 slide types with dark/light variants, content-to-layout decision logic, and calibrated character limits. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#utility-slideshow-creator)
 
 <a id="pspdfkit-labs--nutrient-agent-skill"></a>
 
@@ -213,7 +213,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/PSPDFKit-labs/nutrient-agent-skill) · Publisher: [PSPDFKit-labs](https://github.com/PSPDFKit-labs) · [Suede listing](https://skills.suedeai.ai/directory/pspdfkit-labs/nutrient-agent-skill/nutrient-document-processing/)
 
-- **82/100 · B** · [nutrient-document-processing](https://github.com/PSPDFKit-labs/nutrient-agent-skill/blob/main/nutrient-document-processing/SKILL.md): Processes documents with Nutrient DWS Processor for PDF generation and conversion, OCR, redaction, watermarking, signing, password protection, optimization, and PDF/A or PDF/UA output. [Suede](https://skills.suedeai.ai/directory/pspdfkit-labs/nutrient-agent-skill/nutrient-document-processing/)
+- **93/100 · A** · [nutrient-document-processing](https://github.com/PSPDFKit-labs/nutrient-agent-skill/blob/main/nutrient-document-processing/SKILL.md): Processes documents with Nutrient DWS Processor for PDF generation and conversion, OCR, redaction, watermarking, signing, password protection, optimization, and PDF/A or PDF/UA output. [Suede](https://skills.suedeai.ai/directory/pspdfkit-labs/nutrient-agent-skill/nutrient-document-processing/)
 
 <a id="sanjay3290--ai-skills"></a>
 
@@ -221,9 +221,9 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/sanjay3290/ai-skills) · Publisher: [sanjay3290](https://github.com/sanjay3290) · [Suede listing](https://skills.suedeai.ai/directory/sanjay3290/ai-skills/)
 
-- **80/100 · B** · [google-docs](https://github.com/sanjay3290/ai-skills/blob/main/skills/google-docs/SKILL.md): Interact with Google Docs - create documents, search by title, read content, and edit text. [Suede](https://skills.suedeai.ai/directory/sanjay3290/ai-skills/#google-docs)
-- **80/100 · B** · [google-sheets](https://github.com/sanjay3290/ai-skills/blob/main/skills/google-sheets/SKILL.md): Reads and writes Google Sheets spreadsheets, including getting content, updating cells, appending rows, fetching ranges, searching for spreadsheets, and viewing metadata. [Suede](https://skills.suedeai.ai/directory/sanjay3290/ai-skills/google-sheets/)
-- **80/100 · B** · [google-slides](https://github.com/sanjay3290/ai-skills/blob/main/skills/google-slides/SKILL.md): Reads and writes Google Slides presentations, including getting text, finding and creating presentations, adding slides, and replacing text, with standalone OAuth authentication. [Suede](https://skills.suedeai.ai/directory/sanjay3290/ai-skills/google-slides/)
+- **92/100 · A** · [google-docs](https://github.com/sanjay3290/ai-skills/blob/main/skills/google-docs/SKILL.md): Interact with Google Docs - create documents, search by title, read content, and edit text. [Suede](https://skills.suedeai.ai/directory/sanjay3290/ai-skills/#google-docs)
+- **92/100 · A** · [google-sheets](https://github.com/sanjay3290/ai-skills/blob/main/skills/google-sheets/SKILL.md): Reads and writes Google Sheets spreadsheets, including getting content, updating cells, appending rows, fetching ranges, searching for spreadsheets, and viewing metadata. [Suede](https://skills.suedeai.ai/directory/sanjay3290/ai-skills/google-sheets/)
+- **92/100 · A** · [google-slides](https://github.com/sanjay3290/ai-skills/blob/main/skills/google-slides/SKILL.md): Reads and writes Google Slides presentations, including getting text, finding and creating presentations, adding slides, and replacing text, with standalone OAuth authentication. [Suede](https://skills.suedeai.ai/directory/sanjay3290/ai-skills/google-slides/)
 
 <a id="swarmclawai--swarmclaw"></a>
 
@@ -231,7 +231,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/swarmclawai/swarmclaw) · Publisher: [swarmclawai](https://github.com/swarmclawai) · [Suede listing](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/)
 
-- **68/100 · D** · [nano-pdf](https://github.com/swarmclawai/swarmclaw/blob/main/skills/nano-pdf/SKILL.md): Edits or creates PDFs from natural-language instructions with the nano-pdf CLI, including adding pages, changing text, and converting content to PDF. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/nano-pdf/)
+- **89/100 · B** · [nano-pdf](https://github.com/swarmclawai/swarmclaw/blob/main/skills/nano-pdf/SKILL.md): Edits or creates PDFs from natural-language instructions with the nano-pdf CLI, including adding pages, changing text, and converting content to PDF. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/nano-pdf/)
 
 <a id="tronghieu--agent-skills"></a>
 
@@ -239,7 +239,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/tronghieu/agent-skills) · Publisher: [tronghieu](https://github.com/tronghieu) · [Suede listing](https://skills.suedeai.ai/directory/tronghieu/agent-skills/)
 
-- **90/100 · A** · [slidewright](https://github.com/tronghieu/agent-skills/blob/main/skills/slidewright/SKILL.md): Builds interactive presentation websites for slide decks projected to a room, including slide editing, deck restyling, phone remote control, and PDF export. [Suede](https://skills.suedeai.ai/directory/tronghieu/agent-skills/slidewright/)
+- **98/100 · A** · [slidewright](https://github.com/tronghieu/agent-skills/blob/main/skills/slidewright/SKILL.md): Builds interactive presentation websites for slide decks projected to a room, including slide editing, deck restyling, phone remote control, and PDF export. [Suede](https://skills.suedeai.ai/directory/tronghieu/agent-skills/slidewright/)
 
 <a id="zarazhangrui--frontend-slides"></a>
 
@@ -247,7 +247,7 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/zarazhangrui/frontend-slides) · Publisher: [zarazhangrui](https://github.com/zarazhangrui) · [Suede listing](https://skills.suedeai.ai/directory/zarazhangrui/frontend-slides/frontend-slides/)
 
-- **73/100 · C** · [frontend-slides](https://github.com/zarazhangrui/frontend-slides/blob/main/SKILL.md): Creates animation-rich HTML presentations from scratch or by converting PowerPoint files, helping non-designers discover their aesthetic through visual exploration. [Suede](https://skills.suedeai.ai/directory/zarazhangrui/frontend-slides/frontend-slides/)
+- **90/100 · A** · [frontend-slides](https://github.com/zarazhangrui/frontend-slides/blob/main/SKILL.md): Creates animation-rich HTML presentations from scratch or by converting PowerPoint files, helping non-designers discover their aesthetic through visual exploration. [Suede](https://skills.suedeai.ai/directory/zarazhangrui/frontend-slides/frontend-slides/)
 
 ---
 

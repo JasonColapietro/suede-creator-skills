@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/tronghieu/agent-skills/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "b7508eadb052481cbf77760fdc5abc51",
-    "dataset_sha256": "ed0364f0c386ba3410709b0152c683afec0ed8f3bce13f6d75a1c862f602572e"
+    "id": "79555903eb4a441fab52216d0f716499",
+    "dataset_sha256": "49eb8cfdc4b4b94838ecfbcdfe5de78dabbf8f3259c45ff796b043797508fbe0"
   },
   "listed_skill_count": 19,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -27,14 +27,14 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/bmad-run-inspector/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 96,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -45,14 +45,14 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -63,37 +63,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -132,32 +132,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/critical-thinking/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 98,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -168,37 +168,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -237,32 +237,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/data-scientist/SKILL.md"
       },
       "quality": {
-        "score": 86,
-        "grade": "B",
+        "score": 95,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -273,37 +273,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -342,32 +342,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/deep-reader/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 98,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -378,37 +378,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -447,31 +447,31 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/diataxis-writer/SKILL.md"
       },
       "quality": {
-        "score": 87,
-        "grade": "B",
+        "score": 96,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -483,37 +483,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -552,32 +552,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/fiction-studio/SKILL.md"
       },
       "quality": {
-        "score": 86,
-        "grade": "B",
+        "score": 95,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -588,37 +588,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -657,32 +657,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/manual-tester/SKILL.md"
       },
       "quality": {
-        "score": 92,
+        "score": 99,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -693,37 +693,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -762,32 +762,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/market-researcher/SKILL.md"
       },
       "quality": {
-        "score": 86,
-        "grade": "B",
+        "score": 95,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -798,37 +798,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -867,32 +867,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/project-manager/SKILL.md"
       },
       "quality": {
-        "score": 88,
-        "grade": "B",
+        "score": 98,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -903,37 +903,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -972,32 +972,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/scrum-master/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 98,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -1008,37 +1008,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1077,32 +1077,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/slidewright/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 98,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -1113,37 +1113,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1182,32 +1182,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/strategy-board/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 95,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -1218,37 +1218,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1287,32 +1287,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/brainstorm-coach/SKILL.md"
       },
       "quality": {
-        "score": 88,
-        "grade": "B",
+        "score": 97,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -1323,37 +1323,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1392,14 +1392,14 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/cv-scorer/SKILL.md"
       },
       "quality": {
-        "score": 83,
-        "grade": "B",
+        "score": 94,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1410,55 +1410,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1497,32 +1497,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/design-thinking/SKILL.md"
       },
       "quality": {
-        "score": 90,
+        "score": 98,
         "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -1533,37 +1533,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1602,32 +1602,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/problem-solver/SKILL.md"
       },
       "quality": {
-        "score": 88,
-        "grade": "B",
+        "score": 97,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -1638,37 +1638,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1707,32 +1707,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/product-manager/SKILL.md"
       },
       "quality": {
-        "score": 88,
-        "grade": "B",
+        "score": 98,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
-            "points": 4
+            "max": 3,
+            "points": 3
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -1743,37 +1743,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1812,14 +1812,14 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/socratic-questor/SKILL.md"
       },
       "quality": {
-        "score": 86,
-        "grade": "B",
+        "score": 94,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1830,14 +1830,14 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -1848,37 +1848,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1917,32 +1917,32 @@
         "skill_md_url": "https://github.com/tronghieu/agent-skills/blob/f923333754b1fcf45c443cae1ebe8c9886162207/skills/system-prompt-creator/SKILL.md"
       },
       "quality": {
-        "score": 84,
-        "grade": "B",
+        "score": 94,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -1953,37 +1953,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],

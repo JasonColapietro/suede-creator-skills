@@ -2,7 +2,7 @@ import fs from 'node:fs';
 
 export const BASE = 'https://skills.suedeai.ai';
 export const CHECK_IDS = ['frontmatter', 'name_format', 'name_matches_folder', 'description_length', 'description_trigger', 'concise_body', 'license', 'maintained'];
-export const SCORE_METHOD = 'graded-v2';
+export const SCORE_METHOD = 'graded-v3';
 // Python re.I semantics: \b over Unicode \w ([\p{L}\p{N}_]); "i" also matches U+0130/U+0131; /u counts code points.
 const W = '[\\p{L}\\p{N}_]', I = '[i\\u0130\\u0131]';
 const BOUNDARY = new RegExp(`(?<!${W})(not for|do not use|don'?t use|not ${I}ntended for|use [^.]{0,60}(?<!${W})${I}nstead)(?!${W})`, 'iu');
@@ -18,23 +18,23 @@ export function structuralPass(checks) {
   const b = bits(checks);
   return b[0] && b.slice(1).filter(Boolean).length >= 6;
 }
-// Points per graded-v2 component; the score is their sum, capped at 99.
+// Points per graded-v3 component; the score is their sum, capped at 99.
 export function scorePoints(s, repo, generated) {
   const desc = s.description, len = [...desc].length, words = s.size[1];
   const days = (Date.parse(generated.slice(0, 10)) - Date.parse(repo.commit_date.slice(0, 10))) / 864e5, n = repo.lists.length;
   if (!Number.isInteger(days)) throw new Error('Quality score needs YYYY-MM-DD generated and commit dates');
   return {
-    structure: 8 * bits(s.checks).slice(1).filter(Boolean).length,
-    description_length: len >= 150 && len <= 600 ? 5 : len >= 100 && len <= 900 ? 3 : len >= 50 && len <= 1024 ? 1 : 0,
-    boundary: BOUNDARY.test(desc) ? 4 : 0,
-    example: EXAMPLE.test(desc) ? 3 : 0,
-    depth: words >= 500 && words <= 3000 ? 7 : words >= 250 && words <= 4500 ? 4 : words >= 100 ? 1 : 0,
-    references: s.kinds.includes('r') ? 3 : 0,
-    scripts: s.kinds.includes('s') ? 2 : 0,
-    recency: days <= 30 ? 9 : days <= 90 ? 6 : days <= 180 ? 3 : days <= 365 ? 1 : 0,
-    adoption: n >= 4 ? 7 : n === 3 ? 4 : n === 2 ? 3 : n === 1 ? 1 : 0,
-    allowed_tools: declared(s.allowed_tools) ? 2 : 0,
-    compatibility: declared(s.compatibility) ? 2 : 0,
+    structure: (bits(s.checks)[0] ? 18 : 0) + 7 * bits(s.checks).slice(1).filter(Boolean).length,
+    description_length: len >= 50 && len <= 1024 ? 5 : len >= 20 ? 3 : 0,
+    boundary: BOUNDARY.test(desc) ? 3 : 0,
+    example: EXAMPLE.test(desc) ? 2 : 0,
+    depth: words >= 100 ? 7 : 3,
+    references: s.kinds.includes('r') ? 1 : 0,
+    scripts: s.kinds.includes('s') ? 1 : 0,
+    recency: days <= 90 ? 8 : days <= 365 ? 6 : 4,
+    adoption: n >= 1 ? 4 : 2,
+    allowed_tools: declared(s.allowed_tools) ? 1 : 0,
+    compatibility: declared(s.compatibility) ? 1 : 0,
   };
 }
 export function qualityScore(s, repo, generated) {

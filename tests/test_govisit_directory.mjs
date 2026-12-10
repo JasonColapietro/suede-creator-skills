@@ -116,7 +116,9 @@ test('v0.2.4 refresh preserves every other record and pins the reviewed release'
   const integrated = JSON.parse(read('directory/intake/2026-12-03-integrated-suede-skills.json'));
   assert.equal(receipt.dataset_after_sha256, appRea.dataset_before_sha256);
   assert.equal(appRea.dataset_after_sha256, integrated.dataset_before_sha256);
-  assert.equal(integrated.dataset_after_sha256, createHash('sha256').update(read('directory/skills.json')).digest('hex'));
+  const rescore = JSON.parse(read('directory/intake/2026-12-09-graded-v3.json'));
+  assert.equal(integrated.dataset_after_sha256, rescore.dataset_before_sha256);
+  assert.equal(rescore.dataset_after_sha256, createHash('sha256').update(read('directory/skills.json')).digest('hex'));
   assert.equal(appRea.external_before_sha256, appRea.external_after_sha256);
   assert.equal(appRea.external_after_sha256, integrated.external_before_sha256);
   assert.equal(integrated.external_before_sha256, integrated.external_after_sha256);

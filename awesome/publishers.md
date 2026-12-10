@@ -6,7 +6,7 @@
 
 **177 repositories · 3,977 accepted skills.** Credits use the repository’s GitHub owner or team. Counts cover accepted entries in this snapshot; scoped listings can include only part of a repository.
 
-Snapshot: **2026-10-22** · Scores: **graded-v2** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 | Repository | Publisher / team | Skills | Browse categories | Suede |
 | --- | --- | ---: | --- | --- |

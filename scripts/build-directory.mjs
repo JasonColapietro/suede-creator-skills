@@ -117,7 +117,7 @@ PROMOTION.copy = {
 };
 for (const k of ["offer_long", "partners_intro", "button"]) if (typeof PROMOTION.copy[k] !== "string" || !PROMOTION.copy[k].trim() || /—/.test(PROMOTION.copy[k])) throw new Error(`promotion.json: copy.${k} must be text without an em dash`);
 if (PROMOTION.ends_at !== null && (!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$/.test(PROMOTION.ends_at) || !Number.isFinite(Date.parse(PROMOTION.ends_at)))) throw new Error("promotion.json: ends_at must be null or a UTC timestamp");
-if (SCORE_METHOD !== "graded-v2" || data.score_method !== SCORE_METHOD || CHECKS.map((c) => c.id).join() !== "frontmatter,name_format,name_matches_folder,description_length,description_trigger,concise_body,license,maintained") throw new Error("Unsupported directory score method");
+if (SCORE_METHOD !== "graded-v3" || data.score_method !== SCORE_METHOD || CHECKS.map((c) => c.id).join() !== "frontmatter,name_format,name_matches_folder,description_length,description_trigger,concise_body,license,maintained") throw new Error("Unsupported directory score method");
 const NOTES = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "notes.json"), "utf8"));
 const REPO_GUIDES = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "repository-guides.json"), "utf8"));
 for (const [repo, guide] of Object.entries(REPO_GUIDES)) {
@@ -279,25 +279,25 @@ for (const c of categories) {
   if (c.meta.length > 160) throw new Error(`categories.json: meta over 160 characters for ${c.slug}`);
 }
 
-// The graded-v2 rubric, component by component, so a skill page can show
+// The graded-v3 rubric, component by component, so a skill page can show
 // where each point came from. badges.mjs owns the points; the build fails if
 // they ever sum to anything other than the published score.
 const SCORE_CAP = 99;
 const RUBRIC_MAX = 100;
 const RUBRIC = [
-  { id: "structure", label: "Structural checks", max: 56, rule: "8 points for each of the seven graded checks" },
-  { id: "description_length", label: "Description length", max: 5, rule: "5 for 150–600 characters; 3 for 100–900; 1 for 50–1,024" },
-  { id: "boundary", label: "Boundary clause", max: 4, rule: "4 when the description says when not to use the skill (“Not for …”, “Do not use …”, “Use … instead”)" },
-  { id: "example", label: "Example request", max: 3, rule: "3 when the description quotes an example request (3–60 characters in quotation marks)" },
-  { id: "depth", label: "Instruction depth", max: 7, rule: "7 for a SKILL.md body of 500–3,000 words; 4 for 250–4,500; 1 for 100 or more" },
-  { id: "references", label: "Reference files", max: 3, rule: "3 when the skill folder ships a references/, reference/ or docs/ folder" },
-  { id: "scripts", label: "Bundled scripts", max: 2, rule: "2 when the skill folder ships a scripts/ folder" },
-  { id: "recency", label: "Recent maintenance", max: 9, rule: "9 for a repository commit within 30 days of the snapshot; 6 within 90; 3 within 180; 1 within 365" },
-  { id: "adoption", label: "Curated-list citations", max: 7, rule: "7 for a repository cited by four or more curated lists; 4 for three; 3 for two; 1 for one" },
-  { id: "allowed_tools", label: "Tool permissions declared", max: 2, rule: "2 when the frontmatter declares allowed-tools" },
-  { id: "compatibility", label: "Compatibility declared", max: 2, rule: "2 when the frontmatter declares compatibility" },
+  { id: "structure", label: "Structural checks", max: 67, rule: "18 for valid frontmatter, plus 7 for each of the seven graded checks" },
+  { id: "description_length", label: "Description length", max: 5, rule: "5 for 50–1,024 characters; 3 for 20 or more" },
+  { id: "boundary", label: "Boundary clause", max: 3, rule: "3 when the description says when not to use the skill (“Not for …”, “Do not use …”, “Use … instead”)" },
+  { id: "example", label: "Example request", max: 2, rule: "2 when the description quotes an example request (3–60 characters in quotation marks)" },
+  { id: "depth", label: "Instruction depth", max: 7, rule: "7 for a SKILL.md body of 100 words or more; 3 below that" },
+  { id: "references", label: "Reference files", max: 1, rule: "1 when the skill folder ships a references/, reference/ or docs/ folder" },
+  { id: "scripts", label: "Bundled scripts", max: 1, rule: "1 when the skill folder ships a scripts/ folder" },
+  { id: "recency", label: "Recent maintenance", max: 8, rule: "8 for a repository commit within 90 days of the snapshot; 6 within 365; 4 otherwise" },
+  { id: "adoption", label: "Curated-list citations", max: 4, rule: "4 for a repository cited by a curated list; 2 otherwise" },
+  { id: "allowed_tools", label: "Tool permissions declared", max: 1, rule: "1 when the frontmatter declares allowed-tools" },
+  { id: "compatibility", label: "Compatibility declared", max: 1, rule: "1 when the frontmatter declares compatibility" },
 ];
-if (RUBRIC.reduce((n, r) => n + r.max, 0) !== RUBRIC_MAX) throw new Error("graded-v2 rubric must total 100 points");
+if (RUBRIC.reduce((n, r) => n + r.max, 0) !== RUBRIC_MAX) throw new Error("graded-v3 rubric must total 100 points");
 function scoreParts(c, repo, generated) {
   const points = scorePoints(c, repo, generated);
   return RUBRIC.map((r) => ({ id: r.id, label: r.label, max: r.max, points: points[r.id] }));
@@ -1313,8 +1313,8 @@ function reportPanel(here, s) {
           <p class="report-kicker">Report snapshot · <time datetime="${snapshot.date}">${longDate(snapshot.date)}</time> · ${SCORE_METHOD}</p>
           <p>The rubric totals 100 points; published scores are capped at 99. Security scan: not scanned.</p>
           <p class="muted">Source revision: ${report.source.revision ? `<a href="${esc(report.source.skill_md_url)}" target="_blank" rel="noopener"><code>${report.source.revision.slice(0, 12)}</code></a>` : "not recorded in this snapshot"}. Report version <code>${report.report_version.slice(0, 12)}</code>. Badge URLs follow the latest listing; save the report to keep this version.</p>
-          <p class="report-actions">${reportLinks(here, s)}</p>
-          ${open.length ? `<h3>What to review next</h3><ul>${open.map((p) => `<li><b>${esc(p.label)}</b>: ${p.points} of ${p.max} points. ${esc(RUBRIC.find((r) => r.id === p.id).rule)}.</li>`).join("")}</ul><p class="muted">Add declarations and bundled files when they describe the skill’s actual needs. Update the source, then request a fresh review with the changed commit or PR.</p>` : ""}
+          <p class="report-actions">${reportLinks(here, s)}</p>${open.length ? `
+          <h3>What to review next</h3><ul>${open.map((p) => `<li><b>${esc(p.label)}</b>: ${p.points} of ${p.max} points. ${esc(RUBRIC.find((r) => r.id === p.id).rule)}.</li>`).join("")}</ul><p class="muted">Add declarations and bundled files when they describe the skill’s actual needs. Update the source, then request a fresh review with the changed commit or PR.</p>` : ""}
         </div>`;
 }
 

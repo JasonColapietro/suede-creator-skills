@@ -87,7 +87,7 @@ class DirectoryInclusionTests(unittest.TestCase):
         self.assertEqual(len(data["skills"]), 5)
         self.assertEqual(data["repos"]["publisher/skills"]["withheld"], 0)
 
-    def test_reviewed_citation_adds_one_point_without_changing_discovery_or_other_repositories(self):
+    def test_reviewed_citation_adds_two_points_without_changing_discovery_or_other_repositories(self):
         evidence = {"source": "community/awesome-skills", "commit": "a" * 40,
                     "path": "docs/list.md", "target": "https://github.com/publisher/skills",
                     "verified_at": "2026-10-17"}
@@ -97,7 +97,7 @@ class DirectoryInclusionTests(unittest.TestCase):
         self.assertEqual(credited["repos"]["publisher/skills"]["supplementary_citations"], [evidence])
         self.assertEqual(credited["repos"]["publisher/skills"]["lists"], [evidence["source"]])
         for before, after in zip(baseline["skills"], credited["skills"]):
-            self.assertEqual(after["score"] - before["score"], int(after["repo"] == "publisher/skills"))
+            self.assertEqual(after["score"] - before["score"], 2 * int(after["repo"] == "publisher/skills"))
         raw = {**record("publisher/skills", "cited-already"), "lists": ["Community_awesome-skills"]}
         once = self.curate({}, extra_records=(raw,), citations={"publisher/skills": [evidence]})
         self.assertEqual(len(once["repos"]["publisher/skills"]["lists"]), 1)
@@ -176,13 +176,13 @@ class DirectoryInclusionTests(unittest.TestCase):
         six = {**record("other/skills", "six-of-seven"), "folder": "renamed"}
         five = {**record("other/skills", "five-of-seven"), "folder": "renamed", "body_lines": 600}
         data = self.curate({}, extra_records=[six, five])
-        self.assertEqual(data["score_method"], "graded-v2")
+        self.assertEqual(data["score_method"], "graded-v3")
         by_name = {s["name"]: s for s in data["skills"]}
         self.assertNotIn("five-of-seven", by_name)
-        # 7 checks x 8, description 50-99 chars 1, 100 body words 1, commit on the snapshot day 9.
-        self.assertEqual({(s["score"], s["grade"]) for n, s in by_name.items() if n != "six-of-seven"}, {(67, "D")})
-        # Six of seven stays listed below 80, but only all seven earn a page.
-        self.assertEqual((by_name["six-of-seven"]["score"], by_name["six-of-seven"]["grade"]), (59, "D"))
+        # graded-v3: structure 67, description 50-1,024 chars 5, 100 body words 7, commit on the snapshot day 8, one list 4... capped by the record's own fields.
+        self.assertEqual({(s["score"], s["grade"]) for n, s in by_name.items() if n != "six-of-seven"}, {(89, "B")})
+        # Six of seven stays listed, but only all seven earn a page.
+        self.assertEqual((by_name["six-of-seven"]["score"], by_name["six-of-seven"]["grade"]), (82, "B"))
         self.assertNotIn("featured", by_name["six-of-seven"])
         self.assertTrue(by_name["existing-skill"]["featured"])
 

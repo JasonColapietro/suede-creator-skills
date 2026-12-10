@@ -16,20 +16,20 @@ The GitHub companion to the [Agent Skills Directory](https://skills.suedeai.ai/d
 
 **[Compare scores](#compare-099-quality-scores)** · **[Browse categories](#contents)** · **[Highest scores on Suede](https://skills.suedeai.ai/directory/?sort=score)** · **[Publishers](publishers.md)** · **[Featured projects](featured.md)** · **[Guides](#guides)** · **[Add your badge](#add-your-badge)** · **[Contribute](CONTRIBUTING.md)**
 
-Snapshot: **2026-10-22** · Scores: **graded-v2** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 ## Compare 0–99 quality scores
 
-Every displayed score is recomputed from the saved evidence using **graded-v2**. The rubric scores structural checks, description clarity, instruction depth, bundled resources, maintenance, curated-list citations and declared tool/compatibility fields. [See every component and point allocation](https://skills.suedeai.ai/directory/methodology/).
+Every displayed score is recomputed from the saved evidence using **graded-v3**. The rubric scores structural checks, description clarity, instruction depth, bundled resources, maintenance, curated-list citations and declared tool/compatibility fields. [See every component and point allocation](https://skills.suedeai.ai/directory/methodology/).
 
-The published quality scale is **0–99**. The rubric totals **100 points**; published scores are capped at 99; 100 is reserved. This snapshot’s actual scores span **53–96 / 100**. Scores measure structural quality evidence, not guaranteed safety or runtime performance.
+The published quality scale is **0–99**. The rubric totals **100 points**; published scores are capped at 99; 100 is reserved. This snapshot’s actual scores span **78–99 / 100**. Scores measure structural quality evidence, not guaranteed safety or runtime performance.
 
 | Quality score / 100 | Accepted skills | Browse |
 | --- | ---: | --- |
-| **90–99 · A** | 200 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
-| **80–89 · B** | 1,630 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
-| **70–79 · C** | 1,399 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
-| **0–69 · D** | 748 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=D) |
+| **90–99 · A** | 2,433 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
+| **80–89 · B** | 1,503 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
+| **70–79 · C** | 41 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
+| **0–69 · D** | 0 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=D) |
 
 For GitHub browsing, choose a category below. Numeric scores lead every listing, with higher-scoring skills first within each publisher. The category ranges describe individual skill scores, not a repository grade.
 
@@ -37,22 +37,22 @@ For GitHub browsing, choose a category below. Numeric scores lead every listing,
 
 | Category | Quality scores / 100 | Accepted skills | Repositories |
 | --- | ---: | ---: | ---: |
-| [AI Agents and LLM Engineering](categories/ai-agents-llm.md) | **56–96 / 100** | 609 | 72 |
-| [Developer Tools and Frameworks](categories/developer-tools.md) | **54–96 / 100** | 551 | 67 |
-| [Marketing and SEO](categories/marketing-seo.md) | **62–96 / 100** | 390 | 29 |
-| [Product Management](categories/product-management.md) | **56–96 / 100** | 239 | 17 |
-| [Science and Research](categories/science-research.md) | **66–93 / 100** | 210 | 8 |
-| [DevOps and Cloud](categories/devops-cloud.md) | **53–95 / 100** | 362 | 39 |
-| [Video, Image, Audio and Creative](categories/media-creative.md) | **56–96 / 100** | 240 | 41 |
-| [Productivity and Knowledge Work](categories/productivity-knowledge.md) | **53–94 / 100** | 243 | 40 |
-| [Business, Sales and Finance](categories/business-finance.md) | **53–96 / 100** | 176 | 29 |
-| [Testing and QA](categories/testing-qa.md) | **56–95 / 100** | 192 | 35 |
-| [Data, Analytics and Databases](categories/data-databases.md) | **66–95 / 100** | 181 | 29 |
-| [Security](categories/security.md) | **54–93 / 100** | 115 | 22 |
-| [Frontend and Design](categories/frontend-design.md) | **56–94 / 100** | 202 | 33 |
-| [Writing and Editing](categories/writing-content.md) | **59–95 / 100** | 118 | 42 |
-| [Code Review and Code Quality](categories/code-review-quality.md) | **58–96 / 100** | 94 | 29 |
-| [Documents and Office Files](categories/documents-office.md) | **53–91 / 100** | 55 | 22 |
+| [AI Agents and LLM Engineering](categories/ai-agents-llm.md) | **78–99 / 100** | 609 | 72 |
+| [Developer Tools and Frameworks](categories/developer-tools.md) | **78–99 / 100** | 551 | 67 |
+| [Marketing and SEO](categories/marketing-seo.md) | **82–98 / 100** | 390 | 29 |
+| [Product Management](categories/product-management.md) | **82–98 / 100** | 239 | 17 |
+| [Science and Research](categories/science-research.md) | **83–98 / 100** | 210 | 8 |
+| [DevOps and Cloud](categories/devops-cloud.md) | **78–99 / 100** | 362 | 39 |
+| [Video, Image, Audio and Creative](categories/media-creative.md) | **80–98 / 100** | 240 | 41 |
+| [Productivity and Knowledge Work](categories/productivity-knowledge.md) | **78–98 / 100** | 243 | 40 |
+| [Business, Sales and Finance](categories/business-finance.md) | **78–98 / 100** | 176 | 29 |
+| [Testing and QA](categories/testing-qa.md) | **78–99 / 100** | 192 | 35 |
+| [Data, Analytics and Databases](categories/data-databases.md) | **82–99 / 100** | 181 | 29 |
+| [Security](categories/security.md) | **82–98 / 100** | 115 | 22 |
+| [Frontend and Design](categories/frontend-design.md) | **80–99 / 100** | 202 | 33 |
+| [Writing and Editing](categories/writing-content.md) | **82–99 / 100** | 118 | 42 |
+| [Code Review and Code Quality](categories/code-review-quality.md) | **78–99 / 100** | 94 | 29 |
+| [Documents and Office Files](categories/documents-office.md) | **78–98 / 100** | 55 | 22 |
 
 Each skill appears in one category. A repository can contribute to several categories. Within each category, browse by publisher and use GitHub’s page search to find a name or task.
 
@@ -148,7 +148,7 @@ The [publisher index](publishers.md) credits every listed repository and its own
 
 Accepted listing requests also enter through the [inclusion register](../directory/inclusions.json). Descriptions and scores come from [the saved dataset](../directory/skills.json); category copy comes from [the category definitions](../directory/categories.json). Upstream skills retain their own licenses and authorship.
 
-Dataset SHA-256: `ed0364f0c386ba3410709b0152c683afec0ed8f3bce13f6d75a1c862f602572e`.
+Dataset SHA-256: `49eb8cfdc4b4b94838ecfbcdfe5de78dabbf8f3259c45ff796b043797508fbe0`.
 
 ## Contribute and update
 

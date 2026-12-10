@@ -260,7 +260,7 @@ async function runSkillCheck(query) {
       requested.push(url);
       return { ok: true, json: async () => url.endsWith("search-index.json")
         ? [first, { ...first, name: "Suede Analytics Skills", slug: "suede-analytics", report: "/directory/suede-analytics/report.json" }, legacy]
-        : { quality: { score: 91, grade: "A", components: [] }, snapshot: { date: "2026-10-26" }, methodology: { version: "graded-v2" } } };
+        : { quality: { score: 91, grade: "A", components: [] }, snapshot: { date: "2026-10-26" }, methodology: { version: "graded-v3" } } };
     },
   };
   vm.runInNewContext(read("scripts/directory/check-client.js"), context);
