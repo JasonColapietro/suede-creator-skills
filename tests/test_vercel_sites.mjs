@@ -97,11 +97,14 @@ test("the built skills site has no directory pages, no old directory URLs and no
 });
 
 test("both builds add the agent-view switch once, only to full pages", async () => {
-  const { injectAgentView, rewriteText } = await import("../scripts/build-directory-site.mjs");
+  const { injectAgentView, rewriteText, AGENT_VIEW_EDGE_TAG } = await import("../scripts/build-directory-site.mjs");
   const tag = '<script src="https://suedeai.ai/agent-view.js" defer></script>';
   const page = "<html><body><p>x</p></body></html>";
   const once = injectAgentView(page);
-  assert.equal(once, `<html><body><p>x</p>${tag}\n</body></html>`);
+  assert.equal(once, `<html><body><p>x</p>${AGENT_VIEW_EDGE_TAG}\n${tag}\n</body></html>`);
+  // The switch folds to an edge tab at every width, so it never sits over copy.
+  assert.match(AGENT_VIEW_EDGE_TAG, /\.pill:not\(\.docked\)\{bottom:auto;top:62%/);
+  assert.match(AGENT_VIEW_EDGE_TAG, /\.pill:not\(\.open\):not\(\.docked\) \.seg/);
   assert.equal(injectAgentView(once), once);
   assert.equal(injectAgentView("<!-- verification -->"), "<!-- verification -->");
   assert.equal(skillsText(page, ".html", `${OLD}/index.html`).split("agent-view.js").length, 2);

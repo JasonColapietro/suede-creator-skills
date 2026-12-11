@@ -97,10 +97,26 @@ const UTM_SOURCE_RE = /([?&]|&amp;)utm_source=skills\.suedeai\.ai(?=&|"|'|#|\s|$
 // time (both hosts); idempotent and a no-op for fragments without </body>.
 export const AGENT_VIEW_SRC = "https://suedeai.ai/agent-view.js";
 export const AGENT_VIEW_TAG = `<script src="${AGENT_VIEW_SRC}" defer></script>`;
+// The shared switch floats a 270px pill in the bottom-left corner, where it
+// sat over the first words of body copy on these sites' 1100px columns. This
+// folds it to the slim edge tab the script already uses on phones, at every
+// width: a 16px tab on the viewport edge, inside the page gutter, that opens
+// the full pill on click. The pill lives in an open shadow root, so the rule
+// is added there; it styles only position and the folded state, and leaves
+// the phone-only "docked" agent overlay alone.
+export const AGENT_VIEW_EDGE_CSS = [
+  ".pill:not(.docked){bottom:auto;top:62%;padding:0}",
+  ".pill.open:not(.docked){padding:2px}",
+  ".pill.left:not(.docked){left:0;border-left:0;border-radius:0 999px 999px 0}",
+  ".pill.right:not(.docked){right:0;border-right:0;border-radius:999px 0 0 999px}",
+  ".pill:not(.open):not(.docked) .seg,.pill:not(.open):not(.docked) .info{display:none}",
+  ".pill:not(.docked) .tab{display:flex;width:16px;height:40px;font-size:11px}",
+].join("");
+export const AGENT_VIEW_EDGE_TAG = `<script>(function(){var css=${JSON.stringify(AGENT_VIEW_EDGE_CSS)};function fold(){var h=document.querySelector("suede-agent-view");if(!h||!h.shadowRoot)return false;if(!h.shadowRoot.querySelector("style[data-edge-tab]")){var s=document.createElement("style");s.setAttribute("data-edge-tab","");s.textContent=css;h.shadowRoot.appendChild(s);}return true;}if(fold())return;var o=new MutationObserver(function(){if(fold())o.disconnect();});o.observe(document.body,{childList:true});})();</script>`;
 export function injectAgentView(html) {
   if (html.includes(AGENT_VIEW_SRC) || !html.includes("</body>")) return html;
   const i = html.lastIndexOf("</body>");
-  return `${html.slice(0, i)}${AGENT_VIEW_TAG}\n${html.slice(i)}`;
+  return `${html.slice(0, i)}${AGENT_VIEW_EDGE_TAG}\n${AGENT_VIEW_TAG}\n${html.slice(i)}`;
 }
 export const retagUtmSource = (html) => html.replace(UTM_SOURCE_RE, "$1utm_source=suedeai.directory");
 
