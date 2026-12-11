@@ -110,7 +110,16 @@ export const AGENT_VIEW_EDGE_CSS = [
   ".pill.left:not(.docked){left:0;border-left:0;border-radius:0 999px 999px 0}",
   ".pill.right:not(.docked){right:0;border-right:0;border-radius:999px 0 0 999px}",
   ".pill:not(.open):not(.docked) .seg,.pill:not(.open):not(.docked) .info{display:none}",
-  ".pill:not(.docked) .tab{display:flex;width:16px;height:40px;font-size:11px}",
+  // The folded tab: a CSS-drawn half-filled circle (light/dark; no font glyph) on a bright, glowing edge
+  // so it reads as a control. 22px wide, inside the narrowest page gutter (24px).
+  ".pill:not(.docked) .tab{display:flex;width:20px;height:56px;font-size:0;color:#33ff66}",
+  ".pill:not(.docked) .tab::before{content:\"\";box-sizing:border-box;width:12px;height:12px;border-radius:50%;border:1.5px solid currentColor;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}",
+  ".pill.left:not(.open):not(.docked){border:2px solid #33ff66;border-left:0}",
+  ".pill.right:not(.open):not(.docked){border:2px solid #33ff66;border-right:0}",
+  ".pill:not(.open):not(.docked){background:rgba(2,8,4,.96);box-shadow:0 0 0 1px rgba(51,255,102,.25),0 0 18px rgba(51,255,102,.45)}",
+  ".pill:not(.open):not(.docked):hover{box-shadow:0 0 0 1px rgba(51,255,102,.45),0 0 26px rgba(51,255,102,.7)}",
+  ":host(.lt) .pill:not(.open):not(.docked){border-color:#0f7a35;background:#fff;box-shadow:0 2px 12px rgba(16,40,24,.3)}",
+  ":host(.lt) .pill:not(.docked) .tab{color:#0f7a35}",
 ].join("");
 export const AGENT_VIEW_EDGE_TAG = `<script>(function(){var css=${JSON.stringify(AGENT_VIEW_EDGE_CSS)};function fold(){var h=document.querySelector("suede-agent-view");if(!h||!h.shadowRoot)return false;if(!h.shadowRoot.querySelector("style[data-edge-tab]")){var s=document.createElement("style");s.setAttribute("data-edge-tab","");s.textContent=css;h.shadowRoot.appendChild(s);}return true;}if(fold())return;var o=new MutationObserver(function(){if(fold())o.disconnect();});o.observe(document.body,{childList:true});})();</script>`;
 export function injectAgentView(html) {
