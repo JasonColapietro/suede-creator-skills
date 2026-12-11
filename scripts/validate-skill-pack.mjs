@@ -1049,7 +1049,7 @@ const countChecks = [
   { file: "docs/index.html", label: "JSON-LD numberOfItems", re: /"numberOfItems":\s*(\d+)/, expected: totalSkillCount },
   { file: "docs/index.html", label: "stat counter data-count", re: /<span class="count" data-count="(\d+)">/, expected: totalSkillCount },
   { file: "docs/index.html", label: "stat counter no-JS text", re: /<span class="count" data-count="\d+">(\d+)<\/span>/, expected: totalSkillCount },
-  { file: "docs/plugins.html", label: "install path-map skill count", re: /<text x="644" y="146"[^>]*>(\d+)<\/text>/, expected: totalSkillCount },
+  { file: "docs/plugins.html", label: "install pack-table skill count", re: /<strong class="pack-total">(\d+)<\/strong>/, expected: totalSkillCount },
   // The shields.io badge is the first thing a visitor sees on the GitHub
   // landing page, and its URL value once drifted to 29 while every other
   // surface said 67. Guard both halves — the rendered number lives in the URL,

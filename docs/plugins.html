@@ -456,6 +456,118 @@
     .nav-cracked:hover { color: #ffb3ab; border-color: #c6625a; }
     @keyframes cracked-breathe { 0%, 100% { box-shadow: 0 0 0 rgba(198, 98, 90, 0); } 50% { box-shadow: 0 0 14px rgba(198, 98, 90, 0.35); } }
     @media (prefers-reduced-motion: reduce) { .nav-cracked { animation: none; } }
+
+    /* Install picker: one tab per runtime. Without JS the tab row stays
+       hidden and every route panel shows in order, each with its heading. */
+    .picker { margin-top: 40px; }
+    .picker-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .picker-tabs[hidden] { display: none; }
+    .picker-tab {
+      min-height: 44px; padding: 0 16px; border-radius: 4px;
+      border: 1px solid var(--border); background: transparent; color: var(--muted);
+      font: inherit; font-size: 14px; font-weight: 500; cursor: pointer;
+      transition: color 0.15s, border-color 0.15s, background 0.15s;
+    }
+    .picker-tab:hover { color: var(--cream); border-color: var(--gold); }
+    .picker-tab[aria-selected="true"] { color: var(--cream); border-color: var(--gold); background: rgba(200, 169, 110, 0.12); }
+    .picker-tab:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    .route {
+      display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(260px, 1fr); gap: 1px;
+      background: var(--border); border: 1px solid var(--border); border-radius: 6px; overflow: hidden;
+      margin-bottom: 16px;
+    }
+    section.route, section.route:last-of-type { padding: 0; }
+    main > section.shell { padding-top: 88px; }
+    main > section.shell:last-of-type { padding-bottom: 96px; }
+    .route[hidden] { display: none; }
+    .pack-total { font-weight: 400; }
+    .route-main, .route-check { background: var(--card); padding: 28px; min-width: 0; }
+    .route-check { background: var(--surface); }
+    .route-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; margin-bottom: 4px; }
+    .route-head h3 { margin: 0; font-size: 22px; }
+    .req {
+      font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.04em; color: var(--gold);
+      border: 1px solid rgba(200, 169, 110, 0.35); border-radius: 3px; padding: 2px 8px; white-space: nowrap;
+    }
+    .route .terminal { margin: 18px 0 14px; }
+    .route-note { font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .route-note + .route-note { margin-top: 10px; }
+    .route-note a, .route-check a { color: var(--gold); border-bottom: 1px solid rgba(200, 169, 110, 0.3); }
+    .route-more { margin-top: 16px; border-top: 1px solid var(--hairline); padding-top: 14px; }
+    .route-more summary { cursor: pointer; font-size: 14px; color: var(--cream); min-height: 32px; }
+    .route-more .prose { margin-top: 10px; font-size: 14px; }
+    .route-more pre {
+      font-family: var(--mono); font-size: 13px; line-height: 1.8; color: var(--gold);
+      background: var(--bg); border: 1px solid var(--hairline); border-radius: 4px;
+      padding: 14px 16px; overflow-x: auto; white-space: pre; margin: 10px 0;
+    }
+    .route-check .cell-label {
+      display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--gold); margin-bottom: 12px;
+    }
+    .route-check p { font-size: 14px; color: var(--muted); line-height: 1.6; margin-bottom: 12px; }
+    .route-check pre {
+      font-family: var(--mono); font-size: 13px; line-height: 1.7; color: var(--cream);
+      background: var(--bg); border: 1px solid var(--hairline); border-radius: 4px;
+      padding: 14px 16px; white-space: pre-wrap; margin-bottom: 12px;
+    }
+
+    /* Which pack */
+    .pack-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: 6px; }
+    .pack-table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 15px; }
+    .pack-table th { text-align: left; font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); padding: 14px 20px; background: var(--surface); }
+    .pack-table td { padding: 16px 20px; border-top: 1px solid var(--border); vertical-align: top; }
+    .pack-table td:first-child { color: var(--cream); font-weight: 600; width: 34%; }
+    .pack-table .pack-desc { display: block; font-weight: 400; font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+    .pack-table tr.pack-default td { background: rgba(200, 169, 110, 0.05); }
+    .pack-tag { display: inline-block; margin-left: 8px; font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: #171310; background: var(--gold); border-radius: 3px; padding: 2px 6px; vertical-align: 2px; }
+
+    /* What you just got */
+    .lane-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; }
+    .lane-head .section-sub { margin-bottom: 0; }
+    .lane-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; margin-top: 32px; }
+    .lane-card { background: var(--card); padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+    .lane-card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .lane-card h3 { margin: 0; font-size: 18px; }
+    .lane-count { font-family: var(--mono); font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .lane-card p { font-size: 14px; color: var(--muted); line-height: 1.55; }
+    .lane-skills { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+    .lane-skills a { font-family: var(--mono); font-size: 13px; color: var(--gold); }
+    .lane-skills a:hover { color: var(--cream); }
+    .lane-try { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--hairline); font-size: 13px; color: var(--muted); }
+    .lane-try q { color: var(--cream); quotes: none; }
+
+    /* Requirements, help */
+    .fact-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
+    .fact { border: 1px solid var(--border); border-radius: 6px; padding: 20px 22px; background: var(--surface); }
+    .fact .cell-label { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .fact p { font-size: 14.5px; color: var(--muted); line-height: 1.6; }
+    .fact p + p { margin-top: 8px; }
+    .fact a { color: var(--gold); border-bottom: 1px solid rgba(200, 169, 110, 0.3); }
+    .fact pre { font-family: var(--mono); font-size: 13px; color: var(--gold); background: var(--bg); border: 1px solid var(--hairline); border-radius: 4px; padding: 10px 12px; overflow-x: auto; white-space: pre; margin: 8px 0; }
+
+    /* MCP disclosure */
+    details.mcp-box { border: 1px solid var(--border); border-radius: 6px; background: var(--card); padding: 22px 26px; }
+    details.mcp-box > summary { cursor: pointer; list-style-position: outside; }
+    details.mcp-box > summary h2 { display: inline; font-size: clamp(24px, 3vw, 34px); margin: 0; }
+    details.mcp-box > summary .summary-sub { display: block; font-size: 15px; color: var(--muted); margin-top: 6px; }
+    details.mcp-box[open] > summary { margin-bottom: 8px; }
+
+    @media (max-width: 900px) {
+      .route { grid-template-columns: 1fr; }
+      .lane-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .fact-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 620px) {
+      .lane-grid { grid-template-columns: 1fr; }
+      main > section.shell { padding-top: 64px; }
+      .pack-table { min-width: 0; }
+      .pack-table thead { display: none; }
+      .pack-table tr, .pack-table td { display: block; width: auto; }
+      .pack-table td:first-child { width: auto; padding-bottom: 6px; }
+      .pack-table td + td { border-top: 0; padding-top: 0; overflow-wrap: anywhere; }
+      .route-main, .route-check { padding: 22px 18px; }
+    }
   </style>
   <link rel="preload" href="assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 </head>
@@ -494,385 +606,341 @@
 <main id="main" tabindex="-1">
   <div class="shell page-head">
     <p class="eyebrow">Claude Code, Codex, and any skills-CLI agent</p>
-    <h1>Install Suede once. Stop rebuilding the agent brief.</h1>
-    <p class="lead">Two commands, and your agent has the folder that runs Suede. A hardcoded secret caps a staged diff at F, with the file and the line. The same folder audits a page for search and AI-answer visibility and hands back the fixes ranked. <a href="./skills/suede-graph-flo-xr.html">Suede Graph Flo XR</a> writes competing plans for a repo change, refutes the survivors, and builds one.</p>
+    <h1>Install Suede Skills in under a minute.</h1>
+    <p class="lead">Pick your agent, copy two lines, then run one test prompt to see it work. Every skill is a plain Markdown file on your machine. An installed skill costs its name and description; the body loads only when a request matches.</p>
 
-    <p class="section-sub">Using Python? <a href="#python">Install from PyPI</a> with the Python CLI.</p>
-
-    <div class="pathmap">
-      <div class="pathmap-head">
-        <span class="pathmap-title">Which install is yours</span>
-        <span class="pathmap-hint">Same skill contracts on every runner; only Claude Code runs the bundled workflow</span>
+    <div class="picker" id="install">
+      <div class="picker-tabs" role="tablist" aria-label="Choose your agent" hidden>
+        <button class="picker-tab" role="tab" id="tab-claude-code" aria-controls="claude-code" aria-selected="true">Claude Code</button>
+        <button class="picker-tab" role="tab" id="tab-codex" aria-controls="codex" aria-selected="false" tabindex="-1">Codex</button>
+        <button class="picker-tab" role="tab" id="tab-any-agent" aria-controls="any-agent" aria-selected="false" tabindex="-1">Cursor, Copilot, Windsurf</button>
+        <button class="picker-tab" role="tab" id="tab-python" aria-controls="python" aria-selected="false" tabindex="-1">Python</button>
+        <button class="picker-tab" role="tab" id="tab-hermes" aria-controls="hermes" aria-selected="false" tabindex="-1">Hermes</button>
+        <button class="picker-tab" role="tab" id="tab-mcp-server" aria-controls="mcp-server" aria-selected="false" tabindex="-1">MCP server</button>
+        <button class="picker-tab" role="tab" id="tab-manual" aria-controls="manual" aria-selected="false" tabindex="-1">Manual (git)</button>
       </div>
-      <div class="pathmap-scroll">
-        <svg class="pathmap-svg" viewBox="0 0 980 300" role="img" aria-labelledby="pathmap-t pathmap-d" xmlns="http://www.w3.org/2000/svg">
-          <title id="pathmap-t">Install paths</title>
-          <desc id="pathmap-d">Claude Code installs the plugin in two lines. Codex installs the Codex-native plugin. Cursor, Copilot, and Windsurf install through the skills CLI. A git clone runs install.sh. All four install the portable skill contracts. The full and workflow Claude Code plugins, plus install.sh, also register the six profiles required by Suede Graph Flo XR's bundled workflow. MCP is an optional layer on top.</desc>
-          <g font-family="system-ui, -apple-system, sans-serif">
-            <rect x="2" y="118" width="150" height="66" rx="9" fill="#161616" stroke="#c8a96e" stroke-width="1.5"/>
-            <text x="77" y="147" text-anchor="middle" fill="#c8a96e" font-size="15" font-weight="800">Your agent</text>
-            <text x="77" y="167" text-anchor="middle" fill="#888880" font-size="12">pick one row</text>
 
-            <path d="M152 151C186 151 186 44 220 44" stroke="#c8a96e" stroke-width="1.75" fill="none"/>
-            <path d="M152 151C186 151 186 116 220 116" stroke="#c8a96e" stroke-width="1.75" fill="none"/>
-            <path d="M152 151C186 151 186 188 220 188" stroke="#c8a96e" stroke-width="1.75" fill="none"/>
-            <path d="M152 151C186 151 186 260 220 260" stroke="#c8a96e" stroke-width="1.75" fill="none"/>
+      <section class="route" id="claude-code" role="tabpanel" aria-labelledby="claude-code-heading">
+        <div class="route-main">
+          <div class="route-head"><h3 id="claude-code-heading">Claude Code</h3><span class="req">Two lines, no restart</span></div>
+          <div class="terminal">
+            <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">claude code</span></div>
+            <div class="terminal-body">
+              <pre><code>/plugin marketplace add JasonColapietro/suede-creator-skills
+/plugin install suede-skills@suede</code></pre>
+              <button class="copy-btn" data-copy="/plugin marketplace add JasonColapietro/suede-creator-skills&#10;/plugin install suede-skills@suede">Copy</button>
+            </div>
+          </div>
+          <p class="route-note">This installs the whole pack. Want a slice? See <a href="#packs">which pack to install</a>. The full plugin also registers the six agent profiles that run <a href="./skills/suede-graph-flo-xr.html">Suede Graph Flo XR</a> on macOS.</p>
+        </div>
+        <div class="route-check">
+          <span class="cell-label">Check it worked</span>
+          <p>Paste this into Claude Code. You should see the Suede marketing council take the question on.</p>
+          <pre>Use the Suede marketing council: should we lead our launch with pricing or with the AI feature?</pre>
+          <a href="#help">Nothing happened? Troubleshoot</a>
+        </div>
+      </section>
 
-            <rect x="224" y="20" width="250" height="48" rx="8" fill="#111111" stroke="#222222" stroke-width="1.5"/>
-            <text x="242" y="41" fill="#f0ece4" font-size="14" font-weight="700">Claude Code</text>
-            <text x="242" y="59" fill="#888880" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">/plugin install suede-skills@suede</text>
+      <section class="route" id="codex" role="tabpanel" aria-labelledby="codex-heading">
+        <div class="route-main">
+          <div class="route-head"><h3 id="codex-heading">Codex</h3><span class="req">Restart after install</span></div>
+          <div class="terminal">
+            <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">codex plugin</span></div>
+            <div class="terminal-body">
+              <pre><code>codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main
+codex plugin add suede-skills@suede-codex</code></pre>
+              <button class="copy-btn" data-copy="codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main&#10;codex plugin add suede-skills@suede-codex">Copy</button>
+            </div>
+          </div>
+          <p class="route-note">Restart Codex once. The Codex-native plugin installs every skill contract and registers 1 read-only MCP server with 12 tools. It answers questions about the pack and writes nothing.</p>
+          <details class="route-more">
+            <summary>Install selected skills only</summary>
+            <div class="prose">
+              <p>Codex can install any public skill folder from GitHub into <code>~/.codex/skills</code> (or <code>$CODEX_HOME/skills</code>). Start with the umbrella skill, which picks the rest, and add <code>skills/&lt;name&gt;</code> paths to take more at once:</p>
+            </div>
+            <pre>python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
+  --repo JasonColapietro/suede-creator-skills \
+  --path skills/suede-workflow-skills \
+  skills/suede-code \
+  skills/suede-seo-audit</pre>
+            <button class="copy-btn" type="button" data-copy-prev>Copy</button>
+          </details>
+        </div>
+        <div class="route-check">
+          <span class="cell-label">Check it worked</span>
+          <p>Paste this into Codex after the restart. You should see the Suede marketing council take the question on.</p>
+          <pre>Use the Suede marketing council: should we lead our launch with pricing or with the AI feature?</pre>
+          <a href="#help">Nothing happened? Troubleshoot</a>
+        </div>
+      </section>
 
-            <rect x="224" y="92" width="250" height="48" rx="8" fill="#111111" stroke="#222222" stroke-width="1.5"/>
-            <text x="242" y="113" fill="#f0ece4" font-size="14" font-weight="700">Codex</text>
-            <text x="242" y="131" fill="#888880" font-size="11" textLength="214" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">codex plugin add suede-skills@suede-codex</text>
+      <section class="route" id="any-agent" role="tabpanel" aria-labelledby="any-agent-heading">
+        <div class="route-main">
+          <div class="route-head"><h3 id="any-agent-heading">Cursor, Copilot, Windsurf, and the rest</h3><span class="req">Node.js</span></div>
+          <div class="terminal">
+            <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">any agent</span></div>
+            <div class="terminal-body">
+              <pre><code>npx skills add JasonColapietro/suede-creator-skills</code></pre>
+              <button class="copy-btn" data-copy="npx skills add JasonColapietro/suede-creator-skills">Copy</button>
+            </div>
+          </div>
+          <p class="route-note">The open <a href="https://github.com/vercel-labs/skills" target="_blank" rel="noopener">skills CLI</a> installs the whole pack into every agent it supports, Claude Code and Codex included. It installs the skill contracts; the Suede Graph Flo XR runner stays a Claude Code feature.</p>
+        </div>
+        <div class="route-check">
+          <span class="cell-label">Check it worked</span>
+          <p>Paste this into your agent. You should see the Suede marketing council take the question on.</p>
+          <pre>Use the Suede marketing council: should we lead our launch with pricing or with the AI feature?</pre>
+          <a href="#help">Nothing happened? Troubleshoot</a>
+        </div>
+      </section>
 
-            <rect x="224" y="164" width="250" height="48" rx="8" fill="#111111" stroke="#222222" stroke-width="1.5"/>
-            <text x="242" y="185" fill="#f0ece4" font-size="14" font-weight="700">Cursor / Copilot / Windsurf</text>
-            <text x="242" y="203" fill="#888880" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">npx skills add ...</text>
+      <section class="route" id="python" role="tabpanel" aria-labelledby="python-heading">
+        <div class="route-main">
+          <div class="route-head"><h3 id="python-heading">Python, from PyPI</h3><span class="req">Python 3.9+</span></div>
+          <div class="terminal">
+            <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">Python / pipx</span></div>
+            <div class="terminal-body">
+              <pre><code>pipx install suede-creator-skills
+suede-skills install</code></pre>
+              <button class="copy-btn" data-copy="pipx install suede-creator-skills&#10;suede-skills install">Copy</button>
+            </div>
+          </div>
+          <p class="route-note">The <a href="https://pypi.org/project/suede-creator-skills/" rel="noopener">Suede Skills Python package</a> supports Python 3.9 or newer and has no runtime dependencies. Current pipx releases require Python 3.11 or newer; <a href="https://pipx.pypa.io/latest/how-to/install-pipx.html" rel="noopener">install pipx</a> first if needed.</p>
+          <p class="route-note">For Codex, use <code>suede-skills install --target codex</code>. For one project, use <code>--target ./.claude/skills</code>. For one skill, add <code>--skill suede-seo-audit</code>. Restart your agent session afterwards.</p>
+        </div>
+        <div class="route-check">
+          <span class="cell-label">Check it worked</span>
+          <p>Paste this into your agent after the restart. You should see the Suede marketing council take the question on.</p>
+          <pre>Use the Suede marketing council: should we lead our launch with pricing or with the AI feature?</pre>
+          <a href="#help">Nothing happened? Troubleshoot</a>
+        </div>
+      </section>
 
-            <rect x="224" y="236" width="250" height="48" rx="8" fill="#111111" stroke="#222222" stroke-width="1.5"/>
-            <text x="242" y="257" fill="#f0ece4" font-size="14" font-weight="700">Anything else</text>
-            <text x="242" y="275" fill="#888880" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">git clone &amp;&amp; install.sh</text>
+      <section class="route" id="hermes" role="tabpanel" aria-labelledby="hermes-heading">
+        <div class="route-main">
+          <div class="route-head"><h3 id="hermes-heading">Hermes Agent</h3><span class="req">One skill at a time</span></div>
+          <div class="terminal">
+            <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">hermes skills</span></div>
+            <div class="terminal-body">
+              <pre><code>hermes skills tap add JasonColapietro/suede-creator-skills
+hermes skills install JasonColapietro/suede-creator-skills/skills/suede-seo-audit</code></pre>
+              <button class="copy-btn" data-copy="hermes skills tap add JasonColapietro/suede-creator-skills&#10;hermes skills install JasonColapietro/suede-creator-skills/skills/suede-seo-audit">Copy</button>
+            </div>
+          </div>
+          <p class="route-note">This repo is a Hermes skills tap. Subscribe once, then find more with <code>hermes skills search seo</code>. Hermes downloads the whole skill folder, runs its own security scan, and puts the skill in <code>~/.hermes/skills/</code> as a <code>/skill-name</code> command.</p>
+          <p class="route-note">Hermes carries the skills only. The MCP server and the executable Suede Thought Graph workflow run in Claude Code and Codex.</p>
+        </div>
+        <div class="route-check">
+          <span class="cell-label">Check it worked</span>
+          <p>Paste this into Hermes, with your own URL. You should see suede-seo-audit start an audit of the page.</p>
+          <pre>/suede-seo-audit Audit https://example.com and list the top three fixes.</pre>
+          <a href="#help">Nothing happened? Troubleshoot</a>
+        </div>
+      </section>
 
-            <path d="M474 44C512 44 512 151 550 151" stroke="#c8a96e" stroke-width="1.75" fill="none"/>
-            <path d="M474 116C512 116 512 151 550 151" stroke="#c8a96e" stroke-width="1.75" fill="none"/>
-            <path d="M474 188C512 188 512 151 550 151" stroke="#c8a96e" stroke-width="1.75" fill="none"/>
-            <path d="M474 260C512 260 512 151 550 151" stroke="#c8a96e" stroke-width="1.75" fill="none"/>
-            <path d="M550 151l-9 -5v10z" fill="#c8a96e"/>
+      <section class="route" id="mcp-server" role="tabpanel" aria-labelledby="mcp-server-heading">
+        <div class="route-main">
+          <div class="route-head"><h3 id="mcp-server-heading">Suede Skills MCP server</h3><span class="req">Zero dependencies</span></div>
+          <div class="terminal">
+            <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">mcp server</span></div>
+            <div class="terminal-body">
+              <pre><code>git clone https://github.com/JasonColapietro/suede-creator-skills.git
+node suede-creator-skills/mcp/suede-skills-mcp.mjs --profile all</code></pre>
+              <button class="copy-btn" data-copy="git clone https://github.com/JasonColapietro/suede-creator-skills.git&#10;node suede-creator-skills/mcp/suede-skills-mcp.mjs --profile all">Copy</button>
+            </div>
+          </div>
+          <p class="route-note">A local stdio server for any MCP client. The Claude Code and Codex plugins already register it, so use this route only for other clients. <a href="#mcp">See the 12 tools</a>.</p>
+        </div>
+        <div class="route-check">
+          <span class="cell-label">Check it worked</span>
+          <p>Ask your client to call the server. You should get back a ranked list of Suede skills.</p>
+          <pre>Use search_suede_skills to find the right Suede skill for grading a landing page.</pre>
+          <a href="#help">Nothing happened? Troubleshoot</a>
+        </div>
+      </section>
 
-            <rect x="554" y="112" width="180" height="78" rx="9" fill="#161616" stroke="#c8a96e" stroke-width="2"/>
-            <text x="644" y="146" text-anchor="middle" fill="#c8a96e" font-size="30" font-weight="900">80</text>
-            <text x="644" y="171" text-anchor="middle" fill="#888880" font-size="12.5" font-weight="600">skills, loaded on demand</text>
-
-            <path d="M734 151H768" stroke="#222222" stroke-width="1.75" stroke-dasharray="4 4"/>
-            <path d="M768 151l-9 -5v10z" fill="#222222"/>
-
-            <rect x="772" y="112" width="206" height="78" rx="9" fill="#111111" stroke="#222222" stroke-width="1.5" stroke-dasharray="5 4"/>
-            <text x="875" y="140" text-anchor="middle" fill="#f0ece4" font-size="14" font-weight="700">MCP (optional)</text>
-            <text x="875" y="160" text-anchor="middle" fill="#888880" font-size="12">12 tools &#183; 7 resources</text>
-            <text x="875" y="177" text-anchor="middle" fill="#888880" font-size="12">5 prompts &#183; stdio</text>
-          </g>
-        </svg>
-      </div>
+      <section class="route" id="manual" role="tabpanel" aria-labelledby="manual-heading">
+        <div class="route-main">
+          <div class="route-head"><h3 id="manual-heading">Manual install with git</h3><span class="req">git + bash</span></div>
+          <div class="terminal">
+            <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">shell</span></div>
+            <div class="terminal-body">
+              <pre><code>git clone https://github.com/JasonColapietro/suede-creator-skills.git && bash suede-creator-skills/install.sh</code></pre>
+              <button class="copy-btn" data-copy="git clone https://github.com/JasonColapietro/suede-creator-skills.git && bash suede-creator-skills/install.sh">Copy</button>
+            </div>
+          </div>
+          <p class="route-note"><code>install.sh</code> copies every skill into <code>~/.claude/skills/</code> and never touches skills that are not part of the pack. For one skill in one project: <code>cp -R suede-creator-skills/skills/&lt;name&gt; .claude/skills/</code>.</p>
+        </div>
+        <div class="route-check">
+          <span class="cell-label">Check it worked</span>
+          <p>Restart Claude Code and paste this. You should see the Suede marketing council take the question on.</p>
+          <pre>Use the Suede marketing council: should we lead our launch with pricing or with the AI feature?</pre>
+          <a href="#help">Nothing happened? Troubleshoot</a>
+        </div>
+      </section>
     </div>
   </div>
 
-  <section class="shell" id="claude-code">
-    <h2>Claude Code: two lines</h2>
-    <p class="section-sub">Add the marketplace, install the pack. <code>suede-skills</code> brings the whole folder. 30 seconds, start to finish.</p>
-
-    <div class="terminal">
-      <div class="terminal-bar" aria-hidden="true">
-        <span class="tdot"></span><span class="tdot"></span><span class="tdot"></span>
-        <span class="terminal-title">claude code</span>
-      </div>
-      <div class="terminal-body">
-        <pre><code>/plugin marketplace add JasonColapietro/suede-creator-skills
-/plugin install suede-skills@suede</code></pre>
-        <button class="copy-btn" data-copy="/plugin marketplace add JasonColapietro/suede-creator-skills&#10;/plugin install suede-skills@suede">Copy</button>
-      </div>
-    </div>
-
-    <div class="prose">
-      <p>Take a slice instead. Three focused subsets install the same way: <code>/plugin install suede-marketing@suede</code> (53 skills: AI search optimization, paid acquisition, outbound, pricing, offers, lifecycle, social and Instagram growth, the six-role content newsroom, attribution, and analytics), <code>/plugin install suede-agent-workflows@suede</code> (orchestration and evals), or <code>/plugin install suede-code@suede</code> (review and the A-F ship grade). A subset is fewer descriptions in context, nothing else. An installed skill costs its name and description, and the body loads only when a request matches.</p>
-      <p>Prefer a clone? <code>install.sh</code> copies every skill into <code>~/.claude/skills/</code> and never touches skills that are not part of the pack:</p>
-    </div>
-
-    <div class="terminal">
-      <div class="terminal-bar" aria-hidden="true">
-        <span class="tdot"></span><span class="tdot"></span><span class="tdot"></span>
-        <span class="terminal-title">shell</span>
-      </div>
-      <div class="terminal-body">
-        <pre><code>git clone https://github.com/JasonColapietro/suede-creator-skills.git && bash suede-creator-skills/install.sh</code></pre>
-        <button class="copy-btn" data-copy="git clone https://github.com/JasonColapietro/suede-creator-skills.git && bash suede-creator-skills/install.sh">Copy</button>
-      </div>
-    </div>
-
-    <div class="prose">
-      <p>Cursor, Copilot, Windsurf, and the rest take one line. The open <a href="https://github.com/vercel-labs/skills" target="_blank" rel="noopener">skills CLI</a> installs the whole pack into every agent it supports, Claude Code and Codex included:</p>
-      <p>Every route installs the portable skill contracts. The executable Suede Thought Graph workflow, capped at 55, 110 or 200 calls and read-only against production, runs in Claude Code on macOS with its six <code>suede-graph-flo-xr-*</code> agent profiles. The full plugin, the <code>suede-agent-workflows</code> subset, and <code>install.sh</code> register them; Codex and skills-CLI installs follow the contract by hand.</p>
-    </div>
-
-    <div class="terminal">
-      <div class="terminal-bar" aria-hidden="true">
-        <span class="tdot"></span><span class="tdot"></span><span class="tdot"></span>
-        <span class="terminal-title">any agent</span>
-      </div>
-      <div class="terminal-body">
-        <pre><code>npx skills add JasonColapietro/suede-creator-skills</code></pre>
-        <button class="copy-btn" data-copy="npx skills add JasonColapietro/suede-creator-skills">Copy</button>
-      </div>
-    </div>
-
-    <div class="prose">
-      <p>For a project-level copy of a single skill in Claude Code: <code>cp -R suede-creator-skills/skills/&lt;name&gt; .claude/skills/</code>. A single-folder copy of Suede Graph Flo XR installs its orchestration contract only. To run its bundled workflow, also copy <code>skills/suede-graph-flo-xr/agents/suede-graph-flo-xr-*.md</code> into <code>~/.claude/agents/</code> and restart Claude Code.</p>
+  <section class="shell" id="packs">
+    <h2>Which pack do I install?</h2>
+    <p class="section-sub">Not sure? Install everything. A subset means fewer descriptions in context, nothing else.</p>
+    <div class="pack-scroll">
+      <table class="pack-table">
+        <thead><tr><th scope="col">You want</th><th scope="col">Claude Code command</th></tr></thead>
+        <tbody>
+          <tr class="pack-default">
+            <td>Everything <span class="pack-tag">Recommended</span><span class="pack-desc">Every specialty, plus the Suede Graph Flo XR agent profiles.</span></td>
+            <td><code>/plugin install suede-skills@suede</code> (<strong class="pack-total">80</strong> skills)</td>
+          </tr>
+          <tr>
+            <td>Marketing, SEO and growth<span class="pack-desc">AI search optimization, paid acquisition, outbound, pricing, offers, lifecycle, social, the content newsroom, attribution and analytics.</span></td>
+            <td><code>/plugin install suede-marketing@suede</code> (53 skills)</td>
+          </tr>
+          <tr>
+            <td>Code review and CI<span class="pack-desc">One-pass review with the A-F ship grade, and branch protection that gates the merge.</span></td>
+            <td><code>/plugin install suede-code@suede</code> (2 skills)</td>
+          </tr>
+          <tr>
+            <td>Multi-agent workflows<span class="pack-desc">Orchestration, agent teams, routing and AI evals, including Suede Graph Flo XR.</span></td>
+            <td><code>/plugin install suede-agent-workflows@suede</code> (5 skills)</td>
+          </tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <section class="shell" id="python" aria-labelledby="python-heading" style="scroll-margin-top:120px">
-    <h2 id="python-heading">Python: install from PyPI</h2>
-    <p class="section-sub">Use the <a href="https://pypi.org/project/suede-creator-skills/" rel="noopener">Suede Skills Python package</a> to install the skill folders for Claude Code, Codex, or a project directory. The CLI supports Python 3.9 or newer and has no runtime dependencies. Current pipx releases require Python 3.11 or newer.</p>
-    <div class="terminal">
-      <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">Python / pipx</span></div>
-      <div class="terminal-body">
-        <pre><code>pipx install suede-creator-skills
-suede-skills install</code></pre>
-        <button class="copy-btn" data-copy="pipx install suede-creator-skills&#10;suede-skills install">Copy</button>
+  <section class="shell" id="lanes">
+    <div class="lane-head">
+      <div>
+        <h2>What you just got</h2>
+        <p class="section-sub">Six specialties. Start with the first skill in each.</p>
       </div>
+      <a class="btn btn--gold" href="./skills/">Browse every skill</a>
     </div>
-    <div class="prose">
-      <p><a href="https://pipx.pypa.io/latest/how-to/install-pipx.html" rel="noopener">Install pipx</a> first if needed. It keeps the CLI in its own Python environment. For Codex, use <code>suede-skills install --target codex</code>. For a project, use <code>suede-skills install --target ./.claude/skills</code>. Install one skill with <code>--skill suede-seo-audit</code>.</p>
-      <p>Restart your agent session after installation. Start with <code>suede-seo-audit</code> to review a page, <code>suede-product-marketing</code> to build a positioning brief, or <code>suede-code</code> to review a change. Browse the <a href="skills/">skill catalog</a> for the full pack.</p>
-      <p>To update: run <code>pipx upgrade suede-creator-skills</code>, then <code>suede-skills install --force</code> (add <code>--target codex</code> for Codex). Existing pack folders are refreshed only with <code>--force</code>; your other skills are left alone. Every release publishes its <a href="https://pypi.org/project/suede-creator-skills/#files" rel="noopener">files and provenance on PyPI</a>.</p>
-    </div>
-  </section>
-
-  <section class="shell" id="codex">
-    <h2>Codex: two lines and a restart</h2>
-    <p class="section-sub">The Codex-native plugin installs every skill contract and registers 1 read-only MCP server with 12 tools. It answers questions about the pack and writes nothing. Add the repo marketplace, install the pack, restart Codex.</p>
-
-    <div class="terminal">
-      <div class="terminal-bar" aria-hidden="true">
-        <span class="tdot"></span><span class="tdot"></span><span class="tdot"></span>
-        <span class="terminal-title">codex plugin</span>
-      </div>
-      <div class="terminal-body">
-        <pre><code>codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main
-codex plugin add suede-skills@suede-codex</code></pre>
-        <button class="copy-btn" data-copy="codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main&#10;codex plugin add suede-skills@suede-codex">Copy</button>
-      </div>
-    </div>
-
-    <div class="prose">
-      <p>Want only selected skills? Codex can also install any public skill folder from GitHub. Direct skill installs land in <code>~/.codex/skills</code> (or <code>$CODEX_HOME/skills</code>).</p>
-    </div>
-
-    <div class="grid-3">
-      <article class="cell">
-        <span class="cell-label">The umbrella: start here</span>
-        <p>One skill that picks the rest. Every description carries a NOT FOR line naming the sibling that should win instead, so your agent loads one skill and not five.</p>
-        <pre>python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
-  --repo JasonColapietro/suede-creator-skills \
-  --path skills/suede-workflow-skills</pre>
-        <button class="copy-btn" type="button" data-copy-prev>Copy</button>
+    <div class="lane-grid">
+      <article class="lane-card">
+        <div class="lane-card-top"><h3>Get found</h3><span class="lane-count">22 skills</span></div>
+        <p>Be discoverable by search, by AI answers, and by an audience.</p>
+        <ul class="lane-skills"><li><a href="./skills/suede-seo-audit.html">suede-seo-audit</a></li><li><a href="./skills/suede-ai-seo.html">suede-ai-seo</a></li><li><a href="./skills/suede-visibility-grader.html">suede-visibility-grader</a></li></ul>
+        <p class="lane-try">Try: <q>Grade my landing page before I launch it.</q></p>
       </article>
-      <article class="cell cell--red">
-        <span class="cell-label">Direct workflow skills</span>
-        <p>Install one skill and trigger it by name. <code>suede-code</code> grades a staged diff A-F across 7 lanes, and the weakest lane caps the grade. Pass extra <code>skills/&lt;name&gt;</code> paths to take several at once:</p>
-        <pre>python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
-  --repo JasonColapietro/suede-creator-skills \
-  --path skills/suede-design \
-  skills/suede-copy \
-  skills/suede-code \
-  skills/suede-agent-teams \
-  skills/suede-ai-eval \
-  skills/suede-deslop \
-  skills/suede-ci-gate \
-  skills/suede-seo-audit \
-  skills/suede-visibility-grader \
-  skills/android-app-factory</pre>
-        <button class="copy-btn" type="button" data-copy-prev>Copy</button>
+      <article class="lane-card">
+        <div class="lane-card-top"><h3>Ship</h3><span class="lane-count">14 skills</span></div>
+        <p>Get the change built, reviewed, and merged.</p>
+        <ul class="lane-skills"><li><a href="./skills/suede-code.html">suede-code</a></li><li><a href="./skills/suede-ci-gate.html">suede-ci-gate</a></li><li><a href="./skills/suede-graph-flo-xr.html">suede-graph-flo-xr</a></li></ul>
+        <p class="lane-try">Try: <q>Review this change before I merge it.</q></p>
       </article>
-      <article class="cell">
-        <span class="cell-label">Creator toolkit</span>
-        <p>For music, media, and artist-campaign work: campaigns, sync packaging, release linting, rights evidence. They organize the evidence into a package ready for review.</p>
-        <pre>python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
-  --repo JasonColapietro/suede-creator-skills \
-  --path skills/suede-campaign-in-a-box \
-  skills/suede-sync-packaging \
-  skills/suede-release-linter \
-  skills/suede-rights-passport</pre>
-        <button class="copy-btn" type="button" data-copy-prev>Copy</button>
+      <article class="lane-card">
+        <div class="lane-card-top"><h3>Craft</h3><span class="lane-count">11 skills</span></div>
+        <p>Make the thing look and read like someone built it on purpose.</p>
+        <ul class="lane-skills"><li><a href="./skills/suede-copy.html">suede-copy</a></li><li><a href="./skills/suede-design.html">suede-design</a></li><li><a href="./skills/suede-deslop.html">suede-deslop</a></li></ul>
+        <p class="lane-try">Try: <q>Rewrite this hero so it says what we do.</q></p>
+      </article>
+      <article class="lane-card">
+        <div class="lane-card-top"><h3>Demand channels</h3><span class="lane-count">9 skills</span></div>
+        <p>Reach people who have not heard of you yet.</p>
+        <ul class="lane-skills"><li><a href="./skills/suede-cold-email.html">suede-cold-email</a></li><li><a href="./skills/suede-ads.html">suede-ads</a></li><li><a href="./skills/suede-emails.html">suede-emails</a></li></ul>
+        <p class="lane-try">Try: <q>Write a cold email to a head of growth.</q></p>
+      </article>
+      <article class="lane-card">
+        <div class="lane-card-top"><h3>Revenue &amp; retention</h3><span class="lane-count">12 skills</span></div>
+        <p>Convert the attention, then keep what it earned.</p>
+        <ul class="lane-skills"><li><a href="./skills/suede-pricing.html">suede-pricing</a></li><li><a href="./skills/suede-paywalls.html">suede-paywalls</a></li><li><a href="./skills/suede-churn-prevention.html">suede-churn-prevention</a></li></ul>
+        <p class="lane-try">Try: <q>Design our pricing tiers.</q></p>
+      </article>
+      <article class="lane-card">
+        <div class="lane-card-top"><h3>Strategy &amp; rights</h3><span class="lane-count">12 skills</span></div>
+        <p>Know the market you are in and own what you make.</p>
+        <ul class="lane-skills"><li><a href="./skills/suede-marketing-council.html">suede-marketing-council</a></li><li><a href="./skills/suede-product-marketing.html">suede-product-marketing</a></li><li><a href="./skills/suede-competitor-profiling.html">suede-competitor-profiling</a></li></ul>
+        <p class="lane-try">Try: <q>Should we lead with price or the AI feature?</q></p>
       </article>
     </div>
+  </section>
 
-    <div class="btn-row">
-      <a class="btn btn--gold" href="./skills/">Read every skill in the folder</a>
-      <a class="btn" href="./skills/suede-graph-flo-xr.html">See which plan survives the DAG</a>
-      <a class="btn" href="./skills/suede-code.html">Find what locks a diff at F</a>
-      <a class="btn" href="./skills/suede-visibility-grader.html">Check how a page earns an A</a>
+  <section class="shell" id="requirements">
+    <h2>What each route needs</h2>
+    <div class="fact-grid">
+      <div class="fact">
+        <span class="cell-label">Python route</span>
+        <p>The package needs Python 3.9 or newer. Current pipx releases need Python 3.11 or newer.</p>
+      </div>
+      <div class="fact">
+        <span class="cell-label">Suede Graph Flo XR</span>
+        <p>The bundled runner is for Claude Code on macOS, capped at 55, 110 or 200 calls and read-only against production. Other routes install its contract, which you follow by hand.</p>
+      </div>
+      <div class="fact">
+        <span class="cell-label">What runs where</span>
+        <p>The skills and MCP inspect local files and pages and return structured context. The live page audit is the one tool that fetches the web; set <code>SUEDE_MCP_OFFLINE=1</code> to keep the server fully local.</p>
+      </div>
     </div>
   </section>
 
-  <section class="shell" id="hermes">
-    <h2>Hermes Agent: one tap, then take what you need</h2>
-    <p class="section-sub">This repo is a Hermes skills tap: a GitHub repo laid out as <code>skills/&lt;name&gt;/SKILL.md</code>, which is what it already was. Subscribe to browse and search the pack inside Hermes, or install a single skill without subscribing at all.</p>
-
-    <div class="terminal">
-      <div class="terminal-bar" aria-hidden="true">
-        <span class="tdot"></span><span class="tdot"></span><span class="tdot"></span>
-        <span class="terminal-title">hermes skills</span>
+  <section class="shell" id="mcp-tools">
+    <details class="mcp-box" id="mcp">
+      <summary><h2>The Suede Skills MCP</h2><span class="summary-sub">1 read-only MCP server with 12 tools. Open to see them.</span></summary>
+      <div class="prose">
+        <p>A dependency-free stdio server ships in the repo at <a href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/mcp" target="_blank" rel="noopener">mcp/</a>. Profiles: <code>all</code>, the bundle areas <code>workflow</code>, <code>marketing</code>, <code>creator</code>, or any one specialty: <code>ship</code>, <code>craft</code>, <code>found</code>, <code>demand</code>, <code>revenue</code>, <code>position</code>. It exposes 12 tools, 7 resources, 5 prompts, and a <code>suede://skill/{name}</code> template for every SKILL.md.</p>
       </div>
-      <div class="terminal-body">
-        <pre><code>hermes skills tap add JasonColapietro/suede-creator-skills
-hermes skills install JasonColapietro/suede-creator-skills/skills/suede-seo-audit</code></pre>
-        <button class="copy-btn" data-copy="hermes skills tap add JasonColapietro/suede-creator-skills&#10;hermes skills install JasonColapietro/suede-creator-skills/skills/suede-seo-audit">Copy</button>
+      <div class="rows">
+        <div class="row"><b>suede_live_page_audit</b><span>Fetches a live URL and grades what Google and AI answer engines actually receive, with an A-F grade per lane and the top five fixes.</span></div>
+        <div class="row"><b>suede_copy_check</b><span>Scores pasted copy A-F against the pack's copy rules and names each fix.</span></div>
+        <div class="row"><b>plan_suede_workflow</b><span>Turns a goal into an ordered sequence of Suede skills.</span></div>
+        <div class="row"><b>list_suede_specialties</b><span>Lists the six specialties, their sub-lanes, and skill counts.</span></div>
+        <div class="row"><b>list_suede_skills</b><span>Lists Suede skills, optionally narrowed to one bundle area or one specialty.</span></div>
+        <div class="row"><b>search_suede_skills</b><span>Ranks the pack against a task description and returns the best matches first.</span></div>
+        <div class="row"><b>get_suede_skill</b><span>Returns one skill's description and when to use it, or the full SKILL.md with <code>includeBody</code>.</span></div>
+        <div class="row"><b>suede_install_options</b><span>Returns public skill, MCP, local plugin, and skill-copy install options.</span></div>
+        <div class="row"><b>suede_copy_seo_audit</b><span>Builds an SEO/AEO/AI EO copy audit scaffold with metadata, schema, CTA, proof, and verification checks.</span></div>
+        <div class="row"><b>suede_visibility_grade</b><span>Builds an A-F visibility and CTA grading scaffold.</span></div>
+        <div class="row"><b>suede_code_grade</b><span>Builds an A-F code grading scaffold across correctness, security, data, UX, tests and deploy readiness.</span></div>
+        <div class="row"><b>suede_qa_checklist</b><span>Builds a multi-lane QA checklist for MCP, skills, docs, local plugin notes, and public site work.</span></div>
       </div>
-    </div>
-
-    <div class="prose">
-      <p>Hermes downloads the whole skill folder, not just the contract: <code>references/</code>, <code>agents/</code>, and <code>evals/</code> come with it. Every install runs through Hermes' own security scan first, and the skill lands in <code>~/.hermes/skills/</code> as a <code>/skill-name</code> command. The repo ships a <code>skills.sh.json</code> grouping sidecar, so the hub files each skill under its lane — Code review &amp; CI, Search &amp; AI visibility, Money &amp; funnel — instead of guessing from tags.</p>
-      <p>The MCP discovery server and the executable Suede Thought Graph workflow run in Claude Code and Codex. In Hermes, the orchestration contracts install and read normally.</p>
-    </div>
+    </details>
   </section>
 
-  <section class="shell" id="mcp">
-    <h2>The Suede Skills MCP: zero dependencies</h2>
-    <p class="section-sub">A dependency-free stdio MCP server ships in the repo at <a href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/mcp" target="_blank" rel="noopener" style="color:var(--gold);border-bottom:1px solid rgba(200,169,110,0.3);">mcp/</a>. Open it, read it, then run the one line below.</p>
-
-    <div class="terminal">
-      <div class="terminal-bar" aria-hidden="true">
-        <span class="tdot"></span><span class="tdot"></span><span class="tdot"></span>
-        <span class="terminal-title">mcp server</span>
+  <section class="shell" id="help">
+    <h2>Update, remove, troubleshoot</h2>
+    <div class="fact-grid">
+      <div class="fact">
+        <span class="cell-label">Update</span>
+        <p>Claude Code: update the marketplace, then reinstall.</p>
+        <pre>/plugin marketplace update suede
+/plugin install suede-skills@suede</pre>
+        <p>Python: <code>pipx upgrade suede-creator-skills</code>, then <code>suede-skills install --force</code>. Skill copies: re-run the install command.</p>
       </div>
-      <div class="terminal-body">
-        <pre><code>node mcp/suede-skills-mcp.mjs --profile all</code></pre>
-        <button class="copy-btn" data-copy="node mcp/suede-skills-mcp.mjs --profile all">Copy</button>
+      <div class="fact">
+        <span class="cell-label">Remove</span>
+        <p>Claude Code:</p>
+        <pre>/plugin uninstall suede-skills@suede</pre>
+        <p><code>install.sh</code> and the Python CLI only write pack folders, so deleting those folders from your skills directory removes the pack and leaves your other skills alone.</p>
       </div>
-    </div>
-
-    <div class="prose">
-      <p>Profiles: <code>all</code>, the bundle areas <code>workflow</code>, <code>marketing</code>, <code>creator</code>, or any one specialty &mdash; <code>ship</code>, <code>craft</code>, <code>found</code>, <code>demand</code>, <code>revenue</code>, <code>position</code>. It implements <code>initialize</code>, <code>tools/list</code>, <code>tools/call</code>, <code>resources/list</code>, <code>resources/read</code>, <code>prompts/list</code>, and <code>prompts/get</code>, plus <code>resources/templates/list</code> and <code>completion/complete</code>: 12 tools, 7 resources, 5 prompts, and a <code>suede://skill/{name}</code> template for every SKILL.md. No dependencies and no install step beyond running the file. The live page audit is the one tool that fetches the web; set <code>SUEDE_MCP_OFFLINE=1</code> to keep the server fully local.</p>
-    </div>
-
-    <div class="pathmap">
-      <div class="pathmap-head">
-        <span class="pathmap-title">The MCP surface</span>
-        <span class="pathmap-hint">One process, area and specialty profiles, zero dependencies</span>
-      </div>
-      <div class="pathmap-scroll">
-        <svg class="pathmap-svg" viewBox="0 0 940 250" role="img" aria-labelledby="mcp-t mcp-d" xmlns="http://www.w3.org/2000/svg">
-          <title id="mcp-t">The Suede Skills MCP surface</title>
-          <desc id="mcp-d">An agent speaks JSON-RPC over stdio to the server, which selects an area or specialty profile and exposes 12 tools, 7 resources, and 5 prompts.</desc>
-          <g font-family="system-ui, -apple-system, sans-serif">
-            <rect x="2" y="90" width="146" height="70" rx="9" fill="#161616" stroke="#c8a96e" stroke-width="1.5"/>
-            <text x="75" y="121" text-anchor="middle" fill="#c8a96e" font-size="15" font-weight="800">Your agent</text>
-            <text x="75" y="141" text-anchor="middle" fill="#888880" font-size="12">JSON-RPC</text>
-
-            <path d="M148 125H206" stroke="#c8a96e" stroke-width="1.75"/>
-            <path d="M206 125l-9 -5v10z" fill="#c8a96e"/>
-            <text x="177" y="115" text-anchor="middle" fill="#888880" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">stdio</text>
-
-            <rect x="210" y="62" width="212" height="126" rx="9" fill="#111111" stroke="#c8a96e" stroke-width="1.5"/>
-            <text x="316" y="92" text-anchor="middle" fill="#f0ece4" font-size="14.5" font-weight="800">suede-skills-mcp.mjs</text>
-            <text x="316" y="112" text-anchor="middle" fill="#888880" font-size="12">--profile</text>
-            <rect x="224" y="124" width="44" height="24" rx="12" fill="#161616" stroke="#222222"/>
-            <text x="246" y="140" text-anchor="middle" fill="#c8a96e" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">all</text>
-            <rect x="274" y="124" width="62" height="24" rx="12" fill="#161616" stroke="#222222"/>
-            <text x="305" y="140" text-anchor="middle" fill="#888880" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">workflow</text>
-            <rect x="342" y="124" width="66" height="24" rx="12" fill="#161616" stroke="#222222"/>
-            <text x="375" y="140" text-anchor="middle" fill="#888880" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">marketing</text>
-            <rect x="288" y="152" width="56" height="24" rx="12" fill="#161616" stroke="#222222"/>
-            <text x="316" y="168" text-anchor="middle" fill="#888880" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">creator</text>
-
-            <path d="M446 125C486 125 486 42 526 42" stroke="#c8a96e" stroke-width="1.75" fill="none"/>
-            <path d="M446 125C486 125 486 125 526 125" stroke="#c8a96e" stroke-width="1.75" fill="none"/>
-            <path d="M446 125C486 125 486 208 526 208" stroke="#c8a96e" stroke-width="1.75" fill="none"/>
-
-            <rect x="530" y="16" width="404" height="52" rx="8" fill="#111111" stroke="#222222" stroke-width="1.5"/>
-            <text x="552" y="39" fill="#c8a96e" font-size="17" font-weight="900">9</text>
-            <text x="576" y="39" fill="#f0ece4" font-size="14" font-weight="700">tools</text>
-            <text x="576" y="57" fill="#888880" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">list / search / get / install_options / grades / qa</text>
-
-            <rect x="530" y="99" width="404" height="52" rx="8" fill="#111111" stroke="#222222" stroke-width="1.5"/>
-            <text x="552" y="122" fill="#c8a96e" font-size="17" font-weight="900">7</text>
-            <text x="576" y="122" fill="#f0ece4" font-size="14" font-weight="700">resources</text>
-            <text x="576" y="140" fill="#888880" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">catalog, plugins, audit and grade scaffolds</text>
-
-            <rect x="530" y="182" width="404" height="52" rx="8" fill="#111111" stroke="#222222" stroke-width="1.5"/>
-            <text x="552" y="205" fill="#c8a96e" font-size="17" font-weight="900">5</text>
-            <text x="576" y="205" fill="#f0ece4" font-size="14" font-weight="700">prompts</text>
-            <text x="576" y="223" fill="#888880" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">discovery and audit entry points</text>
-          </g>
-        </svg>
+      <div class="fact">
+        <span class="cell-label">A skill didn't trigger</span>
+        <p>Restart the agent session, then name the skill in your request, for example <q>use suede-seo-audit on this page</q>. In Claude Code, check that <code>suede-skills</code> appears in the <code>/plugin</code> list.</p>
+        <p>Still stuck? <a href="https://github.com/JasonColapietro/suede-creator-skills/issues" target="_blank" rel="noopener">Open an issue</a>.</p>
       </div>
     </div>
-
-    <h3 style="margin-top:40px;">The 12 tools</h3>
-    <div class="rows">
-      <div class="row"><b>suede_live_page_audit</b><span>Fetches a live URL and grades what Google and AI answer engines actually receive: status, noindex, robots.txt for Googlebot and the ChatGPT, Perplexity and Claude bots, canonical, title, description, H1, readable text, JSON-LD, FAQ, llms.txt, sitemap, calls to action and share previews. Returns an A-F grade per lane and the top five fixes.</span></div>
-      <div class="row"><b>suede_copy_check</b><span>Scores pasted copy A-F against the pack's copy rules: house bans, hedges, buzzwords, throat-clearing openers, passive voice, long sentences, reading grade, reader focus and a missing call to action, each with the fix.</span></div>
-      <div class="row"><b>plan_suede_workflow</b><span>Turns a goal into an ordered sequence of Suede skills: strategy, build and craft, then visibility, demand and revenue.</span></div>
-      <div class="row"><b>list_suede_specialties</b><span>Lists the six specialties, their sub-lanes, and skill counts. Call it first to pick a specialty, then filter with it.</span></div>
-      <div class="row"><b>list_suede_skills</b><span>Lists Suede skills, optionally narrowed to one bundle area or one specialty.</span></div>
-      <div class="row"><b>search_suede_skills</b><span>Ranks the pack against a task description, weighting rare words above common ones, and returns the best matches best-first.</span></div>
-      <div class="row"><b>get_suede_skill</b><span>Returns one skill description and when to use it, or the full SKILL.md with <code>includeBody</code>.</span></div>
-      <div class="row"><b>suede_install_options</b><span>Returns public skill, MCP, local plugin, and skill-copy install options.</span></div>
-      <div class="row"><b>suede_copy_seo_audit</b><span>Builds an SEO/AEO/AI EO copy audit scaffold with metadata, schema, CTA, proof, and verification checks.</span></div>
-      <div class="row"><b>suede_visibility_grade</b><span>Builds an A-F visibility and CTA grading scaffold: findability, first-screen clarity, proof, AI readability, design signal, grade caps, ship readiness.</span></div>
-      <div class="row"><b>suede_code_grade</b><span>Builds an A-F code grading scaffold: correctness, security, data/state, UX and release behavior, tests, deploy readiness, required upgrades.</span></div>
-      <div class="row"><b>suede_qa_checklist</b><span>Builds a multi-lane QA checklist for MCP, skills, docs, local plugin notes, and public site work.</span></div>
-    </div>
-
-    <h3 style="margin-top:48px;">What changes the first time your agent runs it</h3>
-    <div class="rows">
-      <div class="row"><b>Skill discovery</b><span>Your agent ranks the pack against your task and gets the matches back, instead of picking the skill it happens to remember.</span></div>
-      <div class="row"><b>Install options</b><span>The marketplace line, the MCP route, and the copy path come back as structured guidance, instead of a command your agent invented.</span></div>
-      <div class="row"><b>Grading scaffolds</b><span>Visibility and code checks route through A-F graders across 7 lanes, where the weakest lane caps the grade, instead of vibes.</span></div>
-      <div class="row"><b>QA loops</b><span>One call returns a multi-lane checklist for skills, MCP, docs, and site changes, instead of whatever you remembered to check.</span></div>
-    </div>
-  </section>
-
-  <section class="shell" id="notes">
-    <h2>The pack costs you descriptions</h2>
-    <p class="section-sub">Every installed skill costs its name and description. One body loads when a request matches. Every description carries a NOT FOR line naming the sibling that should win instead.</p>
     <div class="notes">
-      <a class="note-row" href="./blog/progressive-disclosure-ship-dag-and-mcp.html">
-        <span class="note-date">Aug 2026</span>
-        <span class="note-copy">
-          <span class="note-title">71 skills installed. Your agent reads almost none of them.</span>
-          <span class="note-hook">Progressive disclosure, 55/110/200-call Suede Thought Graph shipping (winner-only, read-only, never deploys), and this MCP layer</span>
-        </span>
-        <span class="note-arrow" aria-hidden="true">-&gt;</span>
-      </a>
       <a class="note-row" href="./blog/why-breadth-is-free.html">
-        <span class="note-date">Aug 2026</span>
-        <span class="note-copy">
-          <span class="note-title">Why breadth is free now, and what that changes</span>
-          <span class="note-hook">Every SKILL.md stays on disk; only the descriptions sit in context, and one body loads at a time</span>
-        </span>
+        <span class="note-date">Why</span>
+        <span class="note-copy"><span class="note-title">Why breadth is free now, and what that changes</span><span class="note-hook">Only descriptions sit in context; one body loads at a time</span></span>
         <span class="note-arrow" aria-hidden="true">-&gt;</span>
       </a>
-      <a class="note-row" href="./blog/not-for-the-line-that-makes-a-pack-work.html">
-        <span class="note-date">Aug 2026</span>
-        <span class="note-copy">
-          <span class="note-title">NOT FOR: the two words that make a big skill pack work</span>
-          <span class="note-hook">How the router picks one skill instead of five</span>
-        </span>
+      <a class="note-row" href="https://github.com/JasonColapietro/suede-creator-skills/blob/main/PROMO.md" target="_blank" rel="noopener">
+        <span class="note-date">Explainer</span>
+        <span class="note-copy"><span class="note-title">PROMO.md: the whole workflow, for people who did not build it</span><span class="note-hook">The mechanisms and their numbers, in one file</span></span>
         <span class="note-arrow" aria-hidden="true">-&gt;</span>
       </a>
-      <a class="note-row" href="./blog/">
-        <span class="note-date">Archive</span>
-        <span class="note-copy">
-          <span class="note-title">All essays</span>
-          <span class="note-hook">The full writing archive</span>
-        </span>
-        <span class="note-arrow" aria-hidden="true">-&gt;</span>
-      </a>
-    </div>
-  </section>
-
-  <section class="shell" id="explainer">
-    <h2>Read PROMO.md before you install anything</h2>
-    <div class="prose" style="max-width:720px;">
-      <p><a href="https://github.com/JasonColapietro/suede-creator-skills/blob/main/PROMO.md" target="_blank" rel="noopener">PROMO.md</a> explains the whole workflow to people who did not build it. It names the mechanisms and their numbers: an A-F code grade across 7 lanes, and a 50-point score gate on deslop.</p>
-      <p>This page is generated from the public repo. The install commands, docs, sitemap, and skill pages live beside the source.</p>
-    </div>
-
-    <div class="safety">
-      The skills and MCP inspect local files and pages and return structured context.
     </div>
   </section>
 </main>
 
-    <section class="ship-strip" aria-label="Install the pack">
+    <section class="ship-strip" aria-label="Find your first skill">
       <div class="shell">
-        <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-head">Installed? Find your first skill.</p>
+        <p class="ship-strip-sub">Every skill page says what it does, when to use it, and which sibling to use instead.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
-          <a href="./skills/">Open any skill</a>
+          <a href="./skills/">Browse every skill</a>
         </div>
       </div>
     </section>
@@ -998,6 +1066,51 @@ hermes skills install JasonColapietro/suede-creator-skills/skills/suede-seo-audi
     box.querySelectorAll('.nav-links a').forEach(function (link) {
       link.addEventListener('click', function () { if (mq.matches) box.open = false; });
     });
+  })();
+</script>
+<script>
+  // Runtime picker. Without JS the tab row stays hidden and every route shows
+  // in order. With JS one route shows at a time; the URL hash (#codex,
+  // #python, ...) picks the tab, so old deep links keep working.
+  (function () {
+    var list = document.querySelector('.picker-tabs');
+    if (!list) return;
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
+    function select(i, focus) {
+      tabs.forEach(function (t, j) {
+        var on = i === j;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        if (panels[j]) panels[j].hidden = !on;
+      });
+      if (focus) tabs[i].focus();
+    }
+    function fromHash() {
+      var id = location.hash.slice(1);
+      var i = tabs.findIndex(function (t) { return t.getAttribute('aria-controls') === id; });
+      if (i >= 0) { select(i, false); list.scrollIntoView({ block: 'start' }); return true; }
+      if (id === 'mcp') { var box = document.getElementById('mcp'); if (box) box.open = true; }
+      return false;
+    }
+    list.hidden = false;
+    if (!fromHash()) select(0, false);
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () {
+        select(i, false);
+        if (history.replaceState) history.replaceState(null, '', '#' + t.getAttribute('aria-controls'));
+      });
+      t.addEventListener('keydown', function (e) {
+        var n = tabs.length, k = e.key;
+        if (k === 'ArrowRight') select((i + 1) % n, true);
+        else if (k === 'ArrowLeft') select((i - 1 + n) % n, true);
+        else if (k === 'Home') select(0, true);
+        else if (k === 'End') select(n - 1, true);
+        else return;
+        e.preventDefault();
+      });
+    });
+    window.addEventListener('hashchange', fromHash);
   })();
 </script>
 </body>
