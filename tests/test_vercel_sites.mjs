@@ -105,6 +105,9 @@ test("both builds add the agent-view switch once, only to full pages", async () 
   // The switch folds to an edge tab at every width, so it never sits over copy.
   assert.match(AGENT_VIEW_EDGE_TAG, /\.pill:not\(\.docked\)\{bottom:auto;top:62%/);
   assert.match(AGENT_VIEW_EDGE_TAG, /\.pill:not\(\.open\):not\(\.docked\) \.seg/);
+  // The folded tab must stay easy to spot: a bright 2px edge and a drawn icon.
+  assert.match(AGENT_VIEW_EDGE_TAG, /\.pill\.left:not\(\.open\):not\(\.docked\)\{border:2px solid #33ff66/);
+  assert.match(AGENT_VIEW_EDGE_TAG, /\.tab::before\{content:\\"\\";[^}]*border-radius:50%/);
   assert.equal(injectAgentView(once), once);
   assert.equal(injectAgentView("<!-- verification -->"), "<!-- verification -->");
   assert.equal(skillsText(page, ".html", `${OLD}/index.html`).split("agent-view.js").length, 2);
