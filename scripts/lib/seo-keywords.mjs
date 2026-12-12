@@ -772,7 +772,7 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-v2-simplifier.html": [
-    "code simplification",
+    "V2 Simplifier",
     "refactoring",
     "regression testing",
     "duplicate code",

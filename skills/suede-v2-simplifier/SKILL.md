@@ -65,10 +65,10 @@ Keep case files separate from source snapshots. Exit 0 means both runs match the
 
 Choose additional checks by risk and verify the current contract first.
 
-- **Scheduled work** — respect opt-in, paused accounts, budgets and duplicate execution controls.
-- **Event calendars** — check date boundaries, source links, cancellations and unknown end times.
-- **Purchases** — test rounding, pending payments and restoration using sandbox data.
-- **Search** — preserve intentional exclusions and canonical URLs, and retry temporary failures.
+- For **scheduled work**, respect opt-in, paused accounts, budgets and duplicate execution controls.
+- For **event calendars**, check date boundaries, source links, cancellations and unknown end times.
+- For **purchases**, test rounding, pending payments and restoration using sandbox data.
+- For **search**, preserve intentional exclusions and canonical URLs. Retry temporary failures.
 
 ## 5. Council
 
