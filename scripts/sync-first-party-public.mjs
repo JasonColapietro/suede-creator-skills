@@ -12,10 +12,12 @@ const esc = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').repl
 const packBrand = value => value.replaceAll('Suede Creator Skills', 'Suede Skills');
 const pattern = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-function skillPage(html, displayName) {
-  const title = esc(displayName);
+function skillPage(html, displayName, name) {
+  // Keep the product label in the heading and name the supported tools in search.
+  const headline = name === 'suede-offers' ? displayName + ' for Claude Code & Codex' : displayName;
+  const title = esc(headline);
   if (!/<h1\b[^>]*>[\s\S]*?<span class="h1-task">/.test(html)) throw new Error(`Missing public H1 task span: ${displayName}`);
-  html = html.replace(/(<h1\b[^>]*>[\s\S]*?<span class="h1-task">)[\s\S]*?(<\/span>)/, (_, open, close) => open + title + close);
+  html = html.replace(/(<h1\b[^>]*>[\s\S]*?<span class="h1-task">)[\s\S]*?(<\/span>)/, (_, open, close) => open + esc(displayName) + close);
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${title}</title>`);
   for (const key of ['og:title', 'twitter:title']) {
     const re = new RegExp(`(<meta (?:property|name)="${key}" content=")[^"]*(">)`);
@@ -26,7 +28,7 @@ function skillPage(html, displayName) {
     const node = JSON.parse(text);
     if (node['@type'] !== 'TechArticle') return open + text + close;
     if (typeof node.headline !== 'string') throw new Error(`Missing article headline: ${displayName}`);
-    text = text.replace(/("headline"\s*:\s*)"(?:\\.|[^"\\])*"/, (_, prefix) => prefix + JSON.stringify(displayName));
+    text = text.replace(/("headline"\s*:\s*)"(?:\\.|[^"\\])*"/, (_, prefix) => prefix + JSON.stringify(headline));
     if (typeof node.name === 'string') {
       const nameField = new RegExp(`("name"\\s*:\\s*)${pattern(JSON.stringify(node.name))}`);
       text = text.replace(nameField, (_, prefix) => prefix + JSON.stringify(displayName));
@@ -73,7 +75,7 @@ export function syncFirstPartyPublic(root = ROOT, { check = false } = {}) {
   for (const skill of catalog.skills) Object.assign(skill, sources.get(skill.name));
   changes.set('mcp/catalog.json', packBrand(JSON.stringify(catalog, null, 2) + '\n'));
   for (const [name, { displayName }] of sources) {
-    changes.set(`docs/skills/${name}.html`, skillPage(read(`docs/skills/${name}.html`), displayName));
+    changes.set(`docs/skills/${name}.html`, skillPage(read(`docs/skills/${name}.html`), displayName, name));
     const relative = `skills/${name}/agents/openai.yaml`;
     if (fs.existsSync(path.join(root, relative))) {
       const config = read(relative);

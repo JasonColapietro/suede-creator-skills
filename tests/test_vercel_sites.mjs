@@ -68,6 +68,10 @@ test("the built skills site has no directory pages, no old directory URLs and no
   const out = fs.mkdtempSync(path.join(os.tmpdir(), "skills-site-"));
   try {
     buildSkills(out);
+    const offers = fs.readFileSync(path.join(out, 'skills/suede-offers.html'), 'utf8');
+    assert.ok(offers.includes('<title>Suede Offer Design Skills for Claude Code &amp; Codex</title>'));
+    assert.ok(offers.includes('Build a service or course offer'));
+    assert.ok(offers.includes('href="suede-pricing.html"'));
     assert.ok(!fs.existsSync(path.join(out, "directory")));
     assert.ok(!fs.existsSync(path.join(out, "CNAME")));
     for (const f of ["index.html", "404.html", "robots.txt", "sitemap.xml", "llms.txt", "assets/site.css"]) assert.ok(fs.existsSync(path.join(out, f)), f);
@@ -128,8 +132,8 @@ test("directory index.html aliases permanently consolidate without changing pack
   assert.ok(!matches("skills.suedeai.ai", "/index.html"));
 });
 
-test("each project's vercel.app alias 308s every path to its own domain", () => {
-  const aliases = { "suedeai-skills.vercel.app": "https://skills.suedeai.ai", "suedeai-directory.vercel.app": NEW };
+test("each project's host alias 308s every path to its own domain", () => {
+  const aliases = { "www.suedeai.directory": NEW, "suedeai-skills.vercel.app": "https://skills.suedeai.ai", "suedeai-directory.vercel.app": NEW };
   for (const [host, origin] of Object.entries(aliases)) {
     const rules = vercel.redirects.filter((r) => r.has?.some((h) => h.type === "host" && h.value === host));
     // The root needs its own rule: on this project "/:path*" does not catch "/".

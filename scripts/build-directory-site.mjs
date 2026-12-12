@@ -28,6 +28,7 @@ import featuredCatalog from "../directory/featured-projects.json" with { type: "
 import { makerSettings } from "./directory/maker-settings-v2.mjs";
 import makerProfiles from "../directory/maker-profiles.json" with { type: "json" };
 import { featuredClaimTargets, skillTargets } from "./directory/maker-catalog.mjs";
+import { renderListing } from "./directory/listing-pages.mjs";
 import { loadMakerProfiles } from "./directory/maker-profiles.mjs";
 import { renderFeaturedMakerProfiles, skillMakerRenderer } from "./directory/maker-projection-v2.mjs";
 
@@ -291,7 +292,7 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
         ? renderFeaturedMakerProfiles(rewritten, featuredProjection, featuredCatalog.projects) : rewritten;
       return showMakerLinks ? addMakerLinks(featured) : featured;
     }
-    if (ext === ".html") return skillMaker.render(rel, rewritten);
+    if (ext === ".html") return skillMaker.render(rel, renderListing(rel, rewritten));
     if (path.basename(file) !== "report.json") return rewritten;
     const { report_version: previousVersion, ...evidence } = JSON.parse(rewritten);
     // Match the original directory report verifier: hash compact evidence in
