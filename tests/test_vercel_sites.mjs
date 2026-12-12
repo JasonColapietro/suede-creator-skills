@@ -143,3 +143,26 @@ test("each project's vercel.app alias 308s every path to its own domain", () => 
     assert.ok(!vercel.redirects.some((r) => (r.source === "/" || r.source === "/:path*") && r.has?.some((h) => h.value === host)), host);
   }
 });
+
+test("public Skills pages share the directory theme and each skill highlights its catalog position", () => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), "skills-theme-"));
+  try {
+    buildSkills(out);
+    const read = file => fs.readFileSync(path.join(out, file), "utf8");
+    assert.ok(fs.existsSync(path.join(out, "assets/skills-theme.css")));
+    for (const file of fs.readdirSync(out, { recursive: true }).filter(f => f.endsWith(".html"))) {
+      const html = read(file);
+      if (!file.startsWith("assets/") && /<h1\b/.test(html) && !html.includes('class="shell directory"')) {
+        assert.equal(html.split('href="/assets/skills-theme.css"').length, 2, file);
+      }
+    }
+    const rows = [...read("skills/index.html").matchAll(/class="row" href="(?:\.\/)?([^"]+\.html)"/g)];
+    assert.ok(rows.length > 0);
+    for (const [index, [, file]] of rows.entries()) {
+      const html = read("skills/" + file);
+      const tiles = [...html.matchAll(/<i class="pack-tile" data-specialty="[a-z]+"( data-current)?><\/i>/g)];
+      assert.equal(tiles.length, rows.length, file);
+      assert.deepEqual(tiles.flatMap((m, i) => m[1] ? [i] : []), [index], file);
+    }
+  } finally { fs.rmSync(out, { recursive: true, force: true }); }
+});

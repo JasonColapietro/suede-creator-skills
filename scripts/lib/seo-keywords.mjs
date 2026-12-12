@@ -110,6 +110,12 @@ export const SEO_KEYWORDS = {
     "mcp server for agent skills",
     "Suede Skills",
   ],
+  "blog/seven-agent-workflows.html": [
+    "agent workflow examples",
+    "AI skills directory",
+    "MCP workflows",
+    "Suede Skills",
+  ],
   "blog/two-skills-and-the-bugs-that-wrote-them.html": [
     "google play publishing from terminal",
     "cross-surface parity contract",

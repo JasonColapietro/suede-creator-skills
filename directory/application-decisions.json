@@ -148,5 +148,33 @@
   "479": {
     "review": "directory/reviews/2026-11-30-socialmediascraper.md",
     "scope_version": "a6e0fec2a5bbdcb38d00345650583b33fd106824336b7c1c42c2f56047dbc4c2"
+  },
+  "530": {
+    "feature_id": "vidmoat",
+    "scope_version": "3b1a4e95df760c1bc19bab72f84f84446ce0307638a5d3615d37c465142b1fab"
+  },
+  "521": {
+    "feature_id": "ai-wrapped",
+    "scope_version": "68d373feb9156ec01c28bd13670d41396fb74b6c07b12ecd39f3ae0aa540d512"
+  },
+  "537": {
+    "feature_id": "instockfetch",
+    "scope_version": "7e567e5ea80b91670331031a7678f5c9f989d56b0236a481121c03266ebccd07"
+  },
+  "498": {
+    "feature_id": "akii",
+    "scope_version": "9c90bf63cc60c3483fa349ae6a63272073a9e64ae25f19120e8a572a461db100"
+  },
+  "453": {
+    "feature_id": "alphasift",
+    "scope_version": "1ae6ab5300f5a0fc9ad3135a88fb3140fad0749fc23a4441b81c1370a067384d"
+  },
+  "528": {
+    "feature_id": "zeroai",
+    "scope_version": "ba9874b74e90d466dae7d35fe4588cb798c78d51cbf5d11fe81048a836220083"
+  },
+  "519": {
+    "feature_id": "zeroai",
+    "scope_version": "ba9874b74e90d466dae7d35fe4588cb798c78d51cbf5d11fe81048a836220083"
   }
 }

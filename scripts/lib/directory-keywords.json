@@ -3205,14 +3205,14 @@
  "directory/featured/index.html": [
   "featured agent projects",
   "Kling AI Global agent workflows",
-  "Scrape Atlas agent workflows",
-  "AIHOT agent workflows",
-  "ASOScan agent workflows",
-  "go-public agent workflows",
-  "Nexscope Amazon Skills agent workflows",
-  "Nexscope eCommerce Skills agent workflows",
-  "deed.page agent workflows",
-  "Resume Tribunal agent workflows"
+  "Vidmoat agent workflows",
+  "AI Wrapped agent workflows",
+  "InStockFetch agent workflows",
+  "Akii agent workflows",
+  "Lead Scorer agent workflows",
+  "AlphaSift agent workflows",
+  "ZeroAi agent workflows",
+  "Scrape Atlas agent workflows"
  ],
  "directory/features/allowed-tools/index.html": [
   "declares tool permissions agent skills",
