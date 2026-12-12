@@ -1,5 +1,6 @@
 // The search index distinguishes published pages from repository fragments.
 // Use only published URLs and topic assignments for the standalone site.
+import examples from '../../directory/editorial/listing-examples.json' with { type: 'json' };
 import index from '../../docs/directory/search-index.json' with { type: 'json' };
 import taxonomy from '../../directory/topics.json' with { type: 'json' };
 import categories from '../../directory/categories.json' with { type: 'json' };
@@ -147,5 +148,20 @@ export function renderListing(rel, html) {
       (_, start, key) => start + esc(key === 'title' ? title : description) + '"')
     .replace(/<h1>[^<]* <span class="h1-sub">/, () => `<h1>${esc(task)} <span class="h1-sub">`)
     .replace(/<p class="lead">[\s\S]*?<\/p>/, lead => lead + '\n' + navigation(row));
+  const guide = examples[row.id];
+  if (guide) {
+    // On a source update, require a new editorial check before publishing.
+    const source = html.match(/Source revision: <a href="([^"]+)"/)?.[1];
+    if (!source || !guide.source.startsWith(source.replace(/SKILL\.md$/, ''))) {
+      throw new Error('Recheck publisher example after source revision change: ' + row.id);
+    }
+    const example = `<section class="panel" id="publisher-example" aria-labelledby="publisher-example-title">
+      <h2 id="publisher-example-title">Worked example</h2>
+      <p><strong>Input</strong><br>${esc(guide.input)}</p>
+      <p><strong>Expected output</strong><br>${esc(guide.output)}</p>
+      <p><a href="${esc(guide.source)}">Read the publisher’s example on GitHub</a></p>
+    </section>`;
+    html = html.replace('<section class="panel badge-panel" id="badge"', badge => example + '\n' + badge);
+  }
   return linkFiles(html);
 }

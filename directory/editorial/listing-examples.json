@@ -1,0 +1,122 @@
+{
+  "mattpocock/skills/tdd": {
+    "input": "A shopper wants to check out with a valid cart.",
+    "output": "A test checks that behavior through the public interface. Write just enough code to make it pass.",
+    "source": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/tdd/SKILL.md",
+    "comparison": "trailofbits/skills/mutation-testing"
+  },
+  "product-on-purpose/pm-skills/foundation-prioritized-action-plan": {
+    "input": "A customer uses document comments as tasks and loses track of open work.",
+    "output": "The plan ties follow-up tests to quotes from the interview and flags which conclusions need more evidence.",
+    "source": "https://github.com/product-on-purpose/pm-skills/blob/4100cb88ba0521c2b562a950823351e9cd20e5a7/skills/foundation-prioritized-action-plan/examples/02-interview-transcript.md",
+    "comparison": "product-on-purpose/pm-skills/foundation-stakeholder-briefings"
+  },
+  "alisa0808/vox-director/vox-director": {
+    "input": "A 15-second vertical teaser about why money depends on trust.",
+    "output": "The publisher’s storyboard specifies the sequence of shots, voice settings and music for a collage video.",
+    "source": "https://github.com/Alisa0808/vox-director/blob/6a85a7c341610442a6a5b1885e6e0217ab82a11f/examples/money-15s.beats.json",
+    "comparison": "gooseworks-ai/goose-skills/render-proof-points-overlay"
+  },
+  "sergebulaev/linkedin-skills/linkedin-comment-drafter": {
+    "input": "A LinkedIn post ends with a question for readers.",
+    "output": "The draft answers that question, offers a second angle and asks the writer to approve the comment.",
+    "source": "https://github.com/sergebulaev/linkedin-skills/blob/261240ac5c4da8b4465cbd364d14ce52ffed12ce/skills/linkedin-comment-drafter/references/examples.md",
+    "comparison": "sergebulaev/linkedin-skills/linkedin-post-writer"
+  },
+  "sergebulaev/linkedin-skills/linkedin-content-planner": {
+    "input": "A founder supplies an audience, a weekly theme, posting days and eight writing samples.",
+    "output": "The calendar sets aside Monday for comments and schedules four posts over the rest of the week.",
+    "source": "https://github.com/sergebulaev/linkedin-skills/blob/261240ac5c4da8b4465cbd364d14ce52ffed12ce/skills/linkedin-content-planner/references/example-plan-week.md",
+    "comparison": "inhouseseo/superseo-skills/topic-cluster-planning"
+  },
+  "sergebulaev/linkedin-skills/linkedin-hook-extractor": {
+    "input": "A LinkedIn post opens with a claim about how software companies should build products.",
+    "output": "The analysis separates the opening, argument and closing question, then gives the writer a reusable template.",
+    "source": "https://github.com/sergebulaev/linkedin-skills/blob/261240ac5c4da8b4465cbd364d14ce52ffed12ce/skills/linkedin-hook-extractor/references/examples.md",
+    "comparison": "inhouseseo/superseo-skills/semantic-gap-analysis"
+  },
+  "sergebulaev/linkedin-skills/linkedin-reply-handler": {
+    "input": "A writer wants to respond to a thread but handle one reply personally.",
+    "output": "The example filters out duplicate and low-value comments and leaves the reserved reply to the writer.",
+    "source": "https://github.com/sergebulaev/linkedin-skills/blob/261240ac5c4da8b4465cbd364d14ce52ffed12ce/skills/linkedin-reply-handler/references/examples.md",
+    "comparison": "agricidaniel/claude-seo/seo-dataforseo"
+  },
+  "browserbase/skills/company-research": {
+    "input": "A team is researching an e-commerce software vendor.",
+    "output": "A company brief separates product details from research findings and gives each finding a source and confidence level.",
+    "source": "https://github.com/browserbase/skills/blob/6811ca31163332d9d60309cff48e77f09de37a17/skills/company-research/references/example-research.md",
+    "comparison": "costory-io/finops-skills/cloud-bill-jump"
+  },
+  "browserbase/skills/competitor-analysis": {
+    "input": "A team wants to compare its product with a competing web search API.",
+    "output": "The example profile compares pricing, integrations, positioning and features alongside the evidence for each finding.",
+    "source": "https://github.com/browserbase/skills/blob/6811ca31163332d9d60309cff48e77f09de37a17/skills/competitor-analysis/references/example-research.md",
+    "comparison": "tronghieu/agent-skills/market-researcher"
+  },
+  "browserbase/skills/event-prospecting": {
+    "input": "An event team starts with a list of companies and speakers.",
+    "output": "The research files show the first screening notes, deeper company profiles and separate records for speakers.",
+    "source": "https://github.com/browserbase/skills/blob/6811ca31163332d9d60309cff48e77f09de37a17/skills/event-prospecting/references/example-research.md",
+    "comparison": "costory-io/finops-skills/llm-cost-allocation"
+  },
+  "deanpeters/product-manager-skills/competitive-intel-watch": {
+    "input": "A fictional competitor adds a lower-priced tier after the last market review.",
+    "output": "The change log records the price change, dates the evidence and identifies the earlier assumption it supports.",
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/skills/competitive-intel-watch/examples/sample.md",
+    "comparison": "deanpeters/product-manager-skills/intel-discipline-advisor"
+  },
+  "deanpeters/product-manager-skills/market-landscape-scan": {
+    "input": "A scheduling vendor is exploring the field service software market.",
+    "output": "The market map separates owner-operators, dispatch teams and multi-branch buyers, then compares the vendors serving each group.",
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/skills/market-landscape-scan/examples/sample.md",
+    "comparison": "infrasity-labs/dev-gtm-claude-skills/ux-researcher-designer"
+  },
+  "deanpeters/product-manager-skills/organic-growth-advisor": {
+    "input": "A project management product has flat signups, and most paid upgrades come through referrals.",
+    "output": "The advisor checks which customers to reach and how much the product would need to change before recommending a growth path.",
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/skills/organic-growth-advisor/examples/sample.md",
+    "comparison": "infrasity-labs/dev-gtm-claude-skills/product-manager-toolkit"
+  },
+  "deanpeters/product-manager-skills/pestel-delta-monitor": {
+    "input": "A fictional market review identifies a lending rate that could change buying decisions.",
+    "output": "The update marks which assumptions changed after rates crossed that threshold and explains the effect on expansion forecasts.",
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/skills/pestel-delta-monitor/examples/sample.md",
+    "comparison": "infrasity-labs/dev-gtm-claude-skills/agile-product-owner"
+  },
+  "deanpeters/product-manager-skills/porters-five-forces": {
+    "input": "A scheduling company is considering a move into field service management.",
+    "output": "The analysis rates five competitive pressures and identifies the assumptions the team should test before expanding.",
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/skills/porters-five-forces/examples/sample.md",
+    "comparison": "phuryn/pm-skills/porters-five-forces"
+  },
+  "deanpeters/product-manager-skills/product-sense-interview-answer": {
+    "input": "An interviewer asks how to investigate an 8% weekly drop in active users.",
+    "output": "The walkthrough turns the question into a diagnostic plan and shows what to check before choosing a response.",
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/skills/product-sense-interview-answer/examples/diagnose-metric-drop.md",
+    "comparison": "garrytan/gstack/gstack-openclaw-office-hours"
+  },
+  "deanpeters/product-manager-skills/swot-analysis": {
+    "input": "A product team is weighing entry into a market with a well-established competitor.",
+    "output": "The example pairs the competitor’s strengths with opportunities and shows where weak adoption creates a threat.",
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/skills/swot-analysis/examples/sample.md",
+    "comparison": "phuryn/pm-skills/ansoff-matrix"
+  },
+  "deanpeters/product-manager-skills/tam-sam-som-calculator": {
+    "input": "A team supplies homepage copy for a business automation product.",
+    "output": "The sample separates the total market from the buyers the company can serve and the share it could realistically reach.",
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/skills/tam-sam-som-calculator/examples/sample.md",
+    "comparison": "product-on-purpose/pm-skills/foundation-lean-canvas"
+  },
+  "deanpeters/product-manager-skills/user-story": {
+    "input": "A trial user wants to sign in with Google to get started faster.",
+    "output": "The sample turns that request into a user story and acceptance criteria the team can check.",
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/skills/user-story/examples/sample.md",
+    "comparison": "product-on-purpose/pm-skills/tool-note-and-vote"
+  },
+  "deanpeters/product-manager-skills/voice-of-customer-miner": {
+    "input": "Fictional reviews describe technicians taking too long to prepare a quote after a site visit.",
+    "output": "The report groups recurring needs, attaches customer quotes and marks the team’s interpretation separately.",
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/skills/voice-of-customer-miner/examples/sample.md",
+    "comparison": "garrytan/gstack/gstack-openclaw-ceo-review"
+  }
+}

@@ -296,6 +296,28 @@ function checkListingMetadata(out) {
       assert.equal(meta(prefix + 'description'), meta('description'));
     }
   }
+  // Both cohorts receive the metadata fixes. Only the guided group receives
+  // a worked example, so this comparison concerns the example's contribution.
+  const examples = JSON.parse(fs.readFileSync(new URL('../directory/editorial/listing-examples.json', import.meta.url)));
+  const rows = new Map(index.map(row => [row.id, row]));
+  const cohort = new Set();
+  for (const [id, entry] of Object.entries(examples)) {
+    const target = rows.get(id), comparison = rows.get(entry.comparison);
+    assert.equal(target.category, comparison.category);
+    assert.equal(target.score, comparison.score);
+    assert.equal(target.flags.includes('full-page'), comparison.flags.includes('full-page'));
+    cohort.add(id);
+    cohort.add(entry.comparison);
+    const html = read(id + '/index.html');
+    const report = JSON.parse(read(id + '/report.json'));
+    const folder = report.source.skill_md_url.replace(/SKILL\.md$/, '');
+    assert.ok(entry.source.startsWith(folder) && entry.source.includes('/blob/' + report.source.revision + '/'), id);
+    assert.ok(html.includes('id="publisher-example"'), id);
+    assert.ok(html.includes('href="' + entry.source + '"'), id);
+    assert.ok(!read(entry.comparison + '/index.html').includes('id="publisher-example"'));
+  }
+  assert.equal(Object.keys(examples).length, 20);
+  assert.equal(cohort.size, 40);
   const tdd = read('mattpocock/skills/tdd/index.html');
   assert.ok(tdd.includes('<title>Test-Driven Development Skill for Claude Code | Matt Pocock</title>'));
   assert.ok(tdd.includes('href="/topics/unit-testing/"'));

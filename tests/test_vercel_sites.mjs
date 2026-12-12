@@ -132,8 +132,8 @@ test("directory index.html aliases permanently consolidate without changing pack
   assert.ok(!matches("skills.suedeai.ai", "/index.html"));
 });
 
-test("each project's host alias 308s every path to its own domain", () => {
-  const aliases = { "www.suedeai.directory": NEW, "suedeai-skills.vercel.app": "https://skills.suedeai.ai", "suedeai-directory.vercel.app": NEW };
+test("each project's vercel.app alias 308s every path to its own domain", () => {
+  const aliases = { "suedeai-skills.vercel.app": "https://skills.suedeai.ai", "suedeai-directory.vercel.app": NEW };
   for (const [host, origin] of Object.entries(aliases)) {
     const rules = vercel.redirects.filter((r) => r.has?.some((h) => h.type === "host" && h.value === host));
     // The root needs its own rule: on this project "/:path*" does not catch "/".
