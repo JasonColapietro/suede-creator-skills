@@ -94,8 +94,15 @@ Each skill appears in one category. A repository can contribute to several categ
 - **[Nexscope Amazon Skills](featured.md#nexscope-amazon)** by [nexscope-ai](https://github.com/nexscope-ai). A collection of Amazon seller workflows for product research, listings, advertising and operations.
 - **[Nexscope eCommerce Skills](featured.md#nexscope-ecommerce)** by [nexscope-ai](https://github.com/nexscope-ai). Product research, marketing and operations workflows spanning Amazon, Shopify, eBay, Etsy, TikTok Shop and Walmart.
 - **[DESIGN:OS CLI](featured.md#design-os)** by [jangtrinh](https://github.com/jangtrinh). Two source workflows connect design setup with a repeatable concept, build, check and handover loop. Review rendered UI at three widths and keep artifact hashes alongside the result.
+- **[Vidmoat](featured.md#vidmoat)** by [fredabila](https://github.com/fredabila). Vidmoat teaches an agent how to pace a video and inspect the saved cut against the creative brief.
+- **[AI Wrapped](featured.md#ai-wrapped)** by [technonium](https://github.com/technonium). AI Wrapped builds a year in review from local coding assistant history, with a preview before export.
+- **[InStockFetch](featured.md#instockfetch)** by [ecom-crawl](https://github.com/ecom-crawl). The target-data skill connects a specific Target product to nearby stores, prices and a timestamped stock check.
+- **[Akii](featured.md#akii)** by [akii-technologies-ltd](https://github.com/akii-technologies-ltd). Akii connects technical SEO checks with an engine-by-engine review of the public evidence about a brand.
+- **[Lead Scorer](featured.md#lead-scorer)** by [nymphar-ai](https://github.com/nymphar-ai). Lead Scorer brings LinkedIn, X and Reddit conversations into a sales workflow with prospects, drafts and follow-ups.
+- **[AlphaSift](featured.md#alphasift)** by [ZhuLinsen](https://github.com/ZhuLinsen). AlphaSift screens a market with a saved strategy and separates the initial results from optional AI review.
+- **[ZeroAi](featured.md#zeroai)** by [shaodianzuo-code](https://github.com/shaodianzuo-code). ZeroAi lets an agent look up membership and digital code products in an independent storefront and return the matching product page.
 
-These 30 editorial selections have [reviewed scope and setup guidance](featured.md); 6 more are featured with scan &amp; review pending. Editorial selection is separate from quality scores, security certification and README-badge verification. Featured plugins outside the scored skill snapshot are not included in the skill or repository counts above.
+These 37 editorial selections have [reviewed scope and setup guidance](featured.md); 6 more are featured with scan &amp; review pending. Editorial selection is separate from quality scores, security certification and README-badge verification. Featured plugins outside the scored skill snapshot are not included in the skill or repository counts above.
 
 ## Guides
 

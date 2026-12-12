@@ -39,16 +39,52 @@ export function skillsText(text, ext, pageUrl) {
   return out.replace(OLD_DIR_RE, NEW);
 }
 
-function copySkills(src, dest, relBase = "") {
+// Read the same rows and specialty names that drive the catalog's pack matrix.
+// Render the smaller locator on detail pages without a client fetch or script.
+function catalogPositions() {
+  const html = fs.readFileSync(path.join(ROOT, "docs/skills/index.html"), "utf8");
+  const names = new Map([...html.matchAll(/data-specialty="([a-z]+)" aria-hidden="true"><\/i>([^<]+)<\/a>/g)].map(([, id, name]) => [id, name]));
+  const rows = [];
+  for (const [, id, section] of html.matchAll(/<section class="spec" id="spec-([a-z]+)"([\s\S]*?)<\/section>/g)) {
+    for (const [, file] of section.matchAll(/class="row" href="(?:\.\/)?([a-z0-9-]+\.html)"/g)) {
+      rows.push({ id, file });
+    }
+  }
+  return new Map(rows.map(({id, file}, index) => {
+    if (!names.has(id)) throw new Error("Missing catalog specialty: " + id);
+    const tiles = rows.map((r, i) => '<i class="pack-tile" data-specialty="' + r.id + '"' + (i === index ? ' data-current' : '') + '></i>').join("");
+    return ["skills/" + file, `<figure class="pack-snapshot skill-position">
+      <figcaption><strong>${index + 1}</strong> of ${rows.length} skills <a href="./#spec-${id}">${names.get(id)} ↗</a></figcaption>
+      <div class="pack-matrix" aria-hidden="true">${tiles}</div>
+    </figure>`];
+  }));
+}
+
+function styleSkillsPage(html, position) {
+  if (!/<h1\b/.test(html) || html.includes('class="shell directory"')) return html;
+  const style = name => '<link rel="stylesheet" href="/assets/' + name + '.css">';
+  const links = (position ? style("pack-masthead") + "\n" : "") + style("skills-theme");
+  html = html.replace("</head>", links + "\n</head>").replaceAll("fonts/fraunces-var.woff2", "fonts/geist-var-latin.woff2");
+  if (!position) return html;
+  // Two illustrated skills already have a two-column hero. Keep their art.
+  if (html.includes('<div class="hero-grid">')) return html.replace('</main>', position + '\n</main>');
+  return html.replace(/(<main\b[^>]*>\s*)(<div class="eyebrow">[\s\S]*?<p class="lead">[\s\S]*?<\/p>\s*<p>[\s\S]*?<\/p>)/,
+    (_, main, intro) => main + '<header class="skill-masthead"><div>' + intro + '</div>' + position + '</header>');
+}
+
+function copySkills(src, dest, relBase = "", positions = catalogPositions()) {
   for (const e of fs.readdirSync(src, { withFileTypes: true })) {
     const rel = relBase ? `${relBase}/${e.name}` : e.name;
     if (!relBase && SKIP.has(e.name)) continue;
     const s = path.join(src, e.name);
     const d = path.join(dest, e.name);
-    if (e.isDirectory()) { fs.mkdirSync(d, { recursive: true }); copySkills(s, d, rel); continue; }
+    if (e.isDirectory()) { fs.mkdirSync(d, { recursive: true }); copySkills(s, d, rel, positions); continue; }
     if (!e.isFile()) continue;
     const ext = path.extname(e.name).toLowerCase();
-    if (TEXT.has(ext)) fs.writeFileSync(d, skillsText(fs.readFileSync(s, "utf8"), ext, `${OLD}/${rel}`));
+    if (TEXT.has(ext)) {
+      const content = skillsText(fs.readFileSync(s, "utf8"), ext, `${OLD}/${rel}`);
+      fs.writeFileSync(d, ext === ".html" && !rel.startsWith("assets/") ? styleSkillsPage(content, positions.get(rel)) : content);
+    }
     else fs.copyFileSync(s, d);
   }
 }

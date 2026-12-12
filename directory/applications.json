@@ -1,7 +1,43 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-12",
   "applications": [
+    {
+      "issue": 537,
+      "applicant": "jianpingliu",
+      "repo": "ecom-crawl/instockfetch-agent-skills",
+      "scope_version": "7e567e5ea80b91670331031a7678f5c9f989d56b0236a481121c03266ebccd07",
+      "kind": "skill",
+      "scope": [
+        "target-data"
+      ],
+      "applied_at": "2026-12-11T09:12:53Z",
+      "issue_state": "open"
+    },
+    {
+      "issue": 530,
+      "applicant": "fredabila",
+      "repo": "fredabila/vidmoat-skill",
+      "scope_version": "3b1a4e95df760c1bc19bab72f84f84446ce0307638a5d3615d37c465142b1fab",
+      "kind": "skill",
+      "scope": [
+        "vidmoat-editing"
+      ],
+      "applied_at": "2026-12-09T08:41:19Z",
+      "issue_state": "open"
+    },
+    {
+      "issue": 528,
+      "applicant": "shaodianzuo-code",
+      "repo": "shaodianzuo-code/zeroai-mcp",
+      "scope_version": "ba9874b74e90d466dae7d35fe4588cb798c78d51cbf5d11fe81048a836220083",
+      "kind": "skill",
+      "scope": [
+        "zeroai"
+      ],
+      "applied_at": "2026-12-08T12:44:53Z",
+      "issue_state": "open"
+    },
     {
       "issue": 521,
       "applicant": "technonium",

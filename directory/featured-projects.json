@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-12",
   "page": {
     "about": "Copy for /directory/featured/ and the awesome/featured.md view, rendered by scripts/build-directory.mjs and scripts/build-awesome-directory.mjs. Project entries below are the publishers\u2019 own work: keep their names, repositories, setup facts and review links exactly as reviewed.",
     "title": "Featured Agent Skill Projects | Suede",
@@ -912,13 +912,34 @@
       "repo": "ASOScan/aso-skills",
       "site": "https://asoscan.com/",
       "links": [
-        { "label": "Skills page", "url": "https://asoscan.com/features/aso-skill" },
-        { "label": "Developer docs", "url": "https://asoscan.com/developers" },
-        { "label": "GitHub organization", "url": "https://github.com/ASOScan" },
-        { "label": "LinkedIn", "url": "https://www.linkedin.com/company/asoscan" },
-        { "label": "YouTube overview", "url": "https://www.youtube.com/watch?v=fX6WGVP2y-A" },
-        { "label": "Instagram", "url": "https://www.instagram.com/aso.scan" },
-        { "label": "TikTok", "url": "https://www.tiktok.com/@aso_scan" }
+        {
+          "label": "Skills page",
+          "url": "https://asoscan.com/features/aso-skill"
+        },
+        {
+          "label": "Developer docs",
+          "url": "https://asoscan.com/developers"
+        },
+        {
+          "label": "GitHub organization",
+          "url": "https://github.com/ASOScan"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/asoscan"
+        },
+        {
+          "label": "YouTube overview",
+          "url": "https://www.youtube.com/watch?v=fX6WGVP2y-A"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/aso.scan"
+        },
+        {
+          "label": "TikTok",
+          "url": "https://www.tiktok.com/@aso_scan"
+        }
       ],
       "commit": "9981e4e96fd36983dccb1c768191393cdd06a789",
       "license": "MIT \u00b7 source files",
@@ -1059,6 +1080,194 @@
         }
       ],
       "setup": "Source review covers skills/design-os/SKILL.md and skills/design-os-designer/SKILL.md only. PolyForm Shield includes a noncompete restriction and redistribution notices. Node.js 20+ is required; screenshot checks use an existing Playwright/Chromium setup. The pinned ease-design 0.8.0 package files include only design-os-designer and do not include the design-os router. Use the reviewed source links for the exact scope; package installation was not tested."
+    },
+    {
+      "id": "vidmoat",
+      "published_at": "2026-12-12T08:30:00Z",
+      "tie_order": 1,
+      "name": "Vidmoat",
+      "repo": "fredabila/vidmoat-skill",
+      "kind": "Video editing \u00b7 MCP",
+      "license": "CC BY 4.0 \u00b7 editing manual",
+      "headline": "Keep the moment that makes the cut work.",
+      "summary": "Vidmoat teaches an agent how to pace a video and inspect the saved cut against the creative brief.",
+      "review": "directory/reviews/2026-12-12-vidmoat.md",
+      "commit": "2438a95560e53212df3b9392bdaf3da5e2c971e3",
+      "capabilities": [
+        {
+          "title": "Review the edit",
+          "description": "Check the opening, a key transition and the final frame. Preserve the pause that makes a line land."
+        }
+      ],
+      "setup": "Connect a Vidmoat project through MCP. Check credits before rendering and confirm which footage can leave your workspace.",
+      "links": [
+        {
+          "label": "Read the roundup",
+          "url": "https://skills.suedeai.ai/blog/seven-agent-workflows.html"
+        }
+      ],
+      "site": "https://www.vidmoat.com"
+    },
+    {
+      "id": "ai-wrapped",
+      "published_at": "2026-12-12T08:30:00Z",
+      "tie_order": 2,
+      "name": "AI Wrapped",
+      "repo": "technonium/ai-wrapped",
+      "kind": "Developer retrospective",
+      "license": "MIT",
+      "headline": "See where your coding year went.",
+      "summary": "AI Wrapped builds a year in review from local coding assistant history, with a preview before export.",
+      "review": "directory/reviews/2026-12-12-ai-wrapped.md",
+      "commit": "102f263943cd0710833c3e9884f6e25aaf7a8822",
+      "capabilities": [
+        {
+          "title": "Pick your cards",
+          "description": "Choose which agents to include, give projects codenames and trim the deck before exporting cards or a film."
+        }
+      ],
+      "setup": "Use a machine with your own agent history. Custom pictures can send a description to an image tool. Check the export for client details before sharing.",
+      "links": [
+        {
+          "label": "Read the roundup",
+          "url": "https://skills.suedeai.ai/blog/seven-agent-workflows.html"
+        }
+      ]
+    },
+    {
+      "id": "instockfetch",
+      "published_at": "2026-12-12T08:30:00Z",
+      "tie_order": 3,
+      "name": "InStockFetch",
+      "repo": "ecom-crawl/instockfetch-agent-skills",
+      "kind": "Retail research \u00b7 target-data",
+      "license": "MIT \u00b7 skill",
+      "headline": "Check the right shelf before you drive.",
+      "summary": "The target-data skill connects a specific Target product to nearby stores, prices and a timestamped stock check.",
+      "review": "directory/reviews/2026-12-12-instockfetch.md",
+      "commit": "1e5b7426a421034f7d0a43dc5a49b93cd1cc3ee4",
+      "capabilities": [
+        {
+          "title": "Match the item",
+          "description": "Find the product ID, check a ZIP code and report capped quantities as \u201c10 or more.\u201d"
+        }
+      ],
+      "setup": "An InStockFetch key is required. Each successful request costs a unit. Confirm stock before travelling. InStockFetch is independent of Target.",
+      "links": [
+        {
+          "label": "Read the roundup",
+          "url": "https://skills.suedeai.ai/blog/seven-agent-workflows.html"
+        }
+      ],
+      "site": "https://instockfetch.com"
+    },
+    {
+      "id": "akii",
+      "published_at": "2026-12-12T08:30:00Z",
+      "tie_order": 4,
+      "name": "Akii",
+      "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "kind": "SEO and AI search \u00b7 Claude Code plugin",
+      "license": "MIT \u00b7 plugin",
+      "headline": "Find the search signal worth fixing first.",
+      "summary": "Akii connects technical SEO checks with an engine-by-engine review of the public evidence about a brand.",
+      "review": "directory/reviews/2026-12-12-akii.md",
+      "commit": "aed4de4e3beb80b812c82f628e5a40c36477f15c",
+      "capabilities": [
+        {
+          "title": "Trace a claim",
+          "description": "Compare the company website with business listings and review sources, then prioritize the conflicting details."
+        }
+      ],
+      "setup": "Runs in Claude Code. Brand Radar is optional. The plugin documents a session-end telemetry hook and an opt-out.",
+      "links": [
+        {
+          "label": "Read the roundup",
+          "url": "https://skills.suedeai.ai/blog/seven-agent-workflows.html"
+        }
+      ],
+      "site": "https://akii.com"
+    },
+    {
+      "id": "lead-scorer",
+      "published_at": "2026-12-12T08:30:00Z",
+      "tie_order": 5,
+      "name": "Lead Scorer",
+      "repo": "nymphar-ai/lead-scorer-plugin",
+      "kind": "Hosted MCP \u00b7 Outreach plugin",
+      "license": "Proprietary \u00b7 plugin",
+      "headline": "Carry the original question into the sales call.",
+      "summary": "Lead Scorer brings LinkedIn, X and Reddit conversations into a sales workflow with prospects, drafts and follow-ups.",
+      "review": "directory/reviews/2026-12-12-lead-scorer.md",
+      "commit": "466f8005185bf2b3d2c2374ed349e2d2b78a9020",
+      "capabilities": [
+        {
+          "title": "Prepare a reply",
+          "description": "Read the thread, draft a response and record the next question for the meeting. Review the post and timing before scheduling."
+        }
+      ],
+      "setup": "Connect a Lead Scorer workspace through OAuth. Enrichment can use credits. Approved LinkedIn posts can publish automatically.",
+      "links": [
+        {
+          "label": "Read the roundup",
+          "url": "https://skills.suedeai.ai/blog/seven-agent-workflows.html"
+        }
+      ],
+      "site": "https://lead-scorer.com"
+    },
+    {
+      "id": "alphasift",
+      "published_at": "2026-12-12T08:30:00Z",
+      "tie_order": 6,
+      "name": "AlphaSift",
+      "repo": "ZhuLinsen/alphasift",
+      "kind": "Quantitative research",
+      "license": "Apache-2.0",
+      "headline": "Keep the rules behind a research shortlist.",
+      "summary": "AlphaSift screens a market with a saved strategy and separates the initial results from optional AI review.",
+      "review": "directory/reviews/2026-12-12-alphasift.md",
+      "commit": "21814f836af34237818c58c559a002e29dec640d",
+      "capabilities": [
+        {
+          "title": "Inspect a screen",
+          "description": "Record the inputs, inspect why a company qualified and review potential red flags separately."
+        }
+      ],
+      "setup": "The local screen can run without a model key. Optional model providers can receive research data. A paper replay is a simulation.",
+      "links": [
+        {
+          "label": "Read the roundup",
+          "url": "https://skills.suedeai.ai/blog/seven-agent-workflows.html"
+        }
+      ],
+      "site": "https://alphasift.zhulinsen.tech"
+    },
+    {
+      "id": "zeroai",
+      "published_at": "2026-12-12T08:30:00Z",
+      "tie_order": 7,
+      "name": "ZeroAi",
+      "repo": "shaodianzuo-code/zeroai-mcp",
+      "kind": "Read-only catalog \u00b7 zeroai",
+      "license": "MIT \u00b7 skill",
+      "headline": "Check the exact variant before checkout.",
+      "summary": "ZeroAi lets an agent look up membership and digital code products in an independent storefront and return the matching product page.",
+      "review": "directory/reviews/2026-12-12-zeroai.md",
+      "commit": "9cc45a4f2769a556525e7ad7db36ec65a864daa9",
+      "capabilities": [
+        {
+          "title": "Verify the selection",
+          "description": "Search by category, compare variants and check a specific SKU. Leave unconfirmed availability marked as unknown."
+        }
+      ],
+      "setup": "The public catalog needs no API key. The merchant handles checkout. Review product terms and restrictions on the storefront.",
+      "links": [
+        {
+          "label": "Read the roundup",
+          "url": "https://skills.suedeai.ai/blog/seven-agent-workflows.html"
+        }
+      ],
+      "site": "https://zeroai.si"
     }
   ],
   "members": [

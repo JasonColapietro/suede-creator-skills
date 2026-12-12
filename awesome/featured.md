@@ -6,7 +6,7 @@
 
 Editorial selection highlights a project’s workflow and accepted scope. It is separate from structural quality grades, security certification and README-badge verification. A plugin feature does not add its contents to the scored skill catalog.
 
-Selections updated **2026-11-26**. [View on Suede](https://skills.suedeai.ai/directory/featured/).
+Selections updated **2026-12-12**. [View on Suede](https://skills.suedeai.ai/directory/featured/).
 
 - [Appie](#appie)
 - [CoalWash](#coalwash)
@@ -44,6 +44,13 @@ Selections updated **2026-11-26**. [View on Suede](https://skills.suedeai.ai/dir
 - [Nexscope Amazon Skills](#nexscope-amazon)
 - [Nexscope eCommerce Skills](#nexscope-ecommerce)
 - [DESIGN:OS CLI](#design-os)
+- [Vidmoat](#vidmoat)
+- [AI Wrapped](#ai-wrapped)
+- [InStockFetch](#instockfetch)
+- [Akii](#akii)
+- [Lead Scorer](#lead-scorer)
+- [AlphaSift](#alphasift)
+- [ZeroAi](#zeroai)
 
 <a id="appie"></a>
 
@@ -782,6 +789,132 @@ Two source workflows connect design setup with a repeatable concept, build, chec
 Source review covers skills/design-os/SKILL.md and skills/design-os-designer/SKILL.md only. PolyForm Shield includes a noncompete restriction and redistribution notices. Node.js 20+ is required; screenshot checks use an existing Playwright/Chromium setup. The pinned ease-design 0.8.0 package files include only design-os-designer and do not include the design-os router. Use the reviewed source links for the exact scope; package installation was not tested.
 
 [Repository](https://github.com/jangtrinh/design-os) · [Intake review](../directory/reviews/2026-11-19-design-os.md) · [Reviewed source 23a21ca](https://github.com/jangtrinh/design-os/tree/23a21ca27501ae92c37121ae2832ade08d151dd4) · [Suede feature](https://skills.suedeai.ai/directory/featured/#design-os)
+
+---
+
+<a id="vidmoat"></a>
+
+## Vidmoat
+
+**Video editing · MCP** · License: CC BY 4.0 · editing manual · Publisher: [fredabila](https://github.com/fredabila)
+
+Vidmoat teaches an agent how to pace a video and inspect the saved cut against the creative brief.
+
+- **Review the edit.** Check the opening, a key transition and the final frame. Preserve the pause that makes a line land.
+
+### Setup
+
+Connect a Vidmoat project through MCP. Check credits before rendering and confirm which footage can leave your workspace.
+
+[Website](https://www.vidmoat.com) · [Read the roundup](https://skills.suedeai.ai/blog/seven-agent-workflows.html) · [Repository](https://github.com/fredabila/vidmoat-skill) · [Intake review](../directory/reviews/2026-12-12-vidmoat.md) · [Reviewed source 2438a95](https://github.com/fredabila/vidmoat-skill/tree/2438a95560e53212df3b9392bdaf3da5e2c971e3) · [Suede feature](https://skills.suedeai.ai/directory/featured/#vidmoat)
+
+---
+
+<a id="ai-wrapped"></a>
+
+## AI Wrapped
+
+**Developer retrospective** · License: MIT · Publisher: [technonium](https://github.com/technonium)
+
+AI Wrapped builds a year in review from local coding assistant history, with a preview before export.
+
+- **Pick your cards.** Choose which agents to include, give projects codenames and trim the deck before exporting cards or a film.
+
+### Setup
+
+Use a machine with your own agent history. Custom pictures can send a description to an image tool. Check the export for client details before sharing.
+
+[Read the roundup](https://skills.suedeai.ai/blog/seven-agent-workflows.html) · [Repository](https://github.com/technonium/ai-wrapped) · [Intake review](../directory/reviews/2026-12-12-ai-wrapped.md) · [Reviewed source 102f263](https://github.com/technonium/ai-wrapped/tree/102f263943cd0710833c3e9884f6e25aaf7a8822) · [Suede feature](https://skills.suedeai.ai/directory/featured/#ai-wrapped)
+
+---
+
+<a id="instockfetch"></a>
+
+## InStockFetch
+
+**Retail research · target-data** · License: MIT · skill · Publisher: [ecom-crawl](https://github.com/ecom-crawl)
+
+The target-data skill connects a specific Target product to nearby stores, prices and a timestamped stock check.
+
+- **Match the item.** Find the product ID, check a ZIP code and report capped quantities as “10 or more.”
+
+### Setup
+
+An InStockFetch key is required. Each successful request costs a unit. Confirm stock before travelling. InStockFetch is independent of Target.
+
+[Website](https://instockfetch.com) · [Read the roundup](https://skills.suedeai.ai/blog/seven-agent-workflows.html) · [Repository](https://github.com/ecom-crawl/instockfetch-agent-skills) · [Intake review](../directory/reviews/2026-12-12-instockfetch.md) · [Reviewed source 1e5b742](https://github.com/ecom-crawl/instockfetch-agent-skills/tree/1e5b7426a421034f7d0a43dc5a49b93cd1cc3ee4) · [Suede feature](https://skills.suedeai.ai/directory/featured/#instockfetch)
+
+---
+
+<a id="akii"></a>
+
+## Akii
+
+**SEO and AI search · Claude Code plugin** · License: MIT · plugin · Publisher: [akii-technologies-ltd](https://github.com/akii-technologies-ltd)
+
+Akii connects technical SEO checks with an engine-by-engine review of the public evidence about a brand.
+
+- **Trace a claim.** Compare the company website with business listings and review sources, then prioritize the conflicting details.
+
+### Setup
+
+Runs in Claude Code. Brand Radar is optional. The plugin documents a session-end telemetry hook and an opt-out.
+
+[Website](https://akii.com) · [Read the roundup](https://skills.suedeai.ai/blog/seven-agent-workflows.html) · [Repository](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) · [Intake review](../directory/reviews/2026-12-12-akii.md) · [Reviewed source aed4de4](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/aed4de4e3beb80b812c82f628e5a40c36477f15c) · [Suede feature](https://skills.suedeai.ai/directory/featured/#akii)
+
+---
+
+<a id="lead-scorer"></a>
+
+## Lead Scorer
+
+**Hosted MCP · Outreach plugin** · License: Proprietary · plugin · Publisher: [nymphar-ai](https://github.com/nymphar-ai)
+
+Lead Scorer brings LinkedIn, X and Reddit conversations into a sales workflow with prospects, drafts and follow-ups.
+
+- **Prepare a reply.** Read the thread, draft a response and record the next question for the meeting. Review the post and timing before scheduling.
+
+### Setup
+
+Connect a Lead Scorer workspace through OAuth. Enrichment can use credits. Approved LinkedIn posts can publish automatically.
+
+[Website](https://lead-scorer.com) · [Read the roundup](https://skills.suedeai.ai/blog/seven-agent-workflows.html) · [Repository](https://github.com/nymphar-ai/lead-scorer-plugin) · [Intake review](../directory/reviews/2026-12-12-lead-scorer.md) · [Reviewed source 466f800](https://github.com/nymphar-ai/lead-scorer-plugin/tree/466f8005185bf2b3d2c2374ed349e2d2b78a9020) · [Suede feature](https://skills.suedeai.ai/directory/featured/#lead-scorer)
+
+---
+
+<a id="alphasift"></a>
+
+## AlphaSift
+
+**Quantitative research** · License: Apache-2.0 · Publisher: [ZhuLinsen](https://github.com/ZhuLinsen)
+
+AlphaSift screens a market with a saved strategy and separates the initial results from optional AI review.
+
+- **Inspect a screen.** Record the inputs, inspect why a company qualified and review potential red flags separately.
+
+### Setup
+
+The local screen can run without a model key. Optional model providers can receive research data. A paper replay is a simulation.
+
+[Website](https://alphasift.zhulinsen.tech) · [Read the roundup](https://skills.suedeai.ai/blog/seven-agent-workflows.html) · [Repository](https://github.com/ZhuLinsen/alphasift) · [Intake review](../directory/reviews/2026-12-12-alphasift.md) · [Reviewed source 21814f8](https://github.com/ZhuLinsen/alphasift/tree/21814f836af34237818c58c559a002e29dec640d) · [Suede feature](https://skills.suedeai.ai/directory/featured/#alphasift)
+
+---
+
+<a id="zeroai"></a>
+
+## ZeroAi
+
+**Read-only catalog · zeroai** · License: MIT · skill · Publisher: [shaodianzuo-code](https://github.com/shaodianzuo-code)
+
+ZeroAi lets an agent look up membership and digital code products in an independent storefront and return the matching product page.
+
+- **Verify the selection.** Search by category, compare variants and check a specific SKU. Leave unconfirmed availability marked as unknown.
+
+### Setup
+
+The public catalog needs no API key. The merchant handles checkout. Review product terms and restrictions on the storefront.
+
+[Website](https://zeroai.si) · [Read the roundup](https://skills.suedeai.ai/blog/seven-agent-workflows.html) · [Repository](https://github.com/shaodianzuo-code/zeroai-mcp) · [Intake review](../directory/reviews/2026-12-12-zeroai.md) · [Reviewed source 9cc45a4](https://github.com/shaodianzuo-code/zeroai-mcp/tree/9cc45a4f2769a556525e7ad7db36ec65a864daa9) · [Suede feature](https://skills.suedeai.ai/directory/featured/#zeroai)
 
 ---
 

@@ -985,3 +985,27 @@ section.panel.home-spotlight { margin-top: 40px; padding: 28px 28px 24px; border
 .home-spotlight .button { background: var(--gold-fill); color: #0f1011; }
 .home-spotlight .button.secondary { background: transparent; color: var(--ink); border: 1px solid var(--hairline); }
 @media (max-width: 640px) { section.panel.home-spotlight { padding: 22px 18px 20px; } }
+
+/* Interior headers follow the home masthead without changing the front page. */
+.directory > .eyebrow:first-child, .directory .page-hero .eyebrow {
+  display: flex; align-items: center; width: fit-content; gap: 10px;
+  max-width: 100%; overflow-wrap: anywhere; margin: 16px 0 22px; padding: 4px 14px 4px 4px;
+  border: 1px solid var(--hairline); border-radius: 24px; background: var(--paper);
+  font: 500 14px/1.4 var(--sans); letter-spacing: -.01em; text-transform: none; color: var(--text);
+}
+.directory > .eyebrow:first-child::before, .directory .page-hero .eyebrow::before {
+  content: ""; flex: none; width: 28px; height: 28px; border-radius: 50%;
+  background: #1b1b1d url("suede-ai-logo-transparent.webp") center / 16px no-repeat;
+  border: 3px solid var(--gold-fill);
+}
+.directory > h1, .directory .directory-hero.page-hero h1 {
+  font: 600 clamp(36px, 4.5vw, 64px)/1.05 var(--display);
+  letter-spacing: -.0375em; max-width: 24ch; overflow-wrap: anywhere; text-wrap: balance;
+}
+.directory > h1 .h1-sub { font: 500 clamp(19px, 2.5vw, 32px)/1.15 var(--sans); letter-spacing: -.03em; }
+.directory > h1::after, .directory > h1 .h1-sub::after, .directory .page-hero h1::after { content: none; }
+.directory article[id^="application-"] { padding: clamp(18px, 3vw, 32px); margin-top: 20px; background: var(--paper); border: 1px solid var(--hairline); border-radius: 8px; }
+.directory article[id^="application-"] h2 { overflow-wrap: anywhere; }
+.directory article[id^="application-"] dl { display: grid; grid-template-columns: minmax(90px, 22%) minmax(0, 1fr); gap: 10px; margin-top: 20px; }
+.directory article[id^="application-"] dt { font: 500 12px/1.6 var(--mono); color: var(--muted); }
+.directory article[id^="application-"] dd { margin: 0; overflow-wrap: anywhere; }
