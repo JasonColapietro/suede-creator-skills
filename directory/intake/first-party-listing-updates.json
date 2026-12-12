@@ -1,1 +1,105 @@
-[]
+[
+  {
+    "schema_version": 1,
+    "repository": "JasonColapietro/suede-creator-skills",
+    "source_revision": "bc00e065ac10b3f8d58000c2807bdbf1aa6e052e",
+    "source_branch": "main",
+    "assessment_date": "2026-12-12",
+    "external_snapshot_date": "2026-10-22",
+    "scope": [
+      "suede-v2-simplifier"
+    ],
+    "source_files": {
+      "skills/suede-v2-simplifier/CARD.md": "edabe556514c1f911cfc903b99756a681e496c0590b9d2efb36cae4b37351049",
+      "skills/suede-v2-simplifier/SKILL.md": "25604186ce97e89fc4b8ed9c3eecf4599414ea4e940f8601437e7e877b7ad6ad",
+      "skills/suede-v2-simplifier/agents/openai.yaml": "d64b63b748b04615c4345116c7cbea89d155e99abe19f2a5a1247716fa0f2867",
+      "skills/suede-v2-simplifier/references/worked-contract.md": "7d3c483a7170f0a5077647d2a8e8a42910820a4dd17ebebff1675a52a1adfb4d",
+      "skills/suede-v2-simplifier/scripts/check_cases.py": "69413184cdbdbf451885319dca25bcaeda7bf50354f9ab86eeb555726c68f02c",
+      "skills/suede-v2-simplifier/scripts/measure.py": "f9f792ab7a7b6d37cb6988cc683c4a962464c30b0ef465c8816a9269c0791c71"
+    },
+    "tools": {
+      "first_party.py": "406cddc40539725cdf1d805e4e0cbea56f6ce86c1144f55ad7967abcc4d4e163",
+      "parse_skills.py": "1b2f968d4b90f8e7f1b4bf33382a2025f62739a861ffe3344b773cb699668283",
+      "curate.py": "092c8d18e8bd7ee64cf80c7c27b7c43951d663a8752eeb55064f0e6216b61fcc",
+      "grade.py": "09e34d6f630ff7eedcfb6935222a8179690aae92628d715e2938ef54b1f600db",
+      "badges.mjs": "3aefb6b80c9694ba88b85d7891f5b1eb419ce5d3358a707aa764a07a9545a578",
+      "extract_links.py": "da69010bc3e3625cf32b021e31469921e893ba8623a6f28e3460ee5f95481eeb"
+    },
+    "citations": [
+      {
+        "source": "BehiSecc/awesome-claude-skills",
+        "commit": "adf99015a0ad4dac11711c261f0f9b433e4215e7",
+        "path": "README.md",
+        "blob": "55d020b927bf00f4f242b58fe4c196feea596c08",
+        "document_sha256": "78f4ef90464fc29fbf1d31ca9bef572f4920afe8d2b4e8dd9b768c99be0c463d",
+        "evidence_status": "caller_supplied_pinned_document",
+        "local_validation": "git_blob_integrity_only",
+        "target": "https://github.com/JasonColapietro/suede-creator-skills"
+      },
+      {
+        "source": "VoltAgent/awesome-agent-skills",
+        "commit": "e299ea59dfc94372b4d779c1de4fe98424a27782",
+        "path": "README.md",
+        "blob": "98aedc9c3fc79e0155c702858f03dc71d243a9fc",
+        "document_sha256": "7eaf3d09a13d74cad62b62a1835d7caba077a221acb3b618824eed9386c26635",
+        "evidence_status": "caller_supplied_pinned_document",
+        "local_validation": "git_blob_integrity_only",
+        "target": "https://github.com/JasonColapietro/suede-creator-skills"
+      },
+      {
+        "source": "heilcheng/awesome-agent-skills",
+        "commit": "e683b1a8632cf7b30642161528c27d74ef63c973",
+        "path": "README.md",
+        "blob": "c15bac003c9a1115c1d96b94882d5b67d3c2ca24",
+        "document_sha256": "da0d578ff12af7d71c43fc18baa56ba52587fc050752b106e521f517dbb76346",
+        "evidence_status": "caller_supplied_pinned_document",
+        "local_validation": "git_blob_integrity_only",
+        "target": "https://github.com/JasonColapietro/suede-creator-skills"
+      },
+      {
+        "source": "karanb192/awesome-claude-skills",
+        "commit": "4debdae27862d809e84f8e01a7e997b59201c664",
+        "path": "README.md",
+        "blob": "d986ccdf173639ec92ab1837b66062428b2e9eeb",
+        "document_sha256": "f112e0d168b32709061d3817e2cdeb8411958dcc09d96250024fb30ed6e77386",
+        "evidence_status": "caller_supplied_pinned_document",
+        "local_validation": "git_blob_integrity_only",
+        "target": "https://github.com/JasonColapietro/suede-creator-skills"
+      }
+    ],
+    "external_before_sha256": "47022244f950d1ec097387fe926b26a8db09e4b6318c0531a6dd2e3cae64c1cf",
+    "external_after_sha256": "47022244f950d1ec097387fe926b26a8db09e4b6318c0531a6dd2e3cae64c1cf",
+    "security_scan_status": "not_scanned",
+    "previous_source_revision": "f42396f30de916243cb620273f3fa7a076b72234",
+    "source_commit_date": "2026-12-12",
+    "reviewed_source_branch": "feat/v2-simplifier",
+    "listing": {
+      "repo": "JasonColapietro/suede-creator-skills",
+      "slug": "suede-v2-simplifier",
+      "name": "suede-v2-simplifier",
+      "description": "Suede V2 Simplifier Skills. Use when asked to \"simplify this code without breaking behavior\", remove duplicated logic, streamline a user flow or plan a smaller v2. Measure a baseline, compare test cases and explain what to keep. NOT FOR: grading a pull request (suede-code), synchronizing platform constants (suede-parity-contract), or setting up CI (suede-ci-gate).",
+      "category": "developer-tools",
+      "grade": "A",
+      "score": 98,
+      "security_scan_status": "not_scanned",
+      "checks": "11111111",
+      "dir": "skills/suede-v2-simplifier",
+      "license": "MIT",
+      "open_license": true,
+      "license_file": "LICENSE",
+      "license_evidence": [
+        {
+          "label": "MIT",
+          "file": "LICENSE"
+        }
+      ],
+      "size": [
+        74,
+        1018,
+        6
+      ],
+      "kinds": "rs",
+      "display_name": "Suede V2 Simplifier Skills"
+    }
+  }
+]

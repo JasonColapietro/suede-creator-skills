@@ -19,8 +19,8 @@ description: "Suede code review and A-F ship grade for a diff, PR, branch, or co
 ---
 ```
 
-Across all 80 skills, the frontmatter carries `name` 80 times and `description`
-80 times. Eighty of them add a `metadata` block with a version string, a
+Across all 81 skills, the frontmatter carries `name` 81 times and `description`
+81 times. Eighty-one of them add a `metadata` block with a version string, a
 convention the marketing and growth skills brought with them. Nothing else appears. The schema is small on
 purpose, because everything the frontmatter does happens before the body is
 read.
@@ -34,8 +34,8 @@ you.
 ## The description carries the routing burden
 
 The description is the only part of a skill that stays in the agent's context
-when the skill is not running. In this repo the 80 files total 1,025,266 bytes;
-the 80 descriptions together are 33,980. The agent holds the small number and
+when the skill is not running. In this repo the 81 files total 1,033,088 bytes;
+the 81 descriptions together are 34,364. The agent holds the small number and
 reaches for the large one only when a description matches.
 
 That makes the description a router, not a summary. It has to answer two
@@ -74,7 +74,7 @@ actually types ("strip AI tells", "deslop"), and then the boundary.
 
 ## The `NOT FOR:` convention
 
-Eighty of the 80 descriptions in this repo end with a `NOT FOR:` clause,
+Eighty-one of the 81 descriptions in this repo end with a `NOT FOR:` clause,
 and it is the highest-leverage sentence in the file. That count is measured,
 not asserted: the validator checks this sentence against the files on every run.
 
