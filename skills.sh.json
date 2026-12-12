@@ -21,7 +21,8 @@
         "suede-ai-eval",
         "suede-ci-gate",
         "suede-code",
-        "suede-parity-contract"
+        "suede-parity-contract",
+        "suede-v2-simplifier"
       ]
     },
     {

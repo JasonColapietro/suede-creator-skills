@@ -35,6 +35,7 @@ match, and the page must list exactly these three.
 | `suede-code` | You want findings and an A-F ship grade in one pass, or just one of them: findings-only for the bugs without a verdict, grade-only for the blunt letter with instant-F triggers and auth and payment caps |
 | `suede-ci-gate` | You want CI that actually holds the line: path-aware builds, one required check, branch protection, no deadlock |
 | `suede-app-rea` | You have a compiled Android or iOS app and want to trace a behavior to a class, method, or native function |
+| `suede-v2-simplifier` | Two paths implement the same rule and you need to check a simpler version against the original |
 | `suede-parity-contract` | The same rule lives in two or more languages and the numbers are kept in step by hand |
 | `suede-ai-eval` | The surface is an LLM, RAG, classifier, or agent, and you need rubrics, failure modes, eval cases, and acceptance gates |
 

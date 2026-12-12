@@ -771,6 +771,14 @@ export const SEO_KEYWORDS = {
     "sync pitching",
     "Suede Skills",
   ],
+  "skills/suede-v2-simplifier.html": [
+    "code simplification",
+    "refactoring",
+    "regression testing",
+    "duplicate code",
+    "AI coding workflow",
+    "Suede Skills",
+  ],
   "skills/suede-video.html": [
     "video",
     "marketing video",
