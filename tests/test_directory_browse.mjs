@@ -334,8 +334,8 @@ const skills = data.skills.map((baseline) => {
 });
 const byId = new Map(skills.map((s) => [s.id, s]));
 const snapshotDate = data.generated;
-// The build dates new/ by the latest source assessment, not the global snapshot.
-const browseDate = data.skills.reduce((latest, s) => {
+// A first-party release must leave the third-party discovery window unchanged.
+const browseDate = data.skills.filter(s => !isFirstParty(s)).reduce((latest, s) => {
   const assessed = data.repos[s.repo].assessment_date;
   return assessed && assessed > latest ? assessed : latest;
 }, snapshotDate);
@@ -537,12 +537,11 @@ test("new/ lists exactly the skills first listed after the ledger floor within 3
   const expected = skills.filter((s) => isNewListing(s, browseDate, floorDate));
   const listedNew = [...new Set(rows.filter((r) => r["data-listed"] > floorDate).map((r) => r["data-id"]))].sort();
   const thirdParty = expected.filter((s) => !isFirstParty(s)).map((s) => s.id).sort();
-  // Suede's own new skills may be shown or held back, but all or nothing.
-  const all = expected.map((s) => s.id).sort();
-  assert.ok(JSON.stringify(listedNew) === JSON.stringify(all) || JSON.stringify(listedNew) === JSON.stringify(thirdParty), `new/ lists ${listedNew.length} new skills; expected ${all.length} (or ${thirdParty.length} without Suede's own)`);
+  assert.deepEqual(listedNew, thirdParty, 'new/ must show exactly the eligible third-party listings');
   for (const r of rows) {
     const s = byId.get(r["data-id"]);
     assert.ok(s, `new/: unknown skill ${r["data-id"]}`);
+    assert.ok(!isFirstParty(s), `new/: first-party skill ${s.id} in a third-party window`);
     assert.equal(r["data-listed"], s.listed_since, `new/: ${s.id} listed date`);
     assert.ok(isNewListing(s, browseDate, floorDate) || isRecentlyUpdated(s, browseDate), `new/: ${s.id} is neither new nor recently updated`);
   }

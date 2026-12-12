@@ -6,7 +6,7 @@
 
 Framework, language, SDK and CLI skills that teach an agent the conventions of a specific stack, from Flutter, Angular and Expo to GraphQL, Go and mobile builds. Install the ones that match your codebase and the agent follows that stack's rules without a long prompt.
 
-**551 accepted skills · 67 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**552 accepted skills · 67 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=developer-tools&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -584,6 +584,7 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 [Repository](https://github.com/JasonColapietro/suede-creator-skills) · Publisher: [JasonColapietro](https://github.com/JasonColapietro) · [Suede listing](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/)
 
 - **98/100 · A** · [Suede Google Play Release Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-play-release/SKILL.md): Suede Google Play Release Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-play-release)
+- **98/100 · A** · [Suede V2 Simplifier Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-v2-simplifier/SKILL.md): Suede V2 Simplifier Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-v2-simplifier)
 - **97/100 · A** · [Suede Android App Factory Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/android-app-factory/SKILL.md): Suede Android App Factory Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#android-app-factory)
 - **97/100 · A** · [Suede Site to iOS App Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/site-to-ios-app/SKILL.md): Suede Site to iOS App Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#site-to-ios-app)
 - **97/100 · A** · [Suede App REA Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-app-rea/SKILL.md): Inspect local Android APKs and iOS IPAs to identify packaged components, permissions and privacy declarations, and trace a feature to its owning code. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-app-rea)

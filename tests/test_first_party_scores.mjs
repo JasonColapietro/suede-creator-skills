@@ -16,7 +16,8 @@ const data = JSON.parse(datasetText);
 const historicalReceipt = read('directory/intake/2026-10-31-interface-quality.json');
 const novemberReceipt = read('directory/intake/2026-11-26-suede-skills.json');
 const appReaReceipt = read('directory/intake/2026-12-03-suede-skills.json');
-const receiptText = read('directory/intake/2026-12-03-integrated-suede-skills.json');
+const decemberIntegration = read('directory/intake/2026-12-03-integrated-suede-skills.json');
+const receiptText = read('directory/intake/2026-12-12-suede-skills.json');
 const receipt = JSON.parse(receiptText);
 const updatePath = 'directory/intake/first-party-listing-updates.json';
 const updates = fs.existsSync(path.join(root, updatePath)) ? JSON.parse(read(updatePath)) : [];
@@ -56,7 +57,8 @@ test('first-party reports and retained source inventories describe the exact rev
   assert.equal(sha256(historicalReceipt), '6083c907b8c72c9f609e5938c28d7fb2672ba29d226e20a14fcd05347b18107f');
   assert.equal(sha256(novemberReceipt), 'db40ed8a26881c2fc09be69f681f7a2b4b768605cadb301f2c6ac883ecddd57b');
   assert.equal(sha256(appReaReceipt), 'c1aeda1ed7a6c12d436294449df430cfa60b6f0b2f9e05786574c4adc3648165');
-  assert.equal(sha256(receiptText), '135ec8bcb98bf103d01f5961e7bcc64079a5a1b1a6078971ca8f5cf92f2575d8');
+  assert.equal(sha256(receiptText), 'a0fa67eaf0592ae971c36e688affd1589bf065c4ed907ad88b2d926a6722e99b');
+  assert.equal(sha256(decemberIntegration), '135ec8bcb98bf103d01f5961e7bcc64079a5a1b1a6078971ca8f5cf92f2575d8');
   assert.equal(receipt.external_before_sha256, receipt.external_after_sha256);
   assert.deepEqual(receipt.scope, active);
   assert.equal(git(['rev-parse', '--verify', receipt.source_revision + '^{commit}']).toString().trim(), receipt.source_revision);
@@ -93,12 +95,6 @@ test('first-party reports and retained source inventories describe the exact rev
     const skillSource = read(`${listing.dir}/SKILL.md`).match(/^---\r?\n([\s\S]+?)\r?\n---(?:\r?\n|$)/);
     assert.equal(load(skillSource?.[1] || '').description, listing.description, 'use the pinned skill metadata, not an invented listing description');
   }
-  // The catalog redesign updates two presentation files after the December intake.
-  // Their original bytes are still verified against the source commit above.
-  expected['DESIGN.md'] = '93506c36751c8a2e52943749efb4709721a0cd1c3b99927c48f546a35558c1fb';
-  expected['README.md'] = '9b75bc40de9e488037c8fdedbd5d06615101b1f5b77602a6634a8ce53e1b2cde';
-  // The 2026-12-09 founder app-count update (12 iOS apps) changed one line of COPY.md.
-  expected['COPY.md'] = '314d8ead9aa8d32a5e80f82155f49386fae3b77a8392f7de41eb280758da4b3c';
   for (const [relative, digest] of Object.entries(expected)) {
     assert.equal(sha256(fs.readFileSync(path.join(root, relative))), digest, relative);
   }
@@ -122,7 +118,8 @@ test('first-party reports and retained source inventories describe the exact rev
 
 test('the integrated intake preserves the reviewed SEO audit package and score', () => {
   const archive = read('directory/intake/2026-12-03-reconciled-listing-updates.json');
-  assert.equal(archive, git(['show', `${receipt.source_revision}:${updatePath}`]).toString());
+  const integration = JSON.parse(decemberIntegration);
+  assert.equal(archive, git(['show', `${integration.source_revision}:${updatePath}`]).toString());
   const [review] = JSON.parse(archive);
   assert.deepEqual(review.scope, ['suede-seo-audit']);
   assert.equal(review.source_revision, 'b51c849b17ab1d35de0477e8478dbcf4eef1cc92');
@@ -139,6 +136,8 @@ test('the integrated intake preserves the reviewed SEO audit package and score',
   const integratedFiles = Object.fromEntries(Object.entries(receipt.source_files)
     .filter(([relative]) => relative.startsWith(review.listing.dir + '/')));
   assert.deepEqual(integratedFiles, review.source_files);
+  assert.deepEqual(Object.fromEntries(Object.entries(integration.source_files)
+    .filter(([relative]) => relative.startsWith(review.listing.dir + '/'))), review.source_files);
   for (const [relative, digest] of Object.entries(review.source_files)) {
     assert.equal(sha256(git(['show', `${review.source_revision}:${relative}`])), digest, relative);
   }
