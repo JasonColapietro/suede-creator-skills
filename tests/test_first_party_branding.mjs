@@ -55,6 +55,26 @@ test('sync aligns homepage structured data with skill names and keeps the rest o
   assert.deepEqual(syncFirstPartyPublic(root, { check: true }), []);
 });
 
+test('search and share titles reflect the installers on the page', t => {
+  const { root, page } = fixture(t);
+  const file = path.join(root, 'docs/skills/suede-example.html');
+  for (const labels of [[], ['Codex'], ['Claude Code'], ['Claude Code', 'Codex']]) {
+    const buttons = labels.map(label => `<span class="install-label">${label}</span>`).join('');
+    fs.writeFileSync(file, page + buttons);
+    syncFirstPartyPublic(root);
+    const html = read(file);
+    const name = 'Suede Example Skills';
+    const expected = labels.length ? name + ' for ' + labels.join(' & ') : name;
+    const escaped = expected.replaceAll('&', '&amp;');
+    assert.ok(html.includes(`<title>${escaped}</title>`), expected);
+    assert.ok(html.includes(`property="og:title" content="${escaped}"`), expected);
+    assert.ok(html.includes(`name="twitter:title" content="${escaped}"`), expected);
+    assert.equal(JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]).headline, expected);
+    assert.ok(html.includes(`<span class="h1-task">${name}</span>`));
+    assert.deepEqual(syncFirstPartyPublic(root, { check: true }), []);
+  }
+});
+
 test('sync updates public identities while preserving machine routing and manual page copy', t => {
   const { root, catalog, page } = fixture(t);
   const before = read(path.join(root, 'mcp/catalog.json'));
