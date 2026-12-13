@@ -1,5 +1,4 @@
-/* Deliver the hero activation marker with navigation to the existing SEO collector.
- * The intake records the click on arrival. No cookies, storage or form values. */
+/* Carry attribution to the assessment on a hero activation. No cookies, storage or form values. */
 (function (w, d) {
   if (new URLSearchParams(w.location.search).get('qa') === '1' || w.__scopeClickHandoffLoaded) return;
   w.__scopeClickHandoffLoaded = true;
@@ -9,7 +8,11 @@
     if (event.button > 1) return;
     try {
       var url = new URL(link.href);
-      if (url.origin !== 'https://suedeai.ai' || url.pathname !== '/seo') return;
+      if (url.origin !== 'https://suedeai.agency' || url.pathname !== '/assessment') return;
+      if (url.searchParams.get('utm_source') !== 'skills.suedeai.ai' ||
+          url.searchParams.get('utm_medium') !== 'referral' ||
+          url.searchParams.get('utm_campaign') !== 'visibility-scope' ||
+          url.searchParams.get('utm_content') !== 'hero') return;
       url.searchParams.set('scope_click', 'hero');
       link.href = url.toString();
     } catch (_) { /* Never prevent navigation. */ }

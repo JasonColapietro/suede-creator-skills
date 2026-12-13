@@ -61,6 +61,10 @@ test("the built site has no old directory URLs and no broken internal links", ()
   try {
     build(out);
     checkListingMetadata(out);
+    const { skills } = JSON.parse(fs.readFileSync(new URL("../directory/skills.json", import.meta.url), "utf8"));
+    const repoCount = new Set(skills.map(skill => skill.repo)).size;
+    const guide = fs.readFileSync(path.join(out, "llms.txt"), "utf8");
+    assert.ok(guide.includes(`from ${repoCount} GitHub repositories`), "the repository total includes Suede's own pack");
     for (const f of ["index.html", "robots.txt", "sitemap.xml", "llms.txt", "404.html", "assets/site.css", "search-index.json"]) {
       assert.ok(fs.existsSync(path.join(out, f)), `missing ${f}`);
     }
