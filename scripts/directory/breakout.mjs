@@ -25,6 +25,9 @@ const KNOWN_CAMPAIGN = /^(github-copilot-app|ai--manus2\.0|blender-ai-(copilot|m
 export function isLikelyLure(repo) {
   if (KNOWN_CAMPAIGN.test(repo.full_name.split('/')[1] || '')) return true;
   const text = `${repo.full_name.replace(/[-_]/g, ' ')} ${repo.description || ''}`;
+  // The Blender add-on campaign rotates repo names but posts from throwaway
+  // accounts named word + birth year (okimesem1983, liebridunin1973).
+  if (/blender/i.test(text) && /^[a-z]+(19[4-9]\d|200\d)$/i.test(repo.full_name.split('/')[0])) return true;
   return LURE.test(text) || (PAID_APP.test(text) && INSTALLER.test(text)) || !(repo.description || '').trim();
 }
 

@@ -231,6 +231,8 @@ test('breakout picks drop forks, old repos, duplicates and malware-style lures',
   assert.equal(isLikelyLure({ full_name: 'x/photoshop-mcp', description: 'MCP server that drives Photoshop layers from Claude' }), false);
   assert.equal(isLikelyLure({ full_name: 'okimesem1983/blender-ai-mcp-addon', description: 'AI assistant and MCP server for Blender' }), true);
   assert.equal(isLikelyLure({ full_name: 'wrong-nebula/forma', description: 'A pure-Rust rewrite of headless Blender built for AI agents' }), false);
+  assert.equal(isLikelyLure({ full_name: 'liebridunin1973/meshmuse', description: 'AI assistant and MCP bridge for Blender: chat with a local or cloud model' }), true);
+  assert.equal(isLikelyLure({ full_name: 'maker2024/blender-mcp', description: 'MCP server for Blender' }), false);
 });
 
 test('breakout picks drop clone campaigns: one repo name under several owners', () => {

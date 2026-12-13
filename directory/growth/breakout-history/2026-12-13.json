@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-13",
+  "since": "2026-12-06",
+  "source": "https://api.github.com/search/repositories",
+  "repos": [
+    {
+      "repo": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "stars": 2955,
+      "created": "2026-12-09",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
+    },
+    {
+      "repo": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "stars": 2696,
+      "created": "2026-12-07",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+    },
+    {
+      "repo": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "stars": 2070,
+      "created": "2026-12-06",
+      "language": "Rust",
+      "license": "MIT",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "stars": 1097,
+      "created": "2026-12-08",
+      "language": "Rust",
+      "license": "MIT",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+    },
+    {
+      "repo": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "stars": 1027,
+      "created": "2026-12-09",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
+    },
+    {
+      "repo": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "stars": 895,
+      "created": "2026-12-11",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, pa"
+    },
+    {
+      "repo": "papapitufo/atlas",
+      "url": "https://github.com/papapitufo/atlas",
+      "stars": 705,
+      "created": "2026-12-07",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Claude Code plugin: see a codebase as nested boxes, and what changed"
+    },
+    {
+      "repo": "Jaksenc/icon-design",
+      "url": "https://github.com/Jaksenc/icon-design",
+      "stars": 673,
+      "created": "2026-12-09",
+      "language": "Python",
+      "license": "MIT",
+      "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
+    },
+    {
+      "repo": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "stars": 543,
+      "created": "2026-12-12",
+      "language": "Python",
+      "license": "MIT",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI"
+    },
+    {
+      "repo": "Jaciezyt/bot-avatar",
+      "url": "https://github.com/Jaciezyt/bot-avatar",
+      "stars": 429,
+      "created": "2026-12-09",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)"
+    },
+    {
+      "repo": "Jonnyhlkw/muse-xkit",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "stars": 329,
+      "created": "2026-12-10",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only."
+    },
+    {
+      "repo": "kaomei/explainer-video",
+      "url": "https://github.com/kaomei/explainer-video",
+      "stars": 322,
+      "created": "2026-12-06",
+      "language": "HTML",
+      "license": "MIT",
+      "description": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Cursor."
+    }
+  ]
+}

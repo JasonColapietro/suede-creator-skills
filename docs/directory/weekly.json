@@ -2,63 +2,63 @@
   "star": "https://github.com/JasonColapietro/suede-creator-skills",
   "about": "Weekly feed of the Suede Skills Directory for agents and newsletters. Suede is excluded from every list. Quality scores measure published files, not runtime or security.",
   "quality_snapshot": "2026-10-22",
-  "install_snapshot": "2026-12-06",
+  "install_snapshot": "2026-12-13",
   "install_source": "https://github.com/vercel-labs/skills",
-  "stars_snapshot": "2026-12-06",
-  "stars_since": "2026-11-29",
+  "stars_snapshot": "2026-12-13",
+  "stars_since": "2026-12-06",
   "rising": [
     "vercel-labs/agent-browser/agent-browser",
     "vercel-labs/skills/find-skills",
     "heygen-com/hyperframes/hyperframes",
-    "heygen-com/hyperframes/media-use",
     "heygen-com/hyperframes/hyperframes-cli",
+    "heygen-com/hyperframes/media-use",
     "heygen-com/hyperframes/hyperframes-registry",
     "mattpocock/skills/grilling",
     "mattpocock/skills/grill-me",
-    "heygen-com/hyperframes/remotion-to-hyperframes",
-    "heygen-com/hyperframes/figma",
-    "mattpocock/skills/domain-modeling",
-    "anthropics/skills/frontend-design",
-    "mattpocock/skills/grill-with-docs",
-    "mattpocock/skills/codebase-design",
-    "mattpocock/skills/code-review",
-    "mattpocock/skills/tdd",
-    "mattpocock/skills/to-spec",
-    "mattpocock/skills/improve-codebase-architecture",
-    "mattpocock/skills/diagnosing-bugs",
-    "mattpocock/skills/to-tickets",
-    "mattpocock/skills/prototype",
-    "mattpocock/skills/handoff",
-    "mattpocock/skills/writing-for-agents",
-    "mattpocock/skills/setup-matt-pocock-skills",
-    "mattpocock/skills/research"
+    "microsoft/azure-skills/microsoft-foundry",
+    "microsoft/azure-skills/azure-ai",
+    "microsoft/azure-skills/azure-diagnostics",
+    "microsoft/azure-skills/entra-app-registration",
+    "microsoft/azure-skills/azure-compliance",
+    "microsoft/azure-skills/azure-resource-lookup",
+    "microsoft/azure-skills/azure-kubernetes",
+    "microsoft/azure-skills/azure-prepare",
+    "microsoft/azure-skills/azure-validate",
+    "microsoft/azure-skills/azure-storage",
+    "microsoft/azure-skills/azure-deploy",
+    "microsoft/azure-skills/azure-enterprise-infra-planner",
+    "microsoft/azure-skills/python-appservice-deploy",
+    "microsoft/azure-skills/appinsights-instrumentation",
+    "microsoft/azure-skills/azure-app-onboard",
+    "microsoft/azure-skills/azure-compute",
+    "microsoft/azure-skills/entra-agent-id"
   ],
   "climbing": [
-    "tt-a1i/archify/archify",
-    "nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
-    "heygen-com/hyperframes/figma",
-    "mattpocock/skills/domain-modeling",
-    "obra/superpowers/systematic-debugging",
-    "vercel-labs/agent-browser/agent-browser",
-    "cloudflare/skills/agents-sdk",
-    "cloudflare/skills/cloudflare",
-    "cloudflare/skills/durable-objects",
-    "heygen-com/hyperframes/remotion-to-hyperframes",
-    "mattpocock/skills/grill-with-docs",
-    "mattpocock/skills/grilling",
-    "mattpocock/skills/tdd",
-    "mattpocock/skills/to-questionnaire",
-    "mattpocock/skills/to-tickets",
-    "mattpocock/skills/writing-for-agents",
-    "obra/superpowers/requesting-code-review",
-    "cloudflare/skills/workers-best-practices",
-    "cloudflare/skills/wrangler",
-    "mattpocock/skills/code-review",
-    "mattpocock/skills/codebase-design",
-    "mattpocock/skills/prototype",
-    "mattpocock/skills/research",
-    "mattpocock/skills/to-spec",
-    "obra/superpowers/receiving-code-review"
+    "microsoft/azure-skills/airunway-aks-setup",
+    "microsoft/azure-skills/appinsights-instrumentation",
+    "microsoft/azure-skills/azure-ai",
+    "microsoft/azure-skills/azure-aigateway",
+    "microsoft/azure-skills/azure-app-onboard",
+    "microsoft/azure-skills/azure-app-onboard-prereq",
+    "microsoft/azure-skills/azure-cloud-migrate",
+    "microsoft/azure-skills/azure-compliance",
+    "microsoft/azure-skills/azure-compute",
+    "microsoft/azure-skills/azure-deploy",
+    "microsoft/azure-skills/azure-diagnostics",
+    "microsoft/azure-skills/azure-enterprise-infra-planner",
+    "microsoft/azure-skills/azure-kubernetes",
+    "microsoft/azure-skills/azure-kusto",
+    "microsoft/azure-skills/azure-messaging",
+    "microsoft/azure-skills/azure-prepare",
+    "microsoft/azure-skills/azure-quotas",
+    "microsoft/azure-skills/azure-reliability",
+    "microsoft/azure-skills/azure-resource-lookup",
+    "microsoft/azure-skills/azure-resource-visualizer",
+    "microsoft/azure-skills/azure-storage",
+    "microsoft/azure-skills/azure-upgrade",
+    "microsoft/azure-skills/azure-validate",
+    "microsoft/azure-skills/discover-azure-skills",
+    "microsoft/azure-skills/entra-agent-id"
   ],
   "new_listings": [
     "costory-io/finops-skills/ai-coding-spend-per-developer",
@@ -117,8 +117,8 @@
       "id": "azure",
       "name": "Azure",
       "skills": 78,
-      "weekly_installs": 598086,
-      "change_pct": -59,
+      "weekly_installs": 928743,
+      "change_pct": 55,
       "best": [
         "microsoft/azure-skills/python-appservice-deploy",
         "microsoft/azure-skills/aks-troubleshooting",
@@ -126,11 +126,23 @@
       ]
     },
     {
+      "id": "deployment-hosting",
+      "name": "Deployment and Hosting",
+      "skills": 40,
+      "weekly_installs": 152312,
+      "change_pct": 49,
+      "best": [
+        "nvidia/skills/vss-deploy-detection-tracking-2d",
+        "microsoft/azure-skills/python-appservice-deploy",
+        "aws/agent-toolkit-for-aws/agents-deploy"
+      ]
+    },
+    {
       "id": "skill-authoring",
       "name": "Skill Authoring",
       "skills": 37,
-      "weekly_installs": 149111,
-      "change_pct": -1,
+      "weekly_installs": 143787,
+      "change_pct": -4,
       "best": [
         "trailofbits/skills/skill-improver",
         "nvidia/skills/skill-card-generator",
@@ -138,23 +150,11 @@
       ]
     },
     {
-      "id": "animation-motion",
-      "name": "Animation and Motion Graphics",
-      "skills": 23,
-      "weekly_installs": 134352,
-      "change_pct": -1,
-      "best": [
-        "gooseworks-ai/goose-skills/render-flat-vector-explainer",
-        "heygen-com/hyperframes/hyperframes-keyframes",
-        "heygen-com/hyperframes/general-video"
-      ]
-    },
-    {
       "id": "browser-agents",
       "name": "Browser Agents and Computer Use",
       "skills": 29,
-      "weekly_installs": 120365,
-      "change_pct": 7,
+      "weekly_installs": 121080,
+      "change_pct": 1,
       "best": [
         "aws/agent-toolkit-for-aws/amazon-workspaces-agent-access",
         "browser-use/browser-use/cloud",
@@ -165,8 +165,8 @@
       "id": "web-scraping",
       "name": "Web Scraping and Browser Automation",
       "skills": 31,
-      "weekly_installs": 120365,
-      "change_pct": 7,
+      "weekly_installs": 121080,
+      "change_pct": 1,
       "best": [
         "browser-use/browser-use/cloud",
         "browserbase/skills/browser-use-to-stagehand",
@@ -174,23 +174,23 @@
       ]
     },
     {
-      "id": "deployment-hosting",
-      "name": "Deployment and Hosting",
-      "skills": 40,
-      "weekly_installs": 102255,
-      "change_pct": -55,
+      "id": "animation-motion",
+      "name": "Animation and Motion Graphics",
+      "skills": 23,
+      "weekly_installs": 119759,
+      "change_pct": -11,
       "best": [
-        "nvidia/skills/vss-deploy-detection-tracking-2d",
-        "microsoft/azure-skills/python-appservice-deploy",
-        "aws/agent-toolkit-for-aws/agents-deploy"
+        "gooseworks-ai/goose-skills/render-flat-vector-explainer",
+        "heygen-com/hyperframes/hyperframes-keyframes",
+        "heygen-com/hyperframes/general-video"
       ]
     },
     {
       "id": "sound-effects",
       "name": "Sound Effects",
       "skills": 3,
-      "weekly_installs": 91955,
-      "change_pct": -5,
+      "weekly_installs": 84032,
+      "change_pct": -9,
       "best": [
         "heygen-com/hyperframes/hyperframes-audio",
         "heygen-com/hyperframes/media-use",
@@ -201,8 +201,8 @@
       "id": "cloudflare",
       "name": "Cloudflare",
       "skills": 20,
-      "weekly_installs": 78849,
-      "change_pct": 6,
+      "weekly_installs": 83504,
+      "change_pct": -2,
       "best": [
         "expo/skills/eas-hosting",
         "mblode/agent-skills/multi-tenant-architecture",
@@ -213,8 +213,8 @@
       "id": "test-automation",
       "name": "Test Automation",
       "skills": 134,
-      "weekly_installs": 76290,
-      "change_pct": 5,
+      "weekly_installs": 74352,
+      "change_pct": -3,
       "best": [
         "eduardo-sl/go-agent-skills/go-test-quality",
         "eduardo-sl/go-agent-skills/go-test-table-driven",
@@ -222,35 +222,11 @@
       ]
     },
     {
-      "id": "git-version-control",
-      "name": "Git and Version Control",
-      "skills": 39,
-      "weekly_installs": 47041,
-      "change_pct": 4,
-      "best": [
-        "eduardo-sl/go-agent-skills/git-commit",
-        "getsentry/skills/gh-review-requests",
-        "wondelai/skills/release-it"
-      ]
-    },
-    {
-      "id": "security-auditing",
-      "name": "Security Auditing and Review",
-      "skills": 108,
-      "weekly_installs": 46098,
-      "change_pct": -41,
-      "best": [
-        "trailofbits/skills/semgrep",
-        "trailofbits/skills/codeql",
-        "trailofbits/skills/fp-check"
-      ]
-    },
-    {
       "id": "kubernetes",
       "name": "Kubernetes",
       "skills": 72,
-      "weekly_installs": 44299,
-      "change_pct": -59,
+      "weekly_installs": 68791,
+      "change_pct": 55,
       "best": [
         "google/skills/gke-upgrades",
         "google/skills/gke-ai-troubleshooting-jobset-interruption",
@@ -258,11 +234,23 @@
       ]
     },
     {
+      "id": "security-auditing",
+      "name": "Security Auditing and Review",
+      "skills": 108,
+      "weekly_installs": 57474,
+      "change_pct": 25,
+      "best": [
+        "trailofbits/skills/semgrep",
+        "trailofbits/skills/codeql",
+        "trailofbits/skills/fp-check"
+      ]
+    },
+    {
       "id": "react-nextjs",
       "name": "React and Next.js",
       "skills": 30,
-      "weekly_installs": 43692,
-      "change_pct": 0,
+      "weekly_installs": 52638,
+      "change_pct": 5,
       "best": [
         "anthropics/skills/web-artifacts-builder",
         "mblode/agent-skills/scaffold-nextjs",
@@ -270,11 +258,35 @@
       ]
     },
     {
+      "id": "agent-safety",
+      "name": "Agent Safety and Guardrails",
+      "skills": 27,
+      "weekly_installs": 50023,
+      "change_pct": 29,
+      "best": [
+        "getsentry/skills/skill-scanner",
+        "nvidia/skills/ethos-orchestrate",
+        "mblode/agent-skills/ax-audit"
+      ]
+    },
+    {
+      "id": "git-version-control",
+      "name": "Git and Version Control",
+      "skills": 39,
+      "weekly_installs": 45353,
+      "change_pct": -4,
+      "best": [
+        "eduardo-sl/go-agent-skills/git-commit",
+        "getsentry/skills/gh-review-requests",
+        "wondelai/skills/release-it"
+      ]
+    },
+    {
       "id": "code-review",
       "name": "Code Review",
       "skills": 49,
-      "weekly_installs": 43666,
-      "change_pct": 6,
+      "weekly_installs": 42568,
+      "change_pct": -3,
       "best": [
         "eduardo-sl/go-agent-skills/go-concurrency-review",
         "eduardo-sl/go-agent-skills/go-coding-standards",
@@ -285,8 +297,8 @@
       "id": "pull-requests",
       "name": "Pull Requests",
       "skills": 39,
-      "weekly_installs": 40174,
-      "change_pct": 4,
+      "weekly_installs": 38150,
+      "change_pct": -5,
       "best": [
         "eduardo-sl/go-agent-skills/git-commit",
         "trailofbits/skills/pr-improver",
@@ -294,35 +306,23 @@
       ]
     },
     {
-      "id": "agent-safety",
-      "name": "Agent Safety and Guardrails",
-      "skills": 27,
-      "weekly_installs": 38849,
-      "change_pct": -44,
+      "id": "mcp-servers",
+      "name": "MCP Servers",
+      "skills": 82,
+      "weekly_installs": 38056,
+      "change_pct": 48,
       "best": [
-        "getsentry/skills/skill-scanner",
-        "nvidia/skills/ethos-orchestrate",
-        "mblode/agent-skills/ax-audit"
-      ]
-    },
-    {
-      "id": "figma",
-      "name": "Figma and Design Tools",
-      "skills": 14,
-      "weekly_installs": 37329,
-      "change_pct": 10,
-      "best": [
-        "avelikiy/great-cto/anydesign",
-        "openai/skills/figma-code-connect-components",
-        "github/awesome-copilot/penpot-uiux-design"
+        "github/awesome-copilot/java-mcp-server-generator",
+        "costory-io/finops-skills/bigquery",
+        "google/skills/api-gateway-backend-security-and-rate-limiting"
       ]
     },
     {
       "id": "unit-testing",
       "name": "Unit Testing",
       "skills": 42,
-      "weekly_installs": 36886,
-      "change_pct": 7,
+      "weekly_installs": 35770,
+      "change_pct": -3,
       "best": [
         "eduardo-sl/go-agent-skills/go-test-quality",
         "eduardo-sl/go-agent-skills/go-test-table-driven",
@@ -333,8 +333,8 @@
       "id": "seo",
       "name": "SEO",
       "skills": 101,
-      "weekly_installs": 35366,
-      "change_pct": -2,
+      "weekly_installs": 35738,
+      "change_pct": 1,
       "best": [
         "agricidaniel/claude-seo/seo-dataforseo",
         "agricidaniel/claude-seo/seo-image-gen",
@@ -342,119 +342,11 @@
       ]
     },
     {
-      "id": "ui-ux-design",
-      "name": "UI and UX Design",
-      "skills": 24,
-      "weekly_installs": 31997,
-      "change_pct": 8,
-      "best": [
-        "pbakaus/impeccable/impeccable",
-        "wondelai/skills/ux-heuristics",
-        "wondelai/skills/refactoring-ui"
-      ]
-    },
-    {
-      "id": "refactoring",
-      "name": "Refactoring",
-      "skills": 23,
-      "weekly_installs": 27832,
-      "change_pct": 5,
-      "best": [
-        "eduardo-sl/go-agent-skills/go-modernize",
-        "eduardo-sl/go-agent-skills/go-refactoring",
-        "google/skills/migrate-to-rust"
-      ]
-    },
-    {
-      "id": "context-memory",
-      "name": "Context Engineering and Agent Memory",
-      "skills": 31,
-      "weekly_installs": 27151,
-      "change_pct": 4,
-      "best": [
-        "tronghieu/agent-skills/deep-reader",
-        "mblode/agent-skills/chat-history",
-        "github/awesome-copilot/pinecone-rag"
-      ]
-    },
-    {
-      "id": "research",
-      "name": "Research",
-      "skills": 46,
-      "weekly_installs": 26395,
-      "change_pct": 6,
-      "best": [
-        "k-dense-ai/claude-scientific-skills/paper-lookup",
-        "nvidia/skills/nemo-rl-auto-research",
-        "k-dense-ai/claude-scientific-skills/citation-management"
-      ]
-    },
-    {
-      "id": "mcp-servers",
-      "name": "MCP Servers",
-      "skills": 82,
-      "weekly_installs": 25793,
-      "change_pct": -55,
-      "best": [
-        "github/awesome-copilot/java-mcp-server-generator",
-        "costory-io/finops-skills/bigquery",
-        "google/skills/api-gateway-backend-security-and-rate-limiting"
-      ]
-    },
-    {
-      "id": "marketing-strategy",
-      "name": "Marketing Strategy",
-      "skills": 24,
-      "weekly_installs": 24301,
-      "change_pct": -3,
-      "best": [
-        "product-on-purpose/pm-skills/deliver-launch-checklist",
-        "coreyhaines31/marketingskills/marketing-ideas",
-        "coreyhaines31/marketingskills/product-marketing"
-      ]
-    },
-    {
-      "id": "sql",
-      "name": "SQL and Databases",
-      "skills": 116,
-      "weekly_installs": 24275,
-      "change_pct": -5,
-      "best": [
-        "eduardo-sl/go-agent-skills/go-database",
-        "google/skills/cloud-databases-onboarding",
-        "google/skills/dbt-sf-to-bq-translator"
-      ]
-    },
-    {
-      "id": "supabase-firebase",
-      "name": "Supabase and Firebase",
-      "skills": 22,
-      "weekly_installs": 24275,
-      "change_pct": -5,
-      "best": [
-        "google/skills/firebase-basics",
-        "neondatabase/agent-skills/neon-postgres",
-        "neondatabase/agent-skills/neon"
-      ]
-    },
-    {
-      "id": "claude-code-config",
-      "name": "Claude Code Setup and Hooks",
-      "skills": 31,
-      "weekly_installs": 23547,
-      "change_pct": 4,
-      "best": [
-        "anthropics/claude-plugins-official/agent-development",
-        "anthropics/claude-plugins-official/claude-md-improver",
-        "anthropics/claude-plugins-official/plugin-structure"
-      ]
-    },
-    {
       "id": "fine-tuning",
       "name": "Fine-Tuning and Model Training",
       "skills": 128,
-      "weekly_installs": 22187,
-      "change_pct": -59,
+      "weekly_installs": 34457,
+      "change_pct": 55,
       "best": [
         "nvidia/skills/tao-run-automl",
         "nvidia/skills/tao-run-deft-aoi-cosmos3",
@@ -465,8 +357,8 @@
       "id": "authentication",
       "name": "Authentication and Login",
       "skills": 16,
-      "weekly_installs": 22159,
-      "change_pct": -59,
+      "weekly_installs": 34409,
+      "change_pct": 55,
       "best": [
         "google/skills/sign-in-with-google-web",
         "neondatabase/agent-skills/neon-auth",
@@ -477,8 +369,8 @@
       "id": "docker-containers",
       "name": "Docker and Containers",
       "skills": 22,
-      "weekly_installs": 22156,
-      "change_pct": -59,
+      "weekly_installs": 34401,
+      "change_pct": 55,
       "best": [
         "eduardo-sl/go-agent-skills/go-build-release",
         "google/skills/gke-app-onboarding",
@@ -489,8 +381,8 @@
       "id": "infrastructure-as-code",
       "name": "Terraform and Infrastructure as Code",
       "skills": 32,
-      "weekly_installs": 22156,
-      "change_pct": -59,
+      "weekly_installs": 34401,
+      "change_pct": 55,
       "best": [
         "google/skills/agent-platform-alert-configuration",
         "google/skills/gke-alert-configuration",
@@ -501,8 +393,8 @@
       "id": "python",
       "name": "Python",
       "skills": 32,
-      "weekly_installs": 22150,
-      "change_pct": -59,
+      "weekly_installs": 34398,
+      "change_pct": 55,
       "best": [
         "microsoft/azure-skills/python-appservice-deploy",
         "getsentry/skills/django-access-review",
@@ -510,23 +402,11 @@
       ]
     },
     {
-      "id": "incident-response",
-      "name": "Incident Response and SRE",
-      "skills": 22,
-      "weekly_installs": 22146,
-      "change_pct": -59,
-      "best": [
-        "google/skills/cloud-run-alert-configuration",
-        "microsoft/azure-skills/aks-troubleshooting",
-        "google/skills/gke-backup-dr"
-      ]
-    },
-    {
       "id": "observability",
       "name": "Observability and Monitoring",
       "skills": 54,
-      "weekly_installs": 22145,
-      "change_pct": -59,
+      "weekly_installs": 34397,
+      "change_pct": 55,
       "best": [
         "eduardo-sl/go-agent-skills/go-observability",
         "google/skills/agent-platform-alert-configuration",
@@ -537,8 +417,8 @@
       "id": "app-builders",
       "name": "App Builders",
       "skills": 13,
-      "weekly_installs": 22144,
-      "change_pct": -59,
+      "weekly_installs": 34395,
+      "change_pct": 55,
       "best": [
         "google/skills/google-cloud-solution-n-tier-serverless-web-app",
         "mblode/agent-skills/scaffold-nextjs",
@@ -546,11 +426,23 @@
       ]
     },
     {
+      "id": "incident-response",
+      "name": "Incident Response and SRE",
+      "skills": 22,
+      "weekly_installs": 34392,
+      "change_pct": 55,
+      "best": [
+        "google/skills/cloud-run-alert-configuration",
+        "microsoft/azure-skills/aks-troubleshooting",
+        "google/skills/gke-reliability"
+      ]
+    },
+    {
       "id": "llm-apis",
       "name": "LLM APIs and SDKs",
       "skills": 28,
-      "weekly_installs": 22144,
-      "change_pct": -59,
+      "weekly_installs": 34390,
+      "change_pct": 55,
       "best": [
         "google/skills/gemini-live-api",
         "neondatabase/agent-skills/neon-ai-gateway",
@@ -558,23 +450,119 @@
       ]
     },
     {
-      "id": "subagents",
-      "name": "Subagents and Multi-Agent Orchestration",
-      "skills": 39,
-      "weekly_installs": 21154,
-      "change_pct": 5,
+      "id": "ui-ux-design",
+      "name": "UI and UX Design",
+      "skills": 24,
+      "weekly_installs": 34056,
+      "change_pct": 6,
+      "best": [
+        "pbakaus/impeccable/impeccable",
+        "wondelai/skills/ux-heuristics",
+        "wondelai/skills/refactoring-ui"
+      ]
+    },
+    {
+      "id": "figma",
+      "name": "Figma and Design Tools",
+      "skills": 14,
+      "weekly_installs": 29803,
+      "change_pct": -20,
+      "best": [
+        "avelikiy/great-cto/anydesign",
+        "openai/skills/figma-code-connect-components",
+        "github/awesome-copilot/penpot-uiux-design"
+      ]
+    },
+    {
+      "id": "context-memory",
+      "name": "Context Engineering and Agent Memory",
+      "skills": 31,
+      "weekly_installs": 27060,
+      "change_pct": 0,
+      "best": [
+        "tronghieu/agent-skills/deep-reader",
+        "mblode/agent-skills/chat-history",
+        "github/awesome-copilot/pinecone-rag"
+      ]
+    },
+    {
+      "id": "refactoring",
+      "name": "Refactoring",
+      "skills": 23,
+      "weekly_installs": 26920,
+      "change_pct": -3,
+      "best": [
+        "eduardo-sl/go-agent-skills/go-modernize",
+        "eduardo-sl/go-agent-skills/go-refactoring",
+        "google/skills/migrate-to-rust"
+      ]
+    },
+    {
+      "id": "sql",
+      "name": "SQL and Databases",
+      "skills": 116,
+      "weekly_installs": 26267,
+      "change_pct": 8,
+      "best": [
+        "eduardo-sl/go-agent-skills/go-database",
+        "google/skills/cloud-databases-onboarding",
+        "google/skills/dbt-sf-to-bq-translator"
+      ]
+    },
+    {
+      "id": "supabase-firebase",
+      "name": "Supabase and Firebase",
+      "skills": 22,
+      "weekly_installs": 26267,
+      "change_pct": 8,
+      "best": [
+        "google/skills/firebase-basics",
+        "neondatabase/agent-skills/neon-postgres",
+        "neondatabase/agent-skills/neon"
+      ]
+    },
+    {
+      "id": "marketing-strategy",
+      "name": "Marketing Strategy",
+      "skills": 24,
+      "weekly_installs": 24807,
+      "change_pct": 2,
+      "best": [
+        "product-on-purpose/pm-skills/deliver-launch-checklist",
+        "coreyhaines31/marketingskills/marketing-ideas",
+        "coreyhaines31/marketingskills/product-marketing"
+      ]
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "skills": 46,
+      "weekly_installs": 24487,
+      "change_pct": -7,
+      "best": [
+        "k-dense-ai/claude-scientific-skills/paper-lookup",
+        "nvidia/skills/nemo-rl-auto-research",
+        "k-dense-ai/claude-scientific-skills/citation-management"
+      ]
+    },
+    {
+      "id": "claude-code-config",
+      "name": "Claude Code Setup and Hooks",
+      "skills": 31,
+      "weekly_installs": 22794,
+      "change_pct": -3,
       "best": [
         "anthropics/claude-plugins-official/agent-development",
-        "google/skills/google-cloud-solution-agentic-ai-bidirectional-streaming",
-        "google/skills/google-cloud-solution-build-deploy-agents"
+        "anthropics/claude-plugins-official/claude-md-improver",
+        "anthropics/claude-plugins-official/plugin-structure"
       ]
     },
     {
       "id": "color-typography",
       "name": "Color and Typography",
       "skills": 14,
-      "weekly_installs": 20575,
-      "change_pct": 5,
+      "weekly_installs": 22242,
+      "change_pct": 8,
       "best": [
         "pbakaus/impeccable/impeccable",
         "wondelai/skills/web-typography",
@@ -582,11 +570,23 @@
       ]
     },
     {
+      "id": "subagents",
+      "name": "Subagents and Multi-Agent Orchestration",
+      "skills": 39,
+      "weekly_installs": 21577,
+      "change_pct": 2,
+      "best": [
+        "anthropics/claude-plugins-official/agent-development",
+        "google/skills/google-cloud-solution-agentic-ai-bidirectional-streaming",
+        "google/skills/google-cloud-solution-build-deploy-agents"
+      ]
+    },
+    {
       "id": "copywriting",
       "name": "Copywriting",
       "skills": 11,
-      "weekly_installs": 18245,
-      "change_pct": -1,
+      "weekly_installs": 18517,
+      "change_pct": 1,
       "best": [
         "coreyhaines31/marketingskills/copywriting",
         "coreyhaines31/marketingskills/copy-editing",
@@ -597,8 +597,8 @@
       "id": "sales",
       "name": "Sales",
       "skills": 66,
-      "weekly_installs": 17642,
-      "change_pct": -3,
+      "weekly_installs": 17899,
+      "change_pct": 1,
       "best": [
         "browserbase/skills/company-research",
         "browserbase/skills/event-prospecting",
@@ -606,23 +606,11 @@
       ]
     },
     {
-      "id": "code-quality-linting",
-      "name": "Code Quality and Linting",
-      "skills": 22,
-      "weekly_installs": 16708,
-      "change_pct": 4,
-      "best": [
-        "eduardo-sl/go-agent-skills/go-coding-standards",
-        "eduardo-sl/go-agent-skills/go-ci",
-        "eduardo-sl/go-agent-skills/go-naming"
-      ]
-    },
-    {
       "id": "lead-generation",
       "name": "Lead Generation",
       "skills": 8,
-      "weekly_installs": 16666,
-      "change_pct": -3,
+      "weekly_installs": 16917,
+      "change_pct": 2,
       "best": [
         "coreyhaines31/marketingskills/lead-magnets",
         "coreyhaines31/marketingskills/free-tools",
@@ -630,10 +618,22 @@
       ]
     },
     {
+      "id": "code-quality-linting",
+      "name": "Code Quality and Linting",
+      "skills": 22,
+      "weekly_installs": 15656,
+      "change_pct": -6,
+      "best": [
+        "eduardo-sl/go-agent-skills/go-coding-standards",
+        "eduardo-sl/go-agent-skills/go-ci",
+        "eduardo-sl/go-agent-skills/go-naming"
+      ]
+    },
+    {
       "id": "email",
       "name": "Email",
       "skills": 36,
-      "weekly_installs": 15375,
+      "weekly_installs": 15440,
       "change_pct": 0,
       "best": [
         "coreyhaines31/marketingskills/cold-email",
@@ -645,8 +645,8 @@
       "id": "grammar-checker",
       "name": "Grammar and Proofreading",
       "skills": 6,
-      "weekly_installs": 12509,
-      "change_pct": -1,
+      "weekly_installs": 12891,
+      "change_pct": 3,
       "best": [
         "danjdewhurst/story-skills/voice-style",
         "danjdewhurst/story-skills/line-editing",
@@ -657,8 +657,8 @@
       "id": "product-descriptions",
       "name": "Product Descriptions",
       "skills": 9,
-      "weekly_installs": 12063,
-      "change_pct": -1,
+      "weekly_installs": 12317,
+      "change_pct": 2,
       "best": [
         "coreyhaines31/marketingskills/copywriting",
         "coreyhaines31/marketingskills/aso",
@@ -669,8 +669,8 @@
       "id": "vulnerability-scanning",
       "name": "Vulnerability Scanning",
       "skills": 55,
-      "weekly_installs": 11278,
-      "change_pct": -11,
+      "weekly_installs": 10694,
+      "change_pct": -5,
       "best": [
         "trailofbits/skills/semgrep",
         "trailofbits/skills/codeql",
@@ -678,11 +678,23 @@
       ]
     },
     {
+      "id": "expo-react-native",
+      "name": "Expo and React Native",
+      "skills": 29,
+      "weekly_installs": 10044,
+      "change_pct": 8,
+      "best": [
+        "expo/skills/eas-simulator",
+        "expo/skills/expo-module",
+        "expo/skills/expo-migrate-module"
+      ]
+    },
+    {
       "id": "ads",
       "name": "Advertising",
       "skills": 59,
-      "weekly_installs": 9868,
-      "change_pct": -3,
+      "weekly_installs": 10032,
+      "change_pct": 2,
       "best": [
         "google/skills/google-ads-api-quickstart",
         "bria-ai/bria-skill/ad-delayer",
@@ -693,8 +705,8 @@
       "id": "landing-pages",
       "name": "Landing Pages and Conversion",
       "skills": 16,
-      "weekly_installs": 9767,
-      "change_pct": -3,
+      "weekly_installs": 9927,
+      "change_pct": 2,
       "best": [
         "coreyhaines31/marketingskills/cro",
         "coreyhaines31/marketingskills/paywalls",
@@ -705,8 +717,8 @@
       "id": "general-writing",
       "name": "General Writing",
       "skills": 11,
-      "weekly_installs": 9427,
-      "change_pct": -2,
+      "weekly_installs": 9810,
+      "change_pct": 4,
       "best": [
         "danjdewhurst/story-skills/chapter-writing",
         "danjdewhurst/story-skills/voice-style",
@@ -714,23 +726,11 @@
       ]
     },
     {
-      "id": "expo-react-native",
-      "name": "Expo and React Native",
-      "skills": 29,
-      "weekly_installs": 9343,
-      "change_pct": -6,
-      "best": [
-        "expo/skills/eas-simulator",
-        "expo/skills/expo-module",
-        "expo/skills/expo-migrate-module"
-      ]
-    },
-    {
       "id": "marketing-analytics",
       "name": "Marketing Analytics",
       "skills": 17,
-      "weekly_installs": 8904,
-      "change_pct": -3,
+      "weekly_installs": 9143,
+      "change_pct": 3,
       "best": [
         "google/skills/google-analytics-data-api-basics",
         "coreyhaines31/marketingskills/analytics",
@@ -741,8 +741,8 @@
       "id": "marketing-automation",
       "name": "Marketing Automation",
       "skills": 5,
-      "weekly_installs": 8474,
-      "change_pct": -3,
+      "weekly_installs": 8662,
+      "change_pct": 2,
       "best": [
         "coreyhaines31/marketingskills/emails",
         "coreyhaines31/marketingskills/sms",
@@ -753,8 +753,8 @@
       "id": "affiliate-referral",
       "name": "Affiliate and Referral Programs",
       "skills": 4,
-      "weekly_installs": 8296,
-      "change_pct": -3,
+      "weekly_installs": 8452,
+      "change_pct": 2,
       "best": [
         "coreyhaines31/marketingskills/co-marketing",
         "coreyhaines31/marketingskills/referrals",
@@ -762,23 +762,11 @@
       ]
     },
     {
-      "id": "performance-testing",
-      "name": "Performance and Load Testing",
-      "skills": 14,
-      "weekly_installs": 6685,
-      "change_pct": 4,
-      "best": [
-        "eduardo-sl/go-agent-skills/go-performance-review",
-        "mblode/agent-skills/ci-speedup",
-        "qdrant/skills/qdrant-performance-optimization"
-      ]
-    },
-    {
       "id": "secrets-credentials",
       "name": "Secrets and Credentials",
       "skills": 18,
-      "weekly_installs": 6656,
-      "change_pct": -2,
+      "weekly_installs": 7216,
+      "change_pct": 8,
       "best": [
         "google/skills/gke-workload-identity",
         "getsentry/skills/secret-serialization",
@@ -786,23 +774,23 @@
       ]
     },
     {
-      "id": "ai-agent-builders",
-      "name": "AI Agent Builders",
+      "id": "e2e-browser-testing",
+      "name": "End-to-End and Browser Testing",
       "skills": 56,
-      "weekly_installs": 6647,
-      "change_pct": 7,
+      "weekly_installs": 7184,
+      "change_pct": 20,
       "best": [
-        "aws/agent-toolkit-for-aws/agents-get-started",
-        "aws/agent-toolkit-for-aws/agents-optimize",
-        "anthropics/claude-plugins-official/agent-development"
+        "cypress-io/ai-toolkit/cypress-author",
+        "cypress-io/ai-toolkit/cypress-explain",
+        "cypress-io/ai-toolkit/cypress-tap"
       ]
     },
     {
       "id": "evals",
       "name": "Evals and Benchmarks",
       "skills": 26,
-      "weekly_installs": 6595,
-      "change_pct": 3,
+      "weekly_installs": 6893,
+      "change_pct": 5,
       "best": [
         "huggingface/skills/huggingface-community-evals",
         "heshamfs/materials-simulation-skills/skill-evaluator",
@@ -810,11 +798,35 @@
       ]
     },
     {
+      "id": "performance-testing",
+      "name": "Performance and Load Testing",
+      "skills": 14,
+      "weekly_installs": 6576,
+      "change_pct": -2,
+      "best": [
+        "eduardo-sl/go-agent-skills/go-performance-review",
+        "mblode/agent-skills/ci-speedup",
+        "qdrant/skills/qdrant-performance-optimization"
+      ]
+    },
+    {
+      "id": "ai-agent-builders",
+      "name": "AI Agent Builders",
+      "skills": 56,
+      "weekly_installs": 6518,
+      "change_pct": -2,
+      "best": [
+        "aws/agent-toolkit-for-aws/agents-get-started",
+        "aws/agent-toolkit-for-aws/agents-optimize",
+        "anthropics/claude-plugins-official/agent-development"
+      ]
+    },
+    {
       "id": "email-sending",
       "name": "Transactional Email",
       "skills": 11,
-      "weekly_installs": 6360,
-      "change_pct": 5,
+      "weekly_installs": 6214,
+      "change_pct": -2,
       "best": [
         "resend/resend-skills/resend",
         "resend/resend-skills/agent-email-inbox",
@@ -825,8 +837,8 @@
       "id": "ai-search-visibility",
       "name": "AI Search Visibility",
       "skills": 27,
-      "weekly_installs": 5990,
-      "change_pct": -2,
+      "weekly_installs": 5928,
+      "change_pct": -1,
       "best": [
         "coreyhaines31/marketingskills/ai-seo",
         "mblode/agent-skills/seo",
@@ -834,35 +846,11 @@
       ]
     },
     {
-      "id": "e2e-browser-testing",
-      "name": "End-to-End and Browser Testing",
-      "skills": 56,
-      "weekly_installs": 5981,
-      "change_pct": 3,
-      "best": [
-        "cypress-io/ai-toolkit/cypress-author",
-        "cypress-io/ai-toolkit/cypress-explain",
-        "cypress-io/ai-toolkit/cypress-tap"
-      ]
-    },
-    {
-      "id": "content-marketing",
-      "name": "Content Marketing",
-      "skills": 24,
-      "weekly_installs": 5834,
-      "change_pct": -2,
-      "best": [
-        "coreyhaines31/marketingskills/content-strategy",
-        "agricidaniel/claude-seo/seo-content-brief",
-        "infrasity-labs/dev-gtm-claude-skills/blog-cluster"
-      ]
-    },
-    {
       "id": "social-media",
       "name": "Social Media",
       "skills": 55,
-      "weekly_installs": 5684,
-      "change_pct": -4,
+      "weekly_installs": 5796,
+      "change_pct": 2,
       "best": [
         "sergebulaev/linkedin-skills/linkedin-profile-optimizer",
         "sergebulaev/linkedin-skills/linkedin-employee-advocacy",
@@ -870,11 +858,35 @@
       ]
     },
     {
+      "id": "content-marketing",
+      "name": "Content Marketing",
+      "skills": 24,
+      "weekly_installs": 5785,
+      "change_pct": -1,
+      "best": [
+        "coreyhaines31/marketingskills/content-strategy",
+        "agricidaniel/claude-seo/seo-content-brief",
+        "infrasity-labs/dev-gtm-claude-skills/blog-cluster"
+      ]
+    },
+    {
+      "id": "presentations",
+      "name": "Presentations",
+      "skills": 18,
+      "weekly_installs": 5467,
+      "change_pct": 2,
+      "best": [
+        "tronghieu/agent-skills/slidewright",
+        "anthropics/skills/pptx",
+        "getsentry/skills/presentation-creator"
+      ]
+    },
+    {
       "id": "rest-apis",
       "name": "REST APIs and OpenAPI",
       "skills": 31,
-      "weekly_installs": 5465,
-      "change_pct": -27,
+      "weekly_installs": 5272,
+      "change_pct": -4,
       "best": [
         "eduardo-sl/go-agent-skills/go-api-design",
         "eduardo-sl/go-agent-skills/go-openapi",
@@ -885,8 +897,8 @@
       "id": "typescript-node",
       "name": "TypeScript and Node.js",
       "skills": 18,
-      "weekly_installs": 5465,
-      "change_pct": -27,
+      "weekly_installs": 5272,
+      "change_pct": -4,
       "best": [
         "mblode/agent-skills/scaffold-cli",
         "browserbase/skills/browser-use-to-stagehand",
@@ -894,23 +906,11 @@
       ]
     },
     {
-      "id": "presentations",
-      "name": "Presentations",
-      "skills": 18,
-      "weekly_installs": 5382,
-      "change_pct": 0,
-      "best": [
-        "tronghieu/agent-skills/slidewright",
-        "anthropics/skills/pptx",
-        "getsentry/skills/presentation-creator"
-      ]
-    },
-    {
       "id": "pdf",
       "name": "PDF",
       "skills": 12,
-      "weekly_installs": 5126,
-      "change_pct": 0,
+      "weekly_installs": 5251,
+      "change_pct": 2,
       "best": [
         "k-dense-ai/claude-scientific-skills/liteparse",
         "pspdfkit-labs/nutrient-agent-skill/nutrient-document-processing",
@@ -921,8 +921,8 @@
       "id": "graphic-design",
       "name": "Graphic Design and Posters",
       "skills": 8,
-      "weekly_installs": 4873,
-      "change_pct": 4,
+      "weekly_installs": 5144,
+      "change_pct": 6,
       "best": [
         "smixs/creative-director-skill/creative-director",
         "k-dense-ai/claude-scientific-skills/latex-posters",
@@ -933,8 +933,8 @@
       "id": "documents",
       "name": "Documents",
       "skills": 19,
-      "weekly_installs": 4712,
-      "change_pct": 0,
+      "weekly_installs": 4821,
+      "change_pct": 2,
       "best": [
         "anthropics/skills/docx",
         "k-dense-ai/claude-scientific-skills/liteparse",
@@ -942,23 +942,11 @@
       ]
     },
     {
-      "id": "spreadsheets",
-      "name": "Spreadsheets",
-      "skills": 14,
-      "weekly_installs": 4617,
-      "change_pct": 3,
-      "best": [
-        "anthropics/skills/xlsx",
-        "minimax-ai/skills/minimax-xlsx",
-        "github/awesome-copilot/convert-excel-to-md"
-      ]
-    },
-    {
       "id": "market-research",
       "name": "Market Research",
       "skills": 14,
-      "weekly_installs": 4557,
-      "change_pct": -3,
+      "weekly_installs": 4627,
+      "change_pct": 2,
       "best": [
         "browserbase/skills/competitor-analysis",
         "tronghieu/agent-skills/market-researcher",
@@ -966,11 +954,23 @@
       ]
     },
     {
+      "id": "spreadsheets",
+      "name": "Spreadsheets",
+      "skills": 14,
+      "weekly_installs": 4621,
+      "change_pct": 0,
+      "best": [
+        "anthropics/skills/xlsx",
+        "minimax-ai/skills/minimax-xlsx",
+        "github/awesome-copilot/convert-excel-to-md"
+      ]
+    },
+    {
       "id": "statistics",
       "name": "Statistics",
       "skills": 11,
-      "weekly_installs": 4306,
-      "change_pct": -3,
+      "weekly_installs": 4406,
+      "change_pct": 2,
       "best": [
         "k-dense-ai/claude-scientific-skills/experimental-design",
         "k-dense-ai/claude-scientific-skills/statistical-power",
@@ -981,8 +981,8 @@
       "id": "social-media-graphics",
       "name": "Social and Marketing Images",
       "skills": 7,
-      "weekly_installs": 4255,
-      "change_pct": -4,
+      "weekly_installs": 4341,
+      "change_pct": 2,
       "best": [
         "agricidaniel/claude-seo/seo-image-gen",
         "bria-ai/bria-skill/ad-resize",
@@ -993,8 +993,8 @@
       "id": "customer-service",
       "name": "Customer Service",
       "skills": 6,
-      "weekly_installs": 4117,
-      "change_pct": -4,
+      "weekly_installs": 4185,
+      "change_pct": 2,
       "best": [
         "coreyhaines31/marketingskills/churn-prevention",
         "gooseworks-ai/goose-skills/customer-story-builder",
@@ -1002,23 +1002,11 @@
       ]
     },
     {
-      "id": "crm",
-      "name": "CRM",
-      "skills": 10,
-      "weekly_installs": 4097,
-      "change_pct": -2,
-      "best": [
-        "coreyhaines31/marketingskills/revops",
-        "jeffallan/claude-skills/salesforce-developer",
-        "mailtrap/mailtrap-skills/managing-contacts"
-      ]
-    },
-    {
       "id": "startup-tools",
       "name": "Startup Tools",
       "skills": 23,
-      "weekly_installs": 4094,
-      "change_pct": -4,
+      "weekly_installs": 4171,
+      "change_pct": 2,
       "best": [
         "wondelai/skills/create-business",
         "coreyhaines31/marketingskills/directory-submissions",
@@ -1026,11 +1014,23 @@
       ]
     },
     {
+      "id": "crm",
+      "name": "CRM",
+      "skills": 10,
+      "weekly_installs": 4162,
+      "change_pct": 2,
+      "best": [
+        "coreyhaines31/marketingskills/revops",
+        "jeffallan/claude-skills/salesforce-developer",
+        "mailtrap/mailtrap-skills/managing-contacts"
+      ]
+    },
+    {
       "id": "diagrams-infographics",
       "name": "Diagrams and Infographics",
       "skills": 19,
-      "weekly_installs": 3093,
-      "change_pct": 26,
+      "weekly_installs": 2971,
+      "change_pct": -4,
       "best": [
         "tt-a1i/archify/archify",
         "k-dense-ai/claude-scientific-skills/infographics",
@@ -1038,11 +1038,23 @@
       ]
     },
     {
+      "id": "generative-art",
+      "name": "Generative Art",
+      "skills": 3,
+      "weekly_installs": 2649,
+      "change_pct": 3,
+      "best": [
+        "anthropics/skills/algorithmic-art",
+        "minimax-ai/skills/shader-dev",
+        "bitwize-music-studio/claude-ai-music-skills/album-art-director"
+      ]
+    },
+    {
       "id": "branding",
       "name": "Branding",
       "skills": 23,
-      "weekly_installs": 2620,
-      "change_pct": 1,
+      "weekly_installs": 2575,
+      "change_pct": -2,
       "best": [
         "wondelai/skills/storybrand-messaging",
         "wondelai/skills/obviously-awesome",
@@ -1053,8 +1065,8 @@
       "id": "logo-generation",
       "name": "Logos and Brand Identity",
       "skills": 5,
-      "weekly_installs": 2620,
-      "change_pct": 1,
+      "weekly_installs": 2575,
+      "change_pct": -2,
       "best": [
         "gooseworks-ai/goose-skills/update-brand-kit",
         "anthropics/skills/brand-guidelines",
@@ -1062,23 +1074,11 @@
       ]
     },
     {
-      "id": "generative-art",
-      "name": "Generative Art",
-      "skills": 3,
-      "weekly_installs": 2577,
-      "change_pct": 0,
-      "best": [
-        "anthropics/skills/algorithmic-art",
-        "minimax-ai/skills/shader-dev",
-        "bitwize-music-studio/claude-ai-music-skills/album-art-director"
-      ]
-    },
-    {
       "id": "e-commerce",
       "name": "E-commerce",
       "skills": 20,
-      "weekly_installs": 1074,
-      "change_pct": -7,
+      "weekly_installs": 1353,
+      "change_pct": 26,
       "best": [
         "infrasity-labs/dev-gtm-claude-skills/seo-ecommerce",
         "stripe/ai/stripe-best-practices",
@@ -1089,8 +1089,8 @@
       "id": "payments-stripe",
       "name": "Payments and Stripe",
       "skills": 13,
-      "weekly_installs": 1074,
-      "change_pct": -7,
+      "weekly_installs": 1353,
+      "change_pct": 26,
       "best": [
         "browser-use/browser-use/x402",
         "stripe/ai/stripe-projects",
@@ -1101,8 +1101,8 @@
       "id": "screen-recording",
       "name": "Screen Recording and Product Demos",
       "skills": 8,
-      "weekly_installs": 242,
-      "change_pct": 5,
+      "weekly_installs": 230,
+      "change_pct": -5,
       "best": [
         "gooseworks-ai/goose-skills/footage-cutlist",
         "heygen-com/hyperframes/product-launch-video",
@@ -1110,23 +1110,11 @@
       ]
     },
     {
-      "id": "subtitles-captions",
-      "name": "Subtitles and Captions",
-      "skills": 6,
-      "weekly_installs": 124,
-      "change_pct": 5,
-      "best": [
-        "zeropointrepo/youtube-skills/subtitles",
-        "zeropointrepo/youtube-skills/captions",
-        "heygen-com/hyperframes/embedded-captions"
-      ]
-    },
-    {
       "id": "audio-editing",
       "name": "Audio Editing and Mastering",
       "skills": 4,
-      "weekly_installs": 123,
-      "change_pct": 3,
+      "weekly_installs": 114,
+      "change_pct": -7,
       "best": [
         "heygen-com/hyperframes/hyperframes-audio",
         "bitwize-music-studio/claude-ai-music-skills/mastering-engineer",
@@ -1134,11 +1122,23 @@
       ]
     },
     {
+      "id": "subtitles-captions",
+      "name": "Subtitles and Captions",
+      "skills": 6,
+      "weekly_installs": 114,
+      "change_pct": -8,
+      "best": [
+        "zeropointrepo/youtube-skills/subtitles",
+        "zeropointrepo/youtube-skills/captions",
+        "heygen-com/hyperframes/embedded-captions"
+      ]
+    },
+    {
       "id": "music-audio",
       "name": "Music Generation",
       "skills": 9,
-      "weekly_installs": 122,
-      "change_pct": 4,
+      "weekly_installs": 113,
+      "change_pct": -7,
       "best": [
         "bitwize-music-studio/claude-ai-music-skills/pre-generation-check",
         "minimax-ai/skills/minimax-music-gen",
@@ -1149,8 +1149,8 @@
       "id": "podcasts",
       "name": "Podcast Tools",
       "skills": 4,
-      "weekly_installs": 122,
-      "change_pct": 5,
+      "weekly_installs": 113,
+      "change_pct": -7,
       "best": [
         "infrasity-labs/dev-gtm-claude-skills/blog-audio",
         "gooseworks-ai/goose-skills/render-editorial-motion-podcast",
@@ -1161,8 +1161,8 @@
       "id": "video-avatars",
       "name": "Video Avatars and AI Presenters",
       "skills": 11,
-      "weekly_installs": 122,
-      "change_pct": 5,
+      "weekly_installs": 113,
+      "change_pct": -7,
       "best": [
         "gooseworks-ai/goose-skills/compose-creator-layer",
         "gooseworks-ai/goose-skills/create-creator-takes-h3",
@@ -1298,7 +1298,7 @@
       "best": [
         "danjdewhurst/story-skills/series-continuity",
         "danjdewhurst/story-skills/editorial-review",
-        "danjdewhurst/story-skills/feedback-triage"
+        "danjdewhurst/story-skills/publishing"
       ]
     },
     {
@@ -2026,8 +2026,8 @@
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
-        "google/skills/google-cloud-solution-rag-enterprise-search-gke-sqldb",
         "google/skills/retrieving-developer-knowledge",
+        "google/skills/google-cloud-solution-rag-enterprise-search-gke-sqldb",
         "github/awesome-copilot/pinecone-rag"
       ]
     },
@@ -2418,618 +2418,638 @@
   ],
   "repositories": [
     {
-      "repo": "mattpocock/skills",
-      "stars": 340618,
-      "gained": 5700
+      "repo": "tt-a1i/archify",
+      "stars": 109120,
+      "gained": 5248
     },
     {
-      "repo": "obra/superpowers",
-      "stars": 333405,
-      "gained": 4151
+      "repo": "mattpocock/skills",
+      "stars": 345776,
+      "gained": 5158
     },
     {
       "repo": "heygen-com/hyperframes",
-      "stars": 96309,
-      "gained": 4123
-    },
-    {
-      "repo": "pbakaus/impeccable",
-      "stars": 122605,
-      "gained": 4007
-    },
-    {
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 159522,
-      "gained": 3902
-    },
-    {
-      "repo": "Leonxlnx/taste-skill",
-      "stars": 126044,
-      "gained": 3341
+      "stars": 100162,
+      "gained": 3853
     },
     {
       "repo": "cloudflare/security-audit-skill",
-      "stars": 82578,
-      "gained": 2865
+      "stars": 86417,
+      "gained": 3839
+    },
+    {
+      "repo": "obra/superpowers",
+      "stars": 336948,
+      "gained": 3543
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 163038,
+      "gained": 3516
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "stars": 125851,
+      "gained": 3246
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "stars": 128756,
+      "gained": 2712
     },
     {
       "repo": "anthropics/skills",
-      "stars": 204830,
-      "gained": 2828
-    },
-    {
-      "repo": "google-labs-code/stitch-skills",
-      "stars": 16769,
-      "gained": 2813
-    },
-    {
-      "repo": "tt-a1i/archify",
-      "stars": 103872,
-      "gained": 2598
-    },
-    {
-      "repo": "AgriciDaniel/claude-seo",
-      "stars": 34823,
-      "gained": 1691
+      "stars": 207502,
+      "gained": 2672
     },
     {
       "repo": "coreyhaines31/marketingskills",
-      "stars": 64600,
-      "gained": 1397
+      "stars": 66001,
+      "gained": 1401
+    },
+    {
+      "repo": "garrytan/gstack",
+      "stars": 143806,
+      "gained": 1180
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "stars": 17932,
+      "gained": 1163
     },
     {
       "repo": "vercel-labs/skills",
-      "stars": 42495,
-      "gained": 1191
+      "stars": 43416,
+      "gained": 921
+    },
+    {
+      "repo": "AgriciDaniel/claude-seo",
+      "stars": 35632,
+      "gained": 809
     },
     {
       "repo": "vercel-labs/agent-browser",
-      "stars": 55674,
-      "gained": 1156
+      "stars": 56194,
+      "gained": 520
     },
     {
       "repo": "zarazhangrui/frontend-slides",
-      "stars": 33862,
-      "gained": 792
-    },
-    {
-      "repo": "anthropics/claude-plugins-official",
-      "stars": 49246,
-      "gained": 655
+      "stars": 34380,
+      "gained": 518
     },
     {
       "repo": "browser-use/browser-use",
-      "stars": 122843,
-      "gained": 542
+      "stars": 123337,
+      "gained": 494
+    },
+    {
+      "repo": "anthropics/claude-plugins-official",
+      "stars": 49737,
+      "gained": 491
     },
     {
       "repo": "google/skills",
-      "stars": 25634,
-      "gained": 450
-    },
-    {
-      "repo": "vercel-labs/agent-skills",
-      "stars": 35500,
-      "gained": 397
+      "stars": 26014,
+      "gained": 380
     },
     {
       "repo": "wondelai/skills",
-      "stars": 3032,
-      "gained": 218
+      "stars": 3404,
+      "gained": 372
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "stars": 35867,
+      "gained": 367
     },
     {
       "repo": "github/awesome-copilot",
-      "stars": 41862,
-      "gained": 204
+      "stars": 42081,
+      "gained": 219
     },
     {
-      "repo": "trailofbits/skills",
-      "stars": 8663,
-      "gained": 178
+      "repo": "veniceai/skills",
+      "stars": 189,
+      "gained": 175
     },
     {
       "repo": "phuryn/pm-skills",
-      "stars": 28551,
-      "gained": 171
-    },
-    {
-      "repo": "Alisa0808/vox-director",
-      "stars": 3439,
-      "gained": 171
-    },
-    {
-      "repo": "aws/agent-toolkit-for-aws",
-      "stars": 3773,
-      "gained": 169
-    },
-    {
-      "repo": "sergebulaev/linkedin-skills",
-      "stars": 6436,
-      "gained": 160
-    },
-    {
-      "repo": "NVIDIA/skills",
-      "stars": 4355,
-      "gained": 155
+      "stars": 28725,
+      "gained": 174
     },
     {
       "repo": "openai/skills",
-      "stars": 29341,
-      "gained": 145
+      "stars": 29508,
+      "gained": 167
     },
     {
       "repo": "Orchestra-Research/AI-Research-SKILLs",
-      "stars": 15039,
-      "gained": 145
-    },
-    {
-      "repo": "Orkas-AI/Orkas-VideoStudio",
-      "stars": 547,
-      "gained": 143
+      "stars": 15199,
+      "gained": 160
     },
     {
       "repo": "conorbronsdon/avoid-ai-writing",
-      "stars": 6548,
-      "gained": 140
+      "stars": 6695,
+      "gained": 147
     },
     {
       "repo": "vercel/ai",
-      "stars": 28393,
-      "gained": 119
+      "stars": 28527,
+      "gained": 134
     },
     {
-      "repo": "Tencent/AI-Infra-Guard",
-      "stars": 7891,
-      "gained": 97
+      "repo": "trailofbits/skills",
+      "stars": 8792,
+      "gained": 129
     },
     {
-      "repo": "cloudflare/skills",
-      "stars": 3606,
-      "gained": 97
+      "repo": "sergebulaev/linkedin-skills",
+      "stars": 6561,
+      "gained": 125
     },
     {
-      "repo": "deanpeters/Product-Manager-Skills",
-      "stars": 8275,
-      "gained": 91
+      "repo": "Alisa0808/vox-director",
+      "stars": 3561,
+      "gained": 122
     },
     {
       "repo": "googleworkspace/cli",
-      "stars": 32644,
-      "gained": 83
-    },
-    {
-      "repo": "jeffallan/claude-skills",
-      "stars": 12612,
-      "gained": 61
-    },
-    {
-      "repo": "huggingface/skills",
-      "stars": 11476,
-      "gained": 60
+      "stars": 32744,
+      "gained": 100
     },
     {
       "repo": "expo/skills",
-      "stars": 4303,
-      "gained": 47
+      "stars": 4402,
+      "gained": 99
     },
     {
-      "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
-      "stars": 18489,
-      "gained": 44
-    },
-    {
-      "repo": "gooseworks-ai/goose-skills",
-      "stars": 1385,
-      "gained": 43
-    },
-    {
-      "repo": "supabase/agent-skills",
-      "stars": 3197,
-      "gained": 39
-    },
-    {
-      "repo": "MiniMax-AI/skills",
-      "stars": 13962,
-      "gained": 37
-    },
-    {
-      "repo": "renezander030/capcut-cli",
-      "stars": 1301,
-      "gained": 34
-    },
-    {
-      "repo": "Continuum-AI-Corp/OrcaReplay",
-      "stars": 1278,
-      "gained": 31
+      "repo": "NVIDIA/skills",
+      "stars": 4444,
+      "gained": 89
     },
     {
       "repo": "yusufkaraaslan/Skill_Seekers",
-      "stars": 15414,
-      "gained": 29
+      "stars": 15497,
+      "gained": 83
     },
     {
-      "repo": "ilyautov/humanizer-ru",
-      "stars": 648,
-      "gained": 28
+      "repo": "deanpeters/Product-Manager-Skills",
+      "stars": 8352,
+      "gained": 77
+    },
+    {
+      "repo": "jeffallan/claude-skills",
+      "stars": 12679,
+      "gained": 67
+    },
+    {
+      "repo": "cloudflare/skills",
+      "stars": 3666,
+      "gained": 60
+    },
+    {
+      "repo": "HUANGCHIHHUNGLeo/claude-real-video",
+      "stars": 2429,
+      "gained": 56
+    },
+    {
+      "repo": "renezander030/capcut-cli",
+      "stars": 1356,
+      "gained": 55
+    },
+    {
+      "repo": "Tencent/AI-Infra-Guard",
+      "stars": 7940,
+      "gained": 49
+    },
+    {
+      "repo": "MiniMax-AI/skills",
+      "stars": 14008,
+      "gained": 46
+    },
+    {
+      "repo": "Orkas-AI/Orkas-VideoStudio",
+      "stars": 588,
+      "gained": 41
+    },
+    {
+      "repo": "aws/agent-toolkit-for-aws",
+      "stars": 3812,
+      "gained": 39
+    },
+    {
+      "repo": "supabase/agent-skills",
+      "stars": 3230,
+      "gained": 33
+    },
+    {
+      "repo": "Continuum-AI-Corp/OrcaReplay",
+      "stars": 1310,
+      "gained": 32
     },
     {
       "repo": "danjdewhurst/story-skills",
-      "stars": 492,
+      "stars": 523,
+      "gained": 31
+    },
+    {
+      "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "stars": 18517,
       "gained": 28
     },
     {
       "repo": "superdesigndev/superdesign-skill",
-      "stars": 1117,
+      "stars": 1142,
+      "gained": 25
+    },
+    {
+      "repo": "huggingface/skills",
+      "stars": 11500,
       "gained": 24
     },
     {
-      "repo": "bitwize-music-studio/claude-ai-music-skills",
-      "stars": 743,
+      "repo": "tjboudreaux/cc-thinking-skills",
+      "stars": 1813,
       "gained": 22
     },
     {
-      "repo": "getsentry/skills",
-      "stars": 1228,
-      "gained": 18
+      "repo": "lackeyjb/playwright-skill",
+      "stars": 3364,
+      "gained": 21
     },
     {
-      "repo": "ykdojo/claude-code-tips",
-      "stars": 10421,
-      "gained": 15
-    },
-    {
-      "repo": "infrasity-labs/dev-gtm-claude-skills",
-      "stars": 205,
-      "gained": 15
-    },
-    {
-      "repo": "HUANGCHIHHUNGLeo/claude-real-video",
-      "stars": 2373,
-      "gained": 14
-    },
-    {
-      "repo": "stripe/ai",
-      "stars": 2115,
-      "gained": 14
-    },
-    {
-      "repo": "langchain-ai/langchain-skills",
-      "stars": 1377,
-      "gained": 14
-    },
-    {
-      "repo": "antonbabenko/terraform-skill",
-      "stars": 2523,
-      "gained": 13
-    },
-    {
-      "repo": "unbrowse-ai/unbrowse",
-      "stars": 963,
-      "gained": 13
-    },
-    {
-      "repo": "mblode/agent-skills",
-      "stars": 239,
-      "gained": 13
-    },
-    {
-      "repo": "apify/agent-skills",
-      "stars": 2536,
-      "gained": 12
+      "repo": "bitwize-music-studio/claude-ai-music-skills",
+      "stars": 763,
+      "gained": 20
     },
     {
       "repo": "ZeroPointRepo/youtube-skills",
-      "stars": 1254,
-      "gained": 12
+      "stars": 1273,
+      "gained": 19
     },
     {
-      "repo": "fal-ai-community/skills",
-      "stars": 292,
-      "gained": 12
+      "repo": "getsentry/skills",
+      "stars": 1247,
+      "gained": 19
     },
     {
-      "repo": "lackeyjb/playwright-skill",
-      "stars": 3343,
-      "gained": 11
+      "repo": "smixs/creative-director-skill",
+      "stars": 348,
+      "gained": 19
+    },
+    {
+      "repo": "stripe/ai",
+      "stars": 2133,
+      "gained": 18
     },
     {
       "repo": "NeoLabHQ/context-engineering-kit",
-      "stars": 1874,
-      "gained": 11
+      "stars": 1892,
+      "gained": 18
     },
     {
-      "repo": "tjboudreaux/cc-thinking-skills",
-      "stars": 1791,
-      "gained": 11
-    },
-    {
-      "repo": "tronghieu/agent-skills",
-      "stars": 131,
-      "gained": 10
+      "repo": "ilyautov/humanizer-ru",
+      "stars": 666,
+      "gained": 18
     },
     {
       "repo": "microsoft/azure-skills",
-      "stars": 1693,
-      "gained": 9
+      "stars": 1710,
+      "gained": 17
     },
     {
-      "repo": "conorluddy/ios-simulator-skill",
-      "stars": 1353,
-      "gained": 9
+      "repo": "ykdojo/claude-code-tips",
+      "stars": 10437,
+      "gained": 16
     },
     {
-      "repo": "firecrawl/skills",
-      "stars": 191,
-      "gained": 9
+      "repo": "unbrowse-ai/unbrowse",
+      "stars": 976,
+      "gained": 13
     },
     {
-      "repo": "angular/skills",
-      "stars": 746,
-      "gained": 8
+      "repo": "SawyerHood/dev-browser",
+      "stars": 6778,
+      "gained": 12
     },
     {
-      "repo": "coderabbitai/skills",
-      "stars": 236,
-      "gained": 8
-    },
-    {
-      "repo": "veniceai/skills",
-      "stars": 14,
-      "gained": 8
-    },
-    {
-      "repo": "hashicorp/agent-skills",
-      "stars": 950,
-      "gained": 7
-    },
-    {
-      "repo": "vostride/agent-qa",
-      "stars": 834,
-      "gained": 7
-    },
-    {
-      "repo": "swarmclawai/swarmclaw",
-      "stars": 722,
-      "gained": 7
-    },
-    {
-      "repo": "Qiuner/birdview",
-      "stars": 715,
-      "gained": 7
+      "repo": "gooseworks-ai/goose-skills",
+      "stars": 1397,
+      "gained": 12
     },
     {
       "repo": "product-on-purpose/pm-skills",
-      "stars": 856,
-      "gained": 6
+      "stars": 868,
+      "gained": 12
     },
     {
-      "repo": "inhouseseo/superseo-skills",
-      "stars": 435,
-      "gained": 6
+      "repo": "coderabbitai/skills",
+      "stars": 248,
+      "gained": 12
     },
     {
-      "repo": "PleasePrompto/notebooklm-skill",
-      "stars": 7807,
-      "gained": 5
+      "repo": "antonbabenko/terraform-skill",
+      "stars": 2533,
+      "gained": 10
+    },
+    {
+      "repo": "browserbase/skills",
+      "stars": 3768,
+      "gained": 8
+    },
+    {
+      "repo": "activeloopai/hivemind",
+      "stars": 1673,
+      "gained": 8
+    },
+    {
+      "repo": "langchain-ai/langchain-skills",
+      "stars": 1385,
+      "gained": 8
+    },
+    {
+      "repo": "conorluddy/ios-simulator-skill",
+      "stars": 1361,
+      "gained": 8
+    },
+    {
+      "repo": "MohamedAbdallah-14/unslop",
+      "stars": 210,
+      "gained": 8
+    },
+    {
+      "repo": "alonw0/web-asset-generator",
+      "stars": 553,
+      "gained": 7
+    },
+    {
+      "repo": "mblode/agent-skills",
+      "stars": 246,
+      "gained": 7
+    },
+    {
+      "repo": "firecrawl/skills",
+      "stars": 198,
+      "gained": 7
+    },
+    {
+      "repo": "hashicorp/agent-skills",
+      "stars": 956,
+      "gained": 6
     },
     {
       "repo": "LambdaTest/agent-skills",
-      "stars": 402,
+      "stars": 408,
+      "gained": 6
+    },
+    {
+      "repo": "swarmclawai/swarmclaw",
+      "stars": 727,
       "gained": 5
     },
     {
-      "repo": "testdino-hq/playwright-skill",
-      "stars": 430,
+      "repo": "makenotion/notion-cookbook",
+      "stars": 249,
+      "gained": 5
+    },
+    {
+      "repo": "wgwtest/novel-writing",
+      "stars": 63,
+      "gained": 5
+    },
+    {
+      "repo": "PleasePrompto/notebooklm-skill",
+      "stars": 7811,
       "gained": 4
     },
     {
-      "repo": "makenotion/skills",
-      "stars": 189,
+      "repo": "apify/agent-skills",
+      "stars": 2540,
+      "gained": 4
+    },
+    {
+      "repo": "mcollina/skills",
+      "stars": 1987,
+      "gained": 4
+    },
+    {
+      "repo": "vostride/agent-qa",
+      "stars": 838,
+      "gained": 4
+    },
+    {
+      "repo": "inhouseseo/superseo-skills",
+      "stars": 439,
+      "gained": 4
+    },
+    {
+      "repo": "testdino-hq/playwright-skill",
+      "stars": 434,
+      "gained": 4
+    },
+    {
+      "repo": "csthink/dashmotion",
+      "stars": 212,
       "gained": 4
     },
     {
       "repo": "praneybehl/llm-wiki-plugin",
-      "stars": 131,
+      "stars": 135,
       "gained": 4
     },
     {
-      "repo": "mhattingpete/claude-skills-marketplace",
-      "stars": 700,
+      "repo": "tronghieu/agent-skills",
+      "stars": 135,
+      "gained": 4
+    },
+    {
+      "repo": "ohad6k/emulo",
+      "stars": 310,
       "gained": 3
     },
     {
-      "repo": "sanjay3290/ai-skills",
-      "stars": 465,
+      "repo": "resend/resend-skills",
+      "stars": 223,
       "gained": 3
     },
     {
-      "repo": "makenotion/notion-cookbook",
-      "stars": 244,
+      "repo": "Digidai/product-manager-skills",
+      "stars": 212,
       "gained": 3
     },
     {
-      "repo": "muthuishere/hand-drawn-diagrams",
-      "stars": 97,
+      "repo": "infrasity-labs/dev-gtm-claude-skills",
+      "stars": 208,
       "gained": 3
     },
     {
-      "repo": "mcollina/skills",
-      "stars": 1983,
-      "gained": 2
+      "repo": "hqhq1025/skill-optimizer",
+      "stars": 203,
+      "gained": 3
     },
     {
-      "repo": "activeloopai/hivemind",
-      "stars": 1665,
-      "gained": 2
+      "repo": "glacierphonk/naming",
+      "stars": 149,
+      "gained": 3
+    },
+    {
+      "repo": "MetcalfSolutions/Satori",
+      "stars": 130,
+      "gained": 3
+    },
+    {
+      "repo": "agentrhq/authsome",
+      "stars": 112,
+      "gained": 3
+    },
+    {
+      "repo": "eduardo-sl/go-agent-skills",
+      "stars": 93,
+      "gained": 3
+    },
+    {
+      "repo": "rnthking/redya-skills",
+      "stars": 26,
+      "gained": 3
     },
     {
       "repo": "agiwhitelist/auteur",
-      "stars": 940,
+      "stars": 942,
+      "gained": 2
+    },
+    {
+      "repo": "angular/skills",
+      "stars": 748,
+      "gained": 2
+    },
+    {
+      "repo": "mhattingpete/claude-skills-marketplace",
+      "stars": 702,
+      "gained": 2
+    },
+    {
+      "repo": "sanjay3290/ai-skills",
+      "stars": 467,
+      "gained": 2
+    },
+    {
+      "repo": "zxkane/aws-skills",
+      "stars": 382,
+      "gained": 2
+    },
+    {
+      "repo": "qdrant/skills",
+      "stars": 273,
+      "gained": 2
+    },
+    {
+      "repo": "sanity-io/agent-toolkit",
+      "stars": 205,
+      "gained": 2
+    },
+    {
+      "repo": "makenotion/skills",
+      "stars": 191,
+      "gained": 2
+    },
+    {
+      "repo": "apollographql/skills",
+      "stars": 141,
       "gained": 2
     },
     {
       "repo": "realkimbarrett/advertising-skills",
-      "stars": 793,
-      "gained": 2
-    },
-    {
-      "repo": "smixs/creative-director-skill",
-      "stars": 329,
-      "gained": 2
-    },
-    {
-      "repo": "csthink/dashmotion",
-      "stars": 208,
-      "gained": 2
-    },
-    {
-      "repo": "hqhq1025/skill-optimizer",
-      "stars": 200,
-      "gained": 2
-    },
-    {
-      "repo": "redis/agent-skills",
-      "stars": 178,
-      "gained": 2
-    },
-    {
-      "repo": "glacierphonk/naming",
-      "stars": 146,
-      "gained": 2
-    },
-    {
-      "repo": "MetcalfSolutions/Satori",
-      "stars": 127,
-      "gained": 2
-    },
-    {
-      "repo": "agentrhq/authsome",
-      "stars": 109,
-      "gained": 2
+      "stars": 794,
+      "gained": 1
     },
     {
       "repo": "swarmclawai/swarmvault",
-      "stars": 741,
+      "stars": 742,
       "gained": 1
     },
     {
-      "repo": "alonw0/web-asset-generator",
-      "stars": 546,
+      "repo": "obra/superpowers-lab",
+      "stars": 442,
       "gained": 1
     },
     {
-      "repo": "ohad6k/emulo",
-      "stars": 307,
-      "gained": 1
-    },
-    {
-      "repo": "qdrant/skills",
-      "stars": 271,
-      "gained": 1
-    },
-    {
-      "repo": "Digidai/product-manager-skills",
-      "stars": 209,
+      "repo": "redis/agent-skills",
+      "stars": 179,
       "gained": 1
     },
     {
       "repo": "Alisa0808/vibe-creating-skill",
-      "stars": 169,
+      "stars": 170,
       "gained": 1
     },
     {
-      "repo": "luoyuctl/agenttrace",
-      "stars": 159,
-      "gained": 1
-    },
-    {
-      "repo": "bluzername/claude-code-terminal-title",
-      "stars": 150,
-      "gained": 1
-    },
-    {
-      "repo": "apollographql/skills",
-      "stars": 139,
-      "gained": 1
-    },
-    {
-      "repo": "neondatabase/agent-skills",
-      "stars": 122,
-      "gained": 1
-    },
-    {
-      "repo": "shepsci/kaggle-skill",
-      "stars": 116,
+      "repo": "muthuishere/hand-drawn-diagrams",
+      "stars": 98,
       "gained": 1
     },
     {
       "repo": "HeshamFS/materials-simulation-skills",
-      "stars": 96,
+      "stars": 97,
+      "gained": 1
+    },
+    {
+      "repo": "vonarmen-wq/forward-deployed-selling",
+      "stars": 77,
       "gained": 1
     },
     {
       "repo": "Ericyoung-183/alpha-insights",
-      "stars": 75,
+      "stars": 76,
       "gained": 1
     },
     {
-      "repo": "massimodeluisa/recursive-decomposition-skill",
-      "stars": 56,
+      "repo": "k-kolomeitsev/data-structure-protocol",
+      "stars": 68,
       "gained": 1
     },
     {
-      "repo": "takechanman1228/claude-ecom",
-      "stars": 56,
+      "repo": "cypress-io/ai-toolkit",
+      "stars": 50,
       "gained": 1
     },
     {
-      "repo": "rnthking/redya-skills",
-      "stars": 23,
+      "repo": "wrsmith108/varlock-claude-skill",
+      "stars": 34,
       "gained": 1
     },
     {
-      "repo": "serpapi/skills",
-      "stars": 13,
-      "gained": 1
-    },
-    {
-      "repo": "klingai-tech/claude-plugin",
-      "stars": 8,
-      "gained": 1
-    },
-    {
-      "repo": "costory-io/finops-skills",
+      "repo": "Octav-Labs/octav-api-skill",
       "stars": 5,
       "gained": 1
     },
     {
-      "repo": "SawyerHood/dev-browser",
-      "stars": 6766,
+      "repo": "waynehamadi/datacircle",
+      "stars": 4,
+      "gained": 1
+    },
+    {
+      "repo": "skillsforbots/grok-bot-skills",
+      "stars": 2,
+      "gained": 1
+    },
+    {
+      "repo": "Qiuner/birdview",
+      "stars": 715,
       "gained": 0
     },
     {
-      "repo": "obra/superpowers-lab",
-      "stars": 441,
+      "repo": "fal-ai-community/skills",
+      "stars": 292,
       "gained": 0
     },
     {
-      "repo": "zxkane/aws-skills",
-      "stars": 380,
+      "repo": "luoyuctl/agenttrace",
+      "stars": 159,
       "gained": 0
     },
     {
-      "repo": "resend/resend-skills",
-      "stars": 220,
-      "gained": 0
-    },
-    {
-      "repo": "sanity-io/agent-toolkit",
-      "stars": 203,
-      "gained": 0
-    },
-    {
-      "repo": "MohamedAbdallah-14/unslop",
-      "stars": 202,
+      "repo": "bluzername/claude-code-terminal-title",
+      "stars": 150,
       "gained": 0
     },
     {
@@ -3038,8 +3058,8 @@
       "gained": 0
     },
     {
-      "repo": "eduardo-sl/go-agent-skills",
-      "stars": 90,
+      "repo": "neondatabase/agent-skills",
+      "stars": 122,
       "gained": 0
     },
     {
@@ -3050,16 +3070,6 @@
     {
       "repo": "Bria-AI/bria-skill",
       "stars": 76,
-      "gained": 0
-    },
-    {
-      "repo": "vonarmen-wq/forward-deployed-selling",
-      "stars": 76,
-      "gained": 0
-    },
-    {
-      "repo": "k-kolomeitsev/data-structure-protocol",
-      "stars": 67,
       "gained": 0
     },
     {
@@ -3078,18 +3088,18 @@
       "gained": 0
     },
     {
-      "repo": "wgwtest/novel-writing",
-      "stars": 58,
-      "gained": 0
-    },
-    {
       "repo": "jakedahn/pomodoro",
       "stars": 56,
       "gained": 0
     },
     {
-      "repo": "cypress-io/ai-toolkit",
-      "stars": 49,
+      "repo": "massimodeluisa/recursive-decomposition-skill",
+      "stars": 56,
+      "gained": 0
+    },
+    {
+      "repo": "takechanman1228/claude-ecom",
+      "stars": 56,
       "gained": 0
     },
     {
@@ -3110,11 +3120,6 @@
     {
       "repo": "coinpaprika/skills",
       "stars": 36,
-      "gained": 0
-    },
-    {
-      "repo": "wrsmith108/varlock-claude-skill",
-      "stars": 33,
       "gained": 0
     },
     {
@@ -3143,6 +3148,11 @@
       "gained": 0
     },
     {
+      "repo": "serpapi/skills",
+      "stars": 13,
+      "gained": 0
+    },
+    {
       "repo": "BuildShipGrowRepeat/nextjs-sanity-blog-skill",
       "stars": 11,
       "gained": 0
@@ -3158,13 +3168,13 @@
       "gained": 0
     },
     {
-      "repo": "inhotel-io/govisit-toolkit",
-      "stars": 9,
+      "repo": "klingai-tech/claude-plugin",
+      "stars": 8,
       "gained": 0
     },
     {
-      "repo": "Octav-Labs/octav-api-skill",
-      "stars": 4,
+      "repo": "costory-io/finops-skills",
+      "stars": 5,
       "gained": 0
     },
     {
@@ -3173,7 +3183,7 @@
       "gained": 0
     },
     {
-      "repo": "waynehamadi/datacircle",
+      "repo": "frontmost-ai/aeo-skills",
       "stars": 3,
       "gained": 0
     },
@@ -3208,8 +3218,8 @@
       "gained": 0
     },
     {
-      "repo": "skillsforbots/grok-bot-skills",
-      "stars": 1,
+      "repo": "aistudio12/socialmediascraper-skills",
+      "stars": 0,
       "gained": 0
     },
     {
@@ -3223,24 +3233,14 @@
       "gained": 0
     },
     {
-      "repo": "browserbase/skills",
-      "stars": 3760,
+      "repo": "shepsci/kaggle-skill",
+      "stars": 115,
       "gained": -1
     },
     {
-      "repo": "frontmost-ai/aeo-skills",
-      "stars": 3,
-      "gained": null
-    },
-    {
-      "repo": "aistudio12/socialmediascraper-skills",
-      "stars": 0,
-      "gained": null
-    },
-    {
-      "repo": "garrytan/gstack",
-      "stars": 142626,
-      "gained": -290
+      "repo": "inhotel-io/govisit-toolkit",
+      "stars": 8,
+      "gained": -1
     }
   ],
   "skills": {
@@ -3820,8 +3820,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/algorithmic-art/",
-      "weekly_installs": 2577,
-      "change_pct": 0
+      "weekly_installs": 2649,
+      "change_pct": 3
     },
     "anthropics/skills/brand-guidelines": {
       "id": "anthropics/skills/brand-guidelines",
@@ -3839,8 +3839,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/brand-guidelines/",
-      "weekly_installs": 2620,
-      "change_pct": 1
+      "weekly_installs": 2575,
+      "change_pct": -2
     },
     "anthropics/skills/canvas-design": {
       "id": "anthropics/skills/canvas-design",
@@ -3856,8 +3856,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/canvas-design/",
-      "weekly_installs": 4873,
-      "change_pct": 4
+      "weekly_installs": 5144,
+      "change_pct": 6
     },
     "anthropics/skills/docx": {
       "id": "anthropics/skills/docx",
@@ -3873,8 +3873,8 @@
       "license": "Proprietary",
       "cost_lane": "restricted",
       "listing": "https://suedeai.directory/anthropics/skills/docx/",
-      "weekly_installs": 4712,
-      "change_pct": 0
+      "weekly_installs": 4821,
+      "change_pct": 2
     },
     "anthropics/skills/frontend-design": {
       "id": "anthropics/skills/frontend-design",
@@ -3888,8 +3888,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/frontend-design/",
-      "weekly_installs": 31845,
-      "change_pct": 2
+      "weekly_installs": 31105,
+      "change_pct": -2
     },
     "anthropics/skills/internal-comms": {
       "id": "anthropics/skills/internal-comms",
@@ -3905,8 +3905,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/internal-comms/",
-      "weekly_installs": 2121,
-      "change_pct": -3
+      "weekly_installs": 2169,
+      "change_pct": 2
     },
     "anthropics/skills/mcp-builder": {
       "id": "anthropics/skills/mcp-builder",
@@ -3922,7 +3922,7 @@
       "license": "Apache-2.0",
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/anthropics/skills/mcp-builder/",
-      "weekly_installs": 3649,
+      "weekly_installs": 3666,
       "change_pct": 0
     },
     "anthropics/skills/pdf": {
@@ -3939,8 +3939,8 @@
       "license": "Proprietary",
       "cost_lane": "restricted",
       "listing": "https://suedeai.directory/anthropics/skills/pdf/",
-      "weekly_installs": 5126,
-      "change_pct": 0
+      "weekly_installs": 5251,
+      "change_pct": 2
     },
     "anthropics/skills/pptx": {
       "id": "anthropics/skills/pptx",
@@ -3956,8 +3956,8 @@
       "license": "Proprietary",
       "cost_lane": "restricted",
       "listing": "https://suedeai.directory/anthropics/skills/pptx/",
-      "weekly_installs": 5382,
-      "change_pct": 0
+      "weekly_installs": 5467,
+      "change_pct": 2
     },
     "anthropics/skills/skill-creator": {
       "id": "anthropics/skills/skill-creator",
@@ -3974,8 +3974,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/skill-creator/",
-      "weekly_installs": 6595,
-      "change_pct": 3
+      "weekly_installs": 6893,
+      "change_pct": 5
     },
     "anthropics/skills/slack-gif-creator": {
       "id": "anthropics/skills/slack-gif-creator",
@@ -3991,8 +3991,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/slack-gif-creator/",
-      "weekly_installs": 2002,
-      "change_pct": -2
+      "weekly_installs": 2062,
+      "change_pct": 3
     },
     "anthropics/skills/theme-factory": {
       "id": "anthropics/skills/theme-factory",
@@ -4006,8 +4006,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/theme-factory/",
-      "weekly_installs": 2958,
-      "change_pct": 3
+      "weekly_installs": 2897,
+      "change_pct": -2
     },
     "anthropics/skills/web-artifacts-builder": {
       "id": "anthropics/skills/web-artifacts-builder",
@@ -4023,8 +4023,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/web-artifacts-builder/",
-      "weekly_installs": 2823,
-      "change_pct": 3
+      "weekly_installs": 2759,
+      "change_pct": -2
     },
     "anthropics/skills/webapp-testing": {
       "id": "anthropics/skills/webapp-testing",
@@ -4041,8 +4041,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/webapp-testing/",
-      "weekly_installs": 5981,
-      "change_pct": 3
+      "weekly_installs": 7184,
+      "change_pct": 20
     },
     "anthropics/skills/xlsx": {
       "id": "anthropics/skills/xlsx",
@@ -4058,8 +4058,8 @@
       "license": "Proprietary",
       "cost_lane": "restricted",
       "listing": "https://suedeai.directory/anthropics/skills/xlsx/",
-      "weekly_installs": 4617,
-      "change_pct": 3
+      "weekly_installs": 4621,
+      "change_pct": 0
     },
     "apify/agent-skills/apify-integration-development": {
       "id": "apify/agent-skills/apify-integration-development",
@@ -4476,7 +4476,7 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/browser-use/browser-use/browser-use/",
       "weekly_installs": 365,
-      "change_pct": -11
+      "change_pct": 0
     },
     "browser-use/browser-use/cloud": {
       "id": "browser-use/browser-use/cloud",
@@ -4603,8 +4603,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/security-audit-skill/security-audit/",
-      "weekly_installs": 11278,
-      "change_pct": -11
+      "weekly_installs": 10694,
+      "change_pct": -5
     },
     "cloudflare/skills/agents-sdk": {
       "id": "cloudflare/skills/agents-sdk",
@@ -4621,8 +4621,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/agents-sdk/",
-      "weekly_installs": 6647,
-      "change_pct": 7
+      "weekly_installs": 6518,
+      "change_pct": -2
     },
     "cloudflare/skills/cloudflare": {
       "id": "cloudflare/skills/cloudflare",
@@ -4638,8 +4638,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/cloudflare/skills/cloudflare/",
-      "weekly_installs": 7216,
-      "change_pct": 7
+      "weekly_installs": 7081,
+      "change_pct": -2
     },
     "cloudflare/skills/cloudflare-email-service": {
       "id": "cloudflare/skills/cloudflare-email-service",
@@ -4657,8 +4657,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/cloudflare-email-service/",
-      "weekly_installs": 6360,
-      "change_pct": 5
+      "weekly_installs": 6214,
+      "change_pct": -2
     },
     "cloudflare/skills/cloudflare-one": {
       "id": "cloudflare/skills/cloudflare-one",
@@ -4675,8 +4675,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/cloudflare-one/",
-      "weekly_installs": 6365,
-      "change_pct": 5
+      "weekly_installs": 6224,
+      "change_pct": -2
     },
     "cloudflare/skills/cloudflare-one-migrations": {
       "id": "cloudflare/skills/cloudflare-one-migrations",
@@ -4693,8 +4693,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/cloudflare-one-migrations/",
-      "weekly_installs": 6302,
-      "change_pct": 5
+      "weekly_installs": 6150,
+      "change_pct": -2
     },
     "cloudflare/skills/durable-objects": {
       "id": "cloudflare/skills/durable-objects",
@@ -4710,8 +4710,26 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/durable-objects/",
-      "weekly_installs": 6722,
-      "change_pct": 7
+      "weekly_installs": 6588,
+      "change_pct": -2
+    },
+    "cloudflare/skills/nextjs-on-cloudflare": {
+      "id": "cloudflare/skills/nextjs-on-cloudflare",
+      "name": "nextjs-on-cloudflare",
+      "repo": "cloudflare/skills",
+      "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app to Workers, choosing between vinext and OpenNext, or setting up vinext ",
+      "score": 91,
+      "grade": "A",
+      "category": "devops-cloud",
+      "topics": [
+        "react-nextjs",
+        "cloudflare"
+      ],
+      "license": "Apache-2.0",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/cloudflare/skills/nextjs-on-cloudflare/",
+      "weekly_installs": 6200,
+      "change_pct": -2
     },
     "cloudflare/skills/sandbox-migrate-to-next": {
       "id": "cloudflare/skills/sandbox-migrate-to-next",
@@ -4727,8 +4745,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/sandbox-migrate-to-next/",
-      "weekly_installs": 6259,
-      "change_pct": 5
+      "weekly_installs": 6135,
+      "change_pct": -2
     },
     "cloudflare/skills/sandbox-next": {
       "id": "cloudflare/skills/sandbox-next",
@@ -4744,8 +4762,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/sandbox-next/",
-      "weekly_installs": 6265,
-      "change_pct": 5
+      "weekly_installs": 6141,
+      "change_pct": -2
     },
     "cloudflare/skills/sandbox-stable": {
       "id": "cloudflare/skills/sandbox-stable",
@@ -4761,8 +4779,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/sandbox-stable/",
-      "weekly_installs": 6289,
-      "change_pct": 5
+      "weekly_installs": 6160,
+      "change_pct": -2
     },
     "cloudflare/skills/turnstile-spin": {
       "id": "cloudflare/skills/turnstile-spin",
@@ -4778,8 +4796,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/turnstile-spin/",
-      "weekly_installs": 6363,
-      "change_pct": 5
+      "weekly_installs": 6211,
+      "change_pct": -2
     },
     "cloudflare/skills/web-perf": {
       "id": "cloudflare/skills/web-perf",
@@ -4795,8 +4813,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/web-perf/",
-      "weekly_installs": 6685,
-      "change_pct": 4
+      "weekly_installs": 6576,
+      "change_pct": -2
     },
     "cloudflare/skills/workers-best-practices": {
       "id": "cloudflare/skills/workers-best-practices",
@@ -4812,8 +4830,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/workers-best-practices/",
-      "weekly_installs": 7059,
-      "change_pct": 6
+      "weekly_installs": 6974,
+      "change_pct": -1
     },
     "cloudflare/skills/wrangler": {
       "id": "cloudflare/skills/wrangler",
@@ -4829,8 +4847,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/cloudflare/skills/wrangler/",
-      "weekly_installs": 7002,
-      "change_pct": 6
+      "weekly_installs": 6908,
+      "change_pct": -1
     },
     "conorbronsdon/avoid-ai-writing/avoid-ai-writing": {
       "id": "conorbronsdon/avoid-ai-writing/avoid-ai-writing",
@@ -4863,8 +4881,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/ab-testing/",
-      "weekly_installs": 4306,
-      "change_pct": -3
+      "weekly_installs": 4406,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/ad-creative": {
       "id": "coreyhaines31/marketingskills/ad-creative",
@@ -4881,8 +4899,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/ad-creative/",
-      "weekly_installs": 5166,
-      "change_pct": -3
+      "weekly_installs": 5227,
+      "change_pct": 1
     },
     "coreyhaines31/marketingskills/ads": {
       "id": "coreyhaines31/marketingskills/ads",
@@ -4898,8 +4916,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/ads/",
-      "weekly_installs": 4702,
-      "change_pct": -3
+      "weekly_installs": 4805,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/ai-seo": {
       "id": "coreyhaines31/marketingskills/ai-seo",
@@ -4916,8 +4934,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/ai-seo/",
-      "weekly_installs": 5990,
-      "change_pct": -2
+      "weekly_installs": 5928,
+      "change_pct": -1
     },
     "coreyhaines31/marketingskills/analytics": {
       "id": "coreyhaines31/marketingskills/analytics",
@@ -4933,8 +4951,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/analytics/",
-      "weekly_installs": 4598,
-      "change_pct": -3
+      "weekly_installs": 4737,
+      "change_pct": 3
     },
     "coreyhaines31/marketingskills/aso": {
       "id": "coreyhaines31/marketingskills/aso",
@@ -4950,8 +4968,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/aso/",
-      "weekly_installs": 4187,
-      "change_pct": -3
+      "weekly_installs": 4277,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/churn-prevention": {
       "id": "coreyhaines31/marketingskills/churn-prevention",
@@ -4967,8 +4985,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/churn-prevention/",
-      "weekly_installs": 4117,
-      "change_pct": -4
+      "weekly_installs": 4185,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/co-marketing": {
       "id": "coreyhaines31/marketingskills/co-marketing",
@@ -4984,8 +5002,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/co-marketing/",
-      "weekly_installs": 4066,
-      "change_pct": -3
+      "weekly_installs": 4113,
+      "change_pct": 1
     },
     "coreyhaines31/marketingskills/cold-email": {
       "id": "coreyhaines31/marketingskills/cold-email",
@@ -5002,8 +5020,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/cold-email/",
-      "weekly_installs": 4596,
-      "change_pct": -3
+      "weekly_installs": 4696,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/community-marketing": {
       "id": "coreyhaines31/marketingskills/community-marketing",
@@ -5017,8 +5035,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/community-marketing/",
-      "weekly_installs": 4200,
-      "change_pct": -3
+      "weekly_installs": 4268,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/competitor-profiling": {
       "id": "coreyhaines31/marketingskills/competitor-profiling",
@@ -5034,8 +5052,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/competitor-profiling/",
-      "weekly_installs": 4557,
-      "change_pct": -3
+      "weekly_installs": 4627,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/competitors": {
       "id": "coreyhaines31/marketingskills/competitors",
@@ -5051,8 +5069,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/competitors/",
-      "weekly_installs": 4290,
-      "change_pct": -3
+      "weekly_installs": 4399,
+      "change_pct": 3
     },
     "coreyhaines31/marketingskills/content-strategy": {
       "id": "coreyhaines31/marketingskills/content-strategy",
@@ -5068,8 +5086,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/content-strategy/",
-      "weekly_installs": 5834,
-      "change_pct": -2
+      "weekly_installs": 5785,
+      "change_pct": -1
     },
     "coreyhaines31/marketingskills/copy-editing": {
       "id": "coreyhaines31/marketingskills/copy-editing",
@@ -5086,8 +5104,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/copy-editing/",
-      "weekly_installs": 5203,
-      "change_pct": -1
+      "weekly_installs": 5250,
+      "change_pct": 1
     },
     "coreyhaines31/marketingskills/copywriting": {
       "id": "coreyhaines31/marketingskills/copywriting",
@@ -5104,8 +5122,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/copywriting/",
-      "weekly_installs": 7876,
-      "change_pct": 0
+      "weekly_installs": 8040,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/cro": {
       "id": "coreyhaines31/marketingskills/cro",
@@ -5121,8 +5139,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/cro/",
-      "weekly_installs": 5630,
-      "change_pct": -3
+      "weekly_installs": 5709,
+      "change_pct": 1
     },
     "coreyhaines31/marketingskills/customer-research": {
       "id": "coreyhaines31/marketingskills/customer-research",
@@ -5136,8 +5154,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/customer-research/",
-      "weekly_installs": 4729,
-      "change_pct": -2
+      "weekly_installs": 4758,
+      "change_pct": 1
     },
     "coreyhaines31/marketingskills/directory-submissions": {
       "id": "coreyhaines31/marketingskills/directory-submissions",
@@ -5154,8 +5172,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/directory-submissions/",
-      "weekly_installs": 4094,
-      "change_pct": -4
+      "weekly_installs": 4171,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/emails": {
       "id": "coreyhaines31/marketingskills/emails",
@@ -5172,8 +5190,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/emails/",
-      "weekly_installs": 4419,
-      "change_pct": -3
+      "weekly_installs": 4530,
+      "change_pct": 3
     },
     "coreyhaines31/marketingskills/events": {
       "id": "coreyhaines31/marketingskills/events",
@@ -5205,8 +5223,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/free-tools/",
-      "weekly_installs": 4109,
-      "change_pct": -3
+      "weekly_installs": 4189,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/image": {
       "id": "coreyhaines31/marketingskills/image",
@@ -5222,8 +5240,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/image/",
-      "weekly_installs": 4255,
-      "change_pct": -4
+      "weekly_installs": 4341,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/launch": {
       "id": "coreyhaines31/marketingskills/launch",
@@ -5239,8 +5257,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/launch/",
-      "weekly_installs": 4497,
-      "change_pct": -4
+      "weekly_installs": 4623,
+      "change_pct": 3
     },
     "coreyhaines31/marketingskills/lead-magnets": {
       "id": "coreyhaines31/marketingskills/lead-magnets",
@@ -5256,8 +5274,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/lead-magnets/",
-      "weekly_installs": 4309,
-      "change_pct": -3
+      "weekly_installs": 4338,
+      "change_pct": 1
     },
     "coreyhaines31/marketingskills/marketing-ideas": {
       "id": "coreyhaines31/marketingskills/marketing-ideas",
@@ -5273,8 +5291,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/marketing-ideas/",
-      "weekly_installs": 4479,
-      "change_pct": -3
+      "weekly_installs": 4569,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/marketing-loops": {
       "id": "coreyhaines31/marketingskills/marketing-loops",
@@ -5305,8 +5323,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/marketing-plan/",
-      "weekly_installs": 4576,
-      "change_pct": -3
+      "weekly_installs": 4661,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/marketing-psychology": {
       "id": "coreyhaines31/marketingskills/marketing-psychology",
@@ -5322,8 +5340,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/marketing-psychology/",
-      "weekly_installs": 5533,
-      "change_pct": -1
+      "weekly_installs": 5621,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/offers": {
       "id": "coreyhaines31/marketingskills/offers",
@@ -5337,8 +5355,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/offers/",
-      "weekly_installs": 4862,
-      "change_pct": -4
+      "weekly_installs": 4886,
+      "change_pct": 0
     },
     "coreyhaines31/marketingskills/onboarding": {
       "id": "coreyhaines31/marketingskills/onboarding",
@@ -5352,8 +5370,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/onboarding/",
-      "weekly_installs": 4248,
-      "change_pct": -4
+      "weekly_installs": 4365,
+      "change_pct": 3
     },
     "coreyhaines31/marketingskills/paywalls": {
       "id": "coreyhaines31/marketingskills/paywalls",
@@ -5369,8 +5387,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/paywalls/",
-      "weekly_installs": 4137,
-      "change_pct": -3
+      "weekly_installs": 4218,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/popups": {
       "id": "coreyhaines31/marketingskills/popups",
@@ -5386,8 +5404,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/popups/",
-      "weekly_installs": 4100,
-      "change_pct": -3
+      "weekly_installs": 4163,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/pricing": {
       "id": "coreyhaines31/marketingskills/pricing",
@@ -5401,8 +5419,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/pricing/",
-      "weekly_installs": 5268,
-      "change_pct": 0
+      "weekly_installs": 5158,
+      "change_pct": -2
     },
     "coreyhaines31/marketingskills/product-marketing": {
       "id": "coreyhaines31/marketingskills/product-marketing",
@@ -5418,8 +5436,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/product-marketing/",
-      "weekly_installs": 5094,
-      "change_pct": -3
+      "weekly_installs": 5216,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/programmatic-seo": {
       "id": "coreyhaines31/marketingskills/programmatic-seo",
@@ -5435,8 +5453,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/programmatic-seo/",
-      "weekly_installs": 4577,
-      "change_pct": -3
+      "weekly_installs": 4724,
+      "change_pct": 3
     },
     "coreyhaines31/marketingskills/prospecting": {
       "id": "coreyhaines31/marketingskills/prospecting",
@@ -5452,8 +5470,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/prospecting/",
-      "weekly_installs": 4483,
-      "change_pct": -2
+      "weekly_installs": 4492,
+      "change_pct": 0
     },
     "coreyhaines31/marketingskills/public-relations": {
       "id": "coreyhaines31/marketingskills/public-relations",
@@ -5484,8 +5502,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/referrals/",
-      "weekly_installs": 4230,
-      "change_pct": -4
+      "weekly_installs": 4339,
+      "change_pct": 3
     },
     "coreyhaines31/marketingskills/revops": {
       "id": "coreyhaines31/marketingskills/revops",
@@ -5502,8 +5520,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/revops/",
-      "weekly_installs": 4097,
-      "change_pct": -2
+      "weekly_installs": 4162,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/sales-enablement": {
       "id": "coreyhaines31/marketingskills/sales-enablement",
@@ -5519,8 +5537,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/sales-enablement/",
-      "weekly_installs": 4466,
-      "change_pct": -3
+      "weekly_installs": 4549,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/schema": {
       "id": "coreyhaines31/marketingskills/schema",
@@ -5536,8 +5554,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/schema/",
-      "weekly_installs": 4963,
-      "change_pct": -3
+      "weekly_installs": 5101,
+      "change_pct": 3
     },
     "coreyhaines31/marketingskills/seo-audit": {
       "id": "coreyhaines31/marketingskills/seo-audit",
@@ -5553,8 +5571,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/seo-audit/",
-      "weekly_installs": 7343,
-      "change_pct": -1
+      "weekly_installs": 7226,
+      "change_pct": -2
     },
     "coreyhaines31/marketingskills/signup": {
       "id": "coreyhaines31/marketingskills/signup",
@@ -5570,8 +5588,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/signup/",
-      "weekly_installs": 4148,
-      "change_pct": -3
+      "weekly_installs": 4227,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/site-architecture": {
       "id": "coreyhaines31/marketingskills/site-architecture",
@@ -5585,8 +5603,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/site-architecture/",
-      "weekly_installs": 4637,
-      "change_pct": -2
+      "weekly_installs": 4721,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/sms": {
       "id": "coreyhaines31/marketingskills/sms",
@@ -5602,8 +5620,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/sms/",
-      "weekly_installs": 4055,
-      "change_pct": -4
+      "weekly_installs": 4132,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/social": {
       "id": "coreyhaines31/marketingskills/social",
@@ -5619,8 +5637,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/social/",
-      "weekly_installs": 5684,
-      "change_pct": -4
+      "weekly_installs": 5796,
+      "change_pct": 2
     },
     "coreyhaines31/marketingskills/video": {
       "id": "coreyhaines31/marketingskills/video",
@@ -5634,8 +5652,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/coreyhaines31/marketingskills/video/",
-      "weekly_installs": 4531,
-      "change_pct": -4
+      "weekly_installs": 4593,
+      "change_pct": 1
     },
     "costory-io/finops-skills/ai-coding-spend-per-developer": {
       "id": "costory-io/finops-skills/ai-coding-spend-per-developer",
@@ -5819,21 +5837,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/danjdewhurst/story-skills/editorial-review/"
     },
-    "danjdewhurst/story-skills/feedback-triage": {
-      "id": "danjdewhurst/story-skills/feedback-triage",
-      "name": "feedback-triage",
-      "repo": "danjdewhurst/story-skills",
-      "description": "This skill should be used when the user asks to \"process beta reader feedback\", \"alpha reader feedback\", \"feedback round\", \"synthesize reader feedback\", \"reader notes\", \"beta feedback\", \"reader readiness check\", \"review ",
-      "score": 97,
-      "grade": "A",
-      "category": "writing-content",
-      "topics": [
-        "books-publishing"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/danjdewhurst/story-skills/feedback-triage/"
-    },
     "danjdewhurst/story-skills/line-editing": {
       "id": "danjdewhurst/story-skills/line-editing",
       "name": "line-editing",
@@ -5864,6 +5867,21 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/danjdewhurst/story-skills/plot-structure/"
+    },
+    "danjdewhurst/story-skills/publishing": {
+      "id": "danjdewhurst/story-skills/publishing",
+      "name": "publishing",
+      "repo": "danjdewhurst/story-skills",
+      "description": "This skill should be used when the user asks to \"self-publish\", \"publish my book\", \"ISBN\", \"copyright page\", \"book metadata\", \"BISAC\", \"keywords\", \"KDP\", \"IngramSpark\", \"Draft2Digital\", \"go wide\", \"Kindle Unlimited\", \"pr",
+      "score": 97,
+      "grade": "A",
+      "category": "writing-content",
+      "topics": [
+        "books-publishing"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/danjdewhurst/story-skills/publishing/"
     },
     "danjdewhurst/story-skills/series-continuity": {
       "id": "danjdewhurst/story-skills/series-continuity",
@@ -6355,8 +6373,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/expo/skills/expo-dev-client/",
-      "weekly_installs": 1520,
-      "change_pct": -19
+      "weekly_installs": 1691,
+      "change_pct": 11
     },
     "expo/skills/expo-migrate-module": {
       "id": "expo/skills/expo-migrate-module",
@@ -7546,23 +7564,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/google/skills/gke-app-onboarding/"
     },
-    "google/skills/gke-backup-dr": {
-      "id": "google/skills/gke-backup-dr",
-      "name": "gke-backup-dr",
-      "repo": "google/skills",
-      "description": "Configures Backup for GKE: the BackupRestore cluster addon, BackupPlan and RestorePlan resources, restore workflows, and CMEK-encrypted backups. Use for backup policies, disaster recovery, or GKE cluster restores. Don't ",
-      "score": 94,
-      "grade": "A",
-      "category": "devops-cloud",
-      "topics": [
-        "kubernetes",
-        "google-cloud",
-        "incident-response"
-      ],
-      "license": "Apache-2.0",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/google/skills/#gke-backup-dr"
-    },
     "google/skills/gke-cost-analysis": {
       "id": "google/skills/gke-cost-analysis",
       "name": "gke-cost-analysis",
@@ -7579,6 +7580,23 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/google/skills/gke-cost-analysis/"
+    },
+    "google/skills/gke-reliability": {
+      "id": "google/skills/gke-reliability",
+      "name": "gke-reliability",
+      "repo": "google/skills",
+      "description": "Improves GKE workload reliability, using PDBs, health probes, and topology spread constraints. Use when configuring GKE workload reliability, setting up PDBs, or configuring GKE health probes (liveness, readiness, startu",
+      "score": 94,
+      "grade": "A",
+      "category": "devops-cloud",
+      "topics": [
+        "kubernetes",
+        "google-cloud",
+        "incident-response"
+      ],
+      "license": "Apache-2.0",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/google/skills/#gke-reliability"
     },
     "google/skills/gke-upgrades": {
       "id": "google/skills/gke-upgrades",
@@ -7838,21 +7856,6 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/google/skills/#sign-in-with-google-web"
-    },
-    "googleworkspace/cli/gws-drive": {
-      "id": "googleworkspace/cli/gws-drive",
-      "name": "gws-drive",
-      "repo": "googleworkspace/cli",
-      "description": "Google Drive: Manage files, folders, and shared drives.",
-      "score": 82,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "Apache-2.0",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/googleworkspace/cli/gws-drive/",
-      "weekly_installs": 1089,
-      "change_pct": -3
     },
     "googleworkspace/cli/persona-event-coordinator": {
       "id": "googleworkspace/cli/persona-event-coordinator",
@@ -8441,8 +8444,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/embedded-captions/",
-      "weekly_installs": 124,
-      "change_pct": 5
+      "weekly_installs": 114,
+      "change_pct": -8
     },
     "heygen-com/hyperframes/faceless-explainer": {
       "id": "heygen-com/hyperframes/faceless-explainer",
@@ -8456,8 +8459,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/faceless-explainer/",
-      "weekly_installs": 129,
-      "change_pct": 2
+      "weekly_installs": 122,
+      "change_pct": -5
     },
     "heygen-com/hyperframes/figma": {
       "id": "heygen-com/hyperframes/figma",
@@ -8473,8 +8476,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/figma/",
-      "weekly_installs": 37329,
-      "change_pct": 10
+      "weekly_installs": 29803,
+      "change_pct": -20
     },
     "heygen-com/hyperframes/general-video": {
       "id": "heygen-com/hyperframes/general-video",
@@ -8490,8 +8493,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/general-video/",
-      "weekly_installs": 123,
-      "change_pct": -2
+      "weekly_installs": 115,
+      "change_pct": -7
     },
     "heygen-com/hyperframes/hyperframes": {
       "id": "heygen-com/hyperframes/hyperframes",
@@ -8507,8 +8510,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/hyperframes/",
-      "weekly_installs": 93639,
-      "change_pct": -4
+      "weekly_installs": 86351,
+      "change_pct": -8
     },
     "heygen-com/hyperframes/hyperframes-animation": {
       "id": "heygen-com/hyperframes/hyperframes-animation",
@@ -8524,8 +8527,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/hyperframes-animation/",
-      "weekly_installs": 130,
-      "change_pct": 7
+      "weekly_installs": 119,
+      "change_pct": -8
     },
     "heygen-com/hyperframes/hyperframes-audio": {
       "id": "heygen-com/hyperframes/hyperframes-audio",
@@ -8542,8 +8545,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/hyperframes-audio/",
-      "weekly_installs": 123,
-      "change_pct": 3
+      "weekly_installs": 114,
+      "change_pct": -7
     },
     "heygen-com/hyperframes/hyperframes-cli": {
       "id": "heygen-com/hyperframes/hyperframes-cli",
@@ -8557,8 +8560,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/hyperframes-cli/",
-      "weekly_installs": 90542,
-      "change_pct": -5
+      "weekly_installs": 84467,
+      "change_pct": -7
     },
     "heygen-com/hyperframes/hyperframes-core": {
       "id": "heygen-com/hyperframes/hyperframes-core",
@@ -8574,8 +8577,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/hyperframes-core/",
-      "weekly_installs": 128,
-      "change_pct": 6
+      "weekly_installs": 114,
+      "change_pct": -11
     },
     "heygen-com/hyperframes/hyperframes-creative": {
       "id": "heygen-com/hyperframes/hyperframes-creative",
@@ -8591,8 +8594,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/hyperframes-creative/",
-      "weekly_installs": 124,
-      "change_pct": 2
+      "weekly_installs": 116,
+      "change_pct": -6
     },
     "heygen-com/hyperframes/hyperframes-keyframes": {
       "id": "heygen-com/hyperframes/hyperframes-keyframes",
@@ -8608,8 +8611,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/hyperframes-keyframes/",
-      "weekly_installs": 122,
-      "change_pct": 3
+      "weekly_installs": 114,
+      "change_pct": -7
     },
     "heygen-com/hyperframes/hyperframes-registry": {
       "id": "heygen-com/hyperframes/hyperframes-registry",
@@ -8623,8 +8626,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/hyperframes-registry/",
-      "weekly_installs": 89429,
-      "change_pct": -4
+      "weekly_installs": 81612,
+      "change_pct": -9
     },
     "heygen-com/hyperframes/hyperframes-studio": {
       "id": "heygen-com/hyperframes/hyperframes-studio",
@@ -8638,8 +8641,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/hyperframes-studio/",
-      "weekly_installs": 125,
-      "change_pct": 8
+      "weekly_installs": 113,
+      "change_pct": -10
     },
     "heygen-com/hyperframes/media-use": {
       "id": "heygen-com/hyperframes/media-use",
@@ -8655,8 +8658,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/media-use/",
-      "weekly_installs": 91832,
-      "change_pct": -5
+      "weekly_installs": 83918,
+      "change_pct": -9
     },
     "heygen-com/hyperframes/motion-graphics": {
       "id": "heygen-com/hyperframes/motion-graphics",
@@ -8672,8 +8675,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/motion-graphics/",
-      "weekly_installs": 124,
-      "change_pct": 5
+      "weekly_installs": 117,
+      "change_pct": -6
     },
     "heygen-com/hyperframes/music-to-video": {
       "id": "heygen-com/hyperframes/music-to-video",
@@ -8689,8 +8692,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/music-to-video/",
-      "weekly_installs": 122,
-      "change_pct": 4
+      "weekly_installs": 113,
+      "change_pct": -7
     },
     "heygen-com/hyperframes/pr-to-video": {
       "id": "heygen-com/hyperframes/pr-to-video",
@@ -8706,8 +8709,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/pr-to-video/",
-      "weekly_installs": 120,
-      "change_pct": 4
+      "weekly_installs": 113,
+      "change_pct": -6
     },
     "heygen-com/hyperframes/product-launch-video": {
       "id": "heygen-com/hyperframes/product-launch-video",
@@ -8724,8 +8727,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/product-launch-video/",
-      "weekly_installs": 122,
-      "change_pct": 6
+      "weekly_installs": 117,
+      "change_pct": -4
     },
     "heygen-com/hyperframes/remotion-to-hyperframes": {
       "id": "heygen-com/hyperframes/remotion-to-hyperframes",
@@ -8741,8 +8744,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/remotion-to-hyperframes/",
-      "weekly_installs": 37960,
-      "change_pct": 7
+      "weekly_installs": 30651,
+      "change_pct": -19
     },
     "heygen-com/hyperframes/talking-head-recut": {
       "id": "heygen-com/hyperframes/talking-head-recut",
@@ -8759,8 +8762,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/heygen-com/hyperframes/talking-head-recut/",
-      "weekly_installs": 122,
-      "change_pct": 5
+      "weekly_installs": 113,
+      "change_pct": -7
     },
     "huggingface/skills/huggingface-community-evals": {
       "id": "huggingface/skills/huggingface-community-evals",
@@ -9862,8 +9865,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/leonxlnx/taste-skill/brandkit/",
-      "weekly_installs": 17,
-      "change_pct": -26
+      "weekly_installs": 30,
+      "change_pct": 76
     },
     "leonxlnx/taste-skill/imagegen-frontend-mobile": {
       "id": "leonxlnx/taste-skill/imagegen-frontend-mobile",
@@ -9877,8 +9880,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/leonxlnx/taste-skill/imagegen-frontend-mobile/",
-      "weekly_installs": 8,
-      "change_pct": -11
+      "weekly_installs": 18,
+      "change_pct": 125
     },
     "leonxlnx/taste-skill/imagegen-frontend-web": {
       "id": "leonxlnx/taste-skill/imagegen-frontend-web",
@@ -9892,8 +9895,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/leonxlnx/taste-skill/imagegen-frontend-web/",
-      "weekly_installs": 7,
-      "change_pct": -12
+      "weekly_installs": 17,
+      "change_pct": 143
     },
     "mailtrap/mailtrap-skills/converting-email-templates": {
       "id": "mailtrap/mailtrap-skills/converting-email-templates",
@@ -9938,8 +9941,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/ask-matt/",
-      "weekly_installs": 23899,
-      "change_pct": 5
+      "weekly_installs": 22162,
+      "change_pct": -7
     },
     "mattpocock/skills/code-review": {
       "id": "mattpocock/skills/code-review",
@@ -9955,8 +9958,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/code-review/",
-      "weekly_installs": 29019,
-      "change_pct": 6
+      "weekly_installs": 27705,
+      "change_pct": -5
     },
     "mattpocock/skills/codebase-design": {
       "id": "mattpocock/skills/codebase-design",
@@ -9970,8 +9973,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/codebase-design/",
-      "weekly_installs": 29314,
-      "change_pct": 6
+      "weekly_installs": 27150,
+      "change_pct": -7
     },
     "mattpocock/skills/diagnosing-bugs": {
       "id": "mattpocock/skills/diagnosing-bugs",
@@ -9985,8 +9988,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/diagnosing-bugs/",
-      "weekly_installs": 27618,
-      "change_pct": 5
+      "weekly_installs": 25884,
+      "change_pct": -6
     },
     "mattpocock/skills/domain-modeling": {
       "id": "mattpocock/skills/domain-modeling",
@@ -10000,8 +10003,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/domain-modeling/",
-      "weekly_installs": 32854,
-      "change_pct": 9
+      "weekly_installs": 31425,
+      "change_pct": -4
     },
     "mattpocock/skills/git-guardrails-claude-code": {
       "id": "mattpocock/skills/git-guardrails-claude-code",
@@ -10019,8 +10022,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/git-guardrails-claude-code/",
-      "weekly_installs": 16703,
-      "change_pct": 3
+      "weekly_installs": 15628,
+      "change_pct": -6
     },
     "mattpocock/skills/grill-me": {
       "id": "mattpocock/skills/grill-me",
@@ -10034,8 +10037,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/grill-me/",
-      "weekly_installs": 39604,
-      "change_pct": 4
+      "weekly_installs": 38332,
+      "change_pct": -3
     },
     "mattpocock/skills/grill-with-docs": {
       "id": "mattpocock/skills/grill-with-docs",
@@ -10049,8 +10052,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/grill-with-docs/",
-      "weekly_installs": 31666,
-      "change_pct": 7
+      "weekly_installs": 30173,
+      "change_pct": -5
     },
     "mattpocock/skills/grilling": {
       "id": "mattpocock/skills/grilling",
@@ -10064,8 +10067,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/grilling/",
-      "weekly_installs": 42098,
-      "change_pct": 7
+      "weekly_installs": 40707,
+      "change_pct": -3
     },
     "mattpocock/skills/handoff": {
       "id": "mattpocock/skills/handoff",
@@ -10081,8 +10084,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/handoff/",
-      "weekly_installs": 27151,
-      "change_pct": 4
+      "weekly_installs": 27060,
+      "change_pct": 0
     },
     "mattpocock/skills/improve-codebase-architecture": {
       "id": "mattpocock/skills/improve-codebase-architecture",
@@ -10098,8 +10101,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/improve-codebase-architecture/",
-      "weekly_installs": 27832,
-      "change_pct": 5
+      "weekly_installs": 26920,
+      "change_pct": -3
     },
     "mattpocock/skills/migrate-to-shoehorn": {
       "id": "mattpocock/skills/migrate-to-shoehorn",
@@ -10115,8 +10118,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/migrate-to-shoehorn/",
-      "weekly_installs": 16350,
-      "change_pct": 3
+      "weekly_installs": 15377,
+      "change_pct": -6
     },
     "mattpocock/skills/pr": {
       "id": "mattpocock/skills/pr",
@@ -10132,8 +10135,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/pr/",
-      "weekly_installs": 23466,
-      "change_pct": 5
+      "weekly_installs": 22494,
+      "change_pct": -4
     },
     "mattpocock/skills/prototype": {
       "id": "mattpocock/skills/prototype",
@@ -10147,8 +10150,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/prototype/",
-      "weekly_installs": 27248,
-      "change_pct": 6
+      "weekly_installs": 26576,
+      "change_pct": -2
     },
     "mattpocock/skills/research": {
       "id": "mattpocock/skills/research",
@@ -10164,8 +10167,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/research/",
-      "weekly_installs": 26395,
-      "change_pct": 6
+      "weekly_installs": 24487,
+      "change_pct": -7
     },
     "mattpocock/skills/scaffold-exercises": {
       "id": "mattpocock/skills/scaffold-exercises",
@@ -10179,8 +10182,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/scaffold-exercises/",
-      "weekly_installs": 16430,
-      "change_pct": 4
+      "weekly_installs": 15434,
+      "change_pct": -6
     },
     "mattpocock/skills/setup-matt-pocock-skills": {
       "id": "mattpocock/skills/setup-matt-pocock-skills",
@@ -10194,8 +10197,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/setup-matt-pocock-skills/",
-      "weekly_installs": 26697,
-      "change_pct": 3
+      "weekly_installs": 24974,
+      "change_pct": -6
     },
     "mattpocock/skills/setup-pre-commit": {
       "id": "mattpocock/skills/setup-pre-commit",
@@ -10214,8 +10217,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/setup-pre-commit/",
-      "weekly_installs": 16708,
-      "change_pct": 4
+      "weekly_installs": 15656,
+      "change_pct": -6
     },
     "mattpocock/skills/tdd": {
       "id": "mattpocock/skills/tdd",
@@ -10232,8 +10235,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/tdd/",
-      "weekly_installs": 28884,
-      "change_pct": 7
+      "weekly_installs": 27625,
+      "change_pct": -4
     },
     "mattpocock/skills/teach": {
       "id": "mattpocock/skills/teach",
@@ -10247,8 +10250,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/teach/",
-      "weekly_installs": 25211,
-      "change_pct": 3
+      "weekly_installs": 23386,
+      "change_pct": -7
     },
     "mattpocock/skills/to-questionnaire": {
       "id": "mattpocock/skills/to-questionnaire",
@@ -10262,8 +10265,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/to-questionnaire/",
-      "weekly_installs": 23828,
-      "change_pct": 7
+      "weekly_installs": 22190,
+      "change_pct": -7
     },
     "mattpocock/skills/to-spec": {
       "id": "mattpocock/skills/to-spec",
@@ -10277,8 +10280,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/to-spec/",
-      "weekly_installs": 27910,
-      "change_pct": 6
+      "weekly_installs": 26235,
+      "change_pct": -6
     },
     "mattpocock/skills/to-tickets": {
       "id": "mattpocock/skills/to-tickets",
@@ -10292,8 +10295,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/to-tickets/",
-      "weekly_installs": 27509,
-      "change_pct": 7
+      "weekly_installs": 25975,
+      "change_pct": -6
     },
     "mattpocock/skills/triage": {
       "id": "mattpocock/skills/triage",
@@ -10307,8 +10310,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/triage/",
-      "weekly_installs": 24524,
-      "change_pct": 5
+      "weekly_installs": 23538,
+      "change_pct": -4
     },
     "mattpocock/skills/wait-what": {
       "id": "mattpocock/skills/wait-what",
@@ -10322,8 +10325,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/wait-what/",
-      "weekly_installs": 23358,
-      "change_pct": 4
+      "weekly_installs": 21555,
+      "change_pct": -8
     },
     "mattpocock/skills/wayfinder": {
       "id": "mattpocock/skills/wayfinder",
@@ -10337,8 +10340,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/wayfinder/",
-      "weekly_installs": 25544,
-      "change_pct": 5
+      "weekly_installs": 23701,
+      "change_pct": -7
     },
     "mattpocock/skills/wizard": {
       "id": "mattpocock/skills/wizard",
@@ -10352,8 +10355,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/wizard/",
-      "weekly_installs": 22713,
-      "change_pct": 3
+      "weekly_installs": 21164,
+      "change_pct": -7
     },
     "mattpocock/skills/writing-for-agents": {
       "id": "mattpocock/skills/writing-for-agents",
@@ -10369,8 +10372,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mattpocock/skills/writing-for-agents/",
-      "weekly_installs": 27147,
-      "change_pct": 7
+      "weekly_installs": 25495,
+      "change_pct": -6
     },
     "mblode/agent-skills/agent-skills-creator": {
       "id": "mblode/agent-skills/agent-skills-creator",
@@ -10591,8 +10594,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mcollina/skills/fastify-best-practices/",
-      "weekly_installs": 5465,
-      "change_pct": -27
+      "weekly_installs": 5272,
+      "change_pct": -4
     },
     "mcollina/skills/node": {
       "id": "mcollina/skills/node",
@@ -10672,8 +10675,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/airunway-aks-setup/",
-      "weekly_installs": 22144,
-      "change_pct": -59
+      "weekly_installs": 34390,
+      "change_pct": 55
     },
     "microsoft/azure-skills/aks-troubleshooting": {
       "id": "microsoft/azure-skills/aks-troubleshooting",
@@ -10707,8 +10710,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/appinsights-instrumentation/",
-      "weekly_installs": 22145,
-      "change_pct": -59
+      "weekly_installs": 34397,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-ai": {
       "id": "microsoft/azure-skills/azure-ai",
@@ -10724,8 +10727,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-ai/",
-      "weekly_installs": 22185,
-      "change_pct": -59
+      "weekly_installs": 34423,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-aigateway": {
       "id": "microsoft/azure-skills/azure-aigateway",
@@ -10743,8 +10746,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-aigateway/",
-      "weekly_installs": 22144,
-      "change_pct": -59
+      "weekly_installs": 34390,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-app-onboard": {
       "id": "microsoft/azure-skills/azure-app-onboard",
@@ -10762,8 +10765,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-app-onboard/",
-      "weekly_installs": 22144,
-      "change_pct": -59
+      "weekly_installs": 34395,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-app-onboard-prereq": {
       "id": "microsoft/azure-skills/azure-app-onboard-prereq",
@@ -10780,8 +10783,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-app-onboard-prereq/",
-      "weekly_installs": 22145,
-      "change_pct": -59
+      "weekly_installs": 34394,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-cloud-migrate": {
       "id": "microsoft/azure-skills/azure-cloud-migrate",
@@ -10797,8 +10800,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-cloud-migrate/",
-      "weekly_installs": 22147,
-      "change_pct": -59
+      "weekly_installs": 34391,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-compliance": {
       "id": "microsoft/azure-skills/azure-compliance",
@@ -10815,8 +10818,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-compliance/",
-      "weekly_installs": 22153,
-      "change_pct": -59
+      "weekly_installs": 34406,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-compute": {
       "id": "microsoft/azure-skills/azure-compute",
@@ -10832,8 +10835,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-compute/",
-      "weekly_installs": 22148,
-      "change_pct": -59
+      "weekly_installs": 34395,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-deploy": {
       "id": "microsoft/azure-skills/azure-deploy",
@@ -10850,8 +10853,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-deploy/",
-      "weekly_installs": 22155,
-      "change_pct": -59
+      "weekly_installs": 34398,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-diagnostics": {
       "id": "microsoft/azure-skills/azure-diagnostics",
@@ -10867,8 +10870,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-diagnostics/",
-      "weekly_installs": 22168,
-      "change_pct": -59
+      "weekly_installs": 34415,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-enterprise-infra-planner": {
       "id": "microsoft/azure-skills/azure-enterprise-infra-planner",
@@ -10884,8 +10887,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-enterprise-infra-planner/",
-      "weekly_installs": 22151,
-      "change_pct": -59
+      "weekly_installs": 34398,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-kubernetes": {
       "id": "microsoft/azure-skills/azure-kubernetes",
@@ -10902,8 +10905,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-kubernetes/",
-      "weekly_installs": 22155,
-      "change_pct": -59
+      "weekly_installs": 34401,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-kusto": {
       "id": "microsoft/azure-skills/azure-kusto",
@@ -10919,8 +10922,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-kusto/",
-      "weekly_installs": 22144,
-      "change_pct": -59
+      "weekly_installs": 34393,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-messaging": {
       "id": "microsoft/azure-skills/azure-messaging",
@@ -10936,8 +10939,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-messaging/",
-      "weekly_installs": 22147,
-      "change_pct": -59
+      "weekly_installs": 34394,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-prepare": {
       "id": "microsoft/azure-skills/azure-prepare",
@@ -10955,8 +10958,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-prepare/",
-      "weekly_installs": 22156,
-      "change_pct": -59
+      "weekly_installs": 34401,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-quotas": {
       "id": "microsoft/azure-skills/azure-quotas",
@@ -10972,8 +10975,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-quotas/",
-      "weekly_installs": 22150,
-      "change_pct": -59
+      "weekly_installs": 34393,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-reliability": {
       "id": "microsoft/azure-skills/azure-reliability",
@@ -10990,8 +10993,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-reliability/",
-      "weekly_installs": 22146,
-      "change_pct": -59
+      "weekly_installs": 34392,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-resource-lookup": {
       "id": "microsoft/azure-skills/azure-resource-lookup",
@@ -11007,8 +11010,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-resource-lookup/",
-      "weekly_installs": 22149,
-      "change_pct": -59
+      "weekly_installs": 34402,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-resource-visualizer": {
       "id": "microsoft/azure-skills/azure-resource-visualizer",
@@ -11024,8 +11027,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-resource-visualizer/",
-      "weekly_installs": 22148,
-      "change_pct": -59
+      "weekly_installs": 34394,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-storage": {
       "id": "microsoft/azure-skills/azure-storage",
@@ -11041,8 +11044,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-storage/",
-      "weekly_installs": 22157,
-      "change_pct": -59
+      "weekly_installs": 34400,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-upgrade": {
       "id": "microsoft/azure-skills/azure-upgrade",
@@ -11058,8 +11061,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-upgrade/",
-      "weekly_installs": 22146,
-      "change_pct": -59
+      "weekly_installs": 34389,
+      "change_pct": 55
     },
     "microsoft/azure-skills/azure-validate": {
       "id": "microsoft/azure-skills/azure-validate",
@@ -11075,8 +11078,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/azure-validate/",
-      "weekly_installs": 22158,
-      "change_pct": -59
+      "weekly_installs": 34401,
+      "change_pct": 55
     },
     "microsoft/azure-skills/cost-analysis": {
       "id": "microsoft/azure-skills/cost-analysis",
@@ -11124,8 +11127,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/discover-azure-skills/",
-      "weekly_installs": 22146,
-      "change_pct": -59
+      "weekly_installs": 34389,
+      "change_pct": 55
     },
     "microsoft/azure-skills/entra-agent-id": {
       "id": "microsoft/azure-skills/entra-agent-id",
@@ -11142,8 +11145,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/entra-agent-id/",
-      "weekly_installs": 22146,
-      "change_pct": -59
+      "weekly_installs": 34395,
+      "change_pct": 55
     },
     "microsoft/azure-skills/entra-app-registration": {
       "id": "microsoft/azure-skills/entra-app-registration",
@@ -11160,8 +11163,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/entra-app-registration/",
-      "weekly_installs": 22159,
-      "change_pct": -59
+      "weekly_installs": 34409,
+      "change_pct": 55
     },
     "microsoft/azure-skills/microsoft-foundry": {
       "id": "microsoft/azure-skills/microsoft-foundry",
@@ -11177,8 +11180,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/microsoft-foundry/",
-      "weekly_installs": 22187,
-      "change_pct": -59
+      "weekly_installs": 34457,
+      "change_pct": 55
     },
     "microsoft/azure-skills/python-appservice-deploy": {
       "id": "microsoft/azure-skills/python-appservice-deploy",
@@ -11196,8 +11199,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/microsoft/azure-skills/python-appservice-deploy/",
-      "weekly_installs": 22150,
-      "change_pct": -59
+      "weekly_installs": 34398,
+      "change_pct": 55
     },
     "minimax-ai/skills/gif-sticker-maker": {
       "id": "minimax-ai/skills/gif-sticker-maker",
@@ -11355,8 +11358,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/neondatabase/agent-skills/neon/",
-      "weekly_installs": 5407,
-      "change_pct": -6
+      "weekly_installs": 5968,
+      "change_pct": 10
     },
     "neondatabase/agent-skills/neon-ai-gateway": {
       "id": "neondatabase/agent-skills/neon-ai-gateway",
@@ -11406,8 +11409,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/neondatabase/agent-skills/neon-postgres/",
-      "weekly_installs": 5419,
-      "change_pct": -6
+      "weekly_installs": 6074,
+      "change_pct": 12
     },
     "nextlevelbuilder/ui-ux-pro-max-skill/design": {
       "id": "nextlevelbuilder/ui-ux-pro-max-skill/design",
@@ -11455,8 +11458,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max/",
-      "weekly_installs": 14042,
-      "change_pct": 11
+      "weekly_installs": 14389,
+      "change_pct": 2
     },
     "nvidia/skills/digital-health-clinical-asr-build": {
       "id": "nvidia/skills/digital-health-clinical-asr-build",
@@ -11859,7 +11862,7 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/brainstorming/",
-      "weekly_installs": 8850,
+      "weekly_installs": 9075,
       "change_pct": 3
     },
     "obra/superpowers/dispatching-parallel-agents": {
@@ -11876,8 +11879,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/dispatching-parallel-agents/",
-      "weekly_installs": 6879,
-      "change_pct": 5
+      "weekly_installs": 7016,
+      "change_pct": 2
     },
     "obra/superpowers/executing-plans": {
       "id": "obra/superpowers/executing-plans",
@@ -11893,8 +11896,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/executing-plans/",
-      "weekly_installs": 7220,
-      "change_pct": 5
+      "weekly_installs": 7413,
+      "change_pct": 3
     },
     "obra/superpowers/finishing-a-development-branch": {
       "id": "obra/superpowers/finishing-a-development-branch",
@@ -11910,8 +11913,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/finishing-a-development-branch/",
-      "weekly_installs": 6772,
-      "change_pct": 5
+      "weekly_installs": 6970,
+      "change_pct": 3
     },
     "obra/superpowers/receiving-code-review": {
       "id": "obra/superpowers/receiving-code-review",
@@ -11927,8 +11930,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/receiving-code-review/",
-      "weekly_installs": 7144,
-      "change_pct": 6
+      "weekly_installs": 7272,
+      "change_pct": 2
     },
     "obra/superpowers/requesting-code-review": {
       "id": "obra/superpowers/requesting-code-review",
@@ -11944,8 +11947,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/requesting-code-review/",
-      "weekly_installs": 7503,
-      "change_pct": 7
+      "weekly_installs": 7591,
+      "change_pct": 1
     },
     "obra/superpowers/subagent-driven-development": {
       "id": "obra/superpowers/subagent-driven-development",
@@ -11961,8 +11964,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/subagent-driven-development/",
-      "weekly_installs": 7055,
-      "change_pct": 5
+      "weekly_installs": 7148,
+      "change_pct": 1
     },
     "obra/superpowers/systematic-debugging": {
       "id": "obra/superpowers/systematic-debugging",
@@ -11976,8 +11979,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/systematic-debugging/",
-      "weekly_installs": 9838,
-      "change_pct": 8
+      "weekly_installs": 10395,
+      "change_pct": 6
     },
     "obra/superpowers/test-driven-development": {
       "id": "obra/superpowers/test-driven-development",
@@ -11994,8 +11997,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/test-driven-development/",
-      "weekly_installs": 8002,
-      "change_pct": 6
+      "weekly_installs": 8145,
+      "change_pct": 2
     },
     "obra/superpowers/using-git-worktrees": {
       "id": "obra/superpowers/using-git-worktrees",
@@ -12011,7 +12014,7 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/using-git-worktrees/",
-      "weekly_installs": 6858,
+      "weekly_installs": 7099,
       "change_pct": 4
     },
     "obra/superpowers/using-superpowers": {
@@ -12028,7 +12031,7 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/using-superpowers/",
-      "weekly_installs": 6844,
+      "weekly_installs": 7166,
       "change_pct": 5
     },
     "obra/superpowers/verification-before-completion": {
@@ -12043,8 +12046,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/verification-before-completion/",
-      "weekly_installs": 8983,
-      "change_pct": 6
+      "weekly_installs": 9574,
+      "change_pct": 7
     },
     "obra/superpowers/writing-plans": {
       "id": "obra/superpowers/writing-plans",
@@ -12058,8 +12061,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/writing-plans/",
-      "weekly_installs": 7967,
-      "change_pct": 5
+      "weekly_installs": 8198,
+      "change_pct": 3
     },
     "obra/superpowers/writing-skills": {
       "id": "obra/superpowers/writing-skills",
@@ -12075,8 +12078,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/obra/superpowers/writing-skills/",
-      "weekly_installs": 6737,
-      "change_pct": 5
+      "weekly_installs": 6920,
+      "change_pct": 3
     },
     "openai/skills/figma-code-connect-components": {
       "id": "openai/skills/figma-code-connect-components",
@@ -12185,8 +12188,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/pbakaus/impeccable/impeccable/",
-      "weekly_installs": 17955,
-      "change_pct": 6
+      "weekly_installs": 19667,
+      "change_pct": 10
     },
     "phuryn/pm-skills/privacy-policy": {
       "id": "phuryn/pm-skills/privacy-policy",
@@ -12565,8 +12568,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/stripe/ai/stripe-best-practices/",
-      "weekly_installs": 1074,
-      "change_pct": -7
+      "weekly_installs": 1353,
+      "change_pct": 26
     },
     "stripe/ai/stripe-projects": {
       "id": "stripe/ai/stripe-projects",
@@ -12598,8 +12601,8 @@
       "license": "MIT",
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/supabase/agent-skills/supabase/",
-      "weekly_installs": 5753,
-      "change_pct": -7
+      "weekly_installs": 5731,
+      "change_pct": 0
     },
     "supabase/agent-skills/supabase-postgres-best-practices": {
       "id": "supabase/agent-skills/supabase-postgres-best-practices",
@@ -12616,8 +12619,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/supabase/agent-skills/supabase-postgres-best-practices/",
-      "weekly_installs": 7696,
-      "change_pct": -3
+      "weekly_installs": 8494,
+      "change_pct": 10
     },
     "tjboudreaux/cc-thinking-skills/thinking-thought-experiment": {
       "id": "tjboudreaux/cc-thinking-skills/thinking-thought-experiment",
@@ -12942,8 +12945,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/tt-a1i/archify/archify/",
-      "weekly_installs": 3093,
-      "change_pct": 26
+      "weekly_installs": 2971,
+      "change_pct": -4
     },
     "veniceai/skills/venice-audio-music": {
       "id": "veniceai/skills/venice-audio-music",
@@ -13023,8 +13026,8 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/vercel-labs/agent-browser/agent-browser/",
-      "weekly_installs": 120000,
-      "change_pct": 8
+      "weekly_installs": 120715,
+      "change_pct": 1
     },
     "vercel-labs/agent-skills/vercel-cli-with-tokens": {
       "id": "vercel-labs/agent-skills/vercel-cli-with-tokens",
@@ -13041,8 +13044,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/vercel-labs/agent-skills/vercel-cli-with-tokens/",
-      "weekly_installs": 6656,
-      "change_pct": -2
+      "weekly_installs": 7216,
+      "change_pct": 8
     },
     "vercel-labs/agent-skills/vercel-composition-patterns": {
       "id": "vercel-labs/agent-skills/vercel-composition-patterns",
@@ -13058,8 +13061,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/vercel-labs/agent-skills/vercel-composition-patterns/",
-      "weekly_installs": 12206,
-      "change_pct": 5
+      "weekly_installs": 13339,
+      "change_pct": 9
     },
     "vercel-labs/agent-skills/vercel-optimize": {
       "id": "vercel-labs/agent-skills/vercel-optimize",
@@ -13075,8 +13078,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/vercel-labs/agent-skills/vercel-optimize/",
-      "weekly_installs": 7005,
-      "change_pct": -1
+      "weekly_installs": 7511,
+      "change_pct": 7
     },
     "vercel-labs/agent-skills/vercel-react-best-practices": {
       "id": "vercel-labs/agent-skills/vercel-react-best-practices",
@@ -13092,8 +13095,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/vercel-labs/agent-skills/vercel-react-best-practices/",
-      "weekly_installs": 20421,
-      "change_pct": -4
+      "weekly_installs": 21834,
+      "change_pct": 7
     },
     "vercel-labs/agent-skills/vercel-react-native-skills": {
       "id": "vercel-labs/agent-skills/vercel-react-native-skills",
@@ -13109,8 +13112,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/vercel-labs/agent-skills/vercel-react-native-skills/",
-      "weekly_installs": 7823,
-      "change_pct": -3
+      "weekly_installs": 8353,
+      "change_pct": 7
     },
     "vercel-labs/agent-skills/vercel-react-view-transitions": {
       "id": "vercel-labs/agent-skills/vercel-react-view-transitions",
@@ -13126,7 +13129,7 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/vercel-labs/agent-skills/vercel-react-view-transitions/",
-      "weekly_installs": 8242,
+      "weekly_installs": 8506,
       "change_pct": 3
     },
     "vercel-labs/agent-skills/writing-guidelines": {
@@ -13144,8 +13147,8 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/vercel-labs/agent-skills/writing-guidelines/",
-      "weekly_installs": 7306,
-      "change_pct": -1
+      "weekly_installs": 7641,
+      "change_pct": 5
     },
     "vercel-labs/skills/find-skills": {
       "id": "vercel-labs/skills/find-skills",
@@ -13161,7 +13164,7 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/vercel-labs/skills/find-skills/",
-      "weekly_installs": 108632,
+      "weekly_installs": 104479,
       "change_pct": -4
     },
     "wondelai/skills/contagious": {

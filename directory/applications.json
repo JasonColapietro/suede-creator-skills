@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "applications": [
+    {
+      "issue": 542,
+      "applicant": "johnxie",
+      "repo": "taskade/skills",
+      "scope_version": "853fd091dbd31819dde2f23d8f5513fe666effa958e611a60107faadf5c00813",
+      "kind": "skill",
+      "scope": "all",
+      "applied_at": "2026-12-12T14:21:54Z",
+      "issue_state": "open"
+    },
     {
       "issue": 537,
       "applicant": "jianpingliu",
