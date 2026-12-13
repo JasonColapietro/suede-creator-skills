@@ -126,3 +126,12 @@ test('the three direct applicants have their approved editorial placement, indep
     assert.equal(result.review,`directory/reviews/2026-11-10-${id}.md`);
   }
 });
+test('an application issue GitHub no longer serves keeps its place; any other drop still stops the sync', async () => {
+  const { importApplications, mergeApplicationHistory } = await getModule();
+  const current = importApplications([issue()]);
+  const removed = { ...current[0], issue: 9, applied_at: '2026-11-01T00:00:00Z', issue_state: 'closed' };
+  const previous = { applications: [current[0], removed] };
+  assert.deepEqual(mergeApplicationHistory(previous, current, n => n === 9).map(a => a.issue), [11, 9]);
+  assert.throws(() => mergeApplicationHistory(previous, current, () => false), /would shrink \(#9\)/);
+  assert.throws(() => mergeApplicationHistory(previous, [], () => true), /would shrink/);
+});
