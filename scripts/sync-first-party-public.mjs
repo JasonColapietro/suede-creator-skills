@@ -98,6 +98,32 @@ export function syncFirstPartyPublic(root = ROOT, { check = false } = {}) {
     });
   }
   changes.set('docs/skills/index.html', index);
+
+  // These two indexes share the skill names, but their descriptions and links are editorial.
+  const labels = new Map([...sources].map(([name, { displayName }]) => [
+    'https://skills.suedeai.ai/skills/' + name + '.html', displayName,
+  ]));
+  const llms = read('docs/llms.txt').replace(/^- \[[^\]\n]*\]\(([^)\n]+)\)/gm, (line, url) => {
+    const label = labels.get(url);
+    return label ? '- [' + label + '](' + url + ')' : line;
+  });
+  changes.set('docs/llms.txt', llms);
+  const home = read('docs/index.html').replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (block, json) => {
+    const data = JSON.parse(json);
+    let changed = false;
+    for (const node of data['@graph'] || []) {
+      if (node['@type'] !== 'ItemList') continue;
+      for (const item of node.itemListElement) {
+        const label = labels.get(item.url);
+        if (!label || item.name === label) continue;
+        item.name = label;
+        changed = true;
+      }
+    }
+    if (!changed) return block;
+    return block.replace(json.trim(), () => JSON.stringify(data, null, 2).replaceAll('<', '\\u003c'));
+  });
+  changes.set('docs/index.html', home);
   const stale = [...changes].filter(([relative, content]) => read(relative) !== content);
   if (!check) for (const [relative, content] of stale) fs.writeFileSync(path.join(root, relative), content);
   return stale.map(([relative]) => relative);
