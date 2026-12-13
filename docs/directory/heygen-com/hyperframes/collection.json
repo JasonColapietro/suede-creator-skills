@@ -17,7 +17,7 @@
       "description": "Add captions or subtitles to an existing single-subject talking-head video without editing the footage. Use for plain verbatim captions, cinematic captions embedded behind the subject, VFX captions, “炸/特效/酷炫字幕,” or a named identity from the 35-style catalog. Route by visual identity, not by backend engine. The quiet `anchor` rail is the default; embed every word only when the user explicitly wants a fully cinematic treatment. The workflow runs locally end to end, including transcription and subject matting; split multi-shot footage before applying it.",
       "category": "writing-content",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -110,10 +110,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/embedded-captions/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/embedded-captions/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/embedded-captions",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/embedded-captions",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/embedded-captions",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/embedded-captions/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -122,7 +124,7 @@
       "description": "Turn arbitrary text — an article, notes, a topic, a brief — into a faceless explainer video: there is no site or footage to capture, so the visuals are invented per scene (typography, abstract graphics, diagrams, data-viz). Use for topic explainers, concept breakdowns, how-tos, listicles. Not a video built from a website (/product-launch-video — promo or tour). Unclear → /hyperframes.",
       "category": "media-creative",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -215,10 +217,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/faceless-explainer/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/faceless-explainer/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/faceless-explainer",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/faceless-explainer",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/faceless-explainer",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/faceless-explainer/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -332,7 +336,7 @@
       "description": "Author or edit a custom HyperFrames composition when no specialized workflow fits, or when BRIEF.md sets flow: companion. Use for longer or multi-scene pieces, brand and sizzle reels, montages, static loops, static title cards, footage remixes, and freeform builds. Use motion-graphics instead for a short unnarrated motion-first unit, including an animated title. Route fresh creation through hyperframes before using this skill.",
       "category": "media-creative",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -425,10 +429,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/general-video/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/general-video/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/general-video",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/general-video",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/general-video",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/general-video/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -542,7 +548,7 @@
       "description": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (GSAP default, plus Lottie, Three.js, Anime.js, CSS keyframes, Web Animations API, TypeGPU). Use for any motion or animation task: pick 2-4 rules and compose, or load a blueprint, or look up runtime-specific API (e.g. GSAP eases / Lottie player / Three.js mixer). Also covers auditing an existing composition's choreography (animation map) and 24 named text-animation effects. HyperFrames-native: single paused timeline, seek-safe, deterministic.",
       "category": "frontend-design",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -635,10 +641,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-animation/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-animation/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-animation",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/hyperframes-animation",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-animation",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-animation/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -647,7 +655,7 @@
       "description": "Use when audio already placed in a HyperFrames composition needs to be mixed: fade-in/fade-out, crossfade, track gain or volume, volume automation, ducking, a music bed that fights a voiceover (voiceover carve), effects on a track (EQ, compressor, limiter, gate, saturation, delay, reverb, chorus, phaser, bitcrush), automation envelopes drawn on a track's volume or any effect parameter, or one submix bus carrying a chain, a fader and an automation clock for several tracks at once (`<hf-audio-group>`). Don't use for sourcing or generating audio — finding BGM, SFX, or making a voiceover is `/media-use`. Don't use for clip timing or track layout, which is `/hyperframes-core`.",
       "category": "media-creative",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -740,10 +748,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-audio/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-audio/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-audio",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/hyperframes-audio",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-audio",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-audio/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -857,7 +867,7 @@
       "description": "The HyperFrames composition contract — build one renderable project. Use for composition structure, the `data-*` timing attributes, `class=\"clip\"`, tracks, sub-compositions, variables, framework-owned media playback, deterministic-render rules, and validation. Read before writing composition HTML.",
       "category": "writing-content",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -950,10 +960,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-core/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-core/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-core",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/hyperframes-core",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-core",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-core/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -962,7 +974,7 @@
       "description": "Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, narration, beat planning, audio-reactive visuals, composition patterns, and brand / style decisions. For atomic motion patterns and scene blueprints, use `hyperframes-animation`.",
       "category": "frontend-design",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1055,10 +1067,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-creative/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-creative/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-creative",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/hyperframes-creative",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-creative",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-creative/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1067,7 +1081,7 @@
       "description": "Use when a HyperFrames composition needs a punch-in, punch-out, zoom, reframe, Ken Burns treatment, camera move, visual match/whip handoff, or other seek-safe 2D/3D keyframes; also for GSAP, CSS keyframes, Anime.js, WAAPI, FLIP, paths, masks, SVG morph/draw, text trails, 3D depth, or `hyperframes keyframes` diagnostics. Don't use for broad scene strategy, brand design, media sourcing, captions, or general video planning.",
       "category": "frontend-design",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1160,10 +1174,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-keyframes/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-keyframes/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-keyframes",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/hyperframes-keyframes",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-keyframes",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-keyframes/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1277,7 +1293,7 @@
       "description": "Use when working with a person on a HyperFrames project in Studio: first, whether their message asks for a change at all (questions, loose ideas and \"don't change anything\" get an answer and a plan, not an edit); for a new film, the plan, storyboard and build order that the HyperFrames launch films follow; and how the timeline should be laid out so it reads well (one caption track, one element kind per track, every scene a sub-composition) and where captions and key content may sit (safe zones). Don't use for how to perform an individual edit (split, trim, retime, volume, copy, swap): that is `creator-editing-recipes.md` in `/hyperframes-core`.",
       "category": "writing-content",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1370,10 +1386,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-studio/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/hyperframes-studio/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-studio",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/hyperframes-studio",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-studio",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-studio/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1487,7 +1505,7 @@
       "description": "Use when creating a short, design-led motion graphic where motion is the message — kinetic typography, stat count-up, chart/data-viz hit, logo sting / brand lockup, lower-third / callout / social overlay, animated map (highlight regions, connect places, zoom to a location), animated tweet / news-article / headline, webpage / UI animation (scroll, cursor, callouts), or fusing a real image's geometry into a chart. Usually under 10s (up to ~30s), no narration or live-action subject; renders to MP4 or transparent overlay. Longer / narrated / multi-scene → /general-video. Unclear → /hyperframes.",
       "category": "frontend-design",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1580,10 +1598,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/motion-graphics/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/motion-graphics/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/motion-graphics",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/motion-graphics",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/motion-graphics",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/motion-graphics/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1592,7 +1612,7 @@
       "description": "Turn a music track (an audio file, a video to pull audio from, or a track generated from a mood brief) into a beat-synced video — lyric video, slideshow, or kinetic promo. The music drives all pacing; any user-supplied images/videos are cut onto the same beat grid, and a complete video needs zero assets. Narrated pieces → the input-matched workflow (see /hyperframes). Unclear → /hyperframes.",
       "category": "media-creative",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1685,10 +1705,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/music-to-video/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/music-to-video/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/music-to-video",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/music-to-video",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/music-to-video",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/music-to-video/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1697,7 +1719,7 @@
       "description": "Turn a GitHub pull request (a PR URL, owner/repo#N, or 'this PR' in a checked-out repo) into a code-change explainer video — changelog, feature reveal, fix, or refactor walkthrough built from the diff, commits, and files: the input is a code change, not a website. Not a product promo (/product-launch-video) or a no-PR topic explainer (/faceless-explainer). Unclear → /hyperframes.",
       "category": "media-creative",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1790,10 +1812,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/pr-to-video/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/pr-to-video/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/pr-to-video",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/pr-to-video",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/pr-to-video",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/pr-to-video/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1802,7 +1826,7 @@
       "description": "Turn a product or marketing URL, pasted script, or brief into a product launch / promo video — SaaS promos, feature reveals, product demos, app and company launches. Use when the user wants to market, launch, promote, or reveal a product; the default for any commercial URL. Site tours / showcases of a website route here too — the brief carries the show-it-as-is intent. Unclear → /hyperframes.",
       "category": "media-creative",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1895,10 +1919,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/product-launch-video/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/product-launch-video/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/product-launch-video",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/product-launch-video",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/product-launch-video",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/product-launch-video/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -2012,7 +2038,7 @@
       "description": "Package an existing talking-head / interview / podcast video with timed, designed GRAPHIC OVERLAY cards — kinetic titles, lower-thirds, data callouts, quotes, side panels, picture-in-picture — synced to the transcript, on a 16:9 / 9:16 / 4:5 canvas of your choice; the clip plays untouched underneath. Trigger on \"graphic overlays\", \"on-screen graphics\", \"package / dress up my video\". Not plain subtitles (/embedded-captions). Unclear → /hyperframes.",
       "category": "media-creative",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "license_url": "https://github.com/heygen-com/hyperframes/blob/cddb34feacf50f9637bf84893b5bd36a140385c9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -2105,10 +2131,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/talking-head-recut/report.json",
       "review_url": "https://skills.suedeai.ai/directory/heygen-com/hyperframes/talking-head-recut/",
-      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/talking-head-recut",
+      "source_folder_url": "https://github.com/heygen-com/hyperframes/tree/cddb34feacf50f9637bf84893b5bd36a140385c9/skills/talking-head-recut",
       "install": {
-        "skills_cli": "npx skills add https://github.com/heygen-com/hyperframes/tree/main/skills/talking-head-recut",
-        "publisher_setup_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/talking-head-recut/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/heygen-com/hyperframes",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     }
   ]

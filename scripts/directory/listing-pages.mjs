@@ -1,6 +1,8 @@
 // The search index distinguishes published pages from repository fragments.
 // Use only published URLs and topic assignments for the standalone site.
 import examples from '../../directory/editorial/listing-examples.json' with { type: 'json' };
+import choices from '../../directory/editorial/task-choices.json' with { type: 'json' };
+import catalog from '../../directory/skills.json' with { type: 'json' };
 import index from '../../docs/directory/search-index.json' with { type: 'json' };
 import taxonomy from '../../directory/topics.json' with { type: 'json' };
 import categories from '../../directory/categories.json' with { type: 'json' };
@@ -42,9 +44,9 @@ const editorial = new Map([
   ['mattpocock/skills/to-questionnaire', ['Decision Questionnaire']],
   ['swarmclawai/swarmvault/swarmvault', ['SwarmVault Knowledge Base']],
   ['swarmclawai/swarmclaw/swarmvault', ['SwarmVault Graph Queries']],
-  ['leonxlnx/taste-skill/brandkit', ['Brand Kit', 'Brand Kit moved to Leonxlnx/imagegen-skills. Read the original source and license before using the new repository.']],
-  ['leonxlnx/taste-skill/imagegen-frontend-mobile', ['Mobile Frontend Image Generation', 'Mobile frontend image generation moved to Leonxlnx/imagegen-skills. Check the source and installation details before switching repositories.']],
-  ['leonxlnx/taste-skill/imagegen-frontend-web', ['Web Frontend Image Generation', 'Web frontend image generation moved to Leonxlnx/imagegen-skills. Review the original source and license before switching repositories.']],
+  ['leonxlnx/taste-skill/brandkit', ['Brand Kit', 'Compare logos, colors and type on a brand board. Find Brand Kit in the new imagegen-skills repository and review the original score.']],
+  ['leonxlnx/taste-skill/imagegen-frontend-mobile', ['Mobile Frontend Image Generation', 'Plan an app screen or onboarding flow for iOS and Android. See how the mobile design skill works and where its publisher moved the files.']],
+  ['leonxlnx/taste-skill/imagegen-frontend-web', ['Web Frontend Image Generation', 'Create a separate visual reference for each section of a website. Find the web design skill in imagegen-skills and check the original review.']],
   ['cloudflare/skills/web-perf', ['Web Performance Audit']],
 ]);
 
@@ -87,8 +89,28 @@ function titleFor(row, task, by) {
 // Use the reviewed snippet where one exists. The lighter template has only a
 // score snippet, so expose the actual task from the public catalog instead.
 function descriptionFor(row, by, original) {
+  if (row.source_status === 'replacement' && row.id === 'apollographql/skills/apollo-connectors') {
+    return 'Apollo recommends GraphOS Factory for new Connectors subgraphs. Compare its setup with the original Apollo Connectors skill review.';
+  }
+  if (row.source_status && !['moved', 'replacement'].includes(row.source_status)) {
+    const name = taskName(row);
+    const note = ({
+      unavailable: 'The original repository was unavailable at the last check. Read the archived assessment.',
+      historical: 'Compare the assessed files with the current repository before choosing a version.',
+      legacy: 'Review the legacy skill and see the current LangChain setup guide.',
+      retired: 'See the original review and the publisher’s retirement notes.',
+    })[row.source_status];
+    if (note) return [name + ' by ' + by + '. ' + note, name + '. ' + note,
+      name + '. Check the archived review and publisher history for this agent skill.'].find(s => s.length >= 70 && s.length <= 155) || original;
+  }
   const custom = editorial.get(row.id)?.[1];
   if (custom) return custom;
+  if (row.source_status === 'replacement') {
+    const name = taskName(row);
+    const replacement = row.publisher_setup_url.split('/').at(-1);
+    const description = name + ' was retired by ' + by + '. Review the original score and the publisher’s recommended replacement, ' + replacement + '.';
+    if (description.length <= 155) return description;
+  }
   if (row.flags.includes('full-page')) return original;
   const text = row.description.replace(/^When the user wants help with /, 'Get help with ').replace(/^When the user wants to ([a-z])/, (_, c) => c.toUpperCase())
     .replace(/^Use when the user wants to ([a-z])/, (_, c) => c.toUpperCase())
@@ -127,7 +149,28 @@ function linkFiles(html) {
 }
 
 const listings = new Map(index.filter(row => row.full).map(row => [row.id + '/index.html', row]));
+// Keep the editorial choice separate from the worked-example comparison.
+// A new publisher revision must be reviewed before the text can return.
+function addChoice(rel, html) {
+  const id = rel.replace(/\/index\.html$/, '');
+  const choice = choices[id];
+  if (!choice) return html;
+  const source = listings.get(id.replace(/\/alternatives$/, '') + '/index.html');
+  const target = listings.get(choice.related.replace(/\/alternatives$/, '') + '/index.html');
+  if (!source || !target) return html;
+  const revision = catalog.repos[source.repo]?.commit_sha;
+  if (!revision || !choice.source.startsWith('https://github.com/' + source.repo + '/blob/' + revision + '/')) return html;
+  const section = `<section class="panel" id="task-choice" aria-labelledby="task-choice-title">
+      <h2 id="task-choice-title">${esc(choice.heading)}</h2>
+      <p>${esc(choice.body)}</p>
+      <p><a href="/${esc(choice.related)}/">${esc(choice.label)}</a> · <a href="${esc(choice.source)}">Read the reviewed instructions</a></p>
+    </section>`;
+  const lead = id.endsWith('/alternatives') ? /<p class="answer" id="answer">[\s\S]*?<\/p>/ : /<p class="lead">[\s\S]*?<\/p>/;
+  return html.replace(lead, text => text + '\n' + section);
+}
+
 export function renderListing(rel, html) {
+  html = addChoice(rel, html);
   const row = listings.get(rel);
   if (!row) return html;
   const task = taskName(row), by = publisher(row);

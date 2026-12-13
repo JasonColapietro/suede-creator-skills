@@ -17,7 +17,7 @@
       "description": "One-shot user management for apps, multi-chain wallet authentication, an AI-powered assistant, and AI app introspection. Use when the user wants to let website users sign in with wallets, email/password, or social login and give each user a wallet-enabled account, then embed EmblemAI chat surfaces, connect plugins, or add Reflexive observability. Provides React components, TypeScript SDKs, session-based authentication, and pointers to the React and agent-wallet skills for specialized workflows.",
       "category": "developer-tools",
       "license": "MIT",
-      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -110,10 +110,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-ai/report.json",
       "review_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-ai/",
-      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-ai",
+      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/skills/emblem-ai",
       "install": {
-        "skills_cli": "npx skills add https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-ai",
-        "publisher_setup_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/skills/emblem-ai/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -122,7 +124,7 @@
       "description": "Connect to EmblemVault and manage wallet-aware workflows via EmblemAI with review-first, operator-controlled actions. Supports Solana, Ethereum, Base, BSC, Polygon, Hedera, and Bitcoin. Also use when the user needs Emblem's auth model explained: one browser auth flow can log a user in with wallets, email/password, or social sign-in, while agent mode can auto-provision a profile-scoped wallet with no manual setup.",
       "category": "business-finance",
       "license": "MIT",
-      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -215,10 +217,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-ai-agent-wallet/report.json",
       "review_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-ai-agent-wallet/",
-      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-ai-agent-wallet",
+      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/skills/emblem-ai-agent-wallet",
       "install": {
-        "skills_cli": "npx skills add https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-ai-agent-wallet",
-        "publisher_setup_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/skills/emblem-ai-agent-wallet/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -227,7 +231,7 @@
       "description": "Curated prompt and usage examples for research, portfolio review, quote requests, approval-gated drafts, NFT discovery, prediction-market analysis, and assistant workflows. Emphasis is review-first, trust-boundary-aware use of external data, and explicit confirmation before any value-moving action. Use when the user wants example prompts, phrasing guidance, or sample requests for end-user EmblemAI tasks.",
       "category": "business-finance",
       "license": "MIT",
-      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -320,10 +324,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-ai-prompt-examples/report.json",
       "review_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-ai-prompt-examples/",
-      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-ai-prompt-examples",
+      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/skills/emblem-ai-prompt-examples",
       "install": {
-        "skills_cli": "npx skills add https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-ai-prompt-examples",
-        "publisher_setup_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/skills/emblem-ai-prompt-examples/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -332,7 +338,7 @@
       "description": "React integration skill for EmblemAI's one-shot user management. Use when the user wants to add website authentication plus wallet-enabled users to a React app with EmblemAuthProvider, ConnectButton, social/email/wallet login, chat components, React auth hooks, React composition patterns, or Migrate.fun React hooks.",
       "category": "developer-tools",
       "license": "MIT",
-      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -425,10 +431,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-ai-react/report.json",
       "review_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-ai-react/",
-      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-ai-react",
+      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/skills/emblem-ai-react",
       "install": {
-        "skills_cli": "npx skills add https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-ai-react",
-        "publisher_setup_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/skills/emblem-ai-react/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -437,7 +445,7 @@
       "description": "DeFi yield research and liquid staking via EmblemAI. Discover yield opportunities, compare protocols, check DeFi positions with Nansen, and enter liquid staking via token swaps. Use when the user wants to research yields, find staking options, or review DeFi positions.",
       "category": "business-finance",
       "license": "MIT",
-      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -530,10 +538,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-defi-yield/report.json",
       "review_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-defi-yield/",
-      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-defi-yield",
+      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/skills/emblem-defi-yield",
       "install": {
-        "skills_cli": "npx skills add https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-defi-yield",
-        "publisher_setup_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/skills/emblem-defi-yield/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -542,7 +552,7 @@
       "description": "Crypto market intelligence via EmblemAI. Trending tokens, on-chain analytics, derivatives data, and smart money tracking from CoinGecko, CoinGlass, Birdeye, and Nansen. Use when the user wants market data, trending tokens, derivatives analytics, or on-chain intelligence.",
       "category": "business-finance",
       "license": "MIT",
-      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -635,10 +645,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-market-research/report.json",
       "review_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-market-research/",
-      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-market-research",
+      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/skills/emblem-market-research",
       "install": {
-        "skills_cli": "npx skills add https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-market-research",
-        "publisher_setup_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/skills/emblem-market-research/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -647,7 +659,7 @@
       "description": "Memecoin discovery and risk assessment via EmblemAI. Trending memecoins on Solana, Base, and Hedera. Pump.fun and LaunchLab new token alerts, Clanker discovery, rug-pull detection, holder analysis, and smart money tracking. Use when the user wants to find new memecoins, check if a token is a rug pull, or scout trending low-cap tokens.",
       "category": "business-finance",
       "license": "MIT",
-      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -740,10 +752,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-memecoin-scout/report.json",
       "review_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-memecoin-scout/",
-      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-memecoin-scout",
+      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/skills/emblem-memecoin-scout",
       "install": {
-        "skills_cli": "npx skills add https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-memecoin-scout",
-        "publisher_setup_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/skills/emblem-memecoin-scout/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -752,7 +766,7 @@
       "description": "Track crypto portfolio across 7 blockchains via EmblemAI. Aggregated balances with USD values, conditional trade P&L, and DeFi position tracking via Nansen. Use when the user wants to check their portfolio, see balances across chains, or review trade positions.",
       "category": "business-finance",
       "license": "MIT",
-      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -845,10 +859,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-portfolio-tracker/report.json",
       "review_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-portfolio-tracker/",
-      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-portfolio-tracker",
+      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/skills/emblem-portfolio-tracker",
       "install": {
-        "skills_cli": "npx skills add https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-portfolio-tracker",
-        "publisher_setup_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/skills/emblem-portfolio-tracker/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -857,7 +873,7 @@
       "description": "Execute token swaps across 6 blockchains via EmblemAI. Automatic route optimization and cross-chain bridging via ChangeNow. Use when the user wants to swap tokens, exchange crypto, convert between currencies, or bridge assets cross-chain.",
       "category": "business-finance",
       "license": "MIT",
-      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/EmblemCompany/Agent-skills/blob/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -950,10 +966,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-token-swap/report.json",
       "review_url": "https://skills.suedeai.ai/directory/emblemcompany/agent-skills/emblem-token-swap/",
-      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-token-swap",
+      "source_folder_url": "https://github.com/EmblemCompany/Agent-skills/tree/9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3/skills/emblem-token-swap",
       "install": {
-        "skills_cli": "npx skills add https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-token-swap",
-        "publisher_setup_url": "https://github.com/EmblemCompany/Agent-skills/blob/main/skills/emblem-token-swap/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     }
   ]

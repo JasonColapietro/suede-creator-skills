@@ -104,7 +104,7 @@ export function renderGrowth(c) {
     const meta = description.length > 160 ? `${name(s).slice(0, 65)}: ${s.score}/100 (${s.grade}). ${s.repo.slice(0, 45)}. Read the score, license and source report.` : description;
     emit({ here, title, description: meta, heading: name(s), keywords: [`${s.name} skill by ${s.repo}`, `${s.category} skills`, "agent skill assessment"], trail: [[`directory/${s.category}/`, s.category]],
       h1Html: `<div class="eyebrow">Agent skill &middot; ${esc(s.category)} &middot; ${esc(s.owner)}</div><h1>${esc(name(s))} <span class="h1-sub">agent skill by ${esc(s.owner)}</span></h1>${listingActions}`,
-      body: `<p class="lead">${esc(s.description)}</p>
+      body: `<p class="lead">${esc(s.route?.intro || s.description)}</p>${s.route ? `\n<p><a href="#install-title">${s.route.kind === "replacement" ? "See the replacement" : "Check the source update"}</a></p>` : ""}
 ${qualityBadgeBlock(here, s)}
 <section class="panel"><h2>Source and license</h2>${factsTable([
         ['Publisher', `<a href="https://github.com/${esc(s.owner)}">${esc(s.owner)}</a>`],
@@ -113,13 +113,13 @@ ${qualityBadgeBlock(here, s)}
         ['Snapshot', esc(data.generated)], ['Last repository commit', esc(s.commit_date)],
         ['Instruction size', `${fmt(s.body_words)} words; ${fmt(s.body_lines)} lines`], ['Bundled files', fmt(s.file_count)],
         ['Verified third-party security scan report', 'No'],
-      ])}<p><a href="${esc(s.skill_md_url)}">Read the publisher’s SKILL.md</a></p></section>
+      ])}<p>${s.route?.kind === 'unavailable' ? '<a href="#install-title">Check source availability</a>' : `<a href="${esc(s.skill_md_url)}">Read the publisher’s SKILL.md</a>`}</p></section>
 <section class="panel" id="check"><h2>Suede Skill Check: ${s.score}/100 · ${s.grade}</h2>${reportPanel(here, s)}
 ${table(['Component', 'Points earned', 'Available'], s.score_parts.map(p => [esc(p.label), p.points, p.max]))}
 <p>The published score is capped at 99. It measures the published files, documentation and maintenance signals. Security scan: not scanned. This assessment does not include a runtime test or a full installation-dependency review.</p></section>
 ${installSection(here, s)}${servicesCta("skill", s.category, here, { compact: true, publisher: publisherClaim(here) })}
 <section class="panel"><h2>Compare skills for this task</h2><p><a href="${rel(here, `directory/${s.category}/`)}">Browse ${esc(s.category)} skills</a> or <a href="${rel(here, 'directory/compare/')}">compare scores side by side</a>.</p></section>`,
-      mainEntity: { '@type': 'SoftwareSourceCode', name: name(s), description: s.description, codeRepository: s.folder_url, license: s.license_url, programmingLanguage: 'Markdown' },
+      mainEntity: { '@type': 'SoftwareSourceCode', name: name(s), description: s.description, ...(s.route?.kind === 'unavailable' ? { license: s.license } : { codeRepository: s.folder_url, license: s.license_url }), programmingLanguage: 'Markdown' },
     });
   }
 

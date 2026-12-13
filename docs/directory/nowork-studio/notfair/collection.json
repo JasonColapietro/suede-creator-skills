@@ -542,7 +542,7 @@
       "description": "Cross-model second opinion from Google Gemini — a different AI reviewing the same changes, with deep Google ecosystem knowledge. Three modes: review (pass/fail gate for Google Ads campaigns, SEO metadata, or code), challenge (adversarial stress-test that tries to break your changes), and consult (open Q&A with Gemini on Google Ads strategy, SEO best practices, or implementation questions). Use when the user says \"gemini review\", \"ask gemini\", \"gemini challenge\", \"second opinion from gemini\", \"consult gemini\", \"stress test with gemini\", \"what would gemini say\", \"cross-model review\", or \"get another opinion\". Voice aliases: \"gem\", \"gemini check\". Especially useful for Google Ads changes, SEO metadata updates, campaign structure decisions, keyword strategies, and bid/budget changes — Gemini has native Google ecosystem knowledge that complements Claude's analysis.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/nowork-studio/NotFair/blob/main/LICENSE",
+      "license_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -635,10 +635,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nowork-studio/notfair/gemini/report.json",
       "review_url": "https://skills.suedeai.ai/directory/nowork-studio/notfair/gemini/",
-      "source_folder_url": "https://github.com/nowork-studio/NotFair/tree/main/skills/gemini",
+      "source_folder_url": "https://github.com/nowork-studio/NotFair/tree/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/gemini",
       "install": {
-        "skills_cli": "npx skills add https://github.com/nowork-studio/NotFair/tree/main/skills/gemini",
-        "publisher_setup_url": "https://github.com/nowork-studio/NotFair/blob/main/skills/gemini/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/nowork-studio/NotFair",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -4532,7 +4534,7 @@
       "description": "Connect a CMS to notfair SEO tools. Guides users through configuring WordPress, Strapi, Contentful, or Ghost — tests the connection, and writes credentials to .env.local. Once set up, seo-analysis automatically cross- references CMS content against Google Search Console data. Use whenever the user says \"connect my CMS\", \"set up WordPress\", \"configure Strapi\", \"add Contentful\", \"connect Ghost\", or \"CMS setup\". Also trigger if the user asks why no CMS data appears in a seo-analysis report.",
       "category": "marketing-seo",
       "license": "MIT",
-      "license_url": "https://github.com/nowork-studio/NotFair/blob/main/LICENSE",
+      "license_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -4625,10 +4627,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nowork-studio/notfair/setup-cms/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/nowork-studio/NotFair/tree/main/skills/setup-cms",
+      "source_folder_url": "https://github.com/nowork-studio/NotFair/tree/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/setup-cms",
       "install": {
-        "skills_cli": "npx skills add https://github.com/nowork-studio/NotFair/tree/main/skills/setup-cms",
-        "publisher_setup_url": "https://github.com/nowork-studio/NotFair/blob/main/skills/setup-cms/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/nowork-studio/NotFair",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -4847,7 +4851,7 @@
       "description": "Upgrade the NotFair plugin to the latest version. Updates the marketplace repo, installs the new version to the plugin cache, and updates installed_plugins.json. Use when asked to \"upgrade notfair\", \"update notfair\", or \"get latest version\". Also handles inline upgrade prompts when a skill detects UPGRADE_AVAILABLE at startup.",
       "category": "developer-tools",
       "license": "MIT",
-      "license_url": "https://github.com/nowork-studio/NotFair/blob/main/LICENSE",
+      "license_url": "https://github.com/nowork-studio/NotFair/blob/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -4940,10 +4944,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nowork-studio/notfair/upgrade/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/nowork-studio/NotFair/tree/main/skills/upgrade",
+      "source_folder_url": "https://github.com/nowork-studio/NotFair/tree/c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d/skills/upgrade",
       "install": {
-        "skills_cli": "npx skills add https://github.com/nowork-studio/NotFair/tree/main/skills/upgrade",
-        "publisher_setup_url": "https://github.com/nowork-studio/NotFair/blob/main/skills/upgrade/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/nowork-studio/NotFair",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {

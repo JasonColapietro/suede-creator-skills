@@ -86,6 +86,13 @@ function bookKeywords(file) {
   return list;
 }
 
+// Short summaries for search and sharing. Keep the chapter introductions in the text.
+const chapterSummaries = new Map([
+  ["design-and-copy-are-engineering", "Use design tokens, contrast checks and copy reviews to catch problems that only appear when you read and use a finished page."],
+  ["evidence-or-it-did-not-ship", "Learn to verify a software release through three failures involving incomplete test logs, unreadable pages and a test file in production."],
+  ["the-s-tier-ladder", "Compare five tiers of AI-assisted work. Use your own session history to see how you verify results, spot recurring mistakes and improve."],
+]);
+
 // <title> stays within 60 characters: full brand suffix, else short, else none.
 function chapterTitle(page) {
   const base = `${page.label}. ${page.title}`;
@@ -275,7 +282,7 @@ sources.forEach((page, index) => {
   const keywords = bookKeywords(`${page.slug}.html`);
   const html = shell({
     title: chapterTitle(page),
-    description: page.dek,
+    description: chapterSummaries.get(page.slug) || page.dek,
     keywords,
     canonical,
     jsonLd: {
@@ -284,7 +291,7 @@ sources.forEach((page, index) => {
       "@id": `${canonical}#chapter`,
       name: `${page.label}. ${page.title}`,
       headline: page.title,
-      description: page.dek,
+      description: chapterSummaries.get(page.slug) || page.dek,
       keywords: keywords.join(", "),
       url: canonical,
       position: index + 1,

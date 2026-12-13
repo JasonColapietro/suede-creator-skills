@@ -122,7 +122,7 @@
       "description": "Use when asked to debug, fix a bug, investigate an error, or do root cause analysis, and when users report errors, stack traces, unexpected behavior, or say something stopped working.",
       "category": "testing-qa",
       "license": "MIT",
-      "license_url": "https://github.com/garrytan/gstack/blob/main/LICENSE",
+      "license_url": "https://github.com/garrytan/gstack/blob/8640ab4ff43accda6676105868935903232d8c93/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -215,10 +215,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/garrytan/gstack/gstack-openclaw-investigate/report.json",
       "review_url": "https://skills.suedeai.ai/directory/garrytan/gstack/gstack-openclaw-investigate/",
-      "source_folder_url": "https://github.com/garrytan/gstack/tree/main/openclaw/skills/gstack-openclaw-investigate",
+      "source_folder_url": "https://github.com/garrytan/gstack/tree/8640ab4ff43accda6676105868935903232d8c93/openclaw/skills/gstack-openclaw-investigate",
       "install": {
-        "skills_cli": "npx skills add https://github.com/garrytan/gstack/tree/main/openclaw/skills/gstack-openclaw-investigate",
-        "publisher_setup_url": "https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-investigate/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/garrytan/gstack",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -647,7 +649,7 @@
       "description": "Security audit: supported static findings; qualified profiles add reproduction and repair candidates. (gstack)",
       "category": "security",
       "license": "MIT",
-      "license_url": "https://github.com/garrytan/gstack/blob/main/LICENSE",
+      "license_url": "https://github.com/garrytan/gstack/blob/8640ab4ff43accda6676105868935903232d8c93/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -740,10 +742,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/garrytan/gstack/cso/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/garrytan/gstack/tree/main/cso",
+      "source_folder_url": "https://github.com/garrytan/gstack/tree/8640ab4ff43accda6676105868935903232d8c93/cso",
       "install": {
-        "skills_cli": "npx skills add https://github.com/garrytan/gstack/tree/main/cso",
-        "publisher_setup_url": "https://github.com/garrytan/gstack/blob/main/cso/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/garrytan/gstack",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {

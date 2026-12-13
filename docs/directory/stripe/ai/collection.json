@@ -962,7 +962,7 @@
       "description": "Guide for upgrading Stripe API versions, webhook endpoints, server-side SDKs, Stripe.js, and mobile SDKs",
       "category": "developer-tools",
       "license": "MIT",
-      "license_url": "https://github.com/stripe/ai/blob/main/LICENSE",
+      "license_url": "https://github.com/stripe/ai/blob/24947f1632ee3440ba9f27f92404beea164517b9/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1055,10 +1055,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/stripe/ai/upgrade-stripe/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/stripe/ai/tree/main/skills/upgrade-stripe",
+      "source_folder_url": "https://github.com/stripe/ai/tree/24947f1632ee3440ba9f27f92404beea164517b9/skills/upgrade-stripe",
       "install": {
-        "skills_cli": "npx skills add https://github.com/stripe/ai/tree/main/skills/upgrade-stripe",
-        "publisher_setup_url": "https://github.com/stripe/ai/blob/main/skills/upgrade-stripe/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/stripe/ai",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     }
   ]

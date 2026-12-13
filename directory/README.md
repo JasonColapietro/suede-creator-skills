@@ -17,6 +17,8 @@ The [Suede Awesome Everything catalog](../awesome/README.md) is the GitHub Markd
 | `applications.json` | Sanitized public GitHub applications: source issue, requested repository/scope, submission date and issue state; public applicant handles, no private contacts | `node scripts/directory/sync-applications.mjs` |
 | `application-decisions.json` | Explicit links from an application issue to its reviewed feature/member entry or standalone review; independent of GitHub issue state | Reviewed by hand or by an agent |
 | `inclusions.json` | Repositories (`owner/repo`) added from accepted listing requests, with optional per-repository skill-name allowlists; read on the next refresh even when no curated list cites them | Hand-written |
+| `source-routes.json` | Checked publisher moves, discontinued folders, documented replacements and unreachable repositories for specific reviewed commits | Manual source checks |
+| `editorial/task-choices.json` | Task examples and links between similar listings with a source URL pinned to the reviewed commit | Editorial review |
 | `notes.json` | Publisher install routes for restricted-license skills, and required service setup for other skills, shown in the installation section with a link to the source | Hand-written |
 | `exclusions.json` | Repositories (`owner/repo`) and skills (`owner/repo/skill-name`) kept out of the directory, each with a recorded reason: author removal requests, and skills whose text trips the pack's public-source guards (`npm run validate` names the file) | Hand-written |
 | `listed-since.json` | Ledger of the snapshot date that first listed each skill, keyed by skill id. It feeds the "Listed since" row on skill pages and the `/new/` page | `scripts/build-directory.mjs`, which adds new skills at the snapshot date and drops skills that left the dataset |
@@ -28,6 +30,22 @@ The [Suede Awesome Everything catalog](../awesome/README.md) is the GitHub Markd
 [DESIGN.md](DESIGN.md) describes the directory's own design system (palette, type, the generated focal graphics) and the font licenses.
 
 Cost lanes (`/pricing/`) and capability flags (`/features/`) have no data file. `scripts/directory/facets.mjs` derives both from published fields in `skills.json`, so a reader can recompute them.
+
+## Keeping publisher links current
+
+The scores, licenses and reports refer to the assessed revision in `skills.json`.
+Check the publisher's current SKILL.md and the exact reviewed revision before
+editing `source-routes.json`. Match the name and task before mapping a move.
+A replacement must come from publisher guidance. Link to that guidance and
+keep the previous assessment separate from the replacement.
+
+For a legacy, retired or missing folder, remove the install command and
+retain the reviewed source. For an unreachable repository, use the archived
+report. The renderer applies these changes only to the recorded revision.
+Recheck the publisher when refreshing an assessment. Check multi-line commands
+in `editorial/stacks/` as well as the generated listings, collection downloads
+and search index. Run `node --test tests/test_publisher_routes.mjs` after
+rebuilding the directory.
 
 ## Featured publication order
 

@@ -1,0 +1,577 @@
+{
+  "checked": "2026-12-13",
+  "repositories": {
+    "EmblemCompany/Agent-skills": {
+      "revision": "9a68a35c4d61a8b6fe673fa98c39e4b9dd9d2cd3",
+      "unavailable": true
+    },
+    "Leonxlnx/taste-skill": {
+      "historical": [
+        "skills/brandkit",
+        "skills/imagegen-frontend-mobile",
+        "skills/imagegen-frontend-web"
+      ],
+      "revision": "a9c73c3d5dbf401e3e47f86e7b41f29ede1687df"
+    },
+    "NVIDIA/skills": {
+      "historical": [
+        "skills/cuopt-developer",
+        "skills/cuopt-install",
+        "skills/cuopt-numerical-optimization-api",
+        "skills/cuopt-numerical-optimization-formulation",
+        "skills/cuopt-routing-api-python",
+        "skills/cuopt-server-api-python",
+        "skills/doca-bench-extension",
+        "skills/doca-collectx-deployment",
+        "skills/doca-dpa-hl-tracer",
+        "skills/doca-flow-dpa-perf",
+        "skills/doca-flow-dpa-provider",
+        "skills/doca-flow-grpc-server",
+        "skills/doca-flow-perf",
+        "skills/doca-gpi",
+        "skills/doca-gpunetio-ib-write-bw",
+        "skills/doca-gpunetio-ib-write-lat",
+        "skills/doca-pcc-ztr-rttcc-algo",
+        "skills/doca-rdmi",
+        "skills/dynamo-recipe-runner",
+        "skills/holohub-app-lifecycle",
+        "skills/holohub-debug-build-run",
+        "skills/holohub-module-lifecycle",
+        "skills/paidf-augmentation",
+        "skills/paidf-auto-labeling",
+        "skills/paidf-cosmos-predict",
+        "skills/paidf-curation-and-retrieval",
+        "skills/paidf-orchestration-setup",
+        "skills/paidf-orchestration-write-dag",
+        "skills/physical-ai-event-video-generation",
+        "skills/physical-ai-image-attribute-augmentation",
+        "skills/vss-deploy-dense-captioning",
+        "skills/vss-deploy-detection-tracking-2d",
+        "skills/vss-deploy-detection-tracking-3d",
+        "skills/vss-deploy-profile",
+        "skills/vss-deploy-video-embedding",
+        "skills/vss-generate-video-calibration",
+        "skills/vss-manage-alerts",
+        "skills/vss-manage-video-io-storage",
+        "skills/vss-setup-behavior-analytics",
+        "skills/vss-setup-video-analytics-api"
+      ],
+      "revision": "4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e"
+    },
+    "Tencent/AI-Infra-Guard": {
+      "historical": [
+        "skills/aig-scanner"
+      ],
+      "revision": "8e715c3826878c9ae251b60e2fd4967a56048a71"
+    },
+    "apify/agent-skills": {
+      "revision": "d522584df6d01746d76b0c674f375cc7d48a838f"
+    },
+    "apollographql/skills": {
+      "revision": "aafc8944365a766d48cc519ce8b8575f93f953a4"
+    },
+    "avelikiy/great_cto": {
+      "revision": "171db2576d39377942c9ae574e1e18a6bde98a0e",
+      "unavailable": true
+    },
+    "aws/agent-toolkit-for-aws": {
+      "historical": [
+        "plugins/aws-agents-for-devsecops/skills/chatting-with-aws-devops-agent",
+        "plugins/aws-agents-for-devsecops/skills/investigating-incidents-with-aws-devops-agent",
+        "plugins/aws-agents-for-devsecops/skills/setup-devops-agent",
+        "skills/core-skills/aws-blocks",
+        "skills/specialized-skills/networking-and-content-delivery-skills/routing-traffic-with-route53-and-cloudfront",
+        "skills/specialized-skills/web-and-mobile-development/aws-amplify"
+      ],
+      "revision": "44ba1a5451913998815111cc2d518f5c45f95ef7"
+    },
+    "coderabbitai/skills": {
+      "historical": [
+        "skills/autofix"
+      ],
+      "moved": {
+        "skills/code-review": "packaging/mcp/skills/code-review"
+      },
+      "revision": "c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7"
+    },
+    "expo/skills": {
+      "historical": [
+        "plugins/expo/skills/expo-skill-feedback"
+      ],
+      "revision": "7ddc1f5796996e5c7efe2fc3fa9168eb24e8dac1"
+    },
+    "garrytan/gstack": {
+      "historical": [
+        "cso",
+        "openclaw/skills/gstack-openclaw-investigate"
+      ],
+      "revision": "8640ab4ff43accda6676105868935903232d8c93"
+    },
+    "github/awesome-copilot": {
+      "historical": [
+        "skills/ai-team-orchestration"
+      ],
+      "revision": "cb64ad12e32737ae764becd6885462e9b4c7cb00"
+    },
+    "gooseworks-ai/goose-skills": {
+      "moved": {
+        "skills/ads/capabilities/answer-ads-questions": "skills/shared/answer-ads-questions",
+        "skills/ads/capabilities/caption-burn": "skills/video/caption-burn",
+        "skills/ads/capabilities/compose-creator-layer": "skills/video/compose-creator-layer",
+        "skills/ads/capabilities/create-creator-takes-h3": "skills/video/create-creator-takes-h3",
+        "skills/ads/capabilities/create-image-fal": "skills/video/create-image-fal",
+        "skills/ads/capabilities/create-image-gpt-image-fal": "skills/video/create-image-gpt-image-fal",
+        "skills/ads/capabilities/create-kinetic-typography": "skills/video/create-kinetic-typography",
+        "skills/ads/capabilities/create-music-elevenlabs": "skills/video/create-music-elevenlabs",
+        "skills/ads/capabilities/create-video-fal": "skills/video/create-video-fal",
+        "skills/ads/capabilities/create-vo-elevenlabs": "skills/video/create-vo-elevenlabs",
+        "skills/ads/capabilities/footage-cutlist": "skills/video/footage-cutlist",
+        "skills/ads/capabilities/media-proxy": "skills/video/media-proxy",
+        "skills/ads/capabilities/render-3d-character-explainer": "skills/video/render-3d-character-explainer",
+        "skills/ads/capabilities/render-3d-product-showcase": "skills/video/render-3d-product-showcase",
+        "skills/ads/capabilities/render-absurdist-explainer": "skills/video/render-absurdist-explainer",
+        "skills/ads/capabilities/render-airdrop-carousel": "skills/video/render-airdrop-carousel",
+        "skills/ads/capabilities/render-brand-identity-reveal": "skills/video/render-brand-identity-reveal",
+        "skills/ads/capabilities/render-cartoon-music-video": "skills/video/render-cartoon-music-video",
+        "skills/ads/capabilities/render-cgi-sizzle": "skills/video/render-cgi-sizzle",
+        "skills/ads/capabilities/render-chatgpt-chat": "skills/video/render-chatgpt-chat",
+        "skills/ads/capabilities/render-cinematic-music-video": "skills/video/render-cinematic-music-video",
+        "skills/ads/capabilities/render-cosmic-mythology-voiceover": "skills/video/render-cosmic-mythology-voiceover",
+        "skills/ads/capabilities/render-creator-pip-listicle": "skills/video/render-creator-pip-listicle",
+        "skills/ads/capabilities/render-editorial-motion-podcast": "skills/video/render-editorial-motion-podcast",
+        "skills/ads/capabilities/render-flat-vector-explainer": "skills/video/render-flat-vector-explainer",
+        "skills/ads/capabilities/render-food-product-sizzle": "skills/video/render-food-product-sizzle",
+        "skills/ads/capabilities/render-glassy-matte-grwm": "skills/video/render-glassy-matte-grwm",
+        "skills/ads/capabilities/render-hand-swipe-flavor-listicle": "skills/video/render-hand-swipe-flavor-listicle",
+        "skills/ads/capabilities/render-hook-replacement": "skills/video/render-hook-replacement",
+        "skills/ads/capabilities/render-hypermotion": "skills/video/render-hypermotion",
+        "skills/ads/capabilities/render-ig-live-gallery": "skills/video/render-ig-live-gallery",
+        "skills/ads/capabilities/render-imessage-chat": "skills/video/render-imessage-chat",
+        "skills/ads/capabilities/render-logo-equation-card": "skills/video/render-logo-equation-card",
+        "skills/ads/capabilities/render-model-comparison-grid": "skills/video/render-model-comparison-grid",
+        "skills/ads/capabilities/render-mosaic-grid-reveal": "skills/video/render-mosaic-grid-reveal",
+        "skills/ads/capabilities/render-multiworld": "skills/video/render-multiworld",
+        "skills/ads/capabilities/render-myth-vs-fact": "skills/video/render-myth-vs-fact",
+        "skills/ads/capabilities/render-narrated-ugc-wardrobe-stitch": "skills/video/render-narrated-ugc-wardrobe-stitch",
+        "skills/ads/capabilities/render-offer-ad": "skills/video/render-offer-ad",
+        "skills/ads/capabilities/render-podcast-skit": "skills/video/render-podcast-skit",
+        "skills/ads/capabilities/render-proof-points-overlay": "skills/video/render-proof-points-overlay",
+        "skills/ads/capabilities/render-song-mv": "skills/video/render-song-mv",
+        "skills/ads/capabilities/render-split-screen-creator": "skills/video/render-split-screen-creator",
+        "skills/ads/capabilities/render-stopmotion-hand-swatch-cycle": "skills/video/render-stopmotion-hand-swatch-cycle",
+        "skills/ads/capabilities/render-street-interview": "skills/video/render-street-interview",
+        "skills/ads/capabilities/render-value-prop": "skills/video/render-value-prop",
+        "skills/ads/capabilities/render-vignette": "skills/video/render-vignette",
+        "skills/ads/capabilities/render-vo-anchored-motion-listicle": "skills/video/render-vo-anchored-motion-listicle",
+        "skills/ads/capabilities/render-whiteboard-explainer": "skills/video/render-whiteboard-explainer",
+        "skills/ads/capabilities/review-finished-ad": "skills/video/review-finished-ad",
+        "skills/ads/capabilities/ugc-fixloop": "skills/video/ugc-fixloop",
+        "skills/ads/capabilities/verify-product-image": "skills/video/verify-product-image",
+        "skills/ads/capabilities/write-video-ad-script": "skills/video/write-video-ad-script",
+        "skills/ads/composites/ad-angle-miner": "skills/shared/ad-angle-miner",
+        "skills/ads/composites/ad-campaign-analyzer": "skills/shared/ad-campaign-analyzer",
+        "skills/ads/composites/ad-lead-quality-analyzer": "skills/shared/ad-lead-quality-analyzer",
+        "skills/ads/composites/ad-management-intake": "skills/shared/ad-management-intake",
+        "skills/ads/composites/ads-north-star-strategy": "skills/shared/ads-north-star-strategy",
+        "skills/ads/composites/animate-image": "skills/video/animate-image",
+        "skills/ads/composites/brand-research": "skills/shared/brand-research",
+        "skills/ads/composites/launch-meta-ad-campaign": "skills/shared/launch-meta-ad-campaign",
+        "skills/ads/composites/meta-ad-policy-checker": "skills/shared/meta-ad-policy-checker",
+        "skills/ads/composites/meta-ads-analyzer": "skills/shared/meta-ads-analyzer",
+        "skills/ads/composites/remix-graphic-ad-from-reference": "skills/shared/remix-graphic-ad-from-reference",
+        "skills/ads/packs/ugc-video-formats/create-video-seedance-2-fal": "skills/video/create-video-seedance-2-fal",
+        "skills/ads/packs/ugc-video-formats/review-ugc-render": "skills/video/review-ugc-render",
+        "skills/ads/packs/video-ad-formats/create-apple-notes-mockup": "skills/video/create-apple-notes-mockup",
+        "skills/ads/packs/video-ad-formats/create-chatgpt-mockup": "skills/video/create-chatgpt-mockup",
+        "skills/ads/packs/video-ad-formats/create-imessage-mockup": "skills/video/create-imessage-mockup",
+        "skills/ads/packs/video-ad-formats/mix-master": "skills/video/mix-master",
+        "skills/ads/packs/video-ad-formats/render-ios-keyboard": "skills/video/render-ios-keyboard",
+        "skills/ads/packs/video-ad-formats/stitch-videos-ffmpeg": "skills/video/stitch-videos-ffmpeg",
+        "skills/ads/packs/video-ad-formats/watch": "skills/video/watch",
+        "skills/ads/playbooks/meta-ad-manager": "skills/shared/meta-ad-manager",
+        "skills/ads/playbooks/video-production-harness": "skills/video/video-production-harness",
+        "skills/brand/capabilities/get-brand-assets": "skills/shared/get-brand-assets",
+        "skills/design/composites/goose-graphics": "skills/shared/goose-graphics",
+        "skills/design/composites/goose-graphics-create-format": "skills/shared/goose-graphics-create-format",
+        "skills/design/composites/goose-graphics-create-style": "skills/shared/goose-graphics-create-style",
+        "skills/lead-generation/capabilities/company-contact-finder": "skills/shared/company-contact-finder",
+        "skills/lead-generation/capabilities/job-posting-intent": "skills/shared/job-posting-intent",
+        "skills/social/capabilities/transcript-intelligence": "skills/shared/transcript-intelligence",
+        "skills/social/composites/comment-mining": "skills/shared/comment-mining"
+      },
+      "publisher_map": "https://github.com/gooseworks-ai/goose-skills/blob/main/retired-skills.json",
+      "replacements": {
+        "ad-to-landing-page-auditor": "skills/marketing/analyze-performance",
+        "aeo": "skills/marketing/improve-search-visibility",
+        "apollo-lead-finder": "skills/marketing/research-audience",
+        "audience-research": "skills/marketing/research-audience",
+        "battlecard-generator": "skills/marketing/research-competitors",
+        "brand-voice-extractor": "skills/marketing/voice-card",
+        "buyer-persona-generator": "skills/marketing/research-audience",
+        "campaign-brief-generator": "skills/marketing/plan-campaign",
+        "cold-email-outreach": "skills/marketing/write-outreach",
+        "community-signals": "skills/marketing/research-audience",
+        "company-funding-search": "skills/marketing/research-audience",
+        "company-intel": "skills/marketing/research-audience",
+        "competitive-pricing-intel": "skills/marketing/research-competitors",
+        "competitor-intel": "skills/marketing/research-competitors",
+        "competitor-monitoring-system": "skills/marketing/research-competitors",
+        "competitor-research": "skills/marketing/research-competitors",
+        "competitor-signals": "skills/marketing/research-competitors",
+        "competitor-social-research": "skills/marketing/research-competitors",
+        "comprehensive-enrichment": "skills/marketing/research-audience",
+        "contact-cache": "skills/marketing/research-audience",
+        "contact-finder-contactout": "skills/marketing/research-audience",
+        "content-asset-creator": "skills/marketing/make-content",
+        "content-brief-factory": "skills/marketing/make-content",
+        "content-repurposing": "skills/marketing/make-content",
+        "create-dashboard": "skills/shared/goose-graphics",
+        "create-linkedin-content": "skills/marketing/make-content",
+        "create-x-content": "skills/marketing/make-content",
+        "creator-profile-teardown": "skills/marketing/work-with-creators",
+        "customer-discovery": "skills/marketing/research-audience",
+        "customer-story-builder": "skills/marketing/make-content",
+        "customer-win-back-sequencer": "skills/marketing/email-lifecycle",
+        "data-charts-tako": "skills/shared/goose-graphics",
+        "email-campaign": "skills/marketing/email-lifecycle",
+        "email-drafting": "skills/marketing/write-outreach",
+        "email-finder-hunter": "skills/marketing/research-audience",
+        "email-finder-tomba": "skills/marketing/research-audience",
+        "enrichment-nyne": "skills/marketing/research-audience",
+        "event-prospecting-pipeline": "skills/marketing/research-audience",
+        "event-signals": "skills/marketing/research-audience",
+        "feature-launch-playbook": "skills/marketing/plan-campaign",
+        "find-email-by-name": "skills/marketing/research-audience",
+        "find-twitter-influencers": "skills/marketing/work-with-creators",
+        "funding-signal-monitor": "skills/marketing/research-audience",
+        "get-qualified-leads-from-luma": "skills/marketing/research-audience",
+        "github-repo-signals": "skills/marketing/research-audience",
+        "google-search-ads-builder": "skills/marketing/plan-campaign",
+        "gtm-enrichment-deep": "skills/marketing/research-audience",
+        "gtm-enrichment-smart": "skills/marketing/research-audience",
+        "help-center-article-generator": "skills/marketing/make-content",
+        "icp-identification": "skills/marketing/research-audience",
+        "icp-website-audit": "skills/marketing/research-audience",
+        "icp-website-review": "skills/marketing/research-audience",
+        "inbound-lead-enrichment": "skills/marketing/research-audience",
+        "inbound-lead-qualification": "skills/marketing/research-audience",
+        "inbound-lead-triage": "skills/marketing/research-audience",
+        "influencer-prospecting": "skills/marketing/work-with-creators",
+        "job-search": "skills/marketing/research-audience",
+        "landing-page-intel": "skills/marketing/research-competitors",
+        "launch-positioning-builder": "skills/marketing/research-market",
+        "lead-discovery": "skills/marketing/research-audience",
+        "lead-enrichment": "skills/marketing/research-audience",
+        "lead-enrichment-sixtyfour": "skills/marketing/research-audience",
+        "market-research": "skills/marketing/research-market",
+        "messaging-ab-tester": "skills/marketing/make-static-ads",
+        "newsletter-monitor": "skills/marketing/research-competitors",
+        "newsletter-signal-scanner": "skills/marketing/research-audience",
+        "outbound-prospecting-engine": "skills/marketing/write-outreach",
+        "outlier-post-finder": "skills/marketing/run-organic-social",
+        "paid-channel-prioritizer": "skills/marketing/plan-campaign",
+        "people-company-search-fiber": "skills/marketing/research-audience",
+        "person-lookup": "skills/marketing/research-audience",
+        "product-demand-research": "skills/marketing/research-market",
+        "product-photoshoot": "skills/entry/goose-product-photos",
+        "programmatic-seo-planner": "skills/marketing/improve-search-visibility",
+        "programmatic-seo-spy": "skills/marketing/improve-search-visibility",
+        "sales-prospecting": "skills/marketing/research-audience",
+        "seo-analyzer": "skills/marketing/improve-search-visibility",
+        "seo-content-audit": "skills/marketing/improve-search-visibility",
+        "seo-content-engine": "skills/marketing/improve-search-visibility",
+        "seo-domain-analyzer": "skills/marketing/improve-search-visibility",
+        "seo-opportunity-finder": "skills/marketing/improve-search-visibility",
+        "seo-traffic-analyzer": "skills/marketing/improve-search-visibility",
+        "sequence-performance": "skills/marketing/write-outreach",
+        "setup-outreach-campaign-smartlead": "skills/marketing/write-outreach",
+        "signal-detection-pipeline": "skills/marketing/research-audience",
+        "site-content-catalog": "skills/marketing/improve-search-visibility",
+        "social-kit": "skills/marketing/run-organic-social",
+        "social-listening": "skills/marketing/research-market",
+        "social-listening-brief": "skills/marketing/research-market",
+        "tam-builder": "skills/marketing/research-audience",
+        "targeted-prospecting": "skills/marketing/research-audience",
+        "team-linkedin-profiles": "skills/marketing/research-audience",
+        "tech-stack-teardown": "skills/marketing/research-competitors",
+        "tiktok-search": "skills/marketing/marketing-data-access",
+        "topical-authority-mapper": "skills/marketing/improve-search-visibility",
+        "trend-discovery": "skills/marketing/run-organic-social",
+        "trending-ad-hook-spotter": "skills/marketing/research-competitors",
+        "twitter-profile-lookup": "skills/marketing/marketing-data-access",
+        "verify-email": "skills/marketing/research-audience",
+        "voice-of-customer-synthesizer": "skills/marketing/research-market",
+        "yc-batch-evaluator": "skills/marketing/research-audience"
+      },
+      "retired": [
+        "ai-video-calls-tavus",
+        "amazon-search",
+        "api-tester",
+        "beat-sync-reel",
+        "brand-intel-branddev",
+        "browser-automation-notte",
+        "churn-risk-detector",
+        "company-domain-lookup-logodev",
+        "demo-builder",
+        "disqualification-handling",
+        "ebay-search",
+        "expansion-signal-spotter",
+        "extract-source-sample",
+        "find-skill",
+        "hyperlocal-weather-precip",
+        "identity-verification-didit",
+        "image-analyzer",
+        "investor-call-prep",
+        "investor-research",
+        "meeting-brief",
+        "multi-platform-search-searchapi",
+        "newsletter-sponsorship-finder",
+        "pdf-processor",
+        "phone-verification",
+        "prediction-market-odds",
+        "prediction-markets-dome",
+        "product-reel-generator",
+        "remotion-best-practices",
+        "render-apple-notes-chat",
+        "render-imessage-cascade",
+        "render-photo-grid-card",
+        "render-search-grid",
+        "restaurant-booking",
+        "send-sms-textbelt",
+        "skill-creator",
+        "sponsored-newsletter-finder",
+        "terminal-gif-recordings",
+        "update-brand-kit",
+        "uptime-monitor",
+        "video-clipper",
+        "video-polish",
+        "visual-brand-extractor",
+        "weather",
+        "web-research-parallel",
+        "web-search",
+        "web-search-andi",
+        "web-search-exa",
+        "web-search-jina",
+        "web-search-linkup",
+        "web-search-perplexity",
+        "web-search-tavily",
+        "web-search-valyu",
+        "website-screenshot-notte",
+        "youtube-watcher"
+      ],
+      "revision": "70f3da5dc1ac1a8f6ede628733008643063624de",
+      "superseded": [
+        "caption-burn",
+        "create-apple-notes-mockup",
+        "create-chatgpt-mockup",
+        "create-creator-takes-h3",
+        "create-imessage-mockup",
+        "create-music-elevenlabs",
+        "create-video-seedance-2-fal",
+        "create-vo-elevenlabs",
+        "mix-master",
+        "render-chatgpt-chat",
+        "render-imessage-chat",
+        "render-ios-keyboard",
+        "render-logo-equation-card",
+        "render-street-interview",
+        "review-finished-ad",
+        "review-ugc-render"
+      ]
+    },
+    "heygen-com/hyperframes": {
+      "historical": [
+        "skills/embedded-captions",
+        "skills/faceless-explainer",
+        "skills/general-video",
+        "skills/hyperframes-animation",
+        "skills/hyperframes-audio",
+        "skills/hyperframes-core",
+        "skills/hyperframes-creative",
+        "skills/hyperframes-keyframes",
+        "skills/hyperframes-studio",
+        "skills/motion-graphics",
+        "skills/music-to-video",
+        "skills/pr-to-video",
+        "skills/product-launch-video",
+        "skills/talking-head-recut"
+      ],
+      "revision": "cddb34feacf50f9637bf84893b5bd36a140385c9"
+    },
+    "huggingface/skills": {
+      "historical": [
+        "hf-mcp/skills/hf-mcp",
+        "skills/huggingface-best",
+        "skills/huggingface-community-evals",
+        "skills/huggingface-llm-trainer",
+        "skills/huggingface-local-models",
+        "skills/huggingface-lora-space-builder",
+        "skills/huggingface-tool-builder"
+      ],
+      "revision": "c3ff942be3e07116b475253f0a8fc4f54682c1a8"
+    },
+    "jeffallan/claude-skills": {
+      "moved": {
+        "skills/angular-architect": "plugin/skills/angular-architect",
+        "skills/api-designer": "plugin/skills/api-designer",
+        "skills/architecture-designer": "plugin/skills/architecture-designer",
+        "skills/atlassian-mcp": "plugin/skills/atlassian-mcp",
+        "skills/chaos-engineer": "plugin/skills/chaos-engineer",
+        "skills/cli-developer": "plugin/skills/cli-developer",
+        "skills/cloud-architect": "plugin/skills/cloud-architect",
+        "skills/code-documenter": "plugin/skills/code-documenter",
+        "skills/code-reviewer": "plugin/skills/code-reviewer",
+        "skills/cpp-pro": "plugin/skills/cpp-pro",
+        "skills/csharp-developer": "plugin/skills/csharp-developer",
+        "skills/database-optimizer": "plugin/skills/database-optimizer",
+        "skills/debugging-wizard": "plugin/skills/debugging-wizard",
+        "skills/devops-engineer": "plugin/skills/devops-engineer",
+        "skills/django-expert": "plugin/skills/django-expert",
+        "skills/django-storages-s3": "plugin/skills/django-storages-s3",
+        "skills/dotnet-core-expert": "plugin/skills/dotnet-core-expert",
+        "skills/embedded-systems": "plugin/skills/embedded-systems",
+        "skills/fastapi-expert": "plugin/skills/fastapi-expert",
+        "skills/feature-forge": "plugin/skills/feature-forge",
+        "skills/fine-tuning-expert": "plugin/skills/fine-tuning-expert",
+        "skills/flutter-expert": "plugin/skills/flutter-expert",
+        "skills/fullstack-guardian": "plugin/skills/fullstack-guardian",
+        "skills/game-developer": "plugin/skills/game-developer",
+        "skills/golang-pro": "plugin/skills/golang-pro",
+        "skills/graphql-architect": "plugin/skills/graphql-architect",
+        "skills/java-architect": "plugin/skills/java-architect",
+        "skills/javascript-pro": "plugin/skills/javascript-pro",
+        "skills/kotlin-specialist": "plugin/skills/kotlin-specialist",
+        "skills/kubernetes-specialist": "plugin/skills/kubernetes-specialist",
+        "skills/laravel-specialist": "plugin/skills/laravel-specialist",
+        "skills/legacy-modernizer": "plugin/skills/legacy-modernizer",
+        "skills/mcp-developer": "plugin/skills/mcp-developer",
+        "skills/microservices-architect": "plugin/skills/microservices-architect",
+        "skills/ml-pipeline": "plugin/skills/ml-pipeline",
+        "skills/monitoring-expert": "plugin/skills/monitoring-expert",
+        "skills/nestjs-expert": "plugin/skills/nestjs-expert",
+        "skills/nextjs-developer": "plugin/skills/nextjs-developer",
+        "skills/pandas-pro": "plugin/skills/pandas-pro",
+        "skills/php-pro": "plugin/skills/php-pro",
+        "skills/playwright-expert": "plugin/skills/playwright-expert",
+        "skills/postgres-pro": "plugin/skills/postgres-pro",
+        "skills/prompt-engineer": "plugin/skills/prompt-engineer",
+        "skills/python-pro": "plugin/skills/python-pro",
+        "skills/rag-architect": "plugin/skills/rag-architect",
+        "skills/rails-expert": "plugin/skills/rails-expert",
+        "skills/react-expert": "plugin/skills/react-expert",
+        "skills/react-native-expert": "plugin/skills/react-native-expert",
+        "skills/rust-engineer": "plugin/skills/rust-engineer",
+        "skills/salesforce-developer": "plugin/skills/salesforce-developer",
+        "skills/secure-code-guardian": "plugin/skills/secure-code-guardian",
+        "skills/security-reviewer": "plugin/skills/security-reviewer",
+        "skills/shopify-expert": "plugin/skills/shopify-expert",
+        "skills/spark-engineer": "plugin/skills/spark-engineer",
+        "skills/spec-miner": "plugin/skills/spec-miner",
+        "skills/spring-boot-engineer": "plugin/skills/spring-boot-engineer",
+        "skills/sql-pro": "plugin/skills/sql-pro",
+        "skills/sre-engineer": "plugin/skills/sre-engineer",
+        "skills/swift-expert": "plugin/skills/swift-expert",
+        "skills/terraform-engineer": "plugin/skills/terraform-engineer",
+        "skills/test-master": "plugin/skills/test-master",
+        "skills/the-fool": "plugin/skills/the-fool",
+        "skills/typescript-pro": "plugin/skills/typescript-pro",
+        "skills/vue-expert": "plugin/skills/vue-expert",
+        "skills/vue-expert-js": "plugin/skills/vue-expert-js",
+        "skills/websocket-engineer": "plugin/skills/websocket-engineer",
+        "skills/wordpress-pro": "plugin/skills/wordpress-pro"
+      },
+      "revision": "36f3fe8052da7c57083783268c6ea3265d075265"
+    },
+    "langchain-ai/langchain-skills": {
+      "moved": {
+        "config/skills/deep-agents-core": "skills/.legacy/deep-agents-core",
+        "config/skills/deep-agents-memory": "skills/.legacy/deep-agents-memory",
+        "config/skills/deep-agents-orchestration": "skills/.legacy/deep-agents-orchestration",
+        "config/skills/deepagents-python-quickstart": "skills/.legacy/deepagents-python-quickstart",
+        "config/skills/deepagents-typescript-quickstart": "skills/.legacy/deepagents-typescript-quickstart",
+        "config/skills/ecosystem-primer": "skills/.legacy/ecosystem-primer",
+        "config/skills/langchain-dependencies": "skills/.legacy/langchain-dependencies",
+        "config/skills/langchain-fundamentals": "skills/.legacy/langchain-fundamentals",
+        "config/skills/langchain-middleware": "skills/.legacy/langchain-middleware",
+        "config/skills/langchain-python-quickstart": "skills/.legacy/langchain-python-quickstart",
+        "config/skills/langchain-rag": "skills/.legacy/langchain-rag",
+        "config/skills/langchain-typescript-quickstart": "skills/.legacy/langchain-typescript-quickstart",
+        "config/skills/langgraph-cli": "skills/.legacy/langgraph-cli",
+        "config/skills/langgraph-decision-models": "skills/.legacy/langgraph-decision-models",
+        "config/skills/langgraph-fundamentals": "skills/.legacy/langgraph-fundamentals",
+        "config/skills/langgraph-persistence": "skills/.legacy/langgraph-persistence",
+        "config/skills/langgraph-python-quickstart": "skills/.legacy/langgraph-python-quickstart",
+        "config/skills/langgraph-typescript-quickstart": "skills/.legacy/langgraph-typescript-quickstart",
+        "config/skills/swarm": "skills/.legacy/swarm"
+      },
+      "revision": "16a992f09ab3ccfb642dd4f08d350d833d1990bf"
+    },
+    "makenotion/notion-cookbook": {
+      "historical": [
+        "skills/mcp-clients/meeting-intelligence"
+      ],
+      "revision": "27cbe63573738b19b3afb91a476a363678552f12"
+    },
+    "mblode/agent-skills": {
+      "historical": [
+        "skills/agent-ready"
+      ],
+      "revision": "81d0af2f6d4b32d791fb26caa82b17603ef4d807"
+    },
+    "microsoft/azure-skills": {
+      "historical": [
+        "skills/python-appservice-deploy"
+      ],
+      "revision": "cf79ce8778ad063eeac19dbe8bf982d71b466ce0"
+    },
+    "neondatabase/agent-skills": {
+      "historical": [
+        "skills/neon-postgres-branches",
+        "skills/neon-postgres-egress-optimizer"
+      ],
+      "revision": "51c7d594c0568d52a15eede61cc43f9f1227607a"
+    },
+    "nowork-studio/NotFair": {
+      "historical": [
+        "skills/gemini",
+        "skills/setup-cms",
+        "skills/upgrade"
+      ],
+      "revision": "c839f30bfea788b822d1ab1b6f1a8cc4c0d3020d"
+    },
+    "redis/agent-skills": {
+      "historical": [
+        "skills/iris-development"
+      ],
+      "revision": "a84871d065f398fed55e1633f66b66f731eb4e2b"
+    },
+    "replicate/skills": {
+      "revision": "2f36e415965ae63baa1c9f6635888092bcd771d3",
+      "unavailable": true
+    },
+    "stripe/ai": {
+      "historical": [
+        "skills/upgrade-stripe"
+      ],
+      "revision": "24947f1632ee3440ba9f27f92404beea164517b9"
+    },
+    "unbrowse-ai/unbrowse": {
+      "historical": [
+        "plugins/claude-code/skills/unbrowse"
+      ],
+      "revision": "e8f5f04b761a1ab64f7c1c93fea3552c0de5c813"
+    },
+    "vercel/ai": {
+      "moved": {
+        "skills/use-ai-sdk": "skills/ai-sdk"
+      },
+      "revision": "fce9210c6405c0ad8452fee3f50717e8ea910b97"
+    },
+    "vonarmen-wq/forward-deployed-selling": {
+      "historical": [
+        "."
+      ],
+      "revision": "9065bb662d73402eecc5f233fef9f6a82ea18547"
+    }
+  }
+}

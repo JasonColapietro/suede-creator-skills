@@ -647,7 +647,7 @@
       "description": "Prepares meeting agendas, internal pre-reads, and decision briefs using Notion context and relevant research. Use for meeting preparation, recurring meeting context, or updating meeting outcomes; use knowledge-capture for a standalone record of an existing discussion.",
       "category": "productivity-knowledge",
       "license": "MIT",
-      "license_url": "https://github.com/makenotion/notion-cookbook/blob/main/LICENSE",
+      "license_url": "https://github.com/makenotion/notion-cookbook/blob/27cbe63573738b19b3afb91a476a363678552f12/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -740,10 +740,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/makenotion/notion-cookbook/notion-meeting-intelligence/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/makenotion/notion-cookbook/tree/main/skills/mcp-clients/meeting-intelligence",
+      "source_folder_url": "https://github.com/makenotion/notion-cookbook/tree/27cbe63573738b19b3afb91a476a363678552f12/skills/mcp-clients/meeting-intelligence",
       "install": {
-        "skills_cli": "npx skills add https://github.com/makenotion/notion-cookbook/tree/main/skills/mcp-clients/meeting-intelligence",
-        "publisher_setup_url": "https://github.com/makenotion/notion-cookbook/blob/main/skills/mcp-clients/meeting-intelligence/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/makenotion/notion-cookbook",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {

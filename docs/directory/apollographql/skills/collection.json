@@ -122,7 +122,7 @@
       "description": "DEPRECATED: superseded by the graphos-factory skill (npx skills add apollographql/skills@graphos-factory), which builds and maintains a Connectors subgraph from a REST API with recorded decisions and verification. Guide for integrating REST APIs into GraphQL supergraphs using Apollo Connectors with @source and @connect directives. Use this skill when the user: (1) mentions \"connectors\", \"Apollo Connectors\", or \"REST Connector\", (2) wants to integrate a REST API into GraphQL, (3) references @source or @connect directives, (4) works with files containing \"# Note to AI Friends: This is an Apollo Connectors schema\".",
       "category": "developer-tools",
       "license": "MIT",
-      "license_url": "https://github.com/apollographql/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/apollographql/skills/blob/aafc8944365a766d48cc519ce8b8575f93f953a4/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -215,10 +215,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/apollographql/skills/apollo-connectors/report.json",
       "review_url": "https://skills.suedeai.ai/directory/apollographql/skills/apollo-connectors/",
-      "source_folder_url": "https://github.com/apollographql/skills/tree/main/skills/apollo-connectors",
+      "source_folder_url": "https://github.com/apollographql/skills/tree/aafc8944365a766d48cc519ce8b8575f93f953a4/skills/apollo-connectors",
       "install": {
-        "skills_cli": "npx skills add https://github.com/apollographql/skills/tree/main/skills/apollo-connectors",
-        "publisher_setup_url": "https://github.com/apollographql/skills/blob/main/skills/apollo-connectors/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/apollographql/skills/tree/main/skills/graphos-factory",
+        "source_status": "replacement",
+        "checked": "2026-12-13"
       }
     },
     {

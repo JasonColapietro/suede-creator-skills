@@ -437,7 +437,7 @@
       "description": "Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / accelerate. Not for HF Jobs orchestration, model-card PRs, .eval_results publication, or community-evals automation.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/huggingface/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/huggingface/skills/blob/c3ff942be3e07116b475253f0a8fc4f54682c1a8/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -530,10 +530,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/huggingface/skills/huggingface-community-evals/report.json",
       "review_url": "https://skills.suedeai.ai/directory/huggingface/skills/huggingface-community-evals/",
-      "source_folder_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-community-evals",
+      "source_folder_url": "https://github.com/huggingface/skills/tree/c3ff942be3e07116b475253f0a8fc4f54682c1a8/skills/huggingface-community-evals",
       "install": {
-        "skills_cli": "npx skills add https://github.com/huggingface/skills/tree/main/skills/huggingface-community-evals",
-        "publisher_setup_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-community-evals/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/huggingface/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -542,7 +544,7 @@
       "description": "Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conversion, and OpenAI-compatible local serving.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/huggingface/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/huggingface/skills/blob/c3ff942be3e07116b475253f0a8fc4f54682c1a8/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -635,10 +637,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/huggingface/skills/huggingface-local-models/report.json",
       "review_url": "https://skills.suedeai.ai/directory/huggingface/skills/huggingface-local-models/",
-      "source_folder_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-local-models",
+      "source_folder_url": "https://github.com/huggingface/skills/tree/c3ff942be3e07116b475253f0a8fc4f54682c1a8/skills/huggingface-local-models",
       "install": {
-        "skills_cli": "npx skills add https://github.com/huggingface/skills/tree/main/skills/huggingface-local-models",
-        "publisher_setup_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-local-models/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/huggingface/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -647,7 +651,7 @@
       "description": "Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. Use when someone asks to create, generate, ship, or publish a Space, demo, Gradio app, or playground for a LoRA — including LoRAs for Qwen-Image, Qwen-Image-Edit, LTX-Video, Wan, FLUX, SDXL, or other diffusion base models. Also triggers when someone describes a LoRA they trained or hosts on the Hub and wants to share it. Covers picking the right base pipeline and `diffusers` inference recipe, designing a UI tailored to the LoRA's task and inputs (Union/multi-task control, edit, video, image, etc.), respecting model-card recommendations (trigger words, steps, guidance, LoRA scale, example inputs), and shipping to ZeroGPU hardware as a private Space by default.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/huggingface/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/huggingface/skills/blob/c3ff942be3e07116b475253f0a8fc4f54682c1a8/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -740,10 +744,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/huggingface/skills/huggingface-lora-space-builder/report.json",
       "review_url": "https://skills.suedeai.ai/directory/huggingface/skills/huggingface-lora-space-builder/",
-      "source_folder_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-lora-space-builder",
+      "source_folder_url": "https://github.com/huggingface/skills/tree/c3ff942be3e07116b475253f0a8fc4f54682c1a8/skills/huggingface-lora-space-builder",
       "install": {
-        "skills_cli": "npx skills add https://github.com/huggingface/skills/tree/main/skills/huggingface-lora-space-builder",
-        "publisher_setup_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-lora-space-builder/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/huggingface/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -857,7 +863,7 @@
       "description": "Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging Face API would help. This is especially useful when chaining or combining API calls or the task will be repeated/automated. This Skill creates a reusable script to fetch, enrich or process data.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/huggingface/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/huggingface/skills/blob/c3ff942be3e07116b475253f0a8fc4f54682c1a8/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -950,10 +956,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/huggingface/skills/huggingface-tool-builder/report.json",
       "review_url": "https://skills.suedeai.ai/directory/huggingface/skills/huggingface-tool-builder/",
-      "source_folder_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-tool-builder",
+      "source_folder_url": "https://github.com/huggingface/skills/tree/c3ff942be3e07116b475253f0a8fc4f54682c1a8/skills/huggingface-tool-builder",
       "install": {
-        "skills_cli": "npx skills add https://github.com/huggingface/skills/tree/main/skills/huggingface-tool-builder",
-        "publisher_setup_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-tool-builder/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/huggingface/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1592,7 +1600,7 @@
       "description": "Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch documentation, run compute jobs, and use Gradio Spaces as AI tools. Available when connected to the HF MCP server.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/huggingface/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/huggingface/skills/blob/c3ff942be3e07116b475253f0a8fc4f54682c1a8/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1685,10 +1693,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/huggingface/skills/hf-mcp/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/huggingface/skills/tree/main/hf-mcp/skills/hf-mcp",
+      "source_folder_url": "https://github.com/huggingface/skills/tree/c3ff942be3e07116b475253f0a8fc4f54682c1a8/hf-mcp/skills/hf-mcp",
       "install": {
-        "skills_cli": "npx skills add https://github.com/huggingface/skills/tree/main/hf-mcp/skills/hf-mcp",
-        "publisher_setup_url": "https://github.com/huggingface/skills/blob/main/hf-mcp/skills/hf-mcp/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/huggingface/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1802,7 +1812,7 @@
       "description": "Use when the user asks about finding the best, top, or recommended model for a task, wants to know what AI model to use, or wants to compare models by benchmark scores. Triggers on: \"best model for X\", \"what model should I use for\", \"top models for [task]\", \"which model runs on my laptop/machine/device\", \"recommend a model for\", \"what LLM should I use for\", \"compare models for\", \"what's state of the art for\", or any question about choosing an AI model for a specific use case. Always use this skill when the user wants model recommendations or comparisons, even if they don't explicitly mention HuggingFace or benchmarks.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/huggingface/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/huggingface/skills/blob/c3ff942be3e07116b475253f0a8fc4f54682c1a8/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1895,10 +1905,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/huggingface/skills/huggingface-best/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-best",
+      "source_folder_url": "https://github.com/huggingface/skills/tree/c3ff942be3e07116b475253f0a8fc4f54682c1a8/skills/huggingface-best",
       "install": {
-        "skills_cli": "npx skills add https://github.com/huggingface/skills/tree/main/skills/huggingface-best",
-        "publisher_setup_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-best/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/huggingface/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -2117,7 +2129,7 @@
       "description": "Train or fine-tune language and vision models using TRL (Transformer Reinforcement Learning) or Unsloth with Hugging Face Jobs infrastructure. Covers SFT, DPO, GRPO and reward modeling training methods, plus GGUF conversion for local deployment. Includes guidance on the TRL Jobs package, UV scripts with PEP 723 format, dataset preparation and validation, hardware selection, cost estimation, Trackio monitoring, Hub authentication, model selection/leaderboards and model persistence. Use for tasks involving cloud GPU training, GGUF conversion, or when users mention training on Hugging Face Jobs without local GPU setup.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/huggingface/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/huggingface/skills/blob/c3ff942be3e07116b475253f0a8fc4f54682c1a8/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -2210,10 +2222,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/huggingface/skills/huggingface-llm-trainer/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-llm-trainer",
+      "source_folder_url": "https://github.com/huggingface/skills/tree/c3ff942be3e07116b475253f0a8fc4f54682c1a8/skills/huggingface-llm-trainer",
       "install": {
-        "skills_cli": "npx skills add https://github.com/huggingface/skills/tree/main/skills/huggingface-llm-trainer",
-        "publisher_setup_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-llm-trainer/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/huggingface/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {

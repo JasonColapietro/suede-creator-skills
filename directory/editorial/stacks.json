@@ -64,7 +64,7 @@
         "pitch": "Audits technical access, intent, metadata, links, schema, generative search, copy and topic architecture with A to F lanes and exact fixes."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-13",
       "data_snapshot": "2026-10-22"
     },
     {
@@ -99,7 +99,7 @@
       "source": "directory/editorial/stacks/ui-design.md",
       "title": "Best Agent Skill Stack for UI Design (2026)",
       "h1": "Which agent skills should you stack to design a polished UI?",
-      "meta_description": "Six agent skills for designing and building a polished interface, led by auteur at 89/100 and impeccable at 86/100, with install commands.",
+      "meta_description": "Compare six UI design skills for layout, accessibility and motion, with five install commands and the archived anydesign review.",
       "summary": "Reference extraction, variant exploration, build, audit and motion, in order, with scores and install commands.",
       "keywords": [
         "ui design agent skills",
@@ -114,7 +114,7 @@
         "pitch": "Reviews a UI diff or a whole flow, designs hierarchy, tokens, color, type and accessibility, and verifies the visual build before it ships."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-13",
       "data_snapshot": "2026-10-22"
     },
     {
@@ -165,7 +165,7 @@
         "pitch": "Covers the measurement side of the job: GA4, Tag Manager, key events, consent, UTMs and search and AI channels, with readback proof."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
+      "date_modified": "2026-12-13",
       "data_snapshot": "2026-10-22"
     },
     {

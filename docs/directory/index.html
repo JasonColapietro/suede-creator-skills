@@ -271,7 +271,7 @@
             "name": "How do I install a skill from this directory?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Each skill page lists three routes: the skills CLI (npx skills add with the skill folder's GitHub URL), a project-level copy into .claude/skills for Claude Code, and a project-level copy into .agents/skills for Codex. Each route installs the folder from the author's GitHub repository. Skills published under license terms that restrict copying show those terms instead."
+              "text": "Choose a listing and check the source and license. Where available, run its skills CLI command (npx skills add) or follow the instructions to copy the folder into .claude/skills for Claude Code or .agents/skills for Codex. For retired or unavailable skills, the listing explains what changed and links to a replacement when the publisher names one."
             }
           },
           {
@@ -760,7 +760,7 @@
         <h3>What is an agent skill?</h3>
         <p>An agent skill is a folder with a SKILL.md file: a name, a one-line description of when to use it, and instructions the agent loads on demand. Claude Code, Codex, Cursor and other agents that support the Agent Skills format can install the same folder.</p>
         <h3>How do I install a skill from this directory?</h3>
-        <p>Each skill page lists three routes: the skills CLI (npx skills add with the skill folder's GitHub URL), a project-level copy into .claude/skills for Claude Code, and a project-level copy into .agents/skills for Codex. Each route installs the folder from the author's GitHub repository. Skills published under license terms that restrict copying show those terms instead. Step by step: <a href="guides/install-agent-skills/">How to install agent skills in Claude Code, Codex and Cursor</a>.</p>
+        <p>Choose a listing and check the source and license. Where available, run its skills CLI command (npx skills add) or follow the instructions to copy the folder into .claude/skills for Claude Code or .agents/skills for Codex. For retired or unavailable skills, the listing explains what changed and links to a replacement when the publisher names one. Step by step: <a href="guides/install-agent-skills/">How to install agent skills in Claude Code, Codex and Cursor</a>.</p>
         <h3>How are skills chosen and graded?</h3>
         <p>The directory reads repositories cited by at least two of eight curated skill lists, plus the official collections those lists name and accepted listing requests. Each skill runs through the Suede Skill Check: a required frontmatter check and seven graded checks (five on the SKILL.md format, a declared license and a commit in the last year). Skills that pass the frontmatter check, declare a license, pass at least six of the seven graded checks and meet the listing rules are listed. Each listed skill then receives a quality score from 0 to 99 that adds description quality, instruction depth, bundled files, maintenance and curated-list citations to the structural checks, and a letter grade from that score.</p>
         <h3>How do I get my skill listed?</h3>
