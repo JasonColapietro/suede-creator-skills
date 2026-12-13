@@ -31,15 +31,6 @@
       "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
     },
     {
-      "repo": "liebridunin1973/meshmuse",
-      "url": "https://github.com/liebridunin1973/meshmuse",
-      "stars": 1438,
-      "created": "2026-12-07",
-      "language": null,
-      "license": "MIT",
-      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
-    },
-    {
       "repo": "erkamyaman/sleepytoken",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "stars": 1097,
@@ -60,7 +51,7 @@
     {
       "repo": "51bodila/awesome-chatgpt-trading",
       "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-      "stars": 894,
+      "stars": 895,
       "created": "2026-12-11",
       "language": "Python",
       "license": "NOASSERTION",
@@ -110,6 +101,15 @@
       "language": "Python",
       "license": "MIT",
       "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only."
+    },
+    {
+      "repo": "kaomei/explainer-video",
+      "url": "https://github.com/kaomei/explainer-video",
+      "stars": 322,
+      "created": "2026-12-06",
+      "language": "HTML",
+      "license": "MIT",
+      "description": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Cursor."
     }
   ]
 }
