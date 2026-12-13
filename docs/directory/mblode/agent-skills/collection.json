@@ -17,7 +17,7 @@
       "description": "Implements agent-readiness on public sites and docs from Mintlify Agent Score, AFDocs, Is Agentic, Is It Agent Ready, or url-discovery-bench reports, or from server logs of agents 404ing on guessed URLs. Use when asked to \"make our site agent-ready\", \"improve Agent Score\", \"fix llms.txt coverage\", \"agents keep 404ing on our docs\", or when a pasted scorecard is the brief.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/mblode/agent-skills/blob/main/LICENSE.md",
+      "license_url": "https://github.com/mblode/agent-skills/blob/81d0af2f6d4b32d791fb26caa82b17603ef4d807/LICENSE.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -110,10 +110,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/mblode/agent-skills/agent-ready/report.json",
       "review_url": "https://skills.suedeai.ai/directory/mblode/agent-skills/agent-ready/",
-      "source_folder_url": "https://github.com/mblode/agent-skills/tree/main/skills/agent-ready",
+      "source_folder_url": "https://github.com/mblode/agent-skills/tree/81d0af2f6d4b32d791fb26caa82b17603ef4d807/skills/agent-ready",
       "install": {
-        "skills_cli": "npx skills add https://github.com/mblode/agent-skills/tree/main/skills/agent-ready",
-        "publisher_setup_url": "https://github.com/mblode/agent-skills/blob/main/skills/agent-ready/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/mblode/agent-skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {

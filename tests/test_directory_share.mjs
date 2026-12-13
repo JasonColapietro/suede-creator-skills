@@ -103,6 +103,9 @@ test("the served suedeai.directory site has a share row on every public page", (
     assert.deepEqual(missing, [], "pages without a share row");
     for (const rel of served) {
       const html = fs.readFileSync(path.join(out, rel), "utf8");
+      const alt = meta(html, "property", "og:image:alt");
+      assert.ok(alt, rel + ": no description for the preview image");
+      assert.equal(meta(html, "name", "twitter:image:alt"), alt, rel);
       assert.match(meta(html, "property", "og:image") || "", /^https:\/\/suedeai\.directory\//, `${rel}: og:image is not served from suedeai.directory`);
     }
   } finally {

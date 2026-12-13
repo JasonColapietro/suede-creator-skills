@@ -28,6 +28,7 @@ import featuredCatalog from "../directory/featured-projects.json" with { type: "
 import { makerSettings } from "./directory/maker-settings-v2.mjs";
 import makerProfiles from "../directory/maker-profiles.json" with { type: "json" };
 import { featuredClaimTargets, skillTargets } from "./directory/maker-catalog.mjs";
+import { completeCard } from "./social-card.mjs";
 import { renderListing } from "./directory/listing-pages.mjs";
 import { loadMakerProfiles } from "./directory/maker-profiles.mjs";
 import { renderFeaturedMakerProfiles, skillMakerRenderer } from "./directory/maker-projection-v2.mjs";
@@ -147,7 +148,7 @@ export function rewriteText(text, ext, pageUrl, { assetExists = shippedAsset, ag
   if (ext === ".html" || ext === ".svg") out = out.replace(ATTR_RE, (_, attr, v) => `${attr}="${rewriteUrl(v, pageUrl)}"`);
   out = out.replace(OLD_DIR_RE, NEW);
   if (ext === ".html") {
-    out = rehomeSocialImages(retagUtmSource(rehomeWebsite(out)), assetExists);
+    out = completeCard(rehomeSocialImages(retagUtmSource(rehomeWebsite(out)), assetExists));
     if (agentView) out = injectAgentView(out);
   }
   // The search index and report files carry root-absolute listing paths.

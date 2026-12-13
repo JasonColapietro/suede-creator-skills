@@ -30,7 +30,7 @@
         "name": "microsoft/azure-skills Agent Skills (52) | Suede",
         "description": "52 agent skills from microsoft/azure-skills, including airunway-aks-setup, aks-gpu-inference. Install steps, Suede Skill Check grades and a README badge.",
         "url": "https://skills.suedeai.ai/directory/microsoft/azure-skills/",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-13",
         "isPartOf": {
           "@type": "CollectionPage",
           "@id": "https://skills.suedeai.ai/directory/#directory",
@@ -494,11 +494,11 @@
       </section>
       <section class="panel" id="collection-overview" aria-labelledby="collection-overview-title">
         <h2 id="collection-overview-title">What this collection offers</h2>
-        <p>52 listed skills; recorded scores 82–96/100. 28 full reviews with separate installation details. Scores describe the saved source snapshot, using the <a href="../../methodology/#score">Suede Skill Check</a>.</p>
+        <p>52 listed skills; recorded scores 82–96/100. 28 full reviews with source and setup details. Scores describe the saved source snapshot, using the <a href="../../methodology/#score">Suede Skill Check</a>.</p>
         <p>Coverage: <a href="../../devops-cloud/">DevOps and Cloud</a> (44) · <a href="../../ai-agents-llm/">AI Agents and LLM Engineering</a> (5) · <a href="../../developer-tools/">Developer Tools and Frameworks</a> (2) · <a href="../../frontend-design/">Frontend and Design</a> (1).</p>
         <p class="muted">Snapshot: <time datetime="2026-10-22">October 22, 2026</time>. The checks measure published files, documentation and maintenance signals. Security scan: not scanned; this is not a runtime test.</p>
         <p><a href="#choose-skill">Choose a skill</a> · <a href="#collection-install">Install and verify</a> · <a href="#skills-title">All listed skills</a> · <a href="#collection-compare">Compare collections</a></p>
-        <p><a href="collection.json" download="azure-skills-collection.json">Download the collection manifest</a>: complete task descriptions, scores, license information, source revisions and install routes for all 52 listed skills. Use it to compare options or hand your selection to an agent.</p>
+        <p><a href="collection.json" download="azure-skills-collection.json">Download the collection manifest</a>: complete task descriptions, scores, license information, source revisions and availability notes for all 52 listed skills. Use it to compare options or hand your selection to an agent.</p>
       </section>
 
       <section class="panel" id="choose-skill" aria-labelledby="choose-skill-title">
@@ -652,12 +652,10 @@
           </table>
         </div>
           </details>
-          <p><a href="https://github.com/microsoft/azure-skills/blob/main/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
-        <div class="snippet">
-          <div class="snippet-head"><span>Select one skill: python-appservice-deploy</span><button type="button" class="snippet-copy" data-copy-target="collection-install-4">Copy</button></div>
-          <pre><code id="collection-install-4">npx skills add https://github.com/microsoft/azure-skills/tree/main/skills/python-appservice-deploy</code></pre>
-        </div>
-          <p><a href="python-appservice-deploy/report.json" download>Download python-appservice-deploy score report</a> · <a href="python-appservice-deploy/">Read the full python-appservice-deploy review and install guide</a></p>
+          <p><a href="https://github.com/microsoft/azure-skills/blob/cf79ce8778ad063eeac19dbe8bf982d71b466ce0/LICENSE" target="_blank" rel="noopener">License</a>: MIT governs reuse and modification of these files.</p>
+<p class="source-update"><strong>Source update</strong> · The reviewed folder was absent from the publisher’s current branch on 2026-12-13. Use the source revision below to inspect the files Suede assessed. The score and license apply to the reviewed version.</p>
+        <p><a href="https://github.com/microsoft/azure-skills">Browse the current repository</a> · <a href="https://github.com/microsoft/azure-skills/blob/cf79ce8778ad063eeac19dbe8bf982d71b466ce0/skills/python-appservice-deploy/SKILL.md">Read the assessed version</a></p>
+          <p><a href="python-appservice-deploy/report.json" download>Download python-appservice-deploy score report</a> · <a href="python-appservice-deploy/">Read the full python-appservice-deploy review and source update</a></p>
         </article>
         <article class="collection-choice" id="choice-aks-gpu-inference">
           <h3>aks-gpu-inference <span class="grade grade-a">95/100 · A</span></h3>
@@ -694,7 +692,7 @@
       <section class="panel" id="collection-install" aria-labelledby="collection-install-title">
         <h2 id="collection-install-title">Install and verify your selection</h2>
         <ol>
-          <li><b>Select one skill.</b> Use the folder-specific command beside its description; a whole-repository install can include other files or miss nested skills, so use the listed skill's folder. Skills with publisher-specific license terms link to that publisher's setup route.</li>
+          <li><b>Select one skill.</b> Check the source update for older entries. Where available, use the command beside the description; a whole-repository install can include other files or miss nested skills, so use the listed skill's folder. Skills with publisher-specific license terms link to that publisher's setup route.</li>
           <li><b>Read the setup requirements.</b> Check the source, license and any named tools or environment variables. Installing a SKILL.md folder supplies instructions to the agent; any external CLI, MCP server, account or service still needs its own setup.</li>
           <li><b>Check the result.</b> Open the installed SKILL.md and confirm that its name matches your selection. In Claude Code use the project's <code>.claude/skills/</code> folder; in Codex use <code>.agents/skills/</code>. The skills CLI also supports other Agent Skills hosts.</li>
           <li><b>Try one representative task.</b> Supply the input files, expected output and success criteria. Compare the result with those criteria before adding more skills or running the workflow on live work.</li>

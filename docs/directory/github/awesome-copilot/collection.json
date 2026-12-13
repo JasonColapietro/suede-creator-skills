@@ -1592,7 +1592,7 @@
       "description": "Bootstrap and run a lightweight multi-agent development team. Use when starting or adopting a project, planning work, coordinating implementation and optional QA, brainstorming with distinct perspectives, or preserving context across sessions.",
       "category": "testing-qa",
       "license": "MIT",
-      "license_url": "https://github.com/github/awesome-copilot/blob/main/LICENSE",
+      "license_url": "https://github.com/github/awesome-copilot/blob/cb64ad12e32737ae764becd6885462e9b4c7cb00/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1685,10 +1685,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/github/awesome-copilot/ai-team-orchestration/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/github/awesome-copilot/tree/main/skills/ai-team-orchestration",
+      "source_folder_url": "https://github.com/github/awesome-copilot/tree/cb64ad12e32737ae764becd6885462e9b4c7cb00/skills/ai-team-orchestration",
       "install": {
-        "skills_cli": "npx skills add https://github.com/github/awesome-copilot/tree/main/skills/ai-team-orchestration",
-        "publisher_setup_url": "https://github.com/github/awesome-copilot/blob/main/skills/ai-team-orchestration/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/github/awesome-copilot",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {

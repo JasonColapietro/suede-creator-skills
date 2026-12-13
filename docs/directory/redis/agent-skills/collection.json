@@ -17,7 +17,7 @@
       "description": "Iris is Redis's umbrella for AI-focused products. Use this skill when integrating with the Iris Redis Agent Memory (RAM) data plane on Redis Cloud — recording session events for an AI agent, creating or searching long-term memories, configuring a memory store, or tuning background memory promotion. Code examples use the official `redis-agent-memory` (Python) and `@redis-iris/agent-memory` (TypeScript) SDKs.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/redis/agent-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/redis/agent-skills/blob/a84871d065f398fed55e1633f66b66f731eb4e2b/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -110,10 +110,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/redis/agent-skills/iris-development/report.json",
       "review_url": "https://skills.suedeai.ai/directory/redis/agent-skills/iris-development/",
-      "source_folder_url": "https://github.com/redis/agent-skills/tree/main/skills/iris-development",
+      "source_folder_url": "https://github.com/redis/agent-skills/tree/a84871d065f398fed55e1633f66b66f731eb4e2b/skills/iris-development",
       "install": {
-        "skills_cli": "npx skills add https://github.com/redis/agent-skills/tree/main/skills/iris-development",
-        "publisher_setup_url": "https://github.com/redis/agent-skills/blob/main/skills/iris-development/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/redis/agent-skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {

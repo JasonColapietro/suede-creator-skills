@@ -1067,7 +1067,7 @@
       "description": "Use this skill when the user wants to deploy, run, debug, tear down, or call the REST API of the RTVI-CV 2D detection / tracking microservice. Trigger when the user says things like 'deploy rtvi-cv', 'start warehouse 2d', 'add a stream', 'check rtvi-cv health', or 'stop the perception container'. Not for VLM, embedding, or analytics — use the matching vss-* skill.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-deploy-detection-tracking-2d/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-deploy-detection-tracking-2d/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1160,10 +1160,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-deploy-detection-tracking-2d/report.json",
       "review_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-deploy-detection-tracking-2d/",
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/vss-deploy-detection-tracking-2d",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-deploy-detection-tracking-2d",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/vss-deploy-detection-tracking-2d",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-deploy-detection-tracking-2d/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -2117,7 +2119,7 @@
       "description": "Modify, build, test, debug, and contribute to NVIDIA cuOpt (C++/CUDA, Python, server, CI). Use for solver internals, PRs, DCO, and code conventions.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-developer/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-developer/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -2210,10 +2212,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/cuopt-developer/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/cuopt-developer",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-developer",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/cuopt-developer",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-developer/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -2222,7 +2226,7 @@
       "description": "Install cuOpt for Python, C, or server via pip, conda, or Docker; verify the install. For building cuOpt from source, see cuopt-developer.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-install/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-install/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -2315,10 +2319,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/cuopt-install/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/cuopt-install",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-install",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/cuopt-install",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-install/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -2432,7 +2438,7 @@
       "description": "LP, MILP, and QP (beta) with cuOpt — Python, C, and CLI. Use when the user is solving LP, MILP, or QP with any cuOpt interface.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-numerical-optimization-api/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-numerical-optimization-api/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -2525,10 +2531,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/cuopt-numerical-optimization-api/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/cuopt-numerical-optimization-api",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-numerical-optimization-api",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/cuopt-numerical-optimization-api",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-numerical-optimization-api/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -2537,7 +2545,7 @@
       "description": "LP, MILP, QP — concepts, problem-text parsing, and formulation patterns (parameters, constraints, decisions, objective). Concepts only; no API.",
       "category": "science-research",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-numerical-optimization-formulation/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-numerical-optimization-formulation/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -2630,10 +2638,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/cuopt-numerical-optimization-formulation/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/cuopt-numerical-optimization-formulation",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-numerical-optimization-formulation",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/cuopt-numerical-optimization-formulation",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-numerical-optimization-formulation/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -2642,7 +2652,7 @@
       "description": "Vehicle routing (VRP, TSP, PDP) with cuOpt — Python API only. Use when the user is building or solving routing in Python.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-routing-api-python/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-routing-api-python/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -2735,10 +2745,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/cuopt-routing-api-python/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/cuopt-routing-api-python",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-routing-api-python",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/cuopt-routing-api-python",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-routing-api-python/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -2747,7 +2759,7 @@
       "description": "cuOpt REST server — start server, endpoints, Python/curl client examples. Use when the user is deploying or calling the REST API.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-server-api-python/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-server-api-python/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -2840,10 +2852,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/cuopt-server-api-python/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/cuopt-server-api-python",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/cuopt-server-api-python",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/cuopt-server-api-python",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/cuopt-server-api-python/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -4952,7 +4966,7 @@
       "description": "Use this skill when the operator is authoring, building, loading, or debugging a custom doca-bench plug-in — a versioned shared library with DOCA_EXPERIMENTAL-marked C entry points that doca-bench loads to measure a workload class its built-in modes do not cover, with doca_bench_cuda as the shipped reference exemplar. Trigger even when the user does not say \"doca-bench-extension\" or \"doca_bench_cuda\" — typical implicit phrasings include \"no built-in doca-bench mode fits my workload\", \"how do I benchmark a CUDA GPUNetIO RX/TX kernel\", \"doca-bench cannot find or load my custom .so\", \"extension exported symbols do not match what the parent expects\", \"soversion mismatch after a DOCA upgrade\", or \"my GPU kernel hangs because stop_flag was never set\". Refuse and route elsewhere for questions about which built-in doca-bench mode to pick, DOCA GPUNetIO programming semantics, CUDA toolkit installation, or contributor work on in-tree extensions — those belong to other skills.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-bench-extension/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-bench-extension/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -5045,10 +5059,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-bench-extension/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-bench-extension",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-bench-extension",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-bench-extension",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-bench-extension/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -5372,7 +5388,7 @@
       "description": "Use this skill to deploy and operate a CollectX (clx) based DOCA telemetry collector on a host or BlueField — wiring providers / counters into the collector, running the collection daemon, and shaping its exporters (Prometheus pull, Fluent Bit push, NetFlow, file / IPC) so the metrics actually leave the box. Trigger even when the user never says CollectX or clx — implicit phrasings: {collector emits nothing downstream}, {add a provider to the clx collector}, {turn on the Prometheus endpoint}, {ship counters to Fluent Bit from the DPU}, {daemon starts but no schema rows appear}. This skill owns the CollectX collection mechanism plus the operator's own doca-telemetry / doca-telemetry-exporter usage; it ROUTES the productized DOCA Telemetry Service (DTS) to public docs (AGENTS.md Non-goal #7), the reader API to doca-telemetry, and the publisher API to doca-telemetry-exporter. Refuse to invent clx symbols, provider names, schema fields, flags, or config paths — describe the class and route to the live source.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-collectx-deployment/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-collectx-deployment/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -5465,10 +5481,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-collectx-deployment/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-collectx-deployment",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-collectx-deployment",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-collectx-deployment",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-collectx-deployment/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -6527,7 +6545,7 @@
       "description": "Use this skill when the user runs doca_dpa_hl_tracer to capture/decode DPA-side traces at the programming-events layer (kernel entry/exit, sync points, comm primitive calls, RDMA WR submission, completion drain) — picking TRACE vs CRIT, tuning the JSON config (file-size limits + file_size_limit_policy, thread priorities/cores), decoding against the matching DPA-side ELF, or diagnosing empty/noisy captures. Trigger even when the user does not explicitly mention \"DOCA DPA tracer\" or \"high-level tracer\" — typical implicit phrasings include \"DPA kernel returns wrong result but host completions look clean\", \"kernel-entry to first-comm latency is huge\", \"RDMA WR to drain gap on the DPA\", \"trace file truncated mid-run\", \"TRACE doubled my DPA latency\", or \"tracer wrote a file but parser shows zero events\". Refuse and route elsewhere for writing DPA kernels, DPA-Comms/DPA-Verbs programming, raw per-cycle DPA profiling, host-side doca-dpa debugging, or production DPA telemetry — those belong to other skills.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-dpa-hl-tracer/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-dpa-hl-tracer/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -6620,10 +6638,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-dpa-hl-tracer/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-dpa-hl-tracer",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-dpa-hl-tracer",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-dpa-hl-tracer",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-dpa-hl-tracer/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -7157,7 +7177,7 @@
       "description": "Use this skill when the user is invoking doca_flow_dpa_perf on DPA-capable hardware (ConnectX-7 minimum supported, ConnectX-8 recommended, or BlueField-3) to measure rule update / disable rates on the DPA-offloaded DOCA Flow path — picking the active / passive device split, choosing workload-shape axes (burst, queue, completion threshold, workers, hash pipe algo, PSL tables), or reading Kops/sec iteration stats and the optional self-test. Trigger even when the user does not explicitly mention \"doca_flow_dpa_perf\" or \"DPA Provider\" — typical implicit phrasings include \"how fast can the DPA program path-selector entries\", \"baseline rule-update rate on ConnectX-8\", \"tool reports zero ops on my BlueField\", \"self-test sentinel never shows on tcpdump\", or \"is my BlueField-2 DPA-capable\". Refuse and route elsewhere for the host / DPU-CPU Flow path (doca-flow-perf), Flow pipeline tuning (doca-flow-tune), writing doca-flow / doca-dpa applications, or DOCA install — those belong to other skills.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-flow-dpa-perf/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-flow-dpa-perf/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -7250,10 +7270,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-flow-dpa-perf/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-flow-dpa-perf",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-flow-dpa-perf",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-flow-dpa-perf",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-flow-dpa-perf/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -7262,7 +7284,7 @@
       "description": "Use this skill when the user is doing hands-on DOCA Flow DPA Provider work — exporting a `doca-flow` pipe or external resource (index-selector/memory) into BlueField DPA address space so a DPACC-built kernel can read counters, mutate hash-pipe entries, and update/read memory or index-selector resources inline with Flow. Covers per-port `doca_flow_dpa_ctx`, three queue types (general/resources-write/resources-read), the order-sensitive export handshake (`_export_prepare` → add entries → `_export` → `_get_device_addr`), and DPA-side device API. Trigger even when the user does not say \"DOCA Flow DPA Provider\" — implicit phrasings include \"DPA kernel never sees entries in the exported pipe\", \"BAD_STATE from `_pipe_export`\", \"how do I disable a hash entry from a DPA kernel\", \"DPA memory read returns no value\", or \"DPA-side post keeps returning AGAIN\". Refuse and route elsewhere for `doca-flow` pipe construction, generic host-side DPA (`doca-dpa`), or DPA-side kernel-writing — those belong to other skills.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-flow-dpa-provider/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-flow-dpa-provider/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -7355,10 +7377,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-flow-dpa-provider/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-flow-dpa-provider",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-flow-dpa-provider",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-flow-dpa-provider",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-flow-dpa-provider/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -7367,7 +7391,7 @@
       "description": "Remote control of DOCA Flow over gRPC with the shipped `doca_flow_grpc` server: program Flow pipes and entries from Python, Go, Rust or Java, or from another host, instead of linking `libdoca_flow.so`. PLAINTEXT-ONLY: the server uses `grpc::InsecureServerCredentials()` with NO TLS / mTLS / token-auth knob; transport security must come from external infrastructure (e.g. an mTLS proxy / sidecar) on a trusted segment. Trigger even without \"gRPC\": \"program Flow rules from Python on another host\", \"remotely configure pipes on the BlueField\", \"client times out connecting to the Flow server\", \"where is the .proto for Flow\", \"UNAUTHENTICATED / FAILED_PRECONDITION on a Flow RPC\". Covers bringing up, configuring, hardening and debugging the server. Route elsewhere for the underlying doca-flow C API, generic gRPC tooling (protoc, language bindings), or DOCA install / BFB bring-up.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-flow-grpc-server/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-flow-grpc-server/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -7460,10 +7484,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-flow-grpc-server/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-flow-grpc-server",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-flow-grpc-server",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-flow-grpc-server",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-flow-grpc-server/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -7472,7 +7498,7 @@
       "description": "Use this skill when the user is measuring the host or DPU-CPU control-plane rate of a DOCA Flow pipeline with doca_flow_perf — picking a JSON policy from configs/, choosing the DPDK or DOCA backend, running the single-iteration smoke then the iterative eval loop, interpreting per-iteration CPU cycles and num_pushed / num_failed, or capturing the four-tuple (DOCA version, BlueField/firmware, JSON policy, worker/queue/burst config) that makes a Kops/sec number defensible. Trigger even when the user does not explicitly mention \"doca-flow-perf\" — typical implicit phrasings include \"how many rules per second can my BlueField insert\", \"5-tuple hairpin rule rate\", \"Kops/sec for steering\", \"flow-perf number does not match release notes\", \"DPDK vs DOCA benchmark\", or \"rule-install variance too high\". Refuse and route elsewhere for optimizing a live Flow app (doca-flow-tune), the DPA-offloaded path (doca-flow-dpa-perf), dataplane throughput or latency, or library-internal pipe semantics — those belong to other skills.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-flow-perf/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-flow-perf/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -7565,10 +7591,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-flow-perf/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-flow-perf",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-flow-perf",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-flow-perf",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-flow-perf/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -7682,7 +7710,7 @@
       "description": "Use this skill for hands-on DOCA GPI programming — wiring a GPU-Packet-Initiator context so a CUDA kernel drives RDMA queues directly from GPU memory without host CPU mediation. Covers picking GPI vs doca-gpunetio, the doca_gpi / domain / channel object model, the GPU-side handle handoff (doca_gpu_gpi_channel*), attaching GPU memory to a GPI domain, the domain and channel attribute objects, and debugging DOCA_ERROR_* from doca_gpi_* calls. Trigger even when the user does not explicitly mention \"DOCA GPI\" — implicit phrasings include \"my CUDA kernel needs to post RDMA directly from GPU memory\", \"DOCA_ERROR_* from doca_gpi_gpu_channel_get\", \"how do I hand a GPU handle to my CUDA kernel\", \"how many channels can a GPI domain hold\", or \"GPU kernel driving RDMA without the host CPU on the path\". Refuse and route elsewhere for the doca-gpunetio Send/Receive surface, the doca-rdma queue lifecycle, DPA-side initiation (doca-rdmi), or the CUDA programming model — those belong to other skills.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-gpi/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-gpi/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -7775,10 +7803,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-gpi/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-gpi",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-gpi",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-gpi",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-gpi/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -7892,7 +7922,7 @@
       "description": "Use this skill when the user is building, running, or interpreting the doca/tools/gpunetio_ib_write_bw client+server benchmark — a CUDA kernel on the client posts RDMA WRITE work requests through the doca-gpunetio device-side surface to measure sustained GPU-driven WRITE bandwidth on a GPU+IB-device pair. Trigger even when the user does not explicitly mention \"doca-gpunetio-ib-write-bw\" or \"GPUNetIO\" — typical implicit phrasings include \"measure WRITE BW when the GPU posts the WRs\", \"BW swings between runs on the same flags\", \"is the NIC saturated or am I CPU-bound on the CUDA kernel\", \"meson compile fails for the GPUNetIO bw tool\", \"nvidia_peermem isn't picking up my GPU buffer\", or \"GPU-initiated WRITE throughput vs CPU-initiated perftest\". Refuse and route elsewhere for general doca-gpunetio library work, DOCA install, the GPU-initiated WRITE latency analog, the CPU-initiated upstream perftest, or application-level end-to-end throughput — those belong to other skills.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-gpunetio-ib-write-bw/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-gpunetio-ib-write-bw/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -7985,10 +8015,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-gpunetio-ib-write-bw/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-gpunetio-ib-write-bw",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-gpunetio-ib-write-bw",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-gpunetio-ib-write-bw",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-gpunetio-ib-write-bw/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -7997,7 +8029,7 @@
       "description": "Use this skill when the user is measuring GPU-kernel-initiated RDMA WRITE latency through doca-gpunetio — building and running the `gpunetio_ib_write_lat` client + server pair under `doca/tools/gpunetio_ib_write_lat/`, checking GPU-NIC pairing, reading the half-iter / full-iter / CUDA-side usec columns, characterizing median / p99 / jitter for a real-time control loop, picking GPUNetIO vs GPI vs CPU-initiated `perftest`, or weighing the latency-vs-batching trade-off. Trigger even without 'GPUNetIO' or 'ib_write_lat': 'GPU kernel RDMA latency benchmark', 'how fast can a CUDA kernel post a WRITE', 'p99 RDMA latency on H100 + ConnectX', 'kernel-launched WR tail latency', or 'compare GPU-init vs CPU-init perftest'. Route elsewhere for bandwidth runs (doca-gpunetio-ib-write-bw), the GPI surface (doca-gpi), library debugging (doca-gpunetio), or DOCA install.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-gpunetio-ib-write-lat/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-gpunetio-ib-write-lat/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -8090,10 +8122,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-gpunetio-ib-write-lat/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-gpunetio-ib-write-lat",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-gpunetio-ib-write-lat",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-gpunetio-ib-write-lat",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-gpunetio-ib-write-lat/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -8522,7 +8556,7 @@
       "description": "DOCA-shipped Zero-Touch RoCE RTT congestion control (ZTR RTTCC) reference algorithm on a BlueField-3 DPA: deploy, tune and evaluate doca_pcc_dev_ztr_rttcc_algo through the shipped DOCA PCC sample. Trigger on \"my RoCE-v2 flows aren't being throttled\", \"PCC sample isn't dispatching to my algo\", \"set-params returns fail\", \"algorithm loaded but counters are flat\", \"how do I pick the multipath PCC variant\", or \"do I need a custom CC algorithm on BF3\", even without naming ZTR RTTCC. Your own algorithm through the host library belongs to doca-pcc; the doca_spcx_cc command line to doca-spcx-cc. Covers picking a variant (vanilla / PM / RX-rate / multipath / window-probeless) at DPACC build time, tuning host-set parameters, and DOCA_PCC_DEV_STATUS_FAIL from the algorithm. Refuse and route elsewhere for writing a custom PCC algorithm from scratch, read-only PCC counter inspection, or firmware-only pre-Programmable PCC.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-pcc-ztr-rttcc-algo/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-pcc-ztr-rttcc-algo/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -8615,10 +8649,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-pcc-ztr-rttcc-algo/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-pcc-ztr-rttcc-algo",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-pcc-ztr-rttcc-algo",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-pcc-ztr-rttcc-algo",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-pcc-ztr-rttcc-algo/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -8942,7 +8978,7 @@
       "description": "Use this skill when the user is doing hands-on DOCA RDMI (RDMA Initiator) programming — picking doca-rdmi vs doca-rdma for an accelerator-initiated one-sided RDMA flow, standing up a doca_rdmi_connection or doca_rdmi_poster, attaching a doca_dpa_completion or doca_verbs_cq before doca_ctx_start(), retrieving the DPA-side handle for a DPA kernel, auditing whether a doca_rdmi_* symbol is EXPERIMENTAL on this DOCA, or debugging DOCA_ERROR_* returns from RDMI calls. Trigger even when the user does not say \"DOCA RDMI\" or \"initiator\" — implicit phrasings include \"my DPA kernel needs to post RDMA writes to a remote responder\", \"DPA kernel sees no completions\", \"function not found on doca_rdmi_* at link time\", \"DOCA_ERROR_BAD_STATE from completion attach\", or \"the DPA posted but the work request never arrived\". Refuse and route elsewhere for two-sided or host-CPU RDMA, the DPA programming model, GPU-side RDMA initiation, or general RDMA/IB/RoCE concepts — those belong to other skills.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-rdmi/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-rdmi/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -9035,10 +9071,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/doca-rdmi/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/doca-rdmi",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/doca-rdmi",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/doca-rdmi",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/doca-rdmi/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -10937,7 +10975,7 @@
       "description": "Select, validate, patch, and deploy existing NVIDIA Dynamo Kubernetes recipes. Use for model/backend/GPU/deployment-mode recipe bring-up; use router-starter for router-only mode work and troubleshoot for broken deployments.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/dynamo-recipe-runner/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/dynamo-recipe-runner/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -11030,10 +11068,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/dynamo-recipe-runner/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/dynamo-recipe-runner",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/dynamo-recipe-runner",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/dynamo-recipe-runner",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/dynamo-recipe-runner/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -12932,7 +12972,7 @@
       "description": "Use for non-failing HoloHub app work with ./holohub: scaffold, build, run, test, visual evidence, lint, and flow benchmarking.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/holohub-app-lifecycle/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/holohub-app-lifecycle/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -13025,10 +13065,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/holohub-app-lifecycle/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/holohub-app-lifecycle",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/holohub-app-lifecycle",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/holohub-app-lifecycle",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/holohub-app-lifecycle/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -13037,7 +13079,7 @@
       "description": "Use when a concrete ./holohub command fails, hangs, regresses, or returns wrong output and needs reproducible diagnosis and verification.",
       "category": "testing-qa",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/holohub-debug-build-run/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/holohub-debug-build-run/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -13130,10 +13172,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/holohub-debug-build-run/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/holohub-debug-build-run",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/holohub-debug-build-run",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/holohub-debug-build-run",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/holohub-debug-build-run/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -13142,7 +13186,7 @@
       "description": "Use for reusable Holoscan Module work with ./holohub: scaffold, tests, editable install, DEB/WHEEL packaging, and clean-consumer proof.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/holohub-module-lifecycle/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/holohub-module-lifecycle/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -13235,10 +13279,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/holohub-module-lifecycle/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/holohub-module-lifecycle",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/holohub-module-lifecycle",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/holohub-module-lifecycle",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/holohub-module-lifecycle/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -28892,7 +28938,7 @@
       "description": "Use when authoring or validating PAIDF augmentation YAML configs, or running remote Cosmos Transfer (including Cosmos3 WSM controls), Cosmos Predict, image-edit, or image-to-video inference.",
       "category": "media-creative",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-augmentation/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-augmentation/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -28985,10 +29031,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/paidf-augmentation/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/paidf-augmentation",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-augmentation",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/paidf-augmentation",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-augmentation/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -28997,7 +29045,7 @@
       "description": "Use when a user needs to get started with PAIDF Auto-Labeling, plan a scenario, run or debug a shipped cookbook, author prompts or cookbooks, migrate a pipeline, or configure a stage. Confirm critical inputs (data path, output path, endpoints) and ask when any are missing. This is a router: read the matching reference instead of inventing a workflow.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-auto-labeling/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-auto-labeling/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -29090,10 +29138,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/paidf-auto-labeling/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/paidf-auto-labeling",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-auto-labeling",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/paidf-auto-labeling",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-auto-labeling/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -29102,7 +29152,7 @@
       "description": "Prepare and run PAIDF Cosmos Predict video generation for DEFT media samples.",
       "category": "media-creative",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-cosmos-predict/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-cosmos-predict/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -29195,10 +29245,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/paidf-cosmos-predict/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/paidf-cosmos-predict",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-cosmos-predict",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/paidf-cosmos-predict",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-cosmos-predict/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -29207,7 +29259,7 @@
       "description": "Use when operating PAIDF Curation and Retrieval or NVIDIA Cosmos Curator pipelines (split, filter, caption, embed, dedup, shard, image annotate) or PAIDF Data Mining nearest-neighbor matching on Curator embeddings. Activate for Make or CLI pipeline config, GPU run preflight, FFmpeg sidecar, SAM3 keys, or Curator-to-TAO handoff. Do not use for generic ETL, vector-database RAG, model training, orchestration, or embeddings outside Cosmos Curator and PAIDF Data Mining.",
       "category": "data-databases",
       "license": "CC-BY-4.0 AND Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-curation-and-retrieval/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-curation-and-retrieval/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -29300,10 +29352,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/paidf-curation-and-retrieval/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/paidf-curation-and-retrieval",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-curation-and-retrieval",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/paidf-curation-and-retrieval",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-curation-and-retrieval/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -29312,7 +29366,7 @@
       "description": "Audit, prepare, and deploy PAIDF Orchestration on a Kubernetes GPU cluster - single-GPU H100/L40S hosts, managed Kubernetes, kubeadm, and similar. Select for requests to set up, install, deploy, configure, or check a PAIDF Orchestration environment; run a workflow on a new or unverified GPU host; connect via kubeconfig; validate GPU compute; deploy the Airflow controller; or choose external versus in-cluster model services. A plain SSH host is not a supported backend.",
       "category": "devops-cloud",
       "license": "CC-BY-4.0 AND Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-orchestration-setup/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-orchestration-setup/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -29405,10 +29459,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/paidf-orchestration-setup/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/paidf-orchestration-setup",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-orchestration-setup",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/paidf-orchestration-setup",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-orchestration-setup/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -29417,7 +29473,7 @@
       "description": "Use when a user describes a custom PAIDF Orchestration pipeline — a specific ordered combination of stages such as augmentation only, auto-labeling only, detection+captioning only, or image attribute augmentation without full auto-labeling — that no existing DAG in airflow/dags/workflows/ covers, and asks for a new Kubernetes DAG. Also use to check that a generated or existing DAG's model/container/prompt choices match an external spec document (e.g. a PAIDF `launchable.md`).",
       "category": "ai-agents-llm",
       "license": "CC-BY-4.0 AND Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-orchestration-write-dag/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-orchestration-write-dag/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -29510,10 +29566,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/paidf-orchestration-write-dag/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/paidf-orchestration-write-dag",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/paidf-orchestration-write-dag",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/paidf-orchestration-write-dag",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/paidf-orchestration-write-dag/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -29627,7 +29685,7 @@
       "description": "Run the PAIDF Orchestration Event Video Generation DAG on Kubernetes - image-to-video anomaly generation, auto-labeling, and anomaly dataset generation. Select for requests about event video generation, anomaly video generation, image-to-video synthesis, Cosmos3 image2video, anomaly dataset creation, safety/surveillance SDG, or generating person-falling, person-climbing, person-running, fighting, smoking/vaping, fire/smoke, or shoplifting video clips from a seed image. Runs environment setup first when controller readiness is unknown. Not for person-crop clothing/attribute augmentation (that is image-attribute-augmentation-workflow) and not for video style transfer.",
       "category": "media-creative",
       "license": "CC-BY-4.0 AND Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/physical-ai-event-video-generation/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/physical-ai-event-video-generation/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -29720,10 +29778,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/physical-ai-event-video-generation/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/physical-ai-event-video-generation",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/physical-ai-event-video-generation",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/physical-ai-event-video-generation",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/physical-ai-event-video-generation/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -29732,7 +29792,7 @@
       "description": "Run the PAIDF Orchestration Image Attribute Augmentation DAG on Kubernetes - person-crop clothing augmentation, attribute search, and augmented dataset generation. Select for requests about image attribute augmentation, person attribute search, person re-identification data, clothing augmentation, attribute captions, augmentation payloads, run status, or result retrieval. Runs environment setup first when controller readiness is unknown. Not for video or defect-image generation.",
       "category": "ai-agents-llm",
       "license": "CC-BY-4.0 AND Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/physical-ai-image-attribute-augmentation/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/physical-ai-image-attribute-augmentation/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -29825,10 +29885,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/physical-ai-image-attribute-augmentation/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/physical-ai-image-attribute-augmentation",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/physical-ai-image-attribute-augmentation",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/physical-ai-image-attribute-augmentation",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/physical-ai-image-attribute-augmentation/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -40022,7 +40084,7 @@
       "description": "Use this skill when deploying standalone RT-VLM dense captioning or calling its REST API (uploads, captions, streams, chat-completions, Kafka). Not for VSS profile deploy or video-search ingestion.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-deploy-dense-captioning/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-deploy-dense-captioning/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -40115,10 +40177,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-deploy-dense-captioning/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/vss-deploy-dense-captioning",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-deploy-dense-captioning",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/vss-deploy-dense-captioning",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-deploy-dense-captioning/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -40127,7 +40191,7 @@
       "description": "Deploy and operate the RTVI-CV-3D microservice as MV3DT (`MODE=mv3dt`): per-camera DeepStream perception plus BEV Fusion over calibrated cameras. Supports the bundled sample dataset, custom video files, and RTSP streams, and chains to `vss-generate-video-calibration` when calibration is missing. Use `vss-deploy-profile` for the full warehouse blueprint and `vss-deploy-detection-tracking-2d` for single-camera 2D detection.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-deploy-detection-tracking-3d/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-deploy-detection-tracking-3d/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -40220,10 +40284,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-deploy-detection-tracking-3d/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/vss-deploy-detection-tracking-3d",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-deploy-detection-tracking-3d",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/vss-deploy-detection-tracking-3d",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-deploy-detection-tracking-3d/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -40232,7 +40298,7 @@
       "description": "Use to select, configure, deploy, verify, debug, or tear down a VSS profile (base, search, lvs, warehouse, edge). Not for standalone microservices — use the vss-deploy-* skill.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-deploy-profile/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-deploy-profile/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -40325,10 +40391,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-deploy-profile/report.json",
       "review_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-deploy-profile/",
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/vss-deploy-profile",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-deploy-profile",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/vss-deploy-profile",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-deploy-profile/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -40337,7 +40405,7 @@
       "description": "Use this skill when deploying, operating, or integrating the VSS 3.2 GA RT-Embed Video Embedding microservice. Covers Docker Compose bring-up, GPU and storage prerequisites, the `/v1` REST API (file uploads, text and video embeddings, live RTSP streams, health and metrics), Redis/Kafka/OTel integration, common failure modes, and teardown.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-deploy-video-embedding/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-deploy-video-embedding/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -40430,10 +40498,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-deploy-video-embedding/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/vss-deploy-video-embedding",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-deploy-video-embedding",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/vss-deploy-video-embedding",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-deploy-video-embedding/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -40442,7 +40512,7 @@
       "description": "Use to run AutoMagicCalib on local MP4s, RTSP, or the bundled sample dataset, and to deploy vss-auto-calibration when needed. Do not use for non-AMC calibration or runtime analytics.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-generate-video-calibration/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-generate-video-calibration/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -40535,10 +40605,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-generate-video-calibration/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/vss-generate-video-calibration",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-generate-video-calibration",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/vss-generate-video-calibration",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-generate-video-calibration/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -40652,7 +40724,7 @@
       "description": "Use for VSS alert workflows — real-time monitoring, Alert-Bridge subscriptions, Slack notifications, incident queries, camera onboarding. Not for non-alert analytics.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-manage-alerts/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-manage-alerts/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -40745,10 +40817,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-manage-alerts/report.json",
       "review_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-manage-alerts/",
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/vss-manage-alerts",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-manage-alerts",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/vss-manage-alerts",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-manage-alerts/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -40757,7 +40831,7 @@
       "description": "Use to call the VIOS REST API (sensor list, timelines, clip extraction, snapshots, add/delete sensors and streams). Not for VLM inference or search.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-manage-video-io-storage/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-manage-video-io-storage/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -40850,10 +40924,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-manage-video-io-storage/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/vss-manage-video-io-storage",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-manage-video-io-storage",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/vss-manage-video-io-storage",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-manage-video-io-storage/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -41072,7 +41148,7 @@
       "description": "Use to deploy the vss-behavior-analytics service standalone (entrypoint, config-source, optional calibration). Not for the full warehouse deploy.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-setup-behavior-analytics/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-setup-behavior-analytics/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -41165,10 +41241,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-setup-behavior-analytics/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/vss-setup-behavior-analytics",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-setup-behavior-analytics",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/vss-setup-behavior-analytics",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-setup-behavior-analytics/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -41177,7 +41255,7 @@
       "description": "Use to deploy the vss-video-analytics-api REST service standalone (config-source, data-log bind, Elasticsearch, optional Kafka). Not for full warehouse deploy.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-setup-video-analytics-api/SKILL.md",
+      "license_url": "https://github.com/NVIDIA/skills/blob/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-setup-video-analytics-api/SKILL.md",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -41270,10 +41348,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/nvidia/skills/vss-setup-video-analytics-api/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/NVIDIA/skills/tree/main/skills/vss-setup-video-analytics-api",
+      "source_folder_url": "https://github.com/NVIDIA/skills/tree/4fc9cf6cec785070e0bf5bb4aa6c992f71b1c97e/skills/vss-setup-video-analytics-api",
       "install": {
-        "skills_cli": "npx skills add https://github.com/NVIDIA/skills/tree/main/skills/vss-setup-video-analytics-api",
-        "publisher_setup_url": "https://github.com/NVIDIA/skills/blob/main/skills/vss-setup-video-analytics-api/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/NVIDIA/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {

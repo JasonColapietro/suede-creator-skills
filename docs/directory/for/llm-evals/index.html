@@ -31,7 +31,7 @@
         "headline": "What are the best Claude Code skills for LLM evals?",
         "description": "Compare 15 graded Claude Code skills for LLM evals. huggingface-community-evals from huggingface/skills leads at 95/100 on the Suede Skill Check.",
         "url": "https://skills.suedeai.ai/directory/for/llm-evals/",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-13",
         "inLanguage": "en",
         "isPartOf": {
           "@type": "WebSite",
@@ -118,7 +118,7 @@
               "@type": "ListItem",
               "position": 6,
               "name": "prompt-engineer",
-              "url": "https://github.com/jeffallan/claude-skills/tree/main/skills/prompt-engineer"
+              "url": "https://github.com/jeffallan/claude-skills/tree/36f3fe8052da7c57083783268c6ea3265d075265/skills/prompt-engineer"
             },
             {
               "@type": "ListItem",
@@ -160,7 +160,7 @@
               "@type": "ListItem",
               "position": 13,
               "name": "decision-eval",
-              "url": "https://github.com/avelikiy/great_cto/tree/main/skills/decision-eval"
+              "url": "https://skills.suedeai.ai/directory/avelikiy/great-cto/#decision-eval"
             },
             {
               "@type": "ListItem",
@@ -224,7 +224,7 @@
             "name": "How do I install an LLM eval skill in Claude Code?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Run npx skills add with the skill folder's GitHub URL from your project, or copy the folder into .claude/skills/ and Claude Code loads it when a request matches its description. For huggingface-community-evals, run: npx skills add https://github.com/huggingface/skills/tree/main/skills/huggingface-community-evals. Each full skill page on SuedeAI.directory lists the same steps for Claude Code and Codex."
+              "text": "Run npx skills add with the skill folder's GitHub URL from your project, or copy the folder into .claude/skills/ and Claude Code loads it when a request matches its description. For advanced-evaluation, run: npx skills add https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/advanced-evaluation. Check the listing on SuedeAI.directory for license terms and any publisher updates."
             }
           },
           {
@@ -240,7 +240,7 @@
             "name": "Do these LLM eval skills work with Codex and Cursor?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Each of the 15 LLM eval skills on this page is a SKILL.md folder in the Agent Skills format, which Claude Code, Codex and Cursor all read. The skills CLI (npx skills add) installs every one of them into Claude Code, Codex, Cursor and other agents, and each full skill page adds a project-level copy into .claude/skills for Claude Code and .agents/skills for Codex. 4 of them declare compatibility in the SKILL.md frontmatter."
+              "text": "Yes. Each of the 15 LLM eval skills on this page is a SKILL.md folder in the Agent Skills format, which Claude Code, Codex and Cursor all read. The directory lists a skills CLI command for 13 of them. For older listings, check the source update for publisher changes and current setup instructions. 4 of them declare compatibility in the SKILL.md frontmatter."
             }
           },
           {
@@ -354,11 +354,11 @@
         <h3>Which LLM eval skill has the highest Suede Skill Check score?</h3>
         <p>huggingface-community-evals from huggingface/skills scores 95/100, grade A, the highest of the 17 listed LLM eval skills in the October 22, 2026 snapshot. It earns full points for structural checks, recent maintenance and instruction depth. advanced-evaluation from muratcankoylan/Agent-Skills-for-Context-Engineering follows at 93/100.</p>
         <h3>How do I install an LLM eval skill in Claude Code?</h3>
-        <p>Run npx skills add with the skill folder's GitHub URL from your project, or copy the folder into .claude/skills/ and Claude Code loads it when a request matches its description. For huggingface-community-evals, run: npx skills add https://github.com/huggingface/skills/tree/main/skills/huggingface-community-evals. Each full skill page on SuedeAI.directory lists the same steps for Claude Code and Codex.</p>
+        <p>Run npx skills add with the skill folder's GitHub URL from your project, or copy the folder into .claude/skills/ and Claude Code loads it when a request matches its description. For advanced-evaluation, run: npx skills add https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/advanced-evaluation. Check the listing on SuedeAI.directory for license terms and any publisher updates.</p>
         <h3>Are these LLM eval skills free?</h3>
         <p>All 15 LLM eval skills on this page are published in public GitHub repositories and cost nothing to download. Every one uses an open-source or open-content license, led by Apache-2.0 (7), MIT (7) and GPL-3.0 (1), so you can use and adapt the files at no cost under those terms. One skill names credentials for an outside service; each full page lists them under Before you install.</p>
         <h3>Do these LLM eval skills work with Codex and Cursor?</h3>
-        <p>Yes. Each of the 15 LLM eval skills on this page is a SKILL.md folder in the Agent Skills format, which Claude Code, Codex and Cursor all read. The skills CLI (npx skills add) installs every one of them into Claude Code, Codex, Cursor and other agents, and each full skill page adds a project-level copy into .claude/skills for Claude Code and .agents/skills for Codex. 4 of them declare compatibility in the SKILL.md frontmatter.</p>
+        <p>Yes. Each of the 15 LLM eval skills on this page is a SKILL.md folder in the Agent Skills format, which Claude Code, Codex and Cursor all read. The directory lists a skills CLI command for 13 of them. For older listings, check the source update for publisher changes and current setup instructions. 4 of them declare compatibility in the SKILL.md frontmatter.</p>
         <h3>How does SuedeAI.directory rank LLM eval skills?</h3>
         <p>By Suede Skill Check score from 0 to 99, which adds structure, description quality, instruction depth, bundled files, maintenance and curated-list citations, all read from each skill's published files. A skill joins this page when its name or summary matches the LLM evals keyword map; each repository fills at most three rows, so the table compares publishers.</p>
         <h3>Which LLM eval skills come from official publishers?</h3>

@@ -100,6 +100,51 @@ test("the built skills site has no directory pages, no old directory URLs and no
   } finally { fs.rmSync(out, { recursive: true, force: true }); }
 });
 
+test("both websites describe their social cards and use the shipped PNG dimensions", async () => {
+  const { rewriteText } = await import("../scripts/build-directory-site.mjs");
+  const docs = new URL("../docs/", import.meta.url);
+  const samples = [
+    ["directory/index.html", /one dot per skill/i],
+    ["skills/suede-seo-audit.html", /open-source agent skills/i],
+    ["skills/suede-release-linter.html", /music release linter/i],
+    ["skills/suede-rights-passport.html", /rights passport/i],
+    ["open-geo/index.html", /noindex/],
+  ];
+  for (const [rel, expected] of samples) {
+    const original = fs.readFileSync(new URL(rel, docs), "utf8");
+    const transform = rel.startsWith("directory/") ? rewriteText : skillsText;
+    const deployed = transform(original, ".html", OLD + "/" + rel);
+    const meta = key => {
+      const prefix = key.startsWith("og:") ? "property" : "name";
+      const tags = [...deployed.matchAll(new RegExp('<meta ' + prefix + '="' + key + '" content="([^"]+)"', 'g'))];
+      assert.equal(tags.length, 1, rel + " " + key);
+      return tags[0][1];
+    };
+    assert.match(meta("og:image:alt"), expected);
+    assert.equal(meta("twitter:image:alt"), meta("og:image:alt"));
+    assert.equal(meta("twitter:image"), meta("og:image"));
+    const asset = new URL(meta("og:image")).pathname.slice(1);
+    const bytes = fs.readFileSync(new URL(asset, docs));
+    assert.equal(Number(meta("og:image:width")), bytes.readUInt32BE(16));
+    assert.equal(Number(meta("og:image:height")), bytes.readUInt32BE(20));
+    const repeated = transform(deployed, ".html", OLD + "/" + rel);
+    assert.equal(repeated.match(/"og:image:alt"/g).length, 1);
+    assert.equal(repeated.match(/"twitter:image:alt"/g).length, 1);
+  }
+});
+
+test("card metadata leaves unrelated images and authored descriptions intact", () => {
+  const image = OLD + "/assets/og-image-v2.png";
+  const original = '<head><meta property="og:image" content="' + image + '"><meta property="og:image:alt" content="Original &amp; specific">' +
+    '<meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://example.org/other.png"></head>';
+  const served = skillsText(original, ".html", OLD + "/page.html");
+  assert.equal(served.match(/"og:image:alt"/g).length, 1);
+  assert.ok(served.includes('content="Original &amp; specific"'));
+  assert.ok(!served.includes("twitter:image:alt"));
+  const external = '<head><meta property="og:image" content="https://example.org/assets/og-image-v2.png"></head>';
+  assert.equal(skillsText(external, ".html", OLD + "/page.html"), external);
+});
+
 test("both builds add the agent-view switch once, only to full pages", async () => {
   const { injectAgentView, rewriteText, AGENT_VIEW_EDGE_TAG } = await import("../scripts/build-directory-site.mjs");
   const tag = '<script src="https://suedeai.ai/agent-view.js" defer></script>';

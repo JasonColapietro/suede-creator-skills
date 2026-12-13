@@ -17,6 +17,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
+import { sourceRoute, sourceLinks } from "./directory/source-routes.mjs";
 import { SCORE_METHOD, qualityScore, scorePoints, letterGrade, listed, qualifies, badgePair, badgeMarkdown, badgeHtml, shieldSvg, listingTarget, promotionActive } from "./directory/badges.mjs";
 import { featuredProjectsHtml, featuredProjects, directoryMembers, directoryMembersHtml, newestPublishedFirst, isPending, pendingStatusHtml } from "./directory/featured.mjs";
 import { parseGuide, renderGuideBody } from "./directory/editorial.mjs";
@@ -47,6 +48,7 @@ const FULL_TABLE_ROWS = 100;
 
 const datasetBytes = fs.readFileSync(path.join(repoRoot, "directory", "skills.json"));
 const data = JSON.parse(datasetBytes.toString("utf8"));
+const resolveSourceLinks = sourceLinks(data.repos);
 const snapshot = { date: data.generated, sha256: createHash("sha256").update(datasetBytes).digest("hex") };
 if (!/^[a-f0-9]{32}$/.test(data.snapshot_id || "")) throw new Error("skills.json: missing refresh snapshot_id");
 // A scoped reassessment replaces one accepted listing in memory. Keep the
@@ -322,7 +324,9 @@ data.skills = data.skills.map((base) => {
   const repoSlug = `${slugify(owner)}/${slugify(name)}`;
   const tree = c.dir === "." ? "" : `${c.dir}/`;
   const branch = sourceReview?.branch || meta.branch;
-  const sourceRef = sourceReview?.revision || meta.branch;
+  const route = sourceRoute(c, sourceReview?.revision || meta.commit_sha);
+  // Evidence and license links always describe the scored folder.
+  const sourceRef = sourceReview?.revision || (route ? meta.commit_sha : meta.branch);
   const blob = (p) => `https://github.com/${c.repo}/blob/${sourceRef}/${p}`;
   return {
     ...c,
@@ -342,6 +346,7 @@ data.skills = data.skills.map((base) => {
     license_url: c.license_evidence?.length > 1 ? `https://github.com/${c.repo}/tree/${sourceRef}/${c.license_file}` : c.license_file ? blob(c.license_file) : blob(`${tree}SKILL.md`),
     branch,
     source_ref: sourceRef,
+    route,
     commit_date: sourceReview?.commitDate || meta.commit_date,
     assessment_date: sourceReview?.assessmentDate || meta.assessment_date || null,
     lists: meta.lists,
@@ -955,7 +960,7 @@ ${nav(here, absolute)}
 ${here === "directory/" ? "" : kindBar(here, absolute)}
     <main id="main" tabindex="-1" class="shell directory">
 ${h1Html}
-${body}${!canonical || body.includes(" data-share") ? "" : `\n${shareRow(here, shareText(title))}`}
+${resolveSourceLinks(body)}${!canonical || body.includes(" data-share") ? "" : `\n${shareRow(here, shareText(title))}`}
 ${GROWTH && (here === "directory/" || here === "directory/top/" || here === "directory/check/" || here.startsWith("directory/topics/") || categories.some(c => here === `directory/${c.slug}/`)) ? `<section class="panel" aria-labelledby="rising-signup"><h2 id="rising-signup">Find your next useful skill</h2><p>Explore Rising Skills with quality scores and source reports, or search from inside your agent.</p><p>${NEWSLETTER.signup_url ? `<a class="button" href="${esc(NEWSLETTER.signup_url)}">Get Rising Skills by email</a> · ` : ""}<a href="${rel(here, 'directory/rising/')}">Read Rising Skills</a> · <a href="${rel(here, 'directory/finder/')}">Install the finder</a> · <a href="${rel(here, 'directory/state-of-agent-skills/')}">State of Agent Skills</a></p></section>` : ""}
 ${STAR_PAGES.has(here) ? starPanel() : ""}
     </main>
@@ -1334,12 +1339,14 @@ ${lanes.length > 1 ? `          <fieldset class="facet-chips" data-facet-for="${
 
 function skillRow(here, s, { showRepo, showLicense = false }) {
   const cat = catBySlug.get(s.category);
-  const nameCell = (s.featured || s.full_page)
-    ? `<a href="${rel(here, skillPath(s))}">${esc(displayName(s))}</a>`
-    : `<a href="${esc(s.folder_url)}" target="_blank" rel="noopener">${esc(displayName(s))}</a>`;
-  const desc = s.featured ? s.summary : trimTo(s.description, 150);
   const r = repos.get(s.repo_slug);
   const repoTarget = r.hasPage ? `${rel(here, r.target)}#${esc(s.slug)}` : null;
+  const nameCell = (s.featured || s.full_page)
+    ? `<a href="${rel(here, skillPath(s))}">${esc(displayName(s))}</a>`
+    : s.route?.kind === "unavailable"
+      ? `<a href="${showRepo && repoTarget ? repoTarget : rel(here, skillPath(s) + "report.json")}">${esc(displayName(s))}</a>`
+      : `<a href="${esc(s.folder_url)}" target="_blank" rel="noopener">${esc(displayName(s))}</a>`;
+  const desc = s.featured ? s.summary : trimTo(s.description, 150);
   const second = showRepo
     ? repoTarget
       ? `<a href="${repoTarget}">${esc(s.repo)}</a>`
@@ -1354,10 +1361,11 @@ function skillRow(here, s, { showRepo, showLicense = false }) {
         ? `<p><a href="${rel(here, skillPath(s))}#badge">Get badges</a></p>`
         : `<details class="row-badges"><summary>Get badges</summary>${qualityBadgeContent(s, `-${s.slug}`)}</details>`;
   const report = showRepo ? "" : `<p class="row-report">${reportLinks(here, s)}</p>`;
+  const source = !showRepo && !s.featured && !s.full_page && s.route ? collectionSource(here, s) : "";
   const note = NOTES[s.id];
   const assessed = s.assessment_date ? `<p class="muted">Source assessed ${esc(longDate(s.assessment_date))}.</p>` : "";
   const notice = note?.notice ? `<p class="muted">${esc(note.notice)} <a href="${esc(note.source)}" target="_blank" rel="noopener">Service and data terms</a>.</p>` : "";
-  return `            <tr${id} ${rowData(s)}><td class="name">${nameCell} ${gradeChip(s)}</td><td class="meta">${second}</td><td class="desc">${badges}${esc(desc)}${assessed}${notice}${report}</td></tr>`;
+  return `            <tr${id} ${rowData(s)}><td class="name">${nameCell} ${gradeChip(s)}</td><td class="meta">${second}</td><td class="desc">${badges}${esc(desc)}${assessed}${notice}${source}${report}</td></tr>`;
 }
 
 function skillTable(here, rows, { id, showRepo, caption, showLicense = false }) {
@@ -1521,7 +1529,45 @@ ${items.map((t) => `          <li>${t}</li>`).join("\n")}
 
 const shq = (v) => (/^[\w./@:+-]+$/.test(v) ? v : `'${String(v).replace(/'/g, "'\\''")}'`);
 // The GitHub URL of a skill folder, as the skills CLI takes it.
-const skillTreeUrl = (s) => (s.dir === "." ? (s.branch === "main" ? `https://github.com/${s.repo}` : `https://github.com/${s.repo}/tree/${s.branch}`) : `https://github.com/${s.repo}/tree/${s.branch}/${s.dir}`);
+const skillTreeUrl = (s) => s.route?.dir ? s.route.url : (s.dir === "." ? (s.branch === "main" ? `https://github.com/${s.repo}` : `https://github.com/${s.repo}/tree/${s.branch}`) : `https://github.com/${s.repo}/tree/${s.branch}/${s.dir}`);
+
+const sourceOnly = s => Boolean(s.route && !s.route.dir);
+const canInstall = s => !sourceOnly(s) && licenseKind(s) !== "restricted";
+const installCommand = s => canInstall(s) ? `npx skills add ${shq(skillTreeUrl(s))}` : null;
+
+// A search result can land directly on a table row. Keep the source update
+// and any current command at that anchor, even outside the collection picks.
+function collectionSource(here, s) {
+  const summary = {
+    moved: "Show the new folder and install command",
+    replacement: "See the publisher’s replacement",
+    historical: "Check the archived source",
+    retired: "See the retirement notice",
+    unavailable: "Repository unavailable · View details",
+    legacy: "Check the legacy version",
+  }[s.route.kind];
+  const command = installCommand(s);
+  const snippet = command ? codeBlock({ label: "Install " + esc(displayName(s)), key: "row-install-" + esc(s.slug) }, command) : "";
+  return `<details class="row-source check-details"><summary>${esc(summary)}</summary>${sourceNotice(here, s, true)}${snippet}</details>`;
+}
+
+function sourceNotice(here, s, inRow = false) {
+  const route = s.route;
+  if (!route) return "";
+  const links = [];
+  if (route.url) links.push(`<a href="${esc(route.url)}">${esc(route.label)}</a>`);
+  if (route.evidence) links.push(`<a href="${esc(route.evidence)}">Publisher’s migration notes</a>`);
+  if (route.successor) {
+    const target = data.skills.find(t => t.repo === s.repo && t.slug === route.successor);
+    if (target && (target.featured || target.full_page)) {
+      links.push(`<a href="${rel(here, skillPath(target))}">Read the ${esc(displayName(target))} review</a>`);
+    }
+  }
+  if (route.kind !== "unavailable") links.push(`<a href="${esc(s.skill_md_url)}">Read the assessed version</a>`);
+  else if (!inRow) links.push(`<a href="${rel(here, skillPath(s) + "report.json")}">Read the archived report</a>`);
+  return `<p class="source-update"><strong>Source update</strong> · ${esc(route.text)} The score and license apply to the reviewed version.</p>
+        ${links.length ? `<p>${links.join(" · ")}</p>` : ""}`.trimEnd();
+}
 
 function codeBlock(id, text) {
   return `        <div class="snippet">
@@ -1531,6 +1577,10 @@ function codeBlock(id, text) {
 }
 
 function installSection(here, s) {
+  if (sourceOnly(s)) return `      <section class="panel" aria-labelledby="install-title">
+        <h2 id="install-title">Source and setup for ${esc(displayName(s))}</h2>
+        ${sourceNotice(here, s)}
+      </section>`;
   const kind = licenseKind(s);
   const who = publisherName(s.owner, s.official);
   if (kind === "restricted") {
@@ -1556,7 +1606,7 @@ rm -rf .claude/skills/${shq(s.name)}/.git`
       : `tmp="$(mktemp -d)"
 git clone --depth 1${s.branch === "main" ? "" : ` --branch ${shq(s.branch)}`} https://github.com/${s.repo}.git "$tmp/repo"
 mkdir -p .claude/skills
-cp -R "$tmp/repo/"${shq(s.dir)} .claude/skills/
+cp -R "$tmp/repo/"${shq(s.route?.dir || s.dir)} .claude/skills/
 rm -rf "$tmp"`;
   // Codex reads repository skills from .agents/skills and user skills from
   // ~/.agents/skills (developers.openai.com/codex/skills, checked 2026-10-23).
@@ -1568,7 +1618,7 @@ rm -rf .agents/skills/${shq(s.name)}/.git`
       : `tmp="$(mktemp -d)"
 git clone --depth 1${s.branch === "main" ? "" : ` --branch ${shq(s.branch)}`} https://github.com/${s.repo}.git "$tmp/repo"
 mkdir -p .agents/skills
-cp -R "$tmp/repo/"${shq(s.dir)} .agents/skills/
+cp -R "$tmp/repo/"${shq(s.route?.dir || s.dir)} .agents/skills/
 rm -rf "$tmp"`;
   const note =
     kind === "noncommercial"
@@ -1580,7 +1630,7 @@ rm -rf "$tmp"`;
     : "";
   return `      <section class="panel" aria-labelledby="install-title">
         <h2 id="install-title">Install ${esc(displayName(s))}</h2>
-${prerequisites}        <p>The skills CLI works with Claude Code, Codex, Cursor and other agents; the other routes copy the folder by hand.</p>
+${s.route ? sourceNotice(here, s) + "\n" : ""}${prerequisites}        <p>The skills CLI works with Claude Code, Codex, Cursor and other agents; the other routes copy the folder by hand.</p>
 ${codeBlock({ label: "Skills CLI", key: "install-cli" }, npx)}
 ${codeBlock({ label: "Claude Code, project-level copy", key: "install-claude" }, claude)}
 ${codeBlock({ label: "Codex, project-level copy", key: "install-codex" }, codex)}
@@ -1616,7 +1666,7 @@ function directorySummary(here, s) {
     restricted: `${who} publishes it under its own terms, which restrict copying; the install section shows the publisher's route.`,
     unknown: `${who} publishes it under ${s.license}; read the terms before you reuse the files.`,
   }[kind];
-  const agents = kind === "restricted" ? "" : " It installs in Claude Code, Codex, Cursor and other agents that read the Agent Skills format.";
+  const agents = kind === "restricted" || sourceOnly(s) ? "" : " It installs in Claude Code, Codex, Cursor and other agents that read the Agent Skills format.";
   const text = `${ensureSentence(verb)} Listed in ${cat.title}, it is built for Claude Code users working on ${cat.lower.replace(/ and creative$/, " and creative work")}. It scores ${s.score}/100, grade ${s.grade}, on the Suede Skill Check${drivers.length ? `, with full points for ${listPhrase(drivers)}` : ""}. ${license}${agents}`;
   const tasks = tasksBySkill.get(s.id) || [];
   const alt = altBySkill.get(s.id);
@@ -1702,7 +1752,7 @@ ${heads.map(([lvl, h]) => `          <li class="lvl-${lvl}">${esc(h)}</li>`).joi
     ? `        <h3>Files in the skill folder</h3>
         <ul class="file-list">
 ${fileNames.map((f) => `          <li><code>${esc(f)}</code></li>`).join("\n")}
-        </ul>${s.file_count > fileNames.length ? `\n        <p class="muted">Showing ${fileNames.length} of ${fmt(s.file_count)} files. <a href="${esc(s.folder_url)}" target="_blank" rel="noopener">Browse the folder on GitHub</a>.</p>` : ""}`
+        </ul>${s.file_count > fileNames.length ? `\n        <p class="muted">Showing ${fileNames.length} of ${fmt(s.file_count)} files.${s.route?.kind === "unavailable" ? "" : ` <a href="${esc(s.folder_url)}" target="_blank" rel="noopener">Browse the folder on GitHub</a>.`}</p>` : ""}`
     : "";
   const checks = CHECKS.map((c) => `              <tr><td>${esc(c.label)}</td><td class="${s.checks[c.id] ? "pass" : "miss"}">${s.checks[c.id] ? "Pass" : "Not met"}</td></tr>`).join("\n");
   const rawPoints = s.score_parts.reduce((n, p) => n + p.points, 0);
@@ -1718,7 +1768,7 @@ ${fileNames.map((f) => `          <li><code>${esc(f)}</code></li>`).join("\n")}
       <div class="skill-head">
         <div>
           <p class="lead">${esc(ensureSentence(s.summary))}</p>
-          <div class="skill-actions">${licenseKind(s) !== "restricted" ? `<button type="button" class="button" data-copy-target="install-cli">Copy install command</button> ` : ""}<a class="button secondary" href="${esc(s.folder_url)}" target="_blank" rel="noopener">View on GitHub</a> <a class="button secondary" href="${esc(s.skill_md_url)}" target="_blank" rel="noopener">Read SKILL.md</a> ${saveButton(s)}</div>
+          <div class="skill-actions">${sourceOnly(s) ? `<a class="button" href="#install-title">${s.route.kind === "replacement" ? "See the publisher’s replacement" : "Check source availability"}</a> ` : ""}${canInstall(s) ? `<button type="button" class="button" data-copy-target="install-cli">Copy install command</button> ` : ""}${s.route?.kind === "unavailable" ? "" : `<a class="button secondary" href="${esc(s.folder_url)}" target="_blank" rel="noopener">${s.route ? "View assessed folder" : "View on GitHub"}</a> <a class="button secondary" href="${esc(s.skill_md_url)}" target="_blank" rel="noopener">Read SKILL.md</a>`} ${saveButton(s)}</div>
         </div>
 ${scoreCard(s)}
       </div>
@@ -1733,7 +1783,7 @@ ${beforeInstall(s)}
 ${directorySummary(here, s)}
       <section class="panel" aria-labelledby="author-title">
         <h2 id="author-title">How the author describes it</h2>
-        <blockquote class="author-quote" cite="${esc(s.skill_md_url)}">
+        <blockquote class="author-quote"${s.route?.kind === "unavailable" ? "" : ` cite="${esc(s.skill_md_url)}"`}>
           <p>${esc(s.description)}</p>
         </blockquote>
         <p class="muted">From the <code>description</code> field of <a href="${esc(s.skill_md_url)}" target="_blank" rel="noopener">SKILL.md</a>. Agents read this line to decide when to load the skill.</p>
@@ -1812,9 +1862,9 @@ ${servicesCta("skill", s.category, here, { compact: true, publisher: publisherCl
     "@type": "SoftwareSourceCode",
     name: displayName(s),
     description: `${ensureSentence(s.summary)} Suede Skill Check: ${s.score}/100, grade ${s.grade}. Security scan: not scanned.`,
-    codeRepository: s.folder_url,
+    codeRepository: s.route?.kind === "unavailable" ? undefined : s.folder_url,
     programmingLanguage: "Markdown",
-    license: s.license_url,
+    license: s.route?.kind === "unavailable" ? s.license : s.license_url,
     dateModified: s.commit_date,
     keywords: [cat.title, "Agent Skills", "SKILL.md"],
   };
@@ -1901,18 +1951,18 @@ function collectionChoice(here, s, index) {
   const license = kind === "noncommercial" ? `${s.license} allows non-commercial use. Read the publisher's terms before using it in a commercial workflow.`
     : kind === "restricted" ? `${s.license} restricts copying. Use the publisher's installation route.`
       : kind === "open" ? `${s.license} governs reuse and modification of these files.` : `Reuse is governed by ${s.license}; read the linked license for the applicable terms.`;
-  const command = kind === "restricted" ? "" : codeBlock({ label: `Select one skill: ${esc(displayName(s))}`, key: `collection-install-${index}` }, `npx skills add ${shq(skillTreeUrl(s))}`);
+  const command = sourceNotice(here, s) + (canInstall(s) ? codeBlock({ label: `Select one skill: ${esc(displayName(s))}`, key: `collection-install-${index}` }, installCommand(s)) : "");
   return `        <article class="collection-choice" id="choice-${esc(s.slug)}">
           <h3>${esc(displayName(s))} <span class="grade grade-${s.grade.toLowerCase()}">${s.score}/100 · ${s.grade}</span></h3>
           <p><b>Publisher's task description:</b> ${esc(s.description)}</p>
-          <p>${esc(requirements)}. <a href="${esc(report.source.skill_md_url)}" target="_blank" rel="noopener">Read the assessed SKILL.md</a>${s.assessment_date ? ` (${longDate(s.assessment_date)})` : ""}.</p>
+          <p>${esc(requirements)}. ${s.route?.kind === "unavailable" ? "Source recorded in this report" : `<a href="${esc(report.source.skill_md_url)}" target="_blank" rel="noopener">Read the assessed SKILL.md</a>`}${s.assessment_date ? ` (${longDate(s.assessment_date)})` : ""}.</p>
           <p><b>Score evidence:</b> ${esc(drivers.length ? `Full points for ${listPhrase(drivers)}.` : "Points are itemized in the report.")} ${esc(gaps.length ? `Largest point gaps: ${gaps.map((p) => `${p.label.toLowerCase()} (${p.points}/${p.max})`).join("; ")}.` : "Every rubric component earned its available points; the published score is capped at 99.")}</p>
           <details><summary>See all score components for ${esc(displayName(s))}</summary>
 ${factsTable(s.score_parts.map((p) => [esc(p.label), `${p.points} of ${p.max}`]))}
           </details>
           <p><a href="${esc(s.license_url)}" target="_blank" rel="noopener">License</a>: ${esc(license)}</p>
 ${operational ? `          <ul>${operational}</ul>\n` : ""}${setup?.text ? `          <p>${esc(setup.text)} <a href="${esc(setup.source)}" target="_blank" rel="noopener">Publisher setup instructions</a>.</p>\n` : ""}${command}
-          <p><a href="${rel(here, `${skillPath(s)}report.json`)}" download>Download ${esc(displayName(s))} score report</a>${s.featured || s.full_page ? ` · <a href="${rel(here, skillPath(s))}">Read the full ${esc(displayName(s))} review and install guide</a>` : ` · <a href="${esc(s.folder_url)}" target="_blank" rel="noopener">Browse the skill's source folder</a>`}</p>
+          <p><a href="${rel(here, `${skillPath(s)}report.json`)}" download>Download ${esc(displayName(s))} score report</a>${s.featured || s.full_page ? ` · <a href="${rel(here, skillPath(s))}">Read the full ${esc(displayName(s))} review and ${sourceOnly(s) ? "source update" : "install guide"}</a>` : s.route?.kind === "unavailable" ? "" : ` · <a href="${esc(s.folder_url)}" target="_blank" rel="noopener">Browse the skill's source folder</a>`}</p>
         </article>`;
 }
 
@@ -1928,11 +1978,11 @@ function collectionUtility(here, r) {
     lead,
     html: `      <section class="panel" id="collection-overview" aria-labelledby="collection-overview-title">
         <h2 id="collection-overview-title">What this collection offers</h2>
-        <p>${esc(plural(r.skills.length, "listed skill"))}; recorded ${r.skills.length === 1 ? "score" : "scores"} ${scoreRange}.${full ? ` ${plural(full, "full review")} with separate installation details.` : ""} Scores describe the saved source snapshot, using the <a href="${rel(here, "directory/methodology/")}#score">Suede Skill Check</a>.</p>
+        <p>${esc(plural(r.skills.length, "listed skill"))}; recorded ${r.skills.length === 1 ? "score" : "scores"} ${scoreRange}.${full ? ` ${plural(full, "full review")} with ${r.skills.some(sourceOnly) ? "source and setup details" : "separate installation details"}.` : ""} Scores describe the saved source snapshot, using the <a href="${rel(here, "directory/methodology/")}#score">Suede Skill Check</a>.</p>
         <p>Coverage: ${r.categories.map((c) => `<a href="${rel(here, catPath(c))}">${esc(catBySlug.get(c).title)}</a> (${r.skills.filter((s) => s.category === c).length})`).join(" · ")}.</p>
         <p class="muted">Snapshot: <time datetime="${snapshot.date}">${longDate(snapshot.date)}</time>. The checks measure published files, documentation and maintenance signals. Security scan: not scanned; this is not a runtime test.</p>
-        <p><a href="#choose-skill">Choose a skill</a> · <a href="#collection-install">Install and verify</a> · <a href="#skills-title">All listed skills</a> · <a href="#collection-compare">Compare collections</a></p>
-        <p><a href="collection.json" download="${esc(r.name)}-collection.json">Download the collection manifest</a>: complete task descriptions, scores, license information, source revisions and install routes for ${r.skills.length === 1 ? "the listed skill" : `all ${plural(r.skills.length, "listed skill")}`}. Use it to compare options or hand your selection to an agent.</p>
+        <p><a href="#choose-skill">Choose a skill</a> · <a href="#collection-install">${r.skills.every(sourceOnly) ? "Check source history" : "Install and verify"}</a> · <a href="#skills-title">All listed skills</a> · <a href="#collection-compare">Compare collections</a></p>
+        <p><a href="collection.json" download="${esc(r.name)}-collection.json">Download the collection manifest</a>: complete task descriptions, scores, license information, source revisions and ${r.skills.some(sourceOnly) ? "availability notes" : "install routes"} for ${r.skills.length === 1 ? "the listed skill" : `all ${plural(r.skills.length, "listed skill")}`}. Use it to compare options or hand your selection to an agent.</p>
       </section>
 ${collectionWorkflow(r)}
       <section class="panel" id="choose-skill" aria-labelledby="choose-skill-title">
@@ -1941,12 +1991,14 @@ ${collectionWorkflow(r)}
 ${picks.map((s, index) => collectionChoice(here, s, index)).join("\n")}
       </section>
       <section class="panel" id="collection-install" aria-labelledby="collection-install-title">
-        <h2 id="collection-install-title">Install and verify your selection</h2>
+        <h2 id="collection-install-title">${r.skills.every(sourceOnly) ? "How to check an older listing" : "Install and verify your selection"}</h2>
         <ol>
-          <li><b>Select one skill.</b> Use the folder-specific command beside its description${r.withheld || r.scopedInstall || (r.hasRootSkill && r.skills.length > 1) ? "; a whole-repository install can include other files or miss nested skills, so use the listed skill's folder" : " to start with the workflow you need"}. Skills with publisher-specific license terms link to that publisher's setup route.</li>
+${r.skills.every(sourceOnly) ? `          <li><b>Check the source update.</b> Follow any publisher guidance about a replacement or a newer version.</li>
+          <li><b>Read the archived report.</b> Match the recorded revision and license to the files you have.</li>
+          <li><b>Verify current availability.</b> Review the current publisher instructions and license before using a different version.</li>` : `          <li><b>Select one skill.</b> ${r.skills.some(sourceOnly) ? "Check the source update for older entries. Where available, use the command beside the description" : "Use the folder-specific command beside its description"}${r.withheld || r.scopedInstall || (r.hasRootSkill && r.skills.length > 1) ? "; a whole-repository install can include other files or miss nested skills, so use the listed skill's folder" : " to start with the workflow you need"}. Skills with publisher-specific license terms link to that publisher's setup route.</li>
           <li><b>Read the setup requirements.</b> Check the source, license and any named tools or environment variables. Installing a SKILL.md folder supplies instructions to the agent; any external CLI, MCP server, account or service still needs its own setup.</li>
           <li><b>Check the result.</b> Open the installed SKILL.md and confirm that its name matches your selection. In Claude Code use the project's <code>.claude/skills/</code> folder; in Codex use <code>.agents/skills/</code>. The skills CLI also supports other Agent Skills hosts.</li>
-          <li><b>Try one representative task.</b> Supply the input files, expected output and success criteria. Compare the result with those criteria before adding more skills or running the workflow on live work.</li>
+          <li><b>Try one representative task.</b> Supply the input files, expected output and success criteria. Compare the result with those criteria before adding more skills or running the workflow on live work.</li>`}
         </ol>
         <p><a href="${rel(here, "directory/guides/install-agent-skills/")}">Step-by-step installation for Claude Code, Codex and Cursor</a> · <a href="${rel(here, "directory/trust/")}">Read the directory's security and source policy</a>.</p>
       </section>`,
@@ -1974,7 +2026,7 @@ function renderRepo(r) {
     // whole-repository install would bring only that one.
     // Hidden when it would also install a skill the directory withholds, one
     // whose license restricts copying, or only a root skill that hides the rest.
-    ["Install every skill", r.scopedInstall || r.withheld || r.skills.some((s) => licenseKind(s) === "restricted") || (r.hasRootSkill && r.skills.length > 1) ? "" : `<code>npx skills add https://github.com/${esc(r.repo)}</code>`],
+    ["Install every skill", r.scopedInstall || r.withheld || r.skills.some((s) => !canInstall(s)) || (r.hasRootSkill && r.skills.length > 1) ? "" : `<code>npx skills add https://github.com/${esc(r.repo)}</code>`],
     ["README badge", `<a href="#badge">Get the badge for this listing</a>`],
   ]);
   const relatedRepos = linkedRepos.filter((o) => o.primary === r.primary && o.slug !== r.slug && (o.indexable || !o.hasPage)).slice(0, 6);
@@ -1982,7 +2034,7 @@ function renderRepo(r) {
   const serviceNote = service?.text ? `      <section class="panel" aria-labelledby="service-title"><h2 id="service-title">Service and licensing</h2><p>${esc(service.text)} <a href="${esc(service.source)}" target="_blank" rel="noopener">Publisher terms</a>.</p></section>\n` : "";
   const body = `${bc.html}
       <p class="lead">${esc(lead)}</p>
-      <p><a class="button" href="https://github.com/${esc(r.repo)}" target="_blank" rel="noopener">View ${esc(r.repo)} on GitHub</a></p>
+      ${r.skills.every(s => s.route?.kind === "unavailable") ? `<p>Suede could not verify access to this repository on ${esc(longDate(r.skills[0].route.checked))}. <a href="#choose-skill">Browse the archived skill reports</a>.</p>` : `<p><a class="button" href="https://github.com/${esc(r.repo)}" target="_blank" rel="noopener">View ${esc(r.repo)} on GitHub</a></p>`}
       <section class="panel" aria-labelledby="facts-title">
         <h2 id="facts-title">At a glance</h2>
 ${facts}
@@ -1990,7 +2042,7 @@ ${facts}
 ${serviceNote}${utility.html}
       <section class="panel" aria-labelledby="skills-title">
         <h2 id="skills-title">Skills in ${esc(r.repo)}</h2>
-        <p class="muted">Use the table to compare the full collection. Linked names open a detailed review when available; other names open the publisher's source folder.</p>
+        <p class="muted">${r.skills.every(s => s.route?.kind === "unavailable") ? "Compare the archived scores and licenses. Select a name to open its detailed review or download its score report." : "Use the table to compare the full collection. Linked names open a detailed review when available; other names open the publisher's source folder."}</p>
 ${r.skills.length > 30 ? filterField("repo-skills", r.skills.length, "skills") : ""}
 ${skillTable(here, r.skills, { id: "repo-skills", showRepo: false, caption: "skills", showLicense: r.licenseCounts.length > 1 })}
       </section>
@@ -2026,7 +2078,7 @@ ${relatedRepos.map((o) => `          <a class="link-row" href="${rel(here, o.tar
   const top = r.skills.slice(0, 3).map((s) => displayName(s)).join(", ");
   // Name as many top skills as fit, so the description stays a whole sentence.
   const repoLead = `${plural(r.skills.length, "agent skill")} from ${r.repo}`;
-  const repoTail = "Install steps, Suede Skill Check grades and a README badge.";
+  const repoTail = r.skills.every(sourceOnly) ? "Compare archived reports, source history and license details." : "Install steps, Suede Skill Check grades and a README badge.";
   const description = [3, 2, 1].map((k) => `${repoLead}, including ${r.skills.slice(0, k).map((s) => displayName(s)).join(", ")}. ${repoTail}`)
     .concat(`${repoLead}. ${repoTail}`)
     .find((d) => d.length <= META_MAX) || trimTo(`${repoLead}, including ${top}. ${repoTail}`, META_MAX);
@@ -2041,11 +2093,11 @@ ${relatedRepos.map((o) => `          <a class="link-row" href="${rel(here, o.tar
     dateModified: PAGE_DATE,
     isPartOf: DIRECTORY_REF, publisher: PUBLISHER_REF,
     breadcrumb: { "@id": `${url(here)}#breadcrumb` },
-    about: { "@type": "SoftwareSourceCode", name: r.repo, codeRepository: `https://github.com/${r.repo}` },
+    about: { "@type": "SoftwareSourceCode", name: r.repo, ...(r.skills.every(s => s.route?.kind === "unavailable") ? {} : { codeRepository: `https://github.com/${r.repo}` }) },
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: r.skills.length,
-      itemListElement: r.skills.slice(0, 50).map((s, i) => ({ "@type": "ListItem", position: i + 1, name: displayName(s), url: (s.featured || s.full_page) ? url(skillPath(s)) : s.folder_url })),
+      itemListElement: r.skills.slice(0, 50).map((s, i) => ({ "@type": "ListItem", position: i + 1, name: displayName(s), url: s.route?.kind === "unavailable" ? listItemUrl(s) : (s.featured || s.full_page) ? url(skillPath(s)) : s.folder_url })),
     },
   };
   if (r.official) collection.about.author = { "@type": "Organization", name: r.publisher, url: `https://github.com/${r.owner}` };
@@ -2079,7 +2131,8 @@ ${relatedRepos.map((o) => `          <a class="link-row" href="${rel(here, o.tar
         report_url: `${url(skillPath(s))}report.json`,
         review_url: s.featured || s.full_page ? url(skillPath(s)) : null,
         source_folder_url: s.folder_url,
-        install: { skills_cli: licenseKind(s) === "restricted" ? null : `npx skills add ${shq(skillTreeUrl(s))}`, publisher_setup_url: NOTES[s.id]?.source || s.skill_md_url },
+        install: { skills_cli: installCommand(s), publisher_setup_url: s.route?.kind === "unavailable" ? null : s.route?.url || NOTES[s.id]?.source || s.skill_md_url,
+          ...(s.route ? { source_status: s.route.kind, checked: s.route.checked } : {}) },
       };
     }),
   }, null, 2) + "\n");
@@ -2277,20 +2330,24 @@ function freeAnswer(rows, subject) {
 }
 
 function agentsAnswer(rows, subject) {
-  const restricted = rows.filter((s) => licenseKind(s) === "restricted");
-  const routes = rows.length - restricted.length;
+  const restricted = rows.filter((s) => !sourceOnly(s) && licenseKind(s) === "restricted");
+  const routes = rows.filter(canInstall).length;
   const compat = rows.filter((s) => s.compatibility);
   const parts = [`Yes. Each of the ${fmt(rows.length)} ${subject} is a SKILL.md folder in the Agent Skills format, which Claude Code, Codex and Cursor all read.`];
-  parts.push(`The skills CLI (npx skills add) installs ${routes === rows.length ? "every one of them" : `${fmt(routes)} of them`} into Claude Code, Codex, Cursor and other agents, and each full skill page adds a project-level copy into .claude/skills for Claude Code and .agents/skills for Codex.`);
+  if (rows.some(sourceOnly)) {
+    if (routes) parts.push(`The directory lists a skills CLI command for ${fmt(routes)} of them.`);
+    parts.push("For older listings, check the source update for publisher changes and current setup instructions.");
+  } else parts.push(`The skills CLI (npx skills add) installs ${routes === rows.length ? "every one of them" : `${fmt(routes)} of them`} into Claude Code, Codex, Cursor and other agents, and each full skill page adds a project-level copy into .claude/skills for Claude Code and .agents/skills for Codex.`);
   if (restricted.length) parts.push(`${listPhrase(restricted.map((s) => displayName(s)))} ${restricted.length === 1 ? "follows" : "follow"} the publisher's own install route, shown on ${restricted.length === 1 ? "its" : "their"} page.`);
   if (compat.length) parts.push(`${compat.length === 1 ? `${displayName(compat[0])} declares` : `${fmt(compat.length)} of them declare`} compatibility in the SKILL.md frontmatter.`);
   return parts.join(" ");
 }
 
 function installAnswer(rows, noun) {
-  const pick = rows.find((s) => licenseKind(s) !== "restricted");
+  const pick = rows.find(canInstall);
+  if (!pick && rows.some(sourceOnly)) return "Choose a listing and check its source update for the current publisher route or an archived report.";
   if (!pick) return `Each ${noun} skill on this page is published under its publisher's own terms. Open its listing to follow the publisher's install route.`;
-  return `Run npx skills add with the skill folder's GitHub URL from your project, or copy the folder into .claude/skills/ and Claude Code loads it when a request matches its description. For ${displayName(pick)}, run: npx skills add ${skillTreeUrl(pick)}. Each full skill page on ${SITE_LABEL} lists the same steps for Claude Code and Codex.`;
+  return `Run npx skills add with the skill folder's GitHub URL from your project, or copy the folder into .claude/skills/ and Claude Code loads it when a request matches its description. For ${displayName(pick)}, run: npx skills add ${skillTreeUrl(pick)}. Check the listing on ${SITE_LABEL} for license terms and any publisher updates.`;
 }
 
 // Visible Q&A and its FAQPage node, built from the same strings so the two
@@ -2448,7 +2505,7 @@ ${servicesCta("task", cats[0], here)}
           "@id": `${url(here)}#list`,
           name: `Claude Code skills for ${t.job.topic}`,
           numberOfItems: t.rows.length,
-          itemListElement: t.rows.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: displayName(s), url: (s.featured || s.full_page) ? url(skillPath(s)) : s.folder_url })),
+          itemListElement: t.rows.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: displayName(s), url: s.route?.kind === "unavailable" ? listItemUrl(s) : (s.featured || s.full_page) ? url(skillPath(s)) : s.folder_url })),
         },
       },
       bc.ld,
@@ -2624,7 +2681,7 @@ ${more.map((o) => `          <a class="link-row" href="${rel(here, altPath(o.s))
         isPartOf: DIRECTORY_SITE,
         publisher: PUBLISHER_REF,
         breadcrumb: { "@id": `${url(here)}#breadcrumb` },
-        about: { "@type": "SoftwareSourceCode", name: displayName(s), codeRepository: s.folder_url, url: url(skillPath(s)) },
+        about: { "@type": "SoftwareSourceCode", name: displayName(s), codeRepository: s.route?.kind === "unavailable" ? undefined : s.folder_url, url: url(skillPath(s)) },
         mainEntity: {
           "@type": "ItemList",
           "@id": `${url(here)}#list`,
@@ -2682,7 +2739,7 @@ const FAQ = [
   ],
   [
     "How do I install a skill from this directory?",
-    "Each skill page lists three routes: the skills CLI (npx skills add with the skill folder's GitHub URL), a project-level copy into .claude/skills for Claude Code, and a project-level copy into .agents/skills for Codex. Each route installs the folder from the author's GitHub repository. Skills published under license terms that restrict copying show those terms instead.",
+    "Choose a listing and check the source and license. Where available, run its skills CLI command (npx skills add) or follow the instructions to copy the folder into .claude/skills for Claude Code or .agents/skills for Codex. For retired or unavailable skills, the listing explains what changed and links to a replacement when the publisher names one.",
   ],
   [
     "How are skills chosen and graded?",
@@ -2718,7 +2775,8 @@ function renderHub() {
     name: displayName(s), ...(s.display_name ? { slug: s.name } : {}), repo: s.repo, description: s.summary || trimTo(s.description, 180),
     category: s.category, label: catBySlug.get(s.category).label, license: s.license,
     grade: s.grade, score: s.score, ...(s.editorial_rating ? {editorial_rating: s.editorial_rating} : {}), href: listingTarget(s).replace(BASE, ""), full: s.featured || s.full_page,
-    install: licenseKind(s) === "restricted" ? null : `npx skills add ${shq(skillTreeUrl(s))}`,
+    install: installCommand(s),
+    ...(s.route ? { source_status: s.route.kind, source_checked: s.route.checked, publisher_setup_url: s.route.url || null } : {}),
     install_reviewed: Boolean(s.install),
     report: `/${skillPath(s)}report.json`, snapshot: snapshot.date, method: SCORE_METHOD,
     id: s.id, lane: s.lane, flags: s.flags, topics: (TOPICS_BY_SKILL.get(s.id) || []).map((t) => t.topic.id), listed: s.listed_since, updated: s.commit_date,
@@ -3722,7 +3780,7 @@ function skillFaqItems(s) {
     noncommercial: `${name} is free for non-commercial use under ${s.license}. Check the license before using it in paid work.`,
     restricted: `${who} publishes ${name} under its own terms (${s.license}). Read them at the source before you install.`,
   }[s.lane];
-  const install = s.lane === "restricted"
+  const install = sourceOnly(s) ? s.route.text : s.lane === "restricted"
     ? `Follow ${who}'s install route shown on this page; its license restricts copying the files.`
     : `Run npx skills add ${skillTreeUrl(s)} from your project, or copy the folder into .claude/skills/ for Claude Code or .agents/skills/ for Codex. The install section lists each route.`;
   const faq = [
@@ -3923,7 +3981,7 @@ function topicFaq(t, best) {
   const service = rows.filter((s) => s.lane === "free-with-service").length;
   if (service) free.push(`${service === 1 ? "One skill connects" : `${fmt(service)} skills connect`} to an outside service, which may charge for its own use.`);
   faq.push([`Are these ${noun} skills free?`, free.join(" ")]);
-  const pick = top && licenseKind(top) !== "restricted" ? top : rows.find((s) => licenseKind(s) !== "restricted");
+  const pick = top && canInstall(top) ? top : rows.find(canInstall);
   if (pick) faq.push([`How do I install ${withArticle(noun)} skill in Claude Code or Codex?`, `Run npx skills add with the skill folder's GitHub URL and pick your agent when the skills CLI asks. For ${displayName(pick)}, run: npx skills add ${skillTreeUrl(pick)}. You can also copy the folder into .claude/skills/ for Claude Code or .agents/skills/ for Codex; the agent loads it when a request matches the skill's description.`]);
   faq.push([`Do ${noun} skills work in Cursor and other agents?`, `Yes. Each listed skill is a SKILL.md folder in the Agent Skills format, which Claude Code, Codex and Cursor all read.${kinds.restricted.length ? ` ${nameOrCount(kinds.restricted, "skills")} ${kinds.restricted.length === 1 ? "follows" : "follow"} the publisher's own install route, shown on the listing.` : ""} A full skill page lists the scripts, credentials and outside hosts that skill uses under Before you install.`]);
   faq.push([`How does a skill get on the ${t.topic.name} page?`, `A listed skill joins this topic when its name, folder or one-line summary matches the ${noun} keyword map for its category. A topic gets a page once ${TOPIC_GATE.minListed} listed skills match it. Scores follow the published methodology, and publishers can request a listing for free.`]);

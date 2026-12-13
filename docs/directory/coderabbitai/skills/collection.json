@@ -17,7 +17,7 @@
       "description": "Run CodeRabbit CLI reviews, retrieve saved local or GitHub PR fix prompts, and interpret CodeRabbit authentication and review output. Use for CodeRabbit review commands, committed/uncommitted or directory scopes, and CodeRabbit runbooks. Default code-review skill: also trigger for explicit code/PR/quality/security review requests or when a review is needed.",
       "category": "code-review-quality",
       "license": "MIT",
-      "license_url": "https://github.com/coderabbitai/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/coderabbitai/skills/blob/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -110,10 +110,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/coderabbitai/skills/code-review/report.json",
       "review_url": "https://skills.suedeai.ai/directory/coderabbitai/skills/code-review/",
-      "source_folder_url": "https://github.com/coderabbitai/skills/tree/main/skills/code-review",
+      "source_folder_url": "https://github.com/coderabbitai/skills/tree/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/skills/code-review",
       "install": {
-        "skills_cli": "npx skills add https://github.com/coderabbitai/skills/tree/main/skills/code-review",
-        "publisher_setup_url": "https://github.com/coderabbitai/skills/blob/main/skills/code-review/SKILL.md"
+        "skills_cli": "npx skills add https://github.com/coderabbitai/skills/tree/main/packaging/mcp/skills/code-review",
+        "publisher_setup_url": "https://github.com/coderabbitai/skills/tree/main/packaging/mcp/skills/code-review",
+        "source_status": "moved",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -122,7 +124,7 @@
       "description": "Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts directly",
       "category": "code-review-quality",
       "license": "MIT",
-      "license_url": "https://github.com/coderabbitai/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/coderabbitai/skills/blob/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -215,10 +217,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/coderabbitai/skills/autofix/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/coderabbitai/skills/tree/main/skills/autofix",
+      "source_folder_url": "https://github.com/coderabbitai/skills/tree/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/skills/autofix",
       "install": {
-        "skills_cli": "npx skills add https://github.com/coderabbitai/skills/tree/main/skills/autofix",
-        "publisher_setup_url": "https://github.com/coderabbitai/skills/blob/main/skills/autofix/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/coderabbitai/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     }
   ]

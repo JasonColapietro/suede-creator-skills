@@ -12,6 +12,7 @@ import "./test_directory_qa_pages.mjs";
 import "./test_directory_page_template.mjs";
 import "./test_directory_browse.mjs";
 import "./test_repository_utility.mjs";
+import "./test_publisher_routes.mjs";
 import "./test_directory_rebuild.mjs";
 import "./test_directory_kind_bar.mjs";
 import "./test_workflow_recommender.mjs";
@@ -51,6 +52,8 @@ const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."
 const docs = path.join(repoRoot, "docs");
 const BASE = "https://skills.suedeai.ai";
 const categories = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "categories.json"), "utf8"));
+const archivedSkills = new Set(JSON.parse(fs.readFileSync(path.join(docs, "directory", "search-index.json"), "utf8"))
+  .filter(row => row.full && row.source_status === "unavailable").map(row => "directory/" + row.id + "/"));
 const cta = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "services-cta.json"), "utf8"));
 
 const decode = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
@@ -220,7 +223,11 @@ test("hubs list their items and listings describe the third-party source code", 
     }
     if (kind === "skill") {
       assert.equal(main.mainEntity["@type"], "SoftwareSourceCode", p.rel);
-      assert.match(main.mainEntity.codeRepository, /^https:\/\/github\.com\//, p.rel);
+      if (archivedSkills.has(p.rel)) {
+        assert.equal(main.mainEntity.codeRepository, undefined, p.rel);
+        assert.ok(main.mainEntity.license && !main.mainEntity.license.includes("github.com/"), p.rel);
+        assert.match(p.html, /Read the archived report/, p.rel);
+      } else assert.match(main.mainEntity.codeRepository, /^https:\/\/github\.com\//, p.rel);
     }
     if (kind !== "hub") assert.equal(main.publisher?.["@id"], "https://suedeai.ai/#organization", `${p.rel}: publisher`);
   }

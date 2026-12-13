@@ -2852,7 +2852,7 @@
       "description": "Build and deploy full-stack web and mobile apps with AWS Amplify Gen2 (TypeScript code-first). Covers auth (Cognito), data (AppSync/DynamoDB), storage (S3), functions, APIs, and AI (Amplify AI Kit with Bedrock). Supports React, Next.js, Vue, Angular, React Native, Flutter, Swift, and Android. Always use this skill for Amplify Gen2 topics — even for questions you think you know — it contains validated, version-specific patterns that prevent common mistakes. TRIGGER when: user mentions Amplify Gen2; project has amplify/ directory or amplify_outputs; code imports @aws-amplify packages; user asks about defineBackend, defineAuth, defineData, defineStorage, defineFunction, or npx ampx. SKIP: Amplify Gen1 (amplify CLI v6), standalone SAM/CDK without Amplify (use aws-serverless), direct Bedrock without Amplify AI Kit (use bedrock).",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/LICENSE",
+      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/44ba1a5451913998815111cc2d518f5c45f95ef7/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -2945,10 +2945,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/aws-amplify/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/skills/specialized-skills/web-and-mobile-development/aws-amplify",
+      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/44ba1a5451913998815111cc2d518f5c45f95ef7/skills/specialized-skills/web-and-mobile-development/aws-amplify",
       "install": {
-        "skills_cli": "npx skills add https://github.com/aws/agent-toolkit-for-aws/tree/main/skills/specialized-skills/web-and-mobile-development/aws-amplify",
-        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/specialized-skills/web-and-mobile-development/aws-amplify/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -3167,7 +3169,7 @@
       "description": "Guides building full-stack applications with AWS Blocks — an Infrastructure-from-Code framework. Applies when creating APIs, selecting Building Blocks (KVStore, DistributedTable, Database, AuthBasic, AuthCognito, Realtime, AsyncJob, FileBucket, etc.), running local development, or deploying AWS Blocks applications. Also covers AWS Blocks topics with validated, version-specific patterns that prevent common mistakes. Triggers when user mentions AWS Blocks; project has aws-blocks/ directory; code imports @aws-blocks packages.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/LICENSE",
+      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/44ba1a5451913998815111cc2d518f5c45f95ef7/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -3260,10 +3262,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/aws-blocks/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/skills/core-skills/aws-blocks",
+      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/44ba1a5451913998815111cc2d518f5c45f95ef7/skills/core-skills/aws-blocks",
       "install": {
-        "skills_cli": "npx skills add https://github.com/aws/agent-toolkit-for-aws/tree/main/skills/core-skills/aws-blocks",
-        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/core-skills/aws-blocks/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -6422,7 +6426,7 @@
       "description": "Have a fast, conversational analysis with the AWS DevOps Agent. Use for cost optimization, architecture review, topology mapping, knowledge / runbook discovery, security audits, dependency questions, and quick diagnostics — anything that needs a 5-30 second answer rather than a 5-8 minute deep investigation. Trigger words include cost, optimize, review, architecture, topology, what runbooks, show me, compare, audit, what if.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/LICENSE",
+      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/44ba1a5451913998815111cc2d518f5c45f95ef7/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -6515,10 +6519,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/chatting-with-aws-devops-agent/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-agents-for-devsecops/skills/chatting-with-aws-devops-agent",
+      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/44ba1a5451913998815111cc2d518f5c45f95ef7/plugins/aws-agents-for-devsecops/skills/chatting-with-aws-devops-agent",
       "install": {
-        "skills_cli": "npx skills add https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-agents-for-devsecops/skills/chatting-with-aws-devops-agent",
-        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/plugins/aws-agents-for-devsecops/skills/chatting-with-aws-devops-agent/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -9257,7 +9263,7 @@
       "description": "Run a deep root-cause investigation on the AWS DevOps Agent. Use when the user describes an incident, alarm, outage, or unexplained behavior — keywords like \"5xx\", \"503\", \"OOM\", \"latency spike\", \"deployment failure\", \"rollback\", \"sev1\", \"investigate\", \"root cause\", \"debug\", \"alarm fired\", \"service down\". Polls and streams progress, then surfaces recommendations.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/LICENSE",
+      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/44ba1a5451913998815111cc2d518f5c45f95ef7/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -9350,10 +9356,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/investigating-incidents-with-aws-devops-agent/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-agents-for-devsecops/skills/investigating-incidents-with-aws-devops-agent",
+      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/44ba1a5451913998815111cc2d518f5c45f95ef7/plugins/aws-agents-for-devsecops/skills/investigating-incidents-with-aws-devops-agent",
       "install": {
-        "skills_cli": "npx skills add https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-agents-for-devsecops/skills/investigating-incidents-with-aws-devops-agent",
-        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/plugins/aws-agents-for-devsecops/skills/investigating-incidents-with-aws-devops-agent/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -12197,7 +12205,7 @@
       "description": "Configures Amazon Route 53 to route traffic to a CloudFront distribution using a custom domain. Use when setting up DNS alias records, alternate domain names (CNAMEs), ACM certificates for HTTPS, and IPv6 support for CloudFront.",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/LICENSE",
+      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/44ba1a5451913998815111cc2d518f5c45f95ef7/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -12290,10 +12298,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/routing-traffic-with-route53-and-cloudfront/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/skills/specialized-skills/networking-and-content-delivery-skills/routing-traffic-with-route53-and-cloudfront",
+      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/44ba1a5451913998815111cc2d518f5c45f95ef7/skills/specialized-skills/networking-and-content-delivery-skills/routing-traffic-with-route53-and-cloudfront",
       "install": {
-        "skills_cli": "npx skills add https://github.com/aws/agent-toolkit-for-aws/tree/main/skills/specialized-skills/networking-and-content-delivery-skills/routing-traffic-with-route53-and-cloudfront",
-        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/specialized-skills/networking-and-content-delivery-skills/routing-traffic-with-route53-and-cloudfront/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -13142,7 +13152,7 @@
       "description": "Setup and diagnostics for the AWS DevOps Agent MCP connection. Triggers when aws-devops-agent is missing from .mcp.json, when the connection is broken, or when the user says \"set up devops agent\" / \"configure agent\". Does NOT trigger if the MCP is already connected and working.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/LICENSE",
+      "license_url": "https://github.com/aws/agent-toolkit-for-aws/blob/44ba1a5451913998815111cc2d518f5c45f95ef7/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -13235,10 +13245,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/setup-devops-agent/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-agents-for-devsecops/skills/setup-devops-agent",
+      "source_folder_url": "https://github.com/aws/agent-toolkit-for-aws/tree/44ba1a5451913998815111cc2d518f5c45f95ef7/plugins/aws-agents-for-devsecops/skills/setup-devops-agent",
       "install": {
-        "skills_cli": "npx skills add https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-agents-for-devsecops/skills/setup-devops-agent",
-        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws/blob/main/plugins/aws-agents-for-devsecops/skills/setup-devops-agent/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/aws/agent-toolkit-for-aws",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {

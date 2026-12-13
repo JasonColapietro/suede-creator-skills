@@ -17,7 +17,7 @@
       "description": "A.I.G Scanner — AI security scanning for infrastructure, AI tools / skills, AI Agents, and LLM jailbreak evaluation via Tencent Zhuque Lab AI-Infra-Guard. Uses built-in exec + Python script, no plugin required. Requires AIG_BASE_URL to be configured. Triggers on: scan AI service, AI vulnerability scan, scan AI infra, check CVE, audit AI service, scan MCP, scan skills, audit AI tools, scan agent, red-team LLM, jailbreak test, 扫描AI服务, 检查AI漏洞, 扫描AI工具, 检查MCP安全, 审计Agent, 越狱测试.",
       "category": "security",
       "license": "MIT",
-      "license_url": "https://github.com/Tencent/AI-Infra-Guard/blob/main/LICENSE",
+      "license_url": "https://github.com/Tencent/AI-Infra-Guard/blob/8e715c3826878c9ae251b60e2fd4967a56048a71/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -110,10 +110,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/tencent/ai-infra-guard/aig-scanner/report.json",
       "review_url": "https://skills.suedeai.ai/directory/tencent/ai-infra-guard/aig-scanner/",
-      "source_folder_url": "https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-scanner",
+      "source_folder_url": "https://github.com/Tencent/AI-Infra-Guard/tree/8e715c3826878c9ae251b60e2fd4967a56048a71/skills/aig-scanner",
       "install": {
-        "skills_cli": "npx skills add https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-scanner",
-        "publisher_setup_url": "https://github.com/Tencent/AI-Infra-Guard/blob/main/skills/aig-scanner/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/Tencent/AI-Infra-Guard",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     },
     {

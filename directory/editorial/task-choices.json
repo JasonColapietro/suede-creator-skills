@@ -1,0 +1,107 @@
+{
+  "googleworkspace/cli/gws-drive": {
+    "heading": "When to use Google Drive management",
+    "body": "Use this skill to work with folders, shared drives or files already in Drive. For example, ask which shared drive contains a project folder before reorganizing it. Identify the folder and the intended change so you can review where the files will end up.",
+    "related": "googleworkspace/cli/gws-drive-upload",
+    "label": "Upload a file from your computer",
+    "source": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-drive/SKILL.md"
+  },
+  "googleworkspace/cli/gws-drive-upload": {
+    "heading": "Adding one file to Drive",
+    "body": "Start with the local file you want to add, such as the final version of a proposal. The upload helper creates a Drive file and sets its metadata. Check the destination folder, file name and sharing settings before sending anyone the link.",
+    "related": "googleworkspace/cli/gws-drive",
+    "label": "Organize existing files and shared drives",
+    "source": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-drive-upload/SKILL.md"
+  },
+  "googleworkspace/cli/gws-gmail-read": {
+    "heading": "Reading a specific Gmail message",
+    "body": "Use the message ID to get the body or headers for one email. For a meeting update, for example, check the sender and read the revised start time before changing your calendar. The message ID identifies the individual email within a longer conversation.",
+    "related": "googleworkspace/cli/gws-gmail-triage",
+    "label": "Review the unread inbox summary",
+    "source": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-gmail-read/SKILL.md"
+  },
+  "googleworkspace/cli/gws-gmail-reply": {
+    "heading": "Responding to the sender",
+    "body": "Choose Reply for a question addressed to one person, such as a request to confirm an appointment. Identify the original message and write the reply in that conversation. Check the reply address and the recipient list before sending, especially if the thread includes a mailing list.",
+    "related": "googleworkspace/cli/gws-gmail-reply-all",
+    "label": "Reply to the group in the same thread",
+    "source": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-gmail-reply/SKILL.md"
+  },
+  "googleworkspace/cli/gws-gmail-reply-all": {
+    "heading": "Keeping the group in the conversation",
+    "body": "Choose Reply All when everyone on the thread needs the same update, such as a new meeting location. Supply the original message ID and the text you intend to share. Review the To and Cc fields for external recipients before sending.",
+    "related": "googleworkspace/cli/gws-gmail-reply",
+    "label": "Respond to the sender only",
+    "source": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-gmail-reply-all/SKILL.md"
+  },
+  "googleworkspace/cli/gws-gmail-triage": {
+    "heading": "Choosing what to read first",
+    "body": "Use the unread summary at the start of a workday. Scan the sender, subject and date to find a message that needs attention. If several messages share a subject, use the dates and senders to choose the one to open.",
+    "related": "googleworkspace/cli/gws-gmail-read",
+    "label": "Read an individual message and its headers",
+    "source": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-gmail-triage/SKILL.md"
+  },
+  "googleworkspace/cli/gws-modelarmor": {
+    "heading": "Which Model Armor task do you need?",
+    "body": "Start with the main Google Model Armor skill to review the available operations for user content. The next step depends on whether your project already has a template. Identify the project and location before choosing a more specific task.",
+    "related": "googleworkspace/cli/gws-modelarmor-create-template",
+    "label": "Set up a template for your project",
+    "source": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-modelarmor/SKILL.md"
+  },
+  "googleworkspace/cli/gws-modelarmor-create-template": {
+    "heading": "Creating a reusable template",
+    "body": "Use this helper when you need a new Model Armor template. Identify the Google Cloud project and location, then choose a template ID that your team can recognize later. Keep the resulting template name with the project documentation for the next review.",
+    "related": "googleworkspace/cli/gws-modelarmor-sanitize-response",
+    "label": "Review a model response with an existing template",
+    "source": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-modelarmor-create-template/SKILL.md"
+  },
+  "googleworkspace/cli/gws-modelarmor-sanitize-response": {
+    "heading": "Reviewing one generated response",
+    "body": "Choose this task when a Model Armor template already exists and you want to review a model’s output. Identify the template by name and provide a sample response. Record which template and sample you used so a colleague can repeat the review.",
+    "related": "googleworkspace/cli/gws-modelarmor-create-template",
+    "label": "Create a new Model Armor template",
+    "source": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/gws-modelarmor-sanitize-response/SKILL.md"
+  },
+  "googleworkspace/cli/persona-event-coordinator": {
+    "heading": "Coordinating an event",
+    "body": "Start with the event date, guest list, meeting location and open logistics. A coordinator can organize calendar invitations, prepare a shared agenda and track replies in a sheet. Before sending an update, check whether it belongs with all guests or just the organizing team.",
+    "related": "googleworkspace/cli/persona-hr-coordinator",
+    "label": "Plan onboarding and employee communications",
+    "source": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-event-coordinator/SKILL.md"
+  },
+  "googleworkspace/cli/persona-hr-coordinator": {
+    "heading": "Preparing an employee’s first week",
+    "body": "Use this persona to organize onboarding and internal announcements. Start with the new hire’s schedule, approved welcome materials and the people who need to attend. Separate the team announcement from individual onboarding notes and check who can open shared documents.",
+    "related": "googleworkspace/cli/persona-event-coordinator",
+    "label": "Coordinate invitations and event logistics",
+    "source": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/skills/persona-hr-coordinator/SKILL.md"
+  },
+  "product-on-purpose/pm-skills/tool-design-sprint-readiness": {
+    "heading": "Is the team ready to prototype?",
+    "body": "Use the design sprint check before reserving five days and recruiting customers. Describe the proposed test, the people who can build a prototype and how you’ll reach participants. The assessment helps the team decide whether to run the sprint now, try a smaller experiment or complete preparation first.",
+    "related": "product-on-purpose/pm-skills/tool-foundation-sprint-readiness",
+    "label": "Assess readiness for a two-day foundation sprint",
+    "source": "https://github.com/product-on-purpose/pm-skills/blob/4100cb88ba0521c2b562a950823351e9cd20e5a7/skills/tool-design-sprint-readiness/SKILL.md"
+  },
+  "product-on-purpose/pm-skills/tool-foundation-sprint-readiness": {
+    "heading": "Is a foundation sprint the right next step?",
+    "body": "Use this assessment before committing two days to a facilitated planning session. Bring the problem the team wants to solve, the decisions it needs to make and any gaps in preparation. Review the recommendation with the people involved and decide whether to proceed, postpone or address a prerequisite.",
+    "related": "product-on-purpose/pm-skills/tool-design-sprint-readiness",
+    "label": "Check readiness for a five-day design sprint",
+    "source": "https://github.com/product-on-purpose/pm-skills/blob/4100cb88ba0521c2b562a950823351e9cd20e5a7/skills/tool-foundation-sprint-readiness/SKILL.md"
+  },
+  "coderabbitai/skills/code-review/alternatives": {
+    "heading": "Choosing an alternative to CodeRabbit",
+    "body": "Start with the review process your team already uses. CodeRabbit’s skill works with its CLI and saved review prompts. If developers need to discuss a pull request with a teammate, compare how each option presents the proposed change and the evidence for it. The directory score measures the published skill files.",
+    "related": "phuryn/pm-skills/code-review/alternatives",
+    "label": "Compare tools for reviewing code against expected behavior",
+    "source": "https://github.com/coderabbitai/skills/blob/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/skills/code-review/SKILL.md"
+  },
+  "phuryn/pm-skills/code-review/alternatives": {
+    "heading": "Comparing reviews of expected behavior",
+    "body": "The PM Skills review starts with what the code is expected to do. For a change to a product requirement, compare whether the reviewer explains the user impact and gives a concrete example a product manager can discuss with an engineer. A team that already uses CodeRabbit may also care about reusing its saved review prompts.",
+    "related": "coderabbitai/skills/code-review/alternatives",
+    "label": "Compare CodeRabbit and its alternatives",
+    "source": "https://github.com/phuryn/pm-skills/blob/07b34f64ee828df08953f505b7f747aef85ae7c6/pm-ai-shipping/skills/code-review/SKILL.md"
+  }
+}
