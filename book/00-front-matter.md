@@ -1,11 +1,11 @@
 # S-Tier
 
-### The Builder's Book Behind the Suede Skills
+## The Builder's Book Behind the Suede Skills
 
 By Jason Colapietro, Suede
 
 Companion to [suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills),
-a 81-skill open-source pack for Claude Code and OpenAI Codex.
+an 81-skill open-source pack for Claude Code and OpenAI Codex.
 
 The `suede-graph-flo-xr` workflow discussed in this book adapts BSD-licensed
 code. Its copyright and license notice is in `NOTICE.md`.

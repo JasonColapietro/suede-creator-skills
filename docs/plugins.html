@@ -484,7 +484,7 @@
     .route-main, .route-check { background: var(--card); padding: 28px; min-width: 0; }
     .route-check { background: var(--surface); }
     .route-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; margin-bottom: 4px; }
-    .route-head h3 { margin: 0; font-size: 22px; }
+    .route-head h2 { margin: 0; font: inherit; font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
     .req {
       font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.04em; color: var(--gold);
       border: 1px solid rgba(200, 169, 110, 0.35); border-radius: 3px; padding: 2px 8px; white-space: nowrap;
@@ -556,7 +556,7 @@
     @media (max-width: 900px) {
       .route { grid-template-columns: 1fr; }
       .lane-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .fact-grid { grid-template-columns: 1fr; }
+      .fact-grid { grid-template-columns: minmax(0, 1fr); }
     }
     @media (max-width: 620px) {
       .lane-grid { grid-template-columns: 1fr; }
@@ -622,7 +622,7 @@
 
       <section class="route" id="claude-code" role="tabpanel" aria-labelledby="claude-code-heading">
         <div class="route-main">
-          <div class="route-head"><h3 id="claude-code-heading">Claude Code</h3><span class="req">Two lines, no restart</span></div>
+          <div class="route-head"><h2 id="claude-code-heading">Claude Code</h2><span class="req">Two lines, no restart</span></div>
           <div class="terminal">
             <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">claude code</span></div>
             <div class="terminal-body">
@@ -643,7 +643,7 @@
 
       <section class="route" id="codex" role="tabpanel" aria-labelledby="codex-heading">
         <div class="route-main">
-          <div class="route-head"><h3 id="codex-heading">Codex</h3><span class="req">Restart after install</span></div>
+          <div class="route-head"><h2 id="codex-heading">Codex</h2><span class="req">Restart after install</span></div>
           <div class="terminal">
             <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">codex plugin</span></div>
             <div class="terminal-body">
@@ -676,7 +676,7 @@ codex plugin add suede-skills@suede-codex</code></pre>
 
       <section class="route" id="any-agent" role="tabpanel" aria-labelledby="any-agent-heading">
         <div class="route-main">
-          <div class="route-head"><h3 id="any-agent-heading">Cursor, Copilot, Windsurf, and the rest</h3><span class="req">Node.js</span></div>
+          <div class="route-head"><h2 id="any-agent-heading">Cursor, Copilot, Windsurf, and the rest</h2><span class="req">Node.js</span></div>
           <div class="terminal">
             <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">any agent</span></div>
             <div class="terminal-body">
@@ -696,7 +696,7 @@ codex plugin add suede-skills@suede-codex</code></pre>
 
       <section class="route" id="python" role="tabpanel" aria-labelledby="python-heading">
         <div class="route-main">
-          <div class="route-head"><h3 id="python-heading">Python, from PyPI</h3><span class="req">Python 3.9+</span></div>
+          <div class="route-head"><h2 id="python-heading">Python, from PyPI</h2><span class="req">Python 3.9+</span></div>
           <div class="terminal">
             <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">Python / pipx</span></div>
             <div class="terminal-body">
@@ -718,7 +718,7 @@ suede-skills install</code></pre>
 
       <section class="route" id="hermes" role="tabpanel" aria-labelledby="hermes-heading">
         <div class="route-main">
-          <div class="route-head"><h3 id="hermes-heading">Hermes Agent</h3><span class="req">One skill at a time</span></div>
+          <div class="route-head"><h2 id="hermes-heading">Hermes Agent</h2><span class="req">One skill at a time</span></div>
           <div class="terminal">
             <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">hermes skills</span></div>
             <div class="terminal-body">
@@ -740,7 +740,7 @@ hermes skills install JasonColapietro/suede-creator-skills/skills/suede-seo-audi
 
       <section class="route" id="mcp-server" role="tabpanel" aria-labelledby="mcp-server-heading">
         <div class="route-main">
-          <div class="route-head"><h3 id="mcp-server-heading">Suede Skills MCP server</h3><span class="req">Zero dependencies</span></div>
+          <div class="route-head"><h2 id="mcp-server-heading">Suede Skills MCP server</h2><span class="req">Zero dependencies</span></div>
           <div class="terminal">
             <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">mcp server</span></div>
             <div class="terminal-body">
@@ -761,7 +761,7 @@ node suede-creator-skills/mcp/suede-skills-mcp.mjs --profile all</code></pre>
 
       <section class="route" id="manual" role="tabpanel" aria-labelledby="manual-heading">
         <div class="route-main">
-          <div class="route-head"><h3 id="manual-heading">Manual install with git</h3><span class="req">git + bash</span></div>
+          <div class="route-head"><h2 id="manual-heading">Manual install with git</h2><span class="req">git + bash</span></div>
           <div class="terminal">
             <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">shell</span></div>
             <div class="terminal-body">
