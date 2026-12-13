@@ -9,6 +9,7 @@
  * the script.
  */
 
+main p code { overflow-wrap: anywhere; }
 .book-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--muted); letter-spacing: 0.04em; margin-bottom: 28px; }
 ol { list-style: none; counter-reset: item; margin: 0 0 16px; }
 ol li { counter-increment: item; }

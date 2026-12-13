@@ -1,5 +1,7 @@
 """Keep public installation claims and search entry points aligned with the pack."""
 import json
+import shutil
+import subprocess
 from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
@@ -32,6 +34,34 @@ def visible_text(path):
 
 
 class PublicDiscoveryTests(unittest.TestCase):
+    def test_install_routes_and_book_open_with_ordered_headings(self):
+        for path in ('plugins.html', 'book/front-matter.html'):
+            with self.subTest(page=path):
+                page = Page((DOCS / path).read_text())
+                headings = [(int(tag[1]), attrs.get('id')) for tag, attrs in page.tags
+                            if re.fullmatch(r'h[1-6]', tag)]
+                self.assertEqual([h for h, _ in headings].count(1), 1)
+                self.assertEqual(headings[0][0], 1)
+                for (parent, _), (child, name) in zip(headings, headings[1:]):
+                    self.assertLessEqual(child, parent + 1, name)
+                if path == 'plugins.html':
+                    panels = [attrs['aria-labelledby'] for tag, attrs in page.tags
+                              if attrs.get('role') == 'tabpanel']
+                    self.assertTrue(panels)
+                    for label in panels:
+                        self.assertIn((2, label), headings)
+
+    @unittest.skipUnless(shutil.which('pdftotext'), 'Poppler is required to read PDF pages')
+    def test_printed_book_has_no_empty_pages(self):
+        book = DOCS / 'book/s-tier.pdf'
+        if not book.exists():
+            self.skipTest('The print edition is optional')
+        result = subprocess.run(['pdftotext', str(book), '-'], capture_output=True,
+                                encoding='utf-8', check=True)
+        # Poppler ends each page, including the last, with a form feed.
+        pages = result.stdout.removesuffix('\f').split('\f')
+        self.assertEqual([n for n, text in enumerate(pages, 1) if not text.strip()], [])
+
     def test_book_page_count_matches_the_published_pdf(self):
         source = (DOCS / 'book/index.html').read_text()
         schemas = [json.loads(block) for block in re.findall(
