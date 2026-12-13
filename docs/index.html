@@ -5980,8 +5980,9 @@ codex plugin add suede-skills@suede-codex</code>
   // Open native disclosures before navigating to their retained deep links.
   (function () {
     function revealHash(moveFocus) {
+      var hash = window.location.hash;
       var id;
-      try { id = decodeURIComponent(window.location.hash.slice(1)); } catch (_) { return; }
+      try { id = decodeURIComponent(hash.slice(1)); } catch (_) { return; }
       var target = document.getElementById(id);
       if (!target) return;
       var parent = target.parentElement;
@@ -5992,6 +5993,7 @@ codex plugin add suede-skills@suede-codex</code>
       var ownDisclosure = target.querySelector('details.premium-disclosure');
       if (ownDisclosure) ownDisclosure.open = true;
       requestAnimationFrame(function () {
+        if (window.location.hash !== hash) return;
         if (moveFocus) {
           if (!target.hasAttribute('tabindex')) {
             target.setAttribute('tabindex', '-1');
@@ -5999,7 +6001,17 @@ codex plugin add suede-skills@suede-codex</code>
           }
           target.focus({ preventScroll: true });
         }
-        target.scrollIntoView({ block: 'start', behavior: 'instant' });
+        var position = { block: 'start', behavior: 'instant' };
+        target.scrollIntoView(position);
+        // A webfont swap can move the lane after the first jump. Realign
+        // only if the visitor has stayed at this fragment and scroll position.
+        if (moveFocus || !document.fonts) return;
+        var initialY = window.scrollY;
+        document.fonts.ready.then(function () {
+          if (window.location.hash === hash && window.scrollY === initialY && target.getClientRects().length) {
+            target.scrollIntoView(position);
+          }
+        });
       });
     }
     window.addEventListener('hashchange', function () { revealHash(true); });
