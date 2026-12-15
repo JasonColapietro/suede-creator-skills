@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { buildSkills, toDirectoryHost, skillsText } from "../scripts/build-vercel.mjs";
+import { buildSkills, toDirectoryHost, skillsText, enrichStructuredData, sitemapLastmods } from "../scripts/build-vercel.mjs";
 
 const OLD = "https://skills.suedeai.ai";
 const NEW = "https://suedeai.directory";
@@ -288,4 +288,68 @@ test("fonts and images get a long browser cache; unhashed HTML, CSS and JS keep 
     ...served.filter((p) => /\.(css|js|html)$/.test(p))];
   assert.ok(skillPages.includes("/skills/suede-code.html") && served.includes("/assets/directory.js"));
   for (const p of revalidated) assert.deepEqual(headerRules(p), [], `${p} must keep the default revalidating cache`);
+});
+
+const ldBlocks = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+
+test("every standalone TechArticle page states when it was first published", () => {
+  const docs = new URL("../docs/", import.meta.url).pathname;
+  const pages = ["copy.html", "plugins.html", ...fs.readdirSync(path.join(docs, "skills")).map((f) => `skills/${f}`)].filter((f) => f.endsWith(".html"));
+  let checked = 0;
+  for (const rel of pages) {
+    const top = ldBlocks(fs.readFileSync(path.join(docs, rel), "utf8")).find((n) => n["@type"] === "TechArticle");
+    if (!top) continue;
+    checked++;
+    // A new skill page takes the date its file is first committed (git log --diff-filter=A).
+    assert.match(top.datePublished || "", /^\d{4}-\d{2}-\d{2}$/, `${rel}: add "datePublished" to its TechArticle JSON-LD`);
+  }
+  assert.ok(checked >= 80, `expected the skill pages, checked ${checked}`);
+});
+
+test("the skills build completes article dates, image and breadcrumbs from what the page already states", () => {
+  const page = (canonical, ld, extra = "") => `<html><head><link rel="canonical" href="${canonical}"><meta property="og:image" content="${OLD}/assets/og.png"><script type="application/ld+json">${JSON.stringify(ld)}</script>${extra}</head><body><h1><span class="h1-task">Suede Example Skills</span> does a job.</h1></body></html>`;
+  const url = `${OLD}/skills/suede-example.html`;
+  const lastmods = sitemapLastmods(`<url>\n<loc>${url}</loc>\n<lastmod>2026-12-01</lastmod>\n</url>`);
+  const out = enrichStructuredData(page(url, { "@context": "https://schema.org", "@type": "TechArticle", url, headline: "Suede Example Skills for Claude Code", datePublished: "2026-07-01",
+    publisher: { "@type": "Organization", "@id": "https://suedeai.ai/#organization", name: "Suede" }, isPartOf: { "@id": "https://suedeai.ai/#organization" } }), url, lastmods);
+  const [article, crumbs] = ldBlocks(out);
+  assert.equal(article.publisher.logo, `${OLD}/assets/suede-ai-logo-transparent.webp`);
+  assert.equal(article.isPartOf.logo, undefined, "a bare @id reference stays a reference");
+  assert.equal(article.dateModified, "2026-12-01");
+  assert.equal(article.image, `${OLD}/assets/og.png`);
+  assert.equal(article.mainEntityOfPage, url);
+  assert.deepEqual(crumbs.itemListElement.map((i) => [i.position, i.name, i.item]), [[1, "Suede Skills", `${OLD}/`], [2, "Skills", `${OLD}/skills/`], [3, "Suede Example Skills", undefined]]);
+  // A lastmod older than the publish date is not trusted.
+  const stale = ldBlocks(enrichStructuredData(page(url, { "@type": "TechArticle", url, headline: "x", datePublished: "2026-12-05" }), url, lastmods))[0];
+  assert.equal(stale.dateModified, undefined);
+  // An existing BreadcrumbList is kept as the only one.
+  const own = page(url, { "@type": "TechArticle", url, headline: "x" }, `<script type="application/ld+json">{"@type":"BreadcrumbList","itemListElement":[]}</script>`);
+  assert.equal(ldBlocks(enrichStructuredData(own, url, lastmods)).filter((b) => b["@type"] === "BreadcrumbList").length, 1);
+  // A retired stub canonicalises elsewhere and is left alone.
+  const stub = page(url, { "@type": "TechArticle", url, headline: "x" });
+  assert.equal(enrichStructuredData(stub, `${OLD}/skills/old-name.html`, lastmods), stub);
+});
+
+test("built skill, blog and book pages carry breadcrumbs, and skill articles carry dates", () => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), "skills-ld-"));
+  try {
+    buildSkills(out);
+    for (const dir of ["skills", "blog", "book"]) {
+      for (const f of fs.readdirSync(path.join(out, dir)).filter((x) => x.endsWith(".html"))) {
+        const html = fs.readFileSync(path.join(out, dir, f), "utf8");
+        if (/http-equiv="refresh"/.test(html)) continue;
+        const blocks = ldBlocks(html);
+        const crumbs = blocks.filter((b) => b["@type"] === "BreadcrumbList");
+        assert.equal(crumbs.length, 1, `${dir}/${f}: one BreadcrumbList`);
+        assert.equal(crumbs[0].itemListElement[1].name, { skills: "Skills", blog: "Blog", book: "Book" }[dir], `${dir}/${f}`);
+        const article = blocks.find((b) => b["@type"] === "TechArticle");
+        if (dir === "skills" && f !== "index.html") {
+          assert.ok(article?.datePublished && article.dateModified >= article.datePublished, `${dir}/${f}: article dates`);
+          assert.match(article.image, /^https:\/\//, `${dir}/${f}: article image`);
+        }
+      }
+    }
+  } finally {
+    fs.rmSync(out, { recursive: true, force: true });
+  }
 });

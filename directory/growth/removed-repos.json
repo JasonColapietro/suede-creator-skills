@@ -1,0 +1,11 @@
+{
+  "checked": "2026-12-15",
+  "note": "Repositories from the Rising archive that GitHub no longer serves (HTTP 404 for the repository and its files). The archive keeps their rank and stars but drops the dead link and the description.",
+  "repos": [
+    "HerdBuilderEstimate/roblox-studio-mcp",
+    "Outpostkrewhirl86/Capri-AI",
+    "andrey-wilson-lab95d5/ai-ide-system-utilities-cursor-pro-v0-47-portable-x64",
+    "bookwjitchieni1986/blender-ai-mcp-addon",
+    "mmrdaveloper-ui/aion-2-prompt-engineering"
+  ]
+}

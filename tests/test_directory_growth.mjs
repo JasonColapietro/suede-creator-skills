@@ -357,6 +357,7 @@ const titleOf = html => html.match(/<title>([^<]*)<\/title>/)[1].replace(/&amp;/
 const history = fs.readdirSync(new URL('../directory/growth/breakout-history/', import.meta.url)).filter(f => f.endsWith('.json')).sort().reverse()
   .map(f => JSON.parse(read(`directory/growth/breakout-history/${f}`)));
 const sitemapXml = read('docs/directory-sitemap.xml');
+const removedRepos = new Set(JSON.parse(read('directory/growth/removed-repos.json')).repos.map(r => r.toLowerCase()));
 
 function assertSeoPage(rel, phrase) {
   const html = pageOf(rel);
@@ -380,7 +381,13 @@ test('the Rising Skills archive keeps every recorded week, links from Rising and
     const week = assertSeoPage(`directory/rising/archive/${w.date}/`, 'repos');
     assert.ok(!/trending github repos/i.test(week.title), 'week pages do not repeat the archive target phrase');
     assert.ok(hub.html.includes(`${w.date}/`), `hub links ${w.date}`);
-    for (const r of w.repos) assert.ok(week.html.includes(`>${r.repo}</a>`), `${w.date} lists ${r.repo}`);
+    for (const r of w.repos) {
+      if (!removedRepos.has(r.repo.toLowerCase())) { assert.ok(week.html.includes(`>${r.repo}</a>`), `${w.date} lists ${r.repo}`); continue; }
+      // GitHub took these down: keep the recorded row, drop the dead link and the description.
+      assert.ok(week.html.includes(`${r.repo} (removed from GitHub)`), `${w.date} still lists removed ${r.repo}`);
+      assert.ok(!week.html.includes(`href="${r.url}"`), `${w.date} does not link removed ${r.repo}`);
+      if (r.description) assert.ok(!week.html.includes(r.description.slice(0, 40).replace(/&/g, '&amp;')), `${w.date} drops the description of removed ${r.repo}`);
+    }
   }
   assert.match(pageOf('directory/rising/'), /href="archive\/"/);
   assert.match(pageOf('directory/rising/'), new RegExp(`${history[0].repos[0].repo}</a>`));

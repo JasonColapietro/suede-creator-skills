@@ -16,13 +16,25 @@ export const weekPath = (date) => `${ARCHIVE_PATH}${date}/`;
 export const ARCHIVE_TITLE = 'Trending GitHub Repos for AI Agents: Weekly Archive';
 export const ARCHIVE_H1 = 'Trending GitHub repos for AI agents, week by week';
 
+// Repositories GitHub has since taken down. Their archive rows keep rank and
+// stars as recorded but lose the dead link and the description.
+export function loadRemovedRepos(root) {
+  const file = path.join(root, 'directory/growth/removed-repos.json');
+  if (!fs.existsSync(file)) return new Set();
+  const doc = JSON.parse(fs.readFileSync(file, 'utf8'));
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(doc.checked || '') || !Array.isArray(doc.repos) || !doc.repos.every(r => /^[\w.-]+\/[\w.-]+$/.test(r)))
+    throw new Error('removed-repos.json: needs a checked date and owner/repo names');
+  return new Set(doc.repos.map(r => r.toLowerCase()));
+}
+
 export function loadBreakoutHistory(root) {
   const dir = path.join(root, 'directory/growth/breakout-history');
   if (!fs.existsSync(dir)) return [];
+  const removed = loadRemovedRepos(root);
   return fs.readdirSync(dir).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().reverse().map(f => {
     const doc = validateBreakout(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
     if (`${doc.date}.json` !== f) throw new Error(`breakout-history/${f}: date ${doc.date} does not match the file name`);
-    return doc;
+    return { ...doc, repos: doc.repos.map(r => removed.has(r.repo.toLowerCase()) ? { ...r, removed: true } : r) };
   });
 }
 
@@ -35,8 +47,8 @@ export const weekHeading = (w) => `New AI agent repos on GitHub, ${shortDate(w.s
 export function renderRisingArchive({ history, emit, rel, esc, fmt, table, faqSection }) {
   if (!history.length) return;
   const latest = history[0];
-  const ext = (r) => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.repo)}</a>`;
-  const repoRows = (repos) => repos.map((r, i) => [String(i + 1), ext(r), fmt(r.stars), r.created ? esc(longDate(r.created)) : '', esc(r.language || ''), esc(r.license || ''), esc(REJECTED.test(r.description || '') ? '' : r.description || '')]);
+  const ext = (r) => r.removed ? `${esc(r.repo)} (removed from GitHub)` : `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.repo)}</a>`;
+  const repoRows = (repos) => repos.map((r, i) => [String(i + 1), ext(r), fmt(r.stars), r.created ? esc(longDate(r.created)) : '', esc(r.language || ''), esc(r.license || ''), esc(r.removed || REJECTED.test(r.description || '') ? '' : r.description || '')]);
   const heads = ['#', 'Repository', 'Stars', 'Created', 'Language', 'License', 'Description'];
   const total = history.reduce((n, w) => n + w.repos.length, 0);
   const faq = faqSection(ARCHIVE_PATH, [

@@ -129,7 +129,8 @@ ${installSection(here, s)}${servicesCta("skill", s.category, here, { compact: tr
     const { a, b } = p;
     const heading = `${name(a)} vs ${name(b)}`;
     const baseTitle = `${name(a).slice(0, 25)} vs ${name(b).slice(0, 25)}`;
-    let title = baseTitle.length < 20 ? `${baseTitle} | Skill comparison` : baseTitle;
+    // Lead with the pair people search for, then say what the page is.
+    let title = [`${baseTitle}: Skill Comparison`, `${baseTitle} Skills Compared`, `${baseTitle} Compared`, baseTitle].find(t => t.length <= 60);
     if (comparisonTitles.has(title.toLowerCase())) title = `${name(a).slice(0, 16)} vs ${name(b).slice(0, 16)}: ${a.owner.slice(0, 16)}`;
     if (comparisonTitles.has(title.toLowerCase())) throw new Error(`Duplicate comparison title: ${title}`);
     comparisonTitles.add(title.toLowerCase());
