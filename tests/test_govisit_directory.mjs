@@ -15,7 +15,7 @@ const skills = data.skills.filter((s) => s.repo === repo);
 const automatedIntakes = () => fs.readdirSync(new URL('../directory/reviews/', import.meta.url))
   .filter((d) => /^\d{4}-\d\d-\d\d-accepted-applicants$/.test(d)).sort();
 const laterFirstPartyIntakes = () => fs.readdirSync(new URL('../directory/intake/', import.meta.url))
-  .filter((f) => /^\d{4}-\d\d-\d\d-suede-skills\.json$/.test(f) && f > '2026-12-12-suede-skills.json').sort();
+  .filter((f) => /^\d{4}-\d\d-\d\d-(?:[a-z]+-)?suede-skills\.json$/.test(f) && f > '2026-12-12-suede-skills.json').sort();
 
 test('GoVisit scope freezes 25 canonical packages and excludes native copies', () => {
   assert.equal(skills.length, 25);
