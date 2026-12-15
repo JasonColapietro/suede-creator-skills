@@ -6,7 +6,7 @@
 
 Skills for interface design and frontend engineering: UI systems, CSS, components, motion and accessibility. They help an agent produce interfaces with deliberate visual decisions instead of default templates.
 
-**202 accepted skills · 33 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**210 accepted skills · 34 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **80–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=frontend-design&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -46,6 +46,7 @@ Skills for interface design and frontend engineering: UI systems, CSS, component
 - [sanity-io/agent-toolkit](#sanity-io--agent-toolkit)
 - [stripe/ai](#stripe--ai)
 - [superdesigndev/superdesign-skill](#superdesigndev--superdesign-skill)
+- [thedesignproject/agent-skills](#thedesignproject--agent-skills)
 - [vercel-labs/agent-skills](#vercel-labs--agent-skills)
 - [wondelai/skills](#wondelai--skills)
 
@@ -456,6 +457,21 @@ Skills for interface design and frontend engineering: UI systems, CSS, component
 [Repository](https://github.com/superdesigndev/superdesign-skill) · Publisher: [superdesigndev](https://github.com/superdesigndev) · [Suede listing](https://skills.suedeai.ai/directory/superdesigndev/superdesign-skill/superdesign/)
 
 - **94/100 · A** · [superdesign](https://github.com/superdesigndev/superdesign-skill/blob/main/skills/superdesign/SKILL.md): Designs or redesigns frontend UI, presentations, and graphics on the Superdesign canvas using a choice of AI models, comparing results and exploring visual variants. [Suede](https://skills.suedeai.ai/directory/superdesigndev/superdesign-skill/superdesign/)
+
+<a id="thedesignproject--agent-skills"></a>
+
+## thedesignproject/agent-skills
+
+[Repository](https://github.com/thedesignproject/agent-skills) · Publisher: [thedesignproject](https://github.com/thedesignproject) · [Suede listing](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/)
+
+- **96/100 · A** · [agentic-design-systems](https://github.com/thedesignproject/agent-skills/blob/main/skills/agentic-design-systems/SKILL.md): Use when designing, scaffolding, extending, or auditing a component library whose primary consumer is an AI agent — i.e. the design system needs machine-readable metadata (props, variants, relationships, tokens, anti-patterns) rather… [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#agentic-design-systems)
+- **95/100 · A** · [build-my-designer-brain](https://github.com/thedesignproject/agent-skills/blob/main/skills/build-my-designer-brain/SKILL.md): Use when a designer wants to create, resume, use, or evolve a personal design brain containing critique methods, AI collaboration preferences, optional references and visual taste, and reusable lessons. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#build-my-designer-brain)
+- **94/100 · A** · [accessibility](https://github.com/thedesignproject/agent-skills/blob/main/skills/accessibility/SKILL.md): Audit and improve web accessibility following WCAG 2.2 guidelines. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#accessibility)
+- **92/100 · A** · [ux-audit](https://github.com/thedesignproject/agent-skills/blob/main/skills/ux-audit/SKILL.md): Professional UX and landing page audit. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#ux-audit)
+- **91/100 · A** · [business-kickoff-workshop](https://github.com/thedesignproject/agent-skills/blob/main/skills/business-kickoff-workshop/SKILL.md): Use this skill when a designer needs to prepare for a business kickoff workshop with a new customer, or needs to fill a Business Model Canvas after the call. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#business-kickoff-workshop)
+- **86/100 · B** · [ai-component-metadata](https://github.com/thedesignproject/agent-skills/blob/main/skills/ai-component-metadata/SKILL.md): Generate AI-ready metadata for design system components to enable intelligent UI generation. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#ai-component-metadata)
+- **85/100 · B** · [extract-design-system](https://github.com/thedesignproject/agent-skills/blob/main/skills/extract-design-system/SKILL.md): Extract design primitives from a public website and generate starter token files for your project. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#extract-design-system)
+- **85/100 · B** · [product-context-builder](https://github.com/thedesignproject/agent-skills/blob/main/skills/product-context-builder/SKILL.md): Create or improve a repo's AGENTS.md, CLAUDE.md, PRODUCT.md, DESIGN.md, and project skills so AI agents can use the product and design system accurately. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#product-context-builder)
 
 <a id="vercel-labs--agent-skills"></a>
 

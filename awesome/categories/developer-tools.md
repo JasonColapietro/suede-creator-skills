@@ -6,7 +6,7 @@
 
 Framework, language, SDK and CLI skills that teach an agent the conventions of a specific stack, from Flutter, Angular and Expo to GraphQL, Go and mobile builds. Install the ones that match your codebase and the agent follows that stack's rules without a long prompt.
 
-**552 accepted skills · 67 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**567 accepted skills · 70 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=developer-tools&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -68,6 +68,7 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - [NVIDIA/skills](#nvidia--skills)
 - [obra/superpowers](#obra--superpowers)
 - [obra/superpowers-lab](#obra--superpowers-lab)
+- [oleenwang/docsmith-skills](#oleenwang--docsmith-skills)
 - [openai/skills](#openai--skills)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [resend/resend-skills](#resend--resend-skills)
@@ -75,6 +76,8 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - [SawyerHood/dev-browser](#sawyerhood--dev-browser)
 - [stripe/ai](#stripe--ai)
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
+- [taskade/skills](#taskade--skills)
+- [thedesignproject/agent-skills](#thedesignproject--agent-skills)
 - [trailofbits/skills](#trailofbits--skills)
 - [trycourier/courier-skills](#trycourier--courier-skills)
 - [veniceai/skills](#veniceai--skills)
@@ -963,6 +966,15 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 
 - **89/100 · B** · [using-tmux-for-interactive-commands](https://github.com/obra/superpowers-lab/blob/main/skills/using-tmux-for-interactive-commands/SKILL.md): Guides running interactive CLI tools such as vim, git rebase -i, and Python REPLs by controlling detached tmux sessions with send-keys. [Suede](https://skills.suedeai.ai/directory/obra/superpowers-lab/using-tmux-for-interactive-commands/)
 
+<a id="oleenwang--docsmith-skills"></a>
+
+## oleenwang/docsmith-skills
+
+[Repository](https://github.com/oleenwang/docsmith-skills) · Publisher: [oleenwang](https://github.com/oleenwang) · [Suede listing](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/)
+
+- **86/100 · B** · [csv-column-type-checker](https://github.com/oleenwang/docsmith-skills/blob/main/skills/csv-column-type-checker/SKILL.md): Check what a delimited file's columns actually hold before you compute with them. [Suede](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/#csv-column-type-checker)
+- **86/100 · B** · [dataset-reconciler](https://github.com/oleenwang/docsmith-skills/blob/main/skills/dataset-reconciler/SKILL.md): Find what really changed between two versions of the same table. [Suede](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/#dataset-reconciler)
+
 <a id="openai--skills"></a>
 
 ## openai/skills
@@ -1027,6 +1039,33 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 [Repository](https://github.com/swarmclawai/swarmclaw) · Publisher: [swarmclawai](https://github.com/swarmclawai) · [Suede listing](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/)
 
 - **92/100 · A** · [github](https://github.com/swarmclawai/swarmclaw/blob/main/skills/github/SKILL.md): Performs GitHub operations with the gh CLI, including checking PR status and CI, creating and commenting on issues, listing PRs, and viewing run logs. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/github/)
+
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **97/100 · A** · [taskade-clone-kit](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-clone-kit/SKILL.md): Copy a Taskade app kit into the user's workspace and make it theirs (name and look, data, automations on), and check each step. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-clone-kit)
+- **97/100 · A** · [taskade-fix-first-screen](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-fix-first-screen/SKILL.md): Make the first screen of a Taskade Genesis app show its result on a phone, and prove it with screenshots. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-fix-first-screen)
+- **97/100 · A** · [taskade-markdown](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-markdown/SKILL.md): Write a Markdown or CSV file that Taskade reads as a clean project. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-markdown)
+- **96/100 · A** · [taskade-check-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-check-app/SKILL.md): Check the health of Taskade Genesis apps and get one table of pages, lists and automations, with the most urgent fix first. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-check-app)
+- **96/100 · A** · [taskade-launch-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-launch-app/SKILL.md): Launch a Taskade Genesis app from one sentence and give its live link in one go. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-launch-app)
+- **96/100 · A** · [taskade-publish-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-publish-app/SKILL.md): Release a Taskade Genesis app or a new kit version safely, with a backup first and a named way back. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-publish-app)
+- **96/100 · A** · [taskade-secure-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-secure-app/SKILL.md): Make a Taskade Genesis app safe to share, so that private lists stay private and only the right people can sign up. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-secure-app)
+- **93/100 · A** · [taskade-fix-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-fix-app/SKILL.md): Find and fix a problem in a Taskade Genesis app, one checked change at a time, and prove the fix in the files and in the app. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-fix-app)
+- **93/100 · A** · [taskade-report](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-report/SKILL.md): Write a one-screen status report of Taskade projects (leads, invoices, tasks) and automations, with counts, what is overdue and what failed. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-report)
+
+<a id="thedesignproject--agent-skills"></a>
+
+## thedesignproject/agent-skills
+
+[Repository](https://github.com/thedesignproject/agent-skills) · Publisher: [thedesignproject](https://github.com/thedesignproject) · [Suede listing](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/)
+
+- **94/100 · A** · [pr-branch-naming](https://github.com/thedesignproject/agent-skills/blob/main/skills/pr-branch-naming/SKILL.md): Generate a conventionally-named branch and PR title from a feature description. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#pr-branch-naming)
+- **84/100 · B** · [performance-review-360-peer](https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-360-peer/SKILL.md): Help someone give peer feedback for a colleague using the Non-Violent Communication framework [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#performance-review-360-peer)
+- **84/100 · B** · [performance-review-manager](https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-manager/SKILL.md): Walk a manager through a full quarterly performance review for a direct report, including peer feedback synthesis, performance/potential ratings, leadership principles assessment, and development planning [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#performance-review-manager)
+- **84/100 · B** · [performance-review-self-assessment](https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-self-assessment/SKILL.md): Help an employee write their own self-assessment for a quarterly performance review — accomplishments, challenges, leadership-principles self-rating, and development-plan progress [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#performance-review-self-assessment)
 
 <a id="trailofbits--skills"></a>
 
