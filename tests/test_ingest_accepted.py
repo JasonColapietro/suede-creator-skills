@@ -33,6 +33,11 @@ class IngestAcceptedTest(unittest.TestCase):
         self.assertLess(workflow.index("-r .github/test-requirements.txt"), step)
         self.assertLess(step, workflow.index("npm run build:directory"))
 
+    def test_the_weekly_refresh_rebuilds_the_bench_after_installs(self):
+        with open(os.path.join(ROOT, ".github", "workflows", "directory-weekly.yml")) as f:
+            workflow = f.read()
+        self.assertLess(workflow.index("node scripts/directory/installs.mjs"), workflow.index("node scripts/build-bench.mjs"))
+
     def test_dry_run_only_reports(self):
         before = open(os.path.join(ROOT, "directory", "skills.json")).read()
         out = subprocess.run([sys.executable, SCRIPT, "--dry-run"], capture_output=True, text=True, check=True).stdout
