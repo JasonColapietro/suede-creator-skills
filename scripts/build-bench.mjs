@@ -25,7 +25,18 @@ const DIRECTORY = "https://suedeai.directory/";
 const REPO = "https://github.com/JasonColapietro/suede-creator-skills";
 const REQUEST = `${REPO}/issues/new?template=directory-listing.yml`;
 const OUT = path.join(repoRoot, "docs", "bench", "index.html");
-const RANKED = 50;
+const BADGE_DIR = path.join(repoRoot, "docs", "bench", "badges");
+
+// Every skill on the bench earns a badge. Tiers are generous on purpose: the
+// first four cover the top 100 ranks and everything else is "Benchmarked".
+export const TIERS = [
+  { id: "top-10", label: "Top 10", max: 10, color: "#b8860b" },
+  { id: "top-25", label: "Top 25", max: 25, color: "#2f7d4f" },
+  { id: "top-50", label: "Top 50", max: 50, color: "#2b6cb0" },
+  { id: "top-100", label: "Top 100", max: 100, color: "#6b46c1" },
+  { id: "benchmarked", label: "Benchmarked", max: Infinity, color: "#4a5568" },
+];
+export const tierFor = (rank) => TIERS.find((t) => rank != null && rank <= t.max) || TIERS[TIERS.length - 1];
 
 const read = (rel) => JSON.parse(fs.readFileSync(path.join(repoRoot, rel), "utf8"));
 const catalog = read("directory/skills.json");
@@ -49,7 +60,7 @@ const order = (a, b) =>
 const pool = benchPool(catalog.skills);
 const ranked = pool.filter((r) => !isSuede(r)).sort(order);
 const suede = pool.filter(isSuede).sort(order);
-const top = ranked.slice(0, RANKED);
+const top = ranked;
 const publishers = new Set(ranked.map((r) => r.repo.toLowerCase())).size;
 
 const esc = (s) =>
@@ -65,14 +76,30 @@ function skillHref(r) {
   return `https://github.com/${r.repo}${dir}`;
 }
 
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+export const anchorFor = (r) => `s-${slug(r.repo)}-${slug(r.name)}`;
+export function badgeMarkdown(r, rank) {
+  const t = tierFor(rank);
+  return `[![SEO Skill Bench: ${t.label}](${PAGE_URL}badges/${t.id}.svg)](${PAGE_URL}#${anchorFor(r)})`;
+}
+
+const textWidth = (s) => Math.round([...s].reduce((w, c) => w + (/[A-Z0-9]/.test(c) ? 7.4 : c === " " ? 3.6 : 6.4), 0)) + 14;
+export function badgeSvg(t) {
+  const left = "SEO Skill Bench", lw = textWidth(left), rw = textWidth(t.label), w = lw + rw;
+  const label = `SEO Skill Bench: ${t.label}`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="20" role="img" aria-label="${label}"><title>${label}</title><linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient><clipPath id="r"><rect width="${w}" height="20" rx="3" fill="#fff"/></clipPath><g clip-path="url(#r)"><rect width="${lw}" height="20" fill="#1a1a1a"/><rect x="${lw}" width="${rw}" height="20" fill="${t.color}"/><rect width="${w}" height="20" fill="url(#s)"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11"><text x="${lw / 2}" y="14">${left}</text><text x="${lw + rw / 2}" y="14">${t.label}</text></g></svg>
+`;
+}
+
 function row(r, rank) {
+  const t = tierFor(rank);
   const first = rank == null ? "" : `            <td class="bench-rank">${rank}</td>\n`;
   return [
-    "          <tr>",
+    `          <tr id="${anchorFor(r)}">`,
     `${first}            <th scope="row"><a href="${esc(skillHref(r))}" rel="noopener">${esc(r.name)}</a><span class="bench-desc">${esc((r.description || "").slice(0, 110))}${(r.description || "").length > 110 ? "&hellip;" : ""}</span></th>`,
     `            <td><a href="https://github.com/${esc(r.repo)}" rel="noopener">${esc(r.repo)}</a></td>`,
     `            <td class="bench-num">${r.score}</td>`,
-    `            <td class="bench-num">${esc(r.grade)}</td>`,
+    `            <td class="bench-badge"><img src="badges/${t.id}.svg" alt="SEO Skill Bench: ${t.label}" height="20" loading="lazy"><button type="button" class="bench-copy" data-md="${esc(badgeMarkdown(r, rank))}">Copy badge</button></td>`,
     `            <td class="bench-num">${fmt(installsOf(r))}</td>`,
     `            <td>${esc(r.license || "None found")}</td>`,
     "          </tr>",
@@ -86,7 +113,7 @@ const head = (withRank) =>
     '            <th scope="col">Skill</th>',
     '            <th scope="col">Publisher</th>',
     '            <th scope="col" class="bench-num">Score</th>',
-    '            <th scope="col" class="bench-num">Grade</th>',
+    '            <th scope="col">Badge</th>',
     '            <th scope="col" class="bench-num">Installs</th>',
     '            <th scope="col">License</th>',
     "          </tr>",
@@ -154,6 +181,13 @@ ${jsonLdText}
       .bench tbody th { font-weight: 600; min-width: 14rem; }
       .bench-desc { display: block; font-weight: 400; opacity: 0.75; font-size: 0.85rem; margin-top: 0.2rem; }
       .bench-num, .bench-rank { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+      .bench-badge { white-space: nowrap; }
+      .bench-badge img { display: block; margin-bottom: 0.35rem; }
+      .bench-copy { font: inherit; font-size: 0.8rem; padding: 0.2rem 0.55rem; border-radius: 4px; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; }
+      .bench-tiers { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; list-style: none; padding: 0; margin: 1rem 0 1.5rem; }
+      .bench-tiers li { display: flex; align-items: center; gap: 0.5rem; padding-left: 0; }
+      .bench-tiers li::before { content: none; display: none; }
+      tr:target { outline: 2px solid #b8860b; outline-offset: -2px; }
     </style>
 </head>
   <body>
@@ -192,7 +226,7 @@ ${jsonLdText}
       <p class="lead">SEO Skill Bench is the open leaderboard of published SEO agent skills for Claude Code, Codex and every agent that reads SKILL.md. Each skill is scored on the same published 0&ndash;99 rubric as the <a href="${DIRECTORY}">Suede Directory</a>, so you can pick an SEO skill on evidence and check every number yourself.</p>
 
       <section id="leaderboard" aria-labelledby="leaderboard-heading">
-        <h2 id="leaderboard-heading">Leaderboard: top ${top.length}</h2>
+        <h2 id="leaderboard-heading">Leaderboard</h2>
         <p>Ranked by quality score, then by skills.sh installs. Installs are the skills.sh snapshot of ${esc(longDate(installs.fetched))}.</p>
         <div class="bench-wrap">
         <table class="bench">
@@ -204,6 +238,14 @@ ${top.map((r, i) => row(r, i + 1)).join("\n")}
           </tbody>
         </table>
         </div>
+      </section>
+
+      <section id="badges" aria-labelledby="badges-heading">
+        <h2 id="badges-heading">Every skill on the bench earns a badge</h2>
+        <p>Find your skill in the table and press <strong>Copy badge</strong>. You get a Markdown badge for your README that links straight to your row here. Climb into a higher tier on a later refresh and you can copy the upgraded badge from the same row.</p>
+        <ul class="bench-tiers">
+${TIERS.map((t) => `          <li><img src="badges/${t.id}.svg" alt="SEO Skill Bench: ${t.label}" height="20"> ${t.max === Infinity ? "Every skill on the bench" : `Ranks 1&ndash;${t.max}`}</li>`).join("\n")}
+        </ul>
       </section>
 
       <section id="suede" aria-labelledby="suede-heading">
@@ -225,6 +267,7 @@ ${suede.map((r) => row(r, null)).join("\n")}
         <h2 id="method-heading">How the bench scores</h2>
         <ul>
           <li><strong>Pool.</strong> Every skill listed in the directory's SEO category whose name or description names an SEO, AEO or AI search job: audits, keyword and SERP research, schema and structured data, backlinks, llms.txt and AI search visibility.</li>
+          <li><strong>Badges.</strong> Top 10, Top 25, Top 50 and Top 100 follow the ranking. Every other skill on the bench, including Suede's own, carries the Benchmarked badge.</li>
           <li><strong>Score.</strong> The directory's 0&ndash;99 quality score from the ${esc(longDate(snapshot))} catalog snapshot, computed only from published fields: the SKILL.md checks, license, repository freshness and independent curated-list citations. The <a href="${DIRECTORY}methodology/">full method</a> is public, and every skill page links its report.</li>
           <li><strong>Installs.</strong> Counts published by <a href="https://skills.sh/" rel="noopener">skills.sh</a> for installs made with <code>npx skills add</code>.</li>
           <li><strong>Refresh.</strong> The page is generated from the directory dataset, so it updates with every catalog refresh.</li>
@@ -258,6 +301,15 @@ ${suede.map((r) => row(r, null)).join("\n")}
       </div>
     </footer>
   <script>
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.bench-copy');
+    if (!b) return;
+    var md = b.getAttribute('data-md');
+    function done() { var t = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = t; }, 1500); }
+    try {
+      navigator.clipboard.writeText(md).then(done, function () { window.prompt('Copy your badge:', md); });
+    } catch (err) { window.prompt('Copy your badge:', md); }
+  });
   (function () {
     var box = document.querySelector('.nav-disclosure');
     if (!box) return;
@@ -282,15 +334,19 @@ ${suede.map((r) => row(r, null)).join("\n")}
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const html = renderPage();
   const current = fs.existsSync(OUT) ? fs.readFileSync(OUT, "utf8") : null;
+  const badges = TIERS.map((t) => [path.join(BADGE_DIR, `${t.id}.svg`), badgeSvg(t)]);
+  const staleBadge = badges.some(([f, svg]) => !fs.existsSync(f) || fs.readFileSync(f, "utf8") !== svg);
   if (process.argv.includes("--check")) {
-    if (current !== html) {
-      console.error("docs/bench/index.html is out of date. Run: node scripts/build-bench.mjs");
+    if (current !== html || staleBadge) {
+      console.error("docs/bench/index.html or docs/bench/badges/ is out of date. Run: node scripts/build-bench.mjs");
       process.exit(1);
     }
     console.log(`docs/bench/index.html is current (${ranked.length} ranked, ${suede.length} Suede reference skills).`);
   } else {
     fs.mkdirSync(path.dirname(OUT), { recursive: true });
     fs.writeFileSync(OUT, html);
+    fs.mkdirSync(BADGE_DIR, { recursive: true });
+    for (const [f, svg] of badges) fs.writeFileSync(f, svg);
     console.log(`Wrote docs/bench/index.html: ${ranked.length} ranked skills from ${publishers} publishers, ${suede.length} Suede reference skills.`);
   }
 }
