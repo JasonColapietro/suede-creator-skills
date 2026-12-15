@@ -2,14 +2,16 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createMakerAlerts } from '../scripts/directory/maker-alerts-v2.mjs';
 
-test('alerts stay off without a Resend key', () => {
+const env = { RESEND_API_KEY: 're_test', MAKER_V2_ALERT_TO: 'owner@example.com', MAKER_V2_ALERT_FROM: 'Suede Directory <alerts@example.com>' };
+
+test('alerts stay off until the Resend key, inbox and sender are all set', () => {
   assert.equal(createMakerAlerts({}), null);
-  assert.equal(createMakerAlerts({ RESEND_API_KEY: '' }), null);
+  for (const missing of Object.keys(env)) assert.equal(createMakerAlerts({ ...env, [missing]: '' }), null);
 });
 
-test('a claim alert emails the owner inbox through Resend with a link to the listing', async () => {
+test('a claim alert emails the configured inbox through Resend with a link to the listing', async () => {
   const calls = [];
-  const send = createMakerAlerts({ RESEND_API_KEY: 're_test' }, async (target, options) => {
+  const send = createMakerAlerts(env, async (target, options) => {
     calls.push([target, options]);
     return Response.json({ id: 'email-1' });
   });
@@ -20,28 +22,24 @@ test('a claim alert emails the owner inbox through Resend with a link to the lis
   assert.equal(options.method, 'POST');
   assert.equal(options.headers.Authorization, 'Bearer re_test');
   const body = JSON.parse(options.body);
-  assert.deepEqual(body.to, ['jason@suedeai.ai']);
-  assert.match(body.from, /Suede Directory/);
+  assert.deepEqual(body.to, ['owner@example.com']);
+  assert.equal(body.from, 'Suede Directory <alerts@example.com>');
   assert.equal(body.subject, 'Alpha was claimed on Suede Directory');
-  assert.match(body.text, /Owner\/Repo/);
   assert.match(body.text, /https:\/\/github\.com\/Owner\/Repo/);
   assert.match(body.text, /https:\/\/suedeai\.directory\/maker\/\?id=project-a/);
   assert.match(body.text, /api\.github\.com\/user\/10/);
   assert.ok(options.signal instanceof AbortSignal);
 });
 
-test('a profile alert names the revision waiting for review and honors the configured inbox', async () => {
+test('a profile alert names the revision waiting for review', async () => {
   let sent;
-  const send = createMakerAlerts({ RESEND_API_KEY: 're_test', MAKER_V2_ALERT_TO: 'team@example.com', MAKER_V2_ALERT_FROM: 'Alerts <alerts@example.com>' },
-    async (target, options) => { sent = JSON.parse(options.body); return Response.json({ id: 'email-2' }); });
+  const send = createMakerAlerts(env, async (target, options) => { sent = JSON.parse(options.body); return Response.json({ id: 'email-2' }); });
   await send({ type: 'profile_submitted', listingId: 'project-a', name: 'Alpha', repo: 'Owner/Repo', user: 10, version: 3 });
-  assert.deepEqual(sent.to, ['team@example.com']);
-  assert.equal(sent.from, 'Alerts <alerts@example.com>');
   assert.equal(sent.subject, 'Alpha sent a profile for review on Suede Directory');
   assert.match(sent.text, /revision 3/);
 });
 
 test('a rejected send is reported as an error so the caller can log it', async () => {
-  const send = createMakerAlerts({ RESEND_API_KEY: 're_test' }, async () => new Response('nope', { status: 401 }));
+  const send = createMakerAlerts(env, async () => new Response('nope', { status: 401 }));
   await assert.rejects(send({ type: 'claimed', listingId: 'project-a', name: 'Alpha', repo: 'Owner/Repo', user: 10 }));
 });

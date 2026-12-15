@@ -1,8 +1,7 @@
 // Emails the Suede inbox when a maker claims a listing or sends a profile for review.
-// Off unless RESEND_API_KEY is set. Sending is bounded so a slow mail API cannot hold a request.
+// Off unless RESEND_API_KEY, MAKER_V2_ALERT_TO and MAKER_V2_ALERT_FROM are all set, so no
+// inbox address lives in this public repository. Sending is bounded so a slow mail API cannot hold a request.
 const RESEND = 'https://api.resend.com/emails';
-const DEFAULT_TO = 'jason@suedeai.ai';
-const DEFAULT_FROM = 'Suede Directory <intake@suedeai.ai>';
 const SITE = 'https://suedeai.directory';
 
 function message(event) {
@@ -25,10 +24,8 @@ function message(event) {
 }
 
 export function createMakerAlerts(env = {}, fetcher = fetch) {
-  const key = env.RESEND_API_KEY;
-  if (typeof key !== 'string' || !key) return null;
-  const to = env.MAKER_V2_ALERT_TO || DEFAULT_TO;
-  const from = env.MAKER_V2_ALERT_FROM || DEFAULT_FROM;
+  const { RESEND_API_KEY: key, MAKER_V2_ALERT_TO: to, MAKER_V2_ALERT_FROM: from } = env;
+  if (![key, to, from].every(value => typeof value === 'string' && value)) return null;
   return async event => {
     const mail = message(event);
     if (!mail) return;
