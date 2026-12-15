@@ -16,6 +16,9 @@ Use an isolated database and a dedicated GitHub OAuth app for each environment. 
 | `MAKER_V2_ENABLED` | Set to `true` only after migrations and runtime configuration |
 | `MAKER_V2_FEATURED_LINKS` | Set to `true` at build time only after testing claim access on featured projects, standalone skills and compact repository rows |
 | `MAKER_V2_PUBLISH_PROFILES` | Unset until the publishing and removal drill passes |
+| `RESEND_API_KEY` | A Resend key that can send from the alert sender's domain |
+| `MAKER_V2_ALERT_TO` | The inbox that receives claim and profile alerts |
+| `MAKER_V2_ALERT_FROM` | The alert sender, on a domain the Resend key can send from. Claim and profile alerts stay off until all three alert settings are set |
 
 Register `<MAKER_V2_ORIGIN>/api/maker/?action=callback` with the OAuth app. Standard sign-in requests no GitHub scopes. For an organization-owned listing, the maker can separately choose **Verify organization admin with GitHub**. Only that flow requests `read:org` to confirm the signed-in account’s active admin role in the repository’s owning organization. Make the protected callback reachable in an authenticated staging browser. Store secrets on the server only. Before public access, configure limits for auth and write requests, purge expired login and session rows, and keep OAuth callback parameters, cookies, tokens and secrets out of logs.
 
