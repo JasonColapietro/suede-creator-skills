@@ -17,7 +17,8 @@ const historicalReceipt = read('directory/intake/2026-10-31-interface-quality.js
 const novemberReceipt = read('directory/intake/2026-11-26-suede-skills.json');
 const appReaReceipt = read('directory/intake/2026-12-03-suede-skills.json');
 const decemberIntegration = read('directory/intake/2026-12-03-integrated-suede-skills.json');
-const receiptText = read('directory/intake/2026-12-12-suede-skills.json');
+const simplifierReceipt = read('directory/intake/2026-12-12-suede-skills.json');
+const receiptText = read('directory/intake/2026-12-15-suede-skills.json');
 const receipt = JSON.parse(receiptText);
 const updatePath = 'directory/intake/first-party-listing-updates.json';
 const updates = fs.existsSync(path.join(root, updatePath)) ? JSON.parse(read(updatePath)) : [];
@@ -57,8 +58,9 @@ test('first-party reports and retained source inventories describe the exact rev
   assert.equal(sha256(historicalReceipt), '6083c907b8c72c9f609e5938c28d7fb2672ba29d226e20a14fcd05347b18107f');
   assert.equal(sha256(novemberReceipt), 'db40ed8a26881c2fc09be69f681f7a2b4b768605cadb301f2c6ac883ecddd57b');
   assert.equal(sha256(appReaReceipt), 'c1aeda1ed7a6c12d436294449df430cfa60b6f0b2f9e05786574c4adc3648165');
-  assert.equal(sha256(receiptText), 'a0fa67eaf0592ae971c36e688affd1589bf065c4ed907ad88b2d926a6722e99b');
+  assert.equal(sha256(receiptText), '1938095ac88f6ff6d6794c3eb2c8dd31f37f2bc8baed54cbfffafe78db3a3ede');
   assert.equal(sha256(decemberIntegration), '135ec8bcb98bf103d01f5961e7bcc64079a5a1b1a6078971ca8f5cf92f2575d8');
+  assert.equal(sha256(simplifierReceipt), 'a0fa67eaf0592ae971c36e688affd1589bf065c4ed907ad88b2d926a6722e99b');
   assert.equal(receipt.external_before_sha256, receipt.external_after_sha256);
   assert.deepEqual(receipt.scope, active);
   assert.equal(git(['rev-parse', '--verify', receipt.source_revision + '^{commit}']).toString().trim(), receipt.source_revision);
@@ -141,6 +143,17 @@ test('the integrated intake preserves the reviewed SEO audit package and score',
   for (const [relative, digest] of Object.entries(review.source_files)) {
     assert.equal(sha256(git(['show', `${review.source_revision}:${relative}`])), digest, relative);
   }
+});
+
+test('the December 15 intake absorbs the Simplifier reassessment it retires', () => {
+  const archive = read('directory/intake/2026-12-15-reconciled-listing-updates.json');
+  assert.equal(archive, git(['show', `${receipt.source_revision}:${updatePath}`]).toString());
+  const [review] = JSON.parse(archive);
+  assert.deepEqual(review.scope, ['suede-v2-simplifier']);
+  assert.equal(review.previous_source_revision, JSON.parse(simplifierReceipt).source_revision);
+  // Every reviewed byte is in the new inventory, so the catalog row is unchanged.
+  for (const [relative, digest] of Object.entries(review.source_files)) assert.equal(receipt.source_files[relative], digest, relative);
+  assert.deepEqual(own.find(s => s.slug === review.listing.slug), review.listing);
 });
 
 test('Graph Flo XR source reassessment replaces the stable catalog row without adding a listing', () => {
