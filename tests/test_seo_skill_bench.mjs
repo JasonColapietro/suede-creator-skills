@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
-import {benchPool, renderPage} from '../scripts/build-bench.mjs';
+import {benchPool, renderPage, TIERS, tierFor, badgeSvg} from '../scripts/build-bench.mjs';
 
 const read = p => fs.readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 const catalog = JSON.parse(read('directory/skills.json'));
@@ -28,7 +28,29 @@ test('the pool is SEO skills from the directory, and Suede skills are never rank
   assert.ok(!/JasonColapietro\/suede-creator-skills/i.test(board), 'Suede skill in the ranked table');
   const ranks = [...board.matchAll(/class="bench-rank">(\d+)</g)].map(m => +m[1]);
   assert.deepEqual(ranks, ranks.map((_, i) => i + 1));
-  const scores = [...board.matchAll(/<td class="bench-num">(\d+)<\/td>\s*<td class="bench-num">[A-F][+-]?<\/td>/g)].map(m => +m[1]);
+  const scores = [...board.matchAll(/<td class="bench-num">(\d+)<\/td>\s*<td class="bench-badge">/g)].map(m => +m[1]);
   assert.ok(scores.length === ranks.length && scores.every((s, i) => i === 0 || s <= scores[i - 1]), 'ranked by score');
   assert.match(html.split('id="suede"')[1], /suede-seo-audit/);
+});
+
+test('every skill on the bench earns a badge, tiered generously by rank', () => {
+  assert.equal(tierFor(1).id, 'top-10');
+  assert.equal(tierFor(10).id, 'top-10');
+  assert.equal(tierFor(11).id, 'top-25');
+  assert.equal(tierFor(50).id, 'top-50');
+  assert.equal(tierFor(100).id, 'top-100');
+  assert.equal(tierFor(101).id, 'benchmarked');
+  assert.equal(tierFor(null).id, 'benchmarked');
+  for (const t of TIERS) assert.equal(read(`docs/bench/badges/${t.id}.svg`), badgeSvg(t), t.id);
+  const rows = [...html.matchAll(/<tr id="([^"]+)">([\s\S]*?)<\/tr>/g)];
+  assert.equal(rows.length, benchPool(catalog.skills).length, 'every pooled skill has a row');
+  for (const [, id, body] of rows) {
+    const md = body.match(/data-md="([^"]+)"/)?.[1]?.replace(/&quot;/g, '"');
+    assert.ok(md, `badge snippet for ${id}`);
+    assert.ok(md.endsWith(`(https://skills.suedeai.ai/bench/#${id})`), `badge links to its own row: ${id}`);
+    const tier = md.match(/bench\/badges\/([a-z0-9-]+)\.svg/)[1];
+    assert.ok(body.includes(`src="badges/${tier}.svg"`), `shown badge matches snippet: ${id}`);
+  }
+  const ranked = [...html.split('id="leaderboard"')[1].split('id="badges"')[0].matchAll(/class="bench-rank">(\d+)<[\s\S]*?bench\/badges\/([a-z0-9-]+)\.svg/g)];
+  for (const [, rank, tier] of ranked) assert.equal(tier, tierFor(+rank).id, `rank ${rank}`);
 });
