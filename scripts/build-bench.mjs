@@ -36,6 +36,12 @@ export const TIERS = [
   { id: "top-100", label: "Top 100", max: 100, color: "#6b46c1" },
   { id: "benchmarked", label: "Benchmarked", max: Infinity, color: "#4a5568" },
 ];
+// Every A- and B-graded skill on the bench also earns a grade badge.
+export const GRADES = [
+  { id: "grade-a", grade: "A", label: "Grade A", color: "#c05621" },
+  { id: "grade-b", grade: "B", label: "Grade B", color: "#0f766e" },
+];
+export const gradeFor = (r) => GRADES.find((g) => g.grade === r.grade) || null;
 export const tierFor = (rank) => TIERS.find((t) => rank != null && rank <= t.max) || TIERS[TIERS.length - 1];
 
 const read = (rel) => JSON.parse(fs.readFileSync(path.join(repoRoot, rel), "utf8"));
@@ -79,8 +85,11 @@ function skillHref(r) {
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 export const anchorFor = (r) => `s-${slug(r.repo)}-${slug(r.name)}`;
 export function badgeMarkdown(r, rank) {
-  const t = tierFor(rank);
-  return `[![SEO Skill Bench: ${t.label}](${PAGE_URL}badges/${t.id}.svg)](${PAGE_URL}#${anchorFor(r)})`;
+  const link = `${PAGE_URL}#${anchorFor(r)}`;
+  return [tierFor(rank), gradeFor(r)]
+    .filter(Boolean)
+    .map((b) => `[![SEO Skill Bench: ${b.label}](${PAGE_URL}badges/${b.id}.svg)](${link})`)
+    .join(" ");
 }
 
 const textWidth = (s) => Math.round([...s].reduce((w, c) => w + (/[A-Z0-9]/.test(c) ? 7.4 : c === " " ? 3.6 : 6.4), 0)) + 14;
@@ -99,7 +108,7 @@ function row(r, rank) {
     `${first}            <th scope="row"><a href="${esc(skillHref(r))}" rel="noopener">${esc(r.name)}</a><span class="bench-desc">${esc((r.description || "").slice(0, 110))}${(r.description || "").length > 110 ? "&hellip;" : ""}</span></th>`,
     `            <td><a href="https://github.com/${esc(r.repo)}" rel="noopener">${esc(r.repo)}</a></td>`,
     `            <td class="bench-num">${r.score}</td>`,
-    `            <td class="bench-badge"><img src="badges/${t.id}.svg" alt="SEO Skill Bench: ${t.label}" height="20" loading="lazy"><button type="button" class="bench-copy" data-md="${esc(badgeMarkdown(r, rank))}">Copy badge</button></td>`,
+    `            <td class="bench-badge">${[t, gradeFor(r)].filter(Boolean).map((b) => `<img src="badges/${b.id}.svg" alt="SEO Skill Bench: ${b.label}" height="20" loading="lazy">`).join("")}<button type="button" class="bench-copy" data-md="${esc(badgeMarkdown(r, rank))}">Copy badge</button></td>`,
     `            <td class="bench-num">${fmt(installsOf(r))}</td>`,
     `            <td>${esc(r.license || "None found")}</td>`,
     "          </tr>",
@@ -182,7 +191,7 @@ ${jsonLdText}
       .bench-desc { display: block; font-weight: 400; opacity: 0.75; font-size: 0.85rem; margin-top: 0.2rem; }
       .bench-num, .bench-rank { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
       .bench-badge { white-space: nowrap; }
-      .bench-badge img { display: block; margin-bottom: 0.35rem; }
+      .bench-badge img { display: block; margin-bottom: 0.3rem; }
       .bench-copy { font: inherit; font-size: 0.8rem; padding: 0.2rem 0.55rem; border-radius: 4px; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; }
       .bench-tiers { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; list-style: none; padding: 0; margin: 1rem 0 1.5rem; }
       .bench-tiers li { display: flex; align-items: center; gap: 0.5rem; padding-left: 0; }
@@ -242,9 +251,10 @@ ${top.map((r, i) => row(r, i + 1)).join("\n")}
 
       <section id="badges" aria-labelledby="badges-heading">
         <h2 id="badges-heading">Every skill on the bench earns a badge</h2>
-        <p>Find your skill in the table and press <strong>Copy badge</strong>. You get a Markdown badge for your README that links straight to your row here. Climb into a higher tier on a later refresh and you can copy the upgraded badge from the same row.</p>
+        <p>Find your skill in the table and press <strong>Copy badge</strong>. You get Markdown badges for your README: your rank tier plus your Grade A or Grade B badge, both linking straight to your row here. Climb into a higher tier on a later refresh and you can copy the upgraded badge from the same row.</p>
         <ul class="bench-tiers">
 ${TIERS.map((t) => `          <li><img src="badges/${t.id}.svg" alt="SEO Skill Bench: ${t.label}" height="20"> ${t.max === Infinity ? "Every skill on the bench" : `Ranks 1&ndash;${t.max}`}</li>`).join("\n")}
+${GRADES.map((g) => `          <li><img src="badges/${g.id}.svg" alt="SEO Skill Bench: ${g.label}" height="20"> Every ${g.grade}-graded skill</li>`).join("\n")}
         </ul>
       </section>
 
@@ -267,7 +277,7 @@ ${suede.map((r) => row(r, null)).join("\n")}
         <h2 id="method-heading">How the bench scores</h2>
         <ul>
           <li><strong>Pool.</strong> Every skill listed in the directory's SEO category whose name or description names an SEO, AEO or AI search job: audits, keyword and SERP research, schema and structured data, backlinks, llms.txt and AI search visibility.</li>
-          <li><strong>Badges.</strong> Top 10, Top 25, Top 50 and Top 100 follow the ranking. Every other skill on the bench, including Suede's own, carries the Benchmarked badge.</li>
+          <li><strong>Badges.</strong> Top 10, Top 25, Top 50 and Top 100 follow the ranking. Every other skill on the bench, including Suede's own, carries the Benchmarked badge. Every A- and B-graded skill also carries a Grade A or Grade B badge, and Copy badge copies both.</li>
           <li><strong>Score.</strong> The directory's 0&ndash;99 quality score from the ${esc(longDate(snapshot))} catalog snapshot, computed only from published fields: the SKILL.md checks, license, repository freshness and independent curated-list citations. The <a href="${DIRECTORY}methodology/">full method</a> is public, and every skill page links its report.</li>
           <li><strong>Installs.</strong> Counts published by <a href="https://skills.sh/" rel="noopener">skills.sh</a> for installs made with <code>npx skills add</code>.</li>
           <li><strong>Refresh.</strong> The page is generated from the directory dataset, so it updates with every catalog refresh.</li>
@@ -334,7 +344,7 @@ ${suede.map((r) => row(r, null)).join("\n")}
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const html = renderPage();
   const current = fs.existsSync(OUT) ? fs.readFileSync(OUT, "utf8") : null;
-  const badges = TIERS.map((t) => [path.join(BADGE_DIR, `${t.id}.svg`), badgeSvg(t)]);
+  const badges = [...TIERS, ...GRADES].map((t) => [path.join(BADGE_DIR, `${t.id}.svg`), badgeSvg(t)]);
   const staleBadge = badges.some(([f, svg]) => !fs.existsSync(f) || fs.readFileSync(f, "utf8") !== svg);
   if (process.argv.includes("--check")) {
     if (current !== html || staleBadge) {
