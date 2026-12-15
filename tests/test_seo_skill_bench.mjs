@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
-import {benchPool, renderPage, TIERS, tierFor, badgeSvg} from '../scripts/build-bench.mjs';
+import {benchPool, renderPage, TIERS, GRADES, tierFor, badgeSvg, anchorFor} from '../scripts/build-bench.mjs';
 
 const read = p => fs.readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 const catalog = JSON.parse(read('directory/skills.json'));
@@ -53,4 +53,20 @@ test('every skill on the bench earns a badge, tiered generously by rank', () => 
   }
   const ranked = [...html.split('id="leaderboard"')[1].split('id="badges"')[0].matchAll(/class="bench-rank">(\d+)<[\s\S]*?bench\/badges\/([a-z0-9-]+)\.svg/g)];
   for (const [, rank, tier] of ranked) assert.equal(tier, tierFor(+rank).id, `rank ${rank}`);
+});
+
+test('every A- and B-graded skill on the bench gets a grade badge', () => {
+  for (const g of GRADES) assert.equal(read(`docs/bench/badges/${g.id}.svg`), badgeSvg(g), g.id);
+  const pool = benchPool(catalog.skills);
+  const ab = pool.filter(r => r.grade === 'A' || r.grade === 'B');
+  assert.ok(ab.length > 0);
+  for (const r of ab) {
+    const id = anchorFor(r);
+    const body = html.split(`<tr id="${id}">`)[1]?.split('</tr>')[0];
+    assert.ok(body, `row for ${id}`);
+    const badge = `grade-${r.grade.toLowerCase()}`;
+    assert.ok(body.includes(`src="badges/${badge}.svg"`), `shown grade badge: ${id}`);
+    const md = body.match(/data-md="([^"]+)"/)[1];
+    assert.ok(md.includes(`bench/badges/${badge}.svg`), `copied grade badge: ${id}`);
+  }
 });
