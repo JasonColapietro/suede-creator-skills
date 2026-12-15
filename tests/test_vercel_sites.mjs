@@ -215,3 +215,77 @@ test("public Skills pages share the directory theme and each skill highlights it
     }
   } finally { fs.rmSync(out, { recursive: true, force: true }); }
 });
+
+test("every retired skill stub on the skills host is backed by a real 301 to its own meta-refresh target", () => {
+  const dir = new URL("../docs/skills/", import.meta.url);
+  const stubs = fs.readdirSync(dir).filter((f) => f.endsWith(".html")).sort().flatMap((name) => {
+    const refresh = fs.readFileSync(new URL(name, dir), "utf8").match(/<meta http-equiv="refresh" content="0; url=([^"]+)">/);
+    return refresh ? [[name, refresh[1]]] : [];
+  });
+  assert.ok(stubs.length > 0, "expected retired skill stubs in docs/skills");
+  // Vercel runs redirects in order: these follow the directory's index.html rules.
+  const after = vercel.redirects.findIndex((r) => r.source === "/:path+/index.html");
+  for (const [name, target] of stubs) {
+    assert.ok(target.startsWith(`${OLD}/`), `${name} refreshes off the skills host: ${target}`);
+    const rules = vercel.redirects.filter((r) => r.source === `/skills/${name}`);
+    assert.deepEqual(rules, [{ source: `/skills/${name}`, destination: target.slice(OLD.length), permanent: true, has: [{ type: "host", value: "skills.suedeai.ai" }] }], name);
+    assert.ok(vercel.redirects.indexOf(rules[0]) > after, `${name} must follow the suedeai.directory index.html rules`);
+  }
+});
+
+// Vercel matches a `source` with path-to-regexp. The header rules use literal text,
+// backslash escapes and plain (...) groups; anything else fails here instead of
+// being matched differently from the edge.
+const sourceRegExp = (source) => {
+  let pattern = "";
+  for (let i = 0; i < source.length; i++) {
+    const c = source[i];
+    if (c === "\\") { pattern += "\\" + source[++i]; continue; }
+    if (c === "(") {
+      const end = source.indexOf(")", i);
+      assert.ok(end > i && !source.slice(i + 1, end).includes("("), `extend sourceRegExp to read ${source}`);
+      pattern += source.slice(i, end + 1);
+      i = end;
+      continue;
+    }
+    assert.ok(!/[:{}?*+]/.test(c), `extend sourceRegExp to read ${source}`);
+    pattern += c.replace(/[.^$|[\]/]/g, "\\$&");
+  }
+  return new RegExp(`^${pattern}$`, "i");
+};
+const headerRules = (pathname) => (vercel.headers ?? []).filter((rule) => sourceRegExp(rule.source).test(pathname));
+// Every matching rule applies; for a repeated key the later rule wins.
+const cacheControl = (pathname) => headerRules(pathname).flatMap((rule) => rule.headers)
+  .filter((h) => h.key.toLowerCase() === "cache-control").at(-1)?.value;
+const maxAge = (value) => Number(/(?:^|,)\s*max-age=(\d+)/.exec(value ?? "")?.[1] ?? 0);
+
+test("fonts and images get a long browser cache; unhashed HTML, CSS and JS keep revalidating", () => {
+  // Both builds copy docs/assets/ to /assets/; the directory adds its own favicons.
+  const served = [];
+  const walk = (dir, prefix) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (e.isDirectory()) walk(new URL(`${e.name}/`, dir), `${prefix}${e.name}/`);
+      else served.push(prefix + e.name);
+    }
+  };
+  walk(new URL("../docs/assets/", import.meta.url), "/assets/");
+  walk(new URL("../directory/assets/favicon/", import.meta.url), "/assets/favicon/");
+  const fonts = served.filter((p) => p.startsWith("/assets/fonts/"));
+  const images = served.filter((p) => /\.(png|jpe?g|webp|avif|gif|svg|ico)$/i.test(p));
+  assert.ok(fonts.includes("/assets/fonts/geist-var-latin.woff2"));
+  assert.ok(images.length > 0);
+  for (const p of fonts) {
+    assert.match(cacheControl(p) ?? "", /^public\b/, p);
+    assert.ok(maxAge(cacheControl(p)) >= 30 * 86400, `${p}: ${cacheControl(p)}`);
+  }
+  for (const p of images) {
+    assert.match(cacheControl(p) ?? "", /^public\b/, p);
+    assert.ok(maxAge(cacheControl(p)) >= 7 * 86400, `${p}: ${cacheControl(p)}`);
+  }
+  // Their filenames carry no content hash, so a long cache would pair stale styles with new markup.
+  const skillPages = fs.readdirSync(new URL("../docs/skills/", import.meta.url)).filter((f) => f.endsWith(".html")).map((f) => `/skills/${f}`);
+  const revalidated = ["/assets/site.css", "/assets/directory.js", "/assets/cracked-devs.css", "/index.html", "/", "/skills/", ...skillPages,
+    ...served.filter((p) => /\.(css|js|html)$/.test(p))];
+  assert.ok(skillPages.includes("/skills/suede-code.html") && served.includes("/assets/directory.js"));
+  for (const p of revalidated) assert.deepEqual(headerRules(p), [], `${p} must keep the default revalidating cache`);
+});
