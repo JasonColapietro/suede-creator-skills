@@ -62,6 +62,8 @@ const FIXED_PAGES = [
   { file: "cracked.html", loc: "/cracked.html", priority: "0.7", changefreq: "weekly" },
   // Every third-party directory, registry and list that carries the pack,
   // rendered from docs/listings.json by scripts/build-listings.mjs.
+  // The SEO Skill Bench leaderboard, rendered by scripts/build-bench.mjs.
+  { file: "bench/index.html", loc: "/bench/", priority: "0.8", changefreq: "weekly" },
   { file: "listings.html", loc: "/listings.html", priority: "0.6", changefreq: "monthly" },
   { file: "ai-instructions/index.html", loc: "/ai-instructions/", priority: "0.5", changefreq: "monthly" },
 ];

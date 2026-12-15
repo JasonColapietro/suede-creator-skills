@@ -2293,6 +2293,17 @@ if (sitemapCheck.error) {
   fail.push("docs/sitemap.xml is out of date — run `node scripts/generate-sitemap.mjs` and commit the result");
 }
 
+// SEO Skill Bench guard: docs/bench/index.html is generated from the directory
+// dataset by scripts/build-bench.mjs and must match it.
+const benchCheck = spawnSync("node", [path.join(repoRoot, "scripts", "build-bench.mjs"), "--check"], {
+  encoding: "utf8",
+});
+if (benchCheck.error) {
+  warn.push(`SEO Skill Bench check skipped — could not run build-bench.mjs (${benchCheck.error.code || benchCheck.error.message})`);
+} else if (benchCheck.status !== 0) {
+  fail.push("docs/bench/index.html is out of date — run `node scripts/build-bench.mjs` and commit the result");
+}
+
 if (fixed.length) {
   console.log(`Rewrote ${fixed.length} stale count${fixed.length === 1 ? "" : "s"}:`);
   for (const item of fixed) console.log(`- ${item}`);
