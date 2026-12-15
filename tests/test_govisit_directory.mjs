@@ -14,6 +14,8 @@ const skills = data.skills.filter((s) => s.repo === repo);
 // Receipts written by scripts/directory/ingest-accepted.py, oldest first.
 const automatedIntakes = () => fs.readdirSync(new URL('../directory/reviews/', import.meta.url))
   .filter((d) => /^\d{4}-\d\d-\d\d-accepted-applicants$/.test(d)).sort();
+const laterFirstPartyIntakes = () => fs.readdirSync(new URL('../directory/intake/', import.meta.url))
+  .filter((f) => /^\d{4}-\d\d-\d\d-suede-skills\.json$/.test(f) && f > '2026-12-12-suede-skills.json').sort();
 
 test('GoVisit scope freezes 25 canonical packages and excludes native copies', () => {
   assert.equal(skills.length, 25);
@@ -124,12 +126,19 @@ test('v0.2.4 refresh preserves every other record and pins the reviewed release'
   const simplifier = JSON.parse(read('directory/intake/2026-12-12-suede-skills.json'));
   assert.equal(rescore.dataset_after_sha256, simplifier.dataset_before_sha256);
   assert.equal(simplifier.external_before_sha256, simplifier.external_after_sha256);
-  // Accepted applicants listed by the weekly refresh chain on from here.
+  // Later first-party intakes and accepted applicants listed by the weekly
+  // refresh chain on from here, each starting from the dataset the last one wrote.
+  const steps = [
+    ...laterFirstPartyIntakes().map((f) => [f, JSON.parse(read(`directory/intake/${f}`)), 'external']),
+    ...automatedIntakes().map((d) => [d, JSON.parse(read(`directory/reviews/${d}/scoped-ingestion.json`)), 'existing']),
+  ];
   let dataset = simplifier.dataset_after_sha256;
-  for (const d of automatedIntakes()) {
-    const step = JSON.parse(read(`directory/reviews/${d}/scoped-ingestion.json`));
-    assert.equal(step.dataset_before_sha256, dataset, d);
-    assert.equal(step.existing_before_sha256, step.existing_after_sha256, d);
+  while (steps.length) {
+    const next = steps.findIndex(([, step]) => step.dataset_before_sha256 === dataset);
+    assert.ok(next >= 0, `no intake continues from ${dataset}: ${steps.map(([name]) => name).join(', ')}`);
+    const [[name, step, preserved]] = steps.splice(next, 1);
+    assert.match(step[`${preserved}_before_sha256`] ?? '', /^[a-f0-9]{64}$/, name);
+    assert.equal(step[`${preserved}_before_sha256`], step[`${preserved}_after_sha256`], name);
     dataset = step.dataset_after_sha256;
   }
   assert.equal(dataset, createHash('sha256').update(read('directory/skills.json')).digest('hex'));
