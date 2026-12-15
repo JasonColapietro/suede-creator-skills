@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-15",
+  "since": "2026-12-08",
+  "source": "https://api.github.com/search/repositories",
+  "repos": [
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "stars": 1606,
+      "created": "2026-12-08",
+      "language": "Rust",
+      "license": "MIT",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+    },
+    {
+      "repo": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "stars": 1230,
+      "created": "2026-12-09",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
+    },
+    {
+      "repo": "mikutyan4/P-Accept",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "stars": 1112,
+      "created": "2026-12-08",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agen"
+    },
+    {
+      "repo": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "stars": 1080,
+      "created": "2026-12-11",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, pa"
+    },
+    {
+      "repo": "Jaksenc/icon-design",
+      "url": "https://github.com/Jaksenc/icon-design",
+      "stars": 838,
+      "created": "2026-12-09",
+      "language": "Python",
+      "license": "MIT",
+      "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
+    },
+    {
+      "repo": "zhenbai123/GPT-code-video-skills",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "stars": 824,
+      "created": "2026-12-12",
+      "language": "Python",
+      "license": "MIT",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
+    },
+    {
+      "repo": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "stars": 785,
+      "created": "2026-12-12",
+      "language": "Python",
+      "license": "MIT",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI"
+    },
+    {
+      "repo": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "stars": 699,
+      "created": "2026-12-10",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review."
+    },
+    {
+      "repo": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "stars": 692,
+      "created": "2026-12-13",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet asse"
+    },
+    {
+      "repo": "anomalyco/baku",
+      "url": "https://github.com/anomalyco/baku",
+      "stars": 649,
+      "created": "2026-12-08",
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)"
+    },
+    {
+      "repo": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "stars": 611,
+      "created": "2026-12-12",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces."
+    },
+    {
+      "repo": "lmdk321321/AI-API-Gateway-Rankings",
+      "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+      "stars": 558,
+      "created": "2026-12-11",
+      "language": "HTML",
+      "license": null,
+      "description": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API "
+    }
+  ]
+}

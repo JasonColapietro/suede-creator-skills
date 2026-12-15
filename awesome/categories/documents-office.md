@@ -6,7 +6,7 @@
 
 Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an agent the libraries and procedures to read, create and edit office documents that open cleanly in the apps people use.
 
-**55 accepted skills · 22 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**59 accepted skills · 25 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=documents-office&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -29,12 +29,15 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 - [mblode/agent-skills](#mblode--agent-skills)
 - [MiniMax-AI/skills](#minimax-ai--skills)
 - [nextlevelbuilder/ui-ux-pro-max-skill](#nextlevelbuilder--ui-ux-pro-max-skill)
+- [oleenwang/docsmith-skills](#oleenwang--docsmith-skills)
 - [openai/skills](#openai--skills)
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [PSPDFKit-labs/nutrient-agent-skill](#pspdfkit-labs--nutrient-agent-skill)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
+- [taskade/skills](#taskade--skills)
+- [thedesignproject/agent-skills](#thedesignproject--agent-skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [zarazhangrui/frontend-slides](#zarazhangrui--frontend-slides)
 
@@ -183,6 +186,14 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 - **85/100 · B** · [slides](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/slides/SKILL.md): Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. [Suede](https://skills.suedeai.ai/directory/nextlevelbuilder/ui-ux-pro-max-skill/#slides)
 
+<a id="oleenwang--docsmith-skills"></a>
+
+## oleenwang/docsmith-skills
+
+[Repository](https://github.com/oleenwang/docsmith-skills) · Publisher: [oleenwang](https://github.com/oleenwang) · [Suede listing](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/)
+
+- **86/100 · B** · [local-document-reader-and-invoice-field-extractor](https://github.com/oleenwang/docsmith-skills/blob/main/skills/local-document-reader-and-invoice-field-extractor/SKILL.md): Read DOCX, PDF, TXT, JSON and CSV files locally and pull invoice fields (vendor, invoice number, date, currency, total, tax, tax rate, line items) with a per-field confidence score and the exact source line as evidence. [Suede](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/#local-document-reader-and-invoice-field-extractor)
+
 <a id="openai--skills"></a>
 
 ## openai/skills
@@ -232,6 +243,23 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 [Repository](https://github.com/swarmclawai/swarmclaw) · Publisher: [swarmclawai](https://github.com/swarmclawai) · [Suede listing](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/)
 
 - **89/100 · B** · [nano-pdf](https://github.com/swarmclawai/swarmclaw/blob/main/skills/nano-pdf/SKILL.md): Edits or creates PDFs from natural-language instructions with the nano-pdf CLI, including adding pages, changing text, and converting content to PDF. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/nano-pdf/)
+
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **97/100 · A** · [taskade-spreadsheet-to-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-spreadsheet-to-app/SKILL.md): Import a CSV or Excel file into a Taskade project or app, with sample rows first and no duplicate rows. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-spreadsheet-to-app)
+
+<a id="thedesignproject--agent-skills"></a>
+
+## thedesignproject/agent-skills
+
+[Repository](https://github.com/thedesignproject/agent-skills) · Publisher: [thedesignproject](https://github.com/thedesignproject) · [Suede listing](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/)
+
+- **91/100 · A** · [presentation](https://github.com/thedesignproject/agent-skills/blob/main/skills/presentation/SKILL.md): Creates polished single-file HTML/CSS/JS slide deck presentations with animations, keyboard/click/swipe navigation, and progressive bullet reveal. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#presentation)
+- **91/100 · A** · [reveal-pdf-check](https://github.com/thedesignproject/agent-skills/blob/main/skills/reveal-pdf-check/SKILL.md): Verify actual PDF exports when creating, editing, or deploying a Reveal.js deck. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#reveal-pdf-check)
 
 <a id="tronghieu--agent-skills"></a>
 

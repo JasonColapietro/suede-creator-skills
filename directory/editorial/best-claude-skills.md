@@ -4,7 +4,7 @@ By [Jason Colapietro](https://suedeai.ai/founder), Founder and CEO of Suede.
 
 Reviewed from the directory snapshot of October 22, 2026.
 
-**Short answer:** the highest-graded Claude skill in the directory is `go-api-design` from eduardo-sl/go-agent-skills, at a score of 99 on the 0 to 99 scale. The top 25 below are ranked by Suede Skill Check score, 0 to 99, across 3,897 third-party skills from 176 repositories. Claude Code, Codex and Cursor read the same Agent Skills format, so each pick installs from its source repository with one command.
+**Short answer:** the highest-graded Claude skill in the directory is `go-api-design` from eduardo-sl/go-agent-skills, at a score of 99 on the 0 to 99 scale. The top 25 below are ranked by Suede Skill Check score, 0 to 99, across 3,933 third-party skills from 179 repositories. Claude Code, Codex and Cursor read the same Agent Skills format, so each pick installs from its source repository with one command.
 
 ## What are the best Claude skills right now?
 
@@ -65,7 +65,7 @@ The highest-scoring skill in each of the directory's 16 categories, so you can s
 
 ## How are the best Claude skills ranked?
 
-Every listed skill gets a [Suede Skill Check score](https://skills.suedeai.ai/directory/methodology/) from 0 to 99. The score adds points for passing the structural checks, a clear trigger description, a stated boundary, instruction depth, bundled references and scripts, recent commits, citations from curated lists, and declared tool permissions. A is 90 to 99, B is 80 to 89, C is 70 to 79 and D is below 70. In this snapshot 2,353 of 3,897 third-party skills earn an A.
+Every listed skill gets a [Suede Skill Check score](https://skills.suedeai.ai/directory/methodology/) from 0 to 99. The score adds points for passing the structural checks, a clear trigger description, a stated boundary, instruction depth, bundled references and scripts, recent commits, citations from curated lists, and declared tool permissions. A is 90 to 99, B is 80 to 89, C is 70 to 79 and D is below 70. In this snapshot 2,378 of 3,933 third-party skills earn an A.
 
 The score measures the evidence in the skill's published files. It does not measure how a skill performs in your project, so read each SKILL.md and check which outside services it calls before you install it.
 
@@ -103,7 +103,7 @@ The directory re-reads its sources on each refresh and recomputes scores from th
 
 ## Quotable facts
 
-- The directory lists 3,897 third-party skills from 176 repositories (snapshot of October 22, 2026).
-- Grades across those skills: 2,353 A, 1,503 B, 41 C and 0 D.
+- The directory lists 3,933 third-party skills from 179 repositories (snapshot of October 22, 2026).
+- Grades across those skills: 2,378 A, 1,514 B, 41 C and 0 D.
 - The highest-scoring skill is `go-api-design` with a score of 99 on the 0 to 99 scale.
 - 25 of the top 25 skills list an open license.

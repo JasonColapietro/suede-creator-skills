@@ -6,7 +6,7 @@
 
 Skills for SQL, databases, vector stores, analytics and data pipelines. Several are published by the database vendors, so the agent queries, migrates and tunes with the vendor's own conventions.
 
-**181 accepted skills · 29 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**182 accepted skills · 30 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=data-databases&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -42,6 +42,7 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 - [shepsci/kaggle-skill](#shepsci--kaggle-skill)
 - [stripe/ai](#stripe--ai)
 - [supabase/agent-skills](#supabase--agent-skills)
+- [taskade/skills](#taskade--skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [wondelai/skills](#wondelai--skills)
 
@@ -414,6 +415,14 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 
 - **92/100 · A** · [supabase](https://github.com/supabase/agent-skills/blob/main/skills/supabase/SKILL.md): Guides work on Supabase projects, including Database, Auth, Edge Functions, Realtime, Storage, client libraries, migrations, security audits, and debugging errors. [Suede](https://skills.suedeai.ai/directory/supabase/agent-skills/supabase/)
 - **85/100 · B** · [supabase-postgres-best-practices](https://github.com/supabase/agent-skills/blob/main/skills/supabase-postgres-best-practices/SKILL.md): Postgres best practices maintained by Supabase, for Postgres running anywhere. [Suede](https://skills.suedeai.ai/directory/supabase/agent-skills/#supabase-postgres-best-practices)
+
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **97/100 · A** · [taskade-build-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-build-app/SKILL.md): Plan a new Taskade Genesis app, write its build request for Taskade EVE and check the build. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-build-app)
 
 <a id="tronghieu--agent-skills"></a>
 
