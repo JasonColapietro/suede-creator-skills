@@ -80,7 +80,7 @@ function publisher(row) {
 }
 
 function titleFor(row, task, by) {
-  if (row.slug) return task;
+  if (row.slug) return [task + ' for Claude Code and Codex', task + ' for Claude Code', task].find(t => t.length <= 60);
   const label = /\bSkills?$/.test(task) ? task : task + ' Skill';
   return [label + ' for Claude Code | ' + by, label + ' for Claude Code', label + ' | ' + by, label, task]
     .find(t => t.length <= 60);
