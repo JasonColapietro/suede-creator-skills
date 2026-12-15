@@ -143,11 +143,15 @@ test("the built site has no old directory URLs and no broken internal links", ()
           const target = path.join(out, decodeURIComponent(u.pathname));
           const ok = u.pathname.endsWith("/") ? fs.existsSync(path.join(target, "index.html")) : fs.existsSync(target) || fs.existsSync(path.join(target, "index.html"));
           if (!ok) broken.push(`${rel} -> ${u.pathname}`);
+          // With trailingSlash on, Vercel answers /x/index.html with a 308 to /x/: link the final URL.
+          if (/(^|\/)index\.html$/.test(u.pathname)) redirecting.push(`${rel} -> ${u.pathname}`);
         }
       }
     };
+    const redirecting = [];
     walk(out);
     assert.deepEqual(broken.slice(0, 10), []);
+    assert.deepEqual(redirecting.slice(0, 10), [], "internal links point at the slash URL, not index.html");
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
   }
