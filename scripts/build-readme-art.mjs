@@ -2,7 +2,7 @@
 // Generates the README artwork in docs/assets/readme/ from mcp/catalog.json:
 //
 //   hero.svg and hero-mobile.svg  catalog masthead and specialty matrix in two layouts
-//   pack-map.svg      the six specialties with lane bars and every skill slug
+//   pack-map.svg      the six specialties with one tile per skill, lanes and every slug
 //   how-it-works.svg  request -> NOT FOR routing -> one specialist -> evidence
 //   ship-grade.svg    the suede-code A-F grade card (illustrative run)
 //
@@ -12,9 +12,13 @@
 // Every number drawn here is read from the catalog, so the art cannot drift
 // from the pack the way the old hand-drawn pack map did (it summed to 63).
 //
+// All five images share the catalog look set by the hero: the flat near-black
+// canvas, Geist, the lime Suede pill, square tiles and the specialty colors
+// from docs/assets/pack-masthead.css.
+//
 // GitHub renders README images through <img>, which cannot fetch web fonts, so
-// each SVG embeds the brand faces (Fraunces, Geist, Geist Mono; OFL, see
-// licenses/) as base64 WOFF2, subset to exactly the glyphs that SVG uses.
+// each SVG embeds Geist (OFL, see licenses/) as base64 WOFF2, subset to exactly
+// the glyphs that SVG uses.
 // Subsetting needs fontTools: `python3 -m pip install fonttools brotli`.
 //
 // Usage:
@@ -36,25 +40,32 @@ const skills = catalog.skills;
 const specialties = catalog.specialties;
 const TOTAL = skills.length;
 
-const C = {
-  bg: "#080808",
-  surface: "#111111",
-  card: "#161616",
-  border: "#222222",
-  text: "#f0ece4",
-  dim: "#888880",
-  gold: "#c8a96e",
-  goldHi: "#e6cf9c",
-  goldLo: "#8f7444",
-  red: "#8b1a1a",
-  redHi: "#c0392b",
+// The catalog tokens, as in docs/assets/skills-theme.css.
+const T = {
+  canvas: "#010102",
+  paper: "#0f1011",
+  line: "#34343a",
+  hairline: "#23252a",
+  track: "#1b1c1f",
+  ink: "#f7f8f8",
+  text: "#d0d6e0",
+  body: "#b1b5bd",
+  muted: "#8a8f98",
+  lime: "#d9ff5c",
 };
 
+// One color per specialty, read from the stylesheet the site's matrix uses.
+const tileColors = new Map([...fs.readFileSync(path.join(repoRoot, "docs/assets/pack-masthead.css"), "utf8")
+  .matchAll(/\[data-specialty="([^"]+)"\]\s*\{\s*--tile:\s*(#[0-9a-f]{6});/gi)]
+  .map(([, key, color]) => [key, color]));
+function tileColor(key) {
+  const color = tileColors.get(key);
+  if (!color) throw new Error(`Missing catalog color for specialty ${key}`);
+  return color;
+}
+
 const FONTS = {
-  display: { family: "SuedeDisplay", file: "fraunces-var.woff2", stack: "Georgia, 'Times New Roman', serif" },
-  displayItalic: { family: "SuedeDisplayItalic", file: "fraunces-var-italic.woff2", stack: "Georgia, serif", style: "italic" },
   sans: { family: "SuedeSans", file: "geist-var-latin.woff2", stack: "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" },
-  mono: { family: "SuedeMono", file: "geist-mono-var-latin.woff2", stack: "ui-monospace, 'SF Mono', Menlo, Consolas, monospace" },
 };
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -108,70 +119,65 @@ function subsetFont(fontKey, chars) {
   return fs.readFileSync(out).toString("base64");
 }
 
-function styleBlock(cv, extraCss = "") {
+function styleBlock(cv) {
   const faces = [];
   const rules = [];
   for (const [key, f] of Object.entries(FONTS)) {
     const b64 = subsetFont(key, cv.used[key]);
     if (!b64) continue;
     faces.push(
-      `@font-face{font-family:${f.family};src:url(data:font/woff2;base64,${b64}) format("woff2");font-weight:100 900;font-style:${f.style || "normal"}}`
+      `@font-face{font-family:${f.family};src:url(data:font/woff2;base64,${b64}) format("woff2");font-weight:100 900;font-style:normal}`
     );
-    rules.push(`.f-${key}{font-family:${f.family},${f.stack};${f.style ? "font-style:italic;" : ""}}`);
+    rules.push(`.f-${key}{font-family:${f.family},${f.stack};}`);
   }
-  return `<style>${faces.join("")}${rules.join("")}${extraCss}</style>`;
+  return `<style>${faces.join("")}${rules.join("")}</style>`;
 }
 
-// Shared backdrop: near-black canvas, a gold glow, a faded dot grid and film
-// grain, inside a hairline frame. Per DESIGN.md, grain keeps the canvas from
-// reading as a flat fill.
-function backdrop(id, w, h, { glowX = 0.82, glowY = 0.1, glow = 0.22 } = {}) {
-  return `
-  <defs>
-    <radialGradient id="${id}-glow" cx="${glowX}" cy="${glowY}" r="0.75">
-      <stop offset="0" stop-color="${C.gold}" stop-opacity="${glow}"/>
-      <stop offset="0.45" stop-color="${C.gold}" stop-opacity="${(glow / 4).toFixed(3)}"/>
-      <stop offset="1" stop-color="${C.gold}" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="${id}-dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.1" fill="${C.text}" fill-opacity="0.07"/>
-    </pattern>
-    <radialGradient id="${id}-fade" cx="0.5" cy="0.35" r="0.8">
-      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
-    </radialGradient>
-    <mask id="${id}-mask"><rect width="${w}" height="${h}" fill="url(#${id}-fade)"/></mask>
-    <filter id="${id}-grain" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
-      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.05 0"/>
-    </filter>
-    <clipPath id="${id}-clip"><rect width="${w}" height="${h}" rx="18"/></clipPath>
-  </defs>
-  <g clip-path="url(#${id}-clip)">
-    <rect width="${w}" height="${h}" fill="${C.bg}"/>
-    <rect width="${w}" height="${h}" fill="url(#${id}-glow)"/>
-    <rect width="${w}" height="${h}" fill="url(#${id}-dots)" mask="url(#${id}-mask)"/>
-    <rect width="${w}" height="${h}" filter="url(#${id}-grain)"/>
-  </g>
-  <rect x="0.75" y="0.75" width="${w - 1.5}" height="${h - 1.5}" rx="17.5" fill="none" stroke="${C.border}" stroke-width="1.5"/>`;
-}
-
-const MOTION_OFF = `@media (prefers-reduced-motion: reduce){*{animation:none!important}}`;
-
-function svgDoc(w, h, title, desc, body, cv, css = "") {
+function svgDoc(w, h, title, desc, body, cv) {
   const doc = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="t d">
   <title id="t">${esc(title)}</title>
   <desc id="d">${esc(desc)}</desc>
-  ${styleBlock(cv, css + MOTION_OFF)}
+  ${styleBlock(cv)}
 ${body}
 </svg>
 `;
   return doc.replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n");
 }
 
+// The lime Suede chip from the catalog masthead, followed by the image's name.
+// `width` is the pill's outer width: 122, plus the name's advance at 20px and
+// weight 540, plus 16 of end padding.
+const logo = fs.readFileSync(path.join(repoRoot, "docs/assets/favicon-64.png")).toString("base64");
+function brandPill(cv, name, width) {
+  return `<rect width="${width}" height="44" rx="22" fill="${T.paper}" stroke="${T.line}"/>
+    <rect x="5" y="5" width="105" height="34" rx="17" fill="${T.lime}"/>
+    <clipPath id="brand-icon"><circle cx="24" cy="22" r="12"/></clipPath>
+    <image x="12" y="10" width="24" height="24" clip-path="url(#brand-icon)" href="data:image/png;base64,${logo}"/>
+    ${cv.text("sans", { x: 43, y: 29, fill: T.canvas, "font-size": 20, "font-weight": 700 }, "Suede")}
+    ${cv.text("sans", { x: 122, y: 29, fill: T.text, "font-size": 20, "font-weight": 540 }, name)}`;
+}
+
+// The three explainer images open the way the hero does: the pill, then a
+// two-tone headline, at the hero's 44px margin on a 1200px canvas.
+const W = 1200;
+const PAD = 44;
+function sectionHead(cv, { name, pillWidth, lead, rest, note }) {
+  return `
+  <rect width="${W}" height="__H__" rx="12" fill="${T.canvas}"/>
+  <g transform="translate(${PAD} ${PAD})">
+    ${brandPill(cv, name, pillWidth)}
+  </g>
+  ${note ? cv.text("sans", { x: W - PAD, y: 73, fill: T.body, "font-size": 19, "text-anchor": "end" }, note) : ""}
+  ${cv.spans({ x: PAD - 2, y: 152, "font-size": 48, "font-weight": 600, "letter-spacing": -2.4 }, [
+    ["sans", `${lead} `, { fill: T.ink }],
+    ["sans", rest, { fill: T.muted }],
+  ])}`;
+}
+
 // ---------------------------------------------------------------- hero.svg
 function hero(mobile = false) {
   const cv = canvas();
-  const width = mobile ? 440 : 1200;
+  const width = mobile ? 440 : W;
   const chartTop = mobile ? 279 : 94;
   const columns = 16;
   const pitch = 25;
@@ -179,49 +185,38 @@ function hero(mobile = false) {
   const matrixHeight = Math.ceil(TOTAL / columns) * pitch;
   const legendY = matrixHeight + 66;
   const height = Math.max(mobile ? 548 : 372, chartTop + legendY + Math.ceil(specialties.length / 2) * 25 + 12);
-  const colors = new Map([...fs.readFileSync(path.join(repoRoot, "docs/assets/pack-masthead.css"), "utf8")
-    .matchAll(/\[data-specialty="([^"]+)"\]\s*\{\s*--tile:\s*(#[0-9a-f]{6});/gi)]
-    .map(([, key, color]) => [key, color]));
-  const logo = fs.readFileSync(path.join(repoRoot, "docs/assets/favicon-64.png")).toString("base64");
 
   let tile = 0;
   const tiles = specialties.map(({ key, label }, index) => {
-    const color = colors.get(key);
-    if (!color) throw new Error(`Missing catalog color for specialty ${key}`);
     const rects = [];
     for (let i = 0; i < counts[index]; i++, tile++) {
       rects.push(`<rect x="${(tile % columns) * pitch}" y="${Math.floor(tile / columns) * pitch}" width="22" height="22"/>`);
     }
-    return `<g fill="${color}"><title>${esc(label)}: ${counts[index]}</title>${rects.join("")}</g>`;
+    return `<g fill="${tileColor(key)}"><title>${esc(label)}: ${counts[index]}</title>${rects.join("")}</g>`;
   }).join("\n    ");
 
   const legend = specialties.map(({ key, label }, index) => {
     const x = (index % 2) * 201;
     const y = legendY + Math.floor(index / 2) * 25;
-    return `<rect x="${x}" y="${y - 10}" width="10" height="10" fill="${colors.get(key)}"/>
-    ${cv.text("sans", { x: x + 17, y, fill: "#d0d6e0", "font-size": 16 }, label)}`;
+    return `<rect x="${x}" y="${y - 10}" width="10" height="10" fill="${tileColor(key)}"/>
+    ${cv.text("sans", { x: x + 17, y, fill: T.text, "font-size": 16 }, label)}`;
   }).join("\n    ");
 
   const body = `
-  <rect width="${width}" height="${height}" rx="12" fill="#010102"/>
-  <g transform="${mobile ? "translate(22 23) scale(.88)" : "translate(44 44)"}">
-    <rect width="268" height="44" rx="22" fill="#0f1011" stroke="#34343a"/>
-    <rect x="5" y="5" width="105" height="34" rx="17" fill="#d9ff5c"/>
-    <clipPath id="brand-icon"><circle cx="24" cy="22" r="12"/></clipPath>
-    <image x="12" y="10" width="24" height="24" clip-path="url(#brand-icon)" href="data:image/png;base64,${logo}"/>
-    ${cv.text("sans", { x: 43, y: 29, fill: "#010102", "font-size": 20, "font-weight": 700 }, "Suede")}
-    ${cv.text("sans", { x: 122, y: 29, fill: "#d0d6e0", "font-size": 20, "font-weight": 540 }, "Skills Catalog")}
+  <rect width="${width}" height="${height}" rx="12" fill="${T.canvas}"/>
+  <g transform="${mobile ? "translate(22 23) scale(.88)" : `translate(${PAD} ${PAD})`}">
+    ${brandPill(cv, "Skills Catalog", 268)}
   </g>
   <g class="hero-copy" transform="${mobile ? "translate(20 126)" : "translate(42 181)"}">
-    ${cv.text("sans", { x: 0, y: 0, fill: "#f7f8f8", "font-size": mobile ? 48 : 69, "font-weight": 600, ls: mobile ? -2.4 : -3.8 }, "Find your next skill.")}
-    ${cv.text("sans", { x: 0, y: mobile ? 53 : 77, fill: "#8a8f98", "font-size": mobile ? 48 : 69, "font-weight": 600, ls: mobile ? -2.4 : -3.8 }, "Choose your pack.")}
+    ${cv.text("sans", { x: 0, y: 0, fill: T.ink, "font-size": mobile ? 48 : 69, "font-weight": 600, ls: mobile ? -2.4 : -3.8 }, "Find your next skill.")}
+    ${cv.text("sans", { x: 0, y: mobile ? 53 : 77, fill: T.muted, "font-size": mobile ? 48 : 69, "font-weight": 600, ls: mobile ? -2.4 : -3.8 }, "Choose your pack.")}
   </g>
   <g transform="${mobile ? "translate(22 219)" : "translate(44 322)"}">
-    ${cv.text("sans", { x: 0, y: 0, fill: "#b1b5bd", "font-size": mobile ? 17.5 : 23 }, "Open-source skills for Claude Code and Codex.")}
+    ${cv.text("sans", { x: 0, y: 0, fill: T.body, "font-size": mobile ? 17.5 : 23 }, "Open-source skills for Claude Code and Codex.")}
   </g>
   <g class="hero-graph" transform="translate(${mobile ? 22 : 758} ${chartTop})">
-    ${cv.text("sans", { id: "catalog-total", x: 0, y: 0, fill: "#f7f8f8", "font-size": mobile ? 38 : 50, "font-weight": 540, ls: -2.2 }, String(TOTAL))}
-    ${cv.text("sans", { x: String(TOTAL).length * (mobile ? 21 : 28) + 9, y: -2, fill: "#b1b5bd", "font-size": 19 }, "skills by specialty")}
+    ${cv.text("sans", { id: "catalog-total", x: 0, y: 0, fill: T.ink, "font-size": mobile ? 38 : 50, "font-weight": 540, ls: -2.2 }, String(TOTAL))}
+    ${cv.text("sans", { x: String(TOTAL).length * (mobile ? 21 : 28) + 9, y: -2, fill: T.body, "font-size": 19 }, "skills by specialty")}
     <g transform="translate(0 24)">
       ${tiles}
     </g>
@@ -252,77 +247,86 @@ function wrapTokens(tokens, maxChars) {
 }
 
 function packMap() {
-  const W = 1200;
-  const x0 = 64;
   const cols = 2;
   const gap = 20;
-  const cardW = (W - x0 * 2 - gap * (cols - 1)) / cols;
+  const inset = 28;
+  const cardW = (W - PAD * 2 - gap * (cols - 1)) / cols;
   const skillLines = specialties.map(s => wrapTokens(
     skills.filter(k => k.specialty === s.key).map(k => k.name.replace(/^suede-/, "")).sort(),
-    52
+    70
   ));
-  const cardH = Math.max(380, ...specialties.map((s, i) =>
-    194 + s.lanes.length * 28 + 14 + (skillLines[i].length - 1) * 23 + 20
-  ));
-  const top = 196;
+  const legendTop = 170;
+  // Cards in a row share the height of the taller one.
+  const naturalH = specialties.map((s, i) =>
+    legendTop + s.lanes.length * 28 + 20 + (skillLines[i].length - 1) * 23 + 28
+  );
   const rows = Math.ceil(specialties.length / cols);
-  const H = top + rows * cardH + (rows - 1) * gap + 48;
+  const rowH = Array.from({ length: rows }, (_, r) => Math.max(...naturalH.slice(r * cols, (r + 1) * cols)));
+  const rowTop = rowH.map((_, r) => 226 + rowH.slice(0, r).reduce((sum, h) => sum + h + gap, 0));
+  const H = rowTop.at(-1) + rowH.at(-1) + PAD;
   const cv = canvas();
-  const laneShades = [C.gold, "#a88c58", "#6f5c3a"];
+  // One tile per skill in the specialty's color; lanes step down in strength.
+  const laneStrength = [1, 0.58, 0.34];
+  const tileSize = 18;
+  const tilePitch = 21;
+  const laneGap = 8;
 
   const cards = specialties
     .map((s, i) => {
-      const cx = x0 + (i % cols) * (cardW + gap);
-      const cy = top + Math.floor(i / cols) * (cardH + gap);
-      const inner = cardW - 56;
-      // stacked lane bar
-      let bx = cx + 28;
-      const bar = s.lanes
+      const cx = PAD + (i % cols) * (cardW + gap);
+      const cy = rowTop[Math.floor(i / cols)];
+      const cardH = rowH[Math.floor(i / cols)];
+      const color = tileColor(s.key);
+      let tx = cx + inset;
+      const tiles = s.lanes
         .map((lane, li) => {
-          const w = (lane.count / s.count) * inner;
-          const seg = `<rect class="grow" style="animation-delay:${(i * 0.08 + li * 0.05).toFixed(2)}s" x="${bx.toFixed(1)}" y="${cy + 152}" width="${Math.max(w - 3, 2).toFixed(1)}" height="8" rx="1" fill="${laneShades[li % laneShades.length]}"/>`;
-          bx += w;
-          return seg;
+          const rects = [];
+          for (let t = 0; t < lane.count; t++, tx += tilePitch) {
+            rects.push(`<rect x="${tx}" y="${cy + 112}" width="${tileSize}" height="${tileSize}"/>`);
+          }
+          tx += laneGap;
+          return `<g fill="${color}" fill-opacity="${laneStrength[li % laneStrength.length]}"><title>${esc(lane.label)}: ${lane.count}</title>${rects.join("")}</g>`;
         })
-        .join("");
+        .join("\n      ");
       const legend = s.lanes
         .map((lane, li) => {
-          const ly = cy + 194 + li * 28;
+          const ly = cy + legendTop + li * 28;
           return `
-      <rect x="${cx + 28}" y="${ly - 11}" width="11" height="11" rx="1" fill="${laneShades[li % laneShades.length]}"/>
-      ${cv.text("sans", { x: cx + 48, y: ly, fill: C.text, "font-size": 16 }, lane.label)}
-      ${cv.text("mono", { x: cx + cardW - 28, y: ly, fill: C.dim, "font-size": 15, "text-anchor": "end" }, String(lane.count))}`;
+      <rect x="${cx + inset}" y="${ly - 10}" width="10" height="10" fill="${color}" fill-opacity="${laneStrength[li % laneStrength.length]}"/>
+      ${cv.text("sans", { x: cx + inset + 17, y: ly, fill: T.text, "font-size": 16 }, lane.label)}
+      ${cv.text("sans", { x: cx + cardW - inset, y: ly, fill: T.muted, "font-size": 16, "text-anchor": "end" }, String(lane.count))}`;
         })
         .join("");
-      const slugTop = cy + 194 + s.lanes.length * 28 + 14;
+      const slugTop = cy + legendTop + s.lanes.length * 28 + 20;
       const slugLines = skillLines[i]
-        .map((line, li) => cv.text("mono", { x: cx + 28, y: slugTop + li * 23, fill: C.dim, "font-size": 14 }, line))
+        .map((line, li) => cv.text("sans", { x: cx + inset, y: slugTop + li * 23, fill: T.muted, "font-size": 14.5 }, line))
         .join("\n      ");
       return `
     <g>
-      <rect x="${cx}" y="${cy}" width="${cardW}" height="${cardH}" rx="6" fill="${C.surface}" fill-opacity="0.9" stroke="${C.border}"/>
-      <path d="M${cx + 28} ${cy}H${cx + 92}" stroke="${C.gold}" stroke-width="2"/>
-      ${cv.text("mono", { x: cx + 28, y: cy + 40, fill: C.gold, "font-size": 13, ls: 2.5 }, `0${i + 1} · ${s.key.toUpperCase()}`)}
-      ${cv.text("display", { x: cx + 26, y: cy + 84, fill: C.text, "font-size": 36, "font-weight": 600, ls: -0.4 }, s.label)}
-      ${cv.text("display", { x: cx + cardW - 26, y: cy + 88, fill: C.gold, "font-size": 60, "font-weight": 600, "text-anchor": "end", ls: -1 }, String(s.count))}
-      ${cv.text("sans", { x: cx + 28, y: cy + 126, fill: C.dim, "font-size": 17 }, s.summary)}
-      <rect x="${cx + 28}" y="${cy + 152}" width="${inner}" height="8" rx="1" fill="${C.card}"/>
-      ${bar}
+      <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="12" fill="${T.paper}" stroke="${T.line}"/>
+      <rect x="${cx + inset}" y="${cy + 34}" width="16" height="16" fill="${color}"/>
+      ${cv.text("sans", { x: cx + inset + 26, y: cy + 50, fill: T.ink, "font-size": 28, "font-weight": 600, ls: -1.1 }, s.label)}
+      ${cv.text("sans", { x: cx + cardW - inset, y: cy + 54, fill: T.ink, "font-size": 44, "font-weight": 540, "text-anchor": "end", ls: -2 }, String(s.count))}
+      ${cv.text("sans", { x: cx + inset, y: cy + 86, fill: T.body, "font-size": 17 }, s.summary)}
+      ${tiles}
       ${legend}
-      <path d="M${cx + 28} ${slugTop - 20}H${cx + cardW - 28}" stroke="${C.border}"/>
+      <path d="M${cx + inset} ${slugTop - 24.5}H${cx + cardW - inset}" stroke="${T.hairline}"/>
       ${slugLines}
     </g>`;
     })
     .join("");
 
-  const body = `${backdrop("p", W, H, { glowX: 0.12, glowY: 0.02, glow: 0.18 })}
-  ${cv.text("mono", { x: x0, y: 74, fill: C.gold, "font-size": 13, ls: 3 }, `THE PACK · ${TOTAL} SKILLS · ${specialties.length} SPECIALTIES`)}
-  ${cv.text("display", { x: x0 - 2, y: 130, fill: C.text, "font-size": 46, "font-weight": 600, ls: -0.8 }, "From first commit to paying customer.")}
-  ${cv.text("sans", { x: x0, y: 166, fill: C.dim, "font-size": 18 }, "Every specialty, every lane, every skill in the pack. Slugs shown without the suede- prefix.")}
+  const body = `${sectionHead(cv, {
+    name: "Pack map",
+    pillWidth: 232,
+    lead: "From first commit",
+    rest: "to paying customer.",
+    note: `${TOTAL} skills in ${specialties.length} specialties`,
+  }).replace("__H__", H)}
+  ${cv.text("sans", { x: PAD, y: 192, fill: T.body, "font-size": 19 }, "Every specialty, every lane, every skill in the pack. Slugs shown without the suede- prefix.")}
 ${cards}
 `;
 
-  const css = `.grow{transform-box:fill-box;transform-origin:left;animation:grow 1.1s cubic-bezier(.16,1,.3,1) both}@keyframes grow{from{transform:scaleX(0)}}`;
   return svgDoc(
     W,
     H,
@@ -331,61 +335,60 @@ ${cards}
       specialties.map((s) => `${s.label} ${s.count} (${s.lanes.map((l) => `${l.label} ${l.count}`).join(", ")})`).join("; ") +
       ".",
     body,
-    cv,
-    css
+    cv
   );
 }
 
 // -------------------------------------------------------- how-it-works.svg
 function howItWorks() {
-  const W = 1200;
-  const H = 430;
   const cv = canvas();
-  const x0 = 64;
-  const gap = 36;
+  const gap = 32;
   const n = 4;
-  const nodeW = (W - x0 * 2 - gap * (n - 1)) / n;
-  const nodeY = 150;
-  const nodeH = 214;
+  const nodeW = (W - PAD * 2 - gap * (n - 1)) / n;
+  const nodeY = 188;
+  const nodeH = 208;
+  const H = nodeY + nodeH + 40 + PAD - 8;
   const steps = [
     {
-      k: "01 · ASK",
+      k: "Ask",
       title: "Say the job",
-      lines: [["mono", "“audit this site", C.text], ["mono", " for SEO”", C.text]],
+      lines: [["“audit this site", T.ink], ["for SEO”", T.ink]],
       foot: "plain words, no skill name",
     },
     {
-      k: "02 · ROUTE",
+      k: "Route",
       title: "NOT FOR decides",
-      lines: [["sans", `${TOTAL} descriptions, each`, C.text], ["sans", "naming its neighbors", C.text]],
+      lines: [[`${TOTAL} descriptions, each`, T.text], ["naming its neighbors", T.text]],
       foot: "no two skills claim one job",
     },
     {
-      k: "03 · LOAD",
+      k: "Load",
       title: "One specialist",
-      lines: [["mono", "suede-seo-audit", C.gold], ["sans", "references load on demand", C.text]],
+      lines: [["suede-seo-audit", T.lime], ["references load on demand", T.text]],
       foot: "the rest stay unread",
     },
     {
-      k: "04 · PROVE",
+      k: "Prove",
       title: "Evidence back",
-      lines: [["sans", "A–F lanes and", C.text], ["sans", "exact fixes", C.text]],
+      lines: [["A–F lanes and", T.text], ["exact fixes", T.text]],
       foot: "report you can check",
     },
   ];
 
   const nodes = steps
     .map((s, i) => {
-      const x = x0 + i * (nodeW + gap);
+      const x = PAD + i * (nodeW + gap);
       const last = i === n - 1;
       return `
     <g>
-      <rect x="${x}" y="${nodeY}" width="${nodeW}" height="${nodeH}" rx="6" fill="${last ? "#14110b" : C.surface}" fill-opacity="0.92" stroke="${last ? C.gold : C.border}" stroke-width="${last ? 1.5 : 1}"/>
-      ${cv.text("mono", { x: x + 22, y: nodeY + 36, fill: C.gold, "font-size": 12, ls: 2.5 }, s.k)}
-      ${cv.text("display", { x: x + 21, y: nodeY + 78, fill: C.text, "font-size": 26, "font-weight": 600, ls: -0.3 }, s.title)}
-      ${s.lines.map(([f, t, fill], li) => cv.text(f, { x: x + 22, y: nodeY + 120 + li * 24, fill, "font-size": f === "mono" ? 16 : 17 }, t)).join("\n      ")}
-      <path d="M${x + 22} ${nodeY + 172}H${x + nodeW - 22}" stroke="${C.border}"/>
-      ${cv.text("sans", { x: x + 22, y: nodeY + 197, fill: C.dim, "font-size": 14.5 }, s.foot)}
+      <rect x="${x + 0.5}" y="${nodeY + 0.5}" width="${nodeW - 1}" height="${nodeH - 1}" rx="12" fill="${T.paper}" stroke="${last ? T.lime : T.line}"/>
+      <rect x="${x + 22}" y="${nodeY + 24}" width="22" height="22" fill="${T.lime}"/>
+      ${cv.text("sans", { x: x + 33, y: nodeY + 40.5, fill: T.canvas, "font-size": 15, "font-weight": 700, "text-anchor": "middle" }, String(i + 1))}
+      ${cv.text("sans", { x: x + 54, y: nodeY + 41, fill: T.text, "font-size": 16, "font-weight": 540 }, s.k)}
+      ${cv.text("sans", { x: x + 21, y: nodeY + 88, fill: T.ink, "font-size": 26, "font-weight": 600, ls: -0.9 }, s.title)}
+      ${s.lines.map(([t, fill], li) => cv.text("sans", { x: x + 22, y: nodeY + 122 + li * 24, fill, "font-size": 17 }, t)).join("\n      ")}
+      <path d="M${x + 22} ${nodeY + 163.5}H${x + nodeW - 22}" stroke="${T.hairline}"/>
+      ${cv.text("sans", { x: x + 22, y: nodeY + 187, fill: T.muted, "font-size": 15 }, s.foot)}
     </g>`;
     })
     .join("");
@@ -393,93 +396,109 @@ function howItWorks() {
   const arrows = steps
     .slice(0, -1)
     .map((_, i) => {
-      const xa = x0 + (i + 1) * nodeW + i * gap + 4;
-      const xb = xa + gap - 8;
+      const xa = PAD + (i + 1) * nodeW + i * gap + 7;
+      const xb = xa + gap - 14;
       const y = nodeY + nodeH / 2;
-      return `<path class="flow" d="M${xa} ${y}H${xb - 6}" stroke="${C.gold}" stroke-width="1.5" stroke-dasharray="3 4"/><path d="M${xb - 8} ${y - 5}L${xb} ${y}L${xb - 8} ${y + 5}" fill="none" stroke="${C.gold}" stroke-width="1.5"/>`;
+      return `<path d="M${xa} ${y}H${xb}M${xb - 6} ${y - 6}L${xb} ${y}L${xb - 6} ${y + 6}" fill="none" stroke="${T.muted}" stroke-width="1.5"/>`;
     })
     .join("\n  ");
 
-  const body = `${backdrop("w", W, H, { glowX: 0.95, glowY: 0.6, glow: 0.16 })}
-  ${cv.text("mono", { x: x0, y: 74, fill: C.gold, "font-size": 13, ls: 3 }, "HOW A REQUEST RUNS")}
-  ${cv.text("display", { x: x0 - 2, y: 120, fill: C.text, "font-size": 40, "font-weight": 600, ls: -0.6 }, "One ask. One specialist. Proof back.")}
+  const body = `${sectionHead(cv, {
+    name: "How it works",
+    pillWidth: 260,
+    lead: "One ask. One specialist.",
+    rest: "Proof back.",
+  }).replace("__H__", H)}
 ${nodes}
   ${arrows}
-  ${cv.text("sans", { x: x0, y: H - 30, fill: C.dim, "font-size": 14.5 }, "Example: suede-seo-audit. Every skill follows the same path, from a page audit to a multi-agent repo change.")}`;
+  ${cv.text("sans", { x: PAD, y: nodeY + nodeH + 40, fill: T.body, "font-size": 16 }, "Example: suede-seo-audit. Every skill follows the same path, from a page audit to a multi-agent repo change.")}`;
 
-  const css = `.flow{animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-14}}`;
   return svgDoc(
     W,
     H,
     "How a request runs",
     "You describe the job in plain words. Each skill description ends with a NOT FOR clause naming its neighbors, so exactly one specialist claims it. That skill loads its references on demand and returns evidence: for suede-seo-audit, A to F lanes and exact fixes.",
     body,
-    cv,
-    css
+    cv
   );
 }
 
 // ---------------------------------------------------------- ship-grade.svg
 function shipGrade() {
-  const W = 1200;
-  const H = 540;
   const cv = canvas();
-  const x0 = 64;
+  // One tile per step of the letter scale, so a lane's row is as long as its grade.
+  const scale = ["F", "D−", "D", "D+", "C−", "C", "C+", "B−", "B", "B+", "A−", "A", "A+"];
   const lanes = [
-    ["Correctness", "A", 0.95],
-    ["Security & permissions", "B", 0.78],
-    ["Data & state", "A−", 0.9],
-    ["Domain truth", "B+", 0.83],
-    ["UX & release behavior", "A−", 0.9],
-    ["Tests & verification", "B", 0.78],
-    ["Deploy readiness", "A", 0.95],
+    ["Correctness", "A"],
+    ["Security & permissions", "B"],
+    ["Data & state", "A−"],
+    ["Domain truth", "B+"],
+    ["UX & release behavior", "A−"],
+    ["Tests & verification", "B"],
+    ["Deploy readiness", "A"],
   ];
-  const rowY = 140;
-  const rowH = 42;
-  const barX = 330;
-  const barW = 330;
+  // The weakest lane caps the grade, so the verdict is the lowest lane.
+  const verdict = lanes.map(([, grade]) => grade).sort((a, b) => scale.indexOf(a) - scale.indexOf(b))[0];
+  const gradeColor = (grade) => tileColor(grade.startsWith("A") ? "ship" : "found");
+  const rowY = 204;
+  const rowH = 36;
+  const tilesX = 300;
+  const pitch = 25;
+  const rowsBottom = rowY + (lanes.length - 1) * rowH + 22;
 
   const rows = lanes
-    .map(([label, grade, v], i) => {
+    .map(([label, grade], i) => {
       const y = rowY + i * rowH;
-      const top = grade.startsWith("A");
+      const filled = scale.indexOf(grade) + 1;
+      const tiles = (from, to) => {
+        const rects = [];
+        for (let t = from; t < to; t++) rects.push(`<rect x="${tilesX + t * pitch}" y="${y}" width="22" height="22"/>`);
+        return rects.join("");
+      };
       return `
-    ${cv.text("sans", { x: x0, y: y + 6, fill: C.text, "font-size": 18, "font-weight": 520 }, label)}
-    <rect x="${barX}" y="${y - 4}" width="${barW}" height="6" rx="1" fill="${C.card}"/>
-    <rect class="grow" style="animation-delay:${(i * 0.06).toFixed(2)}s" x="${barX}" y="${y - 4}" width="${(barW * v).toFixed(1)}" height="6" rx="1" fill="${top ? C.gold : "#6f5c3a"}"/>
-    <rect x="${barX + barW + 22}" y="${y - 16}" width="50" height="30" rx="3" fill="${C.card}" stroke="${top ? C.gold : C.border}"/>
-    ${cv.text("mono", { x: barX + barW + 47, y: y + 5, fill: top ? C.gold : C.text, "font-size": 15, "font-weight": 600, "text-anchor": "middle" }, grade)}`;
+    ${cv.text("sans", { x: PAD, y: y + 17, fill: T.text, "font-size": 18 }, label)}
+    <g fill="${T.track}">${tiles(filled, scale.length)}</g>
+    <g fill="${gradeColor(grade)}"><title>${esc(label)}: ${esc(grade)}</title>${tiles(0, filled)}</g>
+    ${cv.text("sans", { x: tilesX + scale.length * pitch + 21, y: y + 17, fill: T.ink, "font-size": 18, "font-weight": 600 }, grade)}`;
     })
     .join("");
 
-  const vx = 812;
-  const vy = 112;
-  const vw = W - x0 - vx;
-  const vh = 300;
-  const body = `${backdrop("g", W, H, { glowX: 0.82, glowY: 0.45, glow: 0.2 })}
-  ${cv.text("mono", { x: x0, y: 74, fill: C.gold, "font-size": 13, ls: 3 }, "SUEDE-CODE · SHIP GRADE")}
-  ${cv.text("mono", { x: W - x0, y: 74, fill: C.dim, "font-size": 12.5, "text-anchor": "end", ls: 2 }, "7 LANES · ILLUSTRATIVE RUN")}
-  <path d="M${x0} 96H${W - x0}" stroke="${C.border}"/>
+  const vx = 760;
+  const vy = rowY - 14;
+  const vw = W - PAD - vx;
+  const vh = rowsBottom + 34 - vy;
+  const stripY = vy + vh + 28;
+  const H = stripY + 56 + PAD;
+  const chipW = 98;
+  const body = `${sectionHead(cv, {
+    name: "Ship grade",
+    pillWidth: 240,
+    lead: "Seven lanes.",
+    rest: "One verdict.",
+    note: "suede-code, illustrative run",
+  }).replace("__H__", H)}
 ${rows}
+  ${cv.text("sans", { x: tilesX + 11, y: rowsBottom + 24, fill: T.muted, "font-size": 14, "text-anchor": "middle" }, scale[0])}
+  ${cv.text("sans", { x: tilesX + (scale.length - 1) * pitch + 11, y: rowsBottom + 24, fill: T.muted, "font-size": 14, "text-anchor": "middle" }, scale.at(-1))}
 
-  <rect x="${vx}" y="${vy}" width="${vw}" height="${vh}" rx="6" fill="#14110b" stroke="${C.gold}" stroke-width="1.5"/>
-  ${cv.text("mono", { x: vx + vw / 2, y: vy + 46, fill: C.dim, "font-size": 12.5, "text-anchor": "middle", ls: 3 }, "SHIP VERDICT")}
-  ${cv.text("display", { x: vx + vw / 2, y: vy + 210, fill: C.gold, "font-size": 160, "font-weight": 600, "text-anchor": "middle", ls: -4 }, "B+")}
-  ${cv.text("sans", { x: vx + vw / 2, y: vy + 262, fill: C.dim, "font-size": 14.5, "text-anchor": "middle" }, "the weakest lane caps the grade")}
+  <rect x="${vx + 0.5}" y="${vy + 0.5}" width="${vw - 1}" height="${vh - 1}" rx="12" fill="${T.paper}" stroke="${T.line}"/>
+  <rect x="${vx + 28}" y="${vy + 31}" width="10" height="10" fill="${gradeColor(verdict)}"/>
+  ${cv.text("sans", { x: vx + 45, y: vy + 41, fill: T.text, "font-size": 16 }, "Ship verdict")}
+  ${cv.text("sans", { x: vx + vw / 2, y: vy + 196, fill: T.ink, "font-size": 150, "font-weight": 600, "text-anchor": "middle", ls: -6 }, verdict)}
+  ${cv.text("sans", { x: vx + vw / 2, y: vy + vh - 30, fill: T.body, "font-size": 16, "text-anchor": "middle" }, "the weakest lane caps the grade")}
 
-  <rect x="${x0}" y="${H - 92}" width="${W - x0 * 2}" height="48" rx="4" fill="#140a0a" stroke="${C.red}" stroke-width="1.5"/>
-  ${cv.text("mono", { x: x0 + 22, y: H - 62, fill: C.redHi, "font-size": 14, "font-weight": 700, ls: 1.5 }, "INSTANT-F")}
-  ${cv.text("sans", { x: x0 + 132, y: H - 62, fill: C.text, "font-size": 15 }, "Hardcoded secret, or a permission check bypassable via a request param → grade locks to F, with the exact file and line.")}`;
+  <rect x="${PAD + 0.5}" y="${stripY + 0.5}" width="${W - PAD * 2 - 1}" height="55" rx="12" fill="${T.paper}" stroke="${T.line}"/>
+  <rect x="${PAD + 9}" y="${stripY + 9}" width="${chipW}" height="38" rx="19" fill="${tileColor("revenue")}"/>
+  ${cv.text("sans", { x: PAD + 9 + chipW / 2, y: stripY + 33.5, fill: T.canvas, "font-size": 15, "font-weight": 700, "text-anchor": "middle" }, "Instant F")}
+  ${cv.text("sans", { x: PAD + chipW + 25, y: stripY + 33.5, fill: T.text, "font-size": 16 }, "Hardcoded secret, or a permission check bypassable via a request param → grade locks to F, with the exact file and line.")}`;
 
-  const css = `.grow{transform-box:fill-box;transform-origin:left;animation:grow 1.1s cubic-bezier(.16,1,.3,1) both}@keyframes grow{from{transform:scaleX(0)}}`;
   return svgDoc(
     W,
     H,
     "The A to F ship grade",
     "Seven graded lanes produce one ship verdict; the weakest lane caps the grade. Instant-F triggers such as a hardcoded secret lock the grade to F with the exact file and line.",
     body,
-    cv,
-    css
+    cv
   );
 }
 
