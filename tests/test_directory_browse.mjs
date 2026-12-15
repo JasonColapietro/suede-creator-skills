@@ -533,9 +533,13 @@ test("flag pages exist for every flag with skills and list only flagged skills",
 
 test("new/ lists exactly the skills first listed after the ledger floor within 30 days", () => {
   built();
-  const rows = tableRows(read("directory/new/"));
+  const page = read("directory/new/");
+  const rows = tableRows(page);
   const expected = skills.filter((s) => isNewListing(s, browseDate, floorDate));
-  const listedNew = [...new Set(rows.filter((r) => r["data-listed"] > floorDate).map((r) => r["data-id"]))].sort();
+  // Count only the new-listings table: a recently updated skill can also carry
+  // a listed date after the floor without being new.
+  const newRows = tableRows(page.split('id="updated-title"')[0]);
+  const listedNew = [...new Set(newRows.filter((r) => r["data-listed"] > floorDate).map((r) => r["data-id"]))].sort();
   const thirdParty = expected.filter((s) => !isFirstParty(s)).map((s) => s.id).sort();
   assert.deepEqual(listedNew, thirdParty, 'new/ must show exactly the eligible third-party listings');
   for (const r of rows) {

@@ -11,6 +11,9 @@ const data = JSON.parse(read('directory/skills.json'));
 const scope = JSON.parse(read('directory/inclusions.json'));
 const notes = JSON.parse(read('directory/notes.json'));
 const skills = data.skills.filter((s) => s.repo === repo);
+// Receipts written by scripts/directory/ingest-accepted.py, oldest first.
+const automatedIntakes = () => fs.readdirSync(new URL('../directory/reviews/', import.meta.url))
+  .filter((d) => /^\d{4}-\d\d-\d\d-accepted-applicants$/.test(d)).sort();
 
 test('GoVisit scope freezes 25 canonical packages and excludes native copies', () => {
   assert.equal(skills.length, 25);
@@ -76,7 +79,7 @@ test('scoped intake preserves every existing publisher record', () => {
   const firstParty = 'JasonColapietro/suede-creator-skills';
   const firstPartyAtIntake = 66;
   // Later scoped ingestions add accepted repositories; their receipts list them.
-  const later = new Set(['2026-11-20-accepted-skills', '2026-11-26-accepted-skills', '2026-11-26-kling', '2026-11-30-accepted-skills'].flatMap((d) => JSON.parse(read(`directory/reviews/${d}/scoped-ingestion.json`)).added_repositories));
+  const later = new Set(['2026-11-20-accepted-skills', '2026-11-26-accepted-skills', '2026-11-26-kling', '2026-11-30-accepted-skills', ...automatedIntakes()].flatMap((d) => JSON.parse(read(`directory/reviews/${d}/scoped-ingestion.json`)).added_repositories));
   const additions = new Set(JSON.parse(read('directory/reviews/2026-12-01-costory/scoped-ingestion.json')).added_skills);
   const thirdParty = data.skills.filter((s) => s.repo !== repo && s.repo !== firstParty && !later.has(s.repo) && !additions.has(`${s.repo}/${s.slug}`)).length;
   assert.equal(receipt.unchanged_existing_skills, thirdParty + firstPartyAtIntake);
@@ -121,7 +124,15 @@ test('v0.2.4 refresh preserves every other record and pins the reviewed release'
   const simplifier = JSON.parse(read('directory/intake/2026-12-12-suede-skills.json'));
   assert.equal(rescore.dataset_after_sha256, simplifier.dataset_before_sha256);
   assert.equal(simplifier.external_before_sha256, simplifier.external_after_sha256);
-  assert.equal(simplifier.dataset_after_sha256, createHash('sha256').update(read('directory/skills.json')).digest('hex'));
+  // Accepted applicants listed by the weekly refresh chain on from here.
+  let dataset = simplifier.dataset_after_sha256;
+  for (const d of automatedIntakes()) {
+    const step = JSON.parse(read(`directory/reviews/${d}/scoped-ingestion.json`));
+    assert.equal(step.dataset_before_sha256, dataset, d);
+    assert.equal(step.existing_before_sha256, step.existing_after_sha256, d);
+    dataset = step.dataset_after_sha256;
+  }
+  assert.equal(dataset, createHash('sha256').update(read('directory/skills.json')).digest('hex'));
   assert.equal(appRea.external_before_sha256, appRea.external_after_sha256);
   assert.equal(appRea.external_after_sha256, integrated.external_before_sha256);
   assert.equal(integrated.external_before_sha256, integrated.external_after_sha256);
