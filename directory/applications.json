@@ -1,7 +1,32 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "applications": [
+    {
+      "issue": 553,
+      "applicant": "pili-code",
+      "repo": "thedesignproject/agent-skills",
+      "scope_version": "6211a78a4e5d6fa90337169744a2f005bdd999601c5936a4db33ae462eb6f132",
+      "kind": "skill",
+      "scope": "all",
+      "applied_at": "2026-12-14T16:48:21Z",
+      "issue_state": "open"
+    },
+    {
+      "issue": 547,
+      "applicant": "oleenwang",
+      "repo": "oleenwang/docsmith-skills",
+      "scope_version": "163d05a1200e248dfd6a7fa6367eabcca6fc92a8958ac7bc6c3b3f0902e1c5c9",
+      "kind": "skill",
+      "scope": [
+        "local-document-reader-and-invoice-field-extractor",
+        "csv-column-type-checker",
+        "dataset-reconciler",
+        "checksum-verified-pii-redactor-for-logs-and-transcripts"
+      ],
+      "applied_at": "2026-12-13T13:34:17Z",
+      "issue_state": "open"
+    },
     {
       "issue": 542,
       "applicant": "johnxie",

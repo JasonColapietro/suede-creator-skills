@@ -43,6 +43,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://skills.suedeai.ai/bench/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://skills.suedeai.ai/listings.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>

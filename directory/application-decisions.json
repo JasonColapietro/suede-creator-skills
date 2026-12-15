@@ -176,5 +176,17 @@
   "519": {
     "feature_id": "zeroai",
     "scope_version": "ba9874b74e90d466dae7d35fe4588cb798c78d51cbf5d11fe81048a836220083"
+  },
+  "542": {
+    "review": "directory/reviews/2026-12-14-taskade.md",
+    "scope_version": "853fd091dbd31819dde2f23d8f5513fe666effa958e611a60107faadf5c00813"
+  },
+  "547": {
+    "review": "directory/reviews/2026-12-14-docsmith.md",
+    "scope_version": "163d05a1200e248dfd6a7fa6367eabcca6fc92a8958ac7bc6c3b3f0902e1c5c9"
+  },
+  "553": {
+    "review": "directory/reviews/2026-12-14-design-project.md",
+    "scope_version": "6211a78a4e5d6fa90337169744a2f005bdd999601c5936a4db33ae462eb6f132"
   }
 }
