@@ -75,10 +75,12 @@ const fmt = (n) => (n == null ? "&ndash;" : n.toLocaleString("en-US"));
 const longDate = (d) =>
   new Date(`${d}T00:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 
-function skillHref(r) {
+// Skills without a directory page link to the folder at the commit the bench graded, so the link
+// shows what was scored and keeps working after the publisher moves or renames the folder.
+export function skillHref(r, repos = catalog.repos) {
   const rel = `${r.repo.toLowerCase()}/${r.slug}/index.html`;
   if (fs.existsSync(path.join(repoRoot, "docs", "directory", rel))) return `${DIRECTORY}${r.repo.toLowerCase()}/${r.slug}/`;
-  const dir = r.dir && r.dir !== "." ? `/tree/HEAD/${r.dir}` : "";
+  const dir = r.dir && r.dir !== "." ? `/tree/${repos[r.repo]?.commit_sha || "HEAD"}/${r.dir}` : "";
   return `https://github.com/${r.repo}${dir}`;
 }
 

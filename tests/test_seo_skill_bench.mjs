@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
-import {benchPool, renderPage, TIERS, GRADES, tierFor, badgeSvg, anchorFor} from '../scripts/build-bench.mjs';
+import {benchPool, renderPage, TIERS, GRADES, tierFor, badgeSvg, anchorFor, skillHref} from '../scripts/build-bench.mjs';
 
 const read = p => fs.readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 const catalog = JSON.parse(read('directory/skills.json'));
@@ -69,4 +69,14 @@ test('every A- and B-graded skill on the bench gets a grade badge', () => {
     const md = body.match(/data-md="([^"]+)"/)[1];
     assert.ok(md.includes(`bench/badges/${badge}.svg`), `copied grade badge: ${id}`);
   }
+});
+
+test('skills without a directory page link to the graded commit, not a moving branch', () => {
+  const external = [...html.matchAll(/href="(https:\/\/github\.com\/[^"]+\/tree\/[^"]+)"/g)].map(m => m[1]);
+  assert.ok(external.length > 0, 'the bench links some skills straight to GitHub');
+  for (const url of external) {
+    const [, repo, ref] = url.match(/^https:\/\/github\.com\/([^/]+\/[^/]+)\/tree\/([^/]+)\//);
+    assert.equal(ref, catalog.repos[repo]?.commit_sha, `${url} should be pinned to the commit the bench graded`);
+  }
+  assert.equal(skillHref({repo: 'example/missing', slug: 'x', dir: 'skills/x'}, {}), 'https://github.com/example/missing/tree/HEAD/skills/x');
 });
