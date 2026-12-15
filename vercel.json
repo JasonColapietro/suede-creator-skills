@@ -29,6 +29,8 @@
     { "source": "/skills/suede-rights-audit.html", "destination": "/skills/suede-rights-passport.html", "permanent": true, "has": [{ "type": "host", "value": "skills.suedeai.ai" }] },
     { "source": "/skills/suede-ship.html", "destination": "/skills/suede-graph-flo-xr.html", "permanent": true, "has": [{ "type": "host", "value": "skills.suedeai.ai" }] },
     { "source": "/skills/suede-signup.html", "destination": "/skills/suede-onboarding.html", "permanent": true, "has": [{ "type": "host", "value": "skills.suedeai.ai" }] },
+    { "source": "/skills/:slug([a-z0-9-]+)", "destination": "/skills/:slug.html", "permanent": true, "has": [{ "type": "host", "value": "skills.suedeai.ai" }] },
+    { "source": "/skills/:slug([a-z0-9-]+)/", "destination": "/skills/:slug.html", "permanent": true, "has": [{ "type": "host", "value": "skills.suedeai.ai" }] },
     { "source": "/costory-io/costory-finops-mcp-skills/", "destination": "https://suedeai.directory/costory-io/finops-skills/", "permanent": true },
     { "source": "/costory-io/costory-finops-mcp-skills/:skill/", "destination": "https://suedeai.directory/costory-io/finops-skills/:skill/", "permanent": true },
     { "source": "/costory-io/costory-finops-mcp-skills/:path*", "destination": "https://suedeai.directory/costory-io/finops-skills/:path*", "permanent": true },
