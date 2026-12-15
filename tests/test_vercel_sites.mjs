@@ -233,6 +233,32 @@ test("every retired skill stub on the skills host is backed by a real 301 to its
   }
 });
 
+test("extensionless skill URLs on the skills host redirect to the skill page", () => {
+  const host = [{ type: "host", value: "skills.suedeai.ai" }];
+  const rules = vercel.redirects.filter((r) => r.source.startsWith("/skills/:slug"));
+  // Both forms: the trailing-slash 308 may run before or after these rules.
+  assert.deepEqual(rules, [
+    { source: "/skills/:slug([a-z0-9-]+)", destination: "/skills/:slug.html", permanent: true, has: host },
+    { source: "/skills/:slug([a-z0-9-]+)/", destination: "/skills/:slug.html", permanent: true, has: host },
+  ]);
+  // Retired stubs keep their own .html rules, ahead of the general one.
+  const lastStub = Math.max(...vercel.redirects.map((r, i) => (/^\/skills\/[a-z0-9-]+\.html$/.test(r.source) ? i : -1)));
+  assert.ok(vercel.redirects.indexOf(rules[0]) > lastStub);
+  const slugOf = (pathname) => rules
+    .map((r) => new RegExp(`^${r.source.replace(":slug([a-z0-9-]+)", "([a-z0-9-]+)")}$`).exec(pathname))
+    .find(Boolean)?.[1];
+  const dir = new URL("../docs/skills/", import.meta.url);
+  const pages = fs.readdirSync(dir).filter((f) => f.endsWith(".html") && f !== "index.html");
+  assert.ok(pages.includes("suede-ads.html"));
+  for (const page of pages) {
+    const slug = page.slice(0, -".html".length);
+    for (const p of [`/skills/${slug}`, `/skills/${slug}/`]) assert.equal(slugOf(p), slug, p);
+  }
+  for (const p of ["/skills", "/skills/", "/skills/index.html", "/skills/suede-ads.html", "/skills/a/b/"]) assert.equal(slugOf(p), undefined, p);
+  // No real folder sits under /skills/, so the rule cannot shadow one.
+  assert.deepEqual(fs.readdirSync(dir, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name), []);
+});
+
 // Vercel matches a `source` with path-to-regexp. The header rules use literal text,
 // backslash escapes and plain (...) groups; anything else fails here instead of
 // being matched differently from the edge.
