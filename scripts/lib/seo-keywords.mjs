@@ -56,6 +56,13 @@ export const SEO_KEYWORDS = {
     "SEO copy",
     "Suede Skills",
   ],
+  "bench/index.html": [
+    "seo skill bench",
+    "seo agent skills",
+    "seo skills leaderboard",
+    "best seo skills for claude code",
+    "Suede Skills",
+  ],
   "listings.html": [
     "claude code skills registry",
     "skills.sh listing",
