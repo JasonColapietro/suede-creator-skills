@@ -1,7 +1,8 @@
 name: Directory weekly refresh
 
 # Refreshes the data behind suedeai.directory and the Rising Skills newsletter:
-# skills.sh installs, GitHub stars and the week's breakout repositories. It
+# newly accepted listing requests, skills.sh installs, GitHub stars and the
+# week's breakout repositories. It
 # rebuilds the directory, writes the week's newsletter draft to
 # directory/growth/issues/<date>.md and pushes everything to the
 # directory/weekly-refresh branch. A scheduled Claude session opens the pull
@@ -38,10 +39,22 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install hash-pinned directory parser dependency
+        run: >-
+          python3 -m pip install --require-hashes --only-binary=:all: -r .github/test-requirements.txt
+
       - name: Refresh the public application register
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/directory/sync-applications.mjs
+
+      - name: List newly accepted applicants
+        run: python3 scripts/directory/ingest-accepted.py
 
       - name: Refresh skills.sh installs
         run: node scripts/directory/installs.mjs
@@ -72,5 +85,5 @@ jobs:
           git checkout -B directory/weekly-refresh
           git add -A
           if git diff --cached --quiet; then echo "No changes this week."; exit 0; fi
-          git commit -m "Weekly directory refresh: installs, stars, breakout repos and newsletter draft ($(date -u +%F))"
+          git commit -m "Weekly directory refresh: new listings, installs, stars, breakout repos and newsletter draft ($(date -u +%F))"
           git push --force origin directory/weekly-refresh
