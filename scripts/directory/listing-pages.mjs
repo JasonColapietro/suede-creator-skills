@@ -118,9 +118,20 @@ function descriptionFor(row, by, original) {
   // A catalog excerpt can already end in an ellipsis. Use a complete
   // sentence before it if possible, retaining the omission otherwise.
   const sentence = fitSentences(text, text.endsWith('…') ? Math.min(155, text.length - 1) : 155);
-  if (sentence && sentence.length >= 70) return sentence;
+  // A short first sentence leaves room in the snippet: add the facts the
+  // listing itself states (score, license, publisher), longest fit first.
+  if (sentence && sentence.length >= 70) {
+    if (sentence.length >= 110) return sentence;
+    const score = `Scores ${row.score}/100 on the Suede Skill Check`;
+    const license = /^See /.test(row.license) ? '' : `${row.license} license, `;
+    return [`${sentence} ${score}. ${license ? license[0].toUpperCase() + license.slice(1) : ''}${license ? 'from' : 'From'} ${by}.`,
+      `${sentence} ${score}, from ${by}.`, `${sentence} ${score}.`, `${sentence} From ${by}.`]
+      .find(s => s.length <= 155) || sentence;
+  }
   if (sentence) {
     const credit = sentence + ' Review the source, license and installation steps from ' + by + '.';
+    const scored = sentence + ' Scores ' + row.score + '/100 on the Suede Skill Check. Review the source, license and installation steps from ' + by + '.';
+    if (scored.length <= 155) return scored;
     return credit.length <= 155 ? credit : sentence + ' Check the source, license and setup steps.';
   }
   // Never present a cut-off clause as a complete claim.

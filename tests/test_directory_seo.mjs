@@ -18,6 +18,7 @@ import "./test_directory_kind_bar.mjs";
 import "./test_workflow_recommender.mjs";
 import "./test_workflow_builder.mjs";
 import "./test_workflow_builder_client.mjs";
+import "./test_directory_publishers.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -106,6 +107,7 @@ const kindOf = (p) => {
   if (p.rel === "directory/for/") return "task-hub";
   if (p.rel.startsWith("directory/for/")) return "task";
   if (["directory/topics/", "directory/pricing/", "directory/features/", "directory/new/", "directory/top/", "directory/publishers/", "directory/stacks/"].includes(p.rel)) return "browse-hub";
+  if (/^directory\/publishers\/[^/]+\/$/.test(p.rel)) return "browse";
   if (/^directory\/(?:plugins|grok|mcp-servers|rules)\/$/.test(p.rel)) return "kind";
   if (/^directory\/stacks\/[^/]+\/$/.test(p.rel)) return "stack";
   if (["directory/trust/", "directory/compare/", "directory/api/"].includes(p.rel)) return "info";
