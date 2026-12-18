@@ -48,13 +48,16 @@ test("task Q&A install questions use the article the job is pronounced with", ()
   });
   const published = planTasks(config, skills).filter((t) => t.published);
   assert.ok(published.length >= 10, "fixture: task pages are published");
-  for (const t of published) {
+  // A task consolidated into a topic page (`owner`) has no Q&A of its own.
+  const own = published.filter((t) => !t.job.owner);
+  assert.ok(own.length >= 1, "fixture: at least one task keeps its own page");
+  for (const t of own) {
     const html = decode(read(`directory/for/${t.job.id}/`));
     const q = `How do I install ${withArticle(t.job.noun)} skill in Claude Code?`;
     assert.ok(html.includes(`<h3>${q}</h3>`), `${t.job.id}: missing "${q}"`);
     assert.doesNotMatch(html, /\ba (?:SEO|SQL|AWS|LLM|MCP|iOS|email)\b/, `${t.job.id}: wrong article`);
   }
-  const seo = published.find((t) => t.job.id === "seo");
+  const seo = own.find((t) => t.job.id === "seo");
   if (seo) assert.ok(decode(read("directory/for/seo/")).includes("How do I install an SEO skill in Claude Code?"));
 });
 

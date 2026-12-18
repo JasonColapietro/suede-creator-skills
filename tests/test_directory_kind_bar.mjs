@@ -42,6 +42,11 @@ test("every catalog page carries the kind bar with every catalog linked", () => 
       assert.match(html, /<meta name="robots" content="noindex, nofollow"/, `${rel}: private workspace shell must not be indexed`);
       continue;
     }
+    // The old address of a consolidated task shortlist is a bare redirect stub.
+    if (/<meta http-equiv="refresh" content="0; url=/.test(html)) {
+      assert.match(html, /<meta name="robots" content="noindex, follow">/, `${rel}: a redirect stub must not be indexed`);
+      continue;
+    }
     assert.ok(bar, `${rel}: no kind bar`);
     // Links are relative to the page; resolve them to directory paths.
     const pageUrl = new URL(`https://x/${path.relative(dirRoot, path.dirname(file)).split(path.sep).join("/")}/`.replace(/\/\/$/, "/"));
