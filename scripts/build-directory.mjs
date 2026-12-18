@@ -24,8 +24,8 @@ import { parseGuide, renderGuideBody } from "./directory/editorial.mjs";
 import { bestClaudeSkillsMarkdown } from "./directory/best-claude-skills.mjs";
 import { fitSentences } from "./directory/metadata.mjs";
 import { loadBreakoutHistory, ARCHIVE_PATH as RISING_ARCHIVE_PATH } from "./directory/rising-archive.mjs";
-import { loadTaskConfig, planTasks, planAlternatives, isFirstParty, withArticle, TASK_GATE } from "./directory/task-pages.mjs";
-import { loadTopicConfig, planTopics, topicsBySkill, similarByTopic, TOPIC_GATE } from "./directory/topics.mjs";
+import { loadTaskConfig, planTasks, planAlternatives, resolveTaskOwners, isFirstParty, withArticle, TASK_GATE, PER_REPO_MAX } from "./directory/task-pages.mjs";
+import { loadTopicConfig, planTopics, topicsBySkill, similarByTopic, TOPIC_GATE, TOPIC_SMALL_MAX, RELATED_TOPICS_MAX } from "./directory/topics.mjs";
 import { LANES, FLAGS, laneById, flagById, costLane, skillFlags, planFacets } from "./directory/facets.mjs";
 import { loadListedSince, applyListedSince, serializeLedger, isNewListing, isRecentlyUpdated, NEW_DAYS } from "./directory/listed-since.mjs";
 import { validateInstalls } from "./directory/installs.mjs";
@@ -554,7 +554,20 @@ const TASKS = TASK_PLAN.filter((t) => t.published);
 const ALTERNATIVES = planAlternatives(TASK_PLAN);
 for (const t of TASKS) if (t.rows.some(isFirstParty)) throw new Error(`task ${t.job.id}: a Suede skill reached a ranking`);
 for (const a of ALTERNATIVES) if (isFirstParty(a.s) || a.peers.some(isFirstParty)) throw new Error(`alternatives for ${a.s.id}: a Suede skill reached a ranking`);
-const taskPath = (t) => `${TASKS_PATH}${t.job.id}/`;
+// One page per search intent: a task whose skills a topic page already lists
+// is consolidated into that topic (the `owner` field in task-pages.json; the
+// rule is TASK_OWNER_RULE in scripts/directory/task-pages.mjs). Its ranked
+// shortlist renders on the topic page under #shortlist, /for/<id>/ becomes a
+// permanent redirect (vercel.json, plus a noindex stub for static hosts), and
+// taskPath/taskHref send every internal link to the owner. TASK_OWNERS is
+// filled once the topics are planned, below.
+const TASK_OWNERS = new Map();
+const SHORTLIST_ID = "shortlist";
+const taskOwner = (t) => TASK_OWNERS.get(t.job.id) || null;
+const taskOwnPath = (t) => `${TASKS_PATH}${t.job.id}/`;
+const taskPath = (t) => (taskOwner(t) ? `${TOPICS_PATH}${taskOwner(t).topic.id}/` : taskOwnPath(t));
+// A link to a task's shortlist: the task page, or the section on its owner.
+const taskHref = (here, t) => `${rel(here, taskPath(t))}${taskOwner(t) ? `#${SHORTLIST_ID}` : ""}`;
 const altPath = (s) => `${skillPath(s)}alternatives/`;
 // The task pages whose table lists a skill, and the alternatives page for it.
 const tasksBySkill = new Map();
@@ -599,6 +612,8 @@ const TOPIC_CONFIG = loadTopicConfig(path.join(repoRoot, "directory", "topics.js
 const TOPIC_PLAN = planTopics(TOPIC_CONFIG, data.skills);
 const TOPICS = TOPIC_PLAN.topics.filter((t) => t.published);
 const TOPICS_BY_SKILL = topicsBySkill(TOPIC_PLAN);
+for (const [id, topic] of resolveTaskOwners(TASKS, TOPIC_PLAN.topics)) TASK_OWNERS.set(id, topic);
+const OWNED_TASK = new Map(TASKS.filter(taskOwner).map((t) => [taskOwner(t).topic.id, t]));
 const topicPath = (t) => `${TOPICS_PATH}${t.topic.id}/`;
 const groupById = new Map(TOPIC_CONFIG.groups.map((g) => [g.id, g]));
 const FACETS = planFacets(data.skills);
@@ -1737,7 +1752,7 @@ function directorySummary(here, s) {
   const tasks = tasksBySkill.get(s.id) || [];
   const alt = altBySkill.get(s.id);
   const links = [
-    tasks.length ? `<p class="also-ranked">Also ranked in: ${tasks.map((t) => `<a href="${rel(here, taskPath(t))}">Best Claude Code skills for ${esc(t.job.topic)}</a>`).join(" &middot; ")}</p>` : "",
+    tasks.length ? `<p class="also-ranked">Also ranked in: ${tasks.map((t) => `<a href="${taskHref(here, t)}">Best Claude Code skills for ${esc(t.job.topic)}</a>`).join(" &middot; ")}</p>` : "",
     alt ? `<p><a href="${rel(here, altPath(s))}">Compare ${plural(alt.peers.length, "alternative")} to ${esc(displayName(s))}</a></p>` : "",
     comparisonLinks(here, s),
   ].filter(Boolean).join("\n        ");
@@ -2548,7 +2563,7 @@ ${alts.map((a) => `          <a class="link-row" href="${rel(here, altPath(a.s))
 ${servicesCta("task", cats[0], here)}
       <section class="panel" aria-labelledby="more-title">
         <h2 id="more-title">More Claude Code skills by task</h2>
-        <p class="cat-links">${others.map((o) => `<a href="${rel(here, taskPath(o))}">${esc(o.job.job)}</a>`).join(" &middot; ")}</p>
+        <p class="cat-links">${others.map((o) => `<a href="${taskHref(here, o)}">${esc(o.job.job)}</a>`).join(" &middot; ")}</p>
         <p>Browse by category: ${cats.map((c) => `<a href="${rel(here, catPath(c))}">${esc(catBySlug.get(c).title)}</a>`).join(" &middot; ")}.</p>
       </section>`;
   const title = taskTitle(t);
@@ -2597,6 +2612,52 @@ ${servicesCta("task", cats[0], here)}
   }));
 }
 
+// The old address of a consolidated task. Vercel answers /for/<id>/ with a
+// permanent redirect before this file is read; the stub covers a static host
+// that cannot redirect: noindex, a canonical naming the owner, a zero-delay
+// refresh and a plain link. It is noindex, so the sitemap skips it.
+function renderTaskRedirect(t) {
+  const here = taskOwnPath(t);
+  const owner = taskOwner(t);
+  const target = `${movedUrl(url(taskPath(t)))}#${SHORTLIST_ID}`;
+  const title = `Claude Code skills for ${t.job.topic} moved to ${owner.topic.name} skills`;
+  files.set(`${here}index.html`, `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>${esc(title)}</title>
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="${movedUrl(url(taskPath(t)))}">
+    <meta http-equiv="refresh" content="0; url=${target}">
+    <link rel="icon" href="${rel(here, "assets/")}favicon-64.png" type="image/png">
+  </head>
+  <body>
+    <main>
+      <h1>Claude Code skills for ${esc(t.job.topic)}</h1>
+      <p>The ranked shortlist for ${esc(t.job.topic)} now sits on the ${esc(owner.topic.name)} topic page. <a href="${target}">Continue to ${esc(owner.topic.name)} skills</a>.</p>
+    </main>
+  </body>
+</html>
+`);
+}
+
+// The ranked shortlist of a consolidated task, rendered on its owner topic.
+function shortlistSection(here, k) {
+  const top = k.rows[0];
+  const alts = k.rows.map((s) => altBySkill.get(s.id)).filter(Boolean);
+  return `      <section class="panel" id="${SHORTLIST_ID}" aria-labelledby="${SHORTLIST_ID}-title">
+        <h2 id="${SHORTLIST_ID}-title">Best Claude Code skills for ${esc(k.job.topic)}: ${fmt(k.rows.length)} ranked</h2>
+        <p>${esc(displayName(top))} from ${esc(top.repo)} is the highest-scoring Claude Code skill for ${esc(k.job.topic)}, at ${top.score}/100 (grade ${top.grade}) on the Suede Skill Check.${k.rows[1] ? ` ${esc(displayName(k.rows[1]))} from ${esc(k.rows[1].repo)} follows at ${k.rows[1].score}/100.` : ""}</p>
+        <p class="muted">Ranked by Suede Skill Check score, with at most ${PER_REPO_MAX} skills from one repository so the table compares publishers. Suede's own skills are never ranked. Scores come from the <a href="${rel(here, "directory/methodology/")}#score">published rubric</a>.</p>
+${compareTable(here, k.rows, { id: "task-skills" })}
+${alts.length ? `        <h3>Compare alternatives</h3>
+        <div class="links">
+${alts.map((a) => `          <a class="link-row" href="${rel(here, altPath(a.s))}"><b>${esc(altName(a.s))} alternatives</b><span>${plural(a.peers.length, "similar skill")} from other publishers</span></a>`).join("\n")}
+        </div>` : ""}
+      </section>`;
+}
+
 function renderTaskHub() {
   const here = TASKS_PATH;
   const hubFaq = faqBlock(here, [
@@ -2614,12 +2675,13 @@ function renderTaskHub() {
       <section class="panel" aria-labelledby="tasks-title">
         <h2 id="tasks-title">${plural(TASKS.length, "task")}</h2>
         <div class="links">
-${TASKS.map((t) => `          <a class="link-row" href="${rel(here, taskPath(t))}"><b>Best Claude Code skills for ${esc(t.job.topic)}</b><span>Top pick: ${esc(displayName(t.rows[0]))} (${t.rows[0].score}/100) &middot; ${plural(t.rows.length, "skill")} compared</span></a>`).join("\n")}
+${TASKS.map((t) => `          <a class="link-row" href="${taskHref(here, t)}"><b>Best Claude Code skills for ${esc(t.job.topic)}</b><span>Top pick: ${esc(displayName(t.rows[0]))} (${t.rows[0].score}/100) &middot; ${plural(t.rows.length, "skill")} compared</span></a>`).join("\n")}
         </div>
       </section>
       <section class="panel" aria-labelledby="gate-title">
-        <h2 id="gate-title">How a task gets a page</h2>
-        <p>A task gets its own page when at least ${TASK_GATE.minListed} listed skills match it and at least ${TASK_GATE.minStrongPages} of them have full directory pages scoring ${TASK_GATE.strongScore} or more. Suede's own skills are never ranked here. <a href="${rel(here, "directory/methodology/")}">How skills are scored</a>.</p>
+        <h2 id="gate-title">How a task gets a shortlist</h2>
+        <p>A task gets a shortlist when at least ${TASK_GATE.minListed} listed skills match it and at least ${TASK_GATE.minStrongPages} of them have full directory pages scoring ${TASK_GATE.strongScore} or more. Suede's own skills are never ranked here. <a href="${rel(here, "directory/methodology/")}">How skills are scored</a>.</p>${TASK_OWNERS.size ? `
+        <p>Each job has one page. When a topic page already lists the skills a task matches, the ranked shortlist sits at the top of that topic page, above the full list of every matching skill. ${plural(TASK_OWNERS.size, "shortlist")} here ${TASK_OWNERS.size === 1 ? "opens" : "open"} on a <a href="${rel(here, TOPICS_PATH)}">topic page</a>.</p>` : ""}
       </section>
       <section class="panel" aria-labelledby="use-title">
         <h2 id="use-title">How to use a shortlist</h2>
@@ -2733,7 +2795,7 @@ ${faq.html}
         <h2 id="next-title">Keep comparing</h2>
         <div class="links">
           <a class="link-row" href="${rel(here, skillPath(s))}"><b>${esc(displayName(s))}</b><span>Install steps, score breakdown and README badge</span></a>
-          <a class="link-row" href="${rel(here, taskPath(a.task))}"><b>Best Claude Code skills for ${esc(a.task.job.topic)}</b><span>${plural(a.task.rows.length, "skill")} ranked by the Suede Skill Check</span></a>
+          <a class="link-row" href="${taskHref(here, a.task)}"><b>Best Claude Code skills for ${esc(a.task.job.topic)}</b><span>${plural(a.task.rows.length, "skill")} ranked by the Suede Skill Check</span></a>
 ${more.map((o) => `          <a class="link-row" href="${rel(here, altPath(o.s))}"><b>${esc(altName(o.s))} alternatives</b><span>${plural(o.peers.length, "similar skill")}</span></a>`).join("\n")}
         </div>
       </section>`;
@@ -2789,7 +2851,7 @@ function tasksPanel(here, list, heading) {
   return `      <section class="panel" aria-labelledby="task-links-title">
         <h2 id="task-links-title">${esc(heading)}</h2>
         <div class="links">
-${list.map((t) => `          <a class="link-row" href="${rel(here, taskPath(t))}"><b>Best Claude Code skills for ${esc(t.job.topic)}</b><span>Top pick: ${esc(displayName(t.rows[0]))} (${t.rows[0].score}/100) &middot; ${plural(t.rows.length, "skill")} compared</span></a>`).join("\n")}
+${list.map((t) => `          <a class="link-row" href="${taskHref(here, t)}"><b>Best Claude Code skills for ${esc(t.job.topic)}</b><span>Top pick: ${esc(displayName(t.rows[0]))} (${t.rows[0].score}/100) &middot; ${plural(t.rows.length, "skill")} compared</span></a>`).join("\n")}
         </div>
         <p><a href="${rel(here, TASKS_PATH)}">All Claude Code skills by task</a></p>
       </section>`;
@@ -4002,10 +4064,11 @@ ${rows.map(([p, label, text]) => `          <a class="link-row" href="${rel(here
 
 // One page shape for every browse page: crumbs, an optional lead and the
 // body, a CollectionPage with its ItemList, and the breadcrumb.
-function browsePage({ here, trail, title, description, keywords, eyebrow, h1, body, items, footerNote, extraLd = [] }) {
+function browsePage({ here, trail, title, description, keywords, eyebrow, h1, body, items, footerNote, extraLd = [], robots }) {
   const bc = crumbs(here, trail);
   files.set(`${here}index.html`, page({
-    here, title, description, keywords: setKeywords(here, keywords),
+    // A noindex page (a thin topic) targets no query, so it joins no keyword map.
+    here, title, description, keywords: robots ? undefined : setKeywords(here, keywords),
     h1Html: `      <div class="eyebrow">${eyebrow}</div>
       <h1>${h1}</h1>`,
     body: `${bc.html}\n${body}`,
@@ -4020,6 +4083,7 @@ function browsePage({ here, trail, title, description, keywords, eyebrow, h1, bo
       ...extraLd,
     ],
     footerNote,
+    ...(robots ? { robots } : {}),
   }));
 }
 
@@ -4075,6 +4139,24 @@ function topicFaq(t, best) {
   return faq;
 }
 
+// Who publishes the skills on a small topic page: one row per repository with
+// its skill count and best score here, linked to the repository's listing and,
+// where the publisher has one, the publisher profile. All of it is read from
+// the topic's own rows.
+function topicPublishersPanel(here, t) {
+  const by = new Map();
+  for (const s of t.rows) by.set(s.repo_slug, [...(by.get(s.repo_slug) || []), s]);
+  const groups = [...by.entries()].map(([slug, list]) => ({ r: repos.get(slug), list, best: Math.max(...list.map((s) => s.score)) })).sort((a, b) => b.list.length - a.list.length || b.best - a.best || a.r.slug.localeCompare(b.r.slug));
+  const profiles = [...new Map(groups.map((x) => orgFor(x.list[0])).filter(Boolean).map((o) => [o.slug, o])).values()];
+  return `      <section class="panel" aria-labelledby="topic-publishers-title">
+        <h2 id="topic-publishers-title">Who publishes ${esc(t.topic.noun)} skills</h2>
+        <div class="links">
+${groups.map(({ r, list, best }) => `          <a class="link-row" href="${rel(here, r.target)}"><b>${esc(r.repo)}</b><span>${esc(publisherName(r.owner, r.official))}${r.official ? ", official publisher" : ""} &middot; ${plural(list.length, "skill")} on this page &middot; ${list.length === 1 ? "scores" : "best score"} ${best}/100</span></a>`).join("\n")}
+        </div>
+${profiles.length ? `        <p>Publisher profiles: ${profiles.map((o) => `<a href="${rel(here, orgPath(o.slug))}">${esc(o.name)}</a> (${plural(o.skills.length, "graded skill")})`).join(" &middot; ")}</p>` : ""}
+      </section>`;
+}
+
 function renderTopic(t) {
   const here = topicPath(t);
   const g = groupById.get(t.topic.group);
@@ -4089,8 +4171,13 @@ function renderTopic(t) {
   const service = rows.filter((s) => s.lane === "free-with-service").length;
   const official = rows.filter((s) => s.official).length;
   const related = TOPICS.filter((o) => o !== t).map((o) => [o, o.rows.filter((s) => t.reasons.has(s.id)).length]).filter(([o, n]) => n >= 2 || (o.topic.group === t.topic.group && n >= 1)).sort((a, b) => b[1] - a[1] || a[0].topic.name.localeCompare(b[0].topic.name)).slice(0, 8);
-  const tasks = TASKS.filter((k) => k.rows.filter((s) => t.reasons.has(s.id)).length >= 2);
+  const owned = OWNED_TASK.get(t.topic.id) || null;
+  const tasks = TASKS.filter((k) => k !== owned && k.rows.filter((s) => t.reasons.has(s.id)).length >= 2);
   const faq = faqBlock(here, topicFaq(t, best));
+  const small = rows.length < TOPIC_SMALL_MAX;
+  // A small topic that shares no skill with another topic still points at
+  // the rest of its group, largest first.
+  const siblings = small && !related.length ? TOPICS.filter((o) => o !== t && o.topic.group === t.topic.group).sort((a, b) => b.rows.length - a.rows.length || a.topic.name.localeCompare(b.topic.name)).slice(0, RELATED_TOPICS_MAX) : [];
   const body = `      <p class="lead">${esc(intro)}</p>
 ${best.length ? `      <p class="answer"><b>Highest-scoring ${esc(noun)} skills</b> in the ${longDate(data.generated)} snapshot: ${listPhrase(best.map((s) => `<a href="${rel(here, skillPath(s))}">${esc(displayName(s))}</a> from ${esc(s.repo)} (${s.score}/100)`))}. Scores come from the <a href="${rel(here, "directory/methodology/")}">Suede Skill Check</a>.</p>` : ""}
       <ul class="stat-row" aria-label="Topic size">
@@ -4099,7 +4186,7 @@ ${best.length ? `      <p class="answer"><b>Highest-scoring ${esc(noun)} skills<
         <li><b>${fmt(full)}</b> with full pages</li>
       </ul>
       <p class="muted">${official ? `${fmt(official)} from official publishers. ` : ""}${fmt(scripts)} bundle scripts. ${fmt(service)} connect to an outside service. Listed in ${catCounts.map(([c, n]) => `<a href="${rel(here, catPath(c))}">${esc(catBySlug.get(c).title)}</a> (${fmt(n)})`).join(", ")}.</p>
-      <section class="panel" aria-labelledby="all-title">
+${owned ? `${shortlistSection(here, owned)}\n` : ""}      <section class="panel" aria-labelledby="all-title">
         <h2 id="all-title">All ${fmt(rows.length)} ${esc(noun)} skills</h2>
 ${allTable(here, "topic-skills", rows, `${noun} skills`)}
       </section>
@@ -4107,12 +4194,16 @@ ${t.topic.guide ? `      <section class="panel" aria-labelledby="choose-title">
         <h2 id="choose-title">How to choose ${esc(noun)} skills</h2>
 ${t.topic.guide.map((p) => `        <p>${esc(p)}</p>`).join("\n")}
       </section>` : ""}
-${tasksPanel(here, tasks, `Ranked ${noun} shortlists`)}
+${small ? `${topicPublishersPanel(here, t)}\n` : ""}${tasksPanel(here, tasks, `Ranked ${noun} shortlists`)}
 ${faq.html}
 ${related.length ? `      <section class="panel" aria-labelledby="related-topics-title">
         <h2 id="related-topics-title">Related topics</h2>
         <p class="topic-chips">${related.map(([o, n]) => topicChip(here, o, o.rows.length)).join("")}</p>
         <p><a href="${rel(here, TOPICS_PATH)}#group-${g.id}">More ${esc(g.name.toLowerCase())} topics</a></p>
+      </section>` : siblings.length ? `      <section class="panel" aria-labelledby="related-topics-title">
+        <h2 id="related-topics-title">More ${esc(g.name.toLowerCase())} topics</h2>
+        <p class="topic-chips">${siblings.map((o) => topicChip(here, o, o.rows.length)).join("")}</p>
+        <p><a href="${rel(here, TOPICS_PATH)}#group-${g.id}">All ${esc(g.name.toLowerCase())} topics</a></p>
       </section>` : ""}
 ${servicesCta("browse", catCounts[0][0], here)}`;
   const top = best[0];
@@ -4127,7 +4218,8 @@ ${servicesCta("browse", catCounts[0][0], here)}`;
       `${fmt(n)} ${noun} skills for Claude Code and Codex, graded 0 to 99.`,
       `${fmt(n)} ${noun} agent skills for Claude Code, Codex and Cursor, each graded 0 to 99 on the Suede Skill Check.`,
     ], `topic ${t.topic.id}`),
-    keywords: [`${name.toLowerCase()} skills for claude code and codex`, `${noun} agent skills`, `${noun} claude skills`, `best ${noun} skills`, `${noun} skills for codex`],
+    keywords: [`${name.toLowerCase()} skills for claude code and codex`, `${noun} agent skills`, `${noun} claude skills`, `best ${noun} skills`, `${noun} skills for codex`, ...(owned ? [`claude code skills for ${owned.job.topic}`, `best claude skills for ${owned.job.topic}`] : [])],
+    robots: t.indexable ? undefined : "noindex, follow",
     eyebrow: `Topic &middot; ${esc(g.name)}`,
     h1: `${esc(name)} skills <span class="h1-sub">for Claude Code and Codex</span>`,
     body,
@@ -5431,7 +5523,7 @@ render404();
 for (const c of categories) renderCategory(c);
 if (TASKS.length) {
   renderTaskHub();
-  for (const t of TASKS) renderTask(t);
+  for (const t of TASKS) (taskOwner(t) ? renderTaskRedirect(t) : renderTask(t));
 }
 for (const a of ALTERNATIVES) renderAlternatives(a);
 if (TOPICS.length) renderTopicsHub();

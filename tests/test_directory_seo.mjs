@@ -19,6 +19,7 @@ import "./test_workflow_recommender.mjs";
 import "./test_workflow_builder.mjs";
 import "./test_workflow_builder_client.mjs";
 import "./test_directory_publishers.mjs";
+import "./test_directory_consolidation.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";

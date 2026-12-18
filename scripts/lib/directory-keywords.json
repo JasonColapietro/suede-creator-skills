@@ -3640,30 +3640,6 @@
   "developer tools agent skills",
   "agent skills directory"
  ],
- "directory/for/aws/index.html": [
-  "claude code skills for AWS",
-  "best AWS skills for claude code",
-  "AWS claude skills",
-  "AWS agent skills",
-  "AWS skills for codex",
-  "best claude skills for AWS"
- ],
- "directory/for/code-review/index.html": [
-  "claude code skills for code review",
-  "best code review skills for claude code",
-  "code review claude skills",
-  "code review agent skills",
-  "code review skills for codex",
-  "best claude skills for code review"
- ],
- "directory/for/data-analysis/index.html": [
-  "claude code skills for data analysis",
-  "best data analysis skills for claude code",
-  "data analysis claude skills",
-  "data analysis agent skills",
-  "data analysis skills for codex",
-  "best claude skills for data analysis"
- ],
  "directory/for/documentation/index.html": [
   "claude code skills for technical documentation",
   "best documentation skills for claude code",
@@ -3672,147 +3648,11 @@
   "documentation skills for codex",
   "best claude skills for technical documentation"
  ],
- "directory/for/email/index.html": [
-  "claude code skills for email",
-  "best email skills for claude code",
-  "email claude skills",
-  "email agent skills",
-  "email skills for codex",
-  "best claude skills for email"
- ],
- "directory/for/flutter/index.html": [
-  "claude code skills for Flutter and Dart",
-  "best Flutter skills for claude code",
-  "Flutter claude skills",
-  "Flutter agent skills",
-  "Flutter skills for codex",
-  "best claude skills for Flutter and Dart"
- ],
- "directory/for/git/index.html": [
-  "claude code skills for Git and pull requests",
-  "best Git skills for claude code",
-  "Git claude skills",
-  "Git agent skills",
-  "Git skills for codex",
-  "best claude skills for Git and pull requests"
- ],
  "directory/for/index.html": [
   "claude code skills by task",
   "best claude code skills for every task",
   "agent skills by use case",
   "claude skills shortlist"
- ],
- "directory/for/ios/index.html": [
-  "claude code skills for iOS and Swift",
-  "best iOS skills for claude code",
-  "iOS claude skills",
-  "iOS agent skills",
-  "iOS skills for codex",
-  "best claude skills for iOS and Swift"
- ],
- "directory/for/kubernetes/index.html": [
-  "claude code skills for Kubernetes",
-  "best Kubernetes skills for claude code",
-  "Kubernetes claude skills",
-  "Kubernetes agent skills",
-  "Kubernetes skills for codex",
-  "best claude skills for Kubernetes"
- ],
- "directory/for/llm-evals/index.html": [
-  "claude code skills for LLM evals",
-  "best LLM eval skills for claude code",
-  "LLM eval claude skills",
-  "LLM eval agent skills",
-  "LLM eval skills for codex",
-  "best claude skills for LLM evals"
- ],
- "directory/for/mcp-servers/index.html": [
-  "claude code skills for MCP servers",
-  "best MCP server skills for claude code",
-  "MCP server claude skills",
-  "MCP server agent skills",
-  "MCP server skills for codex",
-  "best claude skills for MCP servers"
- ],
- "directory/for/pdf/index.html": [
-  "claude code skills for PDF",
-  "best PDF skills for claude code",
-  "PDF claude skills",
-  "PDF agent skills",
-  "PDF skills for codex",
-  "best claude skills for PDF"
- ],
- "directory/for/playwright/index.html": [
-  "claude code skills for Playwright and browser testing",
-  "best browser testing skills for claude code",
-  "browser testing claude skills",
-  "browser testing agent skills",
-  "browser testing skills for codex",
-  "best claude skills for Playwright and browser testing"
- ],
- "directory/for/presentations/index.html": [
-  "claude code skills for presentations",
-  "best presentation skills for claude code",
-  "presentation claude skills",
-  "presentation agent skills",
-  "presentation skills for codex",
-  "best claude skills for presentations"
- ],
- "directory/for/rag/index.html": [
-  "claude code skills for RAG and vector search",
-  "best RAG skills for claude code",
-  "RAG claude skills",
-  "RAG agent skills",
-  "RAG skills for codex",
-  "best claude skills for RAG and vector search"
- ],
- "directory/for/react/index.html": [
-  "claude code skills for React and Next.js",
-  "best React skills for claude code",
-  "React claude skills",
-  "React agent skills",
-  "React skills for codex",
-  "best claude skills for React and Next.js"
- ],
- "directory/for/security-audits/index.html": [
-  "claude code skills for security audits",
-  "best security audit skills for claude code",
-  "security audit claude skills",
-  "security audit agent skills",
-  "security audit skills for codex",
-  "best claude skills for security audits"
- ],
- "directory/for/seo/index.html": [
-  "claude code skills for SEO",
-  "best SEO skills for claude code",
-  "SEO claude skills",
-  "SEO agent skills",
-  "SEO skills for codex",
-  "best claude skills for SEO"
- ],
- "directory/for/spreadsheets/index.html": [
-  "claude code skills for Excel and spreadsheets",
-  "best spreadsheet skills for claude code",
-  "spreadsheet claude skills",
-  "spreadsheet agent skills",
-  "spreadsheet skills for codex",
-  "best claude skills for Excel and spreadsheets"
- ],
- "directory/for/sql/index.html": [
-  "claude code skills for SQL and databases",
-  "best SQL skills for claude code",
-  "SQL claude skills",
-  "SQL agent skills",
-  "SQL skills for codex",
-  "best claude skills for SQL and databases"
- ],
- "directory/for/terraform/index.html": [
-  "claude code skills for Terraform",
-  "best Terraform skills for claude code",
-  "Terraform claude skills",
-  "Terraform agent skills",
-  "Terraform skills for codex",
-  "best claude skills for Terraform"
  ],
  "directory/for/ui-design/index.html": [
   "claude code skills for UI design",
@@ -3821,14 +3661,6 @@
   "UI design agent skills",
   "UI design skills for codex",
   "best claude skills for UI design"
- ],
- "directory/for/unit-testing/index.html": [
-  "claude code skills for unit testing and TDD",
-  "best unit testing skills for claude code",
-  "unit testing claude skills",
-  "unit testing agent skills",
-  "unit testing skills for codex",
-  "best claude skills for unit testing and TDD"
  ],
  "directory/for/video/index.html": [
   "claude code skills for video",
@@ -12524,13 +12356,6 @@
   "best app builder skills",
   "app builder skills for codex"
  ],
- "directory/topics/audio-editing/index.html": [
-  "audio editing and mastering skills for claude code and codex",
-  "audio editing agent skills",
-  "audio editing claude skills",
-  "best audio editing skills",
-  "audio editing skills for codex"
- ],
  "directory/topics/authentication/index.html": [
   "authentication and login skills for claude code and codex",
   "authentication agent skills",
@@ -12543,7 +12368,9 @@
   "AWS agent skills",
   "AWS claude skills",
   "best AWS skills",
-  "AWS skills for codex"
+  "AWS skills for codex",
+  "claude code skills for AWS",
+  "best claude skills for AWS"
  ],
  "directory/topics/azure/index.html": [
   "azure skills for claude code and codex",
@@ -12676,7 +12503,9 @@
   "code review agent skills",
   "code review claude skills",
   "best code review skills",
-  "code review skills for codex"
+  "code review skills for codex",
+  "claude code skills for code review",
+  "best claude skills for code review"
  ],
  "directory/topics/coding-agents/index.html": [
   "codex cursor and coding agents skills for claude code and codex",
@@ -12732,7 +12561,9 @@
   "data analysis agent skills",
   "data analysis claude skills",
   "best data analysis skills",
-  "data analysis skills for codex"
+  "data analysis skills for codex",
+  "claude code skills for data analysis",
+  "best claude skills for data analysis"
  ],
  "directory/topics/data-pipelines/index.html": [
   "data engineering and pipelines skills for claude code and codex",
@@ -12823,7 +12654,9 @@
   "end-to-end testing agent skills",
   "end-to-end testing claude skills",
   "best end-to-end testing skills",
-  "end-to-end testing skills for codex"
+  "end-to-end testing skills for codex",
+  "claude code skills for Playwright and browser testing",
+  "best claude skills for Playwright and browser testing"
  ],
  "directory/topics/email-sending/index.html": [
   "transactional email skills for claude code and codex",
@@ -12837,7 +12670,9 @@
   "email agent skills",
   "email claude skills",
   "best email skills",
-  "email skills for codex"
+  "email skills for codex",
+  "claude code skills for email",
+  "best claude skills for email"
  ],
  "directory/topics/essay-writing/index.html": [
   "essays and academic writing skills for claude code and codex",
@@ -12851,21 +12686,9 @@
   "eval agent skills",
   "eval claude skills",
   "best eval skills",
-  "eval skills for codex"
- ],
- "directory/topics/events-weddings/index.html": [
-  "events and weddings skills for claude code and codex",
-  "event planning agent skills",
-  "event planning claude skills",
-  "best event planning skills",
-  "event planning skills for codex"
- ],
- "directory/topics/experiments-playgrounds/index.html": [
-  "experiments and playgrounds skills for claude code and codex",
-  "experiment and playground agent skills",
-  "experiment and playground claude skills",
-  "best experiment and playground skills",
-  "experiment and playground skills for codex"
+  "eval skills for codex",
+  "claude code skills for LLM evals",
+  "best claude skills for LLM evals"
  ],
  "directory/topics/expo-react-native/index.html": [
   "expo and react native skills for claude code and codex",
@@ -12900,7 +12723,9 @@
   "Flutter and Dart agent skills",
   "Flutter and Dart claude skills",
   "best Flutter and Dart skills",
-  "Flutter and Dart skills for codex"
+  "Flutter and Dart skills for codex",
+  "claude code skills for Flutter and Dart",
+  "best claude skills for Flutter and Dart"
  ],
  "directory/topics/fun-tools/index.html": [
   "fun tools skills for claude code and codex",
@@ -12908,13 +12733,6 @@
   "fun claude skills",
   "best fun skills",
   "fun skills for codex"
- ],
- "directory/topics/game-development/index.html": [
-  "game development skills for claude code and codex",
-  "game development agent skills",
-  "game development claude skills",
-  "best game development skills",
-  "game development skills for codex"
  ],
  "directory/topics/general-writing/index.html": [
   "general writing skills for claude code and codex",
@@ -13046,14 +12864,18 @@
   "infrastructure as code agent skills",
   "infrastructure as code claude skills",
   "best infrastructure as code skills",
-  "infrastructure as code skills for codex"
+  "infrastructure as code skills for codex",
+  "claude code skills for Terraform",
+  "best claude skills for Terraform"
  ],
  "directory/topics/ios-swift/index.html": [
   "ios and swift skills for claude code and codex",
   "iOS and Swift agent skills",
   "iOS and Swift claude skills",
   "best iOS and Swift skills",
-  "iOS and Swift skills for codex"
+  "iOS and Swift skills for codex",
+  "claude code skills for iOS and Swift",
+  "best claude skills for iOS and Swift"
  ],
  "directory/topics/java-jvm/index.html": [
   "java and jvm skills for claude code and codex",
@@ -13074,7 +12896,9 @@
   "Kubernetes agent skills",
   "Kubernetes claude skills",
   "best Kubernetes skills",
-  "Kubernetes skills for codex"
+  "Kubernetes skills for codex",
+  "claude code skills for Kubernetes",
+  "best claude skills for Kubernetes"
  ],
  "directory/topics/landing-pages/index.html": [
   "landing pages and conversion skills for claude code and codex",
@@ -13179,7 +13003,9 @@
   "MCP agent skills",
   "MCP claude skills",
   "best MCP skills",
-  "MCP skills for codex"
+  "MCP skills for codex",
+  "claude code skills for MCP servers",
+  "best claude skills for MCP servers"
  ],
  "directory/topics/meeting-assistant/index.html": [
   "meeting assistant skills for claude code and codex",
@@ -13249,7 +13075,9 @@
   "PDF agent skills",
   "PDF claude skills",
   "best PDF skills",
-  "PDF skills for codex"
+  "PDF skills for codex",
+  "claude code skills for PDF",
+  "best claude skills for PDF"
  ],
  "directory/topics/performance-testing/index.html": [
   "performance and load testing skills for claude code and codex",
@@ -13305,14 +13133,9 @@
   "presentation agent skills",
   "presentation claude skills",
   "best presentation skills",
-  "presentation skills for codex"
- ],
- "directory/topics/press-releases/index.html": [
-  "press releases and pr skills for claude code and codex",
-  "press release agent skills",
-  "press release claude skills",
-  "best press release skills",
-  "press release skills for codex"
+  "presentation skills for codex",
+  "claude code skills for presentations",
+  "best claude skills for presentations"
  ],
  "directory/topics/product-descriptions/index.html": [
   "product descriptions skills for claude code and codex",
@@ -13354,7 +13177,9 @@
   "pull request agent skills",
   "pull request claude skills",
   "best pull request skills",
-  "pull request skills for codex"
+  "pull request skills for codex",
+  "claude code skills for Git and pull requests",
+  "best claude skills for Git and pull requests"
  ],
  "directory/topics/python/index.html": [
   "python skills for claude code and codex",
@@ -13375,7 +13200,9 @@
   "React and Next.js agent skills",
   "React and Next.js claude skills",
   "best React and Next.js skills",
-  "React and Next.js skills for codex"
+  "React and Next.js skills for codex",
+  "claude code skills for React and Next.js",
+  "best claude skills for React and Next.js"
  ],
  "directory/topics/refactoring/index.html": [
   "refactoring skills for claude code and codex",
@@ -13473,14 +13300,18 @@
   "security audit agent skills",
   "security audit claude skills",
   "best security audit skills",
-  "security audit skills for codex"
+  "security audit skills for codex",
+  "claude code skills for security audits",
+  "best claude skills for security audits"
  ],
  "directory/topics/seo/index.html": [
   "seo skills for claude code and codex",
   "SEO agent skills",
   "SEO claude skills",
   "best SEO skills",
-  "SEO skills for codex"
+  "SEO skills for codex",
+  "claude code skills for SEO",
+  "best claude skills for SEO"
  ],
  "directory/topics/serverless/index.html": [
   "serverless skills for claude code and codex",
@@ -13488,13 +13319,6 @@
   "serverless claude skills",
   "best serverless skills",
   "serverless skills for codex"
- ],
- "directory/topics/shopify-ecommerce-dev/index.html": [
-  "shopify and e-commerce development skills for claude code and codex",
-  "Shopify and e-commerce development agent skills",
-  "Shopify and e-commerce development claude skills",
-  "best Shopify and e-commerce development skills",
-  "Shopify and e-commerce development skills for codex"
  ],
  "directory/topics/short-form-clips/index.html": [
   "short-form clips and reels skills for claude code and codex",
@@ -13531,13 +13355,6 @@
   "best social media skills",
   "social media skills for codex"
  ],
- "directory/topics/sound-effects/index.html": [
-  "sound effects skills for claude code and codex",
-  "sound effect agent skills",
-  "sound effect claude skills",
-  "best sound effect skills",
-  "sound effect skills for codex"
- ],
  "directory/topics/speech-to-text/index.html": [
   "transcription and speech to text skills for claude code and codex",
   "transcription agent skills",
@@ -13550,14 +13367,18 @@
   "spreadsheet agent skills",
   "spreadsheet claude skills",
   "best spreadsheet skills",
-  "spreadsheet skills for codex"
+  "spreadsheet skills for codex",
+  "claude code skills for Excel and spreadsheets",
+  "best claude skills for Excel and spreadsheets"
  ],
  "directory/topics/sql/index.html": [
   "sql and databases skills for claude code and codex",
   "SQL and database agent skills",
   "SQL and database claude skills",
   "best SQL and database skills",
-  "SQL and database skills for codex"
+  "SQL and database skills for codex",
+  "claude code skills for SQL and databases",
+  "best claude skills for SQL and databases"
  ],
  "directory/topics/startup-tools/index.html": [
   "startup tools skills for claude code and codex",
@@ -13669,14 +13490,18 @@
   "unit testing agent skills",
   "unit testing claude skills",
   "best unit testing skills",
-  "unit testing skills for codex"
+  "unit testing skills for codex",
+  "claude code skills for unit testing and TDD",
+  "best claude skills for unit testing and TDD"
  ],
  "directory/topics/vector-databases/index.html": [
   "vector databases and embeddings skills for claude code and codex",
   "vector database agent skills",
   "vector database claude skills",
   "best vector database skills",
-  "vector database skills for codex"
+  "vector database skills for codex",
+  "claude code skills for RAG and vector search",
+  "best claude skills for RAG and vector search"
  ],
  "directory/topics/video-ads/index.html": [
   "video ads skills for claude code and codex",
@@ -13726,27 +13551,6 @@
   "video analysis claude skills",
   "best video analysis skills",
   "video analysis skills for codex"
- ],
- "directory/topics/voice-agents/index.html": [
-  "voice agents skills for claude code and codex",
-  "voice agent agent skills",
-  "voice agent claude skills",
-  "best voice agent skills",
-  "voice agent skills for codex"
- ],
- "directory/topics/voice-cloning/index.html": [
-  "voice cloning and voice changers skills for claude code and codex",
-  "voice cloning agent skills",
-  "voice cloning claude skills",
-  "best voice cloning skills",
-  "voice cloning skills for codex"
- ],
- "directory/topics/vue-nuxt/index.html": [
-  "vue and nuxt skills for claude code and codex",
-  "Vue and Nuxt agent skills",
-  "Vue and Nuxt claude skills",
-  "best Vue and Nuxt skills",
-  "Vue and Nuxt skills for codex"
  ],
  "directory/topics/vulnerability-scanning/index.html": [
   "vulnerability scanning skills for claude code and codex",
