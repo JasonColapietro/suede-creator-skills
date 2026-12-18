@@ -409,3 +409,8 @@ test('the best Claude skills guide ranks third-party skills by the directory sco
   walk(new URL('../docs/directory', import.meta.url).pathname);
   assert.deepEqual(others, [], title);
 });
+
+test('the newsletter links Agent Studio at suedeai.app, never agents.suedeai.ai', () => {
+  assert.equal(readJson('directory/growth/newsletter-playbook.json').studio, 'https://suedeai.app');
+  assert.doesNotMatch(read('directory/growth/issues/2026-12-13.md'), /agents\.suedeai\.ai/);
+});
