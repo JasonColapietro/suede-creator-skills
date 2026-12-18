@@ -6,6 +6,7 @@ import http from "node:http";
 import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
+import Ajv from "ajv";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SERVER = path.join(ROOT, "mcp", "suede-skills-mcp.mjs");
@@ -728,6 +729,42 @@ test("live page audit refuses private hosts, bad schemes and offline mode as too
     assert.equal(offline.result.isError, true);
     assert.equal(offline.result.structuredContent.error, "offline");
   }, "all", { SUEDE_MCP_OFFLINE: "1" });
+});
+
+test("every tool's structured content matches its published output schema", async () => {
+  // Clients built on the MCP SDK validate structuredContent against the
+  // outputSchema from tools/list and reject the whole call on a mismatch.
+  const ajv = new Ajv({ allErrors: true, strict: false });
+  await withSite(async (base) => {
+    await withSession(async (session) => {
+      await session.initialize();
+      const { tools } = (await session.request("tools/list", {})).result;
+      const validators = Object.fromEntries(tools.map((tool) => [tool.name, ajv.compile(tool.outputSchema)]));
+      const calls = [
+        ["list_suede_specialties", {}],
+        ["list_suede_skills", {}],
+        ["search_suede_skills", { query: "get cited by ChatGPT" }],
+        ["get_suede_skill", { name: "suede-copy" }],
+        ["get_suede_skill", { name: "suede-copy", includeBody: true }],
+        ["get_suede_skill", { name: "no-such-skill" }],
+        ["suede_install_options", {}],
+        ["suede_copy_seo_audit", { url: "https://example.com" }],
+        ["suede_visibility_grade", { url: "https://example.com" }],
+        ["suede_code_grade", { target: "a diff" }],
+        ["suede_qa_checklist", { target: "a change" }],
+        ["suede_live_page_audit", { url: `${base}/`, primaryAction: "free audit" }],
+        ["suede_live_page_audit", { url: "file:///etc/passwd" }],
+        ["suede_copy_check", { copy: "Run your free audit now." }],
+        ["plan_suede_workflow", { goal: "launch my app" }]
+      ];
+      assert.deepEqual([...new Set(calls.map(([name]) => name))].sort(), tools.map((tool) => tool.name).sort());
+      for (const [name, args] of calls) {
+        const response = await session.request("tools/call", { name, arguments: args });
+        const validate = validators[name];
+        assert.ok(validate(response.result.structuredContent), `${name} ${JSON.stringify(args)}: ${ajv.errorsText(validate.errors)}`);
+      }
+    }, "all", ALLOW_LOCAL);
+  });
 });
 
 test("copy check scores copy against the house rules", async () => {
