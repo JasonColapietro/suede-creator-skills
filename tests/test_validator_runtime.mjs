@@ -6,7 +6,29 @@ import { createHash } from "node:crypto";
 import { spawn, spawnSync } from "node:child_process";
 import readline from "node:readline";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import test from "node:test";
+import nodeTest from "node:test";
+
+// Every test here blocks on spawnSync, so the tests in one process cannot
+// overlap. scripts/run-validator-runtime.mjs starts several copies of this
+// file at once and gives each a slice through VALIDATOR_RUNTIME_SHARD
+// ("2/4" = second of four). Tests are dealt out by declaration order, so the
+// slices together run every test exactly once. Unset, the file runs them all.
+function readShard(value) {
+  if (!value) return null;
+  const match = /^([1-9]\d*)\/([1-9]\d*)$/.exec(value);
+  if (!match || Number(match[1]) > Number(match[2])) {
+    throw new Error(`VALIDATOR_RUNTIME_SHARD must look like "2/4", got "${value}"`);
+  }
+  return { index: Number(match[1]) - 1, total: Number(match[2]) };
+}
+
+const shard = readShard(process.env.VALIDATOR_RUNTIME_SHARD);
+let declared = 0;
+function test(...args) {
+  const position = declared++;
+  if (shard && position % shard.total !== shard.index) return undefined;
+  return nodeTest(...args);
+}
 
 const testDir = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(testDir, "..");
