@@ -5,6 +5,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { buildSkills, toDirectoryHost, skillsText, enrichStructuredData, sitemapLastmods } from "../scripts/build-vercel.mjs";
+import { build as buildDirectory } from "../scripts/build-directory-site.mjs";
 
 const OLD = "https://skills.suedeai.ai";
 const NEW = "https://suedeai.directory";
@@ -377,5 +378,27 @@ test("built skill, blog and book pages carry breadcrumbs, and skill articles car
     }
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
+  }
+});
+
+test("/agents.md and /AGENTS.md rewrite to each site's own llms.txt as noindex markdown", () => {
+  for (const p of ["/agents.md", "/AGENTS.md"]) {
+    const rules = vercel.rewrites.filter((r) => r.source === p);
+    assert.equal(rules.length, 1, p);
+    assert.equal(rules[0].destination, "/llms.txt", p);
+    assert.ok(!rules[0].has, `${p} must not be host-bound: each project serves its own build's llms.txt`);
+    const headers = Object.fromEntries(headerRules(p).flatMap((rule) => rule.headers).map((h) => [h.key, h.value]));
+    assert.equal(headers["Content-Type"], "text/markdown; charset=utf-8", p);
+    assert.equal(headers["X-Robots-Tag"], "noindex", p);
+  }
+  for (const site of ["skills", "directory"]) {
+    const out = fs.mkdtempSync(path.join(os.tmpdir(), `agents-md-${site}-`));
+    try {
+      (site === "skills" ? buildSkills : buildDirectory)(out);
+      assert.ok(fs.existsSync(path.join(out, "llms.txt")), `${site} build serves /llms.txt`);
+      assert.ok(!fs.existsSync(path.join(out, "agents.md")) && !fs.existsSync(path.join(out, "AGENTS.md")), `${site} build ships no agents.md copy`);
+    } finally {
+      fs.rmSync(out, { recursive: true, force: true });
+    }
   }
 });
