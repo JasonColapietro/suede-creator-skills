@@ -80,16 +80,16 @@ function faqParts(here, faq, esc, url) {
 export function renderGrowth(c) {
   const { root, files, data, page, crumbs, rel, url, esc, fmt, setKeywords, pageDate, publisher, directoryRef,
     skillPath, listingTarget, reportPanel, qualityBadgeBlock, listingActions, installSection, factsTable, skillTitle, servicesCta, publisherClaim,
-    installsFor, installsDate, topics, comparisonPlan, newsletter, skillReport } = c;
+    installsFor, installsDate, topics, comparisonPlan, newsletter, skillReport, h } = c;
   const name = s => s.display_name || s.name;
   const link = (here, s) => `<a href="${rel(here, listingTarget(s).replace('https://skills.suedeai.ai/', ''))}">${esc(name(s))}</a>`;
   const reportLink = (here, s) => `<a href="${rel(here, `${skillPath(s)}report.json`)}">Score report</a>`;
   const table = (heads, rows) => `<div class="table-wrap"><table class="checks"><thead><tr>${heads.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map(v => `<td>${v}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-  function emit({ here, title, description, heading = title, body, trail = [], mainEntity, type = 'WebPage', keywords, h1Html, extraLd = [] }) {
+  function emit({ here, title, description, heading = title, body, trail = [], mainEntity, type = 'WebPage', keywords, h1Html, extraLd = [], partOf = directoryRef }) {
     const bc = crumbs(here, [['directory/', 'Directory'], ...trail, [null, heading]]);
     files.set(`${here}index.html`, page({ here, title, description, keywords: setKeywords(here, keywords || [heading.toLowerCase(), 'graded agent skills', 'Suede Skills Directory']),
       h1Html: h1Html || `<div class="eyebrow">Suede Skills Directory</div><h1>${esc(heading)}</h1>`, body: `${bc.html}\n${body}`,
-      jsonld: [{ '@context': 'https://schema.org', '@type': type, '@id': `${url(here)}#page`, name: title, description, url: url(here), dateModified: pageDate, publisher, isPartOf: directoryRef,
+      jsonld: [{ '@context': 'https://schema.org', '@type': type, '@id': `${url(here)}#page`, name: title, description, url: url(here), dateModified: pageDate, publisher, isPartOf: partOf,
         breadcrumb: { '@id': `${url(here)}#breadcrumb` }, ...(mainEntity ? { mainEntity } : {}) }, bc.ld, ...extraLd],
       footerNote: `Published by Suede from the ${esc(data.generated)} directory snapshot. Source repositories belong to their publishers.`,
     }));
@@ -97,34 +97,51 @@ export function renderGrowth(c) {
 
   const faqSection = (here, faq) => faqParts(here, faq, esc, url);
 
+  // Compact listings: skills with a review page built from the snapshot's
+  // compact record. They carry the same directory summary, facts and
+  // before-you-install blocks as full pages, from the fields that record holds.
   for (const s of data.skills.filter(s => s.full_page && !s.featured)) {
     const here = skillPath(s);
     const title = skillTitle(s);
+    const cat = h.catOf(s);
     const description = `${name(s)} by ${s.owner}: ${s.score}/100 (${s.grade}). Read the score breakdown, source, license and installation route.`;
     const meta = description.length > 160 ? `${name(s).slice(0, 65)}: ${s.score}/100 (${s.grade}). ${s.repo.slice(0, 45)}. Read the score, license and source report.` : description;
-    emit({ here, title, description: meta, heading: name(s), keywords: [`${s.name} skill by ${s.repo}`, `${s.category} skills`, "agent skill assessment"], trail: [[`directory/${s.category}/`, s.category]],
-      h1Html: `<div class="eyebrow">Agent skill &middot; ${esc(s.category)} &middot; ${esc(s.owner)}</div><h1>${esc(name(s))} <span class="h1-sub">agent skill by ${esc(s.owner)}</span></h1>${listingActions}`,
+    const faq = h.skillFaq(here, s);
+    emit({ here, title, description: meta, heading: name(s), partOf: h.directorySite, extraLd: [faq.ld],
+      keywords: [`${s.name} skill by ${s.repo}`, `${cat.short} agent skills`, "agent skill assessment"], trail: [[`directory/${s.category}/`, cat.title], ...h.repoTrail(s)],
+      h1Html: `<div class="eyebrow">Agent skill &middot; ${esc(cat.label)} &middot; ${esc(s.owner)}</div><h1>${esc(name(s))} <span class="h1-sub">agent skill by ${esc(s.owner)}</span></h1>${listingActions}`,
       body: `<p class="lead">${esc(s.route?.intro || s.description)}</p>${s.route ? `\n<p><a href="#install-title">${s.route.kind === "replacement" ? "See the replacement" : "Check the source update"}</a></p>` : ""}
-${qualityBadgeBlock(here, s)}
-<section class="panel"><h2>Source and license</h2>${factsTable([
-        ['Publisher', `<a href="https://github.com/${esc(s.owner)}">${esc(s.owner)}</a>`],
-        ['Repository', `<a href="${esc(s.folder_url)}">${esc(s.repo)}</a>`],
-        ['License', `<a href="${esc(s.license_url)}">${esc(s.license)}</a>`],
-        ['Snapshot', esc(data.generated)], ['Last repository commit', esc(s.commit_date)],
-        ['Instruction size', `${fmt(s.body_words)} words; ${fmt(s.body_lines)} lines`], ['Bundled files', fmt(s.file_count)],
-        ['Verified third-party security scan report', 'No'],
-      ])}<p>${s.route?.kind === 'unavailable' ? '<a href="#install-title">Check source availability</a>' : `<a href="${esc(s.skill_md_url)}">Read the publisher’s SKILL.md</a>`}</p></section>
+${h.summary(here, s)}
+      <section class="panel" aria-labelledby="facts-title">
+        <h2 id="facts-title">At a glance</h2>
+${h.facts(here, s)}
+        <p>${s.route?.kind === 'unavailable' ? '<a href="#install-title">Check source availability</a>' : `<a href="${esc(s.skill_md_url)}">Read the publisher’s SKILL.md</a>`}</p>
+      </section>
+${h.before(s)}
 <section class="panel" id="check"><h2>Suede Skill Check: ${s.score}/100 · ${s.grade}</h2>${reportPanel(here, s)}
 ${table(['Component', 'Points earned', 'Available'], s.score_parts.map(p => [esc(p.label), p.points, p.max]))}
 <p>The published score is capped at 99. It measures the published files, documentation and maintenance signals. Security scan: not scanned. This assessment does not include a runtime test or a full installation-dependency review.</p></section>
-${installSection(here, s)}${servicesCta("skill", s.category, here, { compact: true, publisher: publisherClaim(here) })}
-<section class="panel"><h2>Compare skills for this task</h2><p><a href="${rel(here, `directory/${s.category}/`)}">Browse ${esc(s.category)} skills</a> or <a href="${rel(here, 'directory/compare/')}">compare scores side by side</a>.</p></section>`,
+${qualityBadgeBlock(here, s)}
+${installSection(here, s)}
+${h.strengths(s)}
+${faq.html}
+${h.similar(here, s)}
+${h.siblings(here, s)}
+${servicesCta("skill", s.category, here, { compact: true, publisher: publisherClaim(here) })}
+<section class="panel"><h2>Compare skills for this task</h2><p><a href="${rel(here, `directory/${s.category}/`)}">Browse ${esc(cat.lower)} skills</a> or <a href="${rel(here, 'directory/compare/')}">compare scores side by side</a>.</p></section>`,
       mainEntity: { '@type': 'SoftwareSourceCode', name: name(s), description: s.description, ...(s.route?.kind === 'unavailable' ? { license: s.license } : { codeRepository: s.folder_url, license: s.license_url }), programmingLanguage: 'Markdown' },
     });
   }
 
+  // Saved comparisons. Every row and sentence is read from the two skills'
+  // snapshot records, so the page states where the pair actually differs.
   const comparisonTitles = new Set();
   const pairLinks = comparisonPlan.map(p => [p, `directory/compare/skills/${p.slug}/`]);
+  const pairsFor = s => pairLinks.filter(([p]) => p.a.id === s.id || p.b.id === s.id);
+  const kindsOf = s => [s.has_references && 'references', s.has_scripts && 'scripts', s.has_assets && 'assets or templates'].filter(Boolean);
+  const credsOf = s => [...new Set([...(s.install?.env_read || []), ...(s.install?.env_docs || [])])];
+  const scriptsOf = s => Object.values(s.install?.langs || {}).reduce((n, x) => n + x, 0);
+  const codes = xs => xs.map(x => `<code>${esc(x)}</code>`).join(', ');
   for (const [p, here] of pairLinks) {
     const { a, b } = p;
     const heading = `${name(a)} vs ${name(b)}`;
@@ -134,20 +151,72 @@ ${installSection(here, s)}${servicesCta("skill", s.category, here, { compact: tr
     if (comparisonTitles.has(title.toLowerCase())) title = `${name(a).slice(0, 16)} vs ${name(b).slice(0, 16)}: ${a.owner.slice(0, 16)}`;
     if (comparisonTitles.has(title.toLowerCase())) throw new Error(`Duplicate comparison title: ${title}`);
     comparisonTitles.add(title.toLowerCase());
+    const both = fn => [fn(a), fn(b)];
+    const installed = both(s => installsFor(s)?.installs ?? null);
+    const flagsOnly = (x, y) => x.flags.filter(f => f !== 'full-page' && !y.flags.includes(f)).map(f => h.flagLabel(f));
+    const better = (x, y) => x.score_parts.filter((part, i) => part.points > y.score_parts[i].points).map(part => `${part.label.toLowerCase()} (${part.points} vs ${y.score_parts.find(q => q.id === part.id).points})`);
+    const diffs = [];
+    diffs.push(a.score === b.score ? `Both skills score ${a.score}/100, grade ${a.grade}, on the Suede Skill Check.`
+      : `${name(a.score > b.score ? a : b)} scores ${Math.max(a.score, b.score)}/100 and ${name(a.score > b.score ? b : a)} scores ${Math.min(a.score, b.score)}/100, a ${Math.abs(a.score - b.score)}-point difference on the Suede Skill Check.`);
+    for (const [x, y] of [[a, b], [b, a]]) { const w = better(x, y); if (w.length) diffs.push(`${name(x)} earns more points for ${h.listPhrase(w)}.`); }
+    diffs.push(a.license === b.license ? `Both are published under ${a.license}.` : `${name(a)} is published under ${a.license}; ${name(b)} under ${b.license}.`);
+    if (a.lane !== b.lane) diffs.push(`They sit in different cost lanes: ${name(a)} is listed as ${h.laneLabel(a.lane).toLowerCase()}, ${name(b)} as ${h.laneLabel(b.lane).toLowerCase()}.`);
+    if (a.body_words !== b.body_words) { const [x, y] = a.body_words > b.body_words ? [a, b] : [b, a]; diffs.push(`${name(x)} has the longer SKILL.md: ${fmt(x.body_words)} words against ${fmt(y.body_words)}.`); }
+    if (a.file_count !== b.file_count) { const [x, y] = a.file_count > b.file_count ? [a, b] : [b, a]; diffs.push(`${name(x)} ships ${h.plural(x.file_count, 'file')}${kindsOf(x).length ? `, including ${h.listPhrase(kindsOf(x))}` : ''}; ${name(y)} ships ${h.plural(y.file_count, 'file')}${kindsOf(y).length ? `, including ${h.listPhrase(kindsOf(y))}` : ''}.`); }
+    for (const [x, y] of [[a, b], [b, a]]) { const only = flagsOnly(x, y); if (only.length) diffs.push(`Only ${name(x)} carries these capability flags: ${h.listPhrase(only)}.`); }
+    if (installed[0] !== null && installed[1] !== null && installed[0] !== installed[1]) { const [x, y] = installed[0] > installed[1] ? [a, b] : [b, a]; diffs.push(`${name(x)} has more recorded CLI installs: ${fmt(installsFor(x).installs)} against ${fmt(installsFor(y).installs)}.`); }
+    const hasInstall = a.install && b.install;
+    const installCell = s => h.installCommand(s) ? `<code>${esc(h.installCommand(s))}</code>` : `Publisher route, shown on ${link(here, s)}`;
+    const rows = [
+      ['Listing', link(here, a), link(here, b)],
+      ['Publisher', ...both(s => `${esc(h.publisherName(s.owner, s.official))}${s.official ? ' <span class="tag">Official</span>' : ''}`)],
+      ['Repository', ...both(s => h.repoLink(here, s))],
+      ['Task', esc(a.description), esc(b.description)],
+      ['Category', ...both(s => `<a href="${rel(here, `directory/${s.category}/`)}">${esc(h.catOf(s).title)}</a>`)],
+      ['Topics', ...both(s => h.topicLinks(here, s) || 'None assigned')],
+      ['Quality score', `${a.score}/100 · ${a.grade}`, `${b.score}/100 · ${b.grade}`],
+      ['License', ...both(s => `<a href="${esc(s.license_url)}" target="_blank" rel="noopener">${esc(s.license)}</a>`)],
+      ['Cost lane', ...both(s => `<a href="${rel(here, `directory/pricing/${s.lane}/`)}">${esc(h.laneLabel(s.lane))}</a>`)],
+      ['Capabilities', ...both(s => esc(s.flags.filter(f => f !== 'full-page').map(h.flagLabel).join(', ')) || 'None flagged')],
+      ['Tool permissions declared', ...both(s => s.allowed_tools ? `<code>${esc(s.allowed_tools.slice(0, 160))}</code>` : 'None declared')],
+      ...(a.compatibility || b.compatibility ? [['Compatibility, from SKILL.md', ...both(s => s.compatibility ? esc(s.compatibility.slice(0, 200)) : 'None declared')]] : []),
+      ['SKILL.md', ...both(s => `${h.plural(s.body_lines, 'line')}, ${h.plural(s.body_words, 'word')}`)],
+      ['Bundled files', ...both(s => `${h.plural(s.file_count, 'file')}${kindsOf(s).length ? `, including ${kindsOf(s).join(', ')}` : ''}`)],
+      ...(hasInstall ? [
+        ['Bundled scripts', ...both(s => scriptsOf(s) ? h.plural(scriptsOf(s), 'script file') : 'None')],
+        ['Credentials named', ...both(s => credsOf(s).length ? codes(credsOf(s).slice(0, 4)) + (credsOf(s).length > 4 ? ` and ${credsOf(s).length - 4} more` : '') : 'None named')],
+        ['Outside hosts', ...both(s => (s.install.hosts || []).length ? codes(s.install.hosts.slice(0, 3)) : s.install.net ? 'HTTP client or cloud SDK' : 'None')],
+        ['MCP server', ...both(s => s.install.mcp || (s.install.mcp_tools || []).length ? 'Yes' : 'No')],
+      ] : []),
+      ['Install', installCell(a), installCell(b)],
+      ['Recorded installs', installsFor(a) ? fmt(installsFor(a).installs) : 'Not recorded', installsFor(b) ? fmt(installsFor(b).installs) : 'Not recorded'],
+      ['Last repository commit', ...both(s => esc(h.longDate(s.commit_date)))],
+      ['Listed since', ...both(s => esc(h.longDate(s.listed_since)))],
+      ['Report', reportLink(here, a), reportLink(here, b)],
+    ];
+    const higher = a.score === b.score ? null : a.score > b.score ? a : b;
+    const faq = faqSection(here, [
+      [`Which scores higher, ${name(a)} or ${name(b)}?`, `${diffs[0]}${higher && better(higher, higher === a ? b : a).length ? ` ${name(higher)} earns more points for ${h.listPhrase(better(higher, higher === a ? b : a))}.` : ''} The score measures the published files, not runtime behavior.`],
+      [`What licenses do ${name(a)} and ${name(b)} use?`, `${name(a)} is published by ${h.publisherName(a.owner, a.official)} under ${a.license}. ${name(b)} is published by ${h.publisherName(b.owner, b.official)} under ${b.license}. The directory lists ${name(a)} as ${h.laneLabel(a.lane).toLowerCase()} and ${name(b)} as ${h.laneLabel(b.lane).toLowerCase()}.`],
+      [`How do I install ${name(a)} or ${name(b)}?`, [a, b].map(s => h.installCommand(s) ? `For ${name(s)}, run: ${h.installCommand(s)}.` : `${name(s)} follows its publisher's install route, shown on its listing.`).join(' ') + ' Read each SKILL.md before you install.'],
+      ...(installed[0] !== null && installed[1] !== null ? [[`Which is installed more often?`, `The Vercel Skills CLI recorded ${fmt(installed[0])} installs of ${name(a)} and ${fmt(installed[1])} of ${name(b)}, read on ${installsDate}. The directory measures no installs of its own.`]] : []),
+      ...(hasInstall ? [[`Do ${name(a)} and ${name(b)} need credentials or an MCP server?`, [a, b].map(s => { const needs = [credsOf(s).length ? `names ${h.listPhrase(credsOf(s).slice(0, 4))}` : '', s.install.mcp || (s.install.mcp_tools || []).length ? 'uses an MCP server' : '', (s.install.hosts || []).length ? `calls ${h.listPhrase(s.install.hosts.slice(0, 3))}` : s.install.net ? 'uses an HTTP client or cloud SDK' : ''].filter(Boolean); return needs.length ? `${name(s)} ${h.listPhrase(needs)}.` : `${name(s)} names no credential, MCP server or outside host in its files.`; }).join(' ')]] : []),
+    ]);
+    const others = [...new Map([...pairsFor(a), ...pairsFor(b)].filter(([q]) => q !== p).map(x => [x[1], x])).values()].slice(0, 8);
+    const alts = [a, b].map(s => h.altLink(here, s)).filter(Boolean);
     emit({ here, title: title.length < 20 ? `${title} skills` : title, description: `Compare ${name(a).slice(0, 35)} and ${name(b).slice(0, 35)}: quality scores, licenses, install routes and component evidence from the directory.`, heading, keywords: [`${p.a.id} vs ${p.b.id}`, "compare agent skills", "agent skill quality"],
-      trail: [['directory/compare/', 'Compare']],
+      trail: [['directory/compare/', 'Compare']], partOf: h.directorySite, extraLd: [faq.ld],
+      mainEntity: { '@type': 'ItemList', '@id': `${url(here)}#list`, name: heading, numberOfItems: 2, itemListElement: [a, b].map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: name(s), url: listingTarget(s) })) },
       body: `<p class="lead">A comparison selected for ${esc(p.topics.map(t => t.name).join(', '))}. Compare the task description and license first, then use the score breakdown to inspect their published files.</p>
 <p>Quality snapshot: ${esc(data.generated)}. Install counts: the Vercel Skills CLI, ${esc(installsDate || 'unavailable')}. This pair was selected from shared topics and recorded installs; it is not a claim about joint search volume.</p>
-<section class="panel"><h2>At a glance</h2>${table(['Evidence', `${name(a)} (${a.repo})`, `${name(b)} (${b.repo})`], [
-        ['Listing', link(here, a), link(here, b)], ['Task', esc(a.description), esc(b.description)],
-        ['Quality score', `${a.score}/100 · ${a.grade}`, `${b.score}/100 · ${b.grade}`],
-        ['License', esc(a.license), esc(b.license)], ['Cost lane', esc(a.lane), esc(b.lane)],
-        ['Recorded installs', installsFor(a) ? fmt(installsFor(a).installs) : 'Not recorded', installsFor(b) ? fmt(installsFor(b).installs) : 'Not recorded'],
-        ['Report', reportLink(here, a), reportLink(here, b)],
-      ])}</section>
+<section class="panel"><h2>At a glance</h2>${table(['Evidence', `${name(a)} (${a.repo})`, `${name(b)} (${b.repo})`], rows)}</section>
+<section class="panel" id="differences"><h2>How ${esc(name(a))} and ${esc(name(b))} differ</h2><ul>${diffs.map(d => `<li>${esc(d)}</li>`).join('')}</ul></section>
 <section class="panel"><h2>Where the scores differ</h2>${table(['Component', name(a), name(b)], a.score_parts.map((part, i) => [esc(part.label), `${part.points} / ${part.max}`, `${b.score_parts[i].points} / ${part.max}`]))}
 <p>${a.score === b.score ? 'Both skills have the same total score.' : `${esc(name(a.score > b.score ? a : b))} has the higher structural-quality score by ${Math.abs(a.score - b.score)} points.`} Use the task descriptions above to judge fit. These scores do not measure runtime performance or security.</p></section>
-<section class="panel"><h2>Inspect before installing</h2><p>${link(here, a)} and ${link(here, b)} link to their publishers, licenses and installation routes. Read the source before giving either skill access to your project.</p></section>`,
+<section class="panel"><h2>Inspect before installing</h2><p>${link(here, a)} and ${link(here, b)} link to their publishers, licenses and installation routes. Read the source before giving either skill access to your project.</p></section>
+${faq.html}
+<section class="panel"><h2>Keep comparing</h2><div class="links">${[...alts, ...others.map(([q, there]) => `<a class="link-row" href="${rel(here, there)}"><b>${esc(name(q.a))} vs ${esc(name(q.b))}</b><span>${esc(q.topics[0].name)}</span></a>`),
+  ...p.topics.slice(0, 3).map(t => h.topicRow(here, t)).filter(Boolean)].join('')}<a class="link-row" href="${rel(here, 'directory/compare/')}"><b>All saved comparisons</b><span>Or pick any two skills and compare them side by side</span></a></div></section>`,
     });
   }
   files.set('directory/comparisons.json', JSON.stringify(pairLinks.map(([p, here]) => ({ skills: [p.a.id, p.b.id], topics: p.topics.map(t => t.id), href: `/${here}`, snapshot: data.generated })), null, 2) + '\n');
