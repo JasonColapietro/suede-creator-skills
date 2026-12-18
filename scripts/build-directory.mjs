@@ -4067,7 +4067,8 @@ ${rows.map(([p, label, text]) => `          <a class="link-row" href="${rel(here
 function browsePage({ here, trail, title, description, keywords, eyebrow, h1, body, items, footerNote, extraLd = [], robots }) {
   const bc = crumbs(here, trail);
   files.set(`${here}index.html`, page({
-    here, title, description, keywords: setKeywords(here, keywords),
+    // A noindex page (a thin topic) targets no query, so it joins no keyword map.
+    here, title, description, keywords: robots ? undefined : setKeywords(here, keywords),
     h1Html: `      <div class="eyebrow">${eyebrow}</div>
       <h1>${h1}</h1>`,
     body: `${bc.html}\n${body}`,

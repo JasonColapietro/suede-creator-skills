@@ -12356,13 +12356,6 @@
   "best app builder skills",
   "app builder skills for codex"
  ],
- "directory/topics/audio-editing/index.html": [
-  "audio editing and mastering skills for claude code and codex",
-  "audio editing agent skills",
-  "audio editing claude skills",
-  "best audio editing skills",
-  "audio editing skills for codex"
- ],
  "directory/topics/authentication/index.html": [
   "authentication and login skills for claude code and codex",
   "authentication agent skills",
@@ -12697,20 +12690,6 @@
   "claude code skills for LLM evals",
   "best claude skills for LLM evals"
  ],
- "directory/topics/events-weddings/index.html": [
-  "events and weddings skills for claude code and codex",
-  "event planning agent skills",
-  "event planning claude skills",
-  "best event planning skills",
-  "event planning skills for codex"
- ],
- "directory/topics/experiments-playgrounds/index.html": [
-  "experiments and playgrounds skills for claude code and codex",
-  "experiment and playground agent skills",
-  "experiment and playground claude skills",
-  "best experiment and playground skills",
-  "experiment and playground skills for codex"
- ],
  "directory/topics/expo-react-native/index.html": [
   "expo and react native skills for claude code and codex",
   "Expo and React Native agent skills",
@@ -12754,13 +12733,6 @@
   "fun claude skills",
   "best fun skills",
   "fun skills for codex"
- ],
- "directory/topics/game-development/index.html": [
-  "game development skills for claude code and codex",
-  "game development agent skills",
-  "game development claude skills",
-  "best game development skills",
-  "game development skills for codex"
  ],
  "directory/topics/general-writing/index.html": [
   "general writing skills for claude code and codex",
@@ -13165,13 +13137,6 @@
   "claude code skills for presentations",
   "best claude skills for presentations"
  ],
- "directory/topics/press-releases/index.html": [
-  "press releases and pr skills for claude code and codex",
-  "press release agent skills",
-  "press release claude skills",
-  "best press release skills",
-  "press release skills for codex"
- ],
  "directory/topics/product-descriptions/index.html": [
   "product descriptions skills for claude code and codex",
   "product description and listing agent skills",
@@ -13355,13 +13320,6 @@
   "best serverless skills",
   "serverless skills for codex"
  ],
- "directory/topics/shopify-ecommerce-dev/index.html": [
-  "shopify and e-commerce development skills for claude code and codex",
-  "Shopify and e-commerce development agent skills",
-  "Shopify and e-commerce development claude skills",
-  "best Shopify and e-commerce development skills",
-  "Shopify and e-commerce development skills for codex"
- ],
  "directory/topics/short-form-clips/index.html": [
   "short-form clips and reels skills for claude code and codex",
   "short-form video agent skills",
@@ -13396,13 +13354,6 @@
   "social media claude skills",
   "best social media skills",
   "social media skills for codex"
- ],
- "directory/topics/sound-effects/index.html": [
-  "sound effects skills for claude code and codex",
-  "sound effect agent skills",
-  "sound effect claude skills",
-  "best sound effect skills",
-  "sound effect skills for codex"
  ],
  "directory/topics/speech-to-text/index.html": [
   "transcription and speech to text skills for claude code and codex",
@@ -13600,27 +13551,6 @@
   "video analysis claude skills",
   "best video analysis skills",
   "video analysis skills for codex"
- ],
- "directory/topics/voice-agents/index.html": [
-  "voice agents skills for claude code and codex",
-  "voice agent agent skills",
-  "voice agent claude skills",
-  "best voice agent skills",
-  "voice agent skills for codex"
- ],
- "directory/topics/voice-cloning/index.html": [
-  "voice cloning and voice changers skills for claude code and codex",
-  "voice cloning agent skills",
-  "voice cloning claude skills",
-  "best voice cloning skills",
-  "voice cloning skills for codex"
- ],
- "directory/topics/vue-nuxt/index.html": [
-  "vue and nuxt skills for claude code and codex",
-  "Vue and Nuxt agent skills",
-  "Vue and Nuxt claude skills",
-  "best Vue and Nuxt skills",
-  "Vue and Nuxt skills for codex"
  ],
  "directory/topics/vulnerability-scanning/index.html": [
   "vulnerability scanning skills for claude code and codex",
