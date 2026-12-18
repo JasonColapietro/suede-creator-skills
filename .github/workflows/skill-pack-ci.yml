@@ -28,9 +28,11 @@ jobs:
     # validator run alone is ~4.9 s. Building the fixture is only ~0.4 s, so
     # there is nothing to win by caching it.
     #
-    # If this starts timing out again, the fix is concurrency - the tests are
-    # independent, each in its own temp dir - not another bump.
-    timeout-minutes: 25
+    # 40 since 2026-12-18: the job was measured at 22 to 23 minutes on a hosted
+    # runner (test:validator-runtime alone took 11) and one run was cancelled
+    # at the 25-minute limit. This buys headroom only. The lasting fix is still
+    # concurrency - the tests are independent, each in its own temp dir.
+    timeout-minutes: 40
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
