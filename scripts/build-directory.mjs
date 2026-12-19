@@ -17,12 +17,15 @@ import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
+import { sourceRoute, sourceLinks } from "./directory/source-routes.mjs";
 import { SCORE_METHOD, qualityScore, scorePoints, letterGrade, listed, qualifies, badgePair, badgeMarkdown, badgeHtml, shieldSvg, listingTarget, promotionActive } from "./directory/badges.mjs";
 import { featuredProjectsHtml, featuredProjects, directoryMembers, directoryMembersHtml, newestPublishedFirst, isPending, pendingStatusHtml } from "./directory/featured.mjs";
 import { parseGuide, renderGuideBody } from "./directory/editorial.mjs";
+import { bestClaudeSkillsMarkdown } from "./directory/best-claude-skills.mjs";
 import { fitSentences } from "./directory/metadata.mjs";
-import { loadTaskConfig, planTasks, planAlternatives, isFirstParty, withArticle, TASK_GATE } from "./directory/task-pages.mjs";
-import { loadTopicConfig, planTopics, topicsBySkill, similarByTopic, TOPIC_GATE } from "./directory/topics.mjs";
+import { loadBreakoutHistory, ARCHIVE_PATH as RISING_ARCHIVE_PATH } from "./directory/rising-archive.mjs";
+import { loadTaskConfig, planTasks, planAlternatives, resolveTaskOwners, isFirstParty, withArticle, TASK_GATE, PER_REPO_MAX } from "./directory/task-pages.mjs";
+import { loadTopicConfig, planTopics, topicsBySkill, similarByTopic, TOPIC_GATE, TOPIC_SMALL_MAX, RELATED_TOPICS_MAX } from "./directory/topics.mjs";
 import { LANES, FLAGS, laneById, flagById, costLane, skillFlags, planFacets } from "./directory/facets.mjs";
 import { loadListedSince, applyListedSince, serializeLedger, isNewListing, isRecentlyUpdated, NEW_DAYS } from "./directory/listed-since.mjs";
 import { validateInstalls } from "./directory/installs.mjs";
@@ -45,6 +48,7 @@ const FULL_TABLE_ROWS = 100;
 
 const datasetBytes = fs.readFileSync(path.join(repoRoot, "directory", "skills.json"));
 const data = JSON.parse(datasetBytes.toString("utf8"));
+const resolveSourceLinks = sourceLinks(data.repos);
 const snapshot = { date: data.generated, sha256: createHash("sha256").update(datasetBytes).digest("hex") };
 if (!/^[a-f0-9]{32}$/.test(data.snapshot_id || "")) throw new Error("skills.json: missing refresh snapshot_id");
 // A scoped reassessment replaces one accepted listing in memory. Keep the
@@ -91,6 +95,8 @@ if (fs.existsSync(listingUpdatesPath)) {
 const categories = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "categories.json"), "utf8"));
 const GROWTH_FILE = path.join(repoRoot, 'directory/growth/full-pages.json');
 const GROWTH = fs.existsSync(GROWTH_FILE) ? JSON.parse(fs.readFileSync(GROWTH_FILE, 'utf8')) : null;
+// The Rising Skills archive exists only when growth.mjs has recorded weeks to render; link to it only then.
+const RISING_ARCHIVE = GROWTH && loadBreakoutHistory(repoRoot).length ? RISING_ARCHIVE_PATH : null;
 const FULL_PAGES = new Set(GROWTH?.skills || []);
 const NEWSLETTER_FILE = path.join(repoRoot, 'directory/growth/newsletter.json');
 const NEWSLETTER = fs.existsSync(NEWSLETTER_FILE) ? JSON.parse(fs.readFileSync(NEWSLETTER_FILE, 'utf8')) : { signup_url: null };
@@ -113,7 +119,7 @@ PROMOTION.copy = {
 };
 for (const k of ["offer_long", "partners_intro", "button"]) if (typeof PROMOTION.copy[k] !== "string" || !PROMOTION.copy[k].trim() || /—/.test(PROMOTION.copy[k])) throw new Error(`promotion.json: copy.${k} must be text without an em dash`);
 if (PROMOTION.ends_at !== null && (!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$/.test(PROMOTION.ends_at) || !Number.isFinite(Date.parse(PROMOTION.ends_at)))) throw new Error("promotion.json: ends_at must be null or a UTC timestamp");
-if (SCORE_METHOD !== "graded-v2" || data.score_method !== SCORE_METHOD || CHECKS.map((c) => c.id).join() !== "frontmatter,name_format,name_matches_folder,description_length,description_trigger,concise_body,license,maintained") throw new Error("Unsupported directory score method");
+if (SCORE_METHOD !== "graded-v3" || data.score_method !== SCORE_METHOD || CHECKS.map((c) => c.id).join() !== "frontmatter,name_format,name_matches_folder,description_length,description_trigger,concise_body,license,maintained") throw new Error("Unsupported directory score method");
 const NOTES = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "notes.json"), "utf8"));
 const REPO_GUIDES = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "repository-guides.json"), "utf8"));
 for (const [repo, guide] of Object.entries(REPO_GUIDES)) {
@@ -172,7 +178,9 @@ const EDITORIAL_PAGES = (() => {
     if (g.title.length > 60) throw new Error(`pages.json: ${g.id} title over 60 characters`);
     if (g.meta_description.length < 70 || g.meta_description.length > 160) throw new Error(`pages.json: ${g.id} meta_description must be 70–160 characters`);
     if (!/^\d{4}-\d\d-\d\d$/.test(g.date_modified) || (g.status === "published" && !/^\d{4}-\d\d-\d\d$/.test(g.date_published || ""))) throw new Error(`pages.json: ${g.id} needs ISO dates once published`);
-    g.markdown = fs.readFileSync(path.join(repoRoot, g.source), "utf8");
+    // A guide with a `generator` is built from the dataset and written to its
+    // `source` file just before the guides render (see GUIDE_GENERATORS).
+    if (!g.generator) g.markdown = fs.readFileSync(path.join(repoRoot, g.source), "utf8");
   }
   return m;
 })();
@@ -186,7 +194,7 @@ const PERSON_ID = "https://suedeai.ai/founder#person";
 const ORGANIZATION = {
   "alternateName": ["Suede Labs AI","Suede Labs","Suede AI"],
   "parentOrganization": {"@type":"Organization","@id":"https://jcinvestmentgroup.ventures/#organization","name":"JC Investment Group LLC","url":"https://jcinvestmentgroup.ventures/"},
-  "address": {"@type":"PostalAddress","streetAddress":"138 Victorian Lane","addressLocality":"Jupiter","addressRegion":"FL","postalCode":"33458","addressCountry":"US"},
+  "address": {"@type":"PostalAddress","addressLocality":"Jupiter","addressRegion":"FL","addressCountry":"US"},
   "hasMerchantReturnPolicy": {"@type":"MerchantReturnPolicy","@id":"https://suedeai.ai/terms#money-back-policy","name":"90-day money-back policy","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":90,"returnFees":"https://schema.org/FreeReturn","refundType":"https://schema.org/FullRefund","merchantReturnLink":"https://suedeai.ai/terms#money-back-policy"},
 
   "@type": "Organization",
@@ -214,12 +222,13 @@ const ORGANIZATION = {
 // linked as publisher or parent. Keep the IDs used by their canonical sites.
 const RELATED_ENTITIES = [
   {
+    // suedeai.app is the Studio's home (owner decision, 2026-12-03); its
+    // entity ID and url match the node Agent Studio publishes itself.
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "@id": "https://agents.suedeai.ai/#app",
+    "@id": "https://suedeai.app/#app",
     name: "Suede Agent Studio",
-    url: "https://agents.suedeai.ai",
-    sameAs: ["https://suedeai.app/"],
+    url: "https://suedeai.app",
     applicationCategory: "DeveloperApplication",
     operatingSystem: "Web",
     publisher: { "@id": ORG_ID },
@@ -257,12 +266,10 @@ const PERSON = {
     "https://johnnysuede.com",
   ],
 };
-const PUBLISHER_REF = {
-  "alternateName": ["Suede Labs AI","Suede Labs","Suede AI"],
-  "parentOrganization": {"@type":"Organization","@id":"https://jcinvestmentgroup.ventures/#organization","name":"JC Investment Group LLC","url":"https://jcinvestmentgroup.ventures/"},
-  "address": {"@type":"PostalAddress","streetAddress":"138 Victorian Lane","addressLocality":"Jupiter","addressRegion":"FL","postalCode":"33458","addressCountry":"US"},
-  "hasMerchantReturnPolicy": {"@type":"MerchantReturnPolicy","@id":"https://suedeai.ai/terms#money-back-policy","name":"90-day money-back policy","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":90,"returnFees":"https://schema.org/FreeReturn","refundType":"https://schema.org/FullRefund","merchantReturnLink":"https://suedeai.ai/terms#money-back-policy"},
- "@type": "Organization", "@id": ORG_ID, name: "Suede", url: "https://suedeai.ai" };
+// Pages name the company by @id with the two fields that keep the reference
+// readable on its own. The full Organization node (address, return policy,
+// sameAs) is declared once, on the directory home page.
+const PUBLISHER_REF = { "@type": "Organization", "@id": ORG_ID, name: "Suede", url: "https://suedeai.ai" };
 // Pages other than the hub describe the directory they belong to in full, so
 // the reference never dangles on a page that does not define it.
 const DIRECTORY_REF = { "@type": "CollectionPage", "@id": `${DIR_URL}#directory`, name: SITE_NAME, url: DIR_URL };
@@ -272,25 +279,25 @@ for (const c of categories) {
   if (c.meta.length > 160) throw new Error(`categories.json: meta over 160 characters for ${c.slug}`);
 }
 
-// The graded-v2 rubric, component by component, so a skill page can show
+// The graded-v3 rubric, component by component, so a skill page can show
 // where each point came from. badges.mjs owns the points; the build fails if
 // they ever sum to anything other than the published score.
 const SCORE_CAP = 99;
 const RUBRIC_MAX = 100;
 const RUBRIC = [
-  { id: "structure", label: "Structural checks", max: 56, rule: "8 points for each of the seven graded checks" },
-  { id: "description_length", label: "Description length", max: 5, rule: "5 for 150–600 characters; 3 for 100–900; 1 for 50–1,024" },
-  { id: "boundary", label: "Boundary clause", max: 4, rule: "4 when the description says when not to use the skill (“Not for …”, “Do not use …”, “Use … instead”)" },
-  { id: "example", label: "Example request", max: 3, rule: "3 when the description quotes an example request (3–60 characters in quotation marks)" },
-  { id: "depth", label: "Instruction depth", max: 7, rule: "7 for a SKILL.md body of 500–3,000 words; 4 for 250–4,500; 1 for 100 or more" },
-  { id: "references", label: "Reference files", max: 3, rule: "3 when the skill folder ships a references/, reference/ or docs/ folder" },
-  { id: "scripts", label: "Bundled scripts", max: 2, rule: "2 when the skill folder ships a scripts/ folder" },
-  { id: "recency", label: "Recent maintenance", max: 9, rule: "9 for a repository commit within 30 days of the snapshot; 6 within 90; 3 within 180; 1 within 365" },
-  { id: "adoption", label: "Curated-list citations", max: 7, rule: "7 for a repository cited by four or more curated lists; 4 for three; 3 for two; 1 for one" },
-  { id: "allowed_tools", label: "Tool permissions declared", max: 2, rule: "2 when the frontmatter declares allowed-tools" },
-  { id: "compatibility", label: "Compatibility declared", max: 2, rule: "2 when the frontmatter declares compatibility" },
+  { id: "structure", label: "Structural checks", max: 67, rule: "18 for valid frontmatter, plus 7 for each of the seven graded checks" },
+  { id: "description_length", label: "Description length", max: 5, rule: "5 for 50–1,024 characters; 3 for 20 or more" },
+  { id: "boundary", label: "Boundary clause", max: 3, rule: "3 when the description says when not to use the skill (“Not for …”, “Do not use …”, “Use … instead”)" },
+  { id: "example", label: "Example request", max: 2, rule: "2 when the description quotes an example request (3–60 characters in quotation marks)" },
+  { id: "depth", label: "Instruction depth", max: 7, rule: "7 for a SKILL.md body of 100 words or more; 3 below that" },
+  { id: "references", label: "Reference files", max: 1, rule: "1 when the skill folder ships a references/, reference/ or docs/ folder" },
+  { id: "scripts", label: "Bundled scripts", max: 1, rule: "1 when the skill folder ships a scripts/ folder" },
+  { id: "recency", label: "Recent maintenance", max: 8, rule: "8 for a repository commit within 90 days of the snapshot; 6 within 365; 4 otherwise" },
+  { id: "adoption", label: "Curated-list citations", max: 4, rule: "4 for a repository cited by a curated list; 2 otherwise" },
+  { id: "allowed_tools", label: "Tool permissions declared", max: 1, rule: "1 when the frontmatter declares allowed-tools" },
+  { id: "compatibility", label: "Compatibility declared", max: 1, rule: "1 when the frontmatter declares compatibility" },
 ];
-if (RUBRIC.reduce((n, r) => n + r.max, 0) !== RUBRIC_MAX) throw new Error("graded-v2 rubric must total 100 points");
+if (RUBRIC.reduce((n, r) => n + r.max, 0) !== RUBRIC_MAX) throw new Error("graded-v3 rubric must total 100 points");
 function scoreParts(c, repo, generated) {
   const points = scorePoints(c, repo, generated);
   return RUBRIC.map((r) => ({ id: r.id, label: r.label, max: r.max, points: points[r.id] }));
@@ -315,7 +322,9 @@ data.skills = data.skills.map((base) => {
   const repoSlug = `${slugify(owner)}/${slugify(name)}`;
   const tree = c.dir === "." ? "" : `${c.dir}/`;
   const branch = sourceReview?.branch || meta.branch;
-  const sourceRef = sourceReview?.revision || meta.branch;
+  const route = sourceRoute(c, sourceReview?.revision || meta.commit_sha);
+  // Evidence and license links always describe the scored folder.
+  const sourceRef = sourceReview?.revision || (route ? meta.commit_sha : meta.branch);
   const blob = (p) => `https://github.com/${c.repo}/blob/${sourceRef}/${p}`;
   return {
     ...c,
@@ -335,6 +344,7 @@ data.skills = data.skills.map((base) => {
     license_url: c.license_evidence?.length > 1 ? `https://github.com/${c.repo}/tree/${sourceRef}/${c.license_file}` : c.license_file ? blob(c.license_file) : blob(`${tree}SKILL.md`),
     branch,
     source_ref: sourceRef,
+    route,
     commit_date: sourceReview?.commitDate || meta.commit_date,
     assessment_date: sourceReview?.assessmentDate || meta.assessment_date || null,
     lists: meta.lists,
@@ -544,7 +554,20 @@ const TASKS = TASK_PLAN.filter((t) => t.published);
 const ALTERNATIVES = planAlternatives(TASK_PLAN);
 for (const t of TASKS) if (t.rows.some(isFirstParty)) throw new Error(`task ${t.job.id}: a Suede skill reached a ranking`);
 for (const a of ALTERNATIVES) if (isFirstParty(a.s) || a.peers.some(isFirstParty)) throw new Error(`alternatives for ${a.s.id}: a Suede skill reached a ranking`);
-const taskPath = (t) => `${TASKS_PATH}${t.job.id}/`;
+// One page per search intent: a task whose skills a topic page already lists
+// is consolidated into that topic (the `owner` field in task-pages.json; the
+// rule is TASK_OWNER_RULE in scripts/directory/task-pages.mjs). Its ranked
+// shortlist renders on the topic page under #shortlist, /for/<id>/ becomes a
+// permanent redirect (vercel.json, plus a noindex stub for static hosts), and
+// taskPath/taskHref send every internal link to the owner. TASK_OWNERS is
+// filled once the topics are planned, below.
+const TASK_OWNERS = new Map();
+const SHORTLIST_ID = "shortlist";
+const taskOwner = (t) => TASK_OWNERS.get(t.job.id) || null;
+const taskOwnPath = (t) => `${TASKS_PATH}${t.job.id}/`;
+const taskPath = (t) => (taskOwner(t) ? `${TOPICS_PATH}${taskOwner(t).topic.id}/` : taskOwnPath(t));
+// A link to a task's shortlist: the task page, or the section on its owner.
+const taskHref = (here, t) => `${rel(here, taskPath(t))}${taskOwner(t) ? `#${SHORTLIST_ID}` : ""}`;
 const altPath = (s) => `${skillPath(s)}alternatives/`;
 // The task pages whose table lists a skill, and the alternatives page for it.
 const tasksBySkill = new Map();
@@ -589,6 +612,8 @@ const TOPIC_CONFIG = loadTopicConfig(path.join(repoRoot, "directory", "topics.js
 const TOPIC_PLAN = planTopics(TOPIC_CONFIG, data.skills);
 const TOPICS = TOPIC_PLAN.topics.filter((t) => t.published);
 const TOPICS_BY_SKILL = topicsBySkill(TOPIC_PLAN);
+for (const [id, topic] of resolveTaskOwners(TASKS, TOPIC_PLAN.topics)) TASK_OWNERS.set(id, topic);
+const OWNED_TASK = new Map(TASKS.filter(taskOwner).map((t) => [taskOwner(t).topic.id, t]));
 const topicPath = (t) => `${TOPICS_PATH}${t.topic.id}/`;
 const groupById = new Map(TOPIC_CONFIG.groups.map((g) => [g.id, g]));
 const FACETS = planFacets(data.skills);
@@ -839,6 +864,20 @@ ${FOOTER_LINKS.map(([p, label]) => `            <a href="${rel(here, p)}">${labe
             <a href="https://suedeai.ai/privacy" target="_blank" rel="noopener">Privacy</a>
             <span class="footer-divider" aria-hidden="true">|</span>
             <a href="https://suedeai.ai/contact" target="_blank" rel="noopener">Contact</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://companies.suedeai.app/" target="_blank" rel="noopener">AI companies</a>
           </div>
         </div>
       </div>
@@ -934,15 +973,47 @@ ${nav(here, absolute)}
 ${here === "directory/" ? "" : kindBar(here, absolute)}
     <main id="main" tabindex="-1" class="shell directory">
 ${h1Html}
-${body}${!canonical || body.includes(" data-share") ? "" : `\n${shareRow(here, shareText(title))}`}
+${resolveSourceLinks(body)}${!canonical || body.includes(" data-share") ? "" : `\n${shareRow(here, shareText(title))}`}
 ${GROWTH && (here === "directory/" || here === "directory/top/" || here === "directory/check/" || here.startsWith("directory/topics/") || categories.some(c => here === `directory/${c.slug}/`)) ? `<section class="panel" aria-labelledby="rising-signup"><h2 id="rising-signup">Find your next useful skill</h2><p>Explore Rising Skills with quality scores and source reports, or search from inside your agent.</p><p>${NEWSLETTER.signup_url ? `<a class="button" href="${esc(NEWSLETTER.signup_url)}">Get Rising Skills by email</a> · ` : ""}<a href="${rel(here, 'directory/rising/')}">Read Rising Skills</a> · <a href="${rel(here, 'directory/finder/')}">Install the finder</a> · <a href="${rel(here, 'directory/state-of-agent-skills/')}">State of Agent Skills</a></p></section>` : ""}
-${STAR_PAGES.has(here) ? starPanel() : ""}
+${AGENT_LINK_PAGES.has(here) ? agentsPanel(here) : ""}${RISING_WEEK_PAGES.has(here) ? risingWeeksPanel(here) : ""}${STAR_PAGES.has(here) ? starPanel() : ""}
     </main>
 ${footer(here, footerNote, absolute)}
 ${NAV_SCRIPT}
   </body>
 </html>
 `;
+}
+
+// Hub pages that link each rated agent page and each recorded week of the
+// trending-repos archive, so those pages are reachable from more than their
+// own index.
+let AGENT_PRODUCTS = [];
+let AGENT_UNGRADED = 0;
+const AGENT_LINK_PAGES = new Set(["directory/compare/", "directory/top/", "directory/ai-agents-llm/", "directory/publishers/", "directory/stacks/", "directory/trust/"]);
+function agentsPanel(here) {
+  if (!AGENT_PRODUCTS.length) return "";
+  return `      <section class="panel" id="rated-agents" aria-labelledby="rated-agents-title">
+        <h2 id="rated-agents-title">AI agents with evidence ratings</h2>
+        <p class="muted">The Agents catalog rates each product's documentation, repository evidence and hosted disclosures out of 10, edition by edition.</p>
+        <div class="links">
+${AGENT_PRODUCTS.map((p) => `          <a class="link-row" href="${rel(here, `directory/agents/${p.id}/`)}"><b>${esc(p.name)}</b><span>${esc(trimTo(p.summary, 110))}</span></a>`).join("\n")}${AGENT_UNGRADED ? `\n          <a class="link-row" href="${rel(here, "directory/agents/ungraded/")}"><b>Ungraded agents</b><span>${plural(AGENT_UNGRADED, "agent")} with official sources</span></a>` : ""}
+        </div>
+        <p><a href="${rel(here, "directory/agents/")}">Browse all agents</a> &middot; <a href="${rel(here, "directory/agents/methodology/")}">How agents are rated</a></p>
+      </section>\n`;
+}
+const RISING_WEEKS = RISING_ARCHIVE ? loadBreakoutHistory(repoRoot) : [];
+const RISING_WEEK_PAGES = new Set(["directory/rising/", "directory/new/", "directory/top/", "directory/state-of-agent-skills/", "directory/finder/"]);
+function risingWeeksPanel(here) {
+  if (!RISING_WEEKS.length) return "";
+  const day = (iso) => longDate(iso).replace(/, \d{4}$/, "");
+  return `      <section class="panel" id="trending-weeks" aria-labelledby="trending-weeks-title">
+        <h2 id="trending-weeks-title">Trending GitHub repos for AI agents, by week</h2>
+        <p class="muted">New repositories for AI agents, ranked by GitHub stars on the date each week was recorded.</p>
+        <div class="links">
+${RISING_WEEKS.map((w) => `          <a class="link-row" href="${rel(here, `${RISING_ARCHIVE}${w.date}/`)}"><b>${esc(day(w.since))} to ${esc(longDate(w.date))}</b><span>${esc(w.repos.slice(0, 2).map((r) => `${r.repo} (${fmt(r.stars)} stars)`).join(", "))}</span></a>`).join("\n")}
+        </div>
+        <p><a href="${rel(here, RISING_ARCHIVE)}">Open the weekly archive</a></p>
+      </section>\n`;
 }
 
 function crumbs(here, items) {
@@ -1292,8 +1363,8 @@ function reportPanel(here, s) {
           <p class="report-kicker">Report snapshot · <time datetime="${snapshot.date}">${longDate(snapshot.date)}</time> · ${SCORE_METHOD}</p>
           <p>The rubric totals 100 points; published scores are capped at 99. Security scan: not scanned.</p>
           <p class="muted">Source revision: ${report.source.revision ? `<a href="${esc(report.source.skill_md_url)}" target="_blank" rel="noopener"><code>${report.source.revision.slice(0, 12)}</code></a>` : "not recorded in this snapshot"}. Report version <code>${report.report_version.slice(0, 12)}</code>. Badge URLs follow the latest listing; save the report to keep this version.</p>
-          <p class="report-actions">${reportLinks(here, s)}</p>
-          ${open.length ? `<h3>What to review next</h3><ul>${open.map((p) => `<li><b>${esc(p.label)}</b>: ${p.points} of ${p.max} points. ${esc(RUBRIC.find((r) => r.id === p.id).rule)}.</li>`).join("")}</ul><p class="muted">Add declarations and bundled files when they describe the skill’s actual needs. Update the source, then request a fresh review with the changed commit or PR.</p>` : ""}
+          <p class="report-actions">${reportLinks(here, s)}</p>${open.length ? `
+          <h3>What to review next</h3><ul>${open.map((p) => `<li><b>${esc(p.label)}</b>: ${p.points} of ${p.max} points. ${esc(RUBRIC.find((r) => r.id === p.id).rule)}.</li>`).join("")}</ul><p class="muted">Add declarations and bundled files when they describe the skill’s actual needs. Update the source, then request a fresh review with the changed commit or PR.</p>` : ""}
         </div>`;
 }
 
@@ -1313,12 +1384,14 @@ ${lanes.length > 1 ? `          <fieldset class="facet-chips" data-facet-for="${
 
 function skillRow(here, s, { showRepo, showLicense = false }) {
   const cat = catBySlug.get(s.category);
-  const nameCell = (s.featured || s.full_page)
-    ? `<a href="${rel(here, skillPath(s))}">${esc(displayName(s))}</a>`
-    : `<a href="${esc(s.folder_url)}" target="_blank" rel="noopener">${esc(displayName(s))}</a>`;
-  const desc = s.featured ? s.summary : trimTo(s.description, 150);
   const r = repos.get(s.repo_slug);
   const repoTarget = r.hasPage ? `${rel(here, r.target)}#${esc(s.slug)}` : null;
+  const nameCell = (s.featured || s.full_page)
+    ? `<a href="${rel(here, skillPath(s))}">${esc(displayName(s))}</a>`
+    : s.route?.kind === "unavailable"
+      ? `<a href="${showRepo && repoTarget ? repoTarget : rel(here, skillPath(s) + "report.json")}">${esc(displayName(s))}</a>`
+      : `<a href="${esc(s.folder_url)}" target="_blank" rel="noopener">${esc(displayName(s))}</a>`;
+  const desc = s.featured ? s.summary : trimTo(s.description, 150);
   const second = showRepo
     ? repoTarget
       ? `<a href="${repoTarget}">${esc(s.repo)}</a>`
@@ -1333,10 +1406,11 @@ function skillRow(here, s, { showRepo, showLicense = false }) {
         ? `<p><a href="${rel(here, skillPath(s))}#badge">Get badges</a></p>`
         : `<details class="row-badges"><summary>Get badges</summary>${qualityBadgeContent(s, `-${s.slug}`)}</details>`;
   const report = showRepo ? "" : `<p class="row-report">${reportLinks(here, s)}</p>`;
+  const source = !showRepo && !s.featured && !s.full_page && s.route ? collectionSource(here, s) : "";
   const note = NOTES[s.id];
   const assessed = s.assessment_date ? `<p class="muted">Source assessed ${esc(longDate(s.assessment_date))}.</p>` : "";
   const notice = note?.notice ? `<p class="muted">${esc(note.notice)} <a href="${esc(note.source)}" target="_blank" rel="noopener">Service and data terms</a>.</p>` : "";
-  return `            <tr${id} ${rowData(s)}><td class="name">${nameCell} ${gradeChip(s)}</td><td class="meta">${second}</td><td class="desc">${badges}${esc(desc)}${assessed}${notice}${report}</td></tr>`;
+  return `            <tr${id} ${rowData(s)}><td class="name">${nameCell} ${gradeChip(s)}</td><td class="meta">${second}</td><td class="desc">${badges}${esc(desc)}${assessed}${notice}${source}${report}</td></tr>`;
 }
 
 function skillTable(here, rows, { id, showRepo, caption, showLicense = false }) {
@@ -1412,7 +1486,13 @@ const skillTitle = (s) => SKILL_TITLES.get(s.id);
 
 const META_MAX = 155;
 const META_MIN = 70;
+// A description that leaves room in the snippet adds the listing's score.
 function skillDescription(s, withName) {
+  const d = skillDescriptionBase(s, withName);
+  const scored = `${d} Scores ${s.score}/100 on the Suede Skill Check.`;
+  return d.length < 110 && !d.endsWith("…") && scored.length <= META_MAX ? scored : d;
+}
+function skillDescriptionBase(s, withName) {
   const credit = /^See /.test(s.license) ? `${s.repo}` : `${s.repo}, ${s.license}`;
   const tail = ` From ${credit}.`;
   const head = withName ? `${displayName(s)}: ` : "";
@@ -1448,6 +1528,40 @@ const descriptionNeedsName = new Set();
   for (const ids of seen.values()) if (ids.length > 1) ids.forEach((id) => descriptionNeedsName.add(id));
 }
 
+function licenseItem(s) {
+  const lic = `<a href="${esc(s.license_url)}" target="_blank" rel="noopener">${esc(s.license)}</a>`;
+  return {
+    open: `<b>License:</b> ${lic}, an open-source or open-content license.`,
+    noncommercial: `<b>License:</b> ${lic}, which allows non-commercial use only.`,
+    restricted: `<b>License:</b> ${lic}. Its terms restrict copying the files; read them before you use the skill.`,
+    unknown: `<b>License:</b> ${lic}. Read the terms before you reuse the files.`,
+  }[licenseKind(s)];
+}
+
+// "Before you install" for a compact listing. Where the dataset holds the
+// skill's install record the full panel is used; otherwise the panel states
+// only what the snapshot recorded: the folder's size and kinds of files, the
+// permissions and compatibility the frontmatter declares, and the license.
+function beforeInstallCompact(s) {
+  if (s.install) return beforeInstall(s);
+  const kinds = [s.has_references && "references", s.has_scripts && "scripts", s.has_assets && "assets or templates"].filter(Boolean);
+  const items = [
+    `<b>Files in the skill folder:</b> ${plural(s.file_count, "file")}${kinds.length ? `, including ${kinds.join(", ")}` : ""}. SKILL.md runs ${plural(s.body_lines, "line")} and ${plural(s.body_words, "word")}.`,
+    s.has_scripts ? `<b>Bundled scripts:</b> the folder ships a <code>scripts/</code> folder. Your agent may run those files, so read them first.` : "",
+    s.allowed_tools ? `<b>Tool permissions requested:</b> <code>${esc(trimTo(s.allowed_tools, 160))}</code> (the <code>allowed-tools</code> field of SKILL.md).` : "",
+    s.compatibility ? `<b>Compatibility, from SKILL.md:</b> ${esc(trimTo(s.compatibility, 200))}` : "",
+    licenseItem(s),
+    `<b>Security scan:</b> not scanned by the directory. Read SKILL.md and any scripts before you install.`,
+  ].filter(Boolean);
+  return `      <section class="panel" aria-labelledby="before-title">
+        <h2 id="before-title">Before you install</h2>
+        <p class="muted">From the skill's published files in the directory's ${longDate(s.assessment_date || data.generated)} ${s.assessment_date ? "assessment" : "snapshot"}: what ships with it, the permissions it declares and the terms it is published under.</p>
+        <ul class="before-list">
+${items.map((x) => `          <li>${x}</li>`).join("\n")}
+        </ul>
+      </section>`;
+}
+
 function beforeInstall(s) {
   const i = s.install || { langs: {}, env_read: [], env_docs: [], net: false, hosts: [], mcp: false, mcp_tools: [] };
   const langs = Object.entries(i.langs || {});
@@ -1479,16 +1593,7 @@ function beforeInstall(s) {
   if (s.allowed_tools) {
     items.push(`<b>Tool permissions requested:</b> <code>${esc(trimTo(s.allowed_tools, 160))}</code> (the <code>allowed-tools</code> field of SKILL.md).`);
   }
-  const kind = licenseKind(s);
-  const lic = `<a href="${esc(s.license_url)}" target="_blank" rel="noopener">${esc(s.license)}</a>`;
-  items.push(
-    {
-      open: `<b>License:</b> ${lic}, an open-source or open-content license.`,
-      noncommercial: `<b>License:</b> ${lic}, which allows non-commercial use only.`,
-      restricted: `<b>License:</b> ${lic}. Its terms restrict copying the files; read them before you use the skill.`,
-      unknown: `<b>License:</b> ${lic}. Read the terms before you reuse the files.`,
-    }[kind]
-  );
+  items.push(licenseItem(s));
   return `      <section class="panel" aria-labelledby="before-title">
         <h2 id="before-title">Before you install</h2>
         <p class="muted">Read from the skill's files at the directory's ${longDate(s.assessment_date || data.generated)} assessment: what ships with it, what its code reads, and the terms it is published under.</p>
@@ -1500,7 +1605,45 @@ ${items.map((t) => `          <li>${t}</li>`).join("\n")}
 
 const shq = (v) => (/^[\w./@:+-]+$/.test(v) ? v : `'${String(v).replace(/'/g, "'\\''")}'`);
 // The GitHub URL of a skill folder, as the skills CLI takes it.
-const skillTreeUrl = (s) => (s.dir === "." ? (s.branch === "main" ? `https://github.com/${s.repo}` : `https://github.com/${s.repo}/tree/${s.branch}`) : `https://github.com/${s.repo}/tree/${s.branch}/${s.dir}`);
+const skillTreeUrl = (s) => s.route?.dir ? s.route.url : (s.dir === "." ? (s.branch === "main" ? `https://github.com/${s.repo}` : `https://github.com/${s.repo}/tree/${s.branch}`) : `https://github.com/${s.repo}/tree/${s.branch}/${s.dir}`);
+
+const sourceOnly = s => Boolean(s.route && !s.route.dir);
+const canInstall = s => !sourceOnly(s) && licenseKind(s) !== "restricted";
+const installCommand = s => canInstall(s) ? `npx skills add ${shq(skillTreeUrl(s))}` : null;
+
+// A search result can land directly on a table row. Keep the source update
+// and any current command at that anchor, even outside the collection picks.
+function collectionSource(here, s) {
+  const summary = {
+    moved: "Show the new folder and install command",
+    replacement: "See the publisher’s replacement",
+    historical: "Check the archived source",
+    retired: "See the retirement notice",
+    unavailable: "Repository unavailable · View details",
+    legacy: "Check the legacy version",
+  }[s.route.kind];
+  const command = installCommand(s);
+  const snippet = command ? codeBlock({ label: "Install " + esc(displayName(s)), key: "row-install-" + esc(s.slug) }, command) : "";
+  return `<details class="row-source check-details"><summary>${esc(summary)}</summary>${sourceNotice(here, s, true)}${snippet}</details>`;
+}
+
+function sourceNotice(here, s, inRow = false) {
+  const route = s.route;
+  if (!route) return "";
+  const links = [];
+  if (route.url) links.push(`<a href="${esc(route.url)}">${esc(route.label)}</a>`);
+  if (route.evidence) links.push(`<a href="${esc(route.evidence)}">Publisher’s migration notes</a>`);
+  if (route.successor) {
+    const target = data.skills.find(t => t.repo === s.repo && t.slug === route.successor);
+    if (target && (target.featured || target.full_page)) {
+      links.push(`<a href="${rel(here, skillPath(target))}">Read the ${esc(displayName(target))} review</a>`);
+    }
+  }
+  if (route.kind !== "unavailable") links.push(`<a href="${esc(s.skill_md_url)}">Read the assessed version</a>`);
+  else if (!inRow) links.push(`<a href="${rel(here, skillPath(s) + "report.json")}">Read the archived report</a>`);
+  return `<p class="source-update"><strong>Source update</strong> · ${esc(route.text)} The score and license apply to the reviewed version.</p>
+        ${links.length ? `<p>${links.join(" · ")}</p>` : ""}`.trimEnd();
+}
 
 function codeBlock(id, text) {
   return `        <div class="snippet">
@@ -1510,6 +1653,10 @@ function codeBlock(id, text) {
 }
 
 function installSection(here, s) {
+  if (sourceOnly(s)) return `      <section class="panel" aria-labelledby="install-title">
+        <h2 id="install-title">Source and setup for ${esc(displayName(s))}</h2>
+        ${sourceNotice(here, s)}
+      </section>`;
   const kind = licenseKind(s);
   const who = publisherName(s.owner, s.official);
   if (kind === "restricted") {
@@ -1535,7 +1682,7 @@ rm -rf .claude/skills/${shq(s.name)}/.git`
       : `tmp="$(mktemp -d)"
 git clone --depth 1${s.branch === "main" ? "" : ` --branch ${shq(s.branch)}`} https://github.com/${s.repo}.git "$tmp/repo"
 mkdir -p .claude/skills
-cp -R "$tmp/repo/"${shq(s.dir)} .claude/skills/
+cp -R "$tmp/repo/"${shq(s.route?.dir || s.dir)} .claude/skills/
 rm -rf "$tmp"`;
   // Codex reads repository skills from .agents/skills and user skills from
   // ~/.agents/skills (developers.openai.com/codex/skills, checked 2026-10-23).
@@ -1547,7 +1694,7 @@ rm -rf .agents/skills/${shq(s.name)}/.git`
       : `tmp="$(mktemp -d)"
 git clone --depth 1${s.branch === "main" ? "" : ` --branch ${shq(s.branch)}`} https://github.com/${s.repo}.git "$tmp/repo"
 mkdir -p .agents/skills
-cp -R "$tmp/repo/"${shq(s.dir)} .agents/skills/
+cp -R "$tmp/repo/"${shq(s.route?.dir || s.dir)} .agents/skills/
 rm -rf "$tmp"`;
   const note =
     kind === "noncommercial"
@@ -1559,7 +1706,7 @@ rm -rf "$tmp"`;
     : "";
   return `      <section class="panel" aria-labelledby="install-title">
         <h2 id="install-title">Install ${esc(displayName(s))}</h2>
-${prerequisites}        <p>The skills CLI works with Claude Code, Codex, Cursor and other agents; the other routes copy the folder by hand.</p>
+${s.route ? sourceNotice(here, s) + "\n" : ""}${prerequisites}        <p>The skills CLI works with Claude Code, Codex, Cursor and other agents; the other routes copy the folder by hand.</p>
 ${codeBlock({ label: "Skills CLI", key: "install-cli" }, npx)}
 ${codeBlock({ label: "Claude Code, project-level copy", key: "install-claude" }, claude)}
 ${codeBlock({ label: "Codex, project-level copy", key: "install-codex" }, codex)}
@@ -1586,7 +1733,12 @@ function directorySummary(here, s) {
   const cat = catBySlug.get(s.category);
   const name = displayName(s);
   const who = publisherName(s.owner, s.official);
-  const verb = /^[A-Z][a-z]+[^s\W]s\b/.test(s.summary) ? `${name} ${s.summary[0].toLowerCase()}${s.summary.slice(1)}` : `${name}: ${s.summary}`;
+  const kindsOfFiles = [s.has_references && "references", s.has_scripts && "scripts", s.has_assets && "assets or templates"].filter(Boolean);
+  // A compact listing has no curated one-line summary, so its summary opens
+  // with who publishes it and closes with the size of what it ships.
+  const verb = !s.summary ? `${name} is an agent skill from ${who}, published in ${s.repo}`
+    : /^[A-Z][a-z]+[^s\W]s\b/.test(s.summary) ? `${name} ${s.summary[0].toLowerCase()}${s.summary.slice(1)}` : `${name}: ${s.summary}`;
+  const size = s.summary ? "" : ` Its SKILL.md runs ${plural(s.body_lines, "line")} and ${plural(s.body_words, "word")}, and the skill folder holds ${plural(s.file_count, "file")}${kindsOfFiles.length ? `, including ${listPhrase(kindsOfFiles)}` : ""}.`;
   const drivers = fullPointDrivers(s);
   const kind = licenseKind(s);
   const license = {
@@ -1595,18 +1747,26 @@ function directorySummary(here, s) {
     restricted: `${who} publishes it under its own terms, which restrict copying; the install section shows the publisher's route.`,
     unknown: `${who} publishes it under ${s.license}; read the terms before you reuse the files.`,
   }[kind];
-  const agents = kind === "restricted" ? "" : " It installs in Claude Code, Codex, Cursor and other agents that read the Agent Skills format.";
-  const text = `${ensureSentence(verb)} Listed in ${cat.title}, it is built for Claude Code users working on ${cat.lower.replace(/ and creative$/, " and creative work")}. It scores ${s.score}/100, grade ${s.grade}, on the Suede Skill Check${drivers.length ? `, with full points for ${listPhrase(drivers)}` : ""}. ${license}${agents}`;
+  const agents = kind === "restricted" || sourceOnly(s) ? "" : " It installs in Claude Code, Codex, Cursor and other agents that read the Agent Skills format.";
+  const text = `${ensureSentence(verb)} Listed in ${cat.title}, it is built for Claude Code users working on ${cat.lower.replace(/ and creative$/, " and creative work")}. It scores ${s.score}/100, grade ${s.grade}, on the Suede Skill Check${drivers.length ? `, with full points for ${listPhrase(drivers)}` : ""}. ${license}${agents}${size}`;
   const tasks = tasksBySkill.get(s.id) || [];
   const alt = altBySkill.get(s.id);
   const links = [
-    tasks.length ? `<p class="also-ranked">Also ranked in: ${tasks.map((t) => `<a href="${rel(here, taskPath(t))}">Best Claude Code skills for ${esc(t.job.topic)}</a>`).join(" &middot; ")}</p>` : "",
+    tasks.length ? `<p class="also-ranked">Also ranked in: ${tasks.map((t) => `<a href="${taskHref(here, t)}">Best Claude Code skills for ${esc(t.job.topic)}</a>`).join(" &middot; ")}</p>` : "",
     alt ? `<p><a href="${rel(here, altPath(s))}">Compare ${plural(alt.peers.length, "alternative")} to ${esc(displayName(s))}</a></p>` : "",
+    comparisonLinks(here, s),
   ].filter(Boolean).join("\n        ");
   return `      <section class="panel" id="summary" aria-labelledby="summary-title">
         <h2 id="summary-title">Directory summary</h2>
         <p>${esc(text)}</p>${links ? `\n        ${links}` : ""}
       </section>`;
+}
+
+// The saved side-by-side comparisons that include a skill, linked from its page.
+function comparisonLinks(here, s) {
+  const list = COMPARISON_PLAN.filter((p) => p.a.id === s.id || p.b.id === s.id);
+  if (!list.length) return "";
+  return `<p class="also-ranked">Side-by-side comparisons: ${list.map((p) => `<a href="${rel(here, `directory/compare/skills/${p.slug}/`)}">${esc(displayName(s))} vs ${esc(displayName(p.a.id === s.id ? p.b : p.a))}</a>`).join(" &middot; ")}</p>`;
 }
 
 // The score card beside the lead: the number, the grade and a meter.
@@ -1637,23 +1797,17 @@ ${cells.map(([k, v]) => `        <div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).jo
       </dl>`;
 }
 
-function renderSkill(s) {
-  const here = skillPath(s);
+function skillFacts(here, s) {
   const cat = catBySlug.get(s.category);
   const r = repos.get(s.repo_slug);
-  const trail = [["directory/", "Directory"], [catPath(cat.slug), cat.title]];
-  if (r.hasPage) trail.push([r.target, s.repo]);
-  trail.push([null, displayName(s)]);
-  const bc = crumbs(here, trail);
   const kinds = [s.has_references && "references", s.has_scripts && "scripts", s.has_assets && "assets or templates"].filter(Boolean);
-  const fileNames = (s.files_sample || []).filter((f) => !REJECTED.test(f));
-  const heads = (s.headings || []).filter(([, h]) => !REJECTED.test(h));
   const repoCell = r.hasPage
     ? `<a href="${rel(here, r.target)}">${esc(s.repo)}</a> (${plural(r.skills.length, "listed skill")})`
     : `<a href="https://github.com/${esc(s.repo)}" target="_blank" rel="noopener">github.com/${esc(s.repo)}</a>`;
-  const facts = factsTable([
+  return factsTable([
     ["Publisher", `<a href="https://github.com/${esc(s.owner)}" target="_blank" rel="noopener">${esc(publisherName(s.owner, s.official))}</a>${officialTag(s.official)}`],
     ["Repository", repoCell],
+    ["Publisher profile", orgCell(here, s)],
     ["Category", `<a href="${rel(here, catPath(cat.slug))}">${esc(cat.title)}</a>`],
     ["Topics", (TOPICS_BY_SKILL.get(s.id) || []).slice(0, 6).map((t) => `<a href="${rel(here, topicPath(t))}">${esc(t.topic.name)}</a>`).join(", ")],
     ["Cost", `<a href="${rel(here, lanePath(s.lane))}">${esc(laneById.get(s.lane).label)}</a>`],
@@ -1668,6 +1822,19 @@ function renderSkill(s) {
     ["Verified third-party security scan report", "No"],
     ["README badge", s.shielded ? `<a href="#badge">Get the badges for this listing</a>` : `<a href="#badge">Get the listing badge and raise the score</a>`],
   ]);
+}
+
+function renderSkill(s) {
+  const here = skillPath(s);
+  const cat = catBySlug.get(s.category);
+  const r = repos.get(s.repo_slug);
+  const trail = [["directory/", "Directory"], [catPath(cat.slug), cat.title]];
+  if (r.hasPage) trail.push([r.target, s.repo]);
+  trail.push([null, displayName(s)]);
+  const bc = crumbs(here, trail);
+  const fileNames = (s.files_sample || []).filter((f) => !REJECTED.test(f));
+  const heads = (s.headings || []).filter(([, h]) => !REJECTED.test(h));
+  const facts = skillFacts(here, s);
   const authorFacts = factsTable([
     ["Compatibility", s.compatibility ? esc(trimTo(s.compatibility, 200)) : ""],
   ]);
@@ -1681,7 +1848,7 @@ ${heads.map(([lvl, h]) => `          <li class="lvl-${lvl}">${esc(h)}</li>`).joi
     ? `        <h3>Files in the skill folder</h3>
         <ul class="file-list">
 ${fileNames.map((f) => `          <li><code>${esc(f)}</code></li>`).join("\n")}
-        </ul>${s.file_count > fileNames.length ? `\n        <p class="muted">Showing ${fileNames.length} of ${fmt(s.file_count)} files. <a href="${esc(s.folder_url)}" target="_blank" rel="noopener">Browse the folder on GitHub</a>.</p>` : ""}`
+        </ul>${s.file_count > fileNames.length ? `\n        <p class="muted">Showing ${fileNames.length} of ${fmt(s.file_count)} files.${s.route?.kind === "unavailable" ? "" : ` <a href="${esc(s.folder_url)}" target="_blank" rel="noopener">Browse the folder on GitHub</a>.`}</p>` : ""}`
     : "";
   const checks = CHECKS.map((c) => `              <tr><td>${esc(c.label)}</td><td class="${s.checks[c.id] ? "pass" : "miss"}">${s.checks[c.id] ? "Pass" : "Not met"}</td></tr>`).join("\n");
   const rawPoints = s.score_parts.reduce((n, p) => n + p.points, 0);
@@ -1697,7 +1864,7 @@ ${fileNames.map((f) => `          <li><code>${esc(f)}</code></li>`).join("\n")}
       <div class="skill-head">
         <div>
           <p class="lead">${esc(ensureSentence(s.summary))}</p>
-          <div class="skill-actions">${licenseKind(s) !== "restricted" ? `<button type="button" class="button" data-copy-target="install-cli">Copy install command</button> ` : ""}<a class="button secondary" href="${esc(s.folder_url)}" target="_blank" rel="noopener">View on GitHub</a> <a class="button secondary" href="${esc(s.skill_md_url)}" target="_blank" rel="noopener">Read SKILL.md</a> ${saveButton(s)}</div>
+          <div class="skill-actions">${sourceOnly(s) ? `<a class="button" href="#install-title">${s.route.kind === "replacement" ? "See the publisher’s replacement" : "Check source availability"}</a> ` : ""}${canInstall(s) ? `<button type="button" class="button" data-copy-target="install-cli">Copy install command</button> ` : ""}${s.route?.kind === "unavailable" ? "" : `<a class="button secondary" href="${esc(s.folder_url)}" target="_blank" rel="noopener">${s.route ? "View assessed folder" : "View on GitHub"}</a> <a class="button secondary" href="${esc(s.skill_md_url)}" target="_blank" rel="noopener">Read SKILL.md</a>`} ${saveButton(s)}</div>
         </div>
 ${scoreCard(s)}
       </div>
@@ -1712,7 +1879,7 @@ ${beforeInstall(s)}
 ${directorySummary(here, s)}
       <section class="panel" aria-labelledby="author-title">
         <h2 id="author-title">How the author describes it</h2>
-        <blockquote class="author-quote" cite="${esc(s.skill_md_url)}">
+        <blockquote class="author-quote"${s.route?.kind === "unavailable" ? "" : ` cite="${esc(s.skill_md_url)}"`}>
           <p>${esc(s.description)}</p>
         </blockquote>
         <p class="muted">From the <code>description</code> field of <a href="${esc(s.skill_md_url)}" target="_blank" rel="noopener">SKILL.md</a>. Agents read this line to decide when to load the skill.</p>
@@ -1791,9 +1958,9 @@ ${servicesCta("skill", s.category, here, { compact: true, publisher: publisherCl
     "@type": "SoftwareSourceCode",
     name: displayName(s),
     description: `${ensureSentence(s.summary)} Suede Skill Check: ${s.score}/100, grade ${s.grade}. Security scan: not scanned.`,
-    codeRepository: s.folder_url,
+    codeRepository: s.route?.kind === "unavailable" ? undefined : s.folder_url,
     programmingLanguage: "Markdown",
-    license: s.license_url,
+    license: s.route?.kind === "unavailable" ? s.license : s.license_url,
     dateModified: s.commit_date,
     keywords: [cat.title, "Agent Skills", "SKILL.md"],
   };
@@ -1819,7 +1986,7 @@ ${servicesCta("skill", s.category, here, { compact: true, publisher: publisherCl
         description,
         url: url(here),
         dateModified: PAGE_DATE,
-        isPartOf: DIRECTORY_REF, publisher: PUBLISHER_REF,
+        isPartOf: DIRECTORY_SITE, publisher: PUBLISHER_REF,
         breadcrumb: { "@id": `${url(here)}#breadcrumb` },
         mainEntity: code,
       },
@@ -1880,18 +2047,18 @@ function collectionChoice(here, s, index) {
   const license = kind === "noncommercial" ? `${s.license} allows non-commercial use. Read the publisher's terms before using it in a commercial workflow.`
     : kind === "restricted" ? `${s.license} restricts copying. Use the publisher's installation route.`
       : kind === "open" ? `${s.license} governs reuse and modification of these files.` : `Reuse is governed by ${s.license}; read the linked license for the applicable terms.`;
-  const command = kind === "restricted" ? "" : codeBlock({ label: `Select one skill: ${esc(displayName(s))}`, key: `collection-install-${index}` }, `npx skills add ${shq(skillTreeUrl(s))}`);
+  const command = sourceNotice(here, s) + (canInstall(s) ? codeBlock({ label: `Select one skill: ${esc(displayName(s))}`, key: `collection-install-${index}` }, installCommand(s)) : "");
   return `        <article class="collection-choice" id="choice-${esc(s.slug)}">
           <h3>${esc(displayName(s))} <span class="grade grade-${s.grade.toLowerCase()}">${s.score}/100 · ${s.grade}</span></h3>
           <p><b>Publisher's task description:</b> ${esc(s.description)}</p>
-          <p>${esc(requirements)}. <a href="${esc(report.source.skill_md_url)}" target="_blank" rel="noopener">Read the assessed SKILL.md</a>${s.assessment_date ? ` (${longDate(s.assessment_date)})` : ""}.</p>
+          <p>${esc(requirements)}. ${s.route?.kind === "unavailable" ? "Source recorded in this report" : `<a href="${esc(report.source.skill_md_url)}" target="_blank" rel="noopener">Read the assessed SKILL.md</a>`}${s.assessment_date ? ` (${longDate(s.assessment_date)})` : ""}.</p>
           <p><b>Score evidence:</b> ${esc(drivers.length ? `Full points for ${listPhrase(drivers)}.` : "Points are itemized in the report.")} ${esc(gaps.length ? `Largest point gaps: ${gaps.map((p) => `${p.label.toLowerCase()} (${p.points}/${p.max})`).join("; ")}.` : "Every rubric component earned its available points; the published score is capped at 99.")}</p>
           <details><summary>See all score components for ${esc(displayName(s))}</summary>
 ${factsTable(s.score_parts.map((p) => [esc(p.label), `${p.points} of ${p.max}`]))}
           </details>
           <p><a href="${esc(s.license_url)}" target="_blank" rel="noopener">License</a>: ${esc(license)}</p>
 ${operational ? `          <ul>${operational}</ul>\n` : ""}${setup?.text ? `          <p>${esc(setup.text)} <a href="${esc(setup.source)}" target="_blank" rel="noopener">Publisher setup instructions</a>.</p>\n` : ""}${command}
-          <p><a href="${rel(here, `${skillPath(s)}report.json`)}" download>Download ${esc(displayName(s))} score report</a>${s.featured || s.full_page ? ` · <a href="${rel(here, skillPath(s))}">Read the full ${esc(displayName(s))} review and install guide</a>` : ` · <a href="${esc(s.folder_url)}" target="_blank" rel="noopener">Browse the skill's source folder</a>`}</p>
+          <p><a href="${rel(here, `${skillPath(s)}report.json`)}" download>Download ${esc(displayName(s))} score report</a>${s.featured || s.full_page ? ` · <a href="${rel(here, skillPath(s))}">Read the full ${esc(displayName(s))} review and ${sourceOnly(s) ? "source update" : "install guide"}</a>` : s.route?.kind === "unavailable" ? "" : ` · <a href="${esc(s.folder_url)}" target="_blank" rel="noopener">Browse the skill's source folder</a>`}</p>
         </article>`;
 }
 
@@ -1907,11 +2074,11 @@ function collectionUtility(here, r) {
     lead,
     html: `      <section class="panel" id="collection-overview" aria-labelledby="collection-overview-title">
         <h2 id="collection-overview-title">What this collection offers</h2>
-        <p>${esc(plural(r.skills.length, "listed skill"))}; recorded ${r.skills.length === 1 ? "score" : "scores"} ${scoreRange}.${full ? ` ${plural(full, "full review")} with separate installation details.` : ""} Scores describe the saved source snapshot, using the <a href="${rel(here, "directory/methodology/")}#score">Suede Skill Check</a>.</p>
+        <p>${esc(plural(r.skills.length, "listed skill"))}; recorded ${r.skills.length === 1 ? "score" : "scores"} ${scoreRange}.${full ? ` ${plural(full, "full review")} with ${r.skills.some(sourceOnly) ? "source and setup details" : "separate installation details"}.` : ""} Scores describe the saved source snapshot, using the <a href="${rel(here, "directory/methodology/")}#score">Suede Skill Check</a>.</p>
         <p>Coverage: ${r.categories.map((c) => `<a href="${rel(here, catPath(c))}">${esc(catBySlug.get(c).title)}</a> (${r.skills.filter((s) => s.category === c).length})`).join(" · ")}.</p>
         <p class="muted">Snapshot: <time datetime="${snapshot.date}">${longDate(snapshot.date)}</time>. The checks measure published files, documentation and maintenance signals. Security scan: not scanned; this is not a runtime test.</p>
-        <p><a href="#choose-skill">Choose a skill</a> · <a href="#collection-install">Install and verify</a> · <a href="#skills-title">All listed skills</a> · <a href="#collection-compare">Compare collections</a></p>
-        <p><a href="collection.json" download="${esc(r.name)}-collection.json">Download the collection manifest</a>: complete task descriptions, scores, license information, source revisions and install routes for ${r.skills.length === 1 ? "the listed skill" : `all ${plural(r.skills.length, "listed skill")}`}. Use it to compare options or hand your selection to an agent.</p>
+        <p><a href="#choose-skill">Choose a skill</a> · <a href="#collection-install">${r.skills.every(sourceOnly) ? "Check source history" : "Install and verify"}</a> · <a href="#skills-title">All listed skills</a> · <a href="#collection-compare">Compare collections</a></p>
+        <p><a href="collection.json" download="${esc(r.name)}-collection.json">Download the collection manifest</a>: complete task descriptions, scores, license information, source revisions and ${r.skills.some(sourceOnly) ? "availability notes" : "install routes"} for ${r.skills.length === 1 ? "the listed skill" : `all ${plural(r.skills.length, "listed skill")}`}. Use it to compare options or hand your selection to an agent.</p>
       </section>
 ${collectionWorkflow(r)}
       <section class="panel" id="choose-skill" aria-labelledby="choose-skill-title">
@@ -1920,12 +2087,14 @@ ${collectionWorkflow(r)}
 ${picks.map((s, index) => collectionChoice(here, s, index)).join("\n")}
       </section>
       <section class="panel" id="collection-install" aria-labelledby="collection-install-title">
-        <h2 id="collection-install-title">Install and verify your selection</h2>
+        <h2 id="collection-install-title">${r.skills.every(sourceOnly) ? "How to check an older listing" : "Install and verify your selection"}</h2>
         <ol>
-          <li><b>Select one skill.</b> Use the folder-specific command beside its description${r.withheld || r.scopedInstall || (r.hasRootSkill && r.skills.length > 1) ? "; a whole-repository install can include other files or miss nested skills, so use the listed skill's folder" : " to start with the workflow you need"}. Skills with publisher-specific license terms link to that publisher's setup route.</li>
+${r.skills.every(sourceOnly) ? `          <li><b>Check the source update.</b> Follow any publisher guidance about a replacement or a newer version.</li>
+          <li><b>Read the archived report.</b> Match the recorded revision and license to the files you have.</li>
+          <li><b>Verify current availability.</b> Review the current publisher instructions and license before using a different version.</li>` : `          <li><b>Select one skill.</b> ${r.skills.some(sourceOnly) ? "Check the source update for older entries. Where available, use the command beside the description" : "Use the folder-specific command beside its description"}${r.withheld || r.scopedInstall || (r.hasRootSkill && r.skills.length > 1) ? "; a whole-repository install can include other files or miss nested skills, so use the listed skill's folder" : " to start with the workflow you need"}. Skills with publisher-specific license terms link to that publisher's setup route.</li>
           <li><b>Read the setup requirements.</b> Check the source, license and any named tools or environment variables. Installing a SKILL.md folder supplies instructions to the agent; any external CLI, MCP server, account or service still needs its own setup.</li>
           <li><b>Check the result.</b> Open the installed SKILL.md and confirm that its name matches your selection. In Claude Code use the project's <code>.claude/skills/</code> folder; in Codex use <code>.agents/skills/</code>. The skills CLI also supports other Agent Skills hosts.</li>
-          <li><b>Try one representative task.</b> Supply the input files, expected output and success criteria. Compare the result with those criteria before adding more skills or running the workflow on live work.</li>
+          <li><b>Try one representative task.</b> Supply the input files, expected output and success criteria. Compare the result with those criteria before adding more skills or running the workflow on live work.</li>`}
         </ol>
         <p><a href="${rel(here, "directory/guides/install-agent-skills/")}">Step-by-step installation for Claude Code, Codex and Cursor</a> · <a href="${rel(here, "directory/trust/")}">Read the directory's security and source policy</a>.</p>
       </section>`,
@@ -1943,6 +2112,7 @@ function renderRepo(r) {
   const facts = factsTable([
     ["Publisher", `<a href="https://github.com/${esc(r.owner)}" target="_blank" rel="noopener">${esc(r.publisher)}</a>${officialTag(r.official)}`],
     ["Repository", `<a href="https://github.com/${esc(r.repo)}" target="_blank" rel="noopener">github.com/${esc(r.repo)}</a>`],
+    ["Publisher profile", orgCell(here, r.skills[0])],
     ["Listed skills", fmt(r.skills.length)],
     ["Source assessed", data.repos[r.repo].assessment_date ? longDate(data.repos[r.repo].assessment_date) : ""],
     ["Verified third-party security scan report", "No"],
@@ -1953,7 +2123,7 @@ function renderRepo(r) {
     // whole-repository install would bring only that one.
     // Hidden when it would also install a skill the directory withholds, one
     // whose license restricts copying, or only a root skill that hides the rest.
-    ["Install every skill", r.scopedInstall || r.withheld || r.skills.some((s) => licenseKind(s) === "restricted") || (r.hasRootSkill && r.skills.length > 1) ? "" : `<code>npx skills add https://github.com/${esc(r.repo)}</code>`],
+    ["Install every skill", r.scopedInstall || r.withheld || r.skills.some((s) => !canInstall(s)) || (r.hasRootSkill && r.skills.length > 1) ? "" : `<code>npx skills add https://github.com/${esc(r.repo)}</code>`],
     ["README badge", `<a href="#badge">Get the badge for this listing</a>`],
   ]);
   const relatedRepos = linkedRepos.filter((o) => o.primary === r.primary && o.slug !== r.slug && (o.indexable || !o.hasPage)).slice(0, 6);
@@ -1961,7 +2131,7 @@ function renderRepo(r) {
   const serviceNote = service?.text ? `      <section class="panel" aria-labelledby="service-title"><h2 id="service-title">Service and licensing</h2><p>${esc(service.text)} <a href="${esc(service.source)}" target="_blank" rel="noopener">Publisher terms</a>.</p></section>\n` : "";
   const body = `${bc.html}
       <p class="lead">${esc(lead)}</p>
-      <p><a class="button" href="https://github.com/${esc(r.repo)}" target="_blank" rel="noopener">View ${esc(r.repo)} on GitHub</a></p>
+      ${r.skills.every(s => s.route?.kind === "unavailable") ? `<p>Suede could not verify access to this repository on ${esc(longDate(r.skills[0].route.checked))}. <a href="#choose-skill">Browse the archived skill reports</a>.</p>` : `<p><a class="button" href="https://github.com/${esc(r.repo)}" target="_blank" rel="noopener">View ${esc(r.repo)} on GitHub</a></p>`}
       <section class="panel" aria-labelledby="facts-title">
         <h2 id="facts-title">At a glance</h2>
 ${facts}
@@ -1969,7 +2139,7 @@ ${facts}
 ${serviceNote}${utility.html}
       <section class="panel" aria-labelledby="skills-title">
         <h2 id="skills-title">Skills in ${esc(r.repo)}</h2>
-        <p class="muted">Use the table to compare the full collection. Linked names open a detailed review when available; other names open the publisher's source folder.</p>
+        <p class="muted">${r.skills.every(s => s.route?.kind === "unavailable") ? "Compare the archived scores and licenses. Select a name to open its detailed review or download its score report." : "Use the table to compare the full collection. Linked names open a detailed review when available; other names open the publisher's source folder."}</p>
 ${r.skills.length > 30 ? filterField("repo-skills", r.skills.length, "skills") : ""}
 ${skillTable(here, r.skills, { id: "repo-skills", showRepo: false, caption: "skills", showLicense: r.licenseCounts.length > 1 })}
       </section>
@@ -2005,7 +2175,7 @@ ${relatedRepos.map((o) => `          <a class="link-row" href="${rel(here, o.tar
   const top = r.skills.slice(0, 3).map((s) => displayName(s)).join(", ");
   // Name as many top skills as fit, so the description stays a whole sentence.
   const repoLead = `${plural(r.skills.length, "agent skill")} from ${r.repo}`;
-  const repoTail = "Install steps, Suede Skill Check grades and a README badge.";
+  const repoTail = r.skills.every(sourceOnly) ? "Compare archived reports, source history and license details." : "Install steps, Suede Skill Check grades and a README badge.";
   const description = [3, 2, 1].map((k) => `${repoLead}, including ${r.skills.slice(0, k).map((s) => displayName(s)).join(", ")}. ${repoTail}`)
     .concat(`${repoLead}. ${repoTail}`)
     .find((d) => d.length <= META_MAX) || trimTo(`${repoLead}, including ${top}. ${repoTail}`, META_MAX);
@@ -2020,11 +2190,11 @@ ${relatedRepos.map((o) => `          <a class="link-row" href="${rel(here, o.tar
     dateModified: PAGE_DATE,
     isPartOf: DIRECTORY_REF, publisher: PUBLISHER_REF,
     breadcrumb: { "@id": `${url(here)}#breadcrumb` },
-    about: { "@type": "SoftwareSourceCode", name: r.repo, codeRepository: `https://github.com/${r.repo}` },
+    about: { "@type": "SoftwareSourceCode", name: r.repo, ...(r.skills.every(s => s.route?.kind === "unavailable") ? {} : { codeRepository: `https://github.com/${r.repo}` }) },
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: r.skills.length,
-      itemListElement: r.skills.slice(0, 50).map((s, i) => ({ "@type": "ListItem", position: i + 1, name: displayName(s), url: (s.featured || s.full_page) ? url(skillPath(s)) : s.folder_url })),
+      itemListElement: r.skills.slice(0, 50).map((s, i) => ({ "@type": "ListItem", position: i + 1, name: displayName(s), url: s.route?.kind === "unavailable" ? listItemUrl(s) : (s.featured || s.full_page) ? url(skillPath(s)) : s.folder_url })),
     },
   };
   if (r.official) collection.about.author = { "@type": "Organization", name: r.publisher, url: `https://github.com/${r.owner}` };
@@ -2058,7 +2228,8 @@ ${relatedRepos.map((o) => `          <a class="link-row" href="${rel(here, o.tar
         report_url: `${url(skillPath(s))}report.json`,
         review_url: s.featured || s.full_page ? url(skillPath(s)) : null,
         source_folder_url: s.folder_url,
-        install: { skills_cli: licenseKind(s) === "restricted" ? null : `npx skills add ${shq(skillTreeUrl(s))}`, publisher_setup_url: NOTES[s.id]?.source || s.skill_md_url },
+        install: { skills_cli: installCommand(s), publisher_setup_url: s.route?.kind === "unavailable" ? null : s.route?.url || NOTES[s.id]?.source || s.skill_md_url,
+          ...(s.route ? { source_status: s.route.kind, checked: s.route.checked } : {}) },
       };
     }),
   }, null, 2) + "\n");
@@ -2256,20 +2427,24 @@ function freeAnswer(rows, subject) {
 }
 
 function agentsAnswer(rows, subject) {
-  const restricted = rows.filter((s) => licenseKind(s) === "restricted");
-  const routes = rows.length - restricted.length;
+  const restricted = rows.filter((s) => !sourceOnly(s) && licenseKind(s) === "restricted");
+  const routes = rows.filter(canInstall).length;
   const compat = rows.filter((s) => s.compatibility);
   const parts = [`Yes. Each of the ${fmt(rows.length)} ${subject} is a SKILL.md folder in the Agent Skills format, which Claude Code, Codex and Cursor all read.`];
-  parts.push(`The skills CLI (npx skills add) installs ${routes === rows.length ? "every one of them" : `${fmt(routes)} of them`} into Claude Code, Codex, Cursor and other agents, and each full skill page adds a project-level copy into .claude/skills for Claude Code and .agents/skills for Codex.`);
+  if (rows.some(sourceOnly)) {
+    if (routes) parts.push(`The directory lists a skills CLI command for ${fmt(routes)} of them.`);
+    parts.push("For older listings, check the source update for publisher changes and current setup instructions.");
+  } else parts.push(`The skills CLI (npx skills add) installs ${routes === rows.length ? "every one of them" : `${fmt(routes)} of them`} into Claude Code, Codex, Cursor and other agents, and each full skill page adds a project-level copy into .claude/skills for Claude Code and .agents/skills for Codex.`);
   if (restricted.length) parts.push(`${listPhrase(restricted.map((s) => displayName(s)))} ${restricted.length === 1 ? "follows" : "follow"} the publisher's own install route, shown on ${restricted.length === 1 ? "its" : "their"} page.`);
   if (compat.length) parts.push(`${compat.length === 1 ? `${displayName(compat[0])} declares` : `${fmt(compat.length)} of them declare`} compatibility in the SKILL.md frontmatter.`);
   return parts.join(" ");
 }
 
 function installAnswer(rows, noun) {
-  const pick = rows.find((s) => licenseKind(s) !== "restricted");
+  const pick = rows.find(canInstall);
+  if (!pick && rows.some(sourceOnly)) return "Choose a listing and check its source update for the current publisher route or an archived report.";
   if (!pick) return `Each ${noun} skill on this page is published under its publisher's own terms. Open its listing to follow the publisher's install route.`;
-  return `Run npx skills add with the skill folder's GitHub URL from your project, or copy the folder into .claude/skills/ and Claude Code loads it when a request matches its description. For ${displayName(pick)}, run: npx skills add ${skillTreeUrl(pick)}. Each full skill page on ${SITE_LABEL} lists the same steps for Claude Code and Codex.`;
+  return `Run npx skills add with the skill folder's GitHub URL from your project, or copy the folder into .claude/skills/ and Claude Code loads it when a request matches its description. For ${displayName(pick)}, run: npx skills add ${skillTreeUrl(pick)}. Check the listing on ${SITE_LABEL} for license terms and any publisher updates.`;
 }
 
 // Visible Q&A and its FAQPage node, built from the same strings so the two
@@ -2388,7 +2563,7 @@ ${alts.map((a) => `          <a class="link-row" href="${rel(here, altPath(a.s))
 ${servicesCta("task", cats[0], here)}
       <section class="panel" aria-labelledby="more-title">
         <h2 id="more-title">More Claude Code skills by task</h2>
-        <p class="cat-links">${others.map((o) => `<a href="${rel(here, taskPath(o))}">${esc(o.job.job)}</a>`).join(" &middot; ")}</p>
+        <p class="cat-links">${others.map((o) => `<a href="${taskHref(here, o)}">${esc(o.job.job)}</a>`).join(" &middot; ")}</p>
         <p>Browse by category: ${cats.map((c) => `<a href="${rel(here, catPath(c))}">${esc(catBySlug.get(c).title)}</a>`).join(" &middot; ")}.</p>
       </section>`;
   const title = taskTitle(t);
@@ -2427,7 +2602,7 @@ ${servicesCta("task", cats[0], here)}
           "@id": `${url(here)}#list`,
           name: `Claude Code skills for ${t.job.topic}`,
           numberOfItems: t.rows.length,
-          itemListElement: t.rows.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: displayName(s), url: (s.featured || s.full_page) ? url(skillPath(s)) : s.folder_url })),
+          itemListElement: t.rows.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: displayName(s), url: s.route?.kind === "unavailable" ? listItemUrl(s) : (s.featured || s.full_page) ? url(skillPath(s)) : s.folder_url })),
         },
       },
       bc.ld,
@@ -2435,6 +2610,52 @@ ${servicesCta("task", cats[0], here)}
     ],
     footerNote: `Claude Code skills for ${esc(t.job.topic)}, ranked by the Suede Skill Check on ${SITE_LABEL}. Every skill belongs to its publisher and links to its source.`,
   }));
+}
+
+// The old address of a consolidated task. Vercel answers /for/<id>/ with a
+// permanent redirect before this file is read; the stub covers a static host
+// that cannot redirect: noindex, a canonical naming the owner, a zero-delay
+// refresh and a plain link. It is noindex, so the sitemap skips it.
+function renderTaskRedirect(t) {
+  const here = taskOwnPath(t);
+  const owner = taskOwner(t);
+  const target = `${movedUrl(url(taskPath(t)))}#${SHORTLIST_ID}`;
+  const title = `Claude Code skills for ${t.job.topic} moved to ${owner.topic.name} skills`;
+  files.set(`${here}index.html`, `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>${esc(title)}</title>
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="${movedUrl(url(taskPath(t)))}">
+    <meta http-equiv="refresh" content="0; url=${target}">
+    <link rel="icon" href="${rel(here, "assets/")}favicon-64.png" type="image/png">
+  </head>
+  <body>
+    <main>
+      <h1>Claude Code skills for ${esc(t.job.topic)}</h1>
+      <p>The ranked shortlist for ${esc(t.job.topic)} now sits on the ${esc(owner.topic.name)} topic page. <a href="${target}">Continue to ${esc(owner.topic.name)} skills</a>.</p>
+    </main>
+  </body>
+</html>
+`);
+}
+
+// The ranked shortlist of a consolidated task, rendered on its owner topic.
+function shortlistSection(here, k) {
+  const top = k.rows[0];
+  const alts = k.rows.map((s) => altBySkill.get(s.id)).filter(Boolean);
+  return `      <section class="panel" id="${SHORTLIST_ID}" aria-labelledby="${SHORTLIST_ID}-title">
+        <h2 id="${SHORTLIST_ID}-title">Best Claude Code skills for ${esc(k.job.topic)}: ${fmt(k.rows.length)} ranked</h2>
+        <p>${esc(displayName(top))} from ${esc(top.repo)} is the highest-scoring Claude Code skill for ${esc(k.job.topic)}, at ${top.score}/100 (grade ${top.grade}) on the Suede Skill Check.${k.rows[1] ? ` ${esc(displayName(k.rows[1]))} from ${esc(k.rows[1].repo)} follows at ${k.rows[1].score}/100.` : ""}</p>
+        <p class="muted">Ranked by Suede Skill Check score, with at most ${PER_REPO_MAX} skills from one repository so the table compares publishers. Suede's own skills are never ranked. Scores come from the <a href="${rel(here, "directory/methodology/")}#score">published rubric</a>.</p>
+${compareTable(here, k.rows, { id: "task-skills" })}
+${alts.length ? `        <h3>Compare alternatives</h3>
+        <div class="links">
+${alts.map((a) => `          <a class="link-row" href="${rel(here, altPath(a.s))}"><b>${esc(altName(a.s))} alternatives</b><span>${plural(a.peers.length, "similar skill")} from other publishers</span></a>`).join("\n")}
+        </div>` : ""}
+      </section>`;
 }
 
 function renderTaskHub() {
@@ -2454,12 +2675,13 @@ function renderTaskHub() {
       <section class="panel" aria-labelledby="tasks-title">
         <h2 id="tasks-title">${plural(TASKS.length, "task")}</h2>
         <div class="links">
-${TASKS.map((t) => `          <a class="link-row" href="${rel(here, taskPath(t))}"><b>Best Claude Code skills for ${esc(t.job.topic)}</b><span>Top pick: ${esc(displayName(t.rows[0]))} (${t.rows[0].score}/100) &middot; ${plural(t.rows.length, "skill")} compared</span></a>`).join("\n")}
+${TASKS.map((t) => `          <a class="link-row" href="${taskHref(here, t)}"><b>Best Claude Code skills for ${esc(t.job.topic)}</b><span>Top pick: ${esc(displayName(t.rows[0]))} (${t.rows[0].score}/100) &middot; ${plural(t.rows.length, "skill")} compared</span></a>`).join("\n")}
         </div>
       </section>
       <section class="panel" aria-labelledby="gate-title">
-        <h2 id="gate-title">How a task gets a page</h2>
-        <p>A task gets its own page when at least ${TASK_GATE.minListed} listed skills match it and at least ${TASK_GATE.minStrongPages} of them have full directory pages scoring ${TASK_GATE.strongScore} or more. Suede's own skills are never ranked here. <a href="${rel(here, "directory/methodology/")}">How skills are scored</a>.</p>
+        <h2 id="gate-title">How a task gets a shortlist</h2>
+        <p>A task gets a shortlist when at least ${TASK_GATE.minListed} listed skills match it and at least ${TASK_GATE.minStrongPages} of them have full directory pages scoring ${TASK_GATE.strongScore} or more. Suede's own skills are never ranked here. <a href="${rel(here, "directory/methodology/")}">How skills are scored</a>.</p>${TASK_OWNERS.size ? `
+        <p>Each job has one page. When a topic page already lists the skills a task matches, the ranked shortlist sits at the top of that topic page, above the full list of every matching skill. ${plural(TASK_OWNERS.size, "shortlist")} here ${TASK_OWNERS.size === 1 ? "opens" : "open"} on a <a href="${rel(here, TOPICS_PATH)}">topic page</a>.</p>` : ""}
       </section>
       <section class="panel" aria-labelledby="use-title">
         <h2 id="use-title">How to use a shortlist</h2>
@@ -2510,14 +2732,18 @@ ${hubFaq.html}`;
 function altTitle(a) {
   const n = altName(a.s);
   const k = a.peers.length;
-  const options = [`${n} Alternatives: ${k} Similar Claude Code Skills`, `${n} Alternatives: ${k} Claude Code Skills`, `${n} Alternatives (${k} Skills)`, `${n} Alternatives`];
+  // The page compares agent skills, so the title says "skill alternatives":
+  // a bare "<name> Alternatives" reads as alternatives to the product the
+  // skill is named after. A name that already ends in "skill" is not doubled.
+  const tail = (x) => (/skills?$/i.test(x) ? "Alternatives" : "Skill Alternatives");
+  const options = [`${n} ${tail(n)}: ${k} Similar Claude Code Skills`, `${n} ${tail(n)}: ${k} Claude Code Skills`, `${n} ${tail(n)}: ${k} Similar Skills`, `${n} ${tail(n)} (${k})`, `${n} ${tail(n)}`];
   const fit = options.find((x) => x.length <= 60);
   if (fit) return fit;
   // A very long skill name is cut at a hyphen so the title never ends mid-word.
   let short = n;
-  while (`${short} Alternatives`.length > 60 && short.includes("-")) short = short.slice(0, short.lastIndexOf("-"));
-  if (`${short} Alternatives`.length > 60) throw new Error(`alternatives ${a.s.id}: no title fits 60 characters`);
-  return `${short} Alternatives`;
+  while (`${short} ${tail(short)}`.length > 60 && short.includes("-")) short = short.slice(0, short.lastIndexOf("-"));
+  if (`${short} ${tail(short)}`.length > 60) throw new Error(`alternatives ${a.s.id}: no title fits 60 characters`);
+  return `${short} ${tail(short)}`;
 }
 
 function altDirectAnswer(a) {
@@ -2569,7 +2795,7 @@ ${faq.html}
         <h2 id="next-title">Keep comparing</h2>
         <div class="links">
           <a class="link-row" href="${rel(here, skillPath(s))}"><b>${esc(displayName(s))}</b><span>Install steps, score breakdown and README badge</span></a>
-          <a class="link-row" href="${rel(here, taskPath(a.task))}"><b>Best Claude Code skills for ${esc(a.task.job.topic)}</b><span>${plural(a.task.rows.length, "skill")} ranked by the Suede Skill Check</span></a>
+          <a class="link-row" href="${taskHref(here, a.task)}"><b>Best Claude Code skills for ${esc(a.task.job.topic)}</b><span>${plural(a.task.rows.length, "skill")} ranked by the Suede Skill Check</span></a>
 ${more.map((o) => `          <a class="link-row" href="${rel(here, altPath(o.s))}"><b>${esc(altName(o.s))} alternatives</b><span>${plural(o.peers.length, "similar skill")}</span></a>`).join("\n")}
         </div>
       </section>`;
@@ -2603,7 +2829,7 @@ ${more.map((o) => `          <a class="link-row" href="${rel(here, altPath(o.s))
         isPartOf: DIRECTORY_SITE,
         publisher: PUBLISHER_REF,
         breadcrumb: { "@id": `${url(here)}#breadcrumb` },
-        about: { "@type": "SoftwareSourceCode", name: displayName(s), codeRepository: s.folder_url, url: url(skillPath(s)) },
+        about: { "@type": "SoftwareSourceCode", name: displayName(s), codeRepository: s.route?.kind === "unavailable" ? undefined : s.folder_url, url: url(skillPath(s)) },
         mainEntity: {
           "@type": "ItemList",
           "@id": `${url(here)}#list`,
@@ -2625,7 +2851,7 @@ function tasksPanel(here, list, heading) {
   return `      <section class="panel" aria-labelledby="task-links-title">
         <h2 id="task-links-title">${esc(heading)}</h2>
         <div class="links">
-${list.map((t) => `          <a class="link-row" href="${rel(here, taskPath(t))}"><b>Best Claude Code skills for ${esc(t.job.topic)}</b><span>Top pick: ${esc(displayName(t.rows[0]))} (${t.rows[0].score}/100) &middot; ${plural(t.rows.length, "skill")} compared</span></a>`).join("\n")}
+${list.map((t) => `          <a class="link-row" href="${taskHref(here, t)}"><b>Best Claude Code skills for ${esc(t.job.topic)}</b><span>Top pick: ${esc(displayName(t.rows[0]))} (${t.rows[0].score}/100) &middot; ${plural(t.rows.length, "skill")} compared</span></a>`).join("\n")}
         </div>
         <p><a href="${rel(here, TASKS_PATH)}">All Claude Code skills by task</a></p>
       </section>`;
@@ -2661,7 +2887,7 @@ const FAQ = [
   ],
   [
     "How do I install a skill from this directory?",
-    "Each skill page lists three routes: the skills CLI (npx skills add with the skill folder's GitHub URL), a project-level copy into .claude/skills for Claude Code, and a project-level copy into .agents/skills for Codex. Each route installs the folder from the author's GitHub repository. Skills published under license terms that restrict copying show those terms instead.",
+    "Choose a listing and check the source and license. Where available, run its skills CLI command (npx skills add) or follow the instructions to copy the folder into .claude/skills for Claude Code or .agents/skills for Codex. For retired or unavailable skills, the listing explains what changed and links to a replacement when the publisher names one.",
   ],
   [
     "How are skills chosen and graded?",
@@ -2697,7 +2923,8 @@ function renderHub() {
     name: displayName(s), ...(s.display_name ? { slug: s.name } : {}), repo: s.repo, description: s.summary || trimTo(s.description, 180),
     category: s.category, label: catBySlug.get(s.category).label, license: s.license,
     grade: s.grade, score: s.score, ...(s.editorial_rating ? {editorial_rating: s.editorial_rating} : {}), href: listingTarget(s).replace(BASE, ""), full: s.featured || s.full_page,
-    install: licenseKind(s) === "restricted" ? null : `npx skills add ${shq(skillTreeUrl(s))}`,
+    install: installCommand(s),
+    ...(s.route ? { source_status: s.route.kind, source_checked: s.route.checked, publisher_setup_url: s.route.url || null } : {}),
     install_reviewed: Boolean(s.install),
     report: `/${skillPath(s)}report.json`, snapshot: snapshot.date, method: SCORE_METHOD,
     id: s.id, lane: s.lane, flags: s.flags, topics: (TOPICS_BY_SKILL.get(s.id) || []).map((t) => t.topic.id), listed: s.listed_since, updated: s.commit_date,
@@ -2716,7 +2943,7 @@ function renderHub() {
   const panes = [
     TOP_INSTALLED.length ? { id: "most-installed", label: "Most installed", rows: TOP_INSTALLED, metric: installMetric, note: `Installs recorded by the Vercel Skills CLI, read ${longDate(INSTALLS.fetched)}.`, foot: `<a href="${rel(here, TOP_PATH)}#most-installed">The 100 most installed skills</a>` } : null,
     { id: "highest-scores", label: "Highest scores", rows: TOP_SKILLS, metric: (s) => (installsFor(s) ? `<b>${compact(installsFor(s).installs)}</b> installs` : `cited by <b>${s.lists.length}</b>`), note: "Suede Skill Check scores, 0 to 99, from each skill's published files.", foot: `<a href="${rel(here, TOP_PATH)}#highest-scores">The top 100 by score</a>` },
-    RISING.length ? { id: "rising", label: "Rising this week", rows: RISING, metric: (s) => `${sparkline(installsFor(s).weekly)}<b>${compact(lastWeek(s))}</b> this week`, note: "Installs in the latest week the Vercel Skills CLI reports, among the skills it keeps history for.", foot: `<a href="${rel(here, TOP_PATH)}#rising">The 100 rising skills</a>` } : null,
+    RISING.length ? { id: "rising", label: "Rising this week", rows: RISING, metric: (s) => `${sparkline(installsFor(s).weekly)}<b>${compact(lastWeek(s))}</b> this week`, note: "Installs in the latest week the Vercel Skills CLI reports, among the skills it keeps history for.", foot: `<a href="${rel(here, TOP_PATH)}#rising">The 100 rising skills</a>${RISING_ARCHIVE ? ` &middot; <a href="${rel(here, RISING_ARCHIVE)}">Trending GitHub repos for AI agents, week by week</a>` : ""}` } : null,
     NEW_LISTINGS.length ? { id: "new-listings", label: "New", rows: NEW_LISTINGS, metric: (s) => `Listed ${longDate(s.listed_since)}`, note: `Skills first listed in the ${NEW_DAYS} days through ${longDate(BROWSE_DATE)}; the global source snapshot remains ${longDate(data.generated)}.`, foot: `<a href="${rel(here, NEW_PATH)}">All new and updated skills</a>` } : null,
     RECENTLY_UPDATED.length ? { id: "recently-updated", label: "Updated", rows: RECENTLY_UPDATED, metric: (s) => `Commit ${longDate(s.commit_date)}`, note: `Listed skills whose repository changed in the ${NEW_DAYS} days through ${longDate(BROWSE_DATE)}.`, foot: `<a href="${rel(here, NEW_PATH)}#updated-title">All recently updated skills</a>` } : null,
   ].filter(Boolean);
@@ -3280,11 +3507,9 @@ function guideFooterCta(here, g) {
   return campaignPanel(here, { campaign: { id: "guide-footer" }, variant: { id: "plain", headline: o.heading, body: o.body, button: o.cta, url: u.toString() } });
 }
 
+// Articles name the company with its logo; the home and methodology pages
+// hold the full Organization node.
 const ORGANIZATION_PUBLISHER = {
-  "alternateName": ["Suede Labs AI","Suede Labs","Suede AI"],
-  "parentOrganization": {"@type":"Organization","@id":"https://jcinvestmentgroup.ventures/#organization","name":"JC Investment Group LLC","url":"https://jcinvestmentgroup.ventures/"},
-  "address": {"@type":"PostalAddress","streetAddress":"138 Victorian Lane","addressLocality":"Jupiter","addressRegion":"FL","postalCode":"33458","addressCountry":"US"},
-  "hasMerchantReturnPolicy": {"@type":"MerchantReturnPolicy","@id":"https://suedeai.ai/terms#money-back-policy","name":"90-day money-back policy","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":90,"returnFees":"https://schema.org/FreeReturn","refundType":"https://schema.org/FullRefund","merchantReturnLink":"https://suedeai.ai/terms#money-back-policy"},
  "@type": "Organization", "@id": ORG_ID, name: "Suede", url: "https://suedeai.ai", logo: { "@type": "ImageObject", url: ORGANIZATION.logo } };
 
 function renderGuide(g) {
@@ -3322,6 +3547,8 @@ ${guideLinksPanel(here, others, "More guides")}
   const jsonld = [article, bc.ld];
   if ((g.schema_types || []).includes("ItemList")) {
     if (!tableLinks.length) throw new Error(`${g.id}: ItemList needs a table of linked rows`);
+    const seenTargets = new Set();
+    tableLinks.splice(0, tableLinks.length, ...tableLinks.filter((t) => !seenTargets.has(t.target) && seenTargets.add(t.target)));
     jsonld.push({
       "@context": "https://schema.org",
       "@type": "ItemList",
@@ -3354,7 +3581,7 @@ function renderGuidesHub() {
   const guideLink = (id) => { const g = GUIDES.find((x) => x.id === id); return g ? `<a href="${rel(here, g.path)}">${esc(g.h1)}</a>` : null; };
   const start = [
     ["New to agent skills", "Learn where Claude Code, Codex and Cursor load skills and how a skill differs from an MCP server or a plugin.", [guideLink("install-agent-skills"), guideLink("skills-vs-mcp-servers")]],
-    ["Choosing skills for a job", "Start from a graded list for your task, then open the full skill pages to compare files, licenses and install routes.", [guideLink("best-seo-skills"), `<a href="${rel(here, TASKS_PATH)}">Shortlists by task</a>`, `<a href="${rel(here, TOPICS_PATH)}">Skills by topic</a>`, `<a href="${rel(here, STACKS_PATH)}">Recommended stacks</a>`]],
+    ["Choosing skills for a job", "Start from a graded list for your task, then open the full skill pages to compare files, licenses and install routes.", [guideLink("best-claude-skills"), guideLink("best-seo-skills"), `<a href="${rel(here, TASKS_PATH)}">Shortlists by task</a>`, `<a href="${rel(here, TOPICS_PATH)}">Skills by topic</a>`, `<a href="${rel(here, STACKS_PATH)}">Recommended stacks</a>`, RISING_ARCHIVE ? `<a href="${rel(here, RISING_ARCHIVE)}">Trending GitHub repos for AI agents</a>` : null]],
     ["Publishing a skill", "Write a description that triggers and a README that answers, then earn a listing and a README badge. Listings and badges are free.", [guideLink("skill-ai-visibility"), `<a href="${rel(here, "directory/submit/")}">List your skill</a>`, `<a href="${rel(here, "directory/badges/")}">Quality badges</a>`]],
   ].map(([who, text, links]) => [who, text, links.filter(Boolean)]).filter(([, , links]) => links.length);
   const faq = faqBlock(here, [
@@ -3694,21 +3921,24 @@ function skillFaqItems(s) {
     (i.hosts || []).length ? `names ${listPhrase(i.hosts.slice(0, 3))}` : i.net ? "uses an HTTP client or cloud SDK" : "",
   ].filter(Boolean);
   const free = {
-    "free-open-source": `Yes. ${who} publishes ${name} under ${s.license}, an open-source or open-content license, and its files name no paid service, API key or hosted account.`,
+    "free-open-source": s.install
+      ? `Yes. ${who} publishes ${name} under ${s.license}, an open-source or open-content license, and its files name no paid service, API key or hosted account.`
+      : `Yes. ${who} publishes ${name} under ${s.license}, an open-source or open-content license, so you can use and adapt it at no cost under those terms.`,
     "free-with-service": `The skill is free under ${s.license}. Its files ${listPhrase(needs.length ? needs : ["connect to an outside service"])}, so the service it talks to may need an account or a paid plan.`,
     noncommercial: `${name} is free for non-commercial use under ${s.license}. Check the license before using it in paid work.`,
     restricted: `${who} publishes ${name} under its own terms (${s.license}). Read them at the source before you install.`,
   }[s.lane];
-  const install = s.lane === "restricted"
+  const install = sourceOnly(s) ? s.route.text : s.lane === "restricted"
     ? `Follow ${who}'s install route shown on this page; its license restricts copying the files.`
     : `Run npx skills add ${skillTreeUrl(s)} from your project, or copy the folder into .claude/skills/ for Claude Code or .agents/skills/ for Codex. The install section lists each route.`;
   const faq = [
-    [`What does ${name} do?`, `${ensureSentence(s.summary)} It is listed in ${cat.title} on ${SITE_LABEL}.`],
+    // A compact listing quotes the publisher's own description: whole sentences only.
+    (s.summary || fitSentences(s.description, 320)) ? [`What does ${name} do?`, `${ensureSentence(s.summary || fitSentences(s.description, 320))} It is listed in ${cat.title} on ${SITE_LABEL}.`] : null,
     [`Is ${name} free?`, free],
     [`How do I install ${name}?`, install],
-    [`Does ${name} need credentials, an MCP server or network access?`, needs.length ? `Yes. At the ${longDate(s.assessment_date || data.generated)} assessment its files ${listPhrase(needs)}. The Before you install section lists the details.` : `No. At the ${longDate(s.assessment_date || data.generated)} assessment its files read no credential, connect to no MCP server and call no outside host.`],
+    !s.install ? null : [`Does ${name} need credentials, an MCP server or network access?`, needs.length ? `Yes. At the ${longDate(s.assessment_date || data.generated)} assessment its files ${listPhrase(needs)}. The Before you install section lists the details.` : `No. At the ${longDate(s.assessment_date || data.generated)} assessment its files read no credential, connect to no MCP server and call no outside host.`],
     [`How good is ${name}?`, `It scores ${s.score}/100, grade ${s.grade}, on the Suede Skill Check, which adds structure, description quality, instruction depth, bundled files, maintenance and curated-list citations from its published files.`],
-  ];
+  ].filter(Boolean);
   const alt = altBySkill.get(s.id);
   const similar = similarByTopic(s, TOPICS_BY_SKILL, 3).filter((o) => !isFirstParty(o));
   if (!isFirstParty(s) && alt) faq.push([`What are alternatives to ${name}?`, `${listPhrase(alt.peers.slice(0, 3).map((o) => `${displayName(o)} from ${o.repo}`))} do similar work. Its alternatives page compares ${plural(alt.peers.length, "skill")} from other publishers.`]);
@@ -3834,10 +4064,11 @@ ${rows.map(([p, label, text]) => `          <a class="link-row" href="${rel(here
 
 // One page shape for every browse page: crumbs, an optional lead and the
 // body, a CollectionPage with its ItemList, and the breadcrumb.
-function browsePage({ here, trail, title, description, keywords, eyebrow, h1, body, items, footerNote, extraLd = [] }) {
+function browsePage({ here, trail, title, description, keywords, eyebrow, h1, body, items, footerNote, extraLd = [], robots }) {
   const bc = crumbs(here, trail);
   files.set(`${here}index.html`, page({
-    here, title, description, keywords: setKeywords(here, keywords),
+    // A noindex page (a thin topic) targets no query, so it joins no keyword map.
+    here, title, description, keywords: robots ? undefined : setKeywords(here, keywords),
     h1Html: `      <div class="eyebrow">${eyebrow}</div>
       <h1>${h1}</h1>`,
     body: `${bc.html}\n${body}`,
@@ -3852,6 +4083,7 @@ function browsePage({ here, trail, title, description, keywords, eyebrow, h1, bo
       ...extraLd,
     ],
     footerNote,
+    ...(robots ? { robots } : {}),
   }));
 }
 
@@ -3900,11 +4132,29 @@ function topicFaq(t, best) {
   const service = rows.filter((s) => s.lane === "free-with-service").length;
   if (service) free.push(`${service === 1 ? "One skill connects" : `${fmt(service)} skills connect`} to an outside service, which may charge for its own use.`);
   faq.push([`Are these ${noun} skills free?`, free.join(" ")]);
-  const pick = top && licenseKind(top) !== "restricted" ? top : rows.find((s) => licenseKind(s) !== "restricted");
+  const pick = top && canInstall(top) ? top : rows.find(canInstall);
   if (pick) faq.push([`How do I install ${withArticle(noun)} skill in Claude Code or Codex?`, `Run npx skills add with the skill folder's GitHub URL and pick your agent when the skills CLI asks. For ${displayName(pick)}, run: npx skills add ${skillTreeUrl(pick)}. You can also copy the folder into .claude/skills/ for Claude Code or .agents/skills/ for Codex; the agent loads it when a request matches the skill's description.`]);
   faq.push([`Do ${noun} skills work in Cursor and other agents?`, `Yes. Each listed skill is a SKILL.md folder in the Agent Skills format, which Claude Code, Codex and Cursor all read.${kinds.restricted.length ? ` ${nameOrCount(kinds.restricted, "skills")} ${kinds.restricted.length === 1 ? "follows" : "follow"} the publisher's own install route, shown on the listing.` : ""} A full skill page lists the scripts, credentials and outside hosts that skill uses under Before you install.`]);
   faq.push([`How does a skill get on the ${t.topic.name} page?`, `A listed skill joins this topic when its name, folder or one-line summary matches the ${noun} keyword map for its category. A topic gets a page once ${TOPIC_GATE.minListed} listed skills match it. Scores follow the published methodology, and publishers can request a listing for free.`]);
   return faq;
+}
+
+// Who publishes the skills on a small topic page: one row per repository with
+// its skill count and best score here, linked to the repository's listing and,
+// where the publisher has one, the publisher profile. All of it is read from
+// the topic's own rows.
+function topicPublishersPanel(here, t) {
+  const by = new Map();
+  for (const s of t.rows) by.set(s.repo_slug, [...(by.get(s.repo_slug) || []), s]);
+  const groups = [...by.entries()].map(([slug, list]) => ({ r: repos.get(slug), list, best: Math.max(...list.map((s) => s.score)) })).sort((a, b) => b.list.length - a.list.length || b.best - a.best || a.r.slug.localeCompare(b.r.slug));
+  const profiles = [...new Map(groups.map((x) => orgFor(x.list[0])).filter(Boolean).map((o) => [o.slug, o])).values()];
+  return `      <section class="panel" aria-labelledby="topic-publishers-title">
+        <h2 id="topic-publishers-title">Who publishes ${esc(t.topic.noun)} skills</h2>
+        <div class="links">
+${groups.map(({ r, list, best }) => `          <a class="link-row" href="${rel(here, r.target)}"><b>${esc(r.repo)}</b><span>${esc(publisherName(r.owner, r.official))}${r.official ? ", official publisher" : ""} &middot; ${plural(list.length, "skill")} on this page &middot; ${list.length === 1 ? "scores" : "best score"} ${best}/100</span></a>`).join("\n")}
+        </div>
+${profiles.length ? `        <p>Publisher profiles: ${profiles.map((o) => `<a href="${rel(here, orgPath(o.slug))}">${esc(o.name)}</a> (${plural(o.skills.length, "graded skill")})`).join(" &middot; ")}</p>` : ""}
+      </section>`;
 }
 
 function renderTopic(t) {
@@ -3921,8 +4171,13 @@ function renderTopic(t) {
   const service = rows.filter((s) => s.lane === "free-with-service").length;
   const official = rows.filter((s) => s.official).length;
   const related = TOPICS.filter((o) => o !== t).map((o) => [o, o.rows.filter((s) => t.reasons.has(s.id)).length]).filter(([o, n]) => n >= 2 || (o.topic.group === t.topic.group && n >= 1)).sort((a, b) => b[1] - a[1] || a[0].topic.name.localeCompare(b[0].topic.name)).slice(0, 8);
-  const tasks = TASKS.filter((k) => k.rows.filter((s) => t.reasons.has(s.id)).length >= 2);
+  const owned = OWNED_TASK.get(t.topic.id) || null;
+  const tasks = TASKS.filter((k) => k !== owned && k.rows.filter((s) => t.reasons.has(s.id)).length >= 2);
   const faq = faqBlock(here, topicFaq(t, best));
+  const small = rows.length < TOPIC_SMALL_MAX;
+  // A small topic that shares no skill with another topic still points at
+  // the rest of its group, largest first.
+  const siblings = small && !related.length ? TOPICS.filter((o) => o !== t && o.topic.group === t.topic.group).sort((a, b) => b.rows.length - a.rows.length || a.topic.name.localeCompare(b.topic.name)).slice(0, RELATED_TOPICS_MAX) : [];
   const body = `      <p class="lead">${esc(intro)}</p>
 ${best.length ? `      <p class="answer"><b>Highest-scoring ${esc(noun)} skills</b> in the ${longDate(data.generated)} snapshot: ${listPhrase(best.map((s) => `<a href="${rel(here, skillPath(s))}">${esc(displayName(s))}</a> from ${esc(s.repo)} (${s.score}/100)`))}. Scores come from the <a href="${rel(here, "directory/methodology/")}">Suede Skill Check</a>.</p>` : ""}
       <ul class="stat-row" aria-label="Topic size">
@@ -3931,7 +4186,7 @@ ${best.length ? `      <p class="answer"><b>Highest-scoring ${esc(noun)} skills<
         <li><b>${fmt(full)}</b> with full pages</li>
       </ul>
       <p class="muted">${official ? `${fmt(official)} from official publishers. ` : ""}${fmt(scripts)} bundle scripts. ${fmt(service)} connect to an outside service. Listed in ${catCounts.map(([c, n]) => `<a href="${rel(here, catPath(c))}">${esc(catBySlug.get(c).title)}</a> (${fmt(n)})`).join(", ")}.</p>
-      <section class="panel" aria-labelledby="all-title">
+${owned ? `${shortlistSection(here, owned)}\n` : ""}      <section class="panel" aria-labelledby="all-title">
         <h2 id="all-title">All ${fmt(rows.length)} ${esc(noun)} skills</h2>
 ${allTable(here, "topic-skills", rows, `${noun} skills`)}
       </section>
@@ -3939,12 +4194,16 @@ ${t.topic.guide ? `      <section class="panel" aria-labelledby="choose-title">
         <h2 id="choose-title">How to choose ${esc(noun)} skills</h2>
 ${t.topic.guide.map((p) => `        <p>${esc(p)}</p>`).join("\n")}
       </section>` : ""}
-${tasksPanel(here, tasks, `Ranked ${noun} shortlists`)}
+${small ? `${topicPublishersPanel(here, t)}\n` : ""}${tasksPanel(here, tasks, `Ranked ${noun} shortlists`)}
 ${faq.html}
 ${related.length ? `      <section class="panel" aria-labelledby="related-topics-title">
         <h2 id="related-topics-title">Related topics</h2>
         <p class="topic-chips">${related.map(([o, n]) => topicChip(here, o, o.rows.length)).join("")}</p>
         <p><a href="${rel(here, TOPICS_PATH)}#group-${g.id}">More ${esc(g.name.toLowerCase())} topics</a></p>
+      </section>` : siblings.length ? `      <section class="panel" aria-labelledby="related-topics-title">
+        <h2 id="related-topics-title">More ${esc(g.name.toLowerCase())} topics</h2>
+        <p class="topic-chips">${siblings.map((o) => topicChip(here, o, o.rows.length)).join("")}</p>
+        <p><a href="${rel(here, TOPICS_PATH)}#group-${g.id}">All ${esc(g.name.toLowerCase())} topics</a></p>
       </section>` : ""}
 ${servicesCta("browse", catCounts[0][0], here)}`;
   const top = best[0];
@@ -3959,7 +4218,8 @@ ${servicesCta("browse", catCounts[0][0], here)}`;
       `${fmt(n)} ${noun} skills for Claude Code and Codex, graded 0 to 99.`,
       `${fmt(n)} ${noun} agent skills for Claude Code, Codex and Cursor, each graded 0 to 99 on the Suede Skill Check.`,
     ], `topic ${t.topic.id}`),
-    keywords: [`${name.toLowerCase()} skills for claude code and codex`, `${noun} agent skills`, `${noun} claude skills`, `best ${noun} skills`, `${noun} skills for codex`],
+    keywords: [`${name.toLowerCase()} skills for claude code and codex`, `${noun} agent skills`, `${noun} claude skills`, `best ${noun} skills`, `${noun} skills for codex`, ...(owned ? [`claude code skills for ${owned.job.topic}`, `best claude skills for ${owned.job.topic}`] : [])],
+    robots: t.indexable ? undefined : "noindex, follow",
     eyebrow: `Topic &middot; ${esc(g.name)}`,
     h1: `${esc(name)} skills <span class="h1-sub">for Claude Code and Codex</span>`,
     body,
@@ -4288,7 +4548,7 @@ function renderFeed() {
   // Guides keep up to 10 places, so a large batch of new listings cannot push
   // every guide out of the 60-item feed.
   const guideItems = GUIDES.map((g) => ({ title: g.h1, link: movedUrl(url(g.path)), date: g.date_modified || g.date_published, text: g.meta_description })).sort(newestFirst).slice(0, 10);
-  const listingItems = NEW_LISTINGS.map((s) => ({ title: `New listing: ${displayName(s)} from ${s.repo}`, link: movedUrl(listItemUrl(s)), date: s.listed_since, text: `${ensureSentence(s.summary || trimTo(s.description, 200))} Suede Skill Check: ${s.score}/100, grade ${s.grade}.` }));
+  const listingItems = NEW_LISTINGS.map((s) => ({ title: `New listing: ${displayName(s)} from ${s.repo}`, link: movedUrl(listItemUrl(s)), date: s.listed_since, text: `${ensureSentence(s.summary || trimTo(s.description, 200)).replace(/\s*\u2014\s*/g, ", ")} Suede Skill Check: ${s.score}/100, grade ${s.grade}.` }));
   const items = [...guideItems, ...listingItems.sort(newestFirst).slice(0, 60 - guideItems.length)].sort(newestFirst);
   const last = items.length ? items[0].date : data.generated;
   files.set(FEED_PATH, `<?xml version="1.0" encoding="UTF-8"?>
@@ -4598,6 +4858,37 @@ if (GROWTH) {
   const selected = JSON.parse(fs.readFileSync(path.join(repoRoot, 'directory/growth/comparisons.json'), 'utf8'));
   COMPARISON_PLAN = GROWTH_MODULE.comparisonPairs(TOPICS, installsFor, 50, selected.pairs, data.skills);
 }
+// What the compact listing and comparison templates in growth.mjs reuse from
+// the full skill page, so the two templates state the same facts the same way.
+const GROWTH_HELPERS = {
+  directorySite: DIRECTORY_SITE,
+  catOf: (s) => catBySlug.get(s.category),
+  summary: directorySummary,
+  facts: skillFacts,
+  before: beforeInstallCompact,
+  strengths: strengthsPanel,
+  skillFaq: (here, s) => faqBlock(here, skillFaqItems(s)),
+  similar: similarPanel,
+  siblings: (here, s) => {
+    const r = repos.get(s.repo_slug);
+    const list = r.skills.filter((o) => (o.featured || o.full_page) && o.id !== s.id).sort((x, y) => y.score - x.score || x.id.localeCompare(y.id)).slice(0, 6);
+    if (!list.length) return "";
+    return `      <section class="panel" aria-labelledby="siblings-title">
+        <h2 id="siblings-title">More from ${esc(s.repo)}</h2>
+        <div class="links">
+${relatedRows(here, list)}
+        </div>${r.hasPage ? `\n        <p><a href="${rel(here, r.target)}">All ${plural(r.skills.length, "skill")} in ${esc(s.repo)}</a></p>` : ""}
+      </section>`;
+  },
+  repoTrail: (s) => { const r = repos.get(s.repo_slug); return r.hasPage ? [[r.target, s.repo]] : []; },
+  repoLink: (here, s) => { const r = repos.get(s.repo_slug); return r.hasPage ? `<a href="${rel(here, r.target)}">${esc(s.repo)}</a>` : `<a href="https://github.com/${esc(s.repo)}" target="_blank" rel="noopener">${esc(s.repo)}</a>`; },
+  topicLinks: (here, s) => (TOPICS_BY_SKILL.get(s.id) || []).slice(0, 6).map((x) => `<a href="${rel(here, topicPath(x))}">${esc(x.topic.name)}</a>`).join(", "),
+  topicRow: (here, topic) => { const x = TOPICS.find((y) => y.topic.id === topic.id); return x ? `<a class="link-row" href="${rel(here, topicPath(x))}"><b>${esc(x.topic.name)} skills</b><span>${plural(x.rows.length, "listed skill")}</span></a>` : ""; },
+  altLink: (here, s) => { const alt = altBySkill.get(s.id); return alt ? `<a class="link-row" href="${rel(here, altPath(s))}"><b>${esc(altName(s))} skill alternatives</b><span>${plural(alt.peers.length, "similar skill")}</span></a>` : ""; },
+  flagLabel: (f) => flagById.get(f).label,
+  laneLabel: (id) => laneById.get(id).label,
+  listPhrase, plural, longDate, publisherName, installCommand,
+};
 function staticComparisonsPanel(here) {
   return `<section class="panel"><h2>Compare skills for the same task</h2><p>Saved comparisons with score components, licenses and source links. Read any comparison without JavaScript.</p><div class="links">${COMPARISON_PLAN.map(p => `<a class="link-row" href="${rel(here, `directory/compare/skills/${p.slug}/`)}"><b>${esc(displayName(p.a))} vs ${esc(displayName(p.b))}</b><span>${esc(p.a.repo)} · ${esc(p.b.repo)} · ${esc(p.topics[0].name)}</span></a>`).join('')}</div></section>`;
 }
@@ -4955,15 +5246,202 @@ ${apiFaq.html}`;
   }));
 }
 
+// One profile per GitHub owner with at least two graded skills in the
+// dataset: every repository the owner publishes, the skills in them, their
+// scores, grades and licenses. Suede's own skills stay out, as they do from
+// every ranking. All figures come from the dated snapshot.
+const ORG_MIN_SKILLS = 2;
+const ORG_TABLE_MAX = 100;
+const orgPath = (slug) => `${PUBLISHERS_PATH}${slug}/`;
+const ORGS = (() => {
+  const by = new Map();
+  for (const r of repos.values()) {
+    const slug = r.slug.split("/")[0];
+    if (!by.has(slug)) by.set(slug, { slug, owner: r.owner, repos: [] });
+    by.get(slug).repos.push(r);
+  }
+  const out = new Map();
+  for (const o of by.values()) {
+    const skills = o.repos.flatMap((r) => r.skills);
+    if (skills.length < ORG_MIN_SKILLS || skills.some(isFirstParty)) continue;
+    o.skills = [...skills].sort((a, b) => b.score - a.score || a.id.localeCompare(b.id));
+    o.repos.sort((a, b) => b.skills.length - a.skills.length || a.slug.localeCompare(b.slug));
+    o.official = o.repos.some((r) => r.official);
+    o.name = publisherName(o.owner, o.official);
+    const scores = o.skills.map((s) => s.score);
+    o.avg = Math.round((scores.reduce((n, x) => n + x, 0) / scores.length) * 10) / 10;
+    o.max = scores[0];
+    o.min = scores[scores.length - 1];
+    o.grades = gradeCountsOf(o.skills);
+    o.top = o.skills[0];
+    o.licenses = licenseCounts(o.skills);
+    o.installs = INSTALLS ? o.skills.reduce((n, s) => n + (installsFor(s)?.installs || 0), 0) : 0;
+    o.commit = o.repos.reduce((d, r) => (r.commit > d ? r.commit : d), "");
+    const cats = new Map();
+    for (const s of o.skills) cats.set(s.category, (cats.get(s.category) || 0) + 1);
+    o.categories = [...cats.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    out.set(o.slug, o);
+  }
+  // Two owners that share a display name ("Vercel" for vercel and
+  // vercel-labs) are told apart by their GitHub owner name.
+  const names = new Map();
+  for (const o of out.values()) names.set(o.name.toLowerCase(), (names.get(o.name.toLowerCase()) || 0) + 1);
+  for (const o of out.values()) if (names.get(o.name.toLowerCase()) > 1) o.name = o.owner;
+  return out;
+})();
+function gradeCountsOf(rows) {
+  return Object.fromEntries(["A", "B", "C", "D"].map((g) => [g, rows.filter((s) => s.grade === g).length]));
+}
+const orgFor = (s) => ORGS.get(s.repo_slug.split("/")[0]) || null;
+const orgAvg = (o) => (Number.isInteger(o.avg) ? String(o.avg) : o.avg.toFixed(1));
+function orgTitle(o) {
+  const n = o.skills.length;
+  const fit = [`${o.name} Agent Skills: ${n} Graded, Avg Score ${orgAvg(o)}`, `${o.name} Skills: ${n} Graded, Avg Score ${orgAvg(o)}`, `${o.name}: ${n} Graded Skills, Avg ${orgAvg(o)}`].find((t) => t.length <= TITLE_MAX);
+  if (!fit) throw new Error(`publisher ${o.slug}: no title fits ${TITLE_MAX} characters`);
+  return fit;
+}
+// "Publisher profile" row for repository and skill fact tables.
+const orgCell = (here, s) => {
+  const o = orgFor(s);
+  return o ? `<a href="${rel(here, orgPath(o.slug))}">${esc(o.name)}: ${plural(o.skills.length, "graded skill")}, average score ${orgAvg(o)}</a>` : "";
+};
+
+function renderOrg(o) {
+  const here = orgPath(o.slug);
+  const n = o.skills.length;
+  const bc = crumbs(here, [["directory/", "Directory"], [PUBLISHERS_PATH, "Publishers"], [null, o.name]]);
+  const top = o.top;
+  const share = (k) => `${Math.round((100 * k) / n)}%`;
+  const gradeLine = GRADE_BANDS.filter(([g]) => o.grades[g]).map(([g]) => `${fmt(o.grades[g])} grade ${g}`);
+  const licenseText = o.licenses.map(([l, k]) => `${l} (${fmt(k)})`).join(", ");
+  const withPages = o.skills.filter((s) => s.featured || s.full_page).length;
+  const lead = `${o.name} publishes ${plural(n, "graded agent skill")} in ${plural(o.repos.length, "repository", "repositories")} listed in the directory. They average ${orgAvg(o)}/100 on the Suede Skill Check, from ${o.min} to ${o.max}, and ${displayName(top)} leads at ${top.score}/100.`;
+  const facts = factsTable([
+    ["Publisher", `<a href="https://github.com/${esc(o.owner)}" target="_blank" rel="noopener">${esc(o.name)}</a>${officialTag(o.official)}`],
+    ["GitHub owner", `<a href="https://github.com/${esc(o.owner)}" target="_blank" rel="noopener">github.com/${esc(o.owner)}</a>`],
+    ["Graded skills", fmt(n)],
+    ["Repositories", fmt(o.repos.length)],
+    ["Average score", `${orgAvg(o)}/100`],
+    ["Score range", `${o.min} to ${o.max}`],
+    ["Grades", esc(listPhrase(gradeLine))],
+    ["Top skill", `${listingLink(here, top)} ${gradeChip(top)}`],
+    ["Licenses", esc(licenseText)],
+    ["Categories", o.categories.map(([c, k]) => `<a href="${rel(here, catPath(c))}">${esc(catBySlug.get(c).title)}</a> (${fmt(k)})`).join(", ")],
+    o.installs ? ["Recorded CLI installs", `${esc(compact(o.installs))} across its listed skills`] : ["", ""],
+    ["Last commit", longDate(o.commit)],
+    ["Snapshot", longDate(data.generated)],
+  ]);
+  const gradeRows = GRADE_BANDS.map(([g, band]) => `              <tr><td><span class="grade grade-${g.toLowerCase()}">Grade ${g}</span></td><td>${band}</td><td class="num">${fmt(o.grades[g])}</td><td class="num">${share(o.grades[g])}</td></tr>`).join("\n");
+  const repoRows = o.repos.map((r) => {
+    const sc = r.skills.map((s) => s.score);
+    const avg = Math.round((sc.reduce((a, b) => a + b, 0) / sc.length) * 10) / 10;
+    const best = [...r.skills].sort((a, b) => b.score - a.score || a.id.localeCompare(b.id))[0];
+    return `              <tr><td class="name"><a href="${rel(here, r.target)}">${esc(r.repo)}</a></td><td class="num">${fmt(r.skills.length)}</td><td class="num">${Number.isInteger(avg) ? avg : avg.toFixed(1)}</td><td>${listingLink(here, best)} (${best.score}/100)</td><td>${esc(r.licenseCounts.map(([l]) => l).join(", "))}</td><td>${longDate(r.commit)}</td></tr>`;
+  }).join("\n");
+  const shown = o.skills.slice(0, ORG_TABLE_MAX);
+  const drivers = fullPointDrivers(top);
+  const topText = `${displayName(top)} from ${top.repo} scores ${top.score}/100, grade ${top.grade}${drivers.length ? `, with full points for ${listPhrase(drivers)}` : ""}. ${ensureSentence(top.featured ? top.summary : trimTo(top.description, 220))}`;
+  const subject = `${o.name} skills`;
+  const faq = faqBlock(here, [
+    [`How many agent skills does ${o.name} publish?`, `The directory grades ${plural(n, "skill")} from ${o.name} in ${plural(o.repos.length, "repository", "repositories")}: ${listPhrase(o.repos.slice(0, 4).map((r) => `${r.repo} (${fmt(r.skills.length)})`))}${o.repos.length > 4 ? " and others" : ""}. The count comes from the ${longDate(data.generated)} snapshot.`],
+    [`What is the highest-scoring ${o.name} skill?`, topText],
+    [`How do ${o.name} skills score on the Suede Skill Check?`, `They average ${orgAvg(o)}/100 across ${plural(n, "skill")}, with scores from ${o.min} to ${o.max}: ${listPhrase(gradeLine)}. Each score is computed from the skill's published files with the same rubric as every other listing.`],
+    [`Are ${o.name} skills free?`, freeAnswer(o.skills, subject)],
+    [`How do I install a ${o.name} skill?`, installAnswer(o.skills, o.name)],
+  ]);
+  const body = `${bc.html}
+      <p class="lead">${esc(lead)}</p>
+      <p><a class="button" href="https://github.com/${esc(o.owner)}" target="_blank" rel="noopener">View ${esc(o.owner)} on GitHub</a></p>
+      <section class="panel" aria-labelledby="facts-title">
+        <h2 id="facts-title">At a glance</h2>
+${facts}
+      </section>
+      <section class="panel" id="scores" aria-labelledby="scores-title">
+        <h2 id="scores-title">Score distribution</h2>
+        <p>${esc(o.name)}'s ${plural(n, "skill")} by Suede Skill Check grade. The average is ${orgAvg(o)}/100; the directory-wide median is ${dist.median}.</p>
+        <div class="table-wrap">
+          <table class="checks">
+            <thead><tr><th scope="col">Grade</th><th scope="col">Score band</th><th scope="col" class="num">Skills</th><th scope="col" class="num">Share</th></tr></thead>
+            <tbody>
+${gradeRows}
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">Scores measure the published files: structure, description quality, instruction depth, bundled files, maintenance and curated-list citations. <a href="${rel(here, "directory/methodology/")}">How the score works</a>.</p>
+      </section>
+      <section class="panel" id="top-skill" aria-labelledby="top-title">
+        <h2 id="top-title">Top skill: ${esc(displayName(top))}</h2>
+        <p>${esc(topText)}</p>
+        <p>${listingLink(here, top)} &middot; <a href="${rel(here, `${skillPath(top)}report.json`)}">Score report</a></p>
+      </section>
+      <section class="panel" id="repositories" aria-labelledby="repos-title">
+        <h2 id="repos-title">${esc(o.name)} repositories</h2>
+        <div class="table-wrap">
+          <table class="checks">
+            <thead><tr><th scope="col">Repository</th><th scope="col" class="num">Skills</th><th scope="col" class="num">Average score</th><th scope="col">Top skill</th><th scope="col">License</th><th scope="col">Last commit</th></tr></thead>
+            <tbody>
+${repoRows}
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="panel" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">${n > ORG_TABLE_MAX ? `Top ${ORG_TABLE_MAX} of ${fmt(n)} ${esc(o.name)} skills by score` : `All ${fmt(n)} ${esc(o.name)} skills by score`}</h2>
+        <p class="muted">${withPages ? `${plural(withPages, "skill")} ${withPages === 1 ? "has" : "have"} a full review page; other names open the publisher's source.` : "Names open the publisher's source."}${n > ORG_TABLE_MAX ? ` Each repository page lists its complete collection.` : ""}</p>
+${n > 30 ? filterField("org-skills", shown.length, "skills") : ""}
+${skillTable(here, shown, { id: "org-skills", showRepo: true, caption: "skills" })}
+      </section>
+      <section class="panel" id="licenses" aria-labelledby="licenses-title">
+        <h2 id="licenses-title">Licenses</h2>
+        <p>${esc(o.name)}'s skills by declared license, and by the directory's cost and license lanes: ${LANES.filter((l) => o.skills.some((s) => s.lane === l.id)).map((l) => `<a href="${rel(here, lanePath(l.id))}">${esc(l.label)}</a> (${fmt(o.skills.filter((s) => s.lane === l.id).length)})`).join(", ")}.</p>
+        <ul>${o.licenses.map(([l, k]) => `<li><b>${esc(l)}</b>: ${plural(k, "skill")}</li>`).join("")}</ul>
+      </section>
+${faq.html}
+      <section class="panel" aria-labelledby="more-title">
+        <h2 id="more-title">Keep browsing</h2>
+        <p><a href="${rel(here, PUBLISHERS_PATH)}">All publishers</a> &middot; ${o.categories.slice(0, 3).map(([c]) => `<a href="${rel(here, catPath(c))}">${esc(catBySlug.get(c).title)}</a>`).join(" &middot; ")} &middot; <a href="${rel(here, COMPARE_PATH)}">Compare skills side by side</a></p>
+      </section>
+${servicesCta("repository", o.categories[0][0], here)}`;
+  const title = orgTitle(o);
+  const description = fitMeta([
+    `${o.name} publishes ${n} graded agent skills in ${plural(o.repos.length, "repository", "repositories")}, averaging ${orgAvg(o)}/100. See every score, license and the top skill, ${displayName(top)}.`,
+    `${o.name} publishes ${n} graded agent skills averaging ${orgAvg(o)}/100. See every score, license and the top skill, ${displayName(top)}.`,
+    `${o.name} publishes ${n} graded agent skills averaging ${orgAvg(o)}/100 on the Suede Skill Check. See every score and license.`,
+    `${n} graded agent skills from ${o.name}, averaging ${orgAvg(o)}/100 on the Suede Skill Check, with licenses and sources.`,
+  ], `publisher ${o.slug}`);
+  files.set(`${here}index.html`, page({
+    here, title, description,
+    keywords: setKeywords(here, [`${o.owner} agent skills by score`, `${o.name} agent skills`, `${o.owner} skills`, `${o.name} claude code skills`, `${o.name} skills`, "agent skill publishers"]),
+    h1Html: `      <div class="eyebrow">Publisher &middot; ${esc(o.owner)}</div>
+      <h1>${esc(o.name)} agent skills <span class="h1-sub">${plural(n, "graded skill")}, average score ${orgAvg(o)}</span></h1>`,
+    body,
+    jsonld: [
+      { "@context": "https://schema.org", "@type": "CollectionPage", "@id": `${url(here)}#page`, name: title, description, url: url(here), dateModified: PAGE_DATE, inLanguage: "en", isPartOf: DIRECTORY_SITE, publisher: PUBLISHER_REF, breadcrumb: { "@id": `${url(here)}#breadcrumb` },
+        about: { "@type": "Organization", name: o.name, url: `https://github.com/${o.owner}` },
+        mainEntity: { "@type": "ItemList", "@id": `${url(here)}#list`, name: `${o.name} agent skills by score`, numberOfItems: shown.length, itemListElement: shown.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: displayName(s), url: listItemUrl(s) })) } },
+      bc.ld,
+      faq.ld,
+    ],
+    footerNote: `${esc(o.name)} skills on ${SITE_LABEL}. Every repository belongs to its publisher; the directory links to it and hosts none of its code.`,
+  }));
+}
+
 function renderPublishers() {
   const here = PUBLISHERS_PATH;
   const bc = crumbs(here, [["directory/", "Directory"], [null, "Publishers"]]);
   const list = [...repos.values()].filter((r) => r.target).map((r) => ({
     r, best: Math.max(...r.skills.map((x) => x.score)), installs: INSTALLS ? r.skills.reduce((n, x) => n + (installsFor(x)?.installs || 0), 0) : null,
   })).sort((a, b) => (b.installs || 0) - (a.installs || 0) || b.r.skills.length - a.r.skills.length || a.r.repo.toLowerCase().localeCompare(b.r.repo.toLowerCase()));
-  const rowsHtml = list.map(({ r, best, installs }) => `            <tr data-name="${esc(r.repo.toLowerCase())}"><td class="name"><a href="${rel(here, r.target)}">${esc(r.repo)}</a>${officialTag(r.official)}</td><td class="meta">${esc(r.publisher)}</td><td class="num">${fmt(r.skills.length)}</td><td class="num">${best}</td>${INSTALLS ? `<td class="num">${installs ? compact(installs) : ""}</td>` : ""}<td class="desc">${r.categories.slice(0, 3).map((c) => `<a href="${rel(here, catPath(c))}">${esc(catBySlug.get(c).label)}</a>`).join(", ")}</td></tr>`).join("\n");
+  const rowsHtml = list.map(({ r, best, installs }) => `            <tr data-name="${esc(r.repo.toLowerCase())}"><td class="name"><a href="${rel(here, r.target)}">${esc(r.repo)}</a>${officialTag(r.official)}</td><td class="meta">${ORGS.has(r.slug.split("/")[0]) ? `<a href="${rel(here, orgPath(r.slug.split("/")[0]))}">${esc(r.publisher)}</a>` : esc(r.publisher)}</td><td class="num">${fmt(r.skills.length)}</td><td class="num">${best}</td>${INSTALLS ? `<td class="num">${installs ? compact(installs) : ""}</td>` : ""}<td class="desc">${r.categories.slice(0, 3).map((c) => `<a href="${rel(here, catPath(c))}">${esc(catBySlug.get(c).label)}</a>`).join(", ")}</td></tr>`).join("\n");
   const body = `${bc.html}
-      <p class="lead">${fmt(list.length)} repositories publish the ${fmt(data.skills.length)} listed skills. ${fmt(list.filter((x) => x.r.official).length)} are official publishers, the companies behind the tools their skills work with.${INSTALLS ? " Install totals add up each repository's recorded CLI installs." : ""}</p>
+      <p class="lead">${fmt(list.length)} repositories publish the ${fmt(data.skills.length)} listed skills. ${fmt(list.filter((x) => x.r.official).length)} are official publishers, the companies behind the tools their skills work with.${INSTALLS ? " Install totals add up each repository's recorded CLI installs." : ""} ${fmt(ORGS.size)} publishers with two or more graded skills have a profile: select a publisher name for its scores, licenses and top skill.</p>
+      <section class="panel" id="profiles" aria-labelledby="profiles-title">
+        <h2 id="profiles-title">Publisher profiles</h2>
+        <p class="muted">Every publisher with two or more graded skills, most skills first.</p>
+        <div class="links">
+${[...ORGS.values()].sort((a, b) => b.skills.length - a.skills.length || a.slug.localeCompare(b.slug)).map((o) => `          <a class="link-row" href="${rel(here, orgPath(o.slug))}"><b>${esc(o.name)}</b><span>${plural(o.skills.length, "graded skill")} &middot; average score ${orgAvg(o)}</span></a>`).join("\n")}
+        </div>
+      </section>
       <section class="panel" aria-labelledby="publishers-title">
         <h2 id="publishers-title">All publishers</h2>
         <div class="table-filter" hidden><label class="filter-label" for="publishers-filter">Filter by publisher or repository</label>
@@ -5009,6 +5487,8 @@ if (fs.existsSync(path.join(repoRoot, "directory/agents.json"))) {
   const agentModel = loadAgentCatalog(repoRoot);
   const ungraded = loadUngradedCatalog(repoRoot, agentModel.products);
   agentCounts = { products: agentModel.products.length, editions: agentModel.editions.length, ungraded: ungraded?.entries.length || 0 };
+  AGENT_PRODUCTS = agentModel.products.map((p) => ({ id: p.id, name: p.name, summary: p.summary }));
+  AGENT_UNGRADED = agentCounts.ungraded;
   const agentFiles = renderAgents(agentModel, { page, crumbs, rel, url, setKeywords, pageDate: PAGE_DATE, root: repoRoot, ungraded });
   for (const [key, value] of agentFiles) files.set(key, value);
 }
@@ -5028,6 +5508,13 @@ if (fs.existsSync(path.join(repoRoot, 'directory/applications.json'))) {
   }));
 }
 renderCheck();
+for (const g of GUIDES.filter((x) => x.generator)) {
+  if (g.generator !== "best-claude-skills") throw new Error(`pages.json: ${g.id} names an unknown generator ${g.generator}`);
+  g.data_snapshot = data.generated;
+  g.markdown = bestClaudeSkillsMarkdown({ ranked: data.skills.filter((s) => !isFirstParty(s)).sort(byScore), categories, listing: (s) => listingTarget(s), name: displayName, snapshot: data.generated, h1: g.h1 });
+  const out = path.join(repoRoot, g.source);
+  if (!fs.existsSync(out) || fs.readFileSync(out, "utf8") !== g.markdown) fs.writeFileSync(out, g.markdown);
+}
 if (GUIDES.length) {
   renderGuidesHub();
   for (const g of GUIDES) renderGuide(g);
@@ -5036,7 +5523,7 @@ render404();
 for (const c of categories) renderCategory(c);
 if (TASKS.length) {
   renderTaskHub();
-  for (const t of TASKS) renderTask(t);
+  for (const t of TASKS) (taskOwner(t) ? renderTaskRedirect(t) : renderTask(t));
 }
 for (const a of ALTERNATIVES) renderAlternatives(a);
 if (TOPICS.length) renderTopicsHub();
@@ -5062,6 +5549,7 @@ for (const c of COMPETITORS) {
 }
 renderApi();
 renderPublishers();
+for (const o of ORGS.values()) renderOrg(o);
 if (KINDS.length) files.set("directory/kinds.json", `${JSON.stringify({ updated: KINDS_UPDATED, kinds: KINDS.map((k) => ({ id: k.id, path: `/${k.path}/`, name: k.name, entries: kindEntries(k).map((e) => ({ id: e.id, name: e.name, repo: e.repo || null, url: e.url, publisher: e.publisher, official: Boolean(e.official), summary: e.summary, install: e.install || null, license: e.license || null })) })) }, null, 1)}\n`);
 if (INSTALLS) files.set("directory/installs.json", `${JSON.stringify({ source: { name: "Vercel Skills CLI", url: "https://github.com/vercel-labs/skills", about: "https://github.com/vercel-labs/skills#readme", method: "Recorded installs from anonymous CLI telemetry, read from the public install snapshot." }, fetched: INSTALLS.fetched, all_time_total: INSTALLS.all_time_total, listed_matches: INSTALLS_MATCHED, skills: Object.fromEntries(data.skills.filter((x) => installsFor(x)).map((x) => [installKey(x), installsFor(x).installs])) }, null, 1)}\n`);
 for (const r of repos.values()) if (r.hasPage) renderRepo(r);
@@ -5069,7 +5557,7 @@ for (const s of featured) renderSkill(s);
 if (GROWTH_MODULE) GROWTH_MODULE.renderGrowth({ root: repoRoot, files, data, page, crumbs, rel, url, esc, fmt, setKeywords,
   pageDate: PAGE_DATE, publisher: PUBLISHER_REF, directoryRef: DIRECTORY_REF, skillPath, listingTarget, reportPanel,
   qualityBadgeBlock, listingActions, installSection, factsTable, skillTitle, servicesCta, publisherClaim, installsFor, installsDate: INSTALLS?.fetched,
-  topics: TOPICS, comparisonPlan: COMPARISON_PLAN, newsletter: NEWSLETTER, skillReport });
+  topics: TOPICS, comparisonPlan: COMPARISON_PLAN, newsletter: NEWSLETTER, skillReport, h: GROWTH_HELPERS });
 for (const s of data.skills) files.set(`${skillPath(s)}report.json`, JSON.stringify(skillReport(s)) + "\n");
 // Quality shields only for listed skills scoring 80-99. A listed skill below
 // 80 keeps valid badge.svg and score.svg URLs, which serve the general listing
@@ -5094,7 +5582,7 @@ verifyInternalLinks();
 
 // llms.txt carries one line about the directory, with live counts.
 const llmsPath = path.join(docsRoot, "llms.txt");
-const llmsLine = `- [Agent Skills Directory](${DIR_URL}): A curated index of ${fmt(data.skills.length)} public Agent Skills (${openPct}% under an open-source or open-content license) from ${repos.size} other GitHub repositories, in ${categories.length} category directories. Every listing links to the author's repository, passes the Suede Skill Check's structural listing gate, shows a 0–99 quality score and letter grade, and states its license; the ${fmt(dist.shielded)} skills scoring 80–99 offer numeric and letter README badges (either valid linked badge can qualify for verified promotion); security scan status is separately marked not scanned; full skill pages summarize the scripts, credentials and network calls found in the skill's files; [how skills are listed](${DIR_URL}methodology/). Edited by Jason Colapietro, Suede. Category directories:`;
+const llmsLine = `- [Agent Skills Directory](${DIR_URL}): A curated index of ${fmt(data.skills.length)} public Agent Skills (${openPct}% under an open-source or open-content license) from ${repos.size} GitHub repositories in ${categories.length} category directories. Every listing links to the author's repository, passes the Suede Skill Check's structural listing gate, shows a 0–99 quality score and letter grade, and states its license; the ${fmt(dist.shielded)} skills scoring 80–99 offer numeric and letter README badges (either valid linked badge can qualify for verified promotion); security scan status is separately marked not scanned; full skill pages summarize the scripts, credentials and network calls found in the skill's files; [how skills are listed](${DIR_URL}methodology/). Edited by Jason Colapietro, Suede. Category directories:`;
 // Under it, one indented line per category hub, so an answer engine can cite
 // the page that matches a query ("SEO skills for Claude") instead of the hub.
 const llmsCategoryLines = categories.map((c) => `  - [${c.seo_title}](${url(catPath(c.slug))}): ${fmt(skillsByCat.get(c.slug).length)} listed ${c.short} skills.`);
@@ -5113,7 +5601,7 @@ const llmsMoreLines = [
   `- [Security](${url(SECURITY_PATH)}): What the directory checks before listing a skill (structure, license, policy, what the files touch on ${fmt(featured.length)} full pages), three documented registry attacks with sources, and a review checklist.`,
   ...(STACKS.length ? [`- [Recommended stacks by task](${url(STACKS_PATH)}): ${plural(STACKS.length, "stack")} by Jason Colapietro, each naming the Suede skill for the task and recommending third-party skills only:`, ...STACKS.map((st) => `  - [${st.h1}](${url(stackPath(st))}): ${st.meta_description}`)] : []),
   ...KINDS.map((k) => `- [${k.name}](${url(kindPath(k))}): ${k.meta} ${fmt(kindEntries(k).length)} ${kindEntries(k).some((entry) => !entry.repo) ? "projects" : "repositories"}, listed and not graded.`),
-  `- [Publishers](${url(PUBLISHERS_PATH)}): ${fmt(repos.size)} repositories with skill counts, best scores and official status.`,
+  `- [Publishers](${url(PUBLISHERS_PATH)}): ${fmt(repos.size)} repositories with skill counts, best scores and official status, and ${fmt(ORGS.size)} publisher profiles with each publisher's graded skills, average score, score distribution and licenses.`,
   ...(COMPETITORS.length ? [`- [Compare](${url(COMPARE_PATH)}): compare listed skills side by side, and the Suede Skills Directory compared with other agent skill directories:`, ...COMPETITORS.flatMap((c) => [`  - [Suede Skills Directory vs ${c.name}](${url(versusPath(c))}): ${fillVersus(c.vs_meta, versusValues(c))}`, `  - [${c.name} alternatives](${url(altBrandPath(c))}): ${fillVersus(c.alt_meta, versusValues(c))}`])] : []),
   `- [API and data](${url(API_PATH)}): the search index, per-skill reports, badges, ${INSTALLS ? "the install snapshot from the Vercel Skills CLI, " : ""}the RSS feed and the sitemap, all static files.`,
 ];
@@ -5147,7 +5635,20 @@ function dated(abs, content) {
   if (!content.includes(PAGE_DATE)) return content;
   const existing = fs.existsSync(abs) ? fs.readFileSync(abs, "utf8") : null;
   const m = existing && existing.match(DATE_RE);
-  if (m && content.split(PAGE_DATE).join(m[1]) === existing) return existing;
+  if (!m) return content.split(PAGE_DATE).join(localToday());
+  const kept = content.split(PAGE_DATE).join(m[1]);
+  if (kept === existing) return existing;
+  // The date follows the page's own content: its title, its description and
+  // everything in <main>. A change to the shared navigation, footer, assets
+  // or structured data leaves those as they were, so the page keeps its date
+  // and the sitemap's lastmod (read from dateModified) moves only when what
+  // a reader or a search result shows for that page changed.
+  const own = (html) => {
+    const main = html.match(/<main\b[\s\S]*<\/main>/)?.[0];
+    return main ? [html.match(/<title>[^<]*<\/title>/)?.[0], html.match(/<meta name="description" content="[^"]*">/)?.[0], main].join("\n") : null;
+  };
+  const before = own(existing);
+  if (before !== null && before === own(kept)) return kept;
   return content.split(PAGE_DATE).join(localToday());
 }
 

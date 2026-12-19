@@ -49,20 +49,33 @@ class DirectoryInstallTests(unittest.TestCase):
         cls.tmp = tempfile.TemporaryDirectory(prefix="directory-install-")
         cls.addClassCleanup(cls.tmp.cleanup)
         cls.root = Path(cls.tmp.name)
-        for name in ("scripts/build-directory.mjs", "directory/assets/featured.svg", "scripts/directory/installs.mjs", "scripts/directory/applications.mjs", "scripts/directory/pixel-icons.mjs", "directory/categories.json",
+        for name in ("scripts/build-directory.mjs", "scripts/directory/source-routes.mjs", "directory/source-routes.json", "directory/assets/featured.svg", "scripts/directory/installs.mjs", "scripts/directory/applications.mjs", "scripts/directory/pixel-icons.mjs", "directory/categories.json",
                      "directory/notes.json", "directory/promotion.json", "directory/featured-projects.json", "directory/services-cta.json",
                      "scripts/directory/featured.mjs", "scripts/directory/badges.mjs", "scripts/directory/editorial.mjs", "scripts/directory/editorial-ratings.mjs", "scripts/directory/metadata.mjs",
-                     "scripts/directory/check-client.js", "scripts/directory/task-pages.mjs", "scripts/directory/versus.mjs", "directory/task-pages.json", "scripts/directory/topics.mjs", "scripts/directory/facets.mjs", "scripts/directory/listed-since.mjs", "directory/topics.json", "docs/llms.txt"):
+                     "scripts/directory/check-client.js", "scripts/directory/task-pages.mjs", "scripts/directory/versus.mjs", "directory/task-pages.json", "scripts/directory/topics.mjs", "scripts/directory/facets.mjs", "scripts/directory/listed-since.mjs", "scripts/directory/best-claude-skills.mjs", "scripts/directory/rising-archive.mjs", "scripts/directory/breakout.mjs", "directory/topics.json", "docs/llms.txt"):
             target = cls.root / name
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(ROOT / name, target)
         shutil.copytree(ROOT / "scripts/directory/badges", cls.root / "scripts/directory/badges")
         (cls.root / "scripts/lib").mkdir()
         data = json.loads((ROOT / "directory/skills.json").read_text())
-        # graded-v2 scores read the repository's commit date and citations, so
+        # graded-v3 scores read the repository's commit date and citations, so
         # each fixture keeps its template's repository facts and its score.
         template = next(s for s in data["skills"] if s.get("featured") and s["license"] == "MIT" and s["grade"] == "A")
-        low = next(s for s in data["skills"] if s.get("featured") and s["license"] == "MIT" and s["score"] < 80)
+        # graded-v3 lifts every full-page skill to 80 or more, so the below-80
+        # fixture is a full-page record with a thin description and body on an
+        # old, uncited repository, scored by the Python grader.
+        import sys
+        sys.path.insert(0, str(ROOT / "scripts/directory"))
+        import grade
+        low = copy.deepcopy(template)
+        low.update(description="Use when testing.", kinds="", size=[5, 50, 1])
+        low.pop("allowed_tools", None)
+        low.pop("compatibility", None)
+        low_meta = {**copy.deepcopy(data["repos"][template["repo"]]), "commit_date": "2020-01-01", "lists": []}
+        low["score"] = grade.quality_score(low, low_meta, data["generated"])
+        low["grade"] = grade.letter_grade(low["score"])
+        assert low["score"] < 80, low["score"]
         cls.score = template["score"]
         cls.low_score, cls.low_grade = low["score"], low["grade"]
         cls.paths = [
@@ -89,7 +102,7 @@ class DirectoryInstallTests(unittest.TestCase):
             data["skills"].append(entry)
         meta = copy.deepcopy(data["repos"][template["repo"]])
         meta["branch"] = "release/$(printf unexpected)'`x`"
-        data["repos"] = {"fixture/skills": meta, "fixture/low": copy.deepcopy(data["repos"][low["repo"]])}
+        data["repos"] = {"fixture/skills": meta, "fixture/low": low_meta}
         cls.branch = meta["branch"]
         (cls.root / "directory/skills.json").write_text(json.dumps(data))
         (cls.root / "directory/repository-guides.json").write_text("{}")

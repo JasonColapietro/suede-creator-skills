@@ -137,6 +137,10 @@ class NeutralOssPositioningTests(unittest.TestCase):
         lane_count_claim = re.compile(r'class="(?:catalog-)?lane-count">\d+ skills<')
         for surface in ["README.md", "docs/index.html", "docs/guide.html", "docs/plugins.html", "docs/copy.html", "docs/skills/index.html", "docs/llms.txt"]:
             text = lane_count_claim.sub("", subset_claim.sub("", read(surface)))
+            if surface == "docs/skills/index.html":
+                # These are counts on individual pack links. The pack install test
+                # checks them against the exact skill list in each linked guide.
+                text = re.sub(r'class="pack-skill-count">\d+ skills ↗</span>', "", text)
             for stale in stale_counts:
                 with self.subTest(surface=surface, stale=stale):
                     # Whole numbers only: "1,822 skills" in a directory count

@@ -58,6 +58,17 @@ export function importApplications(issues) {
   }
   return [...applications.values()].sort((a, b) => b.applied_at.localeCompare(a.applied_at) || b.issue - a.issue);
 }
+// An application issue GitHub no longer serves (deleted, or its author's account
+// removed) keeps its place in the register: history never shrinks silently.
+// Any other missing issue still needs a human check.
+export function mergeApplicationHistory(previous, current, isGone) {
+  const seen = new Set(current.map(a => a.issue));
+  const missing = (previous?.applications || []).filter(a => !seen.has(a.issue));
+  const unexplained = missing.filter(a => !isGone(a.issue));
+  if (!current.length || unexplained.length) throw new Error(`Application history would shrink (${unexplained.map(a => '#' + a.issue).join(', ') || 'empty result'}); review removed or edited requests before updating the register`);
+  return [...current, ...missing].sort((a, b) => b.applied_at.localeCompare(a.applied_at) || b.issue - a.issue);
+}
+
 export function validateApplications(data) {
   if (data.schema_version !== 1 || !/^\d{4}-\d\d-\d\d$/.test(data.updated) || !Array.isArray(data.applications)) throw new Error('Invalid application register');
   const numbers = new Set();

@@ -56,6 +56,13 @@ export const SEO_KEYWORDS = {
     "SEO copy",
     "Suede Skills",
   ],
+  "bench/index.html": [
+    "seo skill bench",
+    "seo agent skills",
+    "seo skills leaderboard",
+    "best seo skills for claude code",
+    "Suede Skills",
+  ],
   "listings.html": [
     "claude code skills registry",
     "skills.sh listing",
@@ -108,6 +115,12 @@ export const SEO_KEYWORDS = {
     "CI ship gate",
     "ship DAG",
     "mcp server for agent skills",
+    "Suede Skills",
+  ],
+  "blog/seven-agent-workflows.html": [
+    "agent workflow examples",
+    "AI skills directory",
+    "MCP workflows",
     "Suede Skills",
   ],
   "blog/two-skills-and-the-bugs-that-wrote-them.html": [
@@ -310,6 +323,15 @@ export const SEO_KEYWORDS = {
     "conversion tracking",
     "UTM parameters",
     "tag audit",
+    "Suede Skills",
+  ],
+  "skills/suede-app-rea.html": [
+    "app rea skills",
+    "mobile app reverse engineering",
+    "Android APK analysis",
+    "iOS IPA analysis",
+    "DEX decompilation",
+    "Mach-O static analysis",
     "Suede Skills",
   ],
   "skills/suede-aso.html": [
@@ -760,6 +782,14 @@ export const SEO_KEYWORDS = {
     "sync one-sheet",
     "music supervisor pitch",
     "sync pitching",
+    "Suede Skills",
+  ],
+  "skills/suede-v2-simplifier.html": [
+    "V2 Simplifier",
+    "refactoring",
+    "regression testing",
+    "duplicate code",
+    "AI coding workflow",
     "Suede Skills",
   ],
   "skills/suede-video.html": [

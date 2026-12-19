@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const FILE = path.join(root, 'directory/growth/breakout.json');
+const HISTORY = path.join(root, 'directory/growth/breakout-history');
 export const QUERIES = ['claude skills', 'agent skills', 'claude code', 'mcp server', 'ai agent', 'codex', 'cursor', 'n8n', 'ai automation', 'agentic'];
 
 // Lures that impersonate tools to spread malware share a look: game cheats,
@@ -18,8 +19,15 @@ const LURE = /\b(trainer|cheats?|crack(ed)?|keygen|activator|loader|injector|exe
 // Pirated-software installers name a paid product next to setup wording.
 const PAID_APP = /\b(adobe|acrobat|photoshop|illustrator|premiere|after effects|lightroom|autocad|sketchup|fl studio|ableton|microsoft office|office 365|filmora|capcut pro|coreldraw)\b/i;
 const INSTALLER = /\b(setup|installer|desktop app|full version|license key|portable|20\d\d desktop)\b/i;
+// Repo names that clone and star-farm campaigns reuse week after week from
+// fresh throwaway accounts (one copy at a time slips past the family rules).
+const KNOWN_CAMPAIGN = /^(github-copilot-app|ai--manus2\.0|blender-ai-(copilot|mcp)[\w-]*)$/i;
 export function isLikelyLure(repo) {
+  if (KNOWN_CAMPAIGN.test(repo.full_name.split('/')[1] || '')) return true;
   const text = `${repo.full_name.replace(/[-_]/g, ' ')} ${repo.description || ''}`;
+  // The Blender add-on campaign rotates repo names but posts from throwaway
+  // accounts named word + birth year (okimesem1983, liebridunin1973).
+  if (/blender/i.test(text) && /^[a-z]+(19[4-9]\d|200\d)$/i.test(repo.full_name.split('/')[0])) return true;
   return LURE.test(text) || (PAID_APP.test(text) && INSTALLER.test(text)) || !(repo.description || '').trim();
 }
 
@@ -78,6 +86,8 @@ async function search(q, since) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   if (process.argv.includes('--check')) {
     validateBreakout(JSON.parse(fs.readFileSync(FILE, 'utf8')));
+    const latest = path.join(HISTORY, `${JSON.parse(fs.readFileSync(FILE, 'utf8')).date}.json`);
+    if (!fs.existsSync(latest)) throw new Error('breakout-history is missing the latest week');
     console.log('breakout.json is valid');
   } else {
     const date = new Date().toISOString().slice(0, 10);
@@ -86,6 +96,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     for (const q of QUERIES) items.push(...await search(q, since));
     const doc = validateBreakout({ date, since, source: 'https://api.github.com/search/repositories', repos: pickBreakouts(items, { since }) });
     fs.writeFileSync(FILE, JSON.stringify(doc, null, 2) + '\n');
+    // Keep every week: the Rising Skills archive renders from this folder.
+    fs.mkdirSync(HISTORY, { recursive: true });
+    fs.writeFileSync(path.join(HISTORY, `${doc.date}.json`), JSON.stringify(doc, null, 2) + '\n');
     console.log(`Recorded ${doc.repos.length} breakout repositories created since ${since}.`);
   }
 }

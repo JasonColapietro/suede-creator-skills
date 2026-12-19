@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-06",
+  "since": "2026-11-29",
+  "source": "https://api.github.com/search/repositories",
+  "repos": [
+    {
+      "repo": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "stars": 10085,
+      "created": "2026-12-02",
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+    },
+    {
+      "repo": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "stars": 901,
+      "created": "2026-11-30",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "description": "Honeypots that hack the hacking agent back"
+    },
+    {
+      "repo": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "stars": 845,
+      "created": "2026-11-30",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "description": "Truss is a programming language designed for agent-written software"
+    },
+    {
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "stars": 759,
+      "created": "2026-12-03",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
+    },
+    {
+      "repo": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "stars": 688,
+      "created": "2026-11-29",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server."
+    },
+    {
+      "repo": "JamesDimachkie/make-the-film",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "stars": 590,
+      "created": "2026-11-29",
+      "language": null,
+      "license": "Apache-2.0",
+      "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief"
+    },
+    {
+      "repo": "xuliang2024/wechat-notify-agent",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "stars": 505,
+      "created": "2026-11-30",
+      "language": "Python",
+      "license": "MIT",
+      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway"
+    },
+    {
+      "repo": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "stars": 435,
+      "created": "2026-12-04",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "An Agent Skill for making pixel art games and animations"
+    },
+    {
+      "repo": "matheusmongarde/zapflow",
+      "url": "https://github.com/matheusmongarde/zapflow",
+      "stars": 389,
+      "created": "2026-12-02",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS."
+    },
+    {
+      "repo": "StarKnightt/golden-line",
+      "url": "https://github.com/StarKnightt/golden-line",
+      "stars": 301,
+      "created": "2026-11-29",
+      "language": "HTML",
+      "license": "MIT",
+      "description": "An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet Next."
+    },
+    {
+      "repo": "hinderling/splat-to-model",
+      "url": "https://github.com/hinderling/splat-to-model",
+      "stars": 287,
+      "created": "2026-11-29",
+      "language": "Python",
+      "license": null,
+      "description": "End-to-end workflow and template for turning 3D Gaussian Splats into photorealistic, collision-free Blender/Cycles 3D models using collaborating agents."
+    },
+    {
+      "repo": "andylizf/open-daytona",
+      "url": "https://github.com/andylizf/open-daytona",
+      "stars": 284,
+      "created": "2026-11-29",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK."
+    }
+  ]
+}

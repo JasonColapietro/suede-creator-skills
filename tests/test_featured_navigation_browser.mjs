@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import path from 'node:path';
 
 export async function verifyFeaturedOrder(page) {
-  const expected = ['kling-global', 'scrapeatlas', 'aihot', 'asoscan', 'go-public', 'nexscope-amazon', 'nexscope-ecommerce', 'deed-page', 'resume-tribunal', 'siebly-crypto-exchange-api', 'tecadrise-bot', 'govisit', 'datacircle', 'resume-claim-guard', 'socratic-story-cartographer', 'agentswarm-work', 'cloudgpu', 'poptin-email-marketing', 'shiptopaid-lite', 'video-director', 'agent-qa', 'berlin-job-search', 'bulkpublish', 'empacer', 'frametell', 'inkroom', 'lfr', 'trong-hieu', 'geekflare', 'cisco-skill-scanner', 'opsibyte', 'extra-caffeine', 'costory', 'appie', 'coalwash', 'design-os', 'lava', 'arcmira'];
+  const expected = ['kling-global', 'vidmoat', 'ai-wrapped', 'instockfetch', 'akii', 'lead-scorer', 'alphasift', 'zeroai', 'scrapeatlas', 'aihot', 'asoscan', 'go-public', 'nexscope-amazon', 'nexscope-ecommerce', 'deed-page', 'resume-tribunal', 'siebly-crypto-exchange-api', 'tecadrise-bot', 'govisit', 'datacircle', 'resume-claim-guard', 'socratic-story-cartographer', 'agentswarm-work', 'cloudgpu', 'poptin-email-marketing', 'shiptopaid-lite', 'video-director', 'agent-qa', 'berlin-job-search', 'bulkpublish', 'empacer', 'frametell', 'inkroom', 'lfr', 'trong-hieu', 'geekflare', 'cisco-skill-scanner', 'opsibyte', 'extra-caffeine', 'costory', 'appie', 'coalwash', 'design-os', 'lava', 'arcmira'];
   assert.deepEqual(await page.locator('article.featured-project').evaluateAll((cards) => cards.map((card) => card.id)), expected);
   assert.deepEqual(await page.locator('.featured-jump a[href^="#"]').evaluateAll((links) => links.map((link) => link.hash.slice(1))), expected);
 }
@@ -64,7 +64,7 @@ export async function verifyFeaturedArtwork(page, base, output, mount = '/direct
       const id = img.closest('article').id;
       return { id, large: img.src, small: new URL(img.srcset.split(' ')[0], location.href).href, lazy: img.loading };
     }));
-    assert.equal(links.length, 38);
+    assert.equal(links.length, 45);
     assert.equal(new Set(links.map((link) => link.large)).size, links.length);
     for (const img of links) {
       assert.ok(img.large.endsWith('/featured-artwork/' + img.id + '.webp'), img.id);

@@ -39,7 +39,10 @@
   "skillsforbots/grok-bot-skills",
   "klingai-tech/claude-plugin",
   "frontmost-ai/aeo-skills",
-  "aistudio12/socialmediascraper-skills"
+  "aistudio12/socialmediascraper-skills",
+  "taskade/skills",
+  "oleenwang/docsmith-skills",
+  "thedesignproject/agent-skills"
  ],
  "skills": {
   "appierun/appie-mcp": [
@@ -921,6 +924,7 @@
    "suede-ai-eval",
    "suede-ai-seo",
    "suede-analytics",
+   "suede-app-rea",
    "suede-aso",
    "suede-attribution",
    "suede-campaign-in-a-box",
@@ -962,6 +966,7 @@
    "suede-ops-assessment",
    "suede-organic-gap-research",
    "suede-parity-contract",
+   "suede-v2-simplifier",
    "suede-paywalls",
    "suede-play-release",
    "suede-pricing",
@@ -1108,6 +1113,30 @@
    "x-brand-conversation-research",
    "youtube-sponsor-research",
    "youtube-video-evidence-brief"
+  ],
+  "oleenwang/docsmith-skills": [
+   "local-document-reader-and-invoice-field-extractor",
+   "csv-column-type-checker",
+   "dataset-reconciler",
+   "checksum-verified-pii-redactor-for-logs-and-transcripts"
+  ],
+  "thedesignproject/agent-skills": [
+   "accessibility",
+   "agentic-design-systems",
+   "ai-component-metadata",
+   "build-my-designer-brain",
+   "business-kickoff-workshop",
+   "create-prd",
+   "extract-design-system",
+   "performance-review-360-peer",
+   "performance-review-manager",
+   "performance-review-self-assessment",
+   "pr-branch-naming",
+   "presentation",
+   "product-context-builder",
+   "reveal-pdf-check",
+   "setup-chromatic",
+   "ux-audit"
   ]
  },
  "skill_roots": {
@@ -1349,6 +1378,30 @@
    "plugins/finops-skills/skills/cloud-bill-jump",
    "plugins/finops-skills/skills/cost-allocation-audit",
    "plugins/finops-skills/skills/llm-cost-allocation"
+  ],
+  "oleenwang/docsmith-skills": [
+   "skills/local-document-reader-and-invoice-field-extractor",
+   "skills/csv-column-type-checker",
+   "skills/dataset-reconciler",
+   "skills/checksum-verified-pii-redactor-for-logs-and-transcripts"
+  ],
+  "thedesignproject/agent-skills": [
+   "skills/accessibility",
+   "skills/agentic-design-systems",
+   "skills/ai-component-metadata",
+   "skills/build-my-designer-brain",
+   "skills/business-kickoff-workshop",
+   "skills/create-prd",
+   "skills/extract-design-system",
+   "skills/performance-review-360-peer",
+   "skills/performance-review-manager",
+   "skills/performance-review-self-assessment",
+   "skills/pr-branch-naming",
+   "skills/presentation",
+   "skills/product-context-builder",
+   "skills/reveal-pdf-check",
+   "skills/setup-chromatic",
+   "skills/ux-audit"
   ]
  },
  "install_contexts": {

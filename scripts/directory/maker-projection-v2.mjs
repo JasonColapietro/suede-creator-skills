@@ -57,6 +57,10 @@ export function renderFeaturedMakerProfiles(html, projection, projects) {
 export function skillMakerRenderer(targets, profiles, showLinks) {
   const pages = new Map();
   const expected = new Set();
+  // A skill with its own page also has a row on its repository page. That row
+  // carries the same claim link, so a repository page whose skills all have
+  // their own pages still offers every maintainer a way to claim.
+  const repoRows = new Map();
   for (const target of targets) {
     const profile = profiles.get('skill:' + target.id);
     if (!showLinks && !profile) continue;
@@ -65,6 +69,11 @@ export function skillMakerRenderer(targets, profiles, showLinks) {
     if (!pages.has(key)) pages.set(key, new Map());
     pages.get(key).set(fragment || '', target);
     expected.add(target.id);
+    if (showLinks && !fragment) {
+      const repoKey = page.replace(/[^/]+\/$/, '') + 'index.html';
+      if (!repoRows.has(repoKey)) repoRows.set(repoKey, new Map());
+      repoRows.get(repoKey).set(target.listingPath, target);
+    }
   }
 
   function claimButton(target) {
@@ -79,8 +88,9 @@ export function skillMakerRenderer(targets, profiles, showLinks) {
   return {
     render(key, html) {
       const page = pages.get(key);
-      if (!page) return html;
-      const full = page.get('');
+      const ownPageRows = repoRows.get(key);
+      if (!page && !ownPageRows) return html;
+      const full = page?.get('');
       if (full) {
         const pageHtml = showLinks
           ? html.replace('<div class="skill-actions listing-actions">', actions => actions + claimButton(full) + ' ')
@@ -89,8 +99,11 @@ export function skillMakerRenderer(targets, profiles, showLinks) {
         return pageHtml.replace(/<aside\b[^>]*data-services-cta="skill"[^>]*>|<\/main>/, anchor => content(full, false) + anchor);
       }
       return html.replace(/(<tr id="([^"]+)" data-id="([^"]+)"[^>]*>[\s\S]*?<td class="name">[\s\S]*?)(<\/td>)/g, (whole, cell, fragment, id, end) => {
-        const target = page.get(fragment);
-        if (target?.listingPath !== id) return whole;
+        const target = page?.get(fragment);
+        if (target?.listingPath !== id) {
+          const ownPage = ownPageRows?.get(id);
+          return ownPage ? cell + '<p>' + claimButton(ownPage) + '</p>' + end : whole;
+        }
         const action = showLinks ? '<p>' + claimButton(target) + '</p>' : '';
         return cell + action + content(target, true) + end;
       });

@@ -334,8 +334,8 @@ const skills = data.skills.map((baseline) => {
 });
 const byId = new Map(skills.map((s) => [s.id, s]));
 const snapshotDate = data.generated;
-// The build dates new/ by the latest source assessment, not the global snapshot.
-const browseDate = data.skills.reduce((latest, s) => {
+// A first-party release must leave the third-party discovery window unchanged.
+const browseDate = data.skills.filter(s => !isFirstParty(s)).reduce((latest, s) => {
   const assessed = data.repos[s.repo].assessment_date;
   return assessed && assessed > latest ? assessed : latest;
 }, snapshotDate);
@@ -357,6 +357,7 @@ const topicRel = (id) => `directory/topics/${id}/`;
 const laneRel = (id) => `directory/pricing/${id}/`;
 const flagRel = (id) => `directory/features/${id}/`;
 const hubs = ["directory/topics/", "directory/pricing/", "directory/features/", "directory/new/", "directory/top/"];
+const thinTopics = new Set(publishedTopics.filter((t) => !t.indexable).map((t) => topicRel(t.topic.id)));
 const browsePages = [
   ...hubs,
   ...publishedTopics.map((t) => topicRel(t.topic.id)),
@@ -430,7 +431,9 @@ test("every indexable browse page has a unique title, a meta in range and a cano
     const html = read(rel);
     const t = title(html);
     const d = meta(html);
-    assert.doesNotMatch(html, /<meta name="robots" content="[^"]*noindex/, `${rel}: browse pages are indexable`);
+    // A thin topic (TOPIC_INDEX_GATE) publishes for readers but is not indexed.
+    if (thinTopics.has(rel)) assert.match(html, /<meta name="robots" content="noindex, follow">/, `${rel}: a thin topic carries noindex, follow`);
+    else assert.doesNotMatch(html, /<meta name="robots" content="[^"]*noindex/, `${rel}: browse pages are indexable`);
     assert.ok(t.length >= 20 && t.length <= 60, `${rel}: title is ${t.length} characters: ${t}`);
     assert.ok(d.length >= 70 && d.length <= 155, `${rel}: meta is ${d.length} characters`);
     assert.doesNotMatch(`${t} ${d}`, /\u2026|\u2014/, `${rel}: cut or em dash in title or meta`);
@@ -533,16 +536,19 @@ test("flag pages exist for every flag with skills and list only flagged skills",
 
 test("new/ lists exactly the skills first listed after the ledger floor within 30 days", () => {
   built();
-  const rows = tableRows(read("directory/new/"));
+  const page = read("directory/new/");
+  const rows = tableRows(page);
   const expected = skills.filter((s) => isNewListing(s, browseDate, floorDate));
-  const listedNew = [...new Set(rows.filter((r) => r["data-listed"] > floorDate).map((r) => r["data-id"]))].sort();
+  // Count only the new-listings table: a recently updated skill can also carry
+  // a listed date after the floor without being new.
+  const newRows = tableRows(page.split('id="updated-title"')[0]);
+  const listedNew = [...new Set(newRows.filter((r) => r["data-listed"] > floorDate).map((r) => r["data-id"]))].sort();
   const thirdParty = expected.filter((s) => !isFirstParty(s)).map((s) => s.id).sort();
-  // Suede's own new skills may be shown or held back, but all or nothing.
-  const all = expected.map((s) => s.id).sort();
-  assert.ok(JSON.stringify(listedNew) === JSON.stringify(all) || JSON.stringify(listedNew) === JSON.stringify(thirdParty), `new/ lists ${listedNew.length} new skills; expected ${all.length} (or ${thirdParty.length} without Suede's own)`);
+  assert.deepEqual(listedNew, thirdParty, 'new/ must show exactly the eligible third-party listings');
   for (const r of rows) {
     const s = byId.get(r["data-id"]);
     assert.ok(s, `new/: unknown skill ${r["data-id"]}`);
+    assert.ok(!isFirstParty(s), `new/: first-party skill ${s.id} in a third-party window`);
     assert.equal(r["data-listed"], s.listed_since, `new/: ${s.id} listed date`);
     assert.ok(isNewListing(s, browseDate, floorDate) || isRecentlyUpdated(s, browseDate), `new/: ${s.id} is neither new nor recently updated`);
   }

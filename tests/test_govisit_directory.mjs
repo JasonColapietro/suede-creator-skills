@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { costLane, skillFlags } from '../scripts/directory/facets.mjs';
 import { qualityScore } from '../scripts/directory/badges.mjs';
@@ -10,6 +11,11 @@ const data = JSON.parse(read('directory/skills.json'));
 const scope = JSON.parse(read('directory/inclusions.json'));
 const notes = JSON.parse(read('directory/notes.json'));
 const skills = data.skills.filter((s) => s.repo === repo);
+// Receipts written by scripts/directory/ingest-accepted.py, oldest first.
+const automatedIntakes = () => fs.readdirSync(new URL('../directory/reviews/', import.meta.url))
+  .filter((d) => /^\d{4}-\d\d-\d\d-accepted-applicants$/.test(d)).sort();
+const laterFirstPartyIntakes = () => fs.readdirSync(new URL('../directory/intake/', import.meta.url))
+  .filter((f) => /^\d{4}-\d\d-\d\d-(?:[a-z]+-)?suede-skills\.json$/.test(f) && f > '2026-12-12-suede-skills.json').sort();
 
 test('GoVisit scope freezes 25 canonical packages and excludes native copies', () => {
   assert.equal(skills.length, 25);
@@ -75,7 +81,7 @@ test('scoped intake preserves every existing publisher record', () => {
   const firstParty = 'JasonColapietro/suede-creator-skills';
   const firstPartyAtIntake = 66;
   // Later scoped ingestions add accepted repositories; their receipts list them.
-  const later = new Set(['2026-11-20-accepted-skills', '2026-11-26-accepted-skills', '2026-11-26-kling', '2026-11-30-accepted-skills'].flatMap((d) => JSON.parse(read(`directory/reviews/${d}/scoped-ingestion.json`)).added_repositories));
+  const later = new Set(['2026-11-20-accepted-skills', '2026-11-26-accepted-skills', '2026-11-26-kling', '2026-11-30-accepted-skills', ...automatedIntakes()].flatMap((d) => JSON.parse(read(`directory/reviews/${d}/scoped-ingestion.json`)).added_repositories));
   const additions = new Set(JSON.parse(read('directory/reviews/2026-12-01-costory/scoped-ingestion.json')).added_skills);
   const thirdParty = data.skills.filter((s) => s.repo !== repo && s.repo !== firstParty && !later.has(s.repo) && !additions.has(`${s.repo}/${s.slug}`)).length;
   assert.equal(receipt.unchanged_existing_skills, thirdParty + firstPartyAtIntake);
@@ -111,7 +117,34 @@ test('v0.2.4 refresh preserves every other record and pins the reviewed release'
   const receipt = JSON.parse(read('directory/reviews/2026-12-01-govisit/scoped-ingestion.json'));
   assert.equal(receipt.source_revision, data.repos[repo].commit_sha);
   assert.equal(receipt.other_records_before_sha256, receipt.other_records_after_sha256);
-  assert.equal(receipt.new_snapshot_id, data.snapshot_id);
+  const appRea = JSON.parse(read('directory/intake/2026-12-03-suede-skills.json'));
+  const integrated = JSON.parse(read('directory/intake/2026-12-03-integrated-suede-skills.json'));
+  assert.equal(receipt.dataset_after_sha256, appRea.dataset_before_sha256);
+  assert.equal(appRea.dataset_after_sha256, integrated.dataset_before_sha256);
+  const rescore = JSON.parse(read('directory/intake/2026-12-09-graded-v3.json'));
+  assert.equal(integrated.dataset_after_sha256, rescore.dataset_before_sha256);
+  const simplifier = JSON.parse(read('directory/intake/2026-12-12-suede-skills.json'));
+  assert.equal(rescore.dataset_after_sha256, simplifier.dataset_before_sha256);
+  assert.equal(simplifier.external_before_sha256, simplifier.external_after_sha256);
+  // Later first-party intakes and accepted applicants listed by the weekly
+  // refresh chain on from here, each starting from the dataset the last one wrote.
+  const steps = [
+    ...laterFirstPartyIntakes().map((f) => [f, JSON.parse(read(`directory/intake/${f}`)), 'external']),
+    ...automatedIntakes().map((d) => [d, JSON.parse(read(`directory/reviews/${d}/scoped-ingestion.json`)), 'existing']),
+  ];
+  let dataset = simplifier.dataset_after_sha256;
+  while (steps.length) {
+    const next = steps.findIndex(([, step]) => step.dataset_before_sha256 === dataset);
+    assert.ok(next >= 0, `no intake continues from ${dataset}: ${steps.map(([name]) => name).join(', ')}`);
+    const [[name, step, preserved]] = steps.splice(next, 1);
+    assert.match(step[`${preserved}_before_sha256`] ?? '', /^[a-f0-9]{64}$/, name);
+    assert.equal(step[`${preserved}_before_sha256`], step[`${preserved}_after_sha256`], name);
+    dataset = step.dataset_after_sha256;
+  }
+  assert.equal(dataset, createHash('sha256').update(read('directory/skills.json')).digest('hex'));
+  assert.equal(appRea.external_before_sha256, appRea.external_after_sha256);
+  assert.equal(appRea.external_after_sha256, integrated.external_before_sha256);
+  assert.equal(integrated.external_before_sha256, integrated.external_after_sha256);
   assert.deepEqual(receipt.accepted_names, [...scope.skills[repo]].sort());
   assert.deepEqual(receipt.removed_skills, []);
   assert.deepEqual(receipt.withheld_skills.map((w) => w.name), ['govisit-search-availability']);

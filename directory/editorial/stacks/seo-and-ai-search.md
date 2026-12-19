@@ -31,7 +31,7 @@ Four skills, in score order. This is a short stack on purpose: the measurement a
 ```bash
 npx skills add https://github.com/mblode/agent-skills/tree/main/skills/seo
 npx skills add https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/tool-design
-npx skills add https://github.com/jeffallan/claude-skills/tree/main/skills/nextjs-developer
+npx skills add https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/nextjs-developer
 npx skills add https://github.com/browserbase/skills/tree/main/skills/add-webmcp
 ```
 

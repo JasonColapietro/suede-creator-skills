@@ -13,9 +13,13 @@ const packBrand = value => value.replaceAll('Suede Creator Skills', 'Suede Skill
 const pattern = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 function skillPage(html, displayName) {
-  const title = esc(displayName);
+  // The heading keeps the product name. Search previews name the available installers.
+  const installers = ['Claude Code', 'Codex'].filter(tool =>
+    html.includes(`<span class="install-label">${tool}</span>`));
+  const headline = installers.length ? displayName + ' for ' + installers.join(' & ') : displayName;
+  const title = esc(headline);
   if (!/<h1\b[^>]*>[\s\S]*?<span class="h1-task">/.test(html)) throw new Error(`Missing public H1 task span: ${displayName}`);
-  html = html.replace(/(<h1\b[^>]*>[\s\S]*?<span class="h1-task">)[\s\S]*?(<\/span>)/, (_, open, close) => open + title + close);
+  html = html.replace(/(<h1\b[^>]*>[\s\S]*?<span class="h1-task">)[\s\S]*?(<\/span>)/, (_, open, close) => open + esc(displayName) + close);
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${title}</title>`);
   for (const key of ['og:title', 'twitter:title']) {
     const re = new RegExp(`(<meta (?:property|name)="${key}" content=")[^"]*(">)`);
@@ -26,7 +30,7 @@ function skillPage(html, displayName) {
     const node = JSON.parse(text);
     if (node['@type'] !== 'TechArticle') return open + text + close;
     if (typeof node.headline !== 'string') throw new Error(`Missing article headline: ${displayName}`);
-    text = text.replace(/("headline"\s*:\s*)"(?:\\.|[^"\\])*"/, (_, prefix) => prefix + JSON.stringify(displayName));
+    text = text.replace(/("headline"\s*:\s*)"(?:\\.|[^"\\])*"/, (_, prefix) => prefix + JSON.stringify(headline));
     if (typeof node.name === 'string') {
       const nameField = new RegExp(`("name"\\s*:\\s*)${pattern(JSON.stringify(node.name))}`);
       text = text.replace(nameField, (_, prefix) => prefix + JSON.stringify(displayName));
@@ -96,6 +100,32 @@ export function syncFirstPartyPublic(root = ROOT, { check = false } = {}) {
     });
   }
   changes.set('docs/skills/index.html', index);
+
+  // These two indexes share the skill names, but their descriptions and links are editorial.
+  const labels = new Map([...sources].map(([name, { displayName }]) => [
+    'https://skills.suedeai.ai/skills/' + name + '.html', displayName,
+  ]));
+  const llms = read('docs/llms.txt').replace(/^- \[[^\]\n]*\]\(([^)\n]+)\)/gm, (line, url) => {
+    const label = labels.get(url);
+    return label ? '- [' + label + '](' + url + ')' : line;
+  });
+  changes.set('docs/llms.txt', llms);
+  const home = read('docs/index.html').replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (block, json) => {
+    const data = JSON.parse(json);
+    let changed = false;
+    for (const node of data['@graph'] || []) {
+      if (node['@type'] !== 'ItemList') continue;
+      for (const item of node.itemListElement) {
+        const label = labels.get(item.url);
+        if (!label || item.name === label) continue;
+        item.name = label;
+        changed = true;
+      }
+    }
+    if (!changed) return block;
+    return block.replace(json.trim(), () => JSON.stringify(data, null, 2).replaceAll('<', '\\u003c'));
+  });
+  changes.set('docs/index.html', home);
   const stale = [...changes].filter(([relative, content]) => read(relative) !== content);
   if (!check) for (const [relative, content] of stale) fs.writeFileSync(path.join(root, relative), content);
   return stale.map(([relative]) => relative);

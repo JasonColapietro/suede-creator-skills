@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/replicate/skills/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "57c664be726d4f62ab82bc5ffc9dbe00",
-    "dataset_sha256": "b670d9222f07286aa7c9b5b997d605e3996c0b4fbcfadff89e77da83944f4c30"
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "8d68bf7ba800aeb3fec48f4e33a6ad0a19106fa9fa807f599c0c521ac0e2d79b"
   },
   "listed_skill_count": 7,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -17,7 +17,7 @@
       "description": "Package and build custom AI models with Cog for deployment on Replicate. Use when creating a cog.yaml or predict.py, defining model inputs and outputs, loading model weights at setup time, building Docker images for ML models, serving locally with cog serve or cog predict, or porting a HuggingFace, GitHub, or ComfyUI model to run on Replicate. Trigger on phrases like \"build a model\", \"package a model\", \"create a Cog model\", \"wrap a model\", \"containerize an AI model\", \"predict.py\", \"cog.yaml\", \"BasePredictor\", or \"Cog container\", and when referencing cog.run, github.com/replicate/cog, or github.com/replicate/cog-examples. Covers GPU and CUDA setup, pget for fast weight downloads, async predictors with continuous batching, streaming outputs, and cold-boot optimization for image, video, audio, and LLM models. For pushing built models to Replicate, see publish-models. For running existing models, see run-models.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/replicate/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -27,32 +27,32 @@
         "skill_md_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/build-models/SKILL.md"
       },
       "quality": {
-        "score": 71,
-        "grade": "C",
+        "score": 91,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -63,37 +63,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 3
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 1
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -110,10 +110,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/replicate/skills/build-models/report.json",
       "review_url": "https://skills.suedeai.ai/directory/replicate/skills/build-models/",
-      "source_folder_url": "https://github.com/replicate/skills/tree/main/skills/build-models",
+      "source_folder_url": "https://github.com/replicate/skills/tree/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/build-models",
       "install": {
-        "skills_cli": "npx skills add https://github.com/replicate/skills/tree/main/skills/build-models",
-        "publisher_setup_url": "https://github.com/replicate/skills/blob/main/skills/build-models/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -122,7 +124,7 @@
       "description": "Prompting techniques for AI image generation and editing models on Replicate. Use when writing prompts for image models or building image generation features.",
       "category": "media-creative",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/replicate/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -132,14 +134,14 @@
         "skill_md_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/prompt-images/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -150,13 +152,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -168,37 +170,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 3
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 1
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -215,10 +217,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/replicate/skills/prompt-images/report.json",
       "review_url": "https://skills.suedeai.ai/directory/replicate/skills/prompt-images/",
-      "source_folder_url": "https://github.com/replicate/skills/tree/main/skills/prompt-images",
+      "source_folder_url": "https://github.com/replicate/skills/tree/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/prompt-images",
       "install": {
-        "skills_cli": "npx skills add https://github.com/replicate/skills/tree/main/skills/prompt-images",
-        "publisher_setup_url": "https://github.com/replicate/skills/blob/main/skills/prompt-images/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -227,7 +231,7 @@
       "description": "Prompting techniques for AI video generation models on Replicate. Use when writing prompts for video models or building video generation features.",
       "category": "media-creative",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/replicate/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -237,31 +241,31 @@
         "skill_md_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/prompt-videos/SKILL.md"
       },
       "quality": {
-        "score": 70,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -273,37 +277,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 3
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 1
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -320,10 +324,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/replicate/skills/prompt-videos/report.json",
       "review_url": "https://skills.suedeai.ai/directory/replicate/skills/prompt-videos/",
-      "source_folder_url": "https://github.com/replicate/skills/tree/main/skills/prompt-videos",
+      "source_folder_url": "https://github.com/replicate/skills/tree/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/prompt-videos",
       "install": {
-        "skills_cli": "npx skills add https://github.com/replicate/skills/tree/main/skills/prompt-videos",
-        "publisher_setup_url": "https://github.com/replicate/skills/blob/main/skills/prompt-videos/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -332,7 +338,7 @@
       "description": "Push and publish custom AI models to Replicate, and set up CI/CD for releasing new model versions safely. Use when running cog push, deploying a model to Replicate, releasing a new version, validating a model with cog-safe-push before publishing, configuring a Replicate deployment, setting up GitHub Actions for model releases, or porting a community model to an official one. Trigger on phrases like \"push a model to Replicate\", \"publish a model\", \"deploy a model\", \"release a new version\", \"cog push\", \"cog-safe-push\", \"model CI\", \"r8.im\", or \"schema compatibility\", and when referencing github.com/replicate/cog-safe-push or github.com/replicate/model-ci-template. Covers cog push, the full cog-safe-push config (test cases, fuzz, deployment, official_model), GitHub Actions patterns, multi-model matrix pushes, and post-publish monitoring. Assumes you already have a working Cog project; see build-models if you need to package one first.",
       "category": "devops-cloud",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/replicate/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -342,32 +348,32 @@
         "skill_md_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/publish-models/SKILL.md"
       },
       "quality": {
-        "score": 71,
-        "grade": "C",
+        "score": 91,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -378,37 +384,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 3
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 1
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -425,10 +431,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/replicate/skills/publish-models/report.json",
       "review_url": "https://skills.suedeai.ai/directory/replicate/skills/publish-models/",
-      "source_folder_url": "https://github.com/replicate/skills/tree/main/skills/publish-models",
+      "source_folder_url": "https://github.com/replicate/skills/tree/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/publish-models",
       "install": {
-        "skills_cli": "npx skills add https://github.com/replicate/skills/tree/main/skills/publish-models",
-        "publisher_setup_url": "https://github.com/replicate/skills/blob/main/skills/publish-models/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -437,7 +445,7 @@
       "description": "Compare Replicate models by cost, speed, quality, and capabilities.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/replicate/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -447,73 +455,73 @@
         "skill_md_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/compare-models/SKILL.md"
       },
       "quality": {
-        "score": 57,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 3
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 1
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -530,10 +538,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/replicate/skills/compare-models/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/replicate/skills/tree/main/skills/compare-models",
+      "source_folder_url": "https://github.com/replicate/skills/tree/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/compare-models",
       "install": {
-        "skills_cli": "npx skills add https://github.com/replicate/skills/tree/main/skills/compare-models",
-        "publisher_setup_url": "https://github.com/replicate/skills/blob/main/skills/compare-models/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -542,7 +552,7 @@
       "description": "Find AI models on Replicate using search and curated collections.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/replicate/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -552,73 +562,73 @@
         "skill_md_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/find-models/SKILL.md"
       },
       "quality": {
-        "score": 57,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 3
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 1
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -635,10 +645,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/replicate/skills/find-models/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/replicate/skills/tree/main/skills/find-models",
+      "source_folder_url": "https://github.com/replicate/skills/tree/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/find-models",
       "install": {
-        "skills_cli": "npx skills add https://github.com/replicate/skills/tree/main/skills/find-models",
-        "publisher_setup_url": "https://github.com/replicate/skills/blob/main/skills/find-models/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -647,7 +659,7 @@
       "description": "Run AI models on Replicate via predictions, webhooks, and streaming.",
       "category": "ai-agents-llm",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/replicate/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -657,31 +669,31 @@
         "skill_md_url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/run-models/SKILL.md"
       },
       "quality": {
-        "score": 60,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -693,37 +705,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 3
+            "max": 8,
+            "points": 6
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 1
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -740,10 +752,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/replicate/skills/run-models/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/replicate/skills/tree/main/skills/run-models",
+      "source_folder_url": "https://github.com/replicate/skills/tree/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/run-models",
       "install": {
-        "skills_cli": "npx skills add https://github.com/replicate/skills/tree/main/skills/run-models",
-        "publisher_setup_url": "https://github.com/replicate/skills/blob/main/skills/run-models/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": null,
+        "source_status": "unavailable",
+        "checked": "2026-12-13"
       }
     }
   ]

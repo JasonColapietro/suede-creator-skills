@@ -12,11 +12,14 @@ import "./test_directory_qa_pages.mjs";
 import "./test_directory_page_template.mjs";
 import "./test_directory_browse.mjs";
 import "./test_repository_utility.mjs";
+import "./test_publisher_routes.mjs";
 import "./test_directory_rebuild.mjs";
 import "./test_directory_kind_bar.mjs";
 import "./test_workflow_recommender.mjs";
 import "./test_workflow_builder.mjs";
 import "./test_workflow_builder_client.mjs";
+import "./test_directory_publishers.mjs";
+import "./test_directory_consolidation.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -51,6 +54,8 @@ const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."
 const docs = path.join(repoRoot, "docs");
 const BASE = "https://skills.suedeai.ai";
 const categories = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "categories.json"), "utf8"));
+const archivedSkills = new Set(JSON.parse(fs.readFileSync(path.join(docs, "directory", "search-index.json"), "utf8"))
+  .filter(row => row.full && row.source_status === "unavailable").map(row => "directory/" + row.id + "/"));
 const cta = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "services-cta.json"), "utf8"));
 
 const decode = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
@@ -97,12 +102,13 @@ const kindOf = (p) => {
   if (["directory/agents/", "directory/agents/ungraded/"].includes(p.rel)) return "agent-hub";
   if (["directory/agents/methodology/", "directory/agents/submit/"].includes(p.rel)) return "agent-info";
   if (p.rel.startsWith("directory/agents/")) return "agent";
-  if (["directory/finder/", "directory/rising/", "directory/state-of-agent-skills/", "directory/badges/"].includes(p.rel) || p.rel.startsWith("directory/compare/skills/")) return "info";
+  if (["directory/finder/", "directory/rising/", "directory/state-of-agent-skills/", "directory/badges/"].includes(p.rel) || p.rel.startsWith("directory/rising/archive/") || p.rel.startsWith("directory/compare/skills/")) return "info";
   const depth = p.rel.split("/").filter(Boolean).length;
   if (p.rel === "directory/") return "hub";
   if (p.rel === "directory/for/") return "task-hub";
   if (p.rel.startsWith("directory/for/")) return "task";
   if (["directory/topics/", "directory/pricing/", "directory/features/", "directory/new/", "directory/top/", "directory/publishers/", "directory/stacks/"].includes(p.rel)) return "browse-hub";
+  if (/^directory\/publishers\/[^/]+\/$/.test(p.rel)) return "browse";
   if (/^directory\/(?:plugins|grok|mcp-servers|rules)\/$/.test(p.rel)) return "kind";
   if (/^directory\/stacks\/[^/]+\/$/.test(p.rel)) return "stack";
   if (["directory/trust/", "directory/compare/", "directory/api/"].includes(p.rel)) return "info";
@@ -220,7 +226,11 @@ test("hubs list their items and listings describe the third-party source code", 
     }
     if (kind === "skill") {
       assert.equal(main.mainEntity["@type"], "SoftwareSourceCode", p.rel);
-      assert.match(main.mainEntity.codeRepository, /^https:\/\/github\.com\//, p.rel);
+      if (archivedSkills.has(p.rel)) {
+        assert.equal(main.mainEntity.codeRepository, undefined, p.rel);
+        assert.ok(main.mainEntity.license && !main.mainEntity.license.includes("github.com/"), p.rel);
+        assert.match(p.html, /Read the archived report/, p.rel);
+      } else assert.match(main.mainEntity.codeRepository, /^https:\/\/github\.com\//, p.rel);
     }
     if (kind !== "hub") assert.equal(main.publisher?.["@id"], "https://suedeai.ai/#organization", `${p.rel}: publisher`);
   }
@@ -246,10 +256,10 @@ test("the hub declares Suede with sameAs, and the methodology names its author",
     for (const alias of ["https://suedeai.app/", "https://suedeai.agency/"]) {
       assert.ok(!publisher.sameAs.includes(alias), `${rel}: product/practice alias is not the company`);
     }
-    const app = graph.find((node) => node["@id"] === "https://agents.suedeai.ai/#app");
+    const app = graph.find((node) => node["@id"] === "https://suedeai.app/#app");
     assert.equal(app?.["@type"], "SoftwareApplication");
-    assert.equal(app.url, "https://agents.suedeai.ai");
-    assert.deepEqual(app.sameAs, ["https://suedeai.app/"]);
+    assert.equal(app.url, "https://suedeai.app");
+    assert.ok(!graph.some((node) => String(node["@id"]).startsWith("https://agents.suedeai.ai/#")), `${rel}: retired Studio ID`);
     assert.equal(app.publisher["@id"], publisher["@id"]);
     const practice = graph.find((node) => node["@id"] === "https://suedeai.agency/#suede-seo");
     assert.equal(practice?.["@type"], "ProfessionalService");

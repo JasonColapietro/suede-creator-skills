@@ -46,7 +46,7 @@ function noteText(value) {
   return value.trim();
 }
 const requestList = state => requestKinds.map(k => state?.requests?.[k]).filter(Boolean);
-export function createMakerOwnerService({ site, enabled, projects, github, store, isModerator, hasReviewedClaim } = {}) {
+export function createMakerOwnerService({ site, enabled, projects, github, store, isModerator, hasReviewedClaim, notify } = {}) {
   if (site !== 'directory' || enabled !== true || !Array.isArray(projects)
     || typeof github?.user !== 'function' || typeof github?.repository !== 'function'
     || typeof store?.transact !== 'function' || typeof isModerator !== 'function') return null;
@@ -125,13 +125,27 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
     if (!activeOwner(state,state.owner,fact)) return {ownership:'stale',fact};
     return { ownership: await claimStatus(listing, state.owner, fact, ownerSession), fact };
   };
-  const bind = (listingId, user, fact) => store.transact(listingId, state => {
-    if (state && !activeOwner(state, user, fact)) return deny('listing_already_claimed');
-    return state ? { result: true } : {
-      write: { owner: user, repoId: fact.id, githubOwnerId: fact.owner?.id, githubOwnerType: fact.owner?.type, revision: null, approved: null },
-      result: true,
-    };
-  });
+  // Alerts are best effort: a mail outage must never undo or block a maker's claim or profile.
+  const alert = async event => {
+    if (typeof notify !== 'function') return;
+    try { await notify(event); } catch (caught) { console.error('maker alert failed', event.type, event.listingId, caught?.message || caught); }
+  };
+  const bind = async (listingId, user, fact) => {
+    let created = false;
+    const result = await store.transact(listingId, state => {
+      created = false;
+      if (state && !activeOwner(state, user, fact)) return deny('listing_already_claimed');
+      if (state) return { result: true };
+      created = true;
+      return {
+        write: { owner: user, repoId: fact.id, githubOwnerId: fact.owner?.id, githubOwnerType: fact.owner?.type, revision: null, approved: null },
+        result: true,
+      };
+    });
+    const listing = targets.get(listingId);
+    if (created) await alert({ type: 'claimed', listingId, name: listing.name, repo: listing.repo, user });
+    return result;
+  };
 
   return {
     async organizationTarget(listingId) {
@@ -163,7 +177,7 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
       const { user, listing } = await context(session, listingId);
       const fact = await repoForClaim(listing);
       await requireOwner(session, listing, user, fact);
-      return store.transact(listingId, state => {
+      const submitted = await store.transact(listingId, state => {
         if (!activeOwner(state, user, fact)) return deny('ownership_not_verified');
         expectEdit(state,expected);
         const values = profile(input);
@@ -171,6 +185,8 @@ export function createMakerOwnerService({ site, enabled, projects, github, store
         const revision = { version: nextSequence(state), status: 'pending', profile: values };
         return { write: { ...state, revision, editVersion: revision.version }, result: revision };
       });
+      await alert({ type: 'profile_submitted', listingId, name: listing.name, repo: listing.repo, user, version: submitted.version });
+      return submitted;
     },
     async withdraw(session, listingId, expected) {
       const {user,listing}=await context(session,listingId);

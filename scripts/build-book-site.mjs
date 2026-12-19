@@ -86,6 +86,13 @@ function bookKeywords(file) {
   return list;
 }
 
+// Short summaries for search and sharing. Keep the chapter introductions in the text.
+const chapterSummaries = new Map([
+  ["design-and-copy-are-engineering", "Use design tokens, contrast checks and copy reviews to catch problems that only appear when you read and use a finished page."],
+  ["evidence-or-it-did-not-ship", "Learn to verify a software release through three failures involving incomplete test logs, unreadable pages and a test file in production."],
+  ["the-s-tier-ladder", "Compare five tiers of AI-assisted work. Use your own session history to see how you verify results, spot recurring mistakes and improve."],
+]);
+
 // <title> stays within 60 characters: full brand suffix, else short, else none.
 function chapterTitle(page) {
   const base = `${page.label}. ${page.title}`;
@@ -184,6 +191,20 @@ ${body}
             <a href="https://suedeai.ai/privacy" target="_blank" rel="noopener">Privacy</a>
             <span class="footer-divider" aria-hidden="true">|</span>
             <a href="https://suedeai.ai/contact" target="_blank" rel="noopener">Contact</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a>
+            <span class="footer-divider" aria-hidden="true">|</span>
+            <a href="https://companies.suedeai.app/" target="_blank" rel="noopener">AI companies</a>
           </div>
         </div>
       </div>
@@ -261,7 +282,7 @@ sources.forEach((page, index) => {
   const keywords = bookKeywords(`${page.slug}.html`);
   const html = shell({
     title: chapterTitle(page),
-    description: page.dek,
+    description: chapterSummaries.get(page.slug) || page.dek,
     keywords,
     canonical,
     jsonLd: {
@@ -270,7 +291,7 @@ sources.forEach((page, index) => {
       "@id": `${canonical}#chapter`,
       name: `${page.label}. ${page.title}`,
       headline: page.title,
-      description: page.dek,
+      description: chapterSummaries.get(page.slug) || page.dek,
       keywords: keywords.join(", "),
       url: canonical,
       position: index + 1,
@@ -283,7 +304,7 @@ sources.forEach((page, index) => {
       publisher: {
         "alternateName": ["Suede Labs AI","Suede Labs","Suede AI"],
         "parentOrganization": {"@type":"Organization","@id":"https://jcinvestmentgroup.ventures/#organization","name":"JC Investment Group LLC","url":"https://jcinvestmentgroup.ventures/"},
-        "address": {"@type":"PostalAddress","streetAddress":"138 Victorian Lane","addressLocality":"Jupiter","addressRegion":"FL","postalCode":"33458","addressCountry":"US"},
+        "address": {"@type":"PostalAddress","addressLocality":"Jupiter","addressRegion":"FL","addressCountry":"US"},
         "hasMerchantReturnPolicy": {"@type":"MerchantReturnPolicy","@id":"https://suedeai.ai/terms#money-back-policy","name":"90-day money-back policy","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":90,"returnFees":"https://schema.org/FreeReturn","refundType":"https://schema.org/FullRefund","merchantReturnLink":"https://suedeai.ai/terms#money-back-policy"},
  "@type": "Organization", "@id": "https://suedeai.ai/#organization", name: "Suede", url: "https://suedeai.ai" },
       mainEntityOfPage: canonical,
@@ -407,7 +428,7 @@ written.set(
       publisher: {
         "alternateName": ["Suede Labs AI","Suede Labs","Suede AI"],
         "parentOrganization": {"@type":"Organization","@id":"https://jcinvestmentgroup.ventures/#organization","name":"JC Investment Group LLC","url":"https://jcinvestmentgroup.ventures/"},
-        "address": {"@type":"PostalAddress","streetAddress":"138 Victorian Lane","addressLocality":"Jupiter","addressRegion":"FL","postalCode":"33458","addressCountry":"US"},
+        "address": {"@type":"PostalAddress","addressLocality":"Jupiter","addressRegion":"FL","addressCountry":"US"},
         "hasMerchantReturnPolicy": {"@type":"MerchantReturnPolicy","@id":"https://suedeai.ai/terms#money-back-policy","name":"90-day money-back policy","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":90,"returnFees":"https://schema.org/FreeReturn","refundType":"https://schema.org/FullRefund","merchantReturnLink":"https://suedeai.ai/terms#money-back-policy"},
  "@type": "Organization", "@id": "https://suedeai.ai/#organization", name: "Suede", url: "https://suedeai.ai" },
       hasPart: sources.map((p, i) => ({

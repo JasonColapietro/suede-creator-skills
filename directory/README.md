@@ -17,16 +17,35 @@ The [Suede Awesome Everything catalog](../awesome/README.md) is the GitHub Markd
 | `applications.json` | Sanitized public GitHub applications: source issue, requested repository/scope, submission date and issue state; public applicant handles, no private contacts | `node scripts/directory/sync-applications.mjs` |
 | `application-decisions.json` | Explicit links from an application issue to its reviewed feature/member entry or standalone review; independent of GitHub issue state | Reviewed by hand or by an agent |
 | `inclusions.json` | Repositories (`owner/repo`) added from accepted listing requests, with optional per-repository skill-name allowlists; read on the next refresh even when no curated list cites them | Hand-written |
+| `source-routes.json` | Checked publisher moves, discontinued folders, documented replacements and unreachable repositories for specific reviewed commits | Manual source checks |
+| `editorial/task-choices.json` | Task examples and links between similar listings with a source URL pinned to the reviewed commit | Editorial review |
 | `notes.json` | Publisher install routes for restricted-license skills, and required service setup for other skills, shown in the installation section with a link to the source | Hand-written |
 | `exclusions.json` | Repositories (`owner/repo`) and skills (`owner/repo/skill-name`) kept out of the directory, each with a recorded reason: author removal requests, and skills whose text trips the pack's public-source guards (`npm run validate` names the file) | Hand-written |
 | `listed-since.json` | Ledger of the snapshot date that first listed each skill, keyed by skill id. It feeds the "Listed since" row on skill pages and the `/new/` page | `scripts/build-directory.mjs`, which adds new skills at the snapshot date and drops skills that left the dataset |
 | `installs.json` | Snapshot of install counts from skills.sh, keyed by `owner/repo/skill`: the all-time count and, where skills.sh publishes one, the weekly series, with the fetch date and source URL. It feeds the most-installed and rising boards, the Installs row on skill pages, the `installs` sort in search and the Top 100 install chart. Every surface that shows a count names skills.sh and the date | `scripts/directory/installs.mjs` |
 | `kinds.json` | The non-skill kinds (`/plugins/`, `/grok/`, `/mcp-servers/`, `/rules/`): docs links, install commands, sections of entries with verified repositories, and an FAQ. Entries are listed, not graded | Hand-written |
+| `editorial/best-claude-skills.md` | Generated, not hand-written: `scripts/build-directory.mjs` rewrites it from `skills.json` on every build, using `scripts/directory/best-claude-skills.mjs` (`pages.json` names it as the guide's `generator`). Edit the generator, not this file | `scripts/build-directory.mjs` |
 | `editorial/stacks.json`, `editorial/stacks/*.md` | Jason's recommended stacks at `/stacks/`: one article per task. Each entry names the Suede skill that covers the task above the article; the article body recommends third-party skills only, and the build refuses a body that names Suede | Hand-written |
 
 [DESIGN.md](DESIGN.md) describes the directory's own design system (palette, type, the generated focal graphics) and the font licenses.
 
 Cost lanes (`/pricing/`) and capability flags (`/features/`) have no data file. `scripts/directory/facets.mjs` derives both from published fields in `skills.json`, so a reader can recompute them.
+
+## Keeping publisher links current
+
+The scores, licenses and reports refer to the assessed revision in `skills.json`.
+Check the publisher's current SKILL.md and the exact reviewed revision before
+editing `source-routes.json`. Match the name and task before mapping a move.
+A replacement must come from publisher guidance. Link to that guidance and
+keep the previous assessment separate from the replacement.
+
+For a legacy, retired or missing folder, remove the install command and
+retain the reviewed source. For an unreachable repository, use the archived
+report. The renderer applies these changes only to the recorded revision.
+Recheck the publisher when refreshing an assessment. Check multi-line commands
+in `editorial/stacks/` as well as the generated listings, collection downloads
+and search index. Run `node --test tests/test_publisher_routes.mjs` after
+rebuilding the directory.
 
 ## Featured publication order
 
@@ -175,7 +194,7 @@ sources stop publication. Curation requires receipts from the snapshot date,
 deduplicates source repositories and publishes the evidence with the listing.
 These citations share the existing rubric but do not expand the discovery pool.
 
-`score_method: "graded-v2"` adds `score` (integer 0–99) to each record. The
+`score_method: "graded-v3"` adds `score` (integer 0–99) to each record. The
 score is computed only from published fields (the record, its repository's
 `commit_date` and `lists` in `repos`, and the snapshot's `generated` date), so
 `scripts/directory/grade.py` (`quality_score`) and
@@ -184,17 +203,18 @@ score is computed only from published fields (the record, its repository's
 
 | Component | Points |
 | --- | --- |
-| Each of the seven graded checks after required frontmatter | 8 each, 56 total |
-| Description length in code points | 5 for 150–600; 3 for 100–900; 1 for 50–1024; else 0 |
-| Description states a boundary (`not for`, `do not use`, `use … instead`) | 4 |
-| Description quotes an example phrase (3–60 characters in quotation marks) | 3 |
-| Body depth by word count | 7 for 500–3,000; 4 for 250–4,500; 1 for 100 or more; else 0 |
-| Bundles reference files | 3 |
-| Bundles scripts | 2 |
-| Recency: days from the repository's last commit to the snapshot date | 9 within 30; 6 within 90; 3 within 180; 1 within 365; else 0 |
-| Adoption: number of curated lists citing the repository | 7 for four or more; 4 for three; 3 for two; 1 for one; else 0 |
-| Declares `allowed-tools` | 2 |
-| Declares `compatibility` | 2 |
+| Required frontmatter parses | 18 |
+| Each of the seven graded checks after required frontmatter | 7 each, 49 total |
+| Description length in code points | 5 for 50–1024; 3 for 20 or more; else 0 |
+| Description states a boundary (`not for`, `do not use`, `use … instead`) | 3 |
+| Description quotes an example phrase (3–60 characters in quotation marks) | 2 |
+| Body depth by word count | 7 for 100 or more; else 3 |
+| Bundles reference files | 1 |
+| Bundles scripts | 1 |
+| Recency: days from the repository's last commit to the snapshot date | 8 within 90; 6 within 365; else 4 |
+| Adoption: curated lists citing the repository | 4 for one or more; else 2 |
+| Declares `allowed-tools` | 1 |
+| Declares `compatibility` | 1 |
 
 The raw maximum is 100. The published score is `min(raw, 99)`: 100 is reserved,
 because structural evidence cannot show that a skill is perfect. Missing check
@@ -314,7 +334,7 @@ copyright and license attribution in `NOTICE.md` and their traveling licenses.
 
 For a source-improvement draft, use a separate **clean committed checkout** of
 the proposed source revision. The command below reads source files without
-executing them and invokes the existing parser, curator and graded-v2 rubric.
+executing them and invokes the existing parser, curator and graded-v3 rubric.
 Parsing uses an archive of the committed tree; ignored local references,
 scripts or assets cannot affect scores or installation facts.
 Replace the revision and branch with the actual reviewed draft commit/ref:

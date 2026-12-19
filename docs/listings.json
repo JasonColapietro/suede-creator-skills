@@ -1,7 +1,7 @@
 {
   "$comment": "Single source for every third-party page that lists Suede Skills or its MCP server. scripts/build-listings.mjs renders docs/listings.html, the README block and the homepage strip from this file, and --check (run by npm run validate) fails when any of them drift. Add a URL only after loading it and seeing the entry. Mark sameAs:true only for a page identifying this exact software pack; author profiles, individual skills, MCP components and multi-project collections remain editorial links.",
   "verified": "2026-10-08",
-  "updated": "2026-11-29",
+  "updated": "2026-12-15",
   "groups": [
     {
       "id": "directories",
@@ -16,8 +16,6 @@
         { "name": "skills.sh author page", "url": "https://www.skills.sh/jasoncolapietro", "note": "Author profile on skills.sh" },
         { "name": "Skills Directory: suede-seo-audit", "url": "https://www.skillsdirectory.com/skills/jasoncolapietro-suede-seo-audit", "note": "Skill page for the SEO, AEO and AI EO audit" },
         { "name": "ClaudSkills: suede-seo-audit", "url": "https://claudskills.com/skills/suede-seo-audit/", "note": "Skill page for the SEO, AEO and AI EO audit" },
-        { "name": "SkillHub: suede-seo-audit", "url": "https://www.skillhub.club/skills/jasoncolapietro-suede-creator-skills-suede-seo-audit", "note": "Skill page on SkillHub" },
-        { "name": "SkillHub: suede-code", "url": "https://www.skillhub.club/skills/jasoncolapietro-suede-creator-skills-suede-code", "note": "Skill page for review plus the A-F ship grade" },
         { "name": "Build with Claude", "url": "https://github.com/davepoon/buildwithclaude", "note": "suede-skills plugin in the Build with Claude marketplace" },
         { "name": "Awesome Claude Plugins", "url": "https://awesomeclaudeplugins.com/JasonColapietro/suede-creator-skills", "sameAs": true, "note": "Marketplace page for the Suede Skills repository", "featured": true },
         { "name": "HostedMCP: Suede Marketing Loops", "url": "https://hostedmcp.org/skills/jasoncolapietro/suede-marketing-loops", "note": "Marketing workflow skill with installation guidance" }

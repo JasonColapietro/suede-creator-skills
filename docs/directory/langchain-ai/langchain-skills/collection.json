@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "57c664be726d4f62ab82bc5ffc9dbe00",
-    "dataset_sha256": "b670d9222f07286aa7c9b5b997d605e3996c0b4fbcfadff89e77da83944f4c30"
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "8d68bf7ba800aeb3fec48f4e33a6ad0a19106fa9fa807f599c0c521ac0e2d79b"
   },
   "listed_skill_count": 21,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -17,7 +17,7 @@
       "description": "INVOKE THIS SKILL when building ANY Deep Agents application. Covers create_deep_agent(), harness architecture, SKILL.md format, and configuration options.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -27,14 +27,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/deep-agents-core/SKILL.md"
       },
       "quality": {
-        "score": 77,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -45,13 +45,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -63,37 +63,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -110,10 +110,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/deep-agents-core/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/deep-agents-core",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/deep-agents-core",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/deep-agents-core",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/deep-agents-core/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -122,7 +124,7 @@
       "description": "INVOKE THIS SKILL when your Deep Agent needs memory, persistence, or filesystem access. Covers StateBackend (ephemeral), StoreBackend (persistent), FilesystemMiddleware, and CompositeBackend for routing.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -132,14 +134,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/deep-agents-memory/SKILL.md"
       },
       "quality": {
-        "score": 77,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -150,13 +152,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -168,37 +170,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -215,10 +217,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/deep-agents-memory/report.json",
       "review_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/deep-agents-memory/",
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/deep-agents-memory",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/deep-agents-memory",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/deep-agents-memory",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/deep-agents-memory/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -227,7 +231,7 @@
       "description": "INVOKE THIS SKILL when using subagents, task planning, or human approval in Deep Agents. Covers SubAgentMiddleware, TodoList for planning, and HITL interrupts.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -237,14 +241,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/deep-agents-orchestration/SKILL.md"
       },
       "quality": {
-        "score": 69,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
@@ -255,13 +259,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -273,37 +277,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -320,10 +324,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/deep-agents-orchestration/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/deep-agents-orchestration",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/deep-agents-orchestration",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/deep-agents-orchestration",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/deep-agents-orchestration/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -332,7 +338,7 @@
       "description": "Scaffold a minimal local Deep Agent in Python by following the official quickstart, using provider-native web search instead of Tavily. Use when the user wants to quickly build or try a Deep Agent locally.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -342,14 +348,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/deepagents-python-quickstart/SKILL.md"
       },
       "quality": {
-        "score": 74,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -360,55 +366,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -425,10 +431,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/deepagents-python-quickstart/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/deepagents-python-quickstart",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/deepagents-python-quickstart",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/deepagents-python-quickstart",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/deepagents-python-quickstart/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -437,7 +445,7 @@
       "description": "Scaffold a minimal local Deep Agent in TypeScript by following the official quickstart, using provider-native web search instead of Tavily. Use when the user wants to quickly build or try a Deep Agent locally.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -447,14 +455,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/deepagents-typescript-quickstart/SKILL.md"
       },
       "quality": {
-        "score": 74,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -465,55 +473,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 4
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -530,10 +538,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/deepagents-typescript-quickstart/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/deepagents-typescript-quickstart",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/deepagents-typescript-quickstart",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/deepagents-typescript-quickstart",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/deepagents-typescript-quickstart/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -542,7 +552,7 @@
       "description": "INVOKE FIRST for any LangChain / LangGraph / Deep Agents agent building project before consulting other skills or writing any agent code. Required starting point for up to date info on framework selection (LangChain vs LangGraph vs Deep Agents vs hybrid composition), agent patterns, install, environment setup, and which skill to load next.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -552,14 +562,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/ecosystem-primer/SKILL.md"
       },
       "quality": {
-        "score": 69,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
@@ -570,13 +580,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -588,37 +598,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -635,10 +645,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/ecosystem-primer/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/ecosystem-primer",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/ecosystem-primer",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/ecosystem-primer",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/ecosystem-primer/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -657,14 +669,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/eval-engineering/SKILL.md"
       },
       "quality": {
-        "score": 82,
-        "grade": "B",
+        "score": 91,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -675,13 +687,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -693,37 +705,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -752,7 +764,7 @@
       "description": "INVOKE THIS SKILL when setting up a new project or when asked about package versions, installation, or dependency management for LangChain, LangGraph, LangSmith, or Deep Agents. Covers required packages, minimum versions, environment requirements, versioning best practices, and common community tool packages for both Python and TypeScript.",
       "category": "developer-tools",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -762,14 +774,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-dependencies/SKILL.md"
       },
       "quality": {
-        "score": 77,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -780,13 +792,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -798,37 +810,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -845,10 +857,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langchain-dependencies/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-dependencies",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-dependencies",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-dependencies",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langchain-dependencies/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -857,7 +871,7 @@
       "description": "Create LangChain agents with create_agent, define tools, and use middleware for human-in-the-loop and error handling.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -867,31 +881,31 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-fundamentals/SKILL.md"
       },
       "quality": {
-        "score": 67,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -903,37 +917,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -950,10 +964,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langchain-fundamentals/report.json",
       "review_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langchain-fundamentals/",
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-fundamentals",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-fundamentals",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-fundamentals",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langchain-fundamentals/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -962,7 +978,7 @@
       "description": "INVOKE THIS SKILL when you need human-in-the-loop approval, custom middleware, or structured output. Covers HumanInTheLoopMiddleware for human approval of dangerous tool calls, creating custom middleware with hooks, Command resume patterns, and structured output with Pydantic/Zod.",
       "category": "developer-tools",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -972,14 +988,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-middleware/SKILL.md"
       },
       "quality": {
-        "score": 77,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -990,13 +1006,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1008,37 +1024,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1055,10 +1071,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langchain-middleware/report.json",
       "review_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langchain-middleware/",
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-middleware",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-middleware",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-middleware",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langchain-middleware/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1067,7 +1085,7 @@
       "description": "Scaffold a minimal local LangChain agent in Python by following the official quickstart. Use when the user wants to quickly build or try a LangChain agent locally.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1077,14 +1095,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-python-quickstart/SKILL.md"
       },
       "quality": {
-        "score": 71,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1095,55 +1113,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1160,10 +1178,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langchain-python-quickstart/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-python-quickstart",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-python-quickstart",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-python-quickstart",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langchain-python-quickstart/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1172,7 +1192,7 @@
       "description": "INVOKE THIS SKILL when building ANY retrieval-augmented generation (RAG) system. Covers document loaders, RecursiveCharacterTextSplitter, embeddings (OpenAI), and vector stores (Chroma, FAISS, Pinecone).",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1182,14 +1202,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-rag/SKILL.md"
       },
       "quality": {
-        "score": 69,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
@@ -1200,13 +1220,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1218,37 +1238,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1265,10 +1285,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langchain-rag/report.json",
       "review_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langchain-rag/",
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-rag",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-rag",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-rag",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langchain-rag/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1277,7 +1299,7 @@
       "description": "Scaffold a minimal local LangChain agent in TypeScript by following the official quickstart. Use when the user wants to quickly build or try a LangChain agent locally.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1287,14 +1309,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-typescript-quickstart/SKILL.md"
       },
       "quality": {
-        "score": 71,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1305,55 +1327,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1370,10 +1392,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langchain-typescript-quickstart/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-typescript-quickstart",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langchain-typescript-quickstart",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langchain-typescript-quickstart",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langchain-typescript-quickstart/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1382,7 +1406,7 @@
       "description": "INVOKE THIS SKILL when using the langgraph CLI to scaffold, develop, build, or deploy LangGraph applications. Covers langgraph new, dev, build, up, deploy, and langgraph.json configuration.",
       "category": "devops-cloud",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1392,14 +1416,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-cli/SKILL.md"
       },
       "quality": {
-        "score": 69,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
@@ -1410,13 +1434,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1428,37 +1452,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1475,10 +1499,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langgraph-cli/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-cli",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-cli",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-cli",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langgraph-cli/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1487,7 +1513,7 @@
       "description": "INVOKE THIS SKILL when routing a LangGraph agent with a decision model (TypeSafe Jev, SemIf) instead of an LLM, or when auditing an existing agent for LLM calls that only produce a routing decision. Covers langchain-typesafe Noul/Choice/Score, reading answers correctly, threshold design, and LangSmith Gateway wiring.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1497,14 +1523,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-decision-models/SKILL.md"
       },
       "quality": {
-        "score": 72,
-        "grade": "C",
+        "score": 83,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
@@ -1515,13 +1541,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1533,37 +1559,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1580,10 +1606,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langgraph-decision-models/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-decision-models",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-decision-models",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-decision-models",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langgraph-decision-models/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1592,7 +1620,7 @@
       "description": "INVOKE THIS SKILL when writing ANY LangGraph code. Covers StateGraph, state schemas, nodes, edges, Command, Send, invoke, streaming, and error handling.",
       "category": "writing-content",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1602,14 +1630,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-fundamentals/SKILL.md"
       },
       "quality": {
-        "score": 80,
-        "grade": "B",
+        "score": 90,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1620,13 +1648,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1638,37 +1666,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1685,10 +1713,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langgraph-fundamentals/report.json",
       "review_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langgraph-fundamentals/",
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-fundamentals",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-fundamentals",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-fundamentals",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langgraph-fundamentals/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1697,7 +1727,7 @@
       "description": "INVOKE THIS SKILL when your LangGraph needs to persist state, remember conversations, travel through history, or configure subgraph checkpointer scoping. Covers checkpointers, thread_id, time travel, Store, and subgraph persistence modes.",
       "category": "writing-content",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1707,14 +1737,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-persistence/SKILL.md"
       },
       "quality": {
-        "score": 69,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
@@ -1725,13 +1755,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -1743,37 +1773,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1790,10 +1820,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langgraph-persistence/report.json",
       "review_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langgraph-persistence/",
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-persistence",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-persistence",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-persistence",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langgraph-persistence/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1802,7 +1834,7 @@
       "description": "Scaffold a minimal local LangGraph agent in Python by following the official quickstart. Use when the user wants to quickly build or try a LangGraph agent locally.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1812,14 +1844,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-python-quickstart/SKILL.md"
       },
       "quality": {
-        "score": 71,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1830,55 +1862,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -1895,10 +1927,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langgraph-python-quickstart/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-python-quickstart",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-python-quickstart",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-python-quickstart",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langgraph-python-quickstart/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -1907,7 +1941,7 @@
       "description": "Scaffold a minimal local LangGraph agent in TypeScript by following the official quickstart. Use when the user wants to quickly build or try a LangGraph agent locally.",
       "category": "ai-agents-llm",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -1917,14 +1951,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-typescript-quickstart/SKILL.md"
       },
       "quality": {
-        "score": 71,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -1935,55 +1969,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2000,10 +2034,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/langgraph-typescript-quickstart/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-typescript-quickstart",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/langgraph-typescript-quickstart",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/langgraph-typescript-quickstart",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/langgraph-typescript-quickstart/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -2022,14 +2058,14 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/managed-deep-agents/SKILL.md"
       },
       "quality": {
-        "score": 63,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
@@ -2040,55 +2076,55 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 1
+            "points": 7
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -2117,7 +2153,7 @@
       "description": "Dispatches many independent items in parallel: create a table, fan out to subagents, aggregate results. One row = one unit of work.",
       "category": "developer-tools",
       "license": "MIT",
-      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -2127,31 +2163,31 @@
         "skill_md_url": "https://github.com/langchain-ai/langchain-skills/blob/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/swarm/SKILL.md"
       },
       "quality": {
-        "score": 71,
-        "grade": "C",
+        "score": 84,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -2163,38 +2199,38 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
-            "points": 2
+            "max": 1,
+            "points": 1
           }
         ],
         "checks": {
@@ -2210,10 +2246,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/langchain-ai/langchain-skills/swarm/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/swarm",
+      "source_folder_url": "https://github.com/langchain-ai/langchain-skills/tree/16a992f09ab3ccfb642dd4f08d350d833d1990bf/config/skills/swarm",
       "install": {
-        "skills_cli": "npx skills add https://github.com/langchain-ai/langchain-skills/tree/main/config/skills/swarm",
-        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/swarm/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/langchain-ai/langchain-skills",
+        "source_status": "legacy",
+        "checked": "2026-12-13"
       }
     }
   ]
