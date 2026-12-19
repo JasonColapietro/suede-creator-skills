@@ -22,7 +22,7 @@
     "test:mcp": "node --test tests/test_mcp_protocol.mjs tests/test_page_audit_network.mjs",
     "test:contributions": "node --test tests/test_contribution_ledger.mjs",
     "test:listings": "node --test tests/test_listings.mjs",
-    "test:validator-runtime": "node scripts/run-validator-runtime.mjs",
+    "test:validator-runtime": "node --test tests/test_validator_runtime.mjs",
     "test:triggers": "node --test tests/test_trigger_routing.mjs tests/test_interface_quality.mjs",
     "test:hermes-tap": "node --test tests/test_hermes_tap.mjs",
     "test:reverse-engineer": "node --test skills/suede-reverse-engineer-anyone/scripts/tests/test_timeline.mjs skills/suede-reverse-engineer-anyone/scripts/tests/test_collect.mjs tests/test_collector_copies.mjs",

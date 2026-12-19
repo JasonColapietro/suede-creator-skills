@@ -9,10 +9,12 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import nodeTest from "node:test";
 
 // Every test here blocks on spawnSync, so the tests in one process cannot
-// overlap. scripts/run-validator-runtime.mjs starts several copies of this
-// file at once and gives each a slice through VALIDATOR_RUNTIME_SHARD
-// ("2/4" = second of four). Tests are dealt out by declaration order, so the
-// slices together run every test exactly once. Unset, the file runs them all.
+// overlap. Run plainly (`node --test` on this file, as `npm test` does), the
+// file declares one test that starts several copies of itself at once and gives
+// each a slice through VALIDATOR_RUNTIME_SHARD ("2/4" = second of four). Tests
+// are dealt out by declaration order, so the slices together run every test
+// exactly once. VALIDATOR_RUNTIME_SHARDS sets the slice count (default: one per
+// core, at most four); 1 runs every test in this process, as before.
 function readShard(value) {
   if (!value) return null;
   const match = /^([1-9]\d*)\/([1-9]\d*)$/.exec(value);
@@ -22,12 +24,53 @@ function readShard(value) {
   return { index: Number(match[1]) - 1, total: Number(match[2]) };
 }
 
+function readSliceCount(value) {
+  if (value === undefined || value === "") return Math.max(1, Math.min(4, os.availableParallelism()));
+  if (!/^[1-9]\d*$/.test(value)) {
+    throw new Error(`VALIDATOR_RUNTIME_SHARDS must be a positive whole number, got "${value}"`);
+  }
+  return Number(value);
+}
+
 const shard = readShard(process.env.VALIDATOR_RUNTIME_SHARD);
+const sliceCount = shard ? 1 : readSliceCount(process.env.VALIDATOR_RUNTIME_SHARDS);
+const fansOut = !shard && sliceCount > 1;
 let declared = 0;
 function test(...args) {
   const position = declared++;
+  if (fansOut) return undefined;
   if (shard && position % shard.total !== shard.index) return undefined;
   return nodeTest(...args);
+}
+
+function runSlice(index, total) {
+  return new Promise((resolve) => {
+    const child = spawn(process.execPath, ["--test", fileURLToPath(import.meta.url)], {
+      env: { ...process.env, VALIDATOR_RUNTIME_SHARD: `${index}/${total}` },
+      stdio: ["ignore", "pipe", "pipe"]
+    });
+    const chunks = [];
+    child.stdout.on("data", (chunk) => chunks.push(chunk));
+    child.stderr.on("data", (chunk) => chunks.push(chunk));
+    child.on("error", (error) => resolve({ index, code: 1, output: `${error.stack}\n` }));
+    child.on("close", (code, signal) => {
+      resolve({ index, code: code ?? 1, signal, output: Buffer.concat(chunks).toString("utf8") });
+    });
+  });
+}
+
+if (fansOut) {
+  nodeTest(`validator runtime tests pass in ${sliceCount} parallel slices`, async () => {
+    const results = await Promise.all(
+      Array.from({ length: sliceCount }, (_, offset) => runSlice(offset + 1, sliceCount))
+    );
+    for (const result of results) {
+      const outcome = result.code === 0 ? "passed" : `failed (exit ${result.signal ?? result.code})`;
+      console.log(`\n=== validator-runtime slice ${result.index}/${sliceCount} ${outcome} ===\n${result.output}`);
+    }
+    const failed = results.filter((result) => result.code !== 0).map((result) => result.index);
+    assert.deepEqual(failed, [], `slice ${failed.join(", ")} of ${sliceCount} failed; its output is above`);
+  });
 }
 
 const testDir = path.dirname(fileURLToPath(import.meta.url));
