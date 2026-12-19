@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "repository": "oleenwang/docsmith-skills",
+  "listing_url": "https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "0e351e661f42d501a3d105226c933bc678b320ac6218f32a65c5801c55873e6d"
+  },
+  "listed_skill_count": 4,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "oleenwang/docsmith-skills/checksum-verified-pii-redactor-for-logs-and-transcripts",
+      "name": "checksum-verified-pii-redactor-for-logs-and-transcripts",
+      "description": "Take the personal data out of a log, a support transcript or a document before you send it to anybody. One standard-library Python file redacts email addresses, phone numbers, card numbers, IP addresses, mainland China identity numbers, IBANs, US tax ids and dense credentials, in a label, mask or stable pseudonym style. Card numbers are only redacted when the Luhn checksum passes, IBANs only when MOD 97 holds and identity numbers only when MOD 11-2 holds, so invoice numbers, order references and other digit runs survive and the text still means something. Reports a per-category count and an offset list that never prints the removed value, and can write a pseudonym map so the redaction can be undone. No install, no network, no account, nothing uploaded.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/oleenwang/docsmith-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "71dd1dfc1f1d6107dc7f583be82574a5fd7712e3",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-13",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/oleenwang/docsmith-skills/blob/71dd1dfc1f1d6107dc7f583be82574a5fd7712e3/skills/checksum-verified-pii-redactor-for-logs-and-transcripts/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/checksum-verified-pii-redactor-for-logs-and-transcripts/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/oleenwang/docsmith-skills/tree/main/skills/checksum-verified-pii-redactor-for-logs-and-transcripts",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/oleenwang/docsmith-skills/tree/main/skills/checksum-verified-pii-redactor-for-logs-and-transcripts",
+        "publisher_setup_url": "https://github.com/oleenwang/docsmith-skills/blob/main/skills/checksum-verified-pii-redactor-for-logs-and-transcripts/SKILL.md"
+      }
+    },
+    {
+      "id": "oleenwang/docsmith-skills/csv-column-type-checker",
+      "name": "csv-column-type-checker",
+      "description": "Check what a delimited file's columns actually hold before you compute with them. Sniffs the delimiter, cleans header names, drops all-empty columns, and classifies every column as numeric, date-like, text or mixed, with per-column counts, distinct values, min, max, sum and a plain-English verdict. A column that is only mostly numeric stays text with a warning instead of being silently coerced. Pure Python standard library: no install, no network, no credential, and the file never leaves the machine.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/oleenwang/docsmith-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "71dd1dfc1f1d6107dc7f583be82574a5fd7712e3",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-13",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/oleenwang/docsmith-skills/blob/71dd1dfc1f1d6107dc7f583be82574a5fd7712e3/skills/csv-column-type-checker/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/csv-column-type-checker/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/oleenwang/docsmith-skills/tree/main/skills/csv-column-type-checker",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/oleenwang/docsmith-skills/tree/main/skills/csv-column-type-checker",
+        "publisher_setup_url": "https://github.com/oleenwang/docsmith-skills/blob/main/skills/csv-column-type-checker/SKILL.md"
+      }
+    },
+    {
+      "id": "oleenwang/docsmith-skills/dataset-reconciler",
+      "name": "dataset-reconciler",
+      "description": "Find what really changed between two versions of the same table. Loads two delimited files, picks a key column, and reports the rows only in the old file, the rows only in the new file, and the rows present in both where a field really changed, with the old and the new value per field. Column order, header capitalisation, quoting, trailing whitespace, CRLF line endings, decimal commas and thousands separators are normalised before the comparison, and the differences that were only formatting are counted separately instead of being reported as changes. Emits JSON and a Markdown diff, and uses exit codes so a nightly job can fail when the tables disagree. Pure Python standard library: no install, no network, no credential, and the files never leave the machine.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/oleenwang/docsmith-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "71dd1dfc1f1d6107dc7f583be82574a5fd7712e3",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-13",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/oleenwang/docsmith-skills/blob/71dd1dfc1f1d6107dc7f583be82574a5fd7712e3/skills/dataset-reconciler/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/dataset-reconciler/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/oleenwang/docsmith-skills/tree/main/skills/dataset-reconciler",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/oleenwang/docsmith-skills/tree/main/skills/dataset-reconciler",
+        "publisher_setup_url": "https://github.com/oleenwang/docsmith-skills/blob/main/skills/dataset-reconciler/SKILL.md"
+      }
+    },
+    {
+      "id": "oleenwang/docsmith-skills/local-document-reader-and-invoice-field-extractor",
+      "name": "local-document-reader-and-invoice-field-extractor",
+      "description": "Read DOCX, PDF, TXT, JSON and CSV files locally and pull invoice fields (vendor, invoice number, date, currency, total, tax, tax rate, line items) with a per-field confidence score and the exact source line as evidence. Pure Python standard library: no install, no network, no API key, no document ever leaves the machine.",
+      "category": "documents-office",
+      "license": "MIT",
+      "license_url": "https://github.com/oleenwang/docsmith-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "71dd1dfc1f1d6107dc7f583be82574a5fd7712e3",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-13",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/oleenwang/docsmith-skills/blob/71dd1dfc1f1d6107dc7f583be82574a5fd7712e3/skills/local-document-reader-and-invoice-field-extractor/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/local-document-reader-and-invoice-field-extractor/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/oleenwang/docsmith-skills/tree/main/skills/local-document-reader-and-invoice-field-extractor",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/oleenwang/docsmith-skills/tree/main/skills/local-document-reader-and-invoice-field-extractor",
+        "publisher_setup_url": "https://github.com/oleenwang/docsmith-skills/blob/main/skills/local-document-reader-and-invoice-field-extractor/SKILL.md"
+      }
+    }
+  ]
+}

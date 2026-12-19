@@ -6,7 +6,7 @@
 
 Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Product managers use them to get structured drafts and reviews from an agent that already knows the framework, the template and the questions to ask.
 
-**239 accepted skills · 17 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**241 accepted skills · 19 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=product-management&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -30,6 +30,8 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 - [phuryn/pm-skills](#phuryn--pm-skills)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [takechanman1228/claude-persona](#takechanman1228--claude-persona)
+- [taskade/skills](#taskade--skills)
+- [thedesignproject/agent-skills](#thedesignproject--agent-skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [wondelai/skills](#wondelai--skills)
 
@@ -360,6 +362,22 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 [Repository](https://github.com/takechanman1228/claude-persona) · Publisher: [takechanman1228](https://github.com/takechanman1228) · [Suede listing](https://skills.suedeai.ai/directory/takechanman1228/claude-persona/)
 
 - **83/100 · B** · [persona](https://github.com/takechanman1228/claude-persona/blob/main/skills/persona/SKILL.md): Build a persona panel, explore customer motivations through open-ended questions, and pressure-test product concepts before spending on fieldwork. [Suede](https://skills.suedeai.ai/directory/takechanman1228/claude-persona/#persona)
+
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **96/100 · A** · [taskade-repo-to-project](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-repo-to-project/SKILL.md): Turn the plan of a repo (PRD, roadmap, TODO comments, GitHub issues) into a Taskade project, and update it with no duplicates. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-repo-to-project)
+
+<a id="thedesignproject--agent-skills"></a>
+
+## thedesignproject/agent-skills
+
+[Repository](https://github.com/thedesignproject/agent-skills) · Publisher: [thedesignproject](https://github.com/thedesignproject) · [Suede listing](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/)
+
+- **85/100 · B** · [create-prd](https://github.com/thedesignproject/agent-skills/blob/main/skills/create-prd/SKILL.md): Generate a PRD from a feature request transcript or description [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#create-prd)
 
 <a id="tronghieu--agent-skills"></a>
 

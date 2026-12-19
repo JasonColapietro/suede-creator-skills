@@ -1,0 +1,1711 @@
+{
+  "schema_version": 1,
+  "repository": "thedesignproject/agent-skills",
+  "listing_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "0e351e661f42d501a3d105226c933bc678b320ac6218f32a65c5801c55873e6d"
+  },
+  "listed_skill_count": 16,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "thedesignproject/agent-skills/accessibility",
+      "name": "accessibility",
+      "description": "Audit and improve web accessibility following WCAG 2.2 guidelines. Use when asked to \"improve accessibility\", \"a11y audit\", \"WCAG compliance\", \"screen reader support\", \"keyboard navigation\", or \"make accessible\".",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/accessibility/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/accessibility/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/accessibility",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/accessibility",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/accessibility/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/agentic-design-systems",
+      "name": "agentic-design-systems",
+      "description": "Use when designing, scaffolding, extending, or auditing a component library whose primary consumer is an AI agent — i.e. the design system needs machine-readable metadata (props, variants, relationships, tokens, anti-patterns) rather than only prose docs. Triggers include \"agentic design system\", \"design system for AI/Claude\", \"make my design system AI-readable\", \"component metadata schema\", \"scaffold a UI library for an agent\", or planning a new component library where the main consumer is an LLM. Don't use this skill for purely human-facing design system work — use figma:figma-generate-library for that.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/agentic-design-systems/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/agentic-design-systems/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/agentic-design-systems",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/agentic-design-systems",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/agentic-design-systems/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/ai-component-metadata",
+      "name": "ai-component-metadata",
+      "description": "Generate AI-ready metadata for design system components to enable intelligent UI generation. Analyzes component structure and generates structured metadata that helps AI understand when and how to use components correctly. Useful for teams building AI-consumable design systems.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/ai-component-metadata/LICENSE.txt",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/ai-component-metadata/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/ai-component-metadata/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/ai-component-metadata",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/ai-component-metadata",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/ai-component-metadata/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/build-my-designer-brain",
+      "name": "build-my-designer-brain",
+      "description": "Use when a designer wants to create, resume, use, or evolve a personal design brain containing critique methods, AI collaboration preferences, optional references and visual taste, and reusable lessons. Also use for corrections explicitly intended to update that brain. Not for building a company knowledge base or ordinary design work without a personal-brain connection.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/build-my-designer-brain/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/build-my-designer-brain/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/build-my-designer-brain",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/build-my-designer-brain",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/build-my-designer-brain/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/business-kickoff-workshop",
+      "name": "business-kickoff-workshop",
+      "description": "Use this skill when a designer needs to prepare for a business kickoff workshop with a new customer, or needs to fill a Business Model Canvas after the call. Triggers when someone mentions a kickoff call, BMC workshop, business model canvas, or needs to prepare questions for a new customer discovery session.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/business-kickoff-workshop/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/business-kickoff-workshop/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/business-kickoff-workshop",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/business-kickoff-workshop",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/business-kickoff-workshop/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/create-prd",
+      "name": "create-prd",
+      "description": "Generate a PRD from a feature request transcript or description",
+      "category": "product-management",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/create-prd/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/create-prd/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/create-prd",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/create-prd",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/create-prd/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/extract-design-system",
+      "name": "extract-design-system",
+      "description": "Extract design primitives from a public website and generate starter token files for your project.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/extract-design-system/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/extract-design-system/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/extract-design-system",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/extract-design-system",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/extract-design-system/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/performance-review-360-peer",
+      "name": "performance-review-360-peer",
+      "description": "Help someone give peer feedback for a colleague using the Non-Violent Communication framework",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/performance-review-360-peer/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/performance-review-360-peer/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/performance-review-360-peer",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/performance-review-360-peer",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-360-peer/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/performance-review-manager",
+      "name": "performance-review-manager",
+      "description": "Walk a manager through a full quarterly performance review for a direct report, including peer feedback synthesis, performance/potential ratings, leadership principles assessment, and development planning",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/performance-review-manager/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/performance-review-manager/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/performance-review-manager",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/performance-review-manager",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-manager/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/performance-review-self-assessment",
+      "name": "performance-review-self-assessment",
+      "description": "Help an employee write their own self-assessment for a quarterly performance review — accomplishments, challenges, leadership-principles self-rating, and development-plan progress",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/performance-review-self-assessment/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/performance-review-self-assessment/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/performance-review-self-assessment",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/performance-review-self-assessment",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-self-assessment/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/pr-branch-naming",
+      "name": "pr-branch-naming",
+      "description": "Generate a conventionally-named branch and PR title from a feature description. Use when the user is starting a new branch, opening a PR, or asks how to name a branch or PR. Triggers on phrases like \"create a branch\", \"name this branch\", \"open a PR\", \"what should I call this branch\", \"PR title for this\".",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/pr-branch-naming/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/pr-branch-naming/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/pr-branch-naming",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/pr-branch-naming",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/pr-branch-naming/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/presentation",
+      "name": "presentation",
+      "description": "Creates polished single-file HTML/CSS/JS slide deck presentations with animations, keyboard/click/swipe navigation, and progressive bullet reveal. Use when the user wants to create a presentation, slide deck, pitch deck, or wants to present content as slides.",
+      "category": "documents-office",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/presentation/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/presentation/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/presentation",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/presentation",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/presentation/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/product-context-builder",
+      "name": "product-context-builder",
+      "description": "Create or improve a repo's AGENTS.md, CLAUDE.md, PRODUCT.md, DESIGN.md, and project skills so AI agents can use the product and design system accurately.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/product-context-builder/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/product-context-builder/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/product-context-builder",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/product-context-builder",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/product-context-builder/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/reveal-pdf-check",
+      "name": "reveal-pdf-check",
+      "description": "Verify actual PDF exports when creating, editing, or deploying a Reveal.js deck. Use for Reveal.js slide work even when PDF export is implicit, and for troubleshooting ?print-pdf, blank slides, or broken pagination.",
+      "category": "documents-office",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/reveal-pdf-check/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/reveal-pdf-check/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/reveal-pdf-check",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/reveal-pdf-check",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/reveal-pdf-check/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/setup-chromatic",
+      "name": "setup-chromatic",
+      "description": "Set up Chromatic visual testing for existing Storybook components, application screens, or both, including the agent's MCP connection, authenticated project setup, CI, and verification. Use when adding or completing a project's Chromatic integration, or resuming it after login/restart with requests such as continue Chromatic.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/setup-chromatic/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/setup-chromatic/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/setup-chromatic",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/setup-chromatic",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/setup-chromatic/SKILL.md"
+      }
+    },
+    {
+      "id": "thedesignproject/agent-skills/ux-audit",
+      "name": "ux-audit",
+      "description": "Professional UX and landing page audit. Identifies the top 3 critical quality issues, auto-implements fixes, and generates a Loom video transcript to share improvements with the lead. Use when auditing a website or landing page for professionalism and craft.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/thedesignproject/agent-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "857b227aa8e5c635d4832f9067298cd965dd34e0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-19",
+        "skill_md_url": "https://github.com/thedesignproject/agent-skills/blob/857b227aa8e5c635d4832f9067298cd965dd34e0/skills/ux-audit/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedesignproject/agent-skills/ux-audit/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedesignproject/agent-skills/tree/main/skills/ux-audit",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedesignproject/agent-skills/tree/main/skills/ux-audit",
+        "publisher_setup_url": "https://github.com/thedesignproject/agent-skills/blob/main/skills/ux-audit/SKILL.md"
+      }
+    }
+  ]
+}

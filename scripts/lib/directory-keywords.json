@@ -9618,6 +9618,14 @@
   "marketing and SEO agent skills",
   "SKILL.md"
  ],
+ "directory/oleenwang/docsmith-skills/index.html": [
+  "oleenwang/docsmith-skills skills",
+  "docsmith-skills skills",
+  "oleenwang agent skills",
+  "docsmith-skills claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
  "directory/openai/skills/index.html": [
   "openai/skills skills",
   "skills skills",
@@ -10698,6 +10706,13 @@
   "ohad6k claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/oleenwang/index.html": [
+  "oleenwang agent skills by score",
+  "oleenwang agent skills",
+  "oleenwang skills",
+  "oleenwang claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/openai/index.html": [
   "openai agent skills by score",
   "OpenAI agent skills",
@@ -10846,6 +10861,13 @@
   "takechanman1228 claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/taskade/index.html": [
+  "taskade agent skills by score",
+  "taskade agent skills",
+  "taskade skills",
+  "taskade claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/tencent/index.html": [
   "Tencent agent skills by score",
   "Tencent agent skills",
@@ -10858,6 +10880,13 @@
   "testdino-hq agent skills",
   "testdino-hq skills",
   "testdino-hq claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/thedesignproject/index.html": [
+  "thedesignproject agent skills by score",
+  "thedesignproject agent skills",
+  "thedesignproject skills",
+  "thedesignproject claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/tjboudreaux/index.html": [
@@ -11456,6 +11485,11 @@
  ],
  "directory/rising/archive/2026-12-13/index.html": [
   "ai agent repos created 2026-12-06 to 2026-12-13",
+  "new github repos for ai agents",
+  "agent repositories"
+ ],
+ "directory/rising/archive/2026-12-15/index.html": [
+  "ai agent repos created 2026-12-08 to 2026-12-15",
   "new github repos for ai agents",
   "agent repositories"
  ],
@@ -12134,6 +12168,14 @@
   "product management agent skills",
   "agent skills directory"
  ],
+ "directory/taskade/skills/index.html": [
+  "taskade/skills skills",
+  "skills skills",
+  "taskade agent skills",
+  "skills claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
  "directory/tencent/ai-infra-guard/aig-scanner/alternatives/index.html": [
   "aig-scanner alternatives",
   "aig-scanner skill alternatives",
@@ -12185,6 +12227,14 @@
   "testing and QA claude skills",
   "testing and QA skills for codex",
   "best testing and QA skills",
+  "agent skills directory"
+ ],
+ "directory/thedesignproject/agent-skills/index.html": [
+  "thedesignproject/agent-skills skills",
+  "agent-skills skills",
+  "thedesignproject agent skills",
+  "agent-skills claude skills",
+  "frontend and design agent skills",
   "agent skills directory"
  ],
  "directory/tjboudreaux/cc-thinking-skills/index.html": [

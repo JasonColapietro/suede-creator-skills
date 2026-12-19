@@ -1,18 +1,18 @@
 {
   "snapshot": "2026-10-22",
-  "install_snapshot": "2026-12-13",
+  "install_snapshot": "2026-12-15",
   "scope": "Third-party listed skills; Suede excluded",
-  "total": 3897,
+  "total": 3933,
   "grades": {
-    "A": 2353,
-    "B": 1503,
+    "A": 2378,
+    "B": 1514,
     "C": 41,
     "D": 0
   },
   "cost_lanes": [
     [
       "free-open-source",
-      3466
+      3502
     ],
     [
       "free-with-service",
@@ -30,11 +30,11 @@
   "categories": [
     [
       "ai-agents-llm",
-      603
+      607
     ],
     [
       "developer-tools",
-      545
+      560
     ],
     [
       "devops-cloud",
@@ -46,11 +46,11 @@
     ],
     [
       "productivity-knowledge",
-      239
+      241
     ],
     [
       "product-management",
-      237
+      239
     ],
     [
       "media-creative",
@@ -62,7 +62,7 @@
     ],
     [
       "frontend-design",
-      198
+      206
     ],
     [
       "testing-qa",
@@ -70,7 +70,7 @@
     ],
     [
       "data-databases",
-      179
+      180
     ],
     [
       "business-finance",
@@ -90,51 +90,51 @@
     ],
     [
       "documents-office",
-      55
+      59
     ]
   ],
   "components": [
     {
       "name": "Boundary clause",
       "max": 3,
-      "missing": 3385,
-      "lost": 10155
+      "missing": 3406,
+      "lost": 10218
     },
     {
       "name": "Structural checks",
       "max": 67,
-      "missing": 1320,
-      "lost": 9240
+      "missing": 1331,
+      "lost": 9317
     },
     {
       "name": "Example request",
       "max": 2,
-      "missing": 2918,
-      "lost": 5836
+      "missing": 2935,
+      "lost": 5870
     },
     {
       "name": "Compatibility declared",
       "max": 1,
-      "missing": 3369,
-      "lost": 3369
+      "missing": 3405,
+      "lost": 3405
     },
     {
       "name": "Tool permissions declared",
       "max": 1,
-      "missing": 3339,
-      "lost": 3339
+      "missing": 3372,
+      "lost": 3372
     },
     {
       "name": "Bundled scripts",
       "max": 1,
-      "missing": 3230,
-      "lost": 3230
+      "missing": 3261,
+      "lost": 3261
     },
     {
       "name": "Reference files",
       "max": 1,
-      "missing": 2064,
-      "lost": 2064
+      "missing": 2084,
+      "lost": 2084
     },
     {
       "name": "Curated-list citations",
