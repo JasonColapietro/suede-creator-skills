@@ -23,7 +23,7 @@ jobs:
           persist-credentials: false
 
       - name: HOL Plugin Scanner
-        uses: hashgraph-online/ai-plugin-scanner-action@6ed3f34b07bbd674da934c532cc7473ab6365d29 # v1.2.821
+        uses: hashgraph-online/ai-plugin-scanner-action@5dcda50129c310b1c3c6865e57c1904e45d5cd14 # v1.2.827
         # This bundle pins plugin-scanner 3.0.30 by version and SHA256, but the
         # wheel leaves cisco-ai-skill-scanner as an open ~=2.0.12 range, so the
         # deep skill scan silently tracked PyPI. PIP_CONSTRAINT pins it to the
