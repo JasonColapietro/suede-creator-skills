@@ -8,6 +8,44 @@ Ground truth on the audit date: 76 skills, repository `JasonColapietro/suede-cre
 
 **Linked listings live in [`docs/listings.json`](docs/listings.json).** That file is the single source for every third-party page the site links to: `scripts/build-listings.mjs` renders it into [`docs/listings.html`](https://skills.suedeai.ai/listings.html), the README "Find it on" block, the homepage "Listed on" strip, and the homepage `SoftwareSourceCode` `sameAs`, and `npm run validate` fails when any of them drifts. Add a URL there only after loading it and seeing the entry, then run `npm run build:listings`. This ledger tracks status, staleness, and gaps; it does not replace the JSON.
 
+## Refresh 2026-12-19: what changed and the ranked queue
+
+Checked 2026-12-19 from the cloud session: GitHub search of every PR and issue the owner's account opened on other repositories, the raw README of 21 awesome lists (GetBindu's did not load), the Claude and OpenAI plugin-directory docs, and five new roundup pages. Nothing was submitted, posted or emailed.
+
+**Status changes since 2026-11-02**
+
+- hashgraph-online/awesome-codex-plugins: **listed**. PR #645 merged 2026-11-04. The entry is titled with the old company name; a one-word rename PR is queued below.
+- heilcheng/awesome-agent-skills: **listed** (PR #659 closed because the entry already existed). The line says "66 skills"; a count-free replacement is queued below.
+- Both added to `docs/listings.json`.
+- Still open, no action from here: hesreallyhim/awesome-claude-code issue #3448, 0xNyk/awesome-hermes-agent issue #571, RankSpotAI #18, ZeroPointRepo #163, gmh5225 #137 (all since 2026-11-03), travisvn #1205, davila7 #857, ccplugins #430 (since 2026-09-02), composio-community #396, erkcet #14 (since 2026-08-05), GetBindu #194.
+- Closed without merge: BehiSecc #677 and karanb192 #263 (both lists still carry an entry), jqueryscript #568, yiancode #202, ikaijua #770 and #952, m-fyi #1, ranbot-ai #7, aiworkflow-labs #1.
+- punkpeye/awesome-mcp-servers: **never submitted**. Its README has no entry for this pack.
+- Anthropic's directory (claude.com/plugins, 2,171 plugins on 2026-12-19): **not listed**. The September form submission predates the developer portal; the Claude Code docs now say earlier form submissions must be moved to the portal.
+- OpenAI's plugin directory for ChatGPT and Codex: **now takes submissions**, including a skills-only path. The earlier "not open yet" row is out of date.
+
+**Repo changes in this refresh**
+
+- `.claude-plugin/icon.png` (the 512 px Suede mark) and `icon` in `.claude-plugin/plugin.json`. `claude plugin validate` flagged ICON_MISSING, and the Claude directory portal locks the listing icon the first time the plugin is saved, so it has to be in place before the portal step. The remaining validator warning is the repository's own `CLAUDE.md` at the plugin root, which is not shipped as plugin context and does not block submission.
+- `npm run build:openai-plugin` writes `dist/openai-plugin/suede-skills-openai-<version>.zip` (gitignored), the skills-only upload for the OpenAI portal: the Codex manifest without `mcpServers` or MCP capability claims, with a `supportURL`, every skill, the logo, composer icon, screenshots and licence files. `--check` verifies it without writing; `tests/test_openai_plugin.mjs` runs in `npm test`.
+
+**Ranked queue** (reach first, then minutes of owner time)
+
+| # | Target | Reach | Route | What to do |
+| --- | --- | --- | --- | --- |
+| 1 | Anthropic directory | Every claude.ai, Cowork and Claude Code user; one listing syncs to all three | [claude.ai/directory/manage](https://claude.ai/directory/manage), paid plan | Follow "Move an earlier submission to the developer portal", point it at `JasonColapietro/suede-creator-skills`, plugin `suede-skills`. Run the [pre-submission checklist](https://claude.com/docs/plugins/pre-submission-checklist). |
+| 2 | OpenAI plugin directory (ChatGPT and Codex) | Every Codex and ChatGPT plugin user | [platform.openai.com/plugins](https://platform.openai.com/plugins) > Create plugin > Skills only | Needs an OpenAI organization with identity verification. Run `npm run build:openai-plugin`, upload the zip, clear the scan findings, submit. Listing copy is already in `.codex-plugin/plugin.json` `interface`. |
+| 3 | punkpeye/awesome-mcp-servers | 94k stars | [Edit README](https://github.com/punkpeye/awesome-mcp-servers/edit/main/README.md), Developer Tools, alphabetical | `- [JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) [![JasonColapietro/suede-creator-skills MCP server](https://glama.ai/mcp/servers/JasonColapietro/suede-creator-skills/badges/score.svg)](https://glama.ai/mcp/servers/JasonColapietro/suede-creator-skills) 📇 🏠 🍎 🪟 🐧 - Local MCP server (`npx suede-skills-mcp`) that serves every Suede skill: discovery, install options, code grading, SEO copy audits and QA checklists.` |
+| 4 | Smithery | One-click MCP installs | [smithery.ai/servers/new](https://smithery.ai/servers/new), GitHub login | Repo, package `suede-skills-mcp`, stdio, `npx suede-skills-mcp` |
+| 5 | LobeHub skills marketplace | Large LobeChat audience | "Request a Skill" on [lobehub.com/skills](https://lobehub.com/skills) | Repo URL |
+| 6 | mcp.so, Cursor Directory, agenticskills.io, codex-marketplace.com | Medium | Forms (rows in "Directory forms" below); agenticskills.io is [agenticskills.io/submit](https://agenticskills.io/submit) | Repo URL and the one-line description |
+| 7 | aiagents.org.uk skills directory | 38 hand-checked skills; listings cannot be bought | Email from its [skills page](https://aiagents.org.uk/skills/): GitHub link plus one line | Pitch one skill, not the pack: `suede-seo-audit`, "SEO, AEO and AI-search audit with A-F lanes and exact fixes." |
+| 8 | Tencent SkillHub (skillhub.cn), ClawHub | Chinese-market and OpenClaw users | SkillHub route unconfirmed; ClawHub is `clawhub skill publish` from its CLI | Owner CLI login |
+| 9 | hashgraph-online/awesome-codex-plugins rename | Existing entry | Edit README | Replace the entry title with `Suede Skills` (company-name rule) |
+| 10 | heilcheng/awesome-agent-skills refresh | Existing entry | Edit README | `- [JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) - SEO and GEO audits, code review with A-F grades, CI gates and app shipping` |
+| 11 | MCP Market claim | Existing entry still says 23 skills | "Claim this listing" | Unchanged from the 2026-11-02 row |
+
+Open PRs and issues above are waiting on maintainers; a polite bump on items older than 60 days (travisvn #1205, davila7 #857, ccplugins #430, composio-community #396, erkcet #14) is the only follow-up worth making.
+
 ## Listed
 
 Every row here is also in `docs/listings.json` unless marked otherwise. Staleness is what the third-party page said on 2026-10-08 against the true count of 76.
@@ -64,7 +102,7 @@ Checked 2026-10-08 unless the row says otherwise. Reach is inferred from stars o
 | ClawHub (clawhub.ai) | OpenClaw users | `clawhub skill publish <path>` from the CLI; GitHub account must be at least one week old | CLI login |
 | codex-marketplace.com | Third-party Codex list | `/submit` | Form |
 | claudedirectory.org (tmcpa/claudedirectory), claudeskills.info, agenticskills.io | Smaller | Not rechecked 2026-10-08. claudeskills.info crawls GitHub; agenticskills.io has a "Submit a Skill" form; claudedirectory has a contributing guide | Form for agenticskills.io; otherwise wait |
-| Official Codex plugin directory | Codex users | Not open for public submission yet per developers.openai.com/codex/plugins (as of 2026-09-05) | Not possible yet |
+| Official Codex plugin directory | Codex and ChatGPT users | Open as of 2026-12-19, including skills-only plugins; see the 2026-12-19 refresh (row 2) | OpenAI organization with identity verification |
 | hashgraph-online/awesome-codex-plugins | Backs hol.org/plugins | Fork, run the HOL plugin scanner, add one README line, PR with the score. The pack is in hashgraph-online/awesome-ai-plugins; it has no entry on hol.org/plugins since the registry moved (checked 2026-11-29). | PR to a third-party repo |
 | PulseMCP | Large index | Submissions paused; it ingests the official MCP Registry automatically, where the server is now listed | None; confirm it appears after ingest |
 | mcpservers.org, Cline MCP marketplace (cline/mcp-marketplace), Cursor Directory plugins | Medium | PR (Cline), `cursor.directory/plugins/new` | PR or form |

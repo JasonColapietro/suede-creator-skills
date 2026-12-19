@@ -1,7 +1,7 @@
 {
   "$comment": "Single source for every third-party page that lists Suede Skills or its MCP server. scripts/build-listings.mjs renders docs/listings.html, the README block and the homepage strip from this file, and --check (run by npm run validate) fails when any of them drift. Add a URL only after loading it and seeing the entry. Mark sameAs:true only for a page identifying this exact software pack; author profiles, individual skills, MCP components and multi-project collections remain editorial links.",
   "verified": "2026-10-08",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "groups": [
     {
       "id": "directories",
@@ -56,6 +56,8 @@
         { "name": "BehiSecc/awesome-claude-skills", "url": "https://github.com/BehiSecc/awesome-claude-skills", "note": "Development and code tools" },
         { "name": "karanb192/awesome-claude-skills", "url": "https://github.com/karanb192/awesome-claude-skills", "note": "Skill collections" },
         { "name": "hashgraph-online/awesome-ai-plugins", "url": "https://github.com/hashgraph-online/awesome-ai-plugins", "note": "Development and workflow" },
+        { "name": "hashgraph-online/awesome-codex-plugins", "url": "https://github.com/hashgraph-online/awesome-codex-plugins", "note": "Codex plugins, development and workflow" },
+        { "name": "heilcheng/awesome-agent-skills", "url": "https://github.com/heilcheng/awesome-agent-skills", "note": "Skill collections" },
         { "name": "gmh5225/awesome-skills", "url": "https://github.com/gmh5225/awesome-skills", "note": "Skill collections" },
         { "name": "JackyST0/awesome-agent-skills", "url": "https://github.com/JackyST0/awesome-agent-skills", "note": "Skills collections" },
         { "name": "Chat2AnyLLM/awesome-claude-skills", "url": "https://github.com/Chat2AnyLLM/awesome-claude-skills", "note": "Source catalog" },
