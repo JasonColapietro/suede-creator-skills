@@ -45,8 +45,11 @@ function test(...args) {
 
 function runSlice(index, total) {
   return new Promise((resolve) => {
-    const child = spawn(process.execPath, ["--test", fileURLToPath(import.meta.url)], {
-      env: { ...process.env, VALIDATOR_RUNTIME_SHARD: `${index}/${total}` },
+    // Node marks a test file's environment so a nested `node --test` skips its
+    // files. The slice is a full run of its own, so it must not inherit the mark.
+    const { NODE_TEST_CONTEXT: _inherited, ...env } = process.env;
+    const child = spawn(process.execPath, ["--test", "--test-reporter=tap", fileURLToPath(import.meta.url)], {
+      env: { ...env, VALIDATOR_RUNTIME_SHARD: `${index}/${total}` },
       stdio: ["ignore", "pipe", "pipe"]
     });
     const chunks = [];
@@ -70,6 +73,12 @@ if (fansOut) {
     }
     const failed = results.filter((result) => result.code !== 0).map((result) => result.index);
     assert.deepEqual(failed, [], `slice ${failed.join(", ")} of ${sliceCount} failed; its output is above`);
+    // A slice that ran nothing also exits 0, so count what the slices ran.
+    const ran = results.reduce((sum, result) => {
+      const summary = /^# tests (\d+)$/m.exec(result.output);
+      return sum + (summary ? Number(summary[1]) : 0);
+    }, 0);
+    assert.equal(ran, declared, `the slices ran ${ran} tests between them; this file declares ${declared}`);
   });
 }
 
