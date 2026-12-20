@@ -22,7 +22,7 @@ import { SCORE_METHOD, qualityScore, scorePoints, letterGrade, listed, qualifies
 import { featuredProjectsHtml, featuredProjects, directoryMembers, directoryMembersHtml, newestPublishedFirst, isPending, pendingStatusHtml } from "./directory/featured.mjs";
 import { parseGuide, renderGuideBody } from "./directory/editorial.mjs";
 import { bestClaudeSkillsMarkdown } from "./directory/best-claude-skills.mjs";
-import { fitSentences } from "./directory/metadata.mjs";
+import { fitSentences, sameOwnContent } from "./directory/metadata.mjs";
 import { loadBreakoutHistory, ARCHIVE_PATH as RISING_ARCHIVE_PATH } from "./directory/rising-archive.mjs";
 import { loadTaskConfig, planTasks, planAlternatives, resolveTaskOwners, isFirstParty, withArticle, TASK_GATE, PER_REPO_MAX } from "./directory/task-pages.mjs";
 import { loadTopicConfig, planTopics, topicsBySkill, similarByTopic, TOPIC_GATE, TOPIC_SMALL_MAX, RELATED_TOPICS_MAX } from "./directory/topics.mjs";
@@ -5650,17 +5650,9 @@ function dated(abs, content) {
   if (!m) return content.split(PAGE_DATE).join(localToday());
   const kept = content.split(PAGE_DATE).join(m[1]);
   if (kept === existing) return existing;
-  // The date follows the page's own content: its title, its description and
-  // everything in <main>. A change to the shared navigation, footer, assets
-  // or structured data leaves those as they were, so the page keeps its date
-  // and the sitemap's lastmod (read from dateModified) moves only when what
-  // a reader or a search result shows for that page changed.
-  const own = (html) => {
-    const main = html.match(/<main\b[\s\S]*<\/main>/)?.[0];
-    return main ? [html.match(/<title>[^<]*<\/title>/)?.[0], html.match(/<meta name="description" content="[^"]*">/)?.[0], main].join("\n") : null;
-  };
-  const before = own(existing);
-  if (before !== null && before === own(kept)) return kept;
+  // The date follows the page's own content (title, description, <main>),
+  // minus the snapshot-wide identifiers; see sameOwnContent in scripts/directory/metadata.mjs.
+  if (sameOwnContent(existing, kept)) return kept;
   return content.split(PAGE_DATE).join(localToday());
 }
 
