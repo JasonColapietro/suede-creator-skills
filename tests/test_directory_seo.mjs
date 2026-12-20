@@ -13,6 +13,7 @@ import "./test_directory_page_template.mjs";
 import "./test_directory_browse.mjs";
 import "./test_repository_utility.mjs";
 import "./test_publisher_routes.mjs";
+import "./test_directory_page_date.mjs";
 import "./test_directory_rebuild.mjs";
 import "./test_directory_kind_bar.mjs";
 import "./test_workflow_recommender.mjs";
