@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/leonxlnx/taste-skill/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "57c664be726d4f62ab82bc5ffc9dbe00",
-    "dataset_sha256": "b670d9222f07286aa7c9b5b997d605e3996c0b4fbcfadff89e77da83944f4c30"
+    "id": "7da463a99d1c4431b526a54b8121fe3b",
+    "dataset_sha256": "489c90753bc6e1981ae6d525f78e1d954b692140e67e41b103de526627185692"
   },
   "listed_skill_count": 3,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -17,7 +17,7 @@
       "description": "Moved to github.com/Leonxlnx/imagegen-skills. Runs only when called by name.",
       "category": "media-creative",
       "license": "MIT",
-      "license_url": "https://github.com/Leonxlnx/taste-skill/blob/main/LICENSE",
+      "license_url": "https://github.com/Leonxlnx/taste-skill/blob/a9c73c3d5dbf401e3e47f86e7b41f29ede1687df/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -27,73 +27,73 @@
         "skill_md_url": "https://github.com/Leonxlnx/taste-skill/blob/a9c73c3d5dbf401e3e47f86e7b41f29ede1687df/skills/brandkit/SKILL.md"
       },
       "quality": {
-        "score": 61,
-        "grade": "D",
+        "score": 80,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -110,10 +110,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/leonxlnx/taste-skill/brandkit/report.json",
       "review_url": "https://skills.suedeai.ai/directory/leonxlnx/taste-skill/brandkit/",
-      "source_folder_url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/brandkit",
+      "source_folder_url": "https://github.com/Leonxlnx/taste-skill/tree/a9c73c3d5dbf401e3e47f86e7b41f29ede1687df/skills/brandkit",
       "install": {
-        "skills_cli": "npx skills add https://github.com/Leonxlnx/taste-skill/tree/main/skills/brandkit",
-        "publisher_setup_url": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/brandkit/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/brandkit",
+        "source_status": "replacement",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -122,7 +124,7 @@
       "description": "Moved to github.com/Leonxlnx/imagegen-skills. Runs only when called by name.",
       "category": "frontend-design",
       "license": "MIT",
-      "license_url": "https://github.com/Leonxlnx/taste-skill/blob/main/LICENSE",
+      "license_url": "https://github.com/Leonxlnx/taste-skill/blob/a9c73c3d5dbf401e3e47f86e7b41f29ede1687df/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -132,73 +134,73 @@
         "skill_md_url": "https://github.com/Leonxlnx/taste-skill/blob/a9c73c3d5dbf401e3e47f86e7b41f29ede1687df/skills/imagegen-frontend-mobile/SKILL.md"
       },
       "quality": {
-        "score": 61,
-        "grade": "D",
+        "score": 80,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -215,10 +217,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/leonxlnx/taste-skill/imagegen-frontend-mobile/report.json",
       "review_url": "https://skills.suedeai.ai/directory/leonxlnx/taste-skill/imagegen-frontend-mobile/",
-      "source_folder_url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/imagegen-frontend-mobile",
+      "source_folder_url": "https://github.com/Leonxlnx/taste-skill/tree/a9c73c3d5dbf401e3e47f86e7b41f29ede1687df/skills/imagegen-frontend-mobile",
       "install": {
-        "skills_cli": "npx skills add https://github.com/Leonxlnx/taste-skill/tree/main/skills/imagegen-frontend-mobile",
-        "publisher_setup_url": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/imagegen-frontend-mobile/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/imagegen-frontend-mobile",
+        "source_status": "replacement",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -227,7 +231,7 @@
       "description": "Moved to github.com/Leonxlnx/imagegen-skills. Runs only when called by name.",
       "category": "frontend-design",
       "license": "MIT",
-      "license_url": "https://github.com/Leonxlnx/taste-skill/blob/main/LICENSE",
+      "license_url": "https://github.com/Leonxlnx/taste-skill/blob/a9c73c3d5dbf401e3e47f86e7b41f29ede1687df/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -237,73 +241,73 @@
         "skill_md_url": "https://github.com/Leonxlnx/taste-skill/blob/a9c73c3d5dbf401e3e47f86e7b41f29ede1687df/skills/imagegen-frontend-web/SKILL.md"
       },
       "quality": {
-        "score": 61,
-        "grade": "D",
+        "score": 80,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 1
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
             "id": "depth",
             "label": "Instruction depth",
             "max": 7,
-            "points": 0
+            "points": 3
           },
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -320,10 +324,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/leonxlnx/taste-skill/imagegen-frontend-web/report.json",
       "review_url": "https://skills.suedeai.ai/directory/leonxlnx/taste-skill/imagegen-frontend-web/",
-      "source_folder_url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/imagegen-frontend-web",
+      "source_folder_url": "https://github.com/Leonxlnx/taste-skill/tree/a9c73c3d5dbf401e3e47f86e7b41f29ede1687df/skills/imagegen-frontend-web",
       "install": {
-        "skills_cli": "npx skills add https://github.com/Leonxlnx/taste-skill/tree/main/skills/imagegen-frontend-web",
-        "publisher_setup_url": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/imagegen-frontend-web/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/imagegen-frontend-web",
+        "source_status": "replacement",
+        "checked": "2026-12-13"
       }
     }
   ]

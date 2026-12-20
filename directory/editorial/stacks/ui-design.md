@@ -4,7 +4,7 @@ By [Jason Colapietro](https://suedeai.ai/founder), Founder and CEO of Suede. Aut
 
 Reviewed November 2, 2026.
 
-**Short answer:** [impeccable](https://skills.suedeai.ai/directory/pbakaus/impeccable/impeccable/) from pbakaus/impeccable (86/100) is the backbone, with playbooks for hierarchy, typography, accessibility, responsive layouts, motion and UX copy, and about 379,000 installs recorded by the Vercel Skills CLI. [auteur](https://skills.suedeai.ai/directory/agiwhitelist/auteur/auteur/) from agiwhitelist/auteur (89/100) builds the whole experience as one design system, and [ui-animation](https://skills.suedeai.ai/directory/mblode/agent-skills/ui-animation/) from mblode/agent-skills (86/100) handles motion. Add anydesign to pull a token system out of a reference, superdesign to compare variants, and web-artifacts-builder when the target is a claude.ai artifact.
+**Short answer:** [impeccable](https://skills.suedeai.ai/directory/pbakaus/impeccable/impeccable/) from pbakaus/impeccable (86/100) is the backbone, with playbooks for hierarchy, typography, accessibility, responsive layouts, motion and UX copy, and about 379,000 installs recorded by the Vercel Skills CLI. [auteur](https://skills.suedeai.ai/directory/agiwhitelist/auteur/auteur/) from agiwhitelist/auteur (89/100) builds the whole experience as one design system, and [ui-animation](https://skills.suedeai.ai/directory/mblode/agent-skills/ui-animation/) from mblode/agent-skills (86/100) handles motion. Use superdesign to compare variants and web-artifacts-builder for a claude.ai artifact. The original stack also used anydesign to extract tokens from a reference. Its repository was unavailable when checked on December 13, 2026.
 
 ## The stack
 
@@ -16,12 +16,12 @@ Six skills, in score order. Scores come from the directory snapshot of October 2
 | [web-artifacts-builder](https://skills.suedeai.ai/directory/anthropics/skills/web-artifacts-builder/) | [anthropics/skills](https://github.com/anthropics/skills) | 87/100 | Builds multi-component claude.ai HTML artifacts with React, Tailwind CSS and shadcn/ui, for artifacts that need state management, routing or shadcn/ui components. |
 | [impeccable](https://skills.suedeai.ai/directory/pbakaus/impeccable/impeccable/) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 86/100 | Guides frontend and native interface design through focused playbooks for hierarchy, typography, accessibility, responsive layouts, motion and UX copy. |
 | [ui-animation](https://skills.suedeai.ai/directory/mblode/agent-skills/ui-animation/) | [mblode/agent-skills](https://github.com/mblode/agent-skills) | 86/100 | Builds, reviews and measures UI motion, including springs, gestures, scroll effects, curve fitting from recordings and sparse interface sound. |
-| [anydesign](https://skills.suedeai.ai/directory/avelikiy/great-cto/anydesign/) | [avelikiy/great_cto](https://github.com/avelikiy/great_cto) | 84/100 | Analyzes images, websites and Figma files to extract their design and generate a design.md with a token system, component inventory and reconstruction notes. |
+| [anydesign](https://skills.suedeai.ai/directory/avelikiy/great-cto/anydesign/) | avelikiy/great_cto (archived review) | 84/100 | Analyzes images, websites and Figma files to extract their design and generate a design.md with a token system, component inventory and reconstruction notes. |
 | [superdesign](https://skills.suedeai.ai/directory/superdesigndev/superdesign-skill/superdesign/) | [superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill) | 83/100 | Designs or redesigns frontend UI, presentations and graphics on the Superdesign canvas using a choice of AI models, comparing results and exploring visual variants. |
 
 ## How to use it
 
-1. Start from a reference with **anydesign**. Give it images, websites or Figma files and it extracts the design into a design.md with a token system, a component inventory and reconstruction notes. Now you have a spec instead of a mood board.
+1. Start with a screenshot or Figma file. Record the colors, type scale, spacing and reusable components in design.md. If you already have **anydesign**, you can use it to draft the inventory and then check each value against the reference.
 2. Explore with **superdesign**. It designs or redesigns the UI on the Superdesign canvas with a choice of AI models, so you can compare results and look at visual variants before you commit to one direction. Pick the direction before you build; changing it later costs the whole build.
 3. Build with **auteur**. It produces landing pages, cinematic scroll-directed sites or multi-screen products as one consistent design system with generated assets, which is what keeps screen twelve looking like screen one.
 4. Audit with **impeccable**, one playbook at a time: hierarchy first, then typography, then accessibility and responsive layouts, then UX copy. Most polish problems are hierarchy problems wearing a color.
@@ -30,16 +30,17 @@ Six skills, in score order. Scores come from the directory snapshot of October 2
 
 ## Install the stack
 
+Five commands remain available. The [anydesign review](https://skills.suedeai.ai/directory/avelikiy/great-cto/anydesign/) records the assessed files and license. Skip that installation while the original repository is unavailable.
+
 ```bash
 npx skills add https://github.com/agiwhitelist/auteur
 npx skills add https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder
 npx skills add https://github.com/pbakaus/impeccable/tree/main/cursor-plugin/skills/impeccable
 npx skills add https://github.com/mblode/agent-skills/tree/main/skills/ui-animation
-npx skills add https://github.com/avelikiy/great_cto/tree/main/skills/anydesign
 npx skills add https://github.com/superdesigndev/superdesign-skill/tree/main/skills/superdesign
 ```
 
-The [skills CLI](https://github.com/vercel-labs/skills) works for Claude Code, Codex, Cursor and other agents, and each skill's page in the directory lists the copy-by-hand routes if you would rather not run npx.
+The [skills CLI](https://github.com/vercel-labs/skills) works for Claude Code, Codex, Cursor and other agents, and the five linked listings with current sources also explain how to copy the folders by hand.
 
 ## What to check before you install
 
@@ -55,8 +56,8 @@ For an interface that already exists, often yes: it is a set of playbooks for fi
 
 ### Do these skills work in Codex and Cursor?
 
-Yes. All six use the [Agent Skills](https://agentskills.io/) format, so the same folder works in Claude Code, Codex, Cursor and any other agent that reads a SKILL.md. The skills CLI installs for each of them, and every skill page in the directory shows the commands.
+Yes. All six use the [Agent Skills](https://agentskills.io/) format, so the same folder works in Claude Code, Codex, Cursor and any other agent that reads a SKILL.md. The five commands above point to available sources. For anydesign, consult the archived assessment.
 
 ### Does this stack cover mobile?
 
-Partly. impeccable's playbooks cover frontend and native interface design, according to its summary, and anydesign will extract a token system from any screenshot you give it. auteur, superdesign and web-artifacts-builder are web-first. If the product is a native app, start with those two and pick a framework-specific skill from the directory for the build.
+Partly. impeccable's playbooks cover frontend and native interface design, according to its summary, and you can extract a token system from a mobile screenshot by following the first step above. auteur, superdesign and web-artifacts-builder are web-first. If the product is a native app, start with those two and pick a framework-specific skill from the directory for the build.

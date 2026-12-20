@@ -124,8 +124,8 @@ test('keeps restricted licenses, flags, null install commands and actual quality
   const spreadsheet = result.steps.find(step => step.skill.id === 'anthropics/skills/xlsx').skill;
   assert.equal(spreadsheet.license, 'Proprietary');
   assert.equal(spreadsheet.install, null);
-  assert.equal(spreadsheet.score, 85);
-  assert.equal(spreadsheet.grade, 'B');
+  assert.equal(spreadsheet.score, 94);
+  assert.equal(spreadsheet.grade, 'A');
   assert.ok(spreadsheet.flags.includes('scripts'));
   assert.equal(spreadsheet.lane, 'restricted');
 });

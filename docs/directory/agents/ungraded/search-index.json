@@ -1304,7 +1304,7 @@
         "self-hosted"
       ],
       "sourceAvailability": "public-source",
-      "officialUrl": "https://plandex.ai",
+      "officialUrl": "https://github.com/plandex-ai/plandex",
       "repositoryUrl": "https://github.com/plandex-ai/plandex",
       "sourceUrls": [
         "https://raw.githubusercontent.com/plandex-ai/plandex/main/README.md",

@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/cwong5/extra-caffeine-mcp/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "57c664be726d4f62ab82bc5ffc9dbe00",
-    "dataset_sha256": "b670d9222f07286aa7c9b5b997d605e3996c0b4fbcfadff89e77da83944f4c30"
+    "id": "7da463a99d1c4431b526a54b8121fe3b",
+    "dataset_sha256": "489c90753bc6e1981ae6d525f78e1d954b692140e67e41b103de526627185692"
   },
   "listed_skill_count": 1,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -28,14 +28,14 @@
         "skill_md_url": "https://github.com/cwong5/extra-caffeine-mcp/blob/0aa949f4a2dc3cad9b431f6eec790bf729c1b52d/skills/extra-caffeine-workflow/SKILL.md"
       },
       "quality": {
-        "score": 69,
-        "grade": "D",
+        "score": 82,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
@@ -46,13 +46,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -64,37 +64,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],

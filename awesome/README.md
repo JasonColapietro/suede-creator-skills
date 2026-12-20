@@ -8,7 +8,7 @@
 
 Compare agent skills with **0–99 quality scores**, verified against [Suede’s published rubric](https://skills.suedeai.ai/directory/methodology/). Find the workflow for your task, compare the evidence behind its score, then inspect the source before you install.
 
-Browse **3,976 scored skills from 177 repositories** across **16 categories**, with publisher credits and direct source links.
+Browse **3,978 scored skills from 177 repositories** across **16 categories**, with publisher credits and direct source links.
 
 The GitHub companion to the [Agent Skills Directory](https://skills.suedeai.ai/directory/), maintained by [Jason Colapietro / Suede](https://suedeai.ai/founder). Coverage follows the directory’s accepted snapshot and editorial rules. The [Suede Skills pack](../README.md) has its own installation guide.
 
@@ -16,20 +16,20 @@ The GitHub companion to the [Agent Skills Directory](https://skills.suedeai.ai/d
 
 **[Compare scores](#compare-099-quality-scores)** · **[Browse categories](#contents)** · **[Highest scores on Suede](https://skills.suedeai.ai/directory/?sort=score)** · **[Publishers](publishers.md)** · **[Featured projects](featured.md)** · **[Guides](#guides)** · **[Add your badge](#add-your-badge)** · **[Contribute](CONTRIBUTING.md)**
 
-Snapshot: **2026-10-22** · Scores: **graded-v2** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 ## Compare 0–99 quality scores
 
-Every displayed score is recomputed from the saved evidence using **graded-v2**. The rubric scores structural checks, description clarity, instruction depth, bundled resources, maintenance, curated-list citations and declared tool/compatibility fields. [See every component and point allocation](https://skills.suedeai.ai/directory/methodology/).
+Every displayed score is recomputed from the saved evidence using **graded-v3**. The rubric scores structural checks, description clarity, instruction depth, bundled resources, maintenance, curated-list citations and declared tool/compatibility fields. [See every component and point allocation](https://skills.suedeai.ai/directory/methodology/).
 
-The published quality scale is **0–99**. The rubric totals **100 points**; published scores are capped at 99; 100 is reserved. This snapshot’s actual scores span **53–96 / 100**. Scores measure structural quality evidence, not guaranteed safety or runtime performance.
+The published quality scale is **0–99**. The rubric totals **100 points**; published scores are capped at 99; 100 is reserved. This snapshot’s actual scores span **78–99 / 100**. Scores measure structural quality evidence, not guaranteed safety or runtime performance.
 
 | Quality score / 100 | Accepted skills | Browse |
 | --- | ---: | --- |
-| **90–99 · A** | 199 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
-| **80–89 · B** | 1,630 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
-| **70–79 · C** | 1,399 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
-| **0–69 · D** | 748 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=D) |
+| **90–99 · A** | 2,434 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
+| **80–89 · B** | 1,503 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
+| **70–79 · C** | 41 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
+| **0–69 · D** | 0 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=D) |
 
 For GitHub browsing, choose a category below. Numeric scores lead every listing, with higher-scoring skills first within each publisher. The category ranges describe individual skill scores, not a repository grade.
 
@@ -37,22 +37,22 @@ For GitHub browsing, choose a category below. Numeric scores lead every listing,
 
 | Category | Quality scores / 100 | Accepted skills | Repositories |
 | --- | ---: | ---: | ---: |
-| [AI Agents and LLM Engineering](categories/ai-agents-llm.md) | **56–96 / 100** | 609 | 72 |
-| [Developer Tools and Frameworks](categories/developer-tools.md) | **54–96 / 100** | 550 | 67 |
-| [Marketing and SEO](categories/marketing-seo.md) | **62–96 / 100** | 390 | 29 |
-| [Product Management](categories/product-management.md) | **56–96 / 100** | 239 | 17 |
-| [Science and Research](categories/science-research.md) | **66–93 / 100** | 210 | 8 |
-| [DevOps and Cloud](categories/devops-cloud.md) | **53–95 / 100** | 362 | 39 |
-| [Video, Image, Audio and Creative](categories/media-creative.md) | **56–96 / 100** | 240 | 41 |
-| [Productivity and Knowledge Work](categories/productivity-knowledge.md) | **53–94 / 100** | 243 | 40 |
-| [Business, Sales and Finance](categories/business-finance.md) | **53–96 / 100** | 176 | 29 |
-| [Testing and QA](categories/testing-qa.md) | **56–95 / 100** | 192 | 35 |
-| [Data, Analytics and Databases](categories/data-databases.md) | **66–95 / 100** | 181 | 29 |
-| [Security](categories/security.md) | **54–93 / 100** | 115 | 22 |
-| [Frontend and Design](categories/frontend-design.md) | **56–94 / 100** | 202 | 33 |
-| [Writing and Editing](categories/writing-content.md) | **59–95 / 100** | 118 | 42 |
-| [Code Review and Code Quality](categories/code-review-quality.md) | **58–96 / 100** | 94 | 29 |
-| [Documents and Office Files](categories/documents-office.md) | **53–91 / 100** | 55 | 22 |
+| [AI Agents and LLM Engineering](categories/ai-agents-llm.md) | **78–99 / 100** | 609 | 72 |
+| [Developer Tools and Frameworks](categories/developer-tools.md) | **78–99 / 100** | 552 | 67 |
+| [Marketing and SEO](categories/marketing-seo.md) | **82–98 / 100** | 390 | 29 |
+| [Product Management](categories/product-management.md) | **82–98 / 100** | 239 | 17 |
+| [Science and Research](categories/science-research.md) | **83–98 / 100** | 210 | 8 |
+| [DevOps and Cloud](categories/devops-cloud.md) | **78–99 / 100** | 362 | 39 |
+| [Video, Image, Audio and Creative](categories/media-creative.md) | **80–98 / 100** | 240 | 41 |
+| [Productivity and Knowledge Work](categories/productivity-knowledge.md) | **78–98 / 100** | 243 | 40 |
+| [Business, Sales and Finance](categories/business-finance.md) | **78–98 / 100** | 176 | 29 |
+| [Testing and QA](categories/testing-qa.md) | **78–99 / 100** | 192 | 35 |
+| [Data, Analytics and Databases](categories/data-databases.md) | **82–99 / 100** | 181 | 29 |
+| [Security](categories/security.md) | **82–98 / 100** | 115 | 22 |
+| [Frontend and Design](categories/frontend-design.md) | **80–99 / 100** | 202 | 33 |
+| [Writing and Editing](categories/writing-content.md) | **82–99 / 100** | 118 | 42 |
+| [Code Review and Code Quality](categories/code-review-quality.md) | **78–99 / 100** | 94 | 29 |
+| [Documents and Office Files](categories/documents-office.md) | **78–98 / 100** | 55 | 22 |
 
 Each skill appears in one category. A repository can contribute to several categories. Within each category, browse by publisher and use GitHub’s page search to find a name or task.
 
@@ -94,8 +94,15 @@ Each skill appears in one category. A repository can contribute to several categ
 - **[Nexscope Amazon Skills](featured.md#nexscope-amazon)** by [nexscope-ai](https://github.com/nexscope-ai). A collection of Amazon seller workflows for product research, listings, advertising and operations.
 - **[Nexscope eCommerce Skills](featured.md#nexscope-ecommerce)** by [nexscope-ai](https://github.com/nexscope-ai). Product research, marketing and operations workflows spanning Amazon, Shopify, eBay, Etsy, TikTok Shop and Walmart.
 - **[DESIGN:OS CLI](featured.md#design-os)** by [jangtrinh](https://github.com/jangtrinh). Two source workflows connect design setup with a repeatable concept, build, check and handover loop. Review rendered UI at three widths and keep artifact hashes alongside the result.
+- **[Vidmoat](featured.md#vidmoat)** by [fredabila](https://github.com/fredabila). Vidmoat teaches an agent how to pace a video and inspect the saved cut against the creative brief.
+- **[AI Wrapped](featured.md#ai-wrapped)** by [technonium](https://github.com/technonium). AI Wrapped builds a year in review from local coding assistant history, with a preview before export.
+- **[InStockFetch](featured.md#instockfetch)** by [ecom-crawl](https://github.com/ecom-crawl). The target-data skill connects a specific Target product to nearby stores, prices and a timestamped stock check.
+- **[Akii](featured.md#akii)** by [akii-technologies-ltd](https://github.com/akii-technologies-ltd). Akii connects technical SEO checks with an engine-by-engine review of the public evidence about a brand.
+- **[Lead Scorer](featured.md#lead-scorer)** by [nymphar-ai](https://github.com/nymphar-ai). Lead Scorer brings LinkedIn, X and Reddit conversations into a sales workflow with prospects, drafts and follow-ups.
+- **[AlphaSift](featured.md#alphasift)** by [ZhuLinsen](https://github.com/ZhuLinsen). AlphaSift screens a market with a saved strategy and separates the initial results from optional AI review.
+- **[ZeroAi](featured.md#zeroai)** by [shaodianzuo-code](https://github.com/shaodianzuo-code). ZeroAi lets an agent look up membership and digital code products in an independent storefront and return the matching product page.
 
-These 30 editorial selections have [reviewed scope and setup guidance](featured.md); 6 more are featured with scan &amp; review pending. Editorial selection is separate from quality scores, security certification and README-badge verification. Featured plugins outside the scored skill snapshot are not included in the skill or repository counts above.
+These 37 editorial selections have [reviewed scope and setup guidance](featured.md); 6 more are featured with scan &amp; review pending. Editorial selection is separate from quality scores, security certification and README-badge verification. Featured plugins outside the scored skill snapshot are not included in the skill or repository counts above.
 
 ## Guides
 
@@ -105,6 +112,7 @@ Practical guides by Jason Colapietro, built on the directory’s published data.
 - **[How to install agent skills in Claude Code, Codex and Cursor](https://skills.suedeai.ai/directory/guides/install-agent-skills/)**: Where Claude Code and Codex load skills, how to install from GitHub with one command, how plugin marketplaces work, and what to check before you install.
 - **[Agent skills vs MCP servers vs plugins: which one do you need?](https://skills.suedeai.ai/directory/guides/skills-vs-mcp-servers/)**: A skill adds method, an MCP server adds access, a plugin packages both. When to use each, how they combine, and what each costs in context and risk.
 - **[How to get your agent skill found in search and cited by AI assistants](https://skills.suedeai.ai/directory/guides/skill-ai-visibility/)**: How skill publishers get picked by agents, found in search and cited by AI assistants: descriptions that trigger, READMEs that answer, listings and badges.
+- **[Best Claude skills: the highest-graded agent skills](https://skills.suedeai.ai/directory/guides/best-claude-skills/)**: The best Claude skills ranked by Suede Skill Check score: the top 25 third-party skills and the top pick in each category, with licenses and sources.
 
 ## Add your badge
 
@@ -147,7 +155,7 @@ The [publisher index](publishers.md) credits every listed repository and its own
 
 Accepted listing requests also enter through the [inclusion register](../directory/inclusions.json). Descriptions and scores come from [the saved dataset](../directory/skills.json); category copy comes from [the category definitions](../directory/categories.json). Upstream skills retain their own licenses and authorship.
 
-Dataset SHA-256: `b670d9222f07286aa7c9b5b997d605e3996c0b4fbcfadff89e77da83944f4c30`.
+Dataset SHA-256: `489c90753bc6e1981ae6d525f78e1d954b692140e67e41b103de526627185692`.
 
 ## Contribute and update
 

@@ -17,6 +17,31 @@
 import fs from "node:fs";
 
 export const TOPIC_GATE = { minListed: 3 };
+// Which published topic pages search engines are asked to index. A topic page
+// is thin when it lists fewer than minListed skills AND fewer than
+// minFullPages of them have a full graded directory page. Such a page is a
+// short table of links out to GitHub: it has no top pick, no ranked answer and
+// no skill page of its own to send a reader to. It still publishes for readers
+// (the topics hub and every chip link to it) but carries noindex, follow and
+// leaves the sitemap until a matching skill earns a full page or the topic
+// reaches minListed skills.
+//
+// minListed is 5 because that is the size the task shortlists already require
+// (TASK_GATE.minListed), and because of where the topics sit: in the
+// 2026-12-18 snapshot 19 of 192 published topics list 3 or 4 skills, and the
+// 10 of them with no full page are the shortest pages in the family. The 9
+// that do have a full graded page keep a named top pick, its score and a link
+// to its report, so they stay indexable. Every topic already carries its own
+// intro and buying guide in topics.json, so editorial text does not separate
+// thin pages from the rest and is not part of the rule.
+export const TOPIC_INDEX_GATE = { minListed: 5, minFullPages: 1 };
+// Topics listing fewer than TOPIC_SMALL_MAX skills get more of what the
+// snapshot already knows about them: who publishes the skills, with links to
+// each repository listing and publisher profile, and the rest of the topic's
+// group when no other topic shares a skill with it. 8 is where the family's
+// size distribution thins out (38 topics list 3 to 6 skills, 3 list 7).
+export const TOPIC_SMALL_MAX = 8;
+export const isThinTopic = (rows) => rows.length < TOPIC_INDEX_GATE.minListed && rows.filter((s) => s.featured).length < TOPIC_INDEX_GATE.minFullPages;
 export const TOPIC_CHIPS_MAX = 6;
 export const RELATED_TOPICS_MAX = 8;
 
@@ -90,7 +115,7 @@ export function planTopics(cfg, skills) {
     const strong = rows.filter((s) => s.featured && s.score >= 80);
     const published = rows.length >= TOPIC_GATE.minListed;
     const categories = [...new Set(rows.map((s) => s.category))];
-    return { topic, rows, reasons, strong, published, categories };
+    return { topic, rows, reasons, strong, published, indexable: published && !isThinTopic(rows), categories };
   });
   const byGroup = new Map(cfg.groups.map((g) => [g.id, { group: g, topics: [] }]));
   for (const t of topics) byGroup.get(t.topic.group).topics.push(t);

@@ -128,7 +128,7 @@ export function buildIssue({ index, feed, breakout, playbook, date, firstIssue =
     '- **Autonomy:** can it run without you?',
     '- **Buyers:** do businesses already pay people to do this job?', '',
     '*These are our editorial scores from this week\'s data, not revenue forecasts.*', '',
-    `**Two ways to run them.** *Autonomous* ideas run on [Suede Agent Studio](${studio}/), an agent builder where you set up an agent that does one job and charges your customers per job. *You sell it* ideas are services you sell yourself, with agents doing the heavy lifting. A **template** is a ready-made Agent Studio workflow you open and adapt.`, '');
+    `**Two ways to run them.** *Autonomous* ideas run on [Suede Agent Studio](https://suedeai.app/), an agent builder where you set up an agent that does one job and charges your customers per job. *You sell it* ideas are services you sell yourself, with agents doing the heavy lifting. A **template** is a ready-made Agent Studio workflow you open and adapt.`, '');
   L.push('### Autonomous: the agent does the work and charges per job', '',
     `These start from Agent Studio's [self-running companies](${studio}/company), where each "employee" agent has a job and a price it charges per call. Every price below is the template's default charge, and you set your own.`, '');
   ordered.forEach((i, k) => {

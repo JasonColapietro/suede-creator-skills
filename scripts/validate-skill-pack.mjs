@@ -1039,7 +1039,7 @@ const countChecks = [
   // The prose now describes the pack instead of counting it. What remains here
   // is the short list of surfaces where the number is the point: the homepage
   // description a searcher reads, the structured-data item total, the hero
-  // stat, the README badge, and the two graphics that render the figure as art.
+  // stat, the README badge, and the graphics that render the figure as art.
   // Those stay guarded. Everywhere else, do not add a count back — describe the
   // pack. The homepage title prints no number; it is pinned below the array.
   // The homepage description, repeated verbatim across the meta, og, and
@@ -1049,7 +1049,7 @@ const countChecks = [
   { file: "docs/index.html", label: "JSON-LD numberOfItems", re: /"numberOfItems":\s*(\d+)/, expected: totalSkillCount },
   { file: "docs/index.html", label: "stat counter data-count", re: /<span class="count" data-count="(\d+)">/, expected: totalSkillCount },
   { file: "docs/index.html", label: "stat counter no-JS text", re: /<span class="count" data-count="\d+">(\d+)<\/span>/, expected: totalSkillCount },
-  { file: "docs/plugins.html", label: "install path-map skill count", re: /<text x="644" y="146"[^>]*>(\d+)<\/text>/, expected: totalSkillCount },
+  { file: "docs/plugins.html", label: "install pack-table skill count", re: /<strong class="pack-total">(\d+)<\/strong>/, expected: totalSkillCount },
   // The shields.io badge is the first thing a visitor sees on the GitHub
   // landing page, and its URL value once drifted to 29 while every other
   // surface said 67. Guard both halves — the rendered number lives in the URL,
@@ -1058,7 +1058,12 @@ const countChecks = [
   { file: "README.md", label: "skills badge alt text", re: /!\[Skills: (\d+)\]/, expected: totalSkillCount },
   // Baked into artwork, where a stale number cannot be spotted by reading the
   // page source.
-  { file: "docs/assets/readme/hero.svg", label: "hero graphic skill count", re: /letter-spacing="-12">(\d+)<\/text>/, expected: totalSkillCount },
+  ...["hero.svg", "hero-mobile.svg"].map(file => ({
+    file: `docs/assets/readme/${file}`,
+    label: "hero graphic skill count",
+    re: /<text\b[^>]*\bid="catalog-total"[^>]*>(\d+)<\/text>/,
+    expected: totalSkillCount,
+  })),
   { file: "docs/assets/og-image-v2.svg", label: "social card headline number", re: /letter-spacing="-18">(\d+)<\/text>/, expected: totalSkillCount },
 ];
 
@@ -1099,7 +1104,7 @@ if (fs.existsSync(bookDir)) {
   // metadata block"), so a loose number-next-to-"skills" pattern fails on
   // correct prose. Guard only the canonical pack-size phrasings.
   const bookDigitCount = /\b(\d{2,})(?:[ -](?:public |installable |MIT-licensed )skills?\b|-skill\b| skill folders\b)/;
-  const bookWordCount = /\b([A-Z][a-z]+-[a-z]+) public skills?\b/;
+  const bookWordCount = /\b((?:Twenty|Thirty|Forty|Fifty|Sixty|Seventy|Eighty|Ninety)(?:-[a-z]+)?) public skills?\b/;
   for (const name of fs.readdirSync(bookDir).filter((f) => f.endsWith(".md") && f !== "STYLE.md")) {
     const text = readText(path.join(bookDir, name));
     if (bookDigitCount.test(text)) {
@@ -2286,6 +2291,17 @@ if (sitemapCheck.error) {
   warn.push(`Sitemap freshness check skipped — could not run generate-sitemap.mjs (${sitemapCheck.error.code || sitemapCheck.error.message})`);
 } else if (sitemapCheck.status !== 0) {
   fail.push("docs/sitemap.xml is out of date — run `node scripts/generate-sitemap.mjs` and commit the result");
+}
+
+// SEO Skill Bench guard: docs/bench/index.html is generated from the directory
+// dataset by scripts/build-bench.mjs and must match it.
+const benchCheck = spawnSync("node", [path.join(repoRoot, "scripts", "build-bench.mjs"), "--check"], {
+  encoding: "utf8",
+});
+if (benchCheck.error) {
+  warn.push(`SEO Skill Bench check skipped — could not run build-bench.mjs (${benchCheck.error.code || benchCheck.error.message})`);
+} else if (benchCheck.status !== 0) {
+  fail.push("docs/bench/index.html is out of date — run `node scripts/build-bench.mjs` and commit the result");
 }
 
 if (fixed.length) {

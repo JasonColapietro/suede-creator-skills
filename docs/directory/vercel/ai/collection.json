@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/vercel/ai/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "57c664be726d4f62ab82bc5ffc9dbe00",
-    "dataset_sha256": "b670d9222f07286aa7c9b5b997d605e3996c0b4fbcfadff89e77da83944f4c30"
+    "id": "7da463a99d1c4431b526a54b8121fe3b",
+    "dataset_sha256": "489c90753bc6e1981ae6d525f78e1d954b692140e67e41b103de526627185692"
   },
   "listed_skill_count": 2,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -17,7 +17,7 @@
       "description": "Answer questions about the AI SDK and help build AI-powered features. Use when developers: (1) Ask about AI SDK functions like generateText, streamText, ToolLoopAgent, embed, or tools, (2) Want to build AI agents, chatbots, RAG systems, or text generation features, (3) Have questions about AI providers (OpenAI, Anthropic, Google, etc.), streaming, tool calling, structured output, or embeddings, (4) Use React hooks like useChat or useCompletion. Triggers on: \"AI SDK\", \"Vercel AI SDK\", \"generateText\", \"streamText\", \"add AI to my app\", \"build an agent\", \"tool calling\", \"structured output\", \"useChat\".",
       "category": "developer-tools",
       "license": "Apache-2.0",
-      "license_url": "https://github.com/vercel/ai/blob/main/LICENSE",
+      "license_url": "https://github.com/vercel/ai/blob/fce9210c6405c0ad8452fee3f50717e8ea910b97/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -27,32 +27,32 @@
         "skill_md_url": "https://github.com/vercel/ai/blob/fce9210c6405c0ad8452fee3f50717e8ea910b97/skills/use-ai-sdk/SKILL.md"
       },
       "quality": {
-        "score": 70,
-        "grade": "C",
+        "score": 84,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
-            "points": 3
+            "max": 2,
+            "points": 2
           },
           {
             "id": "depth",
@@ -63,37 +63,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -110,10 +110,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/vercel/ai/ai-sdk/report.json",
       "review_url": "https://skills.suedeai.ai/directory/vercel/ai/ai-sdk/",
-      "source_folder_url": "https://github.com/vercel/ai/tree/main/skills/use-ai-sdk",
+      "source_folder_url": "https://github.com/vercel/ai/tree/fce9210c6405c0ad8452fee3f50717e8ea910b97/skills/use-ai-sdk",
       "install": {
-        "skills_cli": "npx skills add https://github.com/vercel/ai/tree/main/skills/use-ai-sdk",
-        "publisher_setup_url": "https://github.com/vercel/ai/blob/main/skills/use-ai-sdk/SKILL.md"
+        "skills_cli": "npx skills add https://github.com/vercel/ai/tree/main/skills/ai-sdk",
+        "publisher_setup_url": "https://github.com/vercel/ai/tree/main/skills/ai-sdk",
+        "source_status": "moved",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -132,14 +134,14 @@
         "skill_md_url": "https://github.com/vercel/ai/blob/fce9210c6405c0ad8452fee3f50717e8ea910b97/skills/migrate-ai-sdk-v6-to-v7/SKILL.md"
       },
       "quality": {
-        "score": 77,
-        "grade": "C",
+        "score": 89,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -150,13 +152,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -168,37 +170,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 0
+            "max": 4,
+            "points": 2
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],

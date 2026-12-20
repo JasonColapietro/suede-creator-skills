@@ -36,7 +36,11 @@ const meta = (html, key, value) => (html.match(new RegExp(`<meta ${key}="${value
 const EXEMPT = [/^maker\//, /^google[0-9a-f]+\.html$/, /^assets\/social\//, /^saved\/index\.html$/, /^404\.html$/];
 const exempt = (rel) => EXEMPT.some((re) => re.test(rel));
 
-const pages = htmlFiles(dirRoot).filter((rel) => !exempt(rel));
+// A consolidated task shortlist leaves a redirect stub at its old address
+// (noindex, canonical on the owner topic, zero-delay refresh): the address it
+// would share is the owner's, which carries its own share row.
+const isRedirectStub = (file) => /<meta http-equiv="refresh" content="0; url=/.test(fs.readFileSync(file, "utf8"));
+const pages = htmlFiles(dirRoot).filter((rel) => !exempt(rel) && !isRedirectStub(path.join(dirRoot, rel)));
 
 test("every directory page has exactly one complete share row for its own address", () => {
   assert.ok(pages.length > 1000, `expected the full directory, found ${pages.length} pages`);
@@ -97,12 +101,15 @@ test("the served suedeai.directory site has a share row on every public page", (
   const out = fs.mkdtempSync(path.join(os.tmpdir(), "directory-share-"));
   try {
     build(out, { env: {} });
-    const served = htmlFiles(out).filter((rel) => !exempt(rel));
+    const served = htmlFiles(out).filter((rel) => !exempt(rel) && !isRedirectStub(path.join(out, rel)));
     assert.ok(served.length >= pages.length, "the site build dropped pages");
     const missing = served.filter((rel) => !/<div class="share" data-share /.test(fs.readFileSync(path.join(out, rel), "utf8")));
     assert.deepEqual(missing, [], "pages without a share row");
     for (const rel of served) {
       const html = fs.readFileSync(path.join(out, rel), "utf8");
+      const alt = meta(html, "property", "og:image:alt");
+      assert.ok(alt, rel + ": no description for the preview image");
+      assert.equal(meta(html, "name", "twitter:image:alt"), alt, rel);
       assert.match(meta(html, "property", "og:image") || "", /^https:\/\/suedeai\.directory\//, `${rel}: og:image is not served from suedeai.directory`);
     }
   } finally {

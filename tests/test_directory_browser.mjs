@@ -7,6 +7,7 @@ import http from 'node:http';
 import { fileURLToPath } from 'node:url';
 import { rewriteText } from '../scripts/build-directory-site.mjs';
 import { verifySkillsLanding } from './test_skills_landing_browser.mjs';
+import { verifyDelayedFontFragments } from './test_skills_fragments_browser.mjs';
 import { verifyFeaturedNavigation, verifyFeaturedOrder, verifyFeaturedArtwork } from './test_featured_navigation_browser.mjs';
 import './test_directory_browse_client.mjs';
 import { verifyWorkflowBuilder, verifyStandaloneWorkflow } from './test_workflow_builder_browser.mjs';
@@ -196,6 +197,7 @@ try {
   await expectLaneInView();
   await page.goto(base + '/?entry=direct#lane-found');
   await expectLaneInView();
+  await verifyDelayedFontFragments(browser, base);
 
   // Skills catalog: mobile browsing and installation are independently
   // reachable, including when the install panel starts collapsed.

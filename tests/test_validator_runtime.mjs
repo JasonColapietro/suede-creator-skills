@@ -6,7 +6,81 @@ import { createHash } from "node:crypto";
 import { spawn, spawnSync } from "node:child_process";
 import readline from "node:readline";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import test from "node:test";
+import nodeTest from "node:test";
+
+// Every test here blocks on spawnSync, so the tests in one process cannot
+// overlap. Run plainly (`node --test` on this file, as `npm test` does), the
+// file declares one test that starts several copies of itself at once and gives
+// each a slice through VALIDATOR_RUNTIME_SHARD ("2/4" = second of four). Tests
+// are dealt out by declaration order, so the slices together run every test
+// exactly once. VALIDATOR_RUNTIME_SHARDS sets the slice count (default: one per
+// core, at most four); 1 runs every test in this process, as before.
+function readShard(value) {
+  if (!value) return null;
+  const match = /^([1-9]\d*)\/([1-9]\d*)$/.exec(value);
+  if (!match || Number(match[1]) > Number(match[2])) {
+    throw new Error(`VALIDATOR_RUNTIME_SHARD must look like "2/4", got "${value}"`);
+  }
+  return { index: Number(match[1]) - 1, total: Number(match[2]) };
+}
+
+function readSliceCount(value) {
+  if (value === undefined || value === "") return Math.max(1, Math.min(4, os.availableParallelism()));
+  if (!/^[1-9]\d*$/.test(value)) {
+    throw new Error(`VALIDATOR_RUNTIME_SHARDS must be a positive whole number, got "${value}"`);
+  }
+  return Number(value);
+}
+
+const shard = readShard(process.env.VALIDATOR_RUNTIME_SHARD);
+const sliceCount = shard ? 1 : readSliceCount(process.env.VALIDATOR_RUNTIME_SHARDS);
+const fansOut = !shard && sliceCount > 1;
+let declared = 0;
+function test(...args) {
+  const position = declared++;
+  if (fansOut) return undefined;
+  if (shard && position % shard.total !== shard.index) return undefined;
+  return nodeTest(...args);
+}
+
+function runSlice(index, total) {
+  return new Promise((resolve) => {
+    // Node marks a test file's environment so a nested `node --test` skips its
+    // files. The slice is a full run of its own, so it must not inherit the mark.
+    const { NODE_TEST_CONTEXT: _inherited, ...env } = process.env;
+    const child = spawn(process.execPath, ["--test", "--test-reporter=tap", fileURLToPath(import.meta.url)], {
+      env: { ...env, VALIDATOR_RUNTIME_SHARD: `${index}/${total}` },
+      stdio: ["ignore", "pipe", "pipe"]
+    });
+    const chunks = [];
+    child.stdout.on("data", (chunk) => chunks.push(chunk));
+    child.stderr.on("data", (chunk) => chunks.push(chunk));
+    child.on("error", (error) => resolve({ index, code: 1, output: `${error.stack}\n` }));
+    child.on("close", (code, signal) => {
+      resolve({ index, code: code ?? 1, signal, output: Buffer.concat(chunks).toString("utf8") });
+    });
+  });
+}
+
+if (fansOut) {
+  nodeTest(`validator runtime tests pass in ${sliceCount} parallel slices`, async () => {
+    const results = await Promise.all(
+      Array.from({ length: sliceCount }, (_, offset) => runSlice(offset + 1, sliceCount))
+    );
+    for (const result of results) {
+      const outcome = result.code === 0 ? "passed" : `failed (exit ${result.signal ?? result.code})`;
+      console.log(`\n=== validator-runtime slice ${result.index}/${sliceCount} ${outcome} ===\n${result.output}`);
+    }
+    const failed = results.filter((result) => result.code !== 0).map((result) => result.index);
+    assert.deepEqual(failed, [], `slice ${failed.join(", ")} of ${sliceCount} failed; its output is above`);
+    // A slice that ran nothing also exits 0, so count what the slices ran.
+    const ran = results.reduce((sum, result) => {
+      const summary = /^# tests (\d+)$/m.exec(result.output);
+      return sum + (summary ? Number(summary[1]) : 0);
+    }, 0);
+    assert.equal(ran, declared, `the slices ran ${ran} tests between them; this file declares ${declared}`);
+  });
+}
 
 const testDir = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(testDir, "..");
@@ -1106,8 +1180,10 @@ test("build-shiplog regenerates the commit-activity series on every ship-log sur
   const weekly = spoken[1].split(/,\s*(?:and\s*)?/).map(Number);
   assert.equal(weekly.length, weeks, "the spoken series must name every week");
   assert.equal(weekly.reduce((sum, n) => sum + n, 0), total, "the spoken series must total the advertised count");
-  // Normalized to the busiest week, so exactly one bar reaches full height.
-  assert.equal((chart.match(/style="height:100%"/g) || []).length, 1);
+  // Normalized to the busiest week, so a bar reaches full height for each week
+  // tied for busiest (two weeks can carry the same commit count).
+  const peak = Math.max(...weekly);
+  assert.equal((chart.match(/style="height:100%"/g) || []).length, weekly.filter((n) => n === peak).length);
 
   for (const relative of ["docs/index.html", "docs/skills/index.html", "docs/guide.html"]) {
     const card = fs.readFileSync(path.join(checkoutRoot, relative), "utf8").match(/id="hero-shiplog"[\s\S]*?<\/a>/)[0];

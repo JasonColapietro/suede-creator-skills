@@ -13,42 +13,45 @@ const bare = { checks: '10000000', description: '', size: [0, 0, 0], kinds: '' }
 const bareRepo = { commit_date: '2020-01-01', lists: [] };
 const pts = (patch = {}, repo = {}) => qualityScore({ ...bare, ...patch }, { ...bareRepo, ...repo }, gen);
 const daysAgo = (n) => new Date(Date.parse(gen) - n * 864e5).toISOString().slice(0, 10);
-test('graded-v2 score caps at 99 and maps null to null', () => {
-  assert.equal(SCORE_METHOD, 'graded-v2');
+// graded-v3 floors for a bare listing: frontmatter 18, depth 3, recency 4, adoption 2.
+const BASE = 18 + 3 + 4 + 2;
+test('graded-v3 score caps at 99 and maps null to null', () => {
+  assert.equal(SCORE_METHOD, 'graded-v3');
   assert.equal(qualityScore(full, fullRepo, gen), 99);
-  assert.equal(qualityScore({ ...full, compatibility: '' }, fullRepo, gen), 98);
-  assert.equal(pts(), 0);
+  assert.equal(qualityScore({ ...full, compatibility: '' }, fullRepo, gen), 99);
+  assert.equal(qualityScore({ ...full, compatibility: '', allowed_tools: '' }, fullRepo, gen), 98);
+  assert.equal(pts(), BASE);
   assert.equal(qualityScore(null, fullRepo, gen), null);
-  [0, 8, 16, 24, 32, 40, 48, 56].forEach((score, n) => assert.equal(pts({ checks: '1' + '1'.repeat(n) + '0'.repeat(7 - n) }), score));
-  assert.equal(pts({ checks: '01111111' }), 56, 'frontmatter is a listing gate, not a scored check');
+  [0, 7, 14, 21, 28, 35, 42, 49].forEach((score, n) => assert.equal(pts({ checks: '1' + '1'.repeat(n) + '0'.repeat(7 - n) }), BASE + score));
+  assert.equal(pts({ checks: '01111111' }), BASE - 18 + 49, 'frontmatter earns 18');
 });
 test('description length, body depth, files and declared fields use their band boundaries', () => {
-  for (const [n, p] of [[49, 0], [50, 1], [99, 1], [100, 3], [149, 3], [150, 5], [600, 5], [601, 3], [900, 3], [901, 1], [1024, 1], [1025, 0]]) {
-    assert.equal(pts({ description: 'x'.repeat(n) }), p, `length ${n}`);
+  for (const [n, p] of [[19, 0], [20, 3], [49, 3], [50, 5], [600, 5], [1024, 5], [1025, 3]]) {
+    assert.equal(pts({ description: 'x'.repeat(n) }), BASE + p, `length ${n}`);
   }
-  assert.equal(pts({ description: '\u{1F600}'.repeat(150) }), 5, 'length counts code points');
-  for (const [w, p] of [[99, 0], [100, 1], [249, 1], [250, 4], [499, 4], [500, 7], [3000, 7], [3001, 4], [4500, 4], [4501, 1]]) {
-    assert.equal(pts({ size: [0, w, 0] }), p, `words ${w}`);
+  assert.equal(pts({ description: '\u{1F600}'.repeat(1024) }), BASE + 5, 'length counts code points');
+  for (const [w, p] of [[99, 3], [100, 7], [4501, 7]]) {
+    assert.equal(pts({ size: [0, w, 0] }), BASE - 3 + p, `words ${w}`);
   }
-  for (const [kinds, p] of [['r', 3], ['s', 2], ['rsa', 5], ['a', 0]]) assert.equal(pts({ kinds }), p);
-  for (const [v, p] of [['Read', 2], ['', 0], [undefined, 0], [null, 0]]) assert.equal(pts({ allowed_tools: v, compatibility: v }), 2 * p);
+  for (const [kinds, p] of [['r', 1], ['s', 1], ['rsa', 2], ['a', 0]]) assert.equal(pts({ kinds }), BASE + p);
+  for (const [v, p] of [['Read', 1], ['', 0], [undefined, 0], [null, 0]]) assert.equal(pts({ allowed_tools: v, compatibility: v }), BASE + 2 * p);
 });
 test('boundary and example regexes match the Python patterns', () => {
   const sig = (description) => pts({ description }) - pts({ description: 'x'.repeat([...description].length) });
   for (const [d, hit] of [['Not for deployment', true], ['Do NOT use for builds', true], ["Don't use here", true], ['dont use here', true], ['not intended for prod', true],
     ['Use the deploy skill instead.', true], ['use it. Instead', false], ['use x insteadly', false], ['cannot for', false], ['knot for', false], ['not form', false],
-    ['\u00e9not for', false], ['NOT \u0130NTENDED FOR', true], [`use ${'\u{1F600}'.repeat(59)} instead`, true], [`use ${'\u{1F600}'.repeat(60)} instead`, false]]) {
-    assert.equal(sig(d), hit ? 4 : 0, d);
+    ['énot for', false], ['NOT İNTENDED FOR', true], [`use ${'\u{1F600}'.repeat(59)} instead`, true], [`use ${'\u{1F600}'.repeat(60)} instead`, false]]) {
+    assert.equal(sig(d), hit ? 3 : 0, d);
   }
   for (const [d, hit] of [['ask "build it"', true], ['ask “build it”', true], ["say 'ship'", true], ['"ab"', false], [`"${'x'.repeat(60)}"`, true], [`"${'x'.repeat(61)}"`, false], ['"\u{1F600}\u{1F600}"', false], [`"${'\u{1F600}'.repeat(60)}"`, true],
-    ["says 'let's work on a track.'", true], ['says "my Newton iterations aren\'t converging."', true], ["It doesn't fit the user's needs.", false], ["it's working, what's next", false], ["a 'quote'd word", false], ["\u00e9'quoted'", false]]) {
-    assert.equal(sig(d), hit ? 3 : 0, d);
+    ["says 'let's work on a track.'", true], ['says "my Newton iterations aren\'t converging."', true], ["It doesn't fit the user's needs.", false], ["it's working, what's next", false], ["a 'quote'd word", false], ["é'quoted'", false]]) {
+    assert.equal(sig(d), hit ? 2 : 0, d);
   }
 });
 test('recency and adoption use whole-day and list-count boundaries', () => {
-  for (const [n, p] of [[0, 9], [30, 9], [31, 6], [90, 6], [91, 3], [180, 3], [181, 1], [365, 1], [366, 0]]) assert.equal(pts({}, { commit_date: daysAgo(n) }), p, `${n} days`);
-  assert.equal(pts({}, { commit_date: `${daysAgo(30)}T23:59:59Z` }), 9, 'only the date part counts');
-  for (const [n, p] of [[0, 0], [1, 1], [2, 3], [3, 4], [4, 7], [9, 7]]) assert.equal(pts({}, { lists: Array(n).fill('x') }), p, `${n} lists`);
+  for (const [n, p] of [[0, 8], [90, 8], [91, 6], [365, 6], [366, 4]]) assert.equal(pts({}, { commit_date: daysAgo(n) }), BASE - 4 + p, `${n} days`);
+  assert.equal(pts({}, { commit_date: `${daysAgo(90)}T23:59:59Z` }), BASE + 4, 'only the date part counts');
+  for (const [n, p] of [[0, 2], [1, 4], [2, 4], [9, 4]]) assert.equal(pts({}, { lists: Array(n).fill('x') }), BASE - 2 + p, `${n} lists`);
   assert.throws(() => pts({}, { commit_date: 'unknown' }));
 });
 test('letter grades run 0-99 and 100 is invalid', () => {

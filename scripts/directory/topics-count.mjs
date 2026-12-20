@@ -24,7 +24,7 @@ const skills = data.skills.map((c) => {
 const cfg = loadTopicConfig(file, new Set(categories.map((c) => c.slug)));
 const plan = planTopics(cfg, skills);
 if (pick === "--json") {
-  console.log(JSON.stringify(plan.topics.map((t) => ({ id: t.topic.id, name: t.topic.name, group: t.topic.group, listed: t.rows.length, full_pages: t.rows.filter((s) => s.featured).length, published: t.published })), null, 1));
+  console.log(JSON.stringify(plan.topics.map((t) => ({ id: t.topic.id, name: t.topic.name, group: t.topic.group, listed: t.rows.length, full_pages: t.rows.filter((s) => s.featured).length, published: t.published, indexable: t.indexable })), null, 1));
 } else if (pick === "--unmatched") {
   const by = topicsBySkill(plan);
   const un = skills.filter((s) => !by.has(s.id));
@@ -38,8 +38,8 @@ if (pick === "--json") {
 } else {
   for (const g of plan.groups) {
     console.log(`\n## ${g.group.name}`);
-    for (const t of g.topics) console.log(`${String(t.rows.length).padStart(5)}  ${t.published ? "+" : "-"}  ${t.topic.id}  (${t.rows.filter((s) => s.featured).length} full pages)`);
+    for (const t of g.topics) console.log(`${String(t.rows.length).padStart(5)}  ${t.published ? (t.indexable ? "+" : "~") : "-"}  ${t.topic.id}  (${t.rows.filter((s) => s.featured).length} full pages)`);
   }
   const by = topicsBySkill(plan);
-  console.log(`\n${plan.topics.filter((t) => t.published).length} of ${plan.topics.length} topics publish; ${by.size} of ${skills.length} skills belong to at least one published topic.`);
+  console.log(`\n${plan.topics.filter((t) => t.published).length} of ${plan.topics.length} topics publish (${plan.topics.filter((t) => t.published && !t.indexable).length} marked ~ are thin and carry noindex); ${by.size} of ${skills.length} skills belong to at least one published topic.`);
 }

@@ -1,9 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { sourceRoute } from '../scripts/directory/source-routes.mjs';
 
 const read = (file) => fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const data = JSON.parse(read('directory/skills.json'));
+const routes = JSON.parse(read('directory/source-routes.json')).repositories;
 const updatesPath = 'directory/intake/first-party-listing-updates.json';
 const updates = new Map((fs.existsSync(new URL('../' + updatesPath, import.meta.url)) ? JSON.parse(read(updatesPath)) : [])
   .map(update => [`${update.repository}/${update.listing.slug}`, update]));
@@ -18,13 +20,22 @@ const published = [...groups].flatMap(([repo, skills]) => {
 
 test('every published collection puts selection and installation utility before promotions', () => {
   assert.ok(published.length > 100);
-  for (const { repo, html } of published) {
+  for (const { repo, skills, html } of published) {
     for (const id of ['collection-overview', 'choose-skill', 'collection-install', 'collection-compare']) {
       assert.ok(html.includes(`id="${id}"`), `${repo}: missing ${id}`);
       assert.ok(html.indexOf(`id="${id}"`) < html.indexOf('id="badge"'), `${repo}: ${id} follows badge promotion`);
     }
-    assert.match(html, /Select one skill/);
-    assert.match(html, /Check the result/);
+    if (skills.every(skill => {
+      const route = sourceRoute(skill, data.repos[repo].commit_sha);
+      return route && !route.dir;
+    })) {
+      assert.match(html, /Read the archived report/);
+      assert.match(html, /Verify current availability/);
+      assert.ok(!html.includes('data-copy-target="collection-install-'));
+    } else {
+      assert.match(html, /Select one skill/);
+      assert.match(html, /Check the result/);
+    }
     assert.match(html, /snapshot.*score|score.*snapshot/is);
   }
 });
@@ -65,6 +76,36 @@ test('single-skill pages explain real tasks and preserve scoped install and lice
   }
 });
 
+test('publisher moves and replacements stay separate from the scored release', () => {
+  const index = JSON.parse(read('docs/directory/search-index.json'));
+  for (const [id, target] of [
+    ['leonxlnx/taste-skill/brandkit', 'https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/brandkit'],
+    ['leonxlnx/taste-skill/imagegen-frontend-mobile', 'https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/imagegen-frontend-mobile'],
+    ['leonxlnx/taste-skill/imagegen-frontend-web', 'https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/imagegen-frontend-web'],
+    ['apollographql/skills/apollo-connectors', 'https://github.com/apollographql/skills/tree/main/skills/graphos-factory'],
+    ['apify/agent-skills/apify-generate-output-schema', 'https://github.com/apify/agent-skills/tree/main/skills/apify-actor-development'],
+  ]) {
+    const row = index.find(r => r.id === id);
+    const source = data.skills.find(s => s.repo === row.repo && s.slug === id.split('/').at(-1));
+    if (!source || !/^(Moved to |Deprecated)/i.test(source.description)) continue;
+    const file = 'docs/directory/' + id;
+    const collection = JSON.parse(read(file.slice(0, file.lastIndexOf('/')) + '/collection.json'));
+    const record = collection.skills.find(s => s.id === id);
+    assert.equal(row.install, null, id);
+    assert.equal(record.install.skills_cli, null, id);
+    assert.equal(record.install.publisher_setup_url, target, id);
+    assert.equal(record.quality.score, source.score);
+    assert.ok(record.source.skill_md_url.includes('/blob/' + data.repos[row.repo].commit_sha + '/'));
+    if (row.full) {
+      const html = read(file + '/index.html');
+      assert.ok(html.includes('href="' + target + '"'), id);
+      assert.doesNotMatch(html, /data-copy-target="install-cli"|id="install-(?:cli|codex|claude)"/);
+      assert.ok(html.includes(record.source.skill_md_url), id);
+      assert.ok(html.includes('id="install-title"'), id);
+    }
+  }
+});
+
 test('collection downloads cover every listed skill with exact evidence and usable install scope', () => {
   for (const { repo, route, skills, html } of published) {
     const manifest = JSON.parse(read('docs/' + route + 'collection.json'));
@@ -82,13 +123,20 @@ test('collection downloads cover every listed skill with exact evidence and usab
       const update = updates.get(`${repo}/${s.slug}`);
       assert.equal(record.source.revision, update?.source_revision || data.repos[repo].commit_sha || null);
       assert.ok(record.report_url.endsWith('/' + s.slug + '/report.json'));
-      if (/proprietary|all rights reserved/i.test(s.license)) assert.equal(record.install.skills_cli, null);
+      const checked = routes[repo];
+      const active = checked?.revision === record.source.revision ? checked : null;
+      const changed = active?.moved?.[s.dir];
+      const archived = active && (active.unavailable || active.historical?.includes(s.dir) ||
+        active.retired?.includes(s.slug) || active.superseded?.includes(s.slug) ||
+        active.replacements?.[s.slug] || changed?.includes('/.legacy/') ||
+        /^(Moved to |Deprecated)/i.test(s.description));
+      if (archived || /proprietary|all rights reserved/i.test(s.license)) assert.equal(record.install.skills_cli, null, record.id);
       else {
         const argument = record.install.skills_cli.slice('npx skills add '.length);
         // Some real source folders contain parentheses and require shell quoting.
         const target = argument.startsWith("'") ? argument.slice(1, -1).replaceAll("'\\''", "'") : argument;
         assert.ok(target.startsWith('https://github.com/' + repo), `${repo}: wrong source repository`);
-        if (s.dir !== '.') assert.ok(target.endsWith('/' + s.dir), `${repo}: wrong skill folder`);
+        if (s.dir !== '.') assert.ok(target.endsWith('/' + (changed || s.dir)), `${repo}: wrong skill folder`);
         if (update) assert.equal(target, `https://github.com/${repo}/tree/${update.source_branch || 'main'}/${s.dir}`);
       }
     }

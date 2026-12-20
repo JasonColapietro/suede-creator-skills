@@ -226,5 +226,47 @@
     "height": 880,
     "smallWidth": 352,
     "smallHeight": 440
+  },
+  "vidmoat": {
+    "width": 627,
+    "height": 627,
+    "smallWidth": 440,
+    "smallHeight": 440
+  },
+  "ai-wrapped": {
+    "width": 627,
+    "height": 627,
+    "smallWidth": 440,
+    "smallHeight": 440
+  },
+  "instockfetch": {
+    "width": 627,
+    "height": 627,
+    "smallWidth": 440,
+    "smallHeight": 440
+  },
+  "akii": {
+    "width": 627,
+    "height": 627,
+    "smallWidth": 440,
+    "smallHeight": 440
+  },
+  "lead-scorer": {
+    "width": 627,
+    "height": 627,
+    "smallWidth": 440,
+    "smallHeight": 440
+  },
+  "alphasift": {
+    "width": 627,
+    "height": 627,
+    "smallWidth": 440,
+    "smallHeight": 440
+  },
+  "zeroai": {
+    "width": 627,
+    "height": 627,
+    "smallWidth": 440,
+    "smallHeight": 440
   }
 }

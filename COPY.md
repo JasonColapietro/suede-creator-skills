@@ -67,7 +67,7 @@ Claude Code Skills & Codex Skills: Suede Skills
 
 ### Meta description
 
-Install 79 free open-source Claude Code and Codex skills for SEO, AI search visibility, conversion copy, marketing, and business operations.
+Install 80 free open-source Claude Code and Codex skills for SEO, AI search visibility, conversion copy, marketing, and business operations.
 
 ### Hero
 
@@ -172,7 +172,7 @@ findings and fix-brief workflow.
 
 Jason hired and fired six marketing firms over Suede's life. Not one registered
 Suede's property in Google Search Console, and he did not even know the tool
-existed until he got close enough to the work to see what had been skipped. Suede Skills turns that operating experience into reusable methods for search visibility and business operations. The skills now run 30+ live sites and 8 iOS apps from one terminal with zero employees.
+existed until he got close enough to the work to see what had been skipped. Suede Skills turns that operating experience into reusable methods for search visibility and business operations. The skills now run 30+ live sites and 12 iOS apps from one terminal with zero employees.
 
 Suede's founder is
 [Jason Colapietro](https://suedeai.ai/founder), a published author building programmable IP and creator ownership infrastructure.

@@ -40,10 +40,15 @@ const published = plan.filter((t) => t.published);
 const alternatives = planAlternatives(plan);
 const skillRel = (s) => `directory/${s.repo_slug}/${s.slug}/`;
 const taskRel = (t) => `directory/for/${t.job.id}/`;
+// A task consolidated into a topic page (`owner` in task-pages.json) keeps a
+// redirect stub at /for/<id>/; its shortlist and every link to it live on the
+// owner. tests/test_directory_consolidation.mjs covers those pages.
+const ownPages = published.filter((t) => !t.job.owner);
+const taskTarget = (t) => (t.job.owner ? `directory/topics/${t.job.owner}/` : taskRel(t));
 const altRel = (s) => `${skillRel(s)}alternatives/`;
 const newPages = [
   "directory/for/",
-  ...published.map(taskRel),
+  ...ownPages.map(taskRel),
   ...alternatives.map((a) => altRel(a.s)),
 ];
 
@@ -108,7 +113,8 @@ test("new pages have unique whole-sentence titles and metas within limits", () =
 });
 
 test("task pages ask the question, answer it in 40 to 60 words and name the top pick", () => {
-  for (const t of published) {
+  assert.ok(ownPages.length >= 1, "at least one task keeps its own page");
+  for (const t of ownPages) {
     const html = read(taskRel(t));
     const top = t.rows[0];
     const name = top.display_name || top.name;
@@ -130,7 +136,7 @@ test("task pages ask the question, answer it in 40 to 60 words and name the top 
 });
 
 test("FAQPage JSON-LD matches the visible questions and answers", () => {
-  for (const rel of [...published.map(taskRel), ...alternatives.map((a) => altRel(a.s))]) {
+  for (const rel of [...ownPages.map(taskRel), ...alternatives.map((a) => altRel(a.s))]) {
     const html = read(rel);
     const faq = jsonld(html).find((n) => n["@type"] === "FAQPage");
     assert.ok(faq, `${rel}: no FAQPage`);
@@ -160,7 +166,7 @@ test("every ranked skill page links back to its task pages and alternatives page
   for (const t of published) {
     for (const s of t.rows.filter((x) => x.featured)) {
       const rel = skillRel(s);
-      assert.ok(links(rel, read(rel)).has(taskRel(t)), `${rel}: no "Also ranked in" link to ${taskRel(t)}`);
+      assert.ok(links(rel, read(rel)).has(taskTarget(t)), `${rel}: no "Also ranked in" link to ${taskTarget(t)}`);
     }
   }
   for (const a of alternatives) {
@@ -174,10 +180,10 @@ test("task pages are linked from the hub, the task index and their category page
   const index = links("directory/for/", read("directory/for/"));
   assert.ok(hub.has("directory/for/"), "hub lacks the task index");
   for (const t of published) {
-    assert.ok(hub.has(taskRel(t)), `hub lacks ${t.job.id}`);
-    assert.ok(index.has(taskRel(t)), `task index lacks ${t.job.id}`);
+    assert.ok(hub.has(taskTarget(t)), `hub lacks ${t.job.id}`);
+    assert.ok(index.has(taskTarget(t)), `task index lacks ${t.job.id}`);
     for (const c of new Set(t.rows.map((s) => s.category))) {
-      assert.ok(links(`directory/${c}/`, read(`directory/${c}/`)).has(taskRel(t)), `category ${c} lacks ${t.job.id}`);
+      assert.ok(links(`directory/${c}/`, read(`directory/${c}/`)).has(taskTarget(t)), `category ${c} lacks ${t.job.id}`);
     }
   }
 });
@@ -213,11 +219,11 @@ test("new pages sit in the directory sitemap and llms.txt names every task page"
   const xml = fs.readFileSync(path.join(docs, "directory-sitemap.xml"), "utf8");
   const entries = new Map([...xml.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>[^<]+<\/lastmod>\s*<changefreq>([^<]+)<\/changefreq>\s*<priority>([^<]+)<\/priority>/g)].map((m) => [m[1], m[3]]));
   for (const rel of newPages) assert.ok(entries.has(`${BASE}/${rel}`), `${rel} missing from docs/directory-sitemap.xml`);
-  for (const t of published) assert.equal(entries.get(`${BASE}/${taskRel(t)}`), "0.8", `${t.job.id}: task pages share the category tier`);
+  for (const t of ownPages) assert.equal(entries.get(`${BASE}/${taskRel(t)}`), "0.8", `${t.job.id}: task pages share the category tier`);
   for (const a of alternatives) assert.equal(entries.get(`${BASE}/${altRel(a.s)}`), "0.6");
   const llms = fs.readFileSync(path.join(docs, "llms.txt"), "utf8");
   assert.ok(llms.includes(`](${BASE}/directory/for/)`), "llms.txt lacks the task index");
-  for (const t of published) assert.ok(llms.includes(`](${BASE}/${taskRel(t)})`), `llms.txt lacks ${t.job.id}`);
+  for (const t of published) assert.ok(llms.includes(`](${BASE}/${taskTarget(t)})`), `llms.txt lacks ${t.job.id}`);
 });
 
 test("every full skill page carries a Directory summary above the author's words and a whole-sentence meta", () => {

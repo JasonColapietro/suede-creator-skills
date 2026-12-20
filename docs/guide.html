@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Suede Skills Guide | Agent Skills</title>
+    <title>Suede Skills Setup Guide for Claude Code and Codex</title>
     <meta
       name="description"
-      content="Read the guide to the open-source agent skills for Claude Code and Codex: agent orchestration, A-F code review, CI, AI evals, design, SEO and creator tools."
+      content="Install Suede Skills in Claude Code or Codex, choose a workflow and follow a worked example that grades a page for search and AI visibility."
     >
     <meta name="keywords" content="claude code skills guide, claude code skills tutorial, agent orchestration, which agent skill to use, Suede Skills">
     <meta name="author" content="Jason Colapietro">
@@ -19,8 +19,8 @@
     <link rel="apple-touch-icon" href="./assets/suede-skill-icon.png">
     <link rel="image_src" href="https://skills.suedeai.ai/assets/og-image-v2.png">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Suede Skills Guide | Agent Skills">
-    <meta property="og:description" content="Read the guide to the open-source agent skills for Claude Code and Codex: agent orchestration, A-F code review, CI, AI evals, design, SEO and creator tools.">
+    <meta property="og:title" content="Suede Skills Setup Guide for Claude Code and Codex">
+    <meta property="og:description" content="Install Suede Skills in Claude Code or Codex, choose a workflow and follow a worked example that grades a page for search and AI visibility.">
     <meta property="og:url" content="https://skills.suedeai.ai/guide.html">
     <meta property="og:site_name" content="Suede Skills">
     <meta property="og:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
@@ -32,8 +32,8 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@johnnysuede">
     <meta name="twitter:creator" content="@johnnysuede">
-    <meta name="twitter:title" content="Suede Skills">
-    <meta name="twitter:description" content="Read the guide to the open-source agent skills for Claude Code and Codex: agent orchestration, A-F code review, CI, AI evals, design, SEO and creator tools.">
+    <meta name="twitter:title" content="Suede Skills Setup Guide for Claude Code and Codex">
+    <meta name="twitter:description" content="Install Suede Skills in Claude Code or Codex, choose a workflow and follow a worked example that grades a page for search and AI visibility.">
     <meta name="twitter:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
     <meta name="twitter:image:alt" content="Suede Skills - Codex and Claude skills for Suedify, design, copywriting, SEO/AEO/AI EO, and QA.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -74,10 +74,8 @@
       },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "138 Victorian Lane",
         "addressLocality": "Jupiter",
         "addressRegion": "FL",
-        "postalCode": "33458",
         "addressCountry": "US"
       },
       "hasMerchantReturnPolicy": {
@@ -106,8 +104,8 @@
       "@type": "WebPage",
       "@id": "https://skills.suedeai.ai/guide.html#webpage",
       "url": "https://skills.suedeai.ai/guide.html",
-      "name": "Suede Skills Guide | Agent Skills",
-      "description": "Read the guide to the open-source agent skills for Claude Code and Codex: agent orchestration, A-F code review, CI, AI evals, Instagram growth, design, SEO, and creator tools.",
+      "name": "Suede Skills Setup Guide for Claude Code and Codex",
+      "description": "Install Suede Skills in Claude Code or Codex, choose a workflow and follow a worked example that grades a page for search and AI visibility.",
       "isPartOf": {
         "@id": "https://skills.suedeai.ai/#website"
       },
@@ -727,7 +725,7 @@
       .flow-step span { font-size: 14.5px; line-height: 1.6; color: var(--muted); }
 
       /* Install panels */
-      .install-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 32px; }
+      .install-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; margin-top: 32px; }
       .install {
         min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 6px;
         padding: 24px; display: flex; flex-direction: column;
@@ -951,8 +949,8 @@
           <div class="hero-grid">
             <div class="hero-copy">
               <p class="eyebrow">One author. Every line on disk.</p>
-              <h1 id="hero-headline">You describe the outcome. One folder opens.</h1>
-              <p class="lead">A prompt is a wish you retype. A skill is a method that runs. <strong>Every capability is an inspectable <code>SKILL.md</code> folder</strong> the agent loads on demand, and Claude Code and Codex read the same files. Open the folder and read the file: plain Markdown, every line of it on disk, one author, MIT for the original work with upstream notices kept.</p>
+              <h1 id="hero-headline">Use Suede Skills in Claude Code and Codex</h1>
+              <p class="lead">Describe the task and your agent loads the matching workflow. <strong>Each skill has a <code>SKILL.md</code> file</strong> you can read and edit before you run it. Claude Code and Codex use the same Markdown files. The original work is MIT licensed, and adapted skills keep their upstream notices.</p>
               <div class="btn-row">
                 <a class="btn btn--gold" href="#example">Start with a worked run</a>
                 <a class="btn" href="./skills/">Browse all skills</a>
@@ -1030,7 +1028,7 @@
 
       <section id="workflow" aria-labelledby="workflow-headline">
         <div class="shell">
-          <h2 id="workflow-headline">The folders behind 30+ live sites and 8 iOS apps.</h2>
+          <h2 id="workflow-headline">The folders behind 30+ live sites and 12 iOS apps.</h2>
           <p class="section-sub">Here is the first thing that changes. Your next staged diff comes back with a letter instead of a compliment.</p>
           <div class="rows">
             <div class="rowd"><b>The ship DAG</b><span>suede-graph-flo-xr writes competing plans for one repo change, scores them, prunes the losers, then refutes the survivors and builds only the winner. Call budgets stop at 55, 110, or 200. It reads production and never deploys.</span></div>
@@ -1312,41 +1310,43 @@ cp -R /tmp/suede-creator-skills/skills/suede-workflow-skills .claude/skills/</co
         <div class="shell">
           <h2 id="notes-headline">Field notes.</h2>
           <p class="section-sub">The design decisions behind the pack, written up in full: what a skill costs, how routing avoids collisions, and where memory belongs.</p>
-          <a id="hero-shiplog" data-status="prepared" href="./#changelog" aria-label="Ship log. Prepared Nov 14 &middot; base 181d91f Public page audits with bounded network requests 695 commits &middot; 28 weeks &middot; read the full ship log -&gt;. Read the full changelog on the homepage.">
+          <a id="hero-shiplog" data-status="prepared" href="./#changelog" aria-label="Ship log. Prepared Nov 14 &middot; base 8567ff7 Public page audits with bounded network requests 777 commits &middot; 30 weeks &middot; read the full ship log -&gt;. Read the full changelog on the homepage.">
             <span class="hero-spark" aria-hidden="true">
               <span style="height:8%"></span>
-              <span style="height:0%"></span>
               <span style="height:2%"></span>
-              <span style="height:3%"></span>
-              <span style="height:100%"></span>
-              <span style="height:37%"></span>
-              <span style="height:51%"></span>
-              <span style="height:43%"></span>
+              <span style="height:2%"></span>
               <span style="height:45%"></span>
-              <span style="height:22%"></span>
-              <span style="height:37%"></span>
-              <span style="height:66%"></span>
-              <span style="height:37%"></span>
-              <span style="height:46%"></span>
-              <span style="height:17%"></span>
-              <span style="height:57%"></span>
-              <span style="height:28%"></span>
-              <span style="height:8%"></span>
-              <span style="height:0%"></span>
-              <span style="height:22%"></span>
-              <span style="height:11%"></span>
-              <span style="height:77%"></span>
-              <span style="height:69%"></span>
-              <span style="height:65%"></span>
+              <span style="height:80%"></span>
+              <span style="height:32%"></span>
+              <span style="height:38%"></span>
+              <span style="height:33%"></span>
               <span style="height:52%"></span>
-              <span style="height:31%"></span>
-              <span style="height:57%"></span>
-              <span style="height:82%"></span>
+              <span style="height:30%"></span>
+              <span style="height:52%"></span>
+              <span style="height:38%"></span>
+              <span style="height:39%"></span>
+              <span style="height:45%"></span>
+              <span style="height:41%"></span>
+              <span style="height:38%"></span>
+              <span style="height:21%"></span>
+              <span style="height:0%"></span>
+              <span style="height:12%"></span>
+              <span style="height:17%"></span>
+              <span style="height:6%"></span>
+              <span style="height:100%"></span>
+              <span style="height:70%"></span>
+              <span style="height:52%"></span>
+              <span style="height:58%"></span>
+              <span style="height:38%"></span>
+              <span style="height:62%"></span>
+              <span style="height:100%"></span>
+              <span style="height:15%"></span>
+              <span style="height:53%"></span>
             </span>
             <span class="hero-shiplog-text">
-              <span class="hero-shiplog-top">Prepared Nov 14 <b>&middot; base 181d91f</b></span>
+              <span class="hero-shiplog-top">Prepared Nov 14 <b>&middot; base 8567ff7</b></span>
               <span class="hero-shiplog-title">Public page audits with bounded network requests</span>
-              <span class="hero-shiplog-more">695 commits &middot; 28 weeks &middot; read the full ship log -&gt;</span>
+              <span class="hero-shiplog-more">777 commits &middot; 30 weeks &middot; read the full ship log -&gt;</span>
             </span>
           </a>
           <div class="notes">
@@ -1427,7 +1427,7 @@ cp -R /tmp/suede-creator-skills/skills/suede-workflow-skills .claude/skills/</co
           <p class="section-sub">Every destination below is public and readable without installing anything.</p>
           <div class="rows">
             <a class="rowl" href="https://suedeai.ai" target="_blank" rel="noopener"><b>Suede Website</b><span>https://suedeai.ai</span><span class="arrow" aria-hidden="true">-&gt;</span></a>
-            <a class="rowl" href="https://app.suedeai.ai" target="_blank" rel="noopener"><b>Suede App / Vaults</b><span>https://app.suedeai.ai</span><span class="arrow" aria-hidden="true">-&gt;</span></a>
+            <a class="rowl" href="https://suedeai.ai/proof-of-creation" target="_blank" rel="noopener"><b>Proof of creation for music</b><span>https://suedeai.ai/proof-of-creation</span><span class="arrow" aria-hidden="true">-&gt;</span></a>
             <a class="rowl" href="https://suedeai.org" target="_blank" rel="noopener"><b>Suede Long-Form Site</b><span>https://suedeai.org</span><span class="arrow" aria-hidden="true">-&gt;</span></a>
             <a class="rowl" href="https://github.com/JasonColapietro/suede-creator-skills" target="_blank" rel="noopener"><b>GitHub Repo</b><span>github.com/JasonColapietro/suede-creator-skills</span><span class="arrow" aria-hidden="true">-&gt;</span></a>
             <a class="rowl" href="./skills/"><b>Skill Docs Catalog</b><span>Every skill page, install link, manifest link, script link, and resource map.</span><span class="arrow" aria-hidden="true">-&gt;</span></a>
@@ -1474,6 +1474,20 @@ cp -R /tmp/suede-creator-skills/skills/suede-workflow-skills .claude/skills/</co
           <a href="https://suedeai.ai/privacy" target="_blank" rel="noopener">Privacy</a>
           <span class="footer-divider" aria-hidden="true">|</span>
           <a href="https://suedeai.ai/contact" target="_blank" rel="noopener">Contact</a>
+          <span class="footer-divider" aria-hidden="true">|</span>
+          <a href="https://suedeai.app/" target="_blank" rel="noopener">Suede Agent Studio</a>
+          <span class="footer-divider" aria-hidden="true">|</span>
+          <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a>
+          <span class="footer-divider" aria-hidden="true">|</span>
+          <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a>
+          <span class="footer-divider" aria-hidden="true">|</span>
+          <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a>
+          <span class="footer-divider" aria-hidden="true">|</span>
+          <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a>
+          <span class="footer-divider" aria-hidden="true">|</span>
+          <a href="https://workflows.suedeai.app/" target="_blank" rel="noopener">AI workflow builder</a>
+          <span class="footer-divider" aria-hidden="true">|</span>
+          <a href="https://companies.suedeai.app/" target="_blank" rel="noopener">AI companies</a>
         </div>
       </div>
     <div class="trendshift-recognition" style="width:250px;max-width:100%;margin:24px auto;text-align:center"><p style="margin:0 0 8px;font-size:13px">Suede Skills on Trendshift</p><a href="https://trendshift.io/repositories/82031?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-82031" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/82031/daily?language=Python" alt="JasonColapietro%2Fsuede-creator-skills | Trendshift" width="250" height="55" loading="lazy" style="display:block;max-width:100%;height:auto"/></a></div>

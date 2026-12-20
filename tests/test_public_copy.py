@@ -199,6 +199,36 @@ def public_copy_files():
     return sorted(p for p in paths if p.is_file())
 
 
+class SkillInstructionsTests(unittest.TestCase):
+    def test_skill_pages_explain_distinct_tasks_and_materials(self):
+        pages = ROOT / "docs" / "skills"
+        summaries = {}
+        instructions = {}
+        for file in sorted(pages.glob("*.html")):
+            html = file.read_text(encoding="utf-8")
+            sections = {
+                normalize(title): body for title, body in re.findall(
+                    r"<h2>([^<]*)</h2>(.*?)</section>", html, re.S
+                )
+            }
+            if "How to use it" not in sections:
+                continue
+            with self.subTest(skill=file.stem):
+                items = re.findall(r"<li>(.*?)</li>", sections["What's inside"], re.S)
+                self.assertTrue(items, f"Empty list on {file.name}")
+                self.assertTrue(all(normalize(item) for item in items))
+                summary = tuple(map(normalize, items))
+                self.assertNotIn(summary, summaries, f"Repeated outline for {file.name}")
+                summaries[summary] = file.name
+                body = sections["How to use it"]
+                text = normalize(re.sub(r"<[^>]+>", "", body))
+                self.assertNotIn("Start with the task and supporting evidence", text)
+                self.assertNotIn(text, instructions, f"Repeated instructions for {file.name}")
+                instructions[text] = file.name
+                self.assertIn(f"/tree/main/skills/{file.stem}", body)
+        self.assertGreaterEqual(len(instructions), 12)
+
+
 class PublicDisclaimerTests(unittest.TestCase):
     def test_removed_disclaimers_stay_off_public_pages(self):
         offenders = []

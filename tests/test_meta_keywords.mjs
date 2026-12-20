@@ -13,6 +13,27 @@ import { SEO_KEYWORDS } from "../scripts/lib/seo-keywords.mjs";
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const docsRoot = path.join(repoRoot, "docs");
 
+test("article and chapter summaries stay specific across search, social cards and schema", () => {
+  for (const [rel, subject] of [
+    ["blog/android-recommend-next-action-and-workflows.html", "Android"],
+    ["blog/memory-belongs-in-skills.html", "memory"],
+    ["blog/progressive-disclosure-ship-dag-and-mcp.html", "August 2026"],
+    ["blog/two-skills-and-the-bugs-that-wrote-them.html", "Google Play"],
+    ["blog/why-breadth-is-free.html", "agent skills"],
+    ["book/design-and-copy-are-engineering.html", "design tokens"],
+    ["book/evidence-or-it-did-not-ship.html", "release"],
+    ["book/the-s-tier-ladder.html", "five tiers"],
+  ]) {
+    const html = fs.readFileSync(path.join(docsRoot, rel), "utf8");
+    const description = html.match(/<meta name="description" content="([^"]+)"/)?.[1];
+    assert.ok(description?.includes(subject), rel);
+    assert.ok(description.length < 161, rel);
+    assert.ok(html.includes('property="og:description" content="' + description + '"'), rel);
+    assert.ok(html.includes('name="twitter:description" content="' + description + '"'), rel);
+    assert.ok(html.includes('"description": "' + description + '"'), rel);
+  }
+});
+
 function listHtml(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
     const abs = path.join(dir, entry.name);

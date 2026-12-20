@@ -30,8 +30,9 @@ Six skills, in score order. Scores come from the directory snapshot of October 2
 
 ## Install the stack
 
+For Word documents, review the [docx license and setup](https://skills.suedeai.ai/directory/anthropics/skills/docx/), then follow [Anthropic’s Claude Code instructions](https://github.com/anthropics/skills/blob/main/README.md) to install the document-skills plugin. The five commands below cover the other skills.
+
 ```bash
-npx skills add https://github.com/anthropics/skills/tree/main/skills/docx
 npx skills add https://github.com/tronghieu/agent-skills/tree/main/skills/deep-reader
 npx skills add https://github.com/google/skills/tree/main/skills/cloud/dbt-sf-to-bq-translator
 npx skills add https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/skills/literature-review
@@ -39,7 +40,7 @@ npx skills add https://github.com/getsentry/skills/tree/main/skills/presentation
 npx skills add https://github.com/sanjay3290/ai-skills/tree/main/skills/mssql
 ```
 
-The [skills CLI](https://github.com/vercel-labs/skills) works for Claude Code, Codex, Cursor and other agents, and each skill's page in the directory lists the copy-by-hand routes if you would rather not run npx.
+The [skills CLI](https://github.com/vercel-labs/skills) works for Claude Code, Codex, Cursor and other agents, and each of these five listings explains how to copy the skill folder by hand.
 
 ## What to check before you install
 
@@ -55,7 +56,7 @@ No. None of the six summaries covers spreadsheet files, and I would rather say s
 
 ### Do these skills work in Codex and Cursor?
 
-Yes. All six use the [Agent Skills](https://agentskills.io/) format, so the same folder works in Claude Code, Codex, Cursor and any other agent that reads a SKILL.md. The skills CLI installs for each of them, and every skill page in the directory shows the commands.
+Yes. All six use the [Agent Skills](https://agentskills.io/) format, so the same folder works in Claude Code, Codex, Cursor and any other agent that reads a SKILL.md. Five of the six have a skills CLI command above. For docx, check the license and use the setup instructions that Anthropic publishes for Claude Code.
 
 ### Why is docx proprietary when the rest are open?
 

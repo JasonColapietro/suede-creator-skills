@@ -28,6 +28,8 @@ import featuredCatalog from "../directory/featured-projects.json" with { type: "
 import { makerSettings } from "./directory/maker-settings-v2.mjs";
 import makerProfiles from "../directory/maker-profiles.json" with { type: "json" };
 import { featuredClaimTargets, skillTargets } from "./directory/maker-catalog.mjs";
+import { completeCard } from "./social-card.mjs";
+import { renderListing } from "./directory/listing-pages.mjs";
 import { loadMakerProfiles } from "./directory/maker-profiles.mjs";
 import { renderFeaturedMakerProfiles, skillMakerRenderer } from "./directory/maker-projection-v2.mjs";
 
@@ -97,10 +99,35 @@ const UTM_SOURCE_RE = /([?&]|&amp;)utm_source=skills\.suedeai\.ai(?=&|"|'|#|\s|$
 // time (both hosts); idempotent and a no-op for fragments without </body>.
 export const AGENT_VIEW_SRC = "https://suedeai.ai/agent-view.js";
 export const AGENT_VIEW_TAG = `<script src="${AGENT_VIEW_SRC}" defer></script>`;
+// The shared switch floats a 270px pill in the bottom-left corner, where it
+// sat over the first words of body copy on these sites' 1100px columns. This
+// folds it to the slim edge tab the script already uses on phones, at every
+// width: a 16px tab on the viewport edge, inside the page gutter, that opens
+// the full pill on click. The pill lives in an open shadow root, so the rule
+// is added there; it styles only position and the folded state, and leaves
+// the phone-only "docked" agent overlay alone.
+export const AGENT_VIEW_EDGE_CSS = [
+  ".pill:not(.docked){bottom:auto;top:62%;padding:0}",
+  ".pill.open:not(.docked){padding:2px}",
+  ".pill.left:not(.docked){left:0;border-left:0;border-radius:0 999px 999px 0}",
+  ".pill.right:not(.docked){right:0;border-right:0;border-radius:999px 0 0 999px}",
+  ".pill:not(.open):not(.docked) .seg,.pill:not(.open):not(.docked) .info{display:none}",
+  // The folded tab: a CSS-drawn half-filled circle (light/dark; no font glyph) on a bright, glowing edge
+  // so it reads as a control. 22px wide, inside the narrowest page gutter (24px).
+  ".pill:not(.docked) .tab{display:flex;width:20px;height:56px;font-size:0;color:#33ff66}",
+  ".pill:not(.docked) .tab::before{content:\"\";box-sizing:border-box;width:12px;height:12px;border-radius:50%;border:1.5px solid currentColor;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}",
+  ".pill.left:not(.open):not(.docked){border:2px solid #33ff66;border-left:0}",
+  ".pill.right:not(.open):not(.docked){border:2px solid #33ff66;border-right:0}",
+  ".pill:not(.open):not(.docked){background:rgba(2,8,4,.96);box-shadow:0 0 0 1px rgba(51,255,102,.25),0 0 18px rgba(51,255,102,.45)}",
+  ".pill:not(.open):not(.docked):hover{box-shadow:0 0 0 1px rgba(51,255,102,.45),0 0 26px rgba(51,255,102,.7)}",
+  ":host(.lt) .pill:not(.open):not(.docked){border-color:#0f7a35;background:#fff;box-shadow:0 2px 12px rgba(16,40,24,.3)}",
+  ":host(.lt) .pill:not(.docked) .tab{color:#0f7a35}",
+].join("");
+export const AGENT_VIEW_EDGE_TAG = `<script>(function(){var css=${JSON.stringify(AGENT_VIEW_EDGE_CSS)};function fold(){var h=document.querySelector("suede-agent-view");if(!h||!h.shadowRoot)return false;if(!h.shadowRoot.querySelector("style[data-edge-tab]")){var s=document.createElement("style");s.setAttribute("data-edge-tab","");s.textContent=css;h.shadowRoot.appendChild(s);}return true;}if(fold())return;var o=new MutationObserver(function(){if(fold())o.disconnect();});o.observe(document.body,{childList:true});})();</script>`;
 export function injectAgentView(html) {
   if (html.includes(AGENT_VIEW_SRC) || !html.includes("</body>")) return html;
   const i = html.lastIndexOf("</body>");
-  return `${html.slice(0, i)}${AGENT_VIEW_TAG}\n${html.slice(i)}`;
+  return `${html.slice(0, i)}${AGENT_VIEW_EDGE_TAG}\n${AGENT_VIEW_TAG}\n${html.slice(i)}`;
 }
 export const retagUtmSource = (html) => html.replace(UTM_SOURCE_RE, "$1utm_source=suedeai.directory");
 
@@ -121,7 +148,7 @@ export function rewriteText(text, ext, pageUrl, { assetExists = shippedAsset, ag
   if (ext === ".html" || ext === ".svg") out = out.replace(ATTR_RE, (_, attr, v) => `${attr}="${rewriteUrl(v, pageUrl)}"`);
   out = out.replace(OLD_DIR_RE, NEW);
   if (ext === ".html") {
-    out = rehomeSocialImages(retagUtmSource(rehomeWebsite(out)), assetExists);
+    out = completeCard(rehomeSocialImages(retagUtmSource(rehomeWebsite(out)), assetExists));
     if (agentView) out = injectAgentView(out);
   }
   // The search index and report files carry root-absolute listing paths.
@@ -266,7 +293,7 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
         ? renderFeaturedMakerProfiles(rewritten, featuredProjection, featuredCatalog.projects) : rewritten;
       return showMakerLinks ? addMakerLinks(featured) : featured;
     }
-    if (ext === ".html") return skillMaker.render(rel, rewritten);
+    if (ext === ".html") return skillMaker.render(rel, renderListing(rel, rewritten));
     if (path.basename(file) !== "report.json") return rewritten;
     const { report_version: previousVersion, ...evidence } = JSON.parse(rewritten);
     // Match the original directory report verifier: hash compact evidence in
@@ -331,6 +358,7 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
     "- [Find graded skills inside your agent](https://suedeai.directory/finder/): Installable read-only finder skill for Claude Code, Codex and Cursor.",
     "- [State of Agent Skills](https://suedeai.directory/state-of-agent-skills/): Snapshot-based quality report with downloadable data and chart; excludes Suede skills.",
     "- [Rising Skills](https://suedeai.directory/rising/): Five skills from the recorded weekly install snapshot, with scores and source links.",
+    "- [Trending GitHub repos for AI agents](https://suedeai.directory/rising/archive/): Weekly archive of new GitHub repositories for AI agents, ranked by stars.",
     ...llmsLines.map((l) => l.replace(OLD_DIR_RE, NEW)),
     "",
     `Suede's own skill pack, Suede Skills: ${OLD}/`,

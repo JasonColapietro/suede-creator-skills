@@ -19,14 +19,14 @@ test('Kling intake keeps all three requested editorial values and service contex
  const rows=data.skills.filter(s=>s.repo==='klingai-tech/claude-plugin');
  assert.equal(rows.length,3);
  assert.deepEqual(rows.map(s=>editorialRating({id:s.repo+'/'+s.slug},overrides).score),[88,89,88]);
- assert.deepEqual(rows.map(s=>s.score),[72,80,72]);
+ assert.deepEqual(rows.map(s=>s.score),[83,90,83]);
  for(const s of rows){assert.equal(s.featured,undefined);assert.equal(costLane(s),'free-with-service');}
 });
 
 test('published Kling rows and reports distinguish editorial ratings from measured scores', async()=>{
  const {readFileSync}=await import('node:fs');
  const html=readFileSync('docs/directory/klingai-tech/claude-plugin/index.html','utf8');
- for(const [slug,score,computed] of [['kling-ai',88,72],['kling-ai-generate-image',89,80],["kling-ai-generate-video",88,72]]) {
+ for(const [slug,score,computed] of [['kling-ai',88,83],['kling-ai-generate-image',89,90],["kling-ai-generate-video",88,83]]) {
   const report=JSON.parse(readFileSync(`docs/directory/klingai-tech/claude-plugin/${slug}/report.json`,'utf8'));
   assert.equal(report.editorial_rating.score,score);assert.equal(report.quality.score,computed);
   assert.match(html,new RegExp(`${score}/100 · B · Editorial`));

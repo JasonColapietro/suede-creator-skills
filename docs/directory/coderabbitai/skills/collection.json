@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/coderabbitai/skills/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "57c664be726d4f62ab82bc5ffc9dbe00",
-    "dataset_sha256": "b670d9222f07286aa7c9b5b997d605e3996c0b4fbcfadff89e77da83944f4c30"
+    "id": "7da463a99d1c4431b526a54b8121fe3b",
+    "dataset_sha256": "489c90753bc6e1981ae6d525f78e1d954b692140e67e41b103de526627185692"
   },
   "listed_skill_count": 2,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -17,7 +17,7 @@
       "description": "Run CodeRabbit CLI reviews, retrieve saved local or GitHub PR fix prompts, and interpret CodeRabbit authentication and review output. Use for CodeRabbit review commands, committed/uncommitted or directory scopes, and CodeRabbit runbooks. Default code-review skill: also trigger for explicit code/PR/quality/security review requests or when a review is needed.",
       "category": "code-review-quality",
       "license": "MIT",
-      "license_url": "https://github.com/coderabbitai/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/coderabbitai/skills/blob/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -27,14 +27,14 @@
         "skill_md_url": "https://github.com/coderabbitai/skills/blob/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/skills/code-review/SKILL.md"
       },
       "quality": {
-        "score": 83,
-        "grade": "B",
+        "score": 92,
+        "grade": "A",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 56
+            "max": 67,
+            "points": 67
           },
           {
             "id": "description_length",
@@ -45,13 +45,13 @@
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -63,37 +63,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
-            "points": 3
+            "max": 1,
+            "points": 1
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -110,10 +110,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/coderabbitai/skills/code-review/report.json",
       "review_url": "https://skills.suedeai.ai/directory/coderabbitai/skills/code-review/",
-      "source_folder_url": "https://github.com/coderabbitai/skills/tree/main/skills/code-review",
+      "source_folder_url": "https://github.com/coderabbitai/skills/tree/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/skills/code-review",
       "install": {
-        "skills_cli": "npx skills add https://github.com/coderabbitai/skills/tree/main/skills/code-review",
-        "publisher_setup_url": "https://github.com/coderabbitai/skills/blob/main/skills/code-review/SKILL.md"
+        "skills_cli": "npx skills add https://github.com/coderabbitai/skills/tree/main/packaging/mcp/skills/code-review",
+        "publisher_setup_url": "https://github.com/coderabbitai/skills/tree/main/packaging/mcp/skills/code-review",
+        "source_status": "moved",
+        "checked": "2026-12-13"
       }
     },
     {
@@ -122,7 +124,7 @@
       "description": "Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts directly",
       "category": "code-review-quality",
       "license": "MIT",
-      "license_url": "https://github.com/coderabbitai/skills/blob/main/LICENSE",
+      "license_url": "https://github.com/coderabbitai/skills/blob/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
@@ -132,31 +134,31 @@
         "skill_md_url": "https://github.com/coderabbitai/skills/blob/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/skills/autofix/SKILL.md"
       },
       "quality": {
-        "score": 70,
-        "grade": "C",
+        "score": 84,
+        "grade": "B",
         "components": [
           {
             "id": "structure",
             "label": "Structural checks",
-            "max": 56,
-            "points": 48
+            "max": 67,
+            "points": 60
           },
           {
             "id": "description_length",
             "label": "Description length",
             "max": 5,
-            "points": 3
+            "points": 5
           },
           {
             "id": "boundary",
             "label": "Boundary clause",
-            "max": 4,
+            "max": 3,
             "points": 0
           },
           {
             "id": "example",
             "label": "Example request",
-            "max": 3,
+            "max": 2,
             "points": 0
           },
           {
@@ -168,37 +170,37 @@
           {
             "id": "references",
             "label": "Reference files",
-            "max": 3,
+            "max": 1,
             "points": 0
           },
           {
             "id": "scripts",
             "label": "Bundled scripts",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "recency",
             "label": "Recent maintenance",
-            "max": 9,
-            "points": 9
+            "max": 8,
+            "points": 8
           },
           {
             "id": "adoption",
             "label": "Curated-list citations",
-            "max": 7,
-            "points": 3
+            "max": 4,
+            "points": 4
           },
           {
             "id": "allowed_tools",
             "label": "Tool permissions declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           },
           {
             "id": "compatibility",
             "label": "Compatibility declared",
-            "max": 2,
+            "max": 1,
             "points": 0
           }
         ],
@@ -215,10 +217,12 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/coderabbitai/skills/autofix/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/coderabbitai/skills/tree/main/skills/autofix",
+      "source_folder_url": "https://github.com/coderabbitai/skills/tree/c22fe67a2c4e834d29bf2dbe46dea3e4ec7a1fd7/skills/autofix",
       "install": {
-        "skills_cli": "npx skills add https://github.com/coderabbitai/skills/tree/main/skills/autofix",
-        "publisher_setup_url": "https://github.com/coderabbitai/skills/blob/main/skills/autofix/SKILL.md"
+        "skills_cli": null,
+        "publisher_setup_url": "https://github.com/coderabbitai/skills",
+        "source_status": "historical",
+        "checked": "2026-12-13"
       }
     }
   ]

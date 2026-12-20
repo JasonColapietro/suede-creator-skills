@@ -60,6 +60,11 @@ test("the built site has no old directory URLs and no broken internal links", ()
   const out = fs.mkdtempSync(path.join(os.tmpdir(), "suedeai-directory-"));
   try {
     build(out);
+    checkListingMetadata(out);
+    const { skills } = JSON.parse(fs.readFileSync(new URL("../directory/skills.json", import.meta.url), "utf8"));
+    const repoCount = new Set(skills.map(skill => skill.repo)).size;
+    const guide = fs.readFileSync(path.join(out, "llms.txt"), "utf8");
+    assert.ok(guide.includes(`from ${repoCount} GitHub repositories`), "the repository total includes Suede's own pack");
     for (const f of ["index.html", "robots.txt", "sitemap.xml", "llms.txt", "404.html", "assets/site.css", "search-index.json"]) {
       assert.ok(fs.existsSync(path.join(out, f)), `missing ${f}`);
     }
@@ -138,11 +143,15 @@ test("the built site has no old directory URLs and no broken internal links", ()
           const target = path.join(out, decodeURIComponent(u.pathname));
           const ok = u.pathname.endsWith("/") ? fs.existsSync(path.join(target, "index.html")) : fs.existsSync(target) || fs.existsSync(path.join(target, "index.html"));
           if (!ok) broken.push(`${rel} -> ${u.pathname}`);
+          // With trailingSlash on, Vercel answers /x/index.html with a 308 to /x/: link the final URL.
+          if (/(^|\/)index\.html$/.test(u.pathname)) redirecting.push(`${rel} -> ${u.pathname}`);
         }
       }
     };
+    const redirecting = [];
     walk(out);
     assert.deepEqual(broken.slice(0, 10), []);
+    assert.deepEqual(redirecting.slice(0, 10), [], "internal links point at the slash URL, not index.html");
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
   }
@@ -252,3 +261,76 @@ test("social images move to the directory host only when the asset ships with it
   const other = `<meta property="og:image" content="https://example.com/assets/x.png">`;
   assert.equal(rehomeSocialImages(other), other);
 });
+// Check the actual standalone output (including the compact listing template).
+function checkListingMetadata(out) {
+  const read = rel => fs.readFileSync(path.join(out, rel), 'utf8');
+  const index = JSON.parse(read('search-index.json')).filter(row => row.full);
+  const titles = new Set(), headings = new Set(), descriptions = new Set();
+  for (const row of index) {
+    const html = read(row.id + '/index.html');
+    const page = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    const h1 = html.match(/<h1>(.*?)<\/h1>/)[1];
+    assert.equal(page['@type'], 'WebPage');
+    assert.equal(page.mainEntity.name, row.name);
+    assert.ok(!page.name.startsWith(row.name + ':'), row.id);
+    assert.ok(page.name.length >= 20 && page.name.length <= 60, page.name);
+    assert.ok(page.description.length >= 70 && page.description.length <= 155, page.description);
+    assert.doesNotMatch(page.description, /Read the score breakdown, source/);
+    assert.ok(!h1.startsWith(row.name + ' ') || row.slug || !row.name.includes('-'), row.id);
+    assert.match(html, /<meta name="robots" content="index, follow/);
+    assert.ok(html.includes('<code>' + row.id.split('/').at(-1) + '</code>'), row.id);
+    assert.ok(html.includes('href="/' + row.category + '/"'), row.id);
+    const src = fs.readFileSync(new URL('../docs/directory/' + row.id + '/index.html', import.meta.url), 'utf8');
+    const commands = text => text.match(/<code id="install-[^"]+">[\s\S]*?<\/code>/g);
+    assert.deepEqual(commands(html), commands(src), row.id);
+    const report = JSON.parse(read(row.id + '/report.json'));
+    assert.equal(report.quality.score, row.score);
+    assert.equal(report.quality.grade, row.grade);
+    const files = html.match(/<ul class="file-list">[\s\S]*?<\/ul>/)?.[0];
+    if (files && report.source.revision) {
+      const folder = report.source.skill_md_url.replace(/SKILL\.md$/, '');
+      for (const [, href, name] of files.matchAll(/<a href="([^"]+)"><code>([^<]+)<\/code><\/a>/g)) {
+        assert.equal(decodeURIComponent(href), folder + name, row.id);
+      }
+    }
+    for (const [set, value] of [[titles, page.name], [headings, h1], [descriptions, page.description]]) {
+      assert.ok(!set.has(value.toLowerCase()), row.id + ' duplicate ' + value);
+      set.add(value.toLowerCase());
+    }
+    const meta = key => html.match(new RegExp('<meta (?:name|property)="' + key + '" content="([^"]*)">'))[1];
+    const title = html.match(/<title>([^<]+)<\/title>/)[1];
+    for (const prefix of ['og:', 'twitter:']) {
+      assert.equal(meta(prefix + 'title'), title);
+      assert.equal(meta(prefix + 'description'), meta('description'));
+    }
+  }
+  // Both cohorts receive the metadata fixes. Only the guided group receives
+  // a worked example, so this comparison concerns the example's contribution.
+  const examples = JSON.parse(fs.readFileSync(new URL('../directory/editorial/listing-examples.json', import.meta.url)));
+  const rows = new Map(index.map(row => [row.id, row]));
+  const cohort = new Set();
+  for (const [id, entry] of Object.entries(examples)) {
+    const target = rows.get(id), comparison = rows.get(entry.comparison);
+    assert.equal(target.category, comparison.category);
+    assert.equal(target.score, comparison.score);
+    assert.equal(target.flags.includes('full-page'), comparison.flags.includes('full-page'));
+    cohort.add(id);
+    cohort.add(entry.comparison);
+    const html = read(id + '/index.html');
+    const report = JSON.parse(read(id + '/report.json'));
+    const folder = report.source.skill_md_url.replace(/SKILL\.md$/, '');
+    assert.ok(entry.source.startsWith(folder) && entry.source.includes('/blob/' + report.source.revision + '/'), id);
+    assert.ok(html.includes('id="publisher-example"'), id);
+    assert.ok(html.includes('href="' + entry.source + '"'), id);
+    assert.ok(!read(entry.comparison + '/index.html').includes('id="publisher-example"'));
+  }
+  assert.equal(Object.keys(examples).length, 20);
+  assert.equal(cohort.size, 40);
+  const tdd = read('mattpocock/skills/tdd/index.html');
+  assert.ok(tdd.includes('<title>Test-Driven Development Skill for Claude Code | Matt Pocock</title>'));
+  assert.ok(tdd.includes('href="/topics/unit-testing/"'));
+  assert.ok(tdd.includes('test-first'));
+  const plan = read('product-on-purpose/pm-skills/foundation-prioritized-action-plan/index.html');
+  assert.ok(plan.includes('<title>Prioritized Action Plan Skill for Claude Code | PM Skills</title>'));
+  assert.match(plan, /<a href="https:\/\/github\.com\/product-on-purpose\/pm-skills\/blob\/[0-9a-f]{40}\/skills\/foundation-prioritized-action-plan\/references\/EXAMPLE\.md"><code>references\/EXAMPLE\.md<\/code><\/a>/);
+}

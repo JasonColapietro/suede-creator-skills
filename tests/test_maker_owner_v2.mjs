@@ -255,3 +255,21 @@ test('Costory retains its existing Featured and skill claim links after the repo
     assert.equal(target.listingPath, `${current}/${slug}`);
   }
 });
+
+test('a new claim and each profile submission send one alert, a repeat claim sends none', async () => {
+  const alerts = [];
+  const { s } = fixture({ notify: async event => { alerts.push(event); } });
+  await s.claim('owner', 'project-a');
+  await s.claim('owner', 'project-a');
+  assert.deepEqual(alerts, [{ type: 'claimed', listingId: 'project-a', name: 'Alpha', repo: 'Owner/Repo', user: 10 }]);
+  const revision = await s.submit('owner', 'project-a', draft, (await s.get('owner', 'project-a')).editVersion);
+  assert.deepEqual(alerts[1], { type: 'profile_submitted', listingId: 'project-a', name: 'Alpha', repo: 'Owner/Repo', user: 10, version: revision.version });
+  assert.equal(alerts.length, 2);
+});
+
+test('a failed alert never blocks a claim or a profile submission', async () => {
+  const { s } = fixture({ notify: async () => { throw new Error('mail down'); } });
+  assert.equal(await s.claim('owner', 'project-a'), true);
+  const revision = await s.submit('owner', 'project-a', draft, (await s.get('owner', 'project-a')).editVersion);
+  assert.equal(revision.status, 'pending');
+});

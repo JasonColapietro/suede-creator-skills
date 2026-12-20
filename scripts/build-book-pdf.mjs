@@ -112,7 +112,8 @@ const PRINT_CSS = `
   /* ---- part dividers ---- */
   .part-page {
     break-before: page;
-    height: 92vh;
+    /* Leave 1 mm for Chromium's page rounding inside the Letter margins. */
+    height: calc(11in - 20mm - 22mm - 1mm);
     display: flex;
     flex-direction: column;
     justify-content: center;

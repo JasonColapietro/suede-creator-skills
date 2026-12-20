@@ -1,8 +1,9 @@
 {
- "_comment": "Keyword map for the directory's task pages (/for/<id>/) and alternatives pages. A skill matches a job when its name matches `name`, or when its summary (first sentence of the description when it has no full page) matches `text` and its category is in `categories`. `exclude` lists skills (owner/repo/slug) whose summary names the job only in passing. A page is published only when at least 5 listed skills match and at least 3 of them have full pages scoring 80 or more; scripts/build-directory.mjs applies the gate. `job` is the title-case topic for titles, `topic` the topic in a sentence (\"best Claude Code skills for <topic>\"), `noun` the word before \"skill\" (\"which <noun> skill\"). Patterns are case-insensitive regular expressions. Order matters: a skill's alternatives page uses the first published job whose name pattern matches it, else the first published job that lists it.",
+ "_comment": "Keyword map for the directory's task pages (/for/<id>/) and alternatives pages. A skill matches a job when its name matches `name`, or when its summary (first sentence of the description when it has no full page) matches `text` and its category is in `categories`. `exclude` lists skills (owner/repo/slug) whose summary names the job only in passing. A page is published only when at least 5 listed skills match and at least 3 of them have full pages scoring 80 or more; scripts/build-directory.mjs applies the gate. `job` is the title-case topic for titles, `topic` the topic in a sentence (\"best Claude Code skills for <topic>\"), `noun` the word before \"skill\" (\"which <noun> skill\"). Patterns are case-insensitive regular expressions. `owner` names the topic (an id in topics.json) that owns the job's search intent: the job's skills are the same or nearly the same as that topic's (Jaccard overlap of 0.6 or more, or the topic lists 85% or more of the job's matches; `node scripts/directory/task-owners.mjs` prints the figures), so the ranked shortlist renders on /topics/<owner>/ under #shortlist, /for/<id>/ redirects there (vercel.json carries the matching rule) and internal links point at the owner. A job without `owner` is a distinct angle and keeps its own /for/ page. Order matters: a skill's alternatives page uses the first published job whose name pattern matches it, else the first published job that lists it.",
  "jobs": [
   {
    "id": "pdf",
+   "owner": "pdf",
    "job": "PDF",
    "topic": "PDF",
    "noun": "PDF",
@@ -19,6 +20,7 @@
   },
   {
    "id": "spreadsheets",
+   "owner": "spreadsheets",
    "job": "Excel and Spreadsheets",
    "topic": "Excel and spreadsheets",
    "noun": "spreadsheet",
@@ -45,6 +47,7 @@
   },
   {
    "id": "presentations",
+   "owner": "presentations",
    "job": "Presentations",
    "topic": "presentations",
    "noun": "presentation",
@@ -62,6 +65,7 @@
   },
   {
    "id": "playwright",
+   "owner": "e2e-browser-testing",
    "job": "Playwright and Browser Testing",
    "topic": "Playwright and browser testing",
    "noun": "browser testing",
@@ -75,6 +79,7 @@
   },
   {
    "id": "terraform",
+   "owner": "infrastructure-as-code",
    "job": "Terraform",
    "topic": "Terraform",
    "noun": "Terraform",
@@ -115,6 +120,7 @@
   },
   {
    "id": "seo",
+   "owner": "seo",
    "job": "SEO",
    "topic": "SEO",
    "noun": "SEO",
@@ -128,6 +134,7 @@
   },
   {
    "id": "code-review",
+   "owner": "code-review",
    "job": "Code Review",
    "topic": "code review",
    "noun": "code review",
@@ -147,6 +154,7 @@
   },
   {
    "id": "git",
+   "owner": "pull-requests",
    "job": "Git and Pull Requests",
    "topic": "Git and pull requests",
    "noun": "Git",
@@ -164,6 +172,7 @@
   },
   {
    "id": "mcp-servers",
+   "owner": "mcp-servers",
    "job": "MCP Servers",
    "topic": "MCP servers",
    "noun": "MCP server",
@@ -177,6 +186,7 @@
   },
   {
    "id": "data-analysis",
+   "owner": "data-analysis",
    "job": "Data Analysis",
    "topic": "data analysis",
    "noun": "data analysis",
@@ -196,6 +206,7 @@
   },
   {
    "id": "kubernetes",
+   "owner": "kubernetes",
    "job": "Kubernetes",
    "topic": "Kubernetes",
    "noun": "Kubernetes",
@@ -209,6 +220,7 @@
   },
   {
    "id": "aws",
+   "owner": "aws",
    "job": "AWS",
    "topic": "AWS",
    "noun": "AWS",
@@ -228,6 +240,7 @@
   },
   {
    "id": "security-audits",
+   "owner": "security-auditing",
    "job": "Security Audits",
    "topic": "security audits",
    "noun": "security audit",
@@ -247,6 +260,7 @@
   },
   {
    "id": "email",
+   "owner": "email",
    "job": "Email",
    "topic": "email",
    "noun": "email",
@@ -280,6 +294,7 @@
   },
   {
    "id": "ios",
+   "owner": "ios-swift",
    "job": "iOS and Swift",
    "topic": "iOS and Swift",
    "noun": "iOS",
@@ -296,6 +311,7 @@
   },
   {
    "id": "flutter",
+   "owner": "flutter-dart",
    "job": "Flutter and Dart",
    "topic": "Flutter and Dart",
    "noun": "Flutter",
@@ -312,6 +328,7 @@
   },
   {
    "id": "react",
+   "owner": "react-nextjs",
    "job": "React and Next.js",
    "topic": "React and Next.js",
    "noun": "React",
@@ -326,6 +343,7 @@
   },
   {
    "id": "rag",
+   "owner": "vector-databases",
    "job": "RAG and Vector Search",
    "topic": "RAG and vector search",
    "noun": "RAG",
@@ -339,6 +357,7 @@
   },
   {
    "id": "llm-evals",
+   "owner": "evals",
    "job": "LLM Evals",
    "topic": "LLM evals",
    "noun": "LLM eval",
@@ -356,6 +375,7 @@
   },
   {
    "id": "sql",
+   "owner": "sql",
    "job": "SQL and Databases",
    "topic": "SQL and databases",
    "noun": "SQL",
@@ -407,6 +427,7 @@
   },
   {
    "id": "unit-testing",
+   "owner": "unit-testing",
    "job": "Unit Testing and TDD",
    "topic": "unit testing and TDD",
    "noun": "unit testing",

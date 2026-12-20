@@ -21,6 +21,39 @@ const browser=await chromium.launch({headless:true,...(process.env.DIRECTORY_CHR
 const page=await browser.newPage();
 const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try {
+ const base='http://127.0.0.1:'+server.address().port;
+ await page.route('**/*', route => new URL(route.request().url()).origin===base ? route.continue() : route.abort());
+ const failures=[];
+ for(const width of [320,390,1280]) {
+  await page.setViewportSize({width,height:900});
+  for(const path of ['/plugins.html','/guide.html','/ai-instructions/','/book/evidence-or-it-did-not-ship.html',
+                     '/skills/suede-rights-passport.html','/skills/suede-release-linter.html',
+                     // Unbroken repository, model and command names in collection summaries and listing leads.
+                     '/directory/bria-ai/bria-skill/',
+                     '/directory/nvidia/skills/',
+                     '/directory/zxkane/aws-skills/',
+                     '/directory/microsoft/azure-skills/azure-compute/',
+                     '/directory/microsoft/azure-skills/microsoft-foundry/',
+                     '/directory/nvidia/skills/tao-finetune-kumo-anomaly/',
+                     '/directory/nvidia/skills/tao-run-automl/',
+                     '/directory/nvidia/skills/tao-setup-nvidia-gpu-host/']) {
+   const response=await page.goto(base+path);
+   assert.equal(response.status(),200,path);
+   await page.evaluate(()=>document.fonts.ready);
+   const excess=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
+   if(excess>0) failures.push({path,width,excess});
+   if(path.startsWith('/skills/')) {
+    const image=page.locator('.hero-grid > img');
+    await image.evaluate(el=>el.decode());
+    const dimensions=await image.evaluate(el=>['width','height'].map(key=>Number(el.getAttribute(key))));
+    const natural=await image.evaluate(el=>[el.naturalWidth,el.naturalHeight]);
+    if(dimensions.some((size,i)=>size!==natural[i])) failures.push({path,width,dimensions,natural});
+    const error=await image.evaluate(el=>Math.abs(el.clientHeight-el.clientWidth*el.naturalHeight/el.naturalWidth));
+    if(error>1) failures.push({path,width,distortion:error});
+   }
+  }
+ }
+ assert.deepEqual(failures,[],'Keep commands, listing descriptions, book examples and preview images inside the viewport');
  for(const width of [1440,390]) {
   await page.setViewportSize({width,height:1000});
   for(const [name,url,selector,count] of [

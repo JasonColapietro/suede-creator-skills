@@ -22,8 +22,59 @@ function fixture(t) {
   fs.writeFileSync(path.join(root, 'docs/skills/suede-example.html'), page);
   fs.writeFileSync(path.join(root, 'docs/skills/retired.html'), '<title>Historical title</title>');
   fs.writeFileSync(path.join(root, 'docs/skills/index.html'), '<h1>Suede Creator Skills for founders</h1><a href="./suede-example.html"><b>suede-example</b><span>Benefit stays.</span></a><code>suede-example</code>');
+  fs.writeFileSync(path.join(root, 'docs/llms.txt'), '- [Old](https://skills.suedeai.ai/skills/suede-example.html): Keep description.\n- [Other](https://skills.suedeai.ai/directory/)\n');
+  const schema = { '@graph': [
+    { '@type': 'WebSite', name: 'Suede Skills' },
+    { '@type': 'ItemList', itemListElement: [
+      { '@type': 'ListItem', name: 'Old', url: 'https://skills.suedeai.ai/skills/suede-example.html' },
+      { '@type': 'ListItem', name: 'Other', url: 'https://example.com/skills/suede-example.html' },
+    ] },
+  ] };
+  fs.writeFileSync(path.join(root, 'docs/index.html'), '<script type="application/ld+json">\n' + JSON.stringify(schema, null, 2) + '\n</script><p>Old</p>');
   return { root, catalog, page };
 }
+test('sync updates only the labels of first-party skill links in the source guide', t => {
+  const { root } = fixture(t);
+  const source = path.join(root, 'docs/llms.txt');
+  const before = read(source);
+  assert.ok(syncFirstPartyPublic(root, { check: true }).includes('docs/llms.txt'));
+  assert.equal(read(source), before);
+  syncFirstPartyPublic(root);
+  assert.equal(read(source), before.replace('[Old]', '[Suede Example Skills]'));
+  assert.deepEqual(syncFirstPartyPublic(root, { check: true }), []);
+});
+
+test('sync aligns homepage structured data with skill names and keeps the rest of the page intact', t => {
+  const { root } = fixture(t);
+  const home = path.join(root, 'docs/index.html');
+  const before = read(home);
+  assert.ok(syncFirstPartyPublic(root, { check: true }).includes('docs/index.html'));
+  assert.equal(read(home), before);
+  syncFirstPartyPublic(root);
+  assert.equal(read(home), before.replace('"name": "Old"', '"name": "Suede Example Skills"'));
+  assert.deepEqual(syncFirstPartyPublic(root, { check: true }), []);
+});
+
+test('search and share titles reflect the installers on the page', t => {
+  const { root, page } = fixture(t);
+  const file = path.join(root, 'docs/skills/suede-example.html');
+  for (const labels of [[], ['Codex'], ['Claude Code'], ['Claude Code', 'Codex']]) {
+    const buttons = labels.map(label => `<span class="install-label">${label}</span>`).join('');
+    fs.writeFileSync(file, page + buttons);
+    syncFirstPartyPublic(root);
+    const html = read(file);
+    const name = 'Suede Example Skills';
+    const expected = labels.length ? name + ' for ' + labels.join(' & ') : name;
+    const escaped = expected.replaceAll('&', '&amp;');
+    assert.ok(html.includes(`<title>${escaped}</title>`), expected);
+    assert.ok(html.includes(`property="og:title" content="${escaped}"`), expected);
+    assert.ok(html.includes(`name="twitter:title" content="${escaped}"`), expected);
+    assert.equal(JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]).headline, expected);
+    assert.ok(html.includes(`<span class="h1-task">${name}</span>`));
+    assert.deepEqual(syncFirstPartyPublic(root, { check: true }), []);
+  }
+});
+
 test('sync updates public identities while preserving machine routing and manual page copy', t => {
   const { root, catalog, page } = fixture(t);
   const before = read(path.join(root, 'mcp/catalog.json'));
@@ -80,7 +131,15 @@ test('all active first-party sources, catalog entries, and public titles share t
   for (const name of ['suede-design', 'suede-component-lab', 'suede-interface-explain']) {
     assert.ok(active.includes(name), `missing interface owner: ${name}`);
   }
+  const home = read(path.join(ROOT, 'docs/index.html'));
+  const graph = JSON.parse(home.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
+  const listed = graph.find(node => node['@type'] === 'ItemList').itemListElement;
+  assert.equal(listed.length, catalog.skills.length);
+  const byUrl = new Map(listed.map(item => [item.url, item.name]));
+  const discovery = read(path.join(ROOT, 'docs/llms.txt'));
   for (const skill of catalog.skills) {
+    assert.equal(byUrl.get('https://skills.suedeai.ai/skills/' + skill.name + '.html'), skill.displayName);
+    assert.ok(discovery.includes('[' + skill.displayName + '](https://skills.suedeai.ai/skills/' + skill.name + '.html)'), skill.name);
     const source = read(path.join(ROOT, 'skills', skill.name, 'SKILL.md'));
     const fm = load(source.match(/^---\n([\s\S]*?)\n---/)[1]);
     assert.equal(fm.name, skill.name);
@@ -94,4 +153,15 @@ test('all active first-party sources, catalog entries, and public titles share t
     assert.ok(html.includes(`<span class="h1-task">${skill.displayName.replaceAll('&', '&amp;')}</span>`), skill.name);
   }
   assert.deepEqual(syncFirstPartyPublic(ROOT, { check: true }), []);
+});
+
+// Cross-site linking (2026-12-05): every footer on skills.suedeai.ai and
+// suedeai.directory links Suede Agent Studio and its four product clusters.
+test('footers link Suede Agent Studio and its four product clusters', () => {
+  const hrefs = ['https://suedeai.app/', ...['find', 'answer', 'sell', 'grow'].map(g => `https://suedeai.app/features#product-sites-${g}`)];
+  const sources = ['scripts/build-directory.mjs', 'scripts/build-listings.mjs', 'scripts/build-book-site.mjs', 'docs/index.html', 'docs/guide.html', 'docs/plugins.html'];
+  for (const file of sources) {
+    const body = read(path.join(ROOT, file));
+    for (const href of hrefs) assert.ok(body.includes(`href="${href}"`), `${file} misses ${href}`);
+  }
 });
