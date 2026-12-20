@@ -5,7 +5,7 @@
   "snapshot": {
     "date": "2026-10-22",
     "id": "7da463a99d1c4431b526a54b8121fe3b",
-    "dataset_sha256": "859a4f72fc5a8ea0e30b01ffe4085c104a94166fe0a87696f905c8d073cf4efd"
+    "dataset_sha256": "e913f1aed67270e8dab772f404d063dc558ce02dfaa13ee37db83b2cb53d5f35"
   },
   "listed_skill_count": 16,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -24,7 +24,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade/SKILL.md"
       },
       "quality": {
@@ -130,7 +130,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-build-agent/SKILL.md"
       },
       "quality": {
@@ -236,7 +236,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-build-app/SKILL.md"
       },
       "quality": {
@@ -342,7 +342,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-check-app/SKILL.md"
       },
       "quality": {
@@ -448,7 +448,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-clone-kit/SKILL.md"
       },
       "quality": {
@@ -554,7 +554,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-fix-app/SKILL.md"
       },
       "quality": {
@@ -660,7 +660,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-fix-first-screen/SKILL.md"
       },
       "quality": {
@@ -766,7 +766,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-fix-flows/SKILL.md"
       },
       "quality": {
@@ -872,7 +872,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-know-my-business/SKILL.md"
       },
       "quality": {
@@ -978,7 +978,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-launch-app/SKILL.md"
       },
       "quality": {
@@ -1084,7 +1084,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-markdown/SKILL.md"
       },
       "quality": {
@@ -1190,7 +1190,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-publish-app/SKILL.md"
       },
       "quality": {
@@ -1296,7 +1296,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-repo-to-project/SKILL.md"
       },
       "quality": {
@@ -1402,7 +1402,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-report/SKILL.md"
       },
       "quality": {
@@ -1508,7 +1508,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-secure-app/SKILL.md"
       },
       "quality": {
@@ -1614,7 +1614,7 @@
         "revision": "e8866f074c16c07f8222cd53e0869a467f2affde",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-17",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/taskade/skills/blob/e8866f074c16c07f8222cd53e0869a467f2affde/plugins/taskade/skills/taskade-spreadsheet-to-app/SKILL.md"
       },
       "quality": {

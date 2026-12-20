@@ -5,7 +5,7 @@
   "snapshot": {
     "date": "2026-10-22",
     "id": "7da463a99d1c4431b526a54b8121fe3b",
-    "dataset_sha256": "859a4f72fc5a8ea0e30b01ffe4085c104a94166fe0a87696f905c8d073cf4efd"
+    "dataset_sha256": "e913f1aed67270e8dab772f404d063dc558ce02dfaa13ee37db83b2cb53d5f35"
   },
   "listed_skill_count": 4,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
@@ -24,7 +24,7 @@
         "revision": "71dd1dfc1f1d6107dc7f583be82574a5fd7712e3",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-13",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/oleenwang/docsmith-skills/blob/71dd1dfc1f1d6107dc7f583be82574a5fd7712e3/skills/checksum-verified-pii-redactor-for-logs-and-transcripts/SKILL.md"
       },
       "quality": {
@@ -130,7 +130,7 @@
         "revision": "71dd1dfc1f1d6107dc7f583be82574a5fd7712e3",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-13",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/oleenwang/docsmith-skills/blob/71dd1dfc1f1d6107dc7f583be82574a5fd7712e3/skills/csv-column-type-checker/SKILL.md"
       },
       "quality": {
@@ -236,7 +236,7 @@
         "revision": "71dd1dfc1f1d6107dc7f583be82574a5fd7712e3",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-13",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/oleenwang/docsmith-skills/blob/71dd1dfc1f1d6107dc7f583be82574a5fd7712e3/skills/dataset-reconciler/SKILL.md"
       },
       "quality": {
@@ -342,7 +342,7 @@
         "revision": "71dd1dfc1f1d6107dc7f583be82574a5fd7712e3",
         "revision_status": "recorded",
         "repository_commit_date": "2026-12-13",
-        "assessment_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
         "skill_md_url": "https://github.com/oleenwang/docsmith-skills/blob/71dd1dfc1f1d6107dc7f583be82574a5fd7712e3/skills/local-document-reader-and-invoice-field-extractor/SKILL.md"
       },
       "quality": {
