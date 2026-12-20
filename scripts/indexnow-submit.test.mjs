@@ -148,3 +148,17 @@ test("main submits every site and reports failure if any host fails", async () =
   assert.equal(code, 1);
   assert.deepEqual(posts.map((p) => p.host), ["a.example"]);
 });
+
+test("workflow: every site built from this repository is submitted", async () => {
+  const { readFileSync } = await import("node:fs");
+  const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+  const workflow = readFileSync(path.join(root, ".github/workflows/indexnow.yml"), "utf8");
+  const sites = [...workflow.matchAll(/--site (https:\/\/[^\s]+)/g)].map(([, site]) => site);
+  // The directory host serves ~2,000 URLs; leaving it out left Bing and
+  // ChatGPT search to discover every new listing by crawling alone.
+  for (const host of ["https://skills.suedeai.ai", "https://suedeai.directory"]) {
+    assert.ok(sites.includes(host), `indexnow.yml does not submit ${host}`);
+  }
+  const keyFile = workflow.match(/--key-file (\S+)/)[1];
+  assert.equal(readKey(path.join(root, keyFile)).key, path.basename(keyFile, ".txt"));
+});
