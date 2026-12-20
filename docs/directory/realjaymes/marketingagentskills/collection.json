@@ -1,0 +1,3407 @@
+{
+  "schema_version": 1,
+  "repository": "realjaymes/marketingagentskills",
+  "listing_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "c88601bb65174a84a2727bd25dc3c115",
+    "dataset_sha256": "679183b1fc53a8d51888da74fd73b63aec2dd8eac5d394c3fff3c13a6c1eacfd"
+  },
+  "listed_skill_count": 32,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "realjaymes/marketingagentskills/ad-creative",
+      "name": "ad-creative",
+      "description": "When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advertising platform. Also use when the user mentions 'ad copy variations,' 'ad creative,' 'generate headlines,' 'RSA headlines,' 'bulk ad copy,' 'ad iterations,' 'creative testing,' or 'ad performance optimization.' This skill covers generating ad creative at scale, iterating based on performance data, and enforcing platform character limits. For campaign strategy and targeting, see paid-ads. For landing page copy, see copywriting.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/ad-creative/SKILL.md"
+      },
+      "quality": {
+        "score": 87,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": false,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/ad-creative/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/ad-creative",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/ad-creative",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/ad-creative/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/agent-skill-builder",
+      "name": "agent-skill-builder",
+      "description": "Quickly creates new Claude Code skills or translates ChatGPT projects into Claude Code skills. Handles skill scaffolding, frontmatter, directory structure, and ChatGPT-to-Claude migration. Use when the user wants to 'create a skill,' 'make a new slash command,' 'convert a ChatGPT project,' 'translate a GPT to Claude,' or 'migrate prompts to Claude Code.' For full eval/testing/benchmarking workflows, use skill-creator instead.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/agent-skill-builder/SKILL.md"
+      },
+      "quality": {
+        "score": 97,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/agent-skill-builder/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/agent-skill-builder",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/agent-skill-builder",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/agent-skill-builder/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/ai-content-generation",
+      "name": "ai-content-generation",
+      "description": "When the user wants to create AI-generated video or image content: a faceless influencer or persona, an AI clone or talking head, AI ad creative and AI UGC, a faceless YouTube channel, a product or launch video with motion graphics (with an AI voice or none), or a sharp edit of their own recording (including a Hormozi-style edit). Also use when the user wants to copy a creator's editing style or a brand's motion style, tear down a reference video, or mentions 'faceless,' 'AI avatar,' 'AI UGC,' 'talking head,' 'clone myself,' 'AI video ad,' 'launch video,' 'motion graphics,' 'video edit,' 'reference teardown,' or tools like Veo, Gemini Omni, Google Flow, Kling, Seedance, Runway, ElevenLabs, HeyGen, Arcads, Nano Banana, Midjourney, Ideogram, Remotion or Whisper. Runs one six-step, reference-first workflow with two approval points, and routes to a playbook per use case. For paid-ad strategy and targeting, see performance-marketing or paid-ads; for Remotion code, it calls remotion.",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/ai-content-generation/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/ai-content-generation/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/ai-content-generation",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/ai-content-generation",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/ai-content-generation/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/ai-humanizer",
+      "name": "ai-humanizer",
+      "description": "Detects AI-written text, scores it against a detection rubric, provides line-by-line edit recommendations, and rewrites content to sound genuinely human. Use when the user asks to 'humanize' text, detect AI writing, remove 'AI voice,' make copy 'less robotic,' pass AI detection tools, or rewrite content to 'sound human.'",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/ai-humanizer/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/ai-humanizer/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/ai-humanizer",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/ai-humanizer",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/ai-humanizer/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/case-study-builder",
+      "name": "case-study-builder",
+      "description": "Creates professional case studies, engagement summaries, and project summaries. Use when the user wants to create a 'case study,' 'client success story,' 'engagement summary,' 'project summary,' or 'portfolio piece.'",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/case-study-builder/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/case-study-builder/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/case-study-builder",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/case-study-builder",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/case-study-builder/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/clay-gtm-outbound",
+      "name": "clay-gtm-outbound",
+      "description": "Designs, audits and debugs Clay-powered go-to-market workflows: prospecting, signals, enrichment waterfalls, credit control, Functions, Audiences, Workflows, outbound email sequences and sequencer handoff. Use when the user mentions 'Clay,' 'Clay table audit,' 'debug a Clay table,' 'Clay errors,' 'Clay CLI,' 'Clay plugin,' 'Clay MCP,' 'Clay Sequencer,' 'Clay campaigns,' 'Clay Workflows,' 'Clay routines,' 'Clay Audiences,' 'Clay Signals,' 'Clay Ads sync,' 'Clay credits,' 'Claygent,' 'Sculptor,' 'GTM engineering,' 'signal detection,' 'enrichment,' 'credit spend,' 'outbound automation,' or wants to build, review or fix Clay tables or connect Clay to Smartlead, Lemlist, Instantly or Clay's Sequencer.",
+      "category": "testing-qa",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/clay-gtm-outbound/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/clay-gtm-outbound/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/clay-gtm-outbound",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/clay-gtm-outbound",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/clay-gtm-outbound/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/competitive-intelligence",
+      "name": "competitive-intelligence",
+      "description": "Builds a complete competitive intelligence pipeline: gather intel, synthesize it into a SWOT, construct a one-per-competitor battlecard, then validate and refresh it with win-loss interview evidence. Use when the user wants a 'battlecard,' 'competitor battlecard,' 'competitive intelligence,' 'win-loss analysis,' 'win-loss interview,' 'why did we lose that deal,' 'competitor SWOT,' or 'objections we get about [competitor].' Distinct from competitor-alternatives, which builds public-facing 'vs' and alternative pages for SEO — this skill builds internal, rep-facing sales assets.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/competitive-intelligence/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/competitive-intelligence/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/competitive-intelligence",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/competitive-intelligence",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/competitive-intelligence/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/copy-anatomy",
+      "name": "copy-anatomy",
+      "description": "Reverse-engineers copy into reusable templates. Use when the user wants to 'analyze this copy,' 'create a template from this,' 'templatize this copy,' 'break down this copy,' or 'extract the framework from this.'",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/copy-anatomy/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/copy-anatomy/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/copy-anatomy",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/copy-anatomy",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/copy-anatomy/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/customer-segments",
+      "name": "customer-segments",
+      "description": "Creates customer and user segment documents. Use when the user wants to 'segment customers,' 'customer segments,' 'user segments,' 'lifecycle segments,' or 'audience segmentation.'",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/customer-segments/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/customer-segments/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/customer-segments",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/customer-segments",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/customer-segments/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/domain-health",
+      "name": "domain-health",
+      "description": "When the user wants to check email deliverability posture, domain authentication, or sending reputation for a domain. Use when the user mentions \"domain health,\" \"inbox health,\" \"deliverability,\" \"SPF,\" \"DKIM,\" \"DMARC,\" \"email authentication,\" \"are my emails landing in spam,\" \"can I send from this domain,\" \"is my domain spoofable,\" \"warm up a domain,\" \"check this sending domain,\" \"DMARC rollout,\" \"p=quarantine,\" \"p=reject,\" \"blacklisted,\" or \"email going to spam.\" Also use before starting cold outbound from any domain, and to score prospect domains for deliverability gaps worth opening a cold email with. For writing the outbound emails themselves, see cold-email. For building the prospect list, see clay-gtm-outbound.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/domain-health/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/domain-health/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/domain-health",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/domain-health",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/domain-health/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/experimentation",
+      "name": "experimentation",
+      "description": "Designs, prioritizes, executes, and reviews growth experiments using the ICEEE framework, structured hypothesis formation, A/B testing methodology, and statistical significance validation. Use when the user wants to 'design an experiment,' 'A/B test,' 'growth experiment,' 'prioritize experiments,' 'test this,' 'ICEEE,' or needs help with hypothesis formation or experiment tracking.",
+      "category": "testing-qa",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/experimentation/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/experimentation/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/experimentation",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/experimentation",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/experimentation/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/icp-persona",
+      "name": "icp-persona",
+      "description": "Generates ICP and persona documents. Use when the user wants to 'create an ICP,' 'build a persona,' 'buyer persona,' 'user persona,' 'ideal customer profile,' or 'customer segmentation.'",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/icp-persona/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/icp-persona/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/icp-persona",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/icp-persona",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/icp-persona/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/landing-page",
+      "name": "landing-page",
+      "description": "Creates landing page copy using modular section templates. Use when the user wants to 'write a homepage,' 'create landing page copy,' 'landing page sections,' or 'homepage template.'",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/landing-page/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/landing-page/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/landing-page",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/landing-page",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/landing-page/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/lifecycle-marketing-campaigns",
+      "name": "lifecycle-marketing-campaigns",
+      "description": "Creates lifecycle marketing campaign flows for SaaS, digital products, and service businesses. Use when the user wants to create 'email sequences,' 'drip campaigns,' 'onboarding flows,' 'upgrade campaigns,' 'retention campaigns,' or 'lifecycle marketing.'",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/lifecycle-marketing-campaigns/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/lifecycle-marketing-campaigns/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/lifecycle-marketing-campaigns",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/lifecycle-marketing-campaigns",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/lifecycle-marketing-campaigns/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/marketing-advantages",
+      "name": "marketing-advantages",
+      "description": "Identifies a product's marketing advantages and develops strategies to leverage them for growth. Use when the user wants to identify marketing advantages, asks 'what are my marketing advantages,' mentions PLG, virality, network effects, distribution strategies, or wants to know how to market based on product strengths.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/marketing-advantages/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/marketing-advantages/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/marketing-advantages",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/marketing-advantages",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/marketing-advantages/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/marketing-product-ideas",
+      "name": "marketing-product-ideas",
+      "description": "When the user needs marketing or product ideas grounded in behavioral principles and proven experiments. Use when the user mentions 'marketing ideas,' 'product ideas,' 'awareness experiments,' 'conversion experiments,' 'growth experiments,' 'PLG tactics,' 'top of funnel,' 'trial to paid,' or 'self-serve SaaS strategies.' This skill provides a 5-layer mental model, 30 foundational marketing principles, and tested experiments for awareness and conversion.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/marketing-product-ideas/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/marketing-product-ideas/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/marketing-product-ideas",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/marketing-product-ideas",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/marketing-product-ideas/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/n8n-automation",
+      "name": "n8n-automation",
+      "description": "Designs, builds, debugs, and documents n8n workflows and AI agent automations. Use when the user mentions \"n8n,\" \"workflow automation,\" \"n8n nodes,\" \"automation flow,\" \"AI agent workflow,\" \"n8n trigger,\" or wants to build automated workflows connecting apps and services.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/n8n-automation/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/n8n-automation/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/n8n-automation",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/n8n-automation",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/n8n-automation/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/outbound-engine",
+      "name": "outbound-engine",
+      "description": "The campaign half of cold outbound. Turns an enriched, scored prospect list (from prospect-scraper) into a personalized, deliverability-safe, reply-first email campaign, reviewed in a self-built HTML QA and preview tool, sent through Smartlead, with every reply filed and real prospects handled through to close. Use when the user wants to build a cold-email sequence, personalize outbound with {{gap}} or signals, add spintax or fallback-resolved merge fields, build or standardize the HTML email preview tool, prepare a Smartlead-ready list, run or scale an outbound campaign, check a campaign's replies, or file and triage a prospect who replied. NOT for finding or enriching leads (that is prospect-scraper) or writing standalone copy (use a cold-email copy skill).",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/outbound-engine/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/outbound-engine/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/outbound-engine",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/outbound-engine",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/outbound-engine/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/performance-marketing",
+      "name": "performance-marketing",
+      "description": "Plans, reviews, and optimizes paid advertising campaigns across Google, Meta, LinkedIn, TikTok, YouTube, Reddit, X, Snapchat, and ChatGPT / AI answer engines. Use when the user mentions \"paid ads,\" \"performance marketing,\" \"ad campaign,\" \"creative strategy,\" \"ad copy,\" \"media buying,\" \"ROAS,\" \"CPA,\" \"campaign audit,\" \"client onboarding,\" \"launch checklist,\" \"campaign reporting,\" or platform-specific ad help.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/performance-marketing/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/performance-marketing/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/performance-marketing",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/performance-marketing",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/performance-marketing/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/portfolio-positioning",
+      "name": "portfolio-positioning",
+      "description": "Creates positioning, messaging, and brand architecture frameworks for multi-product companies. Use when the user wants to 'position a product suite,' 'multi-product positioning,' 'portfolio positioning,' 'brand architecture,' 'core narrative,' 'house of brands vs branded house,' 'product portfolio messaging,' 'launch a second product,' 'launch a new product into our suite,' 'audit our portfolio messaging,' or 'are our products fighting each other.' Sits above product-positioning and product-messaging in the hierarchy. Forces a brand architecture decision first, then builds the layered framework that single-product skills run inside of.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/portfolio-positioning/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/portfolio-positioning/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/portfolio-positioning",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/portfolio-positioning",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/portfolio-positioning/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/press-release",
+      "name": "press-release",
+      "description": "Creates complete press release packages with newsworthiness evaluation. Use when the user wants to write a 'press release,' 'announcement,' 'media release,' 'PR,' or 'news announcement.'",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/press-release/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/press-release/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/press-release",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/press-release",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/press-release/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/product-launch-gtm",
+      "name": "product-launch-gtm",
+      "description": "Guides end-to-end product and feature launches with launch sizing, GTM channel selection, cross-team alignment, and post-launch review. Use when the user mentions 'product launch,' 'GTM plan,' 'launch sizing,' 'launch priority,' 'feature release,' or wants structured launch planning.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/product-launch-gtm/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/product-launch-gtm/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/product-launch-gtm",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/product-launch-gtm",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/product-launch-gtm/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/product-marketing-metrics",
+      "name": "product-marketing-metrics",
+      "description": "Creates complete product marketing measurement frameworks. Use when the user wants to 'measure product marketing,' 'PMM metrics,' 'measurement framework,' 'north star metric,' 'marketing KPIs,' 'measurement plan,' or 'how do I report PMM impact.'",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/product-marketing-metrics/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/product-marketing-metrics/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/product-marketing-metrics",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/product-marketing-metrics",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/product-marketing-metrics/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/product-messaging",
+      "name": "product-messaging",
+      "description": "Creates complete messaging frameworks for products. Use when the user wants to 'create messaging,' 'messaging framework,' 'value proposition,' 'taglines,' 'elevator pitch,' or 'product messaging.'",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/product-messaging/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/product-messaging/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/product-messaging",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/product-messaging",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/product-messaging/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/product-onboarding-activation",
+      "name": "product-onboarding-activation",
+      "description": "Designs complete onboarding, activation, retention, and expansion lifecycles for SaaS products. Use when the user mentions 'onboarding lifecycle,' 'activation strategy,' 'user onboarding,' 'time to value,' 'aha moment,' 'onboarding audit,' 'retention lifecycle,' or 'lifecycle design.'",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/product-onboarding-activation/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/product-onboarding-activation/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/product-onboarding-activation",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/product-onboarding-activation",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/product-onboarding-activation/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/product-positioning",
+      "name": "product-positioning",
+      "description": "Creates complete positioning frameworks for products. Use when the user wants to 'position my product,' 'create positioning,' 'positioning framework,' 'competitive positioning,' 'how to differentiate,' or 'positioning statement.'",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/product-positioning/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/product-positioning/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/product-positioning",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/product-positioning",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/product-positioning/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/remotion",
+      "name": "remotion",
+      "description": "Remotion video creation in React - dynamic concept catalog for video briefs, cold audience optimization, and technical best practices",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/remotion/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/remotion/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/remotion",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/remotion",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/remotion/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/saas-landing-pages",
+      "name": "saas-landing-pages",
+      "description": "Creates complete SaaS landing page drafts using 7 framework templates. Use when the user wants to create a \"homepage,\" \"product page,\" \"pricing page,\" \"comparison page,\" \"integration page,\" \"use case page,\" or \"solution page.\"",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/saas-landing-pages/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/saas-landing-pages/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/saas-landing-pages",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/saas-landing-pages",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/saas-landing-pages/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/seo-audit",
+      "name": "seo-audit",
+      "description": "When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions \"SEO audit,\" \"technical SEO,\" \"why am I not ranking,\" \"SEO issues,\" \"on-page SEO,\" \"meta tags review,\" \"SEO health check,\" \"my traffic dropped,\" \"lost rankings,\" \"not showing up in Google,\" \"site isn't ranking,\" \"Google update hit me,\" \"page speed,\" \"core web vitals,\" \"crawl errors,\" or \"indexing issues.\" Use this even if the user just says something vague like \"my SEO is bad\" or \"help with SEO\" — start with an audit. For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema-markup. For AI search optimization, see ai-seo.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/seo-audit/SKILL.md"
+      },
+      "quality": {
+        "score": 87,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": false,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/seo-audit/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/seo-audit",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/seo-audit",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/seo-audit/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/skill-to-prompt",
+      "name": "skill-to-prompt",
+      "description": "Converts Claude skills into ChatGPT Project format (prompt instructions + 1 knowledge file as .docx). Use when user mentions \"convert to ChatGPT,\" \"ChatGPT project,\" \"export skill,\" \"GPT instructions,\" \"skill to prompt,\" or \"skill to GPT.\"",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/skill-to-prompt/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/skill-to-prompt/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/skill-to-prompt",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/skill-to-prompt",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/skill-to-prompt/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/storytelling-framework",
+      "name": "storytelling-framework",
+      "description": "Builds a complete product or brand storytelling framework, adaptable to B2B, B2C, and hybrid businesses. Use when the user wants a 'storytelling framework,' 'brand story,' 'product story,' 'customer story,' 'narrative framework,' 'story framework,' asks to 'tell our story,' or references StoryBrand, the Hero's Journey, or a strategic narrative for a pitch/webinar/case study.",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/storytelling-framework/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/storytelling-framework/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/storytelling-framework",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/storytelling-framework",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/storytelling-framework/SKILL.md"
+      }
+    },
+    {
+      "id": "realjaymes/marketingagentskills/vibe-coding",
+      "name": "vibe-coding",
+      "description": "Guides beginner-to-intermediate developers through web development, Claude Code skills creation, and AI-assisted coding workflows. Use when the user asks about \"vibe coding,\" \"learning to code,\" \"web development basics,\" \"Claude skills,\" \"building websites,\" \"frontend,\" \"backend,\" or wants help with HTML, CSS, JavaScript, or deployment.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/realjaymes/marketingagentskills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a2b934c4ff0774032eaf053537202040e593a4a8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-16",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/realjaymes/marketingagentskills/blob/a2b934c4ff0774032eaf053537202040e593a4a8/skills/vibe-coding/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/vibe-coding/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/realjaymes/marketingagentskills/tree/main/skills/vibe-coding",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/realjaymes/marketingagentskills/tree/main/skills/vibe-coding",
+        "publisher_setup_url": "https://github.com/realjaymes/marketingagentskills/blob/main/skills/vibe-coding/SKILL.md"
+      }
+    }
+  ]
+}

@@ -6,7 +6,7 @@
 
 Skills that help an agent build, steer and evaluate other AI systems: prompt and context engineering, MCP servers, evals, subagent workflows, and model training and inference. Each one ships as a SKILL.md folder your agent loads only when the task calls for it.
 
-**609 accepted skills · 72 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**616 accepted skills · 75 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=ai-agents-llm&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -71,6 +71,7 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [Qiuner/birdview](#qiuner--birdview)
+- [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [redis/agent-skills](#redis--agent-skills)
 - [replicate/skills](#replicate--skills)
 - [resend/resend-skills](#resend--resend-skills)
@@ -79,6 +80,8 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - [skillsforbots/grok-bot-skills](#skillsforbots--grok-bot-skills)
 - [stripe/ai](#stripe--ai)
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
+- [taskade/skills](#taskade--skills)
+- [thedesignproject/agent-skills](#thedesignproject--agent-skills)
 - [trailofbits/skills](#trailofbits--skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [unbrowse-ai/unbrowse](#unbrowse-ai--unbrowse)
@@ -1034,6 +1037,16 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 
 - **85/100 · B** · [birdview-compatibility](https://github.com/Qiuner/birdview/blob/main/compatibility-audit/SKILL.md): Audit the installed AI skill environment for duplicate installations, broad triggers and possible instruction conflicts. [Suede](https://skills.suedeai.ai/directory/qiuner/birdview/#birdview-compatibility)
 
+<a id="realjaymes--marketingagentskills"></a>
+
+## realjaymes/marketingagentskills
+
+[Repository](https://github.com/realjaymes/marketingagentskills) · Publisher: [realjaymes](https://github.com/realjaymes) · [Suede listing](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/)
+
+- **97/100 · A** · [agent-skill-builder](https://github.com/realjaymes/marketingagentskills/blob/main/skills/agent-skill-builder/SKILL.md): Quickly creates new Claude Code skills or translates ChatGPT projects into Claude Code skills. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#agent-skill-builder)
+- **94/100 · A** · [n8n-automation](https://github.com/realjaymes/marketingagentskills/blob/main/skills/n8n-automation/SKILL.md): Designs, builds, debugs, and documents n8n workflows and AI agent automations. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#n8n-automation)
+- **94/100 · A** · [skill-to-prompt](https://github.com/realjaymes/marketingagentskills/blob/main/skills/skill-to-prompt/SKILL.md): Converts Claude skills into ChatGPT Project format (prompt instructions + 1 knowledge file as .docx). [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#skill-to-prompt)
+
 <a id="redis--agent-skills"></a>
 
 ## redis/agent-skills
@@ -1107,6 +1120,24 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **92/100 · A** · [skill-creator](https://github.com/swarmclawai/swarmclaw/blob/main/skills/skill-creator/SKILL.md): Creates, edits, improves, and audits skills for SwarmClaw agents, including restructuring a skill directory or tidying an existing SKILL.md file. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/skill-creator/)
 - **89/100 · B** · [swarmclaw](https://github.com/swarmclawai/swarmclaw/blob/main/swarmclaw/SKILL.md): Teaches agents running on SwarmClaw how to use its 6 primitive tools, persistent memory, dreaming, delegation, connectors, credentials, and the skill system. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/swarmclaw/)
 - **82/100 · B** · [resourceful-problem-solving](https://github.com/swarmclawai/swarmclaw/blob/main/skills/resourceful-problem-solving/SKILL.md): Always-on guidance for solving tasks resourcefully. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/#resourceful-problem-solving)
+
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **96/100 · A** · [taskade-build-agent](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-build-agent/SKILL.md): Create, tune, test, share or delete a custom AI agent in Taskade. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-build-agent)
+- **96/100 · A** · [taskade-know-my-business](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-know-my-business/SKILL.md): Write the user's business profile once as a Taskade project (offers, prices, customers, voice) from approved facts, so that later jobs and agents read it. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-know-my-business)
+- **94/100 · A** · [taskade](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade/SKILL.md): Connect the Taskade MCP server and run a workspace (projects, tasks, agents, automations). [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade)
+
+<a id="thedesignproject--agent-skills"></a>
+
+## thedesignproject/agent-skills
+
+[Repository](https://github.com/thedesignproject/agent-skills) · Publisher: [thedesignproject](https://github.com/thedesignproject) · [Suede listing](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/)
+
+- **92/100 · A** · [setup-chromatic](https://github.com/thedesignproject/agent-skills/blob/main/skills/setup-chromatic/SKILL.md): Set up Chromatic visual testing for existing Storybook components, application screens, or both, including the agent's MCP connection, authenticated project setup, CI, and verification. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#setup-chromatic)
 
 <a id="trailofbits--skills"></a>
 

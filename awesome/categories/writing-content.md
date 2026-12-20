@@ -6,7 +6,7 @@
 
 Skills for drafting and editing prose: fiction, line editing, technical documentation and removing machine-sounding patterns. They give an agent a defined editorial standard to write to and check against.
 
-**118 accepted skills · 42 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**121 accepted skills · 43 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=writing-content&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -51,6 +51,7 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 - [OakcoderX/awesome-agent-skills](#oakcoderx--awesome-agent-skills)
 - [phuryn/pm-skills](#phuryn--pm-skills)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
+- [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [realkimbarrett/advertising-skills](#realkimbarrett--advertising-skills)
 - [sergebulaev/linkedin-skills](#sergebulaev--linkedin-skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
@@ -421,6 +422,16 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 [Repository](https://github.com/product-on-purpose/pm-skills) · Publisher: [product-on-purpose](https://github.com/product-on-purpose) · [Suede listing](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/)
 
 - **92/100 · A** · [deliver-release-notes](https://github.com/product-on-purpose/pm-skills/blob/main/skills/deliver-release-notes/SKILL.md): Creates user-facing release notes that communicate new features, improvements, and fixes in clear, benefit-focused language. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#deliver-release-notes)
+
+<a id="realjaymes--marketingagentskills"></a>
+
+## realjaymes/marketingagentskills
+
+[Repository](https://github.com/realjaymes/marketingagentskills) · Publisher: [realjaymes](https://github.com/realjaymes) · [Suede listing](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/)
+
+- **94/100 · A** · [ai-humanizer](https://github.com/realjaymes/marketingagentskills/blob/main/skills/ai-humanizer/SKILL.md): Detects AI-written text, scores it against a detection rubric, provides line-by-line edit recommendations, and rewrites content to sound genuinely human. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#ai-humanizer)
+- **94/100 · A** · [case-study-builder](https://github.com/realjaymes/marketingagentskills/blob/main/skills/case-study-builder/SKILL.md): Creates professional case studies, engagement summaries, and project summaries. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#case-study-builder)
+- **94/100 · A** · [storytelling-framework](https://github.com/realjaymes/marketingagentskills/blob/main/skills/storytelling-framework/SKILL.md): Builds a complete product or brand storytelling framework, adaptable to B2B, B2C, and hybrid businesses. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#storytelling-framework)
 
 <a id="realkimbarrett--advertising-skills"></a>
 

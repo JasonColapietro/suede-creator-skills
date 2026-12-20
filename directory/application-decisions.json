@@ -188,5 +188,17 @@
   "553": {
     "review": "directory/reviews/2026-12-14-design-project.md",
     "scope_version": "6211a78a4e5d6fa90337169744a2f005bdd999601c5936a4db33ae462eb6f132"
+  },
+  "566": {
+    "review": "directory/reviews/2026-12-20-mary4beauty.md",
+    "scope_version": "6d1e368889e98712bf1a3db331ba5c06f8d9141b9a1ed045331694c9fd6ba4b6"
+  },
+  "570": {
+    "review": "directory/reviews/2026-12-20-shuffle-social-calendar.md",
+    "scope_version": "2fad66c48c4ddce46848e7ef3ce2fa065b85315f58b9fe10f38e4ad632bfe1de"
+  },
+  "577": {
+    "review": "directory/reviews/2026-12-20-marketing-agent-skills.md",
+    "scope_version": "64d3cc86a6be13c621eb80f892bf2c200bf31dd01b8d3f76bbbc68a1ff600000"
   }
 }

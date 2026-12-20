@@ -6,7 +6,7 @@
 
 Skills for everyday knowledge work: email, calendars, notes, workspace apps, project tracking, planning and research assistance. They connect an agent to the tools a team already uses and give it a consistent way to work inside them.
 
-**243 accepted skills · 40 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**247 accepted skills · 44 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=productivity-knowledge&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -20,6 +20,7 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [bitwize-music-studio/claude-ai-music-skills](#bitwize-music-studio--claude-ai-music-skills)
 - [browserbase/skills](#browserbase--skills)
+- [cherry-nft/shuffle-social-calendar](#cherry-nft--shuffle-social-calendar)
 - [cwong5/extra-caffeine-mcp](#cwong5--extra-caffeine-mcp)
 - [firecrawl/skills](#firecrawl--skills)
 - [garrytan/gstack](#garrytan--gstack)
@@ -38,16 +39,19 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - [mhattingpete/claude-skills-marketplace](#mhattingpete--claude-skills-marketplace)
 - [michalparkola/tapestry-skills-for-claude-code](#michalparkola--tapestry-skills-for-claude-code)
 - [NeoLabHQ/context-engineering-kit](#neolabhq--context-engineering-kit)
+- [oleenwang/docsmith-skills](#oleenwang--docsmith-skills)
 - [openai/skills](#openai--skills)
 - [phuryn/pm-skills](#phuryn--pm-skills)
 - [PleasePrompto/notebooklm-skill](#pleaseprompto--notebooklm-skill)
 - [praneybehl/llm-wiki-plugin](#praneybehl--llm-wiki-plugin)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
+- [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
 - [serpapi/skills](#serpapi--skills)
 - [skillsforbots/grok-bot-skills](#skillsforbots--grok-bot-skills)
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
 - [swarmclawai/swarmvault](#swarmclawai--swarmvault)
+- [taskade/skills](#taskade--skills)
 - [tjboudreaux/cc-thinking-skills](#tjboudreaux--cc-thinking-skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [tubeagentkit/youtube-transcript-skills](#tubeagentkit--youtube-transcript-skills)
@@ -109,6 +113,14 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 [Repository](https://github.com/browserbase/skills) · Publisher: [browserbase](https://github.com/browserbase) · [Suede listing](https://skills.suedeai.ai/directory/browserbase/skills/)
 
 - **91/100 · A** · [search](https://github.com/browserbase/skills/blob/main/skills/search/SKILL.md): Use this skill when the user wants to search the web without a full browser session: find URLs, titles, and metadata for a query. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/#search)
+
+<a id="cherry-nft--shuffle-social-calendar"></a>
+
+## cherry-nft/shuffle-social-calendar
+
+[Repository](https://github.com/cherry-nft/shuffle-social-calendar) · Publisher: [cherry-nft](https://github.com/cherry-nft) · [Suede listing](https://skills.suedeai.ai/directory/cherry-nft/shuffle-social-calendar/)
+
+- **91/100 · A** · [shuffle-social-calendar](https://github.com/cherry-nft/shuffle-social-calendar/blob/main/SKILL.md): Find gaps in a business’s Shuffle posting calendar across connected social profiles. [Suede](https://skills.suedeai.ai/directory/cherry-nft/shuffle-social-calendar/#shuffle-social-calendar)
 
 <a id="cwong5--extra-caffeine-mcp"></a>
 
@@ -385,6 +397,14 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - **84/100 · B** · [plan-do-check-act](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/plan-do-check-act/SKILL.md): Iterative PDCA cycle for systematic experimentation and continuous improvement [Suede](https://skills.suedeai.ai/directory/neolabhq/context-engineering-kit/#plan-do-check-act)
 - **84/100 · B** · [why](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/why/SKILL.md): Iterative Five Whys root cause analysis drilling from symptoms to fundamentals [Suede](https://skills.suedeai.ai/directory/neolabhq/context-engineering-kit/#why)
 
+<a id="oleenwang--docsmith-skills"></a>
+
+## oleenwang/docsmith-skills
+
+[Repository](https://github.com/oleenwang/docsmith-skills) · Publisher: [oleenwang](https://github.com/oleenwang) · [Suede listing](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/)
+
+- **86/100 · B** · [checksum-verified-pii-redactor-for-logs-and-transcripts](https://github.com/oleenwang/docsmith-skills/blob/main/skills/checksum-verified-pii-redactor-for-logs-and-transcripts/SKILL.md): Take the personal data out of a log, a support transcript or a document before you send it to anybody. [Suede](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/#checksum-verified-pii-redactor-for-logs-and-transcripts)
+
 <a id="openai--skills"></a>
 
 ## openai/skills
@@ -430,6 +450,14 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - **85/100 · B** · [foundation-meeting-brief](https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-meeting-brief/SKILL.md): Produces a private strategic preparation document for the user before a meeting that matters. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#foundation-meeting-brief)
 - **85/100 · B** · [foundation-meeting-recap](https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-meeting-recap/SKILL.md): Produces a topic-segmented post-meeting summary for attendees with decisions highlighted and actions captured inline per topic (plus a consolidated action view at the end). [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#foundation-meeting-recap)
 - **85/100 · B** · [foundation-meeting-synthesize](https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-meeting-synthesize/SKILL.md): Cross-meeting archaeology skill. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#foundation-meeting-synthesize)
+
+<a id="realjaymes--marketingagentskills"></a>
+
+## realjaymes/marketingagentskills
+
+[Repository](https://github.com/realjaymes/marketingagentskills) · Publisher: [realjaymes](https://github.com/realjaymes) · [Suede listing](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/)
+
+- **95/100 · A** · [domain-health](https://github.com/realjaymes/marketingagentskills/blob/main/skills/domain-health/SKILL.md): When the user wants to check email deliverability posture, domain authentication, or sending reputation for a domain. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#domain-health)
 
 <a id="sanjay3290--ai-skills"></a>
 
@@ -479,6 +507,14 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 [Repository](https://github.com/swarmclawai/swarmvault) · Publisher: [swarmclawai](https://github.com/swarmclawai) · [Suede listing](https://skills.suedeai.ai/directory/swarmclawai/swarmvault/swarmvault/)
 
 - **90/100 · A** · [swarmvault](https://github.com/swarmclawai/swarmvault/blob/main/skills/swarmvault/SKILL.md): Builds a local-first knowledge vault that writes markdown, graph, search, dashboard, and MCP artifacts to disk from books, notes, transcripts, datasets, URLs, and code. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmvault/swarmvault/)
+
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **96/100 · A** · [taskade-fix-flows](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-fix-flows/SKILL.md): Fix, change, turn on or turn off Taskade automations, each with a preview and the owner's yes. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-fix-flows)
 
 <a id="tjboudreaux--cc-thinking-skills"></a>
 
