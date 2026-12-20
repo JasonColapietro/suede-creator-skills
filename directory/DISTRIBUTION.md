@@ -6,6 +6,27 @@ Last activity: 2026-10-28. The initial audit in PR #297 used web search only and
 
 Ground truth on the audit date, from the 2026-10-22 snapshot in [skills.json](skills.json): 3,868 scored skills from 161 repositories in 16 categories; 1,765 skills score 80–99; scores run 53–95 with a median of 79; grades A 184, B 1,581, C 1,379, D 724; 3,762 skills (97.3%) carry an open license; 739 skills with a full page of their own, which is where the "before you install" panel appears; 6 featured projects; 4 guides; the free Skill AI-visibility check at `/check/`. Figures here are not maintained by the validator and go stale at the next refresh; the ready-to-send copy in [PUBLICITY.md](PUBLICITY.md) keeps a count-free variant for that reason.
 
+## Refresh 2026-12-19
+
+Checked from the cloud session; nothing was sent.
+
+- **Replies to the 2026-10-28 requests.** Claude Market answered the same day that placements in its guides are sponsored only, so that row needs a paid-placement decision from the owner and is otherwise closed. localskills has only its automatic receipt (#1005). No editorial reply was found from Agensi, ExplainX or AI Agents Library. Geekflare corresponded with the owner in November about its own directory listing, which is a separate thread from the roundup request.
+- **Awesome lists.** The raw READMEs of 21 lists (hesreallyhim, ComposioHQ, travisvn, heilcheng, BehiSecc, karanb192, VoltAgent ×2, hashgraph-online, gmh5225, RankSpotAI, ZeroPointRepo, 0xNyk, webfuse-com, appcypher, wong2, punkpeye, skillmatic-ai, davila7, ccplugins, jqueryscript) contain no link to `suedeai.directory` or `skills.suedeai.ai/directory`. Tier 3 is still entirely open; the line in [PUBLICITY.md](PUBLICITY.md#awesome-list-entry-line) is ready.
+- **New roundups that do not mention the directory**, newest first:
+
+| Page | Date | Route |
+| --- | --- | --- |
+| skillyo.ai, [AI skill directories: where to find agent skills in 2026](https://skillyo.ai/learn/ai-skill-directories) (Jeremy Rader) | 2026-12-14 | [skillyo.ai/contact](https://skillyo.ai/contact). Strong fit: the article is about which directories check skills, which is the directory's published rubric. |
+| skillfully.sh, [Agent skills marketplace: 8 options compared](https://www.skillfully.sh/blog/agent-skills-marketplaces-compared) | 2026-09-29, updated 2026-12-11 | No contact route on the page beyond the publisher's LinkedIn and X. The article compares paid seller marketplaces, so fit is weaker. |
+| linkly.ai, [Agent skills marketplaces compared](https://linkly.ai/blog/agent-skills-marketplaces) | 2026-12-09 | No contact route on the page. |
+
+**Ranked next steps for the directory**
+
+1. Tier 3 awesome-list resource PRs, using the PUBLICITY.md line: VoltAgent/awesome-agent-skills, heilcheng/awesome-agent-skills, karanb192/awesome-claude-skills, BehiSecc/awesome-claude-skills and hesreallyhim/awesome-claude-code (Resources). Each list already carries the pack, the maintainers know the account, and the directory credits them as sources. Skip travisvn (rejects AI-assisted submissions) and ComposioHQ (collaborator-only PRs).
+2. skillyo.ai contact form or email with the Tier 1 roundup email from PUBLICITY.md, adapted to its "which directories check skills" angle.
+3. Tier 2 forms: AlternativeTo (as an alternative to skills.sh and Skills Directory), aiagentsdirectory.com, Peerlist, everydev.ai.
+4. Show HN, then Reddit the same day, then Product Hunt a week later (Tier 4; copy in PUBLICITY.md). These need the owner's accounts.
+
 ## Where the directory stands
 
 The initial search found no external directory mentions; that is a search result, not proof of zero mentions across the web. Direct page inspections on 2026-10-28 confirmed no Suede entry in the localskills, Claude Market, Agensi complete-list, ExplainX, Geekflare and AI Agents Library articles linked below. Related articles under the same publishers were not independently checked.
