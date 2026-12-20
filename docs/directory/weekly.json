@@ -2,10 +2,10 @@
   "star": "https://github.com/JasonColapietro/suede-creator-skills",
   "about": "Weekly feed of the Suede Skills Directory for agents and newsletters. Suede is excluded from every list. Quality scores measure published files, not runtime or security.",
   "quality_snapshot": "2026-10-22",
-  "install_snapshot": "2026-12-15",
+  "install_snapshot": "2026-12-20",
   "install_source": "https://github.com/vercel-labs/skills",
-  "stars_snapshot": "2026-12-15",
-  "stars_since": "2026-12-13",
+  "stars_snapshot": "2026-12-20",
+  "stars_since": "2026-12-15",
   "rising": [
     "vercel-labs/agent-browser/agent-browser",
     "vercel-labs/skills/find-skills",
@@ -192,8 +192,8 @@
       "weekly_installs": 115090,
       "change_pct": -4,
       "best": [
-        "gooseworks-ai/goose-skills/render-flat-vector-explainer",
         "realjaymes/marketingagentskills/ai-content-generation",
+        "gooseworks-ai/goose-skills/render-flat-vector-explainer",
         "heygen-com/hyperframes/hyperframes-keyframes"
       ]
     },
@@ -690,18 +690,6 @@
       ]
     },
     {
-      "id": "expo-react-native",
-      "name": "Expo and React Native",
-      "skills": 29,
-      "weekly_installs": 9213,
-      "change_pct": -8,
-      "best": [
-        "expo/skills/eas-simulator",
-        "expo/skills/expo-module",
-        "expo/skills/expo-migrate-module"
-      ]
-    },
-    {
       "id": "marketing-analytics",
       "name": "Marketing Analytics",
       "skills": 17,
@@ -771,6 +759,18 @@
         "trailofbits/skills/semgrep",
         "trailofbits/skills/codeql",
         "trailofbits/skills/fp-check"
+      ]
+    },
+    {
+      "id": "expo-react-native",
+      "name": "Expo and React Native",
+      "skills": 29,
+      "weekly_installs": 7493,
+      "change_pct": -10,
+      "best": [
+        "expo/skills/eas-simulator",
+        "expo/skills/expo-module",
+        "expo/skills/expo-migrate-module"
       ]
     },
     {
@@ -1298,7 +1298,7 @@
       "best": [
         "danjdewhurst/story-skills/series-continuity",
         "danjdewhurst/story-skills/editorial-review",
-        "danjdewhurst/story-skills/feedback-triage"
+        "danjdewhurst/story-skills/publishing"
       ]
     },
     {
@@ -1596,8 +1596,8 @@
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
-        "eduardo-sl/go-agent-skills/go-test-quality",
         "eduardo-sl/go-agent-skills/go-concurrency-review",
+        "eduardo-sl/go-agent-skills/go-test-quality",
         "eduardo-sl/go-agent-skills/go-coding-standards"
       ]
     },
@@ -2419,528 +2419,598 @@
   ],
   "repositories": [
     {
-      "repo": "heygen-com/hyperframes",
-      "stars": 105008,
-      "gained": 4846
-    },
-    {
       "repo": "mattpocock/skills",
-      "stars": 347442,
-      "gained": 1666
+      "stars": 353111,
+      "gained": 5669
     },
     {
-      "repo": "tt-a1i/archify",
-      "stars": 110494,
-      "gained": 1374
-    },
-    {
-      "repo": "cloudflare/security-audit-skill",
-      "stars": 87749,
-      "gained": 1332
+      "repo": "heygen-com/hyperframes",
+      "stars": 110620,
+      "gained": 5612
     },
     {
       "repo": "obra/superpowers",
-      "stars": 337985,
-      "gained": 1037
-    },
-    {
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 163853,
-      "gained": 815
-    },
-    {
-      "repo": "pbakaus/impeccable",
-      "stars": 126644,
-      "gained": 793
-    },
-    {
-      "repo": "anthropics/skills",
-      "stars": 208179,
-      "gained": 677
+      "stars": 340924,
+      "gained": 2939
     },
     {
       "repo": "Leonxlnx/taste-skill",
-      "stars": 129394,
-      "gained": 638
+      "stars": 131388,
+      "gained": 1994
     },
     {
-      "repo": "openai/skills",
-      "stars": 30002,
-      "gained": 494
+      "repo": "tt-a1i/archify",
+      "stars": 112443,
+      "gained": 1949
     },
     {
-      "repo": "coreyhaines31/marketingskills",
-      "stars": 66383,
-      "gained": 382
+      "repo": "pbakaus/impeccable",
+      "stars": 128562,
+      "gained": 1918
     },
     {
-      "repo": "vercel-labs/skills",
-      "stars": 43726,
-      "gained": 310
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 165738,
+      "gained": 1885
+    },
+    {
+      "repo": "anthropics/skills",
+      "stars": 209919,
+      "gained": 1740
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "stars": 89017,
+      "gained": 1268
     },
     {
       "repo": "garrytan/gstack",
-      "stars": 144066,
-      "gained": 260
+      "stars": 145022,
+      "gained": 956
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "stars": 67278,
+      "gained": 895
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "stars": 44319,
+      "gained": 593
+    },
+    {
+      "repo": "openai/skills",
+      "stars": 30509,
+      "gained": 507
     },
     {
       "repo": "AgriciDaniel/claude-seo",
-      "stars": 35875,
-      "gained": 243
-    },
-    {
-      "repo": "google-labs-code/stitch-skills",
-      "stars": 18122,
-      "gained": 190
+      "stars": 36329,
+      "gained": 454
     },
     {
       "repo": "browser-use/browser-use",
-      "stars": 123516,
-      "gained": 179
+      "stars": 123934,
+      "gained": 418
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "stars": 18504,
+      "gained": 382
     },
     {
       "repo": "anthropics/claude-plugins-official",
-      "stars": 49903,
-      "gained": 166
+      "stars": 50251,
+      "gained": 348
     },
     {
       "repo": "zarazhangrui/frontend-slides",
-      "stars": 34512,
-      "gained": 132
+      "stars": 34786,
+      "gained": 274
     },
     {
       "repo": "vercel-labs/agent-browser",
-      "stars": 56295,
-      "gained": 101
-    },
-    {
-      "repo": "vercel-labs/agent-skills",
-      "stars": 35952,
-      "gained": 85
-    },
-    {
-      "repo": "google/skills",
-      "stars": 26089,
-      "gained": 75
-    },
-    {
-      "repo": "wondelai/skills",
-      "stars": 3471,
-      "gained": 67
-    },
-    {
-      "repo": "github/awesome-copilot",
-      "stars": 42134,
-      "gained": 53
-    },
-    {
-      "repo": "sergebulaev/linkedin-skills",
-      "stars": 6605,
-      "gained": 44
-    },
-    {
-      "repo": "Orchestra-Research/AI-Research-SKILLs",
-      "stars": 15242,
-      "gained": 43
-    },
-    {
-      "repo": "phuryn/pm-skills",
-      "stars": 28767,
-      "gained": 42
-    },
-    {
-      "repo": "googleworkspace/cli",
-      "stars": 32781,
-      "gained": 37
-    },
-    {
-      "repo": "Alisa0808/vox-director",
-      "stars": 3597,
-      "gained": 36
-    },
-    {
-      "repo": "vercel/ai",
-      "stars": 28562,
-      "gained": 35
-    },
-    {
-      "repo": "conorbronsdon/avoid-ai-writing",
-      "stars": 6730,
-      "gained": 35
+      "stars": 56567,
+      "gained": 272
     },
     {
       "repo": "trailofbits/skills",
-      "stars": 8825,
-      "gained": 33
+      "stars": 9051,
+      "gained": 226
     },
     {
-      "repo": "jeffallan/claude-skills",
-      "stars": 12705,
-      "gained": 26
+      "repo": "google/skills",
+      "stars": 26289,
+      "gained": 200
     },
     {
-      "repo": "deanpeters/Product-Manager-Skills",
-      "stars": 8374,
-      "gained": 22
+      "repo": "vercel-labs/agent-skills",
+      "stars": 36128,
+      "gained": 176
+    },
+    {
+      "repo": "github/awesome-copilot",
+      "stars": 42281,
+      "gained": 147
+    },
+    {
+      "repo": "wondelai/skills",
+      "stars": 3611,
+      "gained": 140
+    },
+    {
+      "repo": "conorbronsdon/avoid-ai-writing",
+      "stars": 6827,
+      "gained": 97
+    },
+    {
+      "repo": "vercel/ai",
+      "stars": 28653,
+      "gained": 91
+    },
+    {
+      "repo": "phuryn/pm-skills",
+      "stars": 28857,
+      "gained": 90
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "stars": 6689,
+      "gained": 84
     },
     {
       "repo": "Orkas-AI/Orkas-VideoStudio",
-      "stars": 610,
-      "gained": 22
+      "stars": 693,
+      "gained": 83
     },
     {
-      "repo": "Tencent/AI-Infra-Guard",
-      "stars": 7957,
-      "gained": 17
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "stars": 15324,
+      "gained": 82
     },
     {
       "repo": "NVIDIA/skills",
-      "stars": 4459,
-      "gained": 15
+      "stars": 4541,
+      "gained": 82
     },
     {
-      "repo": "renezander030/capcut-cli",
-      "stars": 1371,
-      "gained": 15
+      "repo": "Alisa0808/vox-director",
+      "stars": 3679,
+      "gained": 82
     },
     {
       "repo": "cloudflare/skills",
-      "stars": 3678,
-      "gained": 12
+      "stars": 3739,
+      "gained": 61
     },
     {
-      "repo": "ilyautov/humanizer-ru",
-      "stars": 677,
-      "gained": 11
+      "repo": "googleworkspace/cli",
+      "stars": 32837,
+      "gained": 56
     },
     {
-      "repo": "yusufkaraaslan/Skill_Seekers",
-      "stars": 15507,
-      "gained": 10
+      "repo": "deanpeters/Product-Manager-Skills",
+      "stars": 8423,
+      "gained": 49
     },
     {
-      "repo": "supabase/agent-skills",
-      "stars": 3240,
-      "gained": 10
+      "repo": "Tencent/AI-Infra-Guard",
+      "stars": 8005,
+      "gained": 48
     },
     {
-      "repo": "danjdewhurst/story-skills",
-      "stars": 533,
-      "gained": 10
+      "repo": "jeffallan/claude-skills",
+      "stars": 12752,
+      "gained": 47
     },
     {
-      "repo": "HUANGCHIHHUNGLeo/claude-real-video",
-      "stars": 2438,
-      "gained": 9
+      "repo": "huggingface/skills",
+      "stars": 11537,
+      "gained": 32
+    },
+    {
+      "repo": "renezander030/capcut-cli",
+      "stars": 1403,
+      "gained": 32
     },
     {
       "repo": "superdesigndev/superdesign-skill",
-      "stars": 1151,
+      "stars": 1180,
+      "gained": 29
+    },
+    {
+      "repo": "aws/agent-toolkit-for-aws",
+      "stars": 3846,
+      "gained": 28
+    },
+    {
+      "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "stars": 18549,
+      "gained": 25
+    },
+    {
+      "repo": "danjdewhurst/story-skills",
+      "stars": 556,
+      "gained": 23
+    },
+    {
+      "repo": "yusufkaraaslan/Skill_Seekers",
+      "stars": 15529,
+      "gained": 22
+    },
+    {
+      "repo": "expo/skills",
+      "stars": 4430,
+      "gained": 20
+    },
+    {
+      "repo": "supabase/agent-skills",
+      "stars": 3257,
+      "gained": 17
+    },
+    {
+      "repo": "gooseworks-ai/goose-skills",
+      "stars": 1421,
+      "gained": 17
+    },
+    {
+      "repo": "bitwize-music-studio/claude-ai-music-skills",
+      "stars": 786,
+      "gained": 16
+    },
+    {
+      "repo": "ykdojo/claude-code-tips",
+      "stars": 10457,
+      "gained": 15
+    },
+    {
+      "repo": "HUANGCHIHHUNGLeo/claude-real-video",
+      "stars": 2453,
+      "gained": 15
+    },
+    {
+      "repo": "product-on-purpose/pm-skills",
+      "stars": 886,
+      "gained": 15
+    },
+    {
+      "repo": "ilyautov/humanizer-ru",
+      "stars": 691,
+      "gained": 14
+    },
+    {
+      "repo": "getsentry/skills",
+      "stars": 1261,
+      "gained": 12
+    },
+    {
+      "repo": "lackeyjb/playwright-skill",
+      "stars": 3377,
+      "gained": 11
+    },
+    {
+      "repo": "stripe/ai",
+      "stars": 2146,
+      "gained": 11
+    },
+    {
+      "repo": "langchain-ai/langchain-skills",
+      "stars": 1401,
+      "gained": 11
+    },
+    {
+      "repo": "mcollina/skills",
+      "stars": 2000,
+      "gained": 10
+    },
+    {
+      "repo": "unbrowse-ai/unbrowse",
+      "stars": 988,
+      "gained": 10
+    },
+    {
+      "repo": "SawyerHood/dev-browser",
+      "stars": 6786,
       "gained": 9
     },
     {
       "repo": "MiniMax-AI/skills",
-      "stars": 14016,
+      "stars": 14024,
       "gained": 8
-    },
-    {
-      "repo": "expo/skills",
-      "stars": 4410,
-      "gained": 8
-    },
-    {
-      "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
-      "stars": 18524,
-      "gained": 7
-    },
-    {
-      "repo": "gooseworks-ai/goose-skills",
-      "stars": 1404,
-      "gained": 7
-    },
-    {
-      "repo": "bitwize-music-studio/claude-ai-music-skills",
-      "stars": 770,
-      "gained": 7
-    },
-    {
-      "repo": "smixs/creative-director-skill",
-      "stars": 355,
-      "gained": 7
-    },
-    {
-      "repo": "aws/agent-toolkit-for-aws",
-      "stars": 3818,
-      "gained": 6
-    },
-    {
-      "repo": "huggingface/skills",
-      "stars": 11505,
-      "gained": 5
-    },
-    {
-      "repo": "ykdojo/claude-code-tips",
-      "stars": 10442,
-      "gained": 5
-    },
-    {
-      "repo": "langchain-ai/langchain-skills",
-      "stars": 1390,
-      "gained": 5
-    },
-    {
-      "repo": "fal-ai-community/skills",
-      "stars": 297,
-      "gained": 5
-    },
-    {
-      "repo": "coderabbitai/skills",
-      "stars": 252,
-      "gained": 4
-    },
-    {
-      "repo": "MohamedAbdallah-14/unslop",
-      "stars": 214,
-      "gained": 4
-    },
-    {
-      "repo": "antonbabenko/terraform-skill",
-      "stars": 2536,
-      "gained": 3
-    },
-    {
-      "repo": "mcollina/skills",
-      "stars": 1990,
-      "gained": 3
     },
     {
       "repo": "NeoLabHQ/context-engineering-kit",
-      "stars": 1895,
-      "gained": 3
-    },
-    {
-      "repo": "tjboudreaux/cc-thinking-skills",
-      "stars": 1816,
-      "gained": 3
-    },
-    {
-      "repo": "activeloopai/hivemind",
-      "stars": 1676,
-      "gained": 3
-    },
-    {
-      "repo": "ZeroPointRepo/youtube-skills",
-      "stars": 1276,
-      "gained": 3
-    },
-    {
-      "repo": "product-on-purpose/pm-skills",
-      "stars": 871,
-      "gained": 3
-    },
-    {
-      "repo": "mblode/agent-skills",
-      "stars": 249,
-      "gained": 3
-    },
-    {
-      "repo": "tronghieu/agent-skills",
-      "stars": 138,
-      "gained": 3
-    },
-    {
-      "repo": "neondatabase/agent-skills",
-      "stars": 125,
-      "gained": 3
-    },
-    {
-      "repo": "lackeyjb/playwright-skill",
-      "stars": 3366,
-      "gained": 2
-    },
-    {
-      "repo": "apify/agent-skills",
-      "stars": 2542,
-      "gained": 2
-    },
-    {
-      "repo": "stripe/ai",
-      "stars": 2135,
-      "gained": 2
+      "stars": 1903,
+      "gained": 8
     },
     {
       "repo": "microsoft/azure-skills",
-      "stars": 1712,
-      "gained": 2
+      "stars": 1720,
+      "gained": 8
     },
     {
-      "repo": "getsentry/skills",
-      "stars": 1249,
-      "gained": 2
+      "repo": "conorluddy/ios-simulator-skill",
+      "stars": 1369,
+      "gained": 8
     },
     {
-      "repo": "unbrowse-ai/unbrowse",
-      "stars": 978,
-      "gained": 2
+      "repo": "ZeroPointRepo/youtube-skills",
+      "stars": 1284,
+      "gained": 8
+    },
+    {
+      "repo": "mblode/agent-skills",
+      "stars": 256,
+      "gained": 7
+    },
+    {
+      "repo": "firecrawl/skills",
+      "stars": 205,
+      "gained": 7
+    },
+    {
+      "repo": "antonbabenko/terraform-skill",
+      "stars": 2542,
+      "gained": 6
+    },
+    {
+      "repo": "inhouseseo/superseo-skills",
+      "stars": 446,
+      "gained": 6
+    },
+    {
+      "repo": "smixs/creative-director-skill",
+      "stars": 361,
+      "gained": 6
+    },
+    {
+      "repo": "tjboudreaux/cc-thinking-skills",
+      "stars": 1821,
+      "gained": 5
+    },
+    {
+      "repo": "activeloopai/hivemind",
+      "stars": 1681,
+      "gained": 5
+    },
+    {
+      "repo": "LambdaTest/agent-skills",
+      "stars": 413,
+      "gained": 5
+    },
+    {
+      "repo": "vostride/agent-qa",
+      "stars": 843,
+      "gained": 4
+    },
+    {
+      "repo": "swarmclawai/swarmclaw",
+      "stars": 731,
+      "gained": 4
+    },
+    {
+      "repo": "infrasity-labs/dev-gtm-claude-skills",
+      "stars": 212,
+      "gained": 4
+    },
+    {
+      "repo": "neondatabase/agent-skills",
+      "stars": 129,
+      "gained": 4
+    },
+    {
+      "repo": "apify/agent-skills",
+      "stars": 2545,
+      "gained": 3
+    },
+    {
+      "repo": "realkimbarrett/advertising-skills",
+      "stars": 798,
+      "gained": 3
     },
     {
       "repo": "angular/skills",
-      "stars": 750,
-      "gained": 2
+      "stars": 753,
+      "gained": 3
     },
     {
-      "repo": "obra/superpowers-lab",
-      "stars": 444,
-      "gained": 2
+      "repo": "swarmclawai/swarmvault",
+      "stars": 746,
+      "gained": 3
     },
     {
-      "repo": "hqhq1025/skill-optimizer",
-      "stars": 205,
-      "gained": 2
+      "repo": "mhattingpete/claude-skills-marketplace",
+      "stars": 705,
+      "gained": 3
+    },
+    {
+      "repo": "alonw0/web-asset-generator",
+      "stars": 556,
+      "gained": 3
+    },
+    {
+      "repo": "testdino-hq/playwright-skill",
+      "stars": 438,
+      "gained": 3
+    },
+    {
+      "repo": "qdrant/skills",
+      "stars": 276,
+      "gained": 3
+    },
+    {
+      "repo": "makenotion/notion-cookbook",
+      "stars": 252,
+      "gained": 3
     },
     {
       "repo": "veniceai/skills",
-      "stars": 191,
+      "stars": 194,
+      "gained": 3
+    },
+    {
+      "repo": "redis/agent-skills",
+      "stars": 183,
+      "gained": 3
+    },
+    {
+      "repo": "Ericyoung-183/alpha-insights",
+      "stars": 79,
+      "gained": 3
+    },
+    {
+      "repo": "browserbase/skills",
+      "stars": 3769,
       "gained": 2
     },
     {
-      "repo": "glacierphonk/naming",
-      "stars": 151,
+      "repo": "hashicorp/agent-skills",
+      "stars": 957,
+      "gained": 2
+    },
+    {
+      "repo": "agiwhitelist/auteur",
+      "stars": 942,
+      "gained": 2
+    },
+    {
+      "repo": "resend/resend-skills",
+      "stars": 226,
+      "gained": 2
+    },
+    {
+      "repo": "csthink/dashmotion",
+      "stars": 214,
+      "gained": 2
+    },
+    {
+      "repo": "makenotion/skills",
+      "stars": 194,
+      "gained": 2
+    },
+    {
+      "repo": "luoyuctl/agenttrace",
+      "stars": 162,
       "gained": 2
     },
     {
       "repo": "apollographql/skills",
-      "stars": 143,
+      "stars": 145,
       "gained": 2
     },
     {
-      "repo": "agentrhq/authsome",
-      "stars": 114,
+      "repo": "tronghieu/agent-skills",
+      "stars": 140,
       "gained": 2
-    },
-    {
-      "repo": "takechanman1228/claude-persona",
-      "stars": 67,
-      "gained": 2
-    },
-    {
-      "repo": "vostride/agent-qa",
-      "stars": 839,
-      "gained": 1
-    },
-    {
-      "repo": "realkimbarrett/advertising-skills",
-      "stars": 795,
-      "gained": 1
-    },
-    {
-      "repo": "swarmclawai/swarmvault",
-      "stars": 743,
-      "gained": 1
-    },
-    {
-      "repo": "inhouseseo/superseo-skills",
-      "stars": 440,
-      "gained": 1
-    },
-    {
-      "repo": "testdino-hq/playwright-skill",
-      "stars": 435,
-      "gained": 1
-    },
-    {
-      "repo": "resend/resend-skills",
-      "stars": 224,
-      "gained": 1
-    },
-    {
-      "repo": "makenotion/skills",
-      "stars": 192,
-      "gained": 1
-    },
-    {
-      "repo": "redis/agent-skills",
-      "stars": 180,
-      "gained": 1
-    },
-    {
-      "repo": "Alisa0808/vibe-creating-skill",
-      "stars": 171,
-      "gained": 1
-    },
-    {
-      "repo": "luoyuctl/agenttrace",
-      "stars": 160,
-      "gained": 1
     },
     {
       "repo": "MetcalfSolutions/Satori",
-      "stars": 131,
-      "gained": 1
+      "stars": 133,
+      "gained": 2
     },
     {
-      "repo": "conorluddy/ios-simulator-skill",
-      "stars": 1361,
-      "gained": 0
+      "repo": "Bria-AI/bria-skill",
+      "stars": 78,
+      "gained": 2
     },
     {
-      "repo": "swarmclawai/swarmclaw",
-      "stars": 727,
-      "gained": 0
-    },
-    {
-      "repo": "Qiuner/birdview",
-      "stars": 715,
-      "gained": 0
-    },
-    {
-      "repo": "mhattingpete/claude-skills-marketplace",
-      "stars": 702,
-      "gained": 0
-    },
-    {
-      "repo": "alonw0/web-asset-generator",
-      "stars": 553,
-      "gained": 0
+      "repo": "wgwtest/novel-writing",
+      "stars": 65,
+      "gained": 2
     },
     {
       "repo": "sanjay3290/ai-skills",
-      "stars": 467,
-      "gained": 0
+      "stars": 468,
+      "gained": 1
     },
     {
-      "repo": "LambdaTest/agent-skills",
-      "stars": 408,
-      "gained": 0
+      "repo": "obra/superpowers-lab",
+      "stars": 445,
+      "gained": 1
     },
     {
       "repo": "ohad6k/emulo",
-      "stars": 310,
-      "gained": 0
+      "stars": 311,
+      "gained": 1
     },
     {
-      "repo": "qdrant/skills",
-      "stars": 273,
-      "gained": 0
+      "repo": "fal-ai-community/skills",
+      "stars": 298,
+      "gained": 1
     },
     {
-      "repo": "makenotion/notion-cookbook",
-      "stars": 249,
-      "gained": 0
+      "repo": "coderabbitai/skills",
+      "stars": 253,
+      "gained": 1
+    },
+    {
+      "repo": "MohamedAbdallah-14/unslop",
+      "stars": 215,
+      "gained": 1
     },
     {
       "repo": "Digidai/product-manager-skills",
-      "stars": 212,
+      "stars": 213,
+      "gained": 1
+    },
+    {
+      "repo": "hqhq1025/skill-optimizer",
+      "stars": 206,
+      "gained": 1
+    },
+    {
+      "repo": "glacierphonk/naming",
+      "stars": 152,
+      "gained": 1
+    },
+    {
+      "repo": "bluzername/claude-code-terminal-title",
+      "stars": 151,
+      "gained": 1
+    },
+    {
+      "repo": "praneybehl/llm-wiki-plugin",
+      "stars": 136,
+      "gained": 1
+    },
+    {
+      "repo": "HeshamFS/materials-simulation-skills",
+      "stars": 98,
+      "gained": 1
+    },
+    {
+      "repo": "eduardo-sl/go-agent-skills",
+      "stars": 94,
+      "gained": 1
+    },
+    {
+      "repo": "modem-dev/skills",
+      "stars": 61,
+      "gained": 1
+    },
+    {
+      "repo": "honeydew-ai/honeydew-ai-coding-agents-plugins",
+      "stars": 45,
+      "gained": 1
+    },
+    {
+      "repo": "tubeagentkit/youtube-transcript-skills",
+      "stars": 42,
+      "gained": 1
+    },
+    {
+      "repo": "klingai-tech/claude-plugin",
+      "stars": 9,
+      "gained": 1
+    },
+    {
+      "repo": "PleasePrompto/notebooklm-skill",
+      "stars": 7810,
       "gained": 0
     },
     {
-      "repo": "csthink/dashmotion",
-      "stars": 212,
-      "gained": 0
-    },
-    {
-      "repo": "infrasity-labs/dev-gtm-claude-skills",
-      "stars": 208,
+      "repo": "zxkane/aws-skills",
+      "stars": 381,
       "gained": 0
     },
     {
@@ -2949,18 +3019,8 @@
       "gained": 0
     },
     {
-      "repo": "firecrawl/skills",
-      "stars": 198,
-      "gained": 0
-    },
-    {
-      "repo": "bluzername/claude-code-terminal-title",
-      "stars": 150,
-      "gained": 0
-    },
-    {
-      "repo": "praneybehl/llm-wiki-plugin",
-      "stars": 135,
+      "repo": "Alisa0808/vibe-creating-skill",
+      "stars": 171,
       "gained": 0
     },
     {
@@ -2974,18 +3034,13 @@
       "gained": 0
     },
     {
+      "repo": "agentrhq/authsome",
+      "stars": 114,
+      "gained": 0
+    },
+    {
       "repo": "muthuishere/hand-drawn-diagrams",
       "stars": 98,
-      "gained": 0
-    },
-    {
-      "repo": "HeshamFS/materials-simulation-skills",
-      "stars": 97,
-      "gained": 0
-    },
-    {
-      "repo": "eduardo-sl/go-agent-skills",
-      "stars": 93,
       "gained": 0
     },
     {
@@ -2994,33 +3049,18 @@
       "gained": 0
     },
     {
-      "repo": "Bria-AI/bria-skill",
-      "stars": 76,
-      "gained": 0
-    },
-    {
-      "repo": "Ericyoung-183/alpha-insights",
-      "stars": 76,
-      "gained": 0
-    },
-    {
       "repo": "k-kolomeitsev/data-structure-protocol",
       "stars": 68,
       "gained": 0
     },
     {
-      "repo": "wgwtest/novel-writing",
-      "stars": 63,
+      "repo": "takechanman1228/claude-persona",
+      "stars": 67,
       "gained": 0
     },
     {
       "repo": "yzfly/Mind-Cloning-Engineering",
       "stars": 62,
-      "gained": 0
-    },
-    {
-      "repo": "modem-dev/skills",
-      "stars": 60,
       "gained": 0
     },
     {
@@ -3041,21 +3081,6 @@
     {
       "repo": "cypress-io/ai-toolkit",
       "stars": 50,
-      "gained": 0
-    },
-    {
-      "repo": "honeydew-ai/honeydew-ai-coding-agents-plugins",
-      "stars": 44,
-      "gained": 0
-    },
-    {
-      "repo": "tubeagentkit/youtube-transcript-skills",
-      "stars": 41,
-      "gained": 0
-    },
-    {
-      "repo": "lukstei/slop-grader",
-      "stars": 37,
       "gained": 0
     },
     {
@@ -3120,11 +3145,6 @@
     },
     {
       "repo": "inhotel-io/govisit-toolkit",
-      "stars": 8,
-      "gained": 0
-    },
-    {
-      "repo": "klingai-tech/claude-plugin",
       "stars": 8,
       "gained": 0
     },
@@ -3199,44 +3219,54 @@
       "gained": 0
     },
     {
-      "repo": "PleasePrompto/notebooklm-skill",
-      "stars": 7810,
+      "repo": "thedesignproject/agent-skills",
+      "stars": 124,
+      "gained": null
+    },
+    {
+      "repo": "realjaymes/marketingagentskills",
+      "stars": 79,
+      "gained": null
+    },
+    {
+      "repo": "lukstei/slop-grader",
+      "stars": 36,
       "gained": -1
     },
     {
-      "repo": "SawyerHood/dev-browser",
-      "stars": 6777,
-      "gained": -1
+      "repo": "taskade/skills",
+      "stars": 1,
+      "gained": null
     },
     {
-      "repo": "browserbase/skills",
-      "stars": 3767,
-      "gained": -1
+      "repo": "Mary4Beauty/mary4beauty-skills",
+      "stars": 0,
+      "gained": null
     },
     {
-      "repo": "hashicorp/agent-skills",
-      "stars": 955,
-      "gained": -1
+      "repo": "cherry-nft/shuffle-social-calendar",
+      "stars": 0,
+      "gained": null
     },
     {
-      "repo": "zxkane/aws-skills",
-      "stars": 381,
-      "gained": -1
-    },
-    {
-      "repo": "agiwhitelist/auteur",
-      "stars": 940,
-      "gained": -2
+      "repo": "oleenwang/docsmith-skills",
+      "stars": 0,
+      "gained": null
     },
     {
       "repo": "humanpen/humanpen-skill",
-      "stars": 84,
-      "gained": -5
+      "stars": 76,
+      "gained": -8
     },
     {
       "repo": "Continuum-AI-Corp/OrcaReplay",
-      "stars": 1270,
-      "gained": -40
+      "stars": 1242,
+      "gained": -28
+    },
+    {
+      "repo": "Qiuner/birdview",
+      "stars": 625,
+      "gained": -90
     }
   ],
   "skills": {
@@ -5471,21 +5501,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/danjdewhurst/story-skills/editorial-review/"
     },
-    "danjdewhurst/story-skills/feedback-triage": {
-      "id": "danjdewhurst/story-skills/feedback-triage",
-      "name": "feedback-triage",
-      "repo": "danjdewhurst/story-skills",
-      "description": "This skill should be used when the user asks to \"process beta reader feedback\", \"alpha reader feedback\", \"feedback round\", \"synthesize reader feedback\", \"reader notes\", \"beta feedback\", \"reader readiness check\", \"review ",
-      "score": 97,
-      "grade": "A",
-      "category": "writing-content",
-      "topics": [
-        "books-publishing"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/danjdewhurst/story-skills/feedback-triage/"
-    },
     "danjdewhurst/story-skills/line-editing": {
       "id": "danjdewhurst/story-skills/line-editing",
       "name": "line-editing",
@@ -5516,6 +5531,21 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/danjdewhurst/story-skills/plot-structure/"
+    },
+    "danjdewhurst/story-skills/publishing": {
+      "id": "danjdewhurst/story-skills/publishing",
+      "name": "publishing",
+      "repo": "danjdewhurst/story-skills",
+      "description": "This skill should be used when the user asks to \"self-publish\", \"publish my book\", \"ISBN\", \"copyright page\", \"book metadata\", \"BISAC\", \"keywords\", \"KDP\", \"IngramSpark\", \"Draft2Digital\", \"go wide\", \"Kindle Unlimited\", \"pr",
+      "score": 97,
+      "grade": "A",
+      "category": "writing-content",
+      "topics": [
+        "books-publishing"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/danjdewhurst/story-skills/publishing/"
     },
     "danjdewhurst/story-skills/series-continuity": {
       "id": "danjdewhurst/story-skills/series-continuity",
@@ -5992,23 +6022,6 @@
       "license": "MIT",
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/expo/skills/eas-simulator/"
-    },
-    "expo/skills/expo-dev-client": {
-      "id": "expo/skills/expo-dev-client",
-      "name": "expo-dev-client",
-      "repo": "expo/skills",
-      "description": "Build and distribute Expo development clients locally or via TestFlight for internal testing. For production TestFlight releases and store submission, use the eas-app-stores skill.",
-      "score": 84,
-      "grade": "B",
-      "category": "developer-tools",
-      "topics": [
-        "expo-react-native"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/expo/skills/expo-dev-client/",
-      "weekly_installs": 1720,
-      "change_pct": 2
     },
     "expo/skills/expo-migrate-module": {
       "id": "expo/skills/expo-migrate-module",

@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "applications": [
+    {
+      "issue": 578,
+      "applicant": "jeffreymooiweer",
+      "repo": "jeffreymooiweer/account-cleanup-skill",
+      "scope_version": "c1cb54eff8532d96e525205e97414da3dd3858432a0478e237a9c2eb7d3de304",
+      "kind": "skill",
+      "scope": [
+        "account-cleanup"
+      ],
+      "applied_at": "2026-12-19T23:46:43Z",
+      "issue_state": "open"
+    },
     {
       "issue": 577,
       "applicant": "realjaymes",

@@ -1,6 +1,6 @@
 # Rising Skills
 
-Install snapshot: 2026-12-15. Quality snapshot: 2026-10-22.
+Install snapshot: 2026-12-20. Quality snapshot: 2026-10-22.
 
 The five listed skills with the most recorded installs in the final week of the recorded CLI install history. These are snapshot figures, not a live leaderboard.
 

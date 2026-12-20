@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-20",
+  "since": "2026-12-13",
+  "source": "https://api.github.com/search/repositories",
+  "repos": [
+    {
+      "repo": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "stars": 6218,
+      "created": "2026-12-14",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
+    },
+    {
+      "repo": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "stars": 4039,
+      "created": "2026-12-15",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
+    },
+    {
+      "repo": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "stars": 1630,
+      "created": "2026-12-14",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost mo"
+    },
+    {
+      "repo": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "stars": 1289,
+      "created": "2026-12-18",
+      "language": "Python",
+      "license": "MIT",
+      "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies."
+    },
+    {
+      "repo": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "stars": 1254,
+      "created": "2026-12-13",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet asse"
+    },
+    {
+      "repo": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "stars": 1053,
+      "created": "2026-12-16",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
+    },
+    {
+      "repo": "xzx34/PaperDraw",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "stars": 955,
+      "created": "2026-12-16",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"
+    },
+    {
+      "repo": "huizhi-ai/AI-IAM",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "stars": 831,
+      "created": "2026-12-16",
+      "language": "Java",
+      "license": "MIT",
+      "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"
+    },
+    {
+      "repo": "xuliang2024/lowb",
+      "url": "https://github.com/xuliang2024/lowb",
+      "stars": 728,
+      "created": "2026-12-16",
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker."
+    },
+    {
+      "repo": "rustyardorg/rustyard",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "stars": 676,
+      "created": "2026-12-14",
+      "language": "Rust",
+      "license": "MIT",
+      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry."
+    },
+    {
+      "repo": "A7s-AI/a7s-builder",
+      "url": "https://github.com/A7s-AI/a7s-builder",
+      "stars": 665,
+      "created": "2026-12-14",
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)"
+    },
+    {
+      "repo": "jd-opensource/AnyDive",
+      "url": "https://github.com/jd-opensource/AnyDive",
+      "stars": 655,
+      "created": "2026-12-17",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots."
+    }
+  ]
+}
