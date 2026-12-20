@@ -357,6 +357,7 @@ const topicRel = (id) => `directory/topics/${id}/`;
 const laneRel = (id) => `directory/pricing/${id}/`;
 const flagRel = (id) => `directory/features/${id}/`;
 const hubs = ["directory/topics/", "directory/pricing/", "directory/features/", "directory/new/", "directory/top/"];
+const thinTopics = new Set(publishedTopics.filter((t) => !t.indexable).map((t) => topicRel(t.topic.id)));
 const browsePages = [
   ...hubs,
   ...publishedTopics.map((t) => topicRel(t.topic.id)),
@@ -430,7 +431,9 @@ test("every indexable browse page has a unique title, a meta in range and a cano
     const html = read(rel);
     const t = title(html);
     const d = meta(html);
-    assert.doesNotMatch(html, /<meta name="robots" content="[^"]*noindex/, `${rel}: browse pages are indexable`);
+    // A thin topic (TOPIC_INDEX_GATE) publishes for readers but is not indexed.
+    if (thinTopics.has(rel)) assert.match(html, /<meta name="robots" content="noindex, follow">/, `${rel}: a thin topic carries noindex, follow`);
+    else assert.doesNotMatch(html, /<meta name="robots" content="[^"]*noindex/, `${rel}: browse pages are indexable`);
     assert.ok(t.length >= 20 && t.length <= 60, `${rel}: title is ${t.length} characters: ${t}`);
     assert.ok(d.length >= 70 && d.length <= 155, `${rel}: meta is ${d.length} characters`);
     assert.doesNotMatch(`${t} ${d}`, /\u2026|\u2014/, `${rel}: cut or em dash in title or meta`);
