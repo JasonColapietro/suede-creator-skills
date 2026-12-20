@@ -5,6 +5,11 @@ name: IndexNow
 # plus Yandex, Seznam, Naver and Yep. Google does not take part; the sitemap in
 # Search Console covers Google.
 #
+# Both hosts built from this repository are submitted: skills.suedeai.ai and
+# suedeai.directory (about 2,000 listing, topic and guide URLs). Each is a
+# separate IndexNow request against that host's own live sitemap and key file;
+# scripts/build-directory-site.mjs copies the key file onto the directory host.
+#
 # skills.suedeai.ai is served by GitHub Pages from docs/, so a deploy is the
 # pages-build-deployment run. The same deploy also emits a deployment_status
 # event. Submit once after the Pages workflow succeeds, with the weekly
@@ -49,5 +54,6 @@ jobs:
         run: >-
           node scripts/indexnow-submit.mjs
           --site https://skills.suedeai.ai
+          --site https://suedeai.directory
           --sitemap /sitemap.xml
           --key-file docs/333af61b5cb0a1ed159ec1b12ecf4d99.txt

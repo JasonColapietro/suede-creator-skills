@@ -22,7 +22,7 @@ import { SCORE_METHOD, qualityScore, scorePoints, letterGrade, listed, qualifies
 import { featuredProjectsHtml, featuredProjects, directoryMembers, directoryMembersHtml, newestPublishedFirst, isPending, pendingStatusHtml } from "./directory/featured.mjs";
 import { parseGuide, renderGuideBody } from "./directory/editorial.mjs";
 import { bestClaudeSkillsMarkdown } from "./directory/best-claude-skills.mjs";
-import { fitSentences } from "./directory/metadata.mjs";
+import { fitSentences, sameOwnContent } from "./directory/metadata.mjs";
 import { loadBreakoutHistory, ARCHIVE_PATH as RISING_ARCHIVE_PATH } from "./directory/rising-archive.mjs";
 import { loadTaskConfig, planTasks, planAlternatives, resolveTaskOwners, isFirstParty, withArticle, TASK_GATE, PER_REPO_MAX } from "./directory/task-pages.mjs";
 import { loadTopicConfig, planTopics, topicsBySkill, similarByTopic, TOPIC_GATE, TOPIC_SMALL_MAX, RELATED_TOPICS_MAX } from "./directory/topics.mjs";
@@ -3398,7 +3398,19 @@ function renderSubmit() {
   ]);
   const body = `${bc.html}
       <p class="lead">Put your skill in front of people browsing for exactly what it does. Listing is free: send the repository, and skills that pass the Suede Skill Check get a category placement and a listing page with a README badge that links to it.</p>
-      <p><a class="button" href="${ISSUE_URL}" target="_blank" rel="noopener">Request a listing on GitHub</a></p>
+      <form class="panel submit-quick" id="quick-request" action="https://github.com/JasonColapietro/suede-creator-skills/issues/new" method="get" target="_blank" aria-labelledby="quick-request-title">
+        <h2 id="quick-request-title">Request a listing in one step</h2>
+        <input type="hidden" name="template" value="directory-listing.yml">
+        <input type="hidden" name="request" value="Add my skills">
+        <p><label for="quick-repository"><b>Public GitHub repository</b></label><br>
+        <input id="quick-repository" name="repository" type="url" required inputmode="url" autocomplete="url" placeholder="https://github.com/owner/repo" pattern="https://github\\.com/[^/\\s]+/[^/\\s]+/?" size="40"></p>
+        <p><label for="quick-scope"><b>Skills to list</b></label><br>
+        <textarea id="quick-scope" name="skill-scope" rows="3" cols="40" required placeholder="all"></textarea><br>
+        <small>Write <code>all</code> for every skill in the repository, or list SKILL.md names one per line.</small></p>
+        <p><button class="button" type="submit">Continue on GitHub</button></p>
+        <p><small>Opens the GitHub listing form with these answers filled in. Confirm that you maintain the repository (or are requesting on its maintainers' behalf), then choose <b>Create</b>. A free GitHub account is all you need.</small></p>
+      </form>
+      <p>Prefer the full form? <a href="${ISSUE_URL}" target="_blank" rel="noopener">Request a listing on GitHub</a>.</p>
       <p><a href="../applications/">Track public applications</a> with separate review, listing and editorial placement records.</p>
       <section class="panel" aria-labelledby="steps-title">
         <h2 id="steps-title">How it works</h2>
@@ -5638,17 +5650,9 @@ function dated(abs, content) {
   if (!m) return content.split(PAGE_DATE).join(localToday());
   const kept = content.split(PAGE_DATE).join(m[1]);
   if (kept === existing) return existing;
-  // The date follows the page's own content: its title, its description and
-  // everything in <main>. A change to the shared navigation, footer, assets
-  // or structured data leaves those as they were, so the page keeps its date
-  // and the sitemap's lastmod (read from dateModified) moves only when what
-  // a reader or a search result shows for that page changed.
-  const own = (html) => {
-    const main = html.match(/<main\b[\s\S]*<\/main>/)?.[0];
-    return main ? [html.match(/<title>[^<]*<\/title>/)?.[0], html.match(/<meta name="description" content="[^"]*">/)?.[0], main].join("\n") : null;
-  };
-  const before = own(existing);
-  if (before !== null && before === own(kept)) return kept;
+  // The date follows the page's own content (title, description, <main>),
+  // minus the snapshot-wide identifiers; see sameOwnContent in scripts/directory/metadata.mjs.
+  if (sameOwnContent(existing, kept)) return kept;
   return content.split(PAGE_DATE).join(localToday());
 }
 
