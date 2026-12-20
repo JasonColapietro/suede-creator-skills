@@ -6,7 +6,7 @@
 
 Skills for search, ads, launches and growth: SEO audits, keyword and content briefs, ad creative, social posts and conversion work. They turn a marketing request into a repeatable procedure your agent runs the same way every time.
 
-**390 accepted skills · 29 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**473 accepted skills · 36 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=marketing-seo&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -19,10 +19,12 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 
 - [AgriciDaniel/claude-seo](#agricidaniel--claude-seo)
 - [aistudio12/socialmediascraper-skills](#aistudio12--socialmediascraper-skills)
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
 - [appierun/appie-mcp](#appierun--appie-mcp)
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [bitwize-music-studio/claude-ai-music-skills](#bitwize-music-studio--claude-ai-music-skills)
 - [coreyhaines31/marketingskills](#coreyhaines31--marketingskills)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
 - [fal-ai-community/skills](#fal-ai-community--skills)
 - [firecrawl/skills](#firecrawl--skills)
 - [frontmost-ai/aeo-skills](#frontmost-ai--aeo-skills)
@@ -33,16 +35,21 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 - [infrasity-labs/dev-gtm-claude-skills](#infrasity-labs--dev-gtm-claude-skills)
 - [inhouseseo/superseo-skills](#inhouseseo--superseo-skills)
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
+- [JimLiu/baoyu-skills](#jimliu--baoyu-skills)
+- [K-Dense-AI/scientific-agent-skills](#k-dense-ai--scientific-agent-skills)
 - [mailtrap/mailtrap-skills](#mailtrap--mailtrap-skills)
 - [mblode/agent-skills](#mblode--agent-skills)
 - [MelMayssonOwen/agent-skills](#melmayssonowen--agent-skills)
 - [moonlitnayeem/fairvalid-ai](#moonlitnayeem--fairvalid-ai)
 - [nextlevelbuilder/ui-ux-pro-max-skill](#nextlevelbuilder--ui-ux-pro-max-skill)
+- [nexu-io/open-design](#nexu-io--open-design)
+- [nexu-io/openmotion](#nexu-io--openmotion)
 - [nowork-studio/NotFair](#nowork-studio--notfair)
 - [ohad6k/emulo](#ohad6k--emulo)
 - [phuryn/pm-skills](#phuryn--pm-skills)
 - [realkimbarrett/advertising-skills](#realkimbarrett--advertising-skills)
 - [rnthking/redya-skills](#rnthking--redya-skills)
+- [Ryze-AI-Adgent/open-seo-mcp-claude-skills](#ryze-ai-adgent--open-seo-mcp-claude-skills)
 - [sanity-io/agent-toolkit](#sanity-io--agent-toolkit)
 - [sergebulaev/linkedin-skills](#sergebulaev--linkedin-skills)
 - [wondelai/skills](#wondelai--skills)
@@ -115,6 +122,40 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 - **82/100 · B** · [youtube-sponsor-research](https://github.com/aistudio12/socialmediascraper-skills/blob/main/skills/youtube-sponsor-research/SKILL.md): Research sponsorship evidence returned by SocialMediaScraper YouTube video sponsor and metadata operations for a sourced partnership-research list. [Suede](https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/#youtube-sponsor-research)
 - **82/100 · B** · [youtube-video-evidence-brief](https://github.com/aistudio12/socialmediascraper-skills/blob/main/skills/youtube-video-evidence-brief/SKILL.md): Use SocialMediaScraper YouTube search, metadata and available transcripts to create a source-backed research brief for a specific question. [Suede](https://skills.suedeai.ai/directory/aistudio12/socialmediascraper-skills/#youtube-video-evidence-brief)
 
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **93/100 · A** · [access-lifecycle](https://github.com/alirezarezvani/claude-skills/blob/main/ra-qm-team/skills/access-lifecycle/SKILL.md): Use when preparing or running a user access review, checking that leavers lost their access, finding orphaned or ownerless service accounts, answering an auditor's access-control request for SOC 2, ISO 27001, PCI DSS, HIPAA or NIST… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#access-lifecycle)
+- **93/100 · A** · [ad-creative](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/ad-creative/SKILL.md): Use for any ad copy request (RSA headlines, Meta, LinkedIn or TikTok ads, bulk variations), before writing. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#ad-creative)
+- **93/100 · A** · [analytics-tracking](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/analytics-tracking/SKILL.md): Use for any GA4, Google Tag Manager, event-tracking or conversion-tracking setup, audit or broken-event debug, before touching tags. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#analytics-tracking)
+- **93/100 · A** · [campaign-analytics](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/campaign-analytics/SKILL.md): Analyze campaign performance on the user's numbers: ROAS, CPA, ROI, multi-touch attribution and funnel drop-off. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#campaign-analytics)
+- **93/100 · A** · [cmo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cmo-advisor/SKILL.md): Marketing leadership: positioning, product-led vs sales-led vs community-led growth, budget split across channels, marketing team design. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cmo-advisor)
+- **93/100 · A** · [commercial-forecaster](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/commercial-forecaster/SKILL.md): Use when building a bookings, ARR, pipeline or NRR forecast, or a commit, best-case and pipeline board number. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#commercial-forecaster)
+- **93/100 · A** · [copy-editing](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/copy-editing/SKILL.md): Edit, proofread and tighten existing marketing copy in focused passes: clarity, voice, proofreading, specificity, readability and AI tells. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#copy-editing)
+- **93/100 · A** · [copywriting](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/copywriting/SKILL.md): Use for any headline, tagline, CTA, landing, pricing or about-page copy request, before drafting. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#copywriting)
+- **93/100 · A** · [free-tool-strategy](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/free-tool-strategy/SKILL.md): Use when considering a free calculator, grader, checker or generator as a marketing asset, before building it. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#free-tool-strategy)
+- **93/100 · A** · [landing-page-generator](https://github.com/alirezarezvani/claude-skills/blob/main/product-team/skills/landing-page-generator/SKILL.md): Use when asked for a landing, marketing or campaign page as a Next.js TSX component with Tailwind. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#landing-page-generator)
+- **93/100 · A** · [local-seo-manager](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/local-seo-manager/SKILL.md): Use for any local business's Google Business Profile, Maps ranking, service-area pages, citations or review replies, before writing. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#local-seo-manager)
+- **93/100 · A** · [marketing-demand-acquisition](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/marketing-demand-acquisition/SKILL.md): Use when planning demand generation, paid acquisition across Google, LinkedIn and Meta, or a marketing budget, before allocating spend. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#marketing-demand-acquisition)
+- **93/100 · A** · [paid-ads](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/paid-ads/SKILL.md): Use for paid campaign strategy on Google, Meta, LinkedIn or X: structure, targeting, bids, retargeting and budgets. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#paid-ads)
+- **93/100 · A** · [seo-audit](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/seo-audit/SKILL.md): Find why a site is not ranking: technical SEO, on-page issues, meta tags, site health. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#seo-audit)
+- **93/100 · A** · [site-architecture](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/site-architecture/SKILL.md): Use for URL structure, navigation, internal linking, hub pages or orphan pages, or when SEO problems are structural. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#site-architecture)
+- **93/100 · A** · [webinar-marketing](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/webinar-marketing/SKILL.md): Use when planning, promoting or fixing a webinar or virtual event (registrations, show-up, follow-up, conversion). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#webinar-marketing)
+- **93/100 · A** · [x-twitter-growth](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/x-twitter-growth/SKILL.md): Use for growing on X/Twitter: tweets, threads, profile audit, competitors or posting plan. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#x-twitter-growth)
+- **92/100 · A** · [marketing-ideas](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/marketing-ideas/SKILL.md): Use when asked for marketing or growth ideas for a SaaS or software product. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#marketing-ideas)
+- **92/100 · A** · [marketing-ops](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/marketing-ops/SKILL.md): Use when a marketing request spans several skills (a campaign across content, SEO, CRO and channels) or it is unclear which skill fits. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#marketing-ops)
+- **92/100 · A** · [marketing-psychology](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/marketing-psychology/SKILL.md): Apply persuasion and behavioral science ethically to a page, offer or campaign, from 70+ mental models. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#marketing-psychology)
+- **92/100 · A** · [marketing-strategy-pmm](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/marketing-strategy-pmm/SKILL.md): Use for product positioning, ICP, competitive battlecards or a go-to-market plan, before drafting. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#marketing-strategy-pmm)
+- **92/100 · A** · [programmatic-seo](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/programmatic-seo/SKILL.md): Use when building many SEO pages from a template and data (location, integration, comparison or directory pages), before generating them. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#programmatic-seo)
+- **92/100 · A** · [social-media-manager](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/social-media-manager/SKILL.md): Plan social media: strategy, content calendar, community management, follower growth. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#social-media-manager)
+- **91/100 · A** · [business-growth-skills](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/business-growth-skills/SKILL.md): Use when a growth request needs routing between customer-success-manager, sales-engineer, revenue-operations, contract-and-proposal-writer and support-ops. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#business-growth-skills)
+- **91/100 · A** · [marketing-skills](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/marketing-skills/SKILL.md): Use when looking for which of the 44 marketing skills fits a task. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#marketing-skills)
+- **86/100 · B** · [social-media-analyzer](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/social-media-analyzer/SKILL.md): Score social performance: engagement rate, reach, ROI per platform, benchmarks. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#social-media-analyzer)
+- **85/100 · B** · [marketing-context](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/marketing-context/SKILL.md): Use at the start of any marketing project, or when ICP, positioning or brand voice are missing, before other marketing skills. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#marketing-context)
+
 <a id="appierun--appie-mcp"></a>
 
 ## appierun/appie-mcp
@@ -186,6 +227,42 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 - **93/100 · A** · [marketing-psychology](https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-psychology/SKILL.md): When the user wants to apply psychological principles, mental models, or behavioral science to marketing. [Suede](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/#marketing-psychology)
 - **93/100 · A** · [popups](https://github.com/coreyhaines31/marketingskills/blob/main/skills/popups/SKILL.md): When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. [Suede](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/#popups)
 - **93/100 · A** · [signup](https://github.com/coreyhaines31/marketingskills/blob/main/skills/signup/SKILL.md): When the user wants to optimize signup, registration, account creation, or trial activation flows. [Suede](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/#signup)
+
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **93/100 · A** · [content-creator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/content-creator/SKILL.md): Create SEO-optimized marketing content with consistent brand voice. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#content-creator)
+- **93/100 · A** · [copy-editing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/copy-editing/SKILL.md): When the user wants to edit, review, or improve existing marketing copy. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#copy-editing)
+- **93/100 · A** · [copywriting](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/copywriting/SKILL.md): When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#copywriting)
+- **93/100 · A** · [form-cro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/form-cro/SKILL.md): When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, application forms, survey forms, or checkout forms. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#form-cro)
+- **93/100 · A** · [marketing-psychology](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/marketing-psychology/SKILL.md): When the user wants to apply psychological principles, mental models, or behavioral science to marketing. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#marketing-psychology)
+- **93/100 · A** · [meme-factory](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/meme-factory/SKILL.md): Generate memes using the memegen.link API. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#meme-factory)
+- **93/100 · A** · [page-cro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/page-cro/SKILL.md): When the user wants to optimize, improve, or increase conversions on any marketing page — including homepage, landing pages, pricing pages, feature pages, or blog posts. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#page-cro)
+- **93/100 · A** · [popup-cro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/popup-cro/SKILL.md): When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#popup-cro)
+- **93/100 · A** · [seo-audit](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/seo-audit/SKILL.md): When the user wants to audit, review, or diagnose SEO issues on their site. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#seo-audit)
+- **93/100 · A** · [signup-flow-cro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/signup-flow-cro/SKILL.md): When the user wants to optimize signup, registration, account creation, or trial activation flows. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#signup-flow-cro)
+- **92/100 · A** · [astropy](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/astropy/SKILL.md): Comprehensive Python library for astronomy and astrophysics. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#astropy)
+- **91/100 · A** · [seo-optimizer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/seo-optimizer/SKILL.md): Search Engine Optimization specialist for content strategy, technical SEO, keyword research, and ranking improvements. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#seo-optimizer)
+- **91/100 · A** · [seoagent](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/seoagent/SKILL.md): Persistent SEO workflow for Claude Code — run a technical SEO audit, build a hub-and-spoke keyword strategy, write page-type-aware content briefs, and draft SEO-optimized articles, persisting every artifact to a .seoagent/ workspace so… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#seoagent)
+- **86/100 · B** · [competitor-alternatives](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/competitor-alternatives/SKILL.md): When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#competitor-alternatives)
+- **86/100 · B** · [executing-marketing-campaigns](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/executing-marketing-campaigns/SKILL.md): Plans, creates, and optimizes marketing campaigns including content strategy, social media, email, and analytics. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#executing-marketing-campaigns)
+- **86/100 · B** · [free-tool-strategy](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/free-tool-strategy/SKILL.md): When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#free-tool-strategy)
+- **86/100 · B** · [marketing-ideas](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/marketing-ideas/SKILL.md): When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#marketing-ideas)
+- **86/100 · B** · [paid-ads](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/paid-ads/SKILL.md): When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#paid-ads)
+- **86/100 · B** · [programmatic-seo](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/programmatic-seo/SKILL.md): When the user wants to create SEO-driven pages at scale using templates and data. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#programmatic-seo)
+- **86/100 · B** · [schema-markup](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/schema-markup/SKILL.md): When the user wants to add, fix, or optimize schema markup and structured data on their site. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#schema-markup)
+- **86/100 · B** · [seo](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/seo/SKILL.md): Optimize for search engine visibility and ranking. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#seo)
+- **86/100 · B** · [seo-fundamentals](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/seo-fundamentals/SKILL.md): SEO fundamentals, E-E-A-T, Core Web Vitals, and Google algorithm principles. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#seo-fundamentals)
+- **86/100 · B** · [social-content](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/social-content/SKILL.md): When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other platforms. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#social-content)
+- **85/100 · B** · [marketing-demand-acquisition](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/marketing-demand-acquisition/SKILL.md): Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs for Series A+ startups. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#marketing-demand-acquisition)
+- **85/100 · B** · [roier-seo](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/web-development/roier-seo/SKILL.md): Technical SEO auditor and fixer. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#roier-seo)
+- **84/100 · B** · [competitive-ads-extractor](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/competitive-ads-extractor/SKILL.md): Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative approaches are working. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#competitive-ads-extractor)
+- **84/100 · B** · [developer-growth-analysis](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/developer-growth-analysis/SKILL.md): Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and areas for improvement, curates relevant learning resources from HackerNews, and automatically sends a personalized growth report to your… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#developer-growth-analysis)
+- **84/100 · B** · [lead-research-assistant](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/lead-research-assistant/SKILL.md): Identifies high-quality leads for your product or service by analyzing your business, searching for target companies, and providing actionable contact strategies. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#lead-research-assistant)
+- **84/100 · B** · [marketing-strategy-pmm](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/marketing-strategy-pmm/SKILL.md): Product marketing, positioning, GTM strategy, and competitive intelligence. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#marketing-strategy-pmm)
 
 <a id="fal-ai-community--skills"></a>
 
@@ -455,6 +532,26 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 - **97/100 · A** · [Suede Sync Packaging Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-sync-packaging/SKILL.md): Prepare a song for sync review: scene fit, supervisor one-sheet, asset checklist, lyric flags, mood tags, AI disclosure, and open clearance questions. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-sync-packaging)
 - **97/100 · A** · [Suede Visibility Grader Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-visibility-grader/SKILL.md): Grade one public page A-F across findability, first-screen clarity, CTA pull, proof and trust, AI citation readiness, and design signal, with up to five ranked fixes. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-visibility-grader)
 
+<a id="jimliu--baoyu-skills"></a>
+
+## JimLiu/baoyu-skills
+
+[Repository](https://github.com/JimLiu/baoyu-skills) · Publisher: [JimLiu](https://github.com/JimLiu) · [Suede listing](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/)
+
+- **95/100 · A** · [baoyu-danger-x-to-markdown](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-danger-x-to-markdown/SKILL.md): Converts X (Twitter) tweets and articles to markdown with YAML front matter. [Suede](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/#baoyu-danger-x-to-markdown)
+
+<a id="k-dense-ai--scientific-agent-skills"></a>
+
+## K-Dense-AI/scientific-agent-skills
+
+[Repository](https://github.com/K-Dense-AI/scientific-agent-skills) · Publisher: [K-Dense-AI](https://github.com/K-Dense-AI) · [Suede listing](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/)
+
+- **94/100 · A** · [nwb-conversion](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/nwb-conversion/SKILL.md): Converts neuroscience acquisition data to Neurodata Without Borders files with NeuroConv and PyNWB, preserves metadata and timebases, checks evidence-based clock alignment, and produces schema validation, NWB Inspector findings and… [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#nwb-conversion)
+- **94/100 · A** · [vaex](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/vaex/SKILL.md): Processes large tabular scientific datasets with Vaex expressions, filtered views, streamed statistics, binned visualizations, and file conversion. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#vaex)
+- **88/100 · B** · [deeptools](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/deeptools/SKILL.md): NGS analysis toolkit. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#deeptools)
+- **87/100 · B** · [cobrapy](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/cobrapy/SKILL.md): Performs constraint-based metabolic modeling with COBRApy, including FBA, pFBA, FVA, gene knockouts, flux sampling, growth media, production envelopes, gap filling, and SBML model validation for systems biology and metabolic engineering. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#cobrapy)
+- **87/100 · B** · [scanpy](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scanpy/SKILL.md): Performs Scanpy single-cell RNA-seq QC, normalization, HVG selection, PCA/UMAP/t-SNE, clustering, exploratory marker ranking, pseudobulk preparation, visualization, and Seurat or SingleCellExperiment RDS conversion to h5ad. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#scanpy)
+
 <a id="mailtrap--mailtrap-skills"></a>
 
 ## mailtrap/mailtrap-skills
@@ -498,6 +595,38 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 [Repository](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · Publisher: [nextlevelbuilder](https://github.com/nextlevelbuilder) · [Suede listing](https://skills.suedeai.ai/directory/nextlevelbuilder/ui-ux-pro-max-skill/)
 
 - **86/100 · B** · [brand](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/brand/SKILL.md): Brand voice, visual identity, messaging frameworks, asset management, brand consistency. [Suede](https://skills.suedeai.ai/directory/nextlevelbuilder/ui-ux-pro-max-skill/#brand)
+
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **92/100 · A** · [social-media-matrix-tracker-template](https://github.com/nexu-io/open-design/blob/main/design-templates/social-media-matrix-tracker-template/SKILL.md): 社媒矩阵数据追踪面板模板（Social Media Matrix Tracker）。 Use when users ask for a cinematic, data-dense social media analytics dashboard with multi-platform metrics, interactive charts, hover insights, range compare, and dark/light theme switching in… [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#social-media-matrix-tracker-template)
+- **85/100 · B** · [ib-pitch-book](https://github.com/nexu-io/open-design/blob/main/design-templates/ib-pitch-book/SKILL.md): OpenDesign's investor pitch book: market map, moat, unit economics, and the ask — analyst-grade and diligence-ready. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#ib-pitch-book)
+- **85/100 · B** · [simple-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/simple-deck/SKILL.md): OpenDesign's operating review: growth, burn, and the concrete path to sustainability without losing the open ethos. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#simple-deck)
+- **85/100 · B** · [web-prototype](https://github.com/nexu-io/open-design/blob/main/design-templates/web-prototype/SKILL.md): General-purpose desktop web prototype. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#web-prototype)
+- **84/100 · B** · [ad-creative](https://github.com/nexu-io/open-design/blob/main/skills/ad-creative/SKILL.md): Generate and iterate ad creative including headlines, descriptions, and primary text. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#ad-creative)
+- **84/100 · B** · [competitive-ads-extractor](https://github.com/nexu-io/open-design/blob/main/skills/competitive-ads-extractor/SKILL.md): Extract and analyze competitors' ads from ad libraries to understand messaging and creative approaches that resonate. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#competitive-ads-extractor)
+- **84/100 · B** · [copywriting](https://github.com/nexu-io/open-design/blob/main/skills/copywriting/SKILL.md): Write and rewrite marketing copy for landing pages, homepages, and ads. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#copywriting)
+- **84/100 · B** · [html-ppt-weekly-report](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-weekly-report/SKILL.md): OpenDesign's weekly growth review: stars, installs, activation — the number, the driver, and the recommended move. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-weekly-report)
+- **84/100 · B** · [html-ppt-zhangzara-coral](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-coral/SKILL.md): OpenDesign's community-growth campaign across GitHub, Discord, and X: the loops, the content calendar, and the pipeline math. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-coral)
+- **84/100 · B** · [screenshots-marketing](https://github.com/nexu-io/open-design/blob/main/skills/screenshots-marketing/SKILL.md): Generate marketing screenshots with Playwright. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#screenshots-marketing)
+- **84/100 · B** · [weekly-update](https://github.com/nexu-io/open-design/blob/main/design-templates/weekly-update/SKILL.md): OpenDesign's weekly metrics standup: this week's numbers, the one anomaly, and the single decision it forces. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#weekly-update)
+
+<a id="nexu-io--openmotion"></a>
+
+## nexu-io/openmotion
+
+[Repository](https://github.com/nexu-io/openmotion) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/openmotion/)
+
+- **95/100 · A** · [openmotion-growth-teardown](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-growth-teardown/SKILL.md): OpenMotion — Reverse-engineer how a company grew and turn it into a sourced growth-map video. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-growth-teardown)
+- **91/100 · A** · [openmotion-editorial-poster](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-editorial-poster/SKILL.md): OpenMotion — Make a calm magazine-style poster with generous white space, one object, a large serif word and small grid type, then animate it as a short series. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-editorial-poster)
+- **91/100 · A** · [openmotion-electric-impact-type](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-electric-impact-type/SKILL.md): OpenMotion — Add electric big-number graphics to a presenter video: deep navy backdrop, giant condensed figures that glow white then red, growth bars and one punchline card. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-electric-impact-type)
+- **91/100 · A** · [openmotion-livestream-clips](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-livestream-clips/SKILL.md): OpenMotion — Cut a recorded livestream sale into short product clips: one product per clip, a real hook first, then proof, the offer and one call to action. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-livestream-clips)
+- **91/100 · A** · [openmotion-paper-collage-explainer](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-paper-collage-explainer/SKILL.md): OpenMotion — Make a narrated explainer or story ad from large paper-cutout collage scenes assembled on the narration beats. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-paper-collage-explainer)
+- **91/100 · A** · [openmotion-splash-float-product](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-splash-float-product/SKILL.md): OpenMotion — Burst a product into a splash with its ingredients — fruit slices, ice, leaves, droplets — that fly out and then hang weightless in layered depth around it. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-splash-float-product)
+- **84/100 · B** · [openmotion-ad-script](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-ad-script/SKILL.md): OpenMotion — Write a short product video script that plays like content rather than an ad: one angle, a concrete hook, the problem, on-screen proof, a payoff and one call to action, each beat mapped to a visual. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-ad-script)
 
 <a id="nowork-studio--notfair"></a>
 
@@ -596,6 +725,16 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 [Repository](https://github.com/rnthking/redya-skills) · Publisher: [rnthking](https://github.com/rnthking) · [Suede listing](https://skills.suedeai.ai/directory/rnthking/redya-skills/)
 
 - **82/100 · B** · [redya-xiaohongshu](https://github.com/rnthking/redya-skills/blob/main/skill/redya-xiaohongshu/SKILL.md): 使用红鸦 API 创作小红书图文、制作 Live 实况图片，或检测和修改文案敏感词；支持商品档案及个人词库。 [Suede](https://skills.suedeai.ai/directory/rnthking/redya-skills/#redya-xiaohongshu)
+
+<a id="ryze-ai-adgent--open-seo-mcp-claude-skills"></a>
+
+## Ryze-AI-Adgent/open-seo-mcp-claude-skills
+
+[Repository](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) · Publisher: [Ryze-AI-Adgent](https://github.com/Ryze-AI-Adgent) · [Suede listing](https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/)
+
+- **93/100 · A** · [content-brief](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/content-brief/SKILL.md): SERP-driven content brief for a target keyword - what ranks, what to cover, headings, questions, internal links from your own data. [Suede](https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/#content-brief)
+- **93/100 · A** · [seo-audit](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/seo-audit/SKILL.md): Full SEO audit of a site from its real Search Console + GA4 data - indexation health, CTR anomalies, decaying pages, striking-distance keywords, quick wins. [Suede](https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/#seo-audit)
+- **93/100 · A** · [seo-vs-ads](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/seo-vs-ads/SKILL.md): Find money leaking between search ads and SEO - queries you pay for while already ranking organically, and paid queries with no organic coverage. [Suede](https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/#seo-vs-ads)
 
 <a id="sanity-io--agent-toolkit"></a>
 

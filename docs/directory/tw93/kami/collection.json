@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "repository": "tw93/Kami",
+  "listing_url": "https://skills.suedeai.ai/directory/tw93/kami/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 1,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "tw93/kami/kami",
+      "name": "kami",
+      "description": "Typeset professional documents with Kami templates: resumes, one-pagers, white papers, letters, portfolios, slide decks, and social media cards. Use when asked to 做 PDF / 排版 / 简历 / 一页纸 / PPT / slides / 小红书配图, or to create a Kami landing page. Not for auditing or restyling an existing product site.",
+      "category": "documents-office",
+      "license": "MIT",
+      "license_url": "https://github.com/tw93/Kami/blob/main/skills/kami/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e2e167c17a0646d49504cb030e044bc6cf659cb0",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-05",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/tw93/Kami/blob/e2e167c17a0646d49504cb030e044bc6cf659cb0/skills/kami/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/tw93/kami/kami/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/tw93/Kami/tree/main/skills/kami",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/tw93/Kami/tree/main/skills/kami",
+        "publisher_setup_url": "https://github.com/tw93/Kami/blob/main/skills/kami/SKILL.md"
+      }
+    }
+  ]
+}

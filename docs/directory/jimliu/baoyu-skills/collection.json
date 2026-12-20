@@ -1,0 +1,1817 @@
+{
+  "schema_version": 1,
+  "repository": "JimLiu/baoyu-skills",
+  "listing_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 17,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "jimliu/baoyu-skills/baoyu-article-illustrator",
+      "name": "baoyu-article-illustrator",
+      "description": "Analyzes article structure, identifies positions requiring visual aids, generates illustrations with Type × Style × Palette three-dimension approach. Use when user asks to \"illustrate article\", \"add images\", \"generate images for article\", or \"为文章配图\".",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-article-illustrator/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-article-illustrator/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-article-illustrator",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-article-illustrator",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-article-illustrator/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-comic",
+      "name": "baoyu-comic",
+      "description": "Knowledge comic creator supporting multiple art styles and tones. Creates original educational comics with detailed panel layouts and batch-capable image generation. Use when user asks to create \"知识漫画\", \"教育漫画\", \"biography comic\", \"tutorial comic\", or \"Logicomix-style comic\".",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-comic/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-comic/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-comic",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-comic",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-comic/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-compress-image",
+      "name": "baoyu-compress-image",
+      "description": "Compresses images to WebP (default) or PNG with automatic tool selection. Use when user asks to \"compress image\", \"optimize image\", \"convert to webp\", or reduce image file size.",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-compress-image/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-compress-image/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-compress-image",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-compress-image",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-compress-image/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-cover-image",
+      "name": "baoyu-cover-image",
+      "description": "Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles. Supports cinematic (2.35:1), widescreen (16:9), and square (1:1) aspects. Use when user asks to \"generate cover image\", \"create article cover\", or \"make cover\".",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-cover-image/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-cover-image/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-cover-image",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-cover-image",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-cover-image/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-danger-gemini-web",
+      "name": "baoyu-danger-gemini-web",
+      "description": "Generates images and text via reverse-engineered Gemini Web API. Supports text generation, image generation from prompts, reference images for vision input, and multi-turn conversations. Use when other skills need image generation backend, or when user requests \"generate image with Gemini\", \"Gemini text generation\", or needs vision-capable AI generation.",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-danger-gemini-web/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-danger-gemini-web/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-danger-gemini-web",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-danger-gemini-web",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-danger-gemini-web/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-danger-x-to-markdown",
+      "name": "baoyu-danger-x-to-markdown",
+      "description": "Converts X (Twitter) tweets and articles to markdown with YAML front matter. Uses reverse-engineered API requiring user consent. Use when user mentions \"X to markdown\", \"tweet to markdown\", \"save tweet\", or provides x.com/twitter.com URLs for conversion.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-danger-x-to-markdown/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-danger-x-to-markdown/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-danger-x-to-markdown",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-danger-x-to-markdown",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-danger-x-to-markdown/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-diagram",
+      "name": "baoyu-diagram",
+      "description": "Create professional diagrams with configurable dark/light theme via CSS custom properties. Use this skill whenever the user asks for any kind of technical or conceptual diagram, visualization of a system, process flow, data flow, component relationship, network topology, decision tree, org chart, state machine, or any visual representation of structure/logic/process. Also trigger when the user says \"画个图\" \"画一个架构图\" \"diagram\" \"flowchart\" \"sequence diagram\" \"draw me a ...\" or uploads content and asks to visualize it. Outputs a dark-theme SVG, a light-theme SVG, and a @2x PNG of each.",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-diagram/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-diagram/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-diagram",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-diagram",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-diagram/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-electron-extract",
+      "name": "baoyu-electron-extract",
+      "description": "Extracts resources and JavaScript from any installed Electron app (`.asar` bundle), restoring original sources from `.js.map` files when available or formatting minified code with Prettier otherwise. Use when user wants to \"extract Electron app\", \"decompile Electron\", \"get the source code of <app>\", \"inspect app.asar\", \"看 Electron 应用源码\", \"提取 .asar\", or asks how a desktop Electron app is built. Skips `node_modules` and supports both macOS and Windows.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-electron-extract/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-electron-extract/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-electron-extract",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-electron-extract",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-electron-extract/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-format-markdown",
+      "name": "baoyu-format-markdown",
+      "description": "Formats plain text or markdown files with frontmatter, titles, summaries, headings, bold, lists, and code blocks. Use when user asks to \"format markdown\", \"beautify article\", \"add formatting\", or improve article layout. Outputs to {filename}-formatted.md.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-format-markdown/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-format-markdown/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-format-markdown",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-format-markdown",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-format-markdown/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-image-gen",
+      "name": "baoyu-image-gen",
+      "description": "AI image generation with OpenAI GPT Image 2.5, Azure OpenAI, Google, OpenRouter, DashScope, Z.AI GLM-Image, MiniMax, Jimeng, Seedream, Replicate and Agnes APIs. Supports text-to-image, reference images, aspect ratios, and batch generation from saved prompt files. Sequential by default; use batch parallel generation when the user already has multiple prompts or wants stable multi-image throughput. Use when user asks to generate, create, or draw images.",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-image-gen/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-image-gen/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-image-gen",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-image-gen",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-image-gen/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-infographic",
+      "name": "baoyu-infographic",
+      "description": "Generate professional infographics with 21 layout types and 22 visual styles. Analyzes content, recommends layout×style combinations, and generates publication-ready infographics. Use when user asks to create \"infographic\", \"信息图\", \"visual summary\", \"可视化\", or \"高密度信息大图\".",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-infographic/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-infographic/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-infographic",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-infographic",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-infographic/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-markdown-to-html",
+      "name": "baoyu-markdown-to-html",
+      "description": "Converts Markdown to styled HTML with WeChat-compatible themes. Supports code highlighting, math, Mermaid (rendered to PNG via headless Chrome), PlantUML, footnotes, alerts, infographics, and optional bottom citations for external links. Use when user asks for \"markdown to html\", \"convert md to html\", \"md 转 html\", \"微信外链转底部引用\", or needs styled HTML output from markdown.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-markdown-to-html/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-markdown-to-html/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-markdown-to-html",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-markdown-to-html",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-markdown-to-html/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-podcast-summary",
+      "name": "baoyu-podcast-summary",
+      "description": "Summarizes podcasts, interviews, panels, and other conversation transcripts into an objective, reader-first summary written in the user's preferred language. Leads with the few takeaways worth keeping, retells them faithfully with clear speaker attribution, and adds no opinions of its own. Accepts a pasted transcript, a transcript file, or a YouTube URL (transcript fetched through baoyu-youtube-transcript), infers unnamed speakers from context, and uses web search to verify names and supply background. Use when the user provides a transcript or a podcast/interview link and asks to \"summarize this podcast\", \"podcast summary\", \"interview summary\", \"key takeaways\", \"总结播客\", \"播客总结\", \"访谈总结\", \"总结一下这期播客\", \"总结这个访谈\", or shares a YouTube interview and wants a written summary rather than the raw transcript.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-podcast-summary/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-podcast-summary/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-podcast-summary",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-podcast-summary",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-podcast-summary/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-post-to-x",
+      "name": "baoyu-post-to-x",
+      "description": "Posts content and articles to X (Twitter). Supports regular posts with images/videos and X Articles (long-form Markdown). In Codex, honor explicit requests for the Codex Chrome plugin/@chrome by using the Chrome Extension workflow; otherwise use Chrome Computer Use when available and fall back to real Chrome CDP scripts only when allowed. Use when user asks to \"post to X\", \"tweet\", \"publish to Twitter\", or \"share on X\".",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-post-to-x/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-post-to-x/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-post-to-x",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-post-to-x",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-post-to-x/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-slide-deck",
+      "name": "baoyu-slide-deck",
+      "description": "Generates professional slide deck images from content. Creates outlines with style instructions, then generates individual slide images. Use when user asks to \"create slides\", \"make a presentation\", \"generate deck\", \"slide deck\", or \"PPT\".",
+      "category": "documents-office",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-slide-deck/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-slide-deck/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-slide-deck",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-slide-deck",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-slide-deck/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-url-to-markdown",
+      "name": "baoyu-url-to-markdown",
+      "description": "Fetch any URL and convert to markdown using baoyu-fetch CLI (Chrome CDP with site-specific adapters). Built-in adapters for X/Twitter, YouTube transcripts, Hacker News threads, and generic pages via Defuddle. Handles login/CAPTCHA via interaction wait modes. Use when user wants to save a webpage as markdown.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-url-to-markdown/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-url-to-markdown/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-url-to-markdown",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-url-to-markdown",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-url-to-markdown/SKILL.md"
+      }
+    },
+    {
+      "id": "jimliu/baoyu-skills/baoyu-youtube-transcript",
+      "name": "baoyu-youtube-transcript",
+      "description": "Downloads YouTube video transcripts/subtitles and cover images by URL or video ID. Supports multiple languages, translation, chapters, and speaker identification. Caches raw data for fast re-formatting. Use when user asks to \"get YouTube transcript\", \"download subtitles\", \"get captions\", \"YouTube字幕\", \"YouTube封面\", \"视频封面\", \"video thumbnail\", \"video cover image\", or provides a YouTube URL and wants the transcript/subtitle text or cover image extracted.",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-youtube-transcript/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jimliu/baoyu-skills/baoyu-youtube-transcript/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-youtube-transcript",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-youtube-transcript",
+        "publisher_setup_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-youtube-transcript/SKILL.md"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1711 @@
+{
+  "schema_version": 1,
+  "repository": "CherryHQ/cherry-studio",
+  "listing_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 16,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "cherryhq/cherry-studio/cherry-browser",
+      "name": "cherry-browser",
+      "description": "Control the user's visible Agent browser: navigate, click, type, screenshot, debug. Needs the Browser setting.",
+      "category": "testing-qa",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/skills/cherry-browser/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/cherry-browser/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/skills/cherry-browser",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/skills/cherry-browser",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/skills/cherry-browser/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/cherry-computer",
+      "name": "cherry-computer",
+      "description": "Drive native apps via Computer Use: locate controls, inspect, type, click and verify. Requires OS permission.",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/skills/cherry-computer/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/cherry-computer/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/skills/cherry-computer",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/skills/cherry-computer",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/skills/cherry-computer/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/cherry-tool-guide",
+      "name": "cherry-tool-guide",
+      "description": "Cherry tool routing: bun, uv, rg, knowledge, memory, schedules, skills, MCP, web. Read before shell workarounds.",
+      "category": "ai-agents-llm",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/skills/cherry-tool-guide/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/cherry-tool-guide/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/skills/cherry-tool-guide",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/skills/cherry-tool-guide",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/skills/cherry-tool-guide/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/code-mate-antigravity",
+      "name": "code-mate-antigravity",
+      "description": "Run Antigravity CLI non-interactively for coding tasks. Use when the user asks to delegate work to Antigravity.",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/code-cli-skills/code-mate-antigravity/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/code-mate-antigravity/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-antigravity",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-antigravity",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-antigravity/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/code-mate-deepseek-harness",
+      "name": "code-mate-deepseek-harness",
+      "description": "Run DeepSeek Harness non-interactively for coding tasks. Use when the user asks to delegate work to it.",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/code-cli-skills/code-mate-deepseek-harness/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/code-mate-deepseek-harness/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-deepseek-harness",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-deepseek-harness",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-deepseek-harness/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/code-mate-github-copilot",
+      "name": "code-mate-github-copilot",
+      "description": "Run GitHub Copilot CLI non-interactively for coding tasks. Use when the user asks to delegate work to Copilot.",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/code-cli-skills/code-mate-github-copilot/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/code-mate-github-copilot/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-github-copilot",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-github-copilot",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-github-copilot/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/code-mate-hermes",
+      "name": "code-mate-hermes",
+      "description": "Run Hermes Agent non-interactively for local coding tasks. Use when the user asks to delegate work to Hermes.",
+      "category": "ai-agents-llm",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/code-cli-skills/code-mate-hermes/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/code-mate-hermes/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-hermes",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-hermes",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-hermes/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/code-mate-kimi-code",
+      "name": "code-mate-kimi-code",
+      "description": "Run Kimi Code non-interactively for coding tasks. Use when the user asks to delegate work to Kimi Code.",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/code-cli-skills/code-mate-kimi-code/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/code-mate-kimi-code/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-kimi-code",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-kimi-code",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-kimi-code/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/code-mate-minimax-code",
+      "name": "code-mate-minimax-code",
+      "description": "Run MiniMax Code non-interactively for coding tasks. Use when the user asks to delegate work to MiniMax Code.",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/code-cli-skills/code-mate-minimax-code/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/code-mate-minimax-code/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-minimax-code",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-minimax-code",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-minimax-code/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/code-mate-omp",
+      "name": "code-mate-omp",
+      "description": "Run OMP non-interactively for repository tasks. Use when the user asks to delegate analysis or implementation to OMP.",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/code-cli-skills/code-mate-omp/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/code-mate-omp/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-omp",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-omp",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-omp/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/code-mate-openclaw",
+      "name": "code-mate-openclaw",
+      "description": "Run the local OpenClaw agent non-interactively. Use when the user asks to delegate a bounded task to OpenClaw.",
+      "category": "ai-agents-llm",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/code-cli-skills/code-mate-openclaw/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/code-mate-openclaw/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-openclaw",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-openclaw",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-openclaw/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/code-mate-pi",
+      "name": "code-mate-pi",
+      "description": "Run Pi non-interactively for repository tasks. Use when the user asks to delegate analysis or implementation to Pi.",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/code-cli-skills/code-mate-pi/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/code-mate-pi/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-pi",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-pi",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-pi/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/code-mate-qoder",
+      "name": "code-mate-qoder",
+      "description": "Run the Qoder CLI non-interactively with structured output. Use when the user asks to delegate a coding task to Qoder.",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/code-cli-skills/code-mate-qoder/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/code-mate-qoder/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-qoder",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-qoder",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-qoder/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/code-mate-qwen-code",
+      "name": "code-mate-qwen-code",
+      "description": "Run Qwen Code non-interactively for coding tasks. Use when the user asks to delegate work to Qwen Code.",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/code-cli-skills/code-mate-qwen-code/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/code-mate-qwen-code/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-qwen-code",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/code-cli-skills/code-mate-qwen-code",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-qwen-code/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/find-skills",
+      "name": "find-skills",
+      "description": "Find and install agent skills when the user asks for a capability that may already exist as a skill.",
+      "category": "ai-agents-llm",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/skills/find-skills/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/find-skills/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/skills/find-skills",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/skills/find-skills",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/skills/find-skills/SKILL.md"
+      }
+    },
+    {
+      "id": "cherryhq/cherry-studio/office-transform",
+      "name": "office-transform",
+      "description": "Extract or edit a selection from xlsx, docx, pdf, or pptx into a new file; the source is never modified.",
+      "category": "documents-office",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5f55838af29a9f6301598ac469beea8c85208142",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/CherryHQ/cherry-studio/blob/5f55838af29a9f6301598ac469beea8c85208142/resources/skills/office-transform/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/cherryhq/cherry-studio/office-transform/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/CherryHQ/cherry-studio/tree/main/resources/skills/office-transform",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/CherryHQ/cherry-studio/tree/main/resources/skills/office-transform",
+        "publisher_setup_url": "https://github.com/CherryHQ/cherry-studio/blob/main/resources/skills/office-transform/SKILL.md"
+      }
+    }
+  ]
+}

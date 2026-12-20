@@ -1,0 +1,969 @@
+{
+  "schema_version": 1,
+  "repository": "KnowifyLab/Understand-Anything",
+  "listing_url": "https://skills.suedeai.ai/directory/knowifylab/understand-anything/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 9,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "knowifylab/understand-anything/understand-chat",
+      "name": "understand-chat",
+      "description": "Use when you need to ask questions about a codebase or understand code using a knowledge graph",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a8e7295a024648a918c4b6da1e3baed26c7d1a77",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/KnowifyLab/Understand-Anything/blob/a8e7295a024648a918c4b6da1e3baed26c7d1a77/understand-anything-plugin/skills/understand-chat/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/knowifylab/understand-anything/understand-chat/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-chat",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-chat",
+        "publisher_setup_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-chat/SKILL.md"
+      }
+    },
+    {
+      "id": "knowifylab/understand-anything/understand-dashboard",
+      "name": "understand-dashboard",
+      "description": "Launch the interactive web dashboard to visualize a codebase's knowledge graph",
+      "category": "data-databases",
+      "license": "MIT",
+      "license_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a8e7295a024648a918c4b6da1e3baed26c7d1a77",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/KnowifyLab/Understand-Anything/blob/a8e7295a024648a918c4b6da1e3baed26c7d1a77/understand-anything-plugin/skills/understand-dashboard/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/knowifylab/understand-anything/understand-dashboard/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-dashboard",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-dashboard",
+        "publisher_setup_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md"
+      }
+    },
+    {
+      "id": "knowifylab/understand-anything/understand-diff",
+      "name": "understand-diff",
+      "description": "Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a8e7295a024648a918c4b6da1e3baed26c7d1a77",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/KnowifyLab/Understand-Anything/blob/a8e7295a024648a918c4b6da1e3baed26c7d1a77/understand-anything-plugin/skills/understand-diff/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/knowifylab/understand-anything/understand-diff/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-diff",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-diff",
+        "publisher_setup_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-diff/SKILL.md"
+      }
+    },
+    {
+      "id": "knowifylab/understand-anything/understand-domain",
+      "name": "understand-domain",
+      "description": "Extract business domain knowledge from a codebase and generate an interactive domain flow graph. Works standalone (lightweight scan) or derives from an existing /understand knowledge graph.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a8e7295a024648a918c4b6da1e3baed26c7d1a77",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/KnowifyLab/Understand-Anything/blob/a8e7295a024648a918c4b6da1e3baed26c7d1a77/understand-anything-plugin/skills/understand-domain/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/knowifylab/understand-anything/understand-domain/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-domain",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-domain",
+        "publisher_setup_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-domain/SKILL.md"
+      }
+    },
+    {
+      "id": "knowifylab/understand-anything/understand-explain",
+      "name": "understand-explain",
+      "description": "Use when you need a deep-dive explanation of a file, function, module, business flow, knowledge article, or design component",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a8e7295a024648a918c4b6da1e3baed26c7d1a77",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/KnowifyLab/Understand-Anything/blob/a8e7295a024648a918c4b6da1e3baed26c7d1a77/understand-anything-plugin/skills/understand-explain/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/knowifylab/understand-anything/understand-explain/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-explain",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-explain",
+        "publisher_setup_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-explain/SKILL.md"
+      }
+    },
+    {
+      "id": "knowifylab/understand-anything/understand-figma",
+      "name": "understand-figma",
+      "description": "Analyze a Figma file via the Figma REST API and generate an interactive design knowledge graph (pages, screens, components, component sets, instances, design tokens) with a kind:\"design\" dashboard.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a8e7295a024648a918c4b6da1e3baed26c7d1a77",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/KnowifyLab/Understand-Anything/blob/a8e7295a024648a918c4b6da1e3baed26c7d1a77/understand-anything-plugin/skills/understand-figma/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/knowifylab/understand-anything/understand-figma/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-figma",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-figma",
+        "publisher_setup_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-figma/SKILL.md"
+      }
+    },
+    {
+      "id": "knowifylab/understand-anything/understand-knowledge",
+      "name": "understand-knowledge",
+      "description": "Analyze a Karpathy-pattern LLM wiki knowledge base and generate an interactive knowledge graph with entity extraction, implicit relationships, and topic clustering.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a8e7295a024648a918c4b6da1e3baed26c7d1a77",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/KnowifyLab/Understand-Anything/blob/a8e7295a024648a918c4b6da1e3baed26c7d1a77/understand-anything-plugin/skills/understand-knowledge/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/knowifylab/understand-anything/understand-knowledge/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-knowledge",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-knowledge",
+        "publisher_setup_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-knowledge/SKILL.md"
+      }
+    },
+    {
+      "id": "knowifylab/understand-anything/understand-onboard",
+      "name": "understand-onboard",
+      "description": "Use when you need to generate an onboarding guide for new team members joining a project",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a8e7295a024648a918c4b6da1e3baed26c7d1a77",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/KnowifyLab/Understand-Anything/blob/a8e7295a024648a918c4b6da1e3baed26c7d1a77/understand-anything-plugin/skills/understand-onboard/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/knowifylab/understand-anything/understand-onboard/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-onboard",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-onboard",
+        "publisher_setup_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-onboard/SKILL.md"
+      }
+    },
+    {
+      "id": "knowifylab/understand-anything/understand-publish",
+      "name": "understand-publish",
+      "description": "Publish the project's knowledge graph to Understand Anything Cloud to share it with a team or publicly",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a8e7295a024648a918c4b6da1e3baed26c7d1a77",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/KnowifyLab/Understand-Anything/blob/a8e7295a024648a918c4b6da1e3baed26c7d1a77/understand-anything-plugin/skills/understand-publish/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/knowifylab/understand-anything/understand-publish/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-publish",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-publish",
+        "publisher_setup_url": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-publish/SKILL.md"
+      }
+    }
+  ]
+}

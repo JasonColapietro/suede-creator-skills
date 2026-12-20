@@ -6,7 +6,7 @@
 
 Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an agent the libraries and procedures to read, create and edit office documents that open cleanly in the apps people use.
 
-**55 accepted skills · 22 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**203 accepted skills · 40 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=documents-office&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -15,8 +15,12 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 <details>
 <summary>Browse publishers in this category</summary>
 
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
+- [anbeime/skill](#anbeime--skill)
 - [anthropics/claude-plugins-official](#anthropics--claude-plugins-official)
 - [anthropics/skills](#anthropics--skills)
+- [CherryHQ/cherry-studio](#cherryhq--cherry-studio)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
 - [firecrawl/skills](#firecrawl--skills)
 - [garrytan/gstack](#garrytan--gstack)
 - [getsentry/skills](#getsentry--skills)
@@ -24,21 +28,62 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 - [googleworkspace/cli](#googleworkspace--cli)
 - [gooseworks-ai/goose-skills](#gooseworks-ai--goose-skills)
 - [infrasity-labs/dev-gtm-claude-skills](#infrasity-labs--dev-gtm-claude-skills)
+- [Jakeschincariol/day-trader-skill](#jakeschincariol--day-trader-skill)
+- [JimLiu/baoyu-skills](#jimliu--baoyu-skills)
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
+- [K-Dense-AI/scientific-agent-skills](#k-dense-ai--scientific-agent-skills)
 - [mattpocock/skills](#mattpocock--skills)
 - [mblode/agent-skills](#mblode--agent-skills)
 - [MiniMax-AI/skills](#minimax-ai--skills)
 - [nextlevelbuilder/ui-ux-pro-max-skill](#nextlevelbuilder--ui-ux-pro-max-skill)
+- [nexu-io/open-design](#nexu-io--open-design)
+- [nexu-io/openmotion](#nexu-io--openmotion)
+- [oleenwang/docsmith-skills](#oleenwang--docsmith-skills)
 - [openai/skills](#openai--skills)
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
+- [paperclipai/paperclip](#paperclipai--paperclip)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [PSPDFKit-labs/nutrient-agent-skill](#pspdfkit-labs--nutrient-agent-skill)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
+- [taskade/skills](#taskade--skills)
+- [thedesignproject/agent-skills](#thedesignproject--agent-skills)
+- [thedotmack/claude-mem](#thedotmack--claude-mem)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
+- [tw93/Kami](#tw93--kami)
+- [wanshuiyin/Auto-claude-code-research-in-sleep](#wanshuiyin--auto-claude-code-research-in-sleep)
+- [wshobson/agents](#wshobson--agents)
+- [Yuan1z0825/nature-skills](#yuan1z0825--nature-skills)
 - [zarazhangrui/frontend-slides](#zarazhangrui--frontend-slides)
 
 </details>
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **95/100 · A** · [grants](https://github.com/alirezarezvani/claude-skills/blob/main/research/grants/skills/grants/SKILL.md): Use for any NIH funding question ('find grants for my research', 'which NIH institute'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#grants)
+- **95/100 · A** · [session-handoff](https://github.com/alirezarezvani/claude-skills/blob/main/productivity/handoff/skills/session-handoff/SKILL.md): Write a handoff document so a fresh session or another agent can pick up exactly where this one left off: goal, current state, decisions, next steps and the skills to load, referencing existing files instead of copying them, with… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#session-handoff)
+- **93/100 · A** · [book-to-skill](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/book-to-skill/skills/book-to-skill/SKILL.md): Use when turning a book, docs folder or spec collection (PDF, EPUB, DOCX, HTML, Markdown) into an agent skill, before summarizing it by hand. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#book-to-skill)
+- **93/100 · A** · [litreview](https://github.com/alirezarezvani/claude-skills/blob/main/research/litreview/skills/litreview/SKILL.md): Use when starting a literature review or a literature-based project. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#litreview)
+- **93/100 · A** · [markdown-html-orchestrator](https://github.com/alirezarezvani/claude-skills/blob/main/markdown-html/skills/markdown-html-orchestrator/SKILL.md): Use when the user wants a markdown file turned into a single-file interactive HTML page (document, code review or slide deck). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#markdown-html-orchestrator)
+- **93/100 · A** · [md-slides](https://github.com/alirezarezvani/claude-skills/blob/main/markdown-html/skills/md-slides/SKILL.md): Turn a markdown file into a single-file HTML slide deck with keyboard navigation, presenter notes and print-to-PDF. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#md-slides)
+- **93/100 · A** · [patent](https://github.com/alirezarezvani/claude-skills/blob/main/research/patent/skills/patent/SKILL.md): Use for prior-art search, freedom-to-operate, patent landscape, acquisition diligence or litigation prior art. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#patent)
+- **93/100 · A** · [syllabus](https://github.com/alirezarezvani/claude-skills/blob/main/research/syllabus/skills/syllabus/SKILL.md): Use when the user shares a course syllabus or outline and wants supplementary readings. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#syllabus)
+- **92/100 · A** · [deepread](https://github.com/alirezarezvani/claude-skills/blob/main/research/deepread/SKILL.md): Use when the user asks to deeply read a book, article, PDF, or document set; extract claims and evidence; build a knowledge map; or learn through Feynman explanation and recall. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#deepread)
+- **92/100 · A** · [popup-cro](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/popup-cro/SKILL.md): Use when creating or fixing a popup, modal, exit-intent, slide-in or banner meant to convert. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#popup-cro)
+
+<a id="anbeime--skill"></a>
+
+## anbeime/skill
+
+[Repository](https://github.com/anbeime/skill) · Publisher: [anbeime](https://github.com/anbeime) · [Suede listing](https://skills.suedeai.ai/directory/anbeime/skill/)
+
+- **91/100 · A** · [convert-documents-to-markdown](https://github.com/anbeime/skill/blob/main/skills/convert-documents-to-markdown/convert-documents-to-markdown/SKILL.md): Convert Word (.doc, .docx), PowerPoint (.ppt, .pptx), Excel (.xls, .xlsx), OpenDocument (.odt, .ods, .odp), RTF, EPUB, CSV, and PDF files to GitHub-Flavored Markdown. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#convert-documents-to-markdown) · License: CC-BY-NC-4.0 (review terms)
+- **84/100 · B** · [cli-anything-anygen](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-anygen/SKILL.md): Command-line interface for Anygen - A stateful command-line interface for AnyGen OpenAPI — generate professional slides, documents, webs... [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-anygen)
+- **84/100 · B** · [cli-anything-freecad](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-freecad/SKILL.md): Complete CLI harness for FreeCAD parametric 3D CAD modeler (258 commands). [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-freecad)
 
 <a id="anthropics--claude-plugins-official"></a>
 
@@ -58,6 +103,45 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 - **94/100 · A** · [pptx](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md): Creates, reads, edits, and combines PowerPoint decks and templates, including speaker notes, comments, and layouts, for any task involving a .pptx or .potx file. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/pptx/) · License: Proprietary (review terms)
 - **94/100 · A** · [xlsx](https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md): Opens, edits, creates, and converts spreadsheet files such as .xlsx and .csv, including formulas, formatting, charts, and cleaning messy tabular data. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/xlsx/) · License: Proprietary (review terms)
 - **92/100 · A** · [pdf](https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md): Handles PDF tasks including extracting text and tables, merging, splitting, watermarking, creating PDFs, filling forms, extracting images, and running OCR on scanned files. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/pdf/) · License: Proprietary (review terms)
+
+<a id="cherryhq--cherry-studio"></a>
+
+## CherryHQ/cherry-studio
+
+[Repository](https://github.com/CherryHQ/cherry-studio) · Publisher: [CherryHQ](https://github.com/CherryHQ) · [Suede listing](https://skills.suedeai.ai/directory/cherryhq/cherry-studio/)
+
+- **86/100 · B** · [office-transform](https://github.com/CherryHQ/cherry-studio/blob/main/resources/skills/office-transform/SKILL.md): Extract or edit a selection from xlsx, docx, pdf, or pptx into a new file; the source is never modified. [Suede](https://skills.suedeai.ai/directory/cherryhq/cherry-studio/#office-transform)
+
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **94/100 · A** · [marp-slide](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/marp-slide/SKILL.md): Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tech, business). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#marp-slide)
+- **94/100 · A** · [pptx](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/document-processing/pptx/SKILL.md): Use this skill any time a .pptx file is involved in any way — as input, output, or both. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pptx) · License: All rights reserved (review terms)
+- **94/100 · A** · [xlsx](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/document-processing/xlsx/SKILL.md): Use this skill any time a spreadsheet file is the primary input or output. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#xlsx) · License: All rights reserved (review terms)
+- **93/100 · A** · [doc-chaser-lite](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/doc-chaser-lite/SKILL.md): Free lite skill — drafts one friendly (level-1) client document-request email for a single tax client from a short brief plus the practice profile. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#doc-chaser-lite)
+- **93/100 · A** · [paper-2-web](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/paper-2-web/SKILL.md): This skill should be used when converting academic papers into promotional and presentation formats including interactive websites (Paper2Web), presentation videos (Paper2Video), and conference posters (Paper2Poster). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#paper-2-web)
+- **92/100 · A** · [doc](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/document-processing/doc/SKILL.md): Use when the task involves reading, creating, or editing \`.docx\` documents, especially when formatting or layout fidelity matters; prefer \`python-docx\` plus the bundled \`scripts/render\_docx.py\` for visual checks. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#doc)
+- **92/100 · A** · [mechanistic-interpretability-saelens](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens/SKILL.md): Provides guidance for training and analyzing Sparse Autoencoders (SAEs) using SAELens to decompose neural network activations into interpretable features. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#mechanistic-interpretability-saelens)
+- **92/100 · A** · [patentfig](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/patentfig/SKILL.md): Generate patent-office-compliant figures via the PatentFig AI API — patent line art from text (PNG or SVG), vectorize drawings to SVG/DXF/vector PDF, AI-upscale images, and convert to filing-ready TIFF/PDF/PNG. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#patentfig)
+- **92/100 · A** · [pathml](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/pathml/SKILL.md): Computational pathology toolkit for analyzing whole-slide images (WSI) and multiparametric imaging data. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pathml)
+- **92/100 · A** · [pdf](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/document-processing/pdf/SKILL.md): Use this skill whenever the user wants to do anything with PDF files. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pdf) · License: All rights reserved (review terms)
+- **92/100 · A** · [pdf-processing-pro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/document-processing/pdf-processing-pro/SKILL.md): Production-ready PDF processing with forms, tables, OCR, validation, and batch operations. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pdf-processing-pro)
+- **92/100 · A** · [plotly](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/plotly/SKILL.md): Interactive scientific and statistical data visualization library for Python. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#plotly)
+- **92/100 · A** · [spreadsheet](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/document-processing/spreadsheet/SKILL.md): Use when tasks involve creating, editing, analyzing, or formatting spreadsheets (\`.xlsx\`, \`.csv\`, \`.tsv\`) using Python (\`openpyxl\`, \`pandas\`), especially when formulas, references, and formatting need to be preserved and verified. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#spreadsheet)
+- **92/100 · A** · [swarmvault](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/swarmvault/SKILL.md): Use SwarmVault when the user needs a local-first knowledge vault that writes durable markdown, graph, search, dashboard, review, and MCP artifacts to disk from books, notes, transcripts, exports, datasets, slide decks, files, URLs,… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#swarmvault)
+- **91/100 · A** · [doc-coauthoring](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/doc-coauthoring/SKILL.md): Guide users through a structured workflow for co-authoring documentation. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#doc-coauthoring)
+- **91/100 · A** · [excel-analysis](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/excel-analysis/SKILL.md): Analyze Excel spreadsheets, create pivot tables, generate charts, and perform data analysis. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#excel-analysis)
+- **91/100 · A** · [pdf-fill-studio](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/document-processing/pdf-fill-studio/SKILL.md): Fill any PDF locally and place each value precisely in a visual editor. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pdf-fill-studio)
+- **90/100 · A** · [docx](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/document-processing/docx/SKILL.md): Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#docx) · License: All rights reserved (review terms)
+- **87/100 · B** · [markitdown](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/markitdown/SKILL.md): Convert files and office documents to Markdown. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#markitdown)
+- **87/100 · B** · [scientific-slides](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/scientific-slides/SKILL.md): Build slide decks and presentations for research talks. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#scientific-slides)
+- **86/100 · B** · [ceo-advisor](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/ceo-advisor/SKILL.md): Executive leadership guidance for strategic decision-making, organizational development, and stakeholder management. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#ceo-advisor)
+- **86/100 · B** · [matplotlib](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/matplotlib/SKILL.md): Foundational plotting library. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#matplotlib)
+- **84/100 · B** · [raffle-winner-picker](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/raffle-winner-picker/SKILL.md): Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#raffle-winner-picker)
+- **84/100 · B** · [theme-factory](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/theme-factory/SKILL.md): Toolkit for styling artifacts with a theme. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#theme-factory)
 
 <a id="firecrawl--skills"></a>
 
@@ -132,6 +216,22 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 - **82/100 · B** · [presentation-deck](https://github.com/infrasity-labs/dev-gtm-claude-skills/blob/main/product-designers/presentation-deck/SKILL.md): Structure compelling design presentations for stakeholders, reviews, and showcases. [Suede](https://skills.suedeai.ai/directory/infrasity-labs/dev-gtm-claude-skills/#presentation-deck)
 
+<a id="jakeschincariol--day-trader-skill"></a>
+
+## Jakeschincariol/day-trader-skill
+
+[Repository](https://github.com/Jakeschincariol/day-trader-skill) · Publisher: [Jakeschincariol](https://github.com/Jakeschincariol) · [Suede listing](https://skills.suedeai.ai/directory/jakeschincariol/day-trader-skill/)
+
+- **93/100 · A** · [trader-pelosi](https://github.com/Jakeschincariol/day-trader-skill/blob/main/trader-pelosi/SKILL.md): The Pelosi Tracker. [Suede](https://skills.suedeai.ai/directory/jakeschincariol/day-trader-skill/#trader-pelosi)
+
+<a id="jimliu--baoyu-skills"></a>
+
+## JimLiu/baoyu-skills
+
+[Repository](https://github.com/JimLiu/baoyu-skills) · Publisher: [JimLiu](https://github.com/JimLiu) · [Suede listing](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/)
+
+- **95/100 · A** · [baoyu-slide-deck](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-slide-deck/SKILL.md): Generates professional slide deck images from content. [Suede](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/#baoyu-slide-deck)
+
 <a id="k-dense-ai--claude-scientific-skills"></a>
 
 ## K-Dense-AI/claude-scientific-skills
@@ -142,6 +242,24 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 - **88/100 · B** · [pptx-posters](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pptx-posters/SKILL.md): Creates and audits editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content and assets. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#pptx-posters)
 - **88/100 · B** · [scientific-slides](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scientific-slides/SKILL.md): Builds slide decks and presentations for research talks. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#scientific-slides)
 - **87/100 · B** · [markitdown](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/markitdown/SKILL.md): Converts heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#markitdown)
+
+<a id="k-dense-ai--scientific-agent-skills"></a>
+
+## K-Dense-AI/scientific-agent-skills
+
+[Repository](https://github.com/K-Dense-AI/scientific-agent-skills) · Publisher: [K-Dense-AI](https://github.com/K-Dense-AI) · [Suede listing](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/)
+
+- **97/100 · A** · [paper-lookup](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/paper-lookup/SKILL.md): Searches 18 scholarly APIs for papers, preprints, citations, open-access full text, repository records, and journal OA status, and returns results with reproducible provenance. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#paper-lookup)
+- **96/100 · A** · [pathway-enrichment](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pathway-enrichment/SKILL.md): Performs pathway and gene-set enrichment analysis on gene lists or ranked gene data and interprets the results. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#pathway-enrichment)
+- **95/100 · A** · [latex-posters](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/latex-posters/SKILL.md): Creates research posters in LaTeX using beamerposter, tikzposter, or baposter. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#latex-posters)
+- **95/100 · A** · [liteparse](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/liteparse/SKILL.md): Local document and PDF parsing that returns spatial text with bounding boxes. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#liteparse)
+- **95/100 · A** · [literature-review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md): Conducts systematic, scoping, and narrative literature reviews using PubMed, arXiv, bioRxiv, Semantic Scholar, and other appropriate sources. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#literature-review)
+- **95/100 · A** · [pathml](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pathml/SKILL.md): Supports local computational pathology research with PathML: slide loading and tiling, preprocessing and QC, h5path storage, multiplex quantification, spatial graphs, and bounded model inference. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#pathml)
+- **94/100 · A** · [torchdrug](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/torchdrug/SKILL.md): Builds and troubleshoots TorchDrug 0.2.1 workflows for molecular graphs, property prediction, self-supervised pretraining, molecule generation, retrosynthesis, protein representation learning, and knowledge graph reasoning. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#torchdrug)
+- **93/100 · A** · [histolab](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/histolab/SKILL.md): Extracts and preprocesses whole-slide histology image tiles with Histolab. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#histolab)
+- **88/100 · B** · [pptx-posters](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pptx-posters/SKILL.md): Creates and audits editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content and assets. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#pptx-posters)
+- **87/100 · B** · [deepspot-m](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/deepspot-m/SKILL.md): Generates transcriptome-wide virtual spatial transcriptomics from H&amp;E histology with DeepSpot-M. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#deepspot-m)
+- **87/100 · B** · [venue-templates](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/venue-templates/SKILL.md): Prepares journal manuscripts, conference papers, research posters, and grant documents using venue-specific formatting guidance and bundled LaTeX scaffolds. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#venue-templates)
 
 <a id="mattpocock--skills"></a>
 
@@ -183,6 +301,102 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 - **85/100 · B** · [slides](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/slides/SKILL.md): Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. [Suede](https://skills.suedeai.ai/directory/nextlevelbuilder/ui-ux-pro-max-skill/#slides)
 
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **95/100 · A** · [humanize-ppt](https://github.com/nexu-io/open-design/blob/main/plugins/community/humanize-ppt/SKILL.md): A presentation system for agent-made PPTs — born for the talk, not just the template. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#humanize-ppt)
+- **95/100 · A** · [pptx-html-fidelity-audit](https://github.com/nexu-io/open-design/blob/main/skills/pptx-html-fidelity-audit/SKILL.md): Audit a python-pptx export against its source HTML deck, identify layout/content drift (footer overflow, cropped content, missing italic/em, lost styling, off-rhythm spacing), and re-export with strict footer-rail + cursor-flow layout… [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#pptx-html-fidelity-audit)
+- **94/100 · A** · [clinical-case-report](https://github.com/nexu-io/open-design/blob/main/design-templates/clinical-case-report/SKILL.md): Structured medical case presentation for clinical rounds, conferences, and documentation. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#clinical-case-report)
+- **93/100 · A** · [digital-eguide](https://github.com/nexu-io/open-design/blob/main/design-templates/digital-eguide/SKILL.md): A two-spread digital e-guide preview — page 1 is a cover (display title, author, "What's inside" stats, table of contents teaser); page 2 is a spread (lesson body with pull-quote and a step list). [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#digital-eguide)
+- **93/100 · A** · [eng-runbook](https://github.com/nexu-io/open-design/blob/main/design-templates/eng-runbook/SKILL.md): An engineering runbook — service overview, alerts table, dashboards links, common procedures with copy-pasteable commands, on-call rotation, and an incident-response checklist. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#eng-runbook)
+- **92/100 · A** · [digits-fintech-swiss-template](https://github.com/nexu-io/open-design/blob/main/skills/digits-fintech-swiss-template/SKILL.md): Swiss-grid fintech deck template in black / warm paper / neon-lime contrast. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#digits-fintech-swiss-template)
+- **92/100 · A** · [editorial-burgundy-principles-template](https://github.com/nexu-io/open-design/blob/main/skills/editorial-burgundy-principles-template/SKILL.md): Editorial studio deck template in burgundy / blush / muted-gold palette. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#editorial-burgundy-principles-template)
+- **92/100 · A** · [html-ppt-retro-quarterly-review](https://github.com/nexu-io/open-design/blob/main/skills/html-ppt-retro-quarterly-review/SKILL.md): Retro Quarterly Review presentation template in a bold blue + orange editorial language. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-retro-quarterly-review)
+- **92/100 · A** · [swiss-creative-mode-template](https://github.com/nexu-io/open-design/blob/main/skills/swiss-creative-mode-template/SKILL.md): Swiss-inspired creative-mode presentation template skill with bold editorial typography, high-contrast geometric cards, interactive slide navigation, theme switching, hotspot overlays, and palette choreography in a single-file HTML… [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#swiss-creative-mode-template)
+- **92/100 · A** · [swiss-user-research-video-template](https://github.com/nexu-io/open-design/blob/main/skills/swiss-user-research-video-template/SKILL.md): Swiss-style user-research narrative template in warm-paper editorial aesthetics. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#swiss-user-research-video-template)
+- **88/100 · B** · [html-ppt](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt/SKILL.md): For consulting delivery work: turn diagnosis, frameworks, and project work into a client-adoptable action plan. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt)
+- **84/100 · B** · [creative-director](https://github.com/nexu-io/open-design/blob/main/skills/creative-director/SKILL.md): AI creative director with recursive self-assessment: 20+ methodologies (SIT, TRIZ, Bisociation, SCAMPER, Synectics), 3-axis evaluation calibrated against Cannes/D&amp;AD/HumanKind, 5-phase process from brief to presentation. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#creative-director)
+- **84/100 · B** · [deck-open-slide-canvas](https://github.com/nexu-io/open-design/blob/main/skills/deck-open-slide-canvas/SKILL.md): Locked 1920x1080 canvas deck with React component-level free composition, not bound to a fixed template. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#deck-open-slide-canvas)
+- **84/100 · B** · [doc](https://github.com/nexu-io/open-design/blob/main/skills/doc/SKILL.md): Read, create, and edit .docx documents with formatting and layout fidelity via OpenAI's document skill. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#doc)
+- **84/100 · B** · [doc-kami-parchment](https://github.com/nexu-io/open-design/blob/main/skills/doc-kami-parchment/SKILL.md): Warm parchment canvas (#f5f4ed), monochrome ink-blue accent (#1B365D), one serif family, and editorial-grade typography. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#doc-kami-parchment)
+- **84/100 · B** · [docx](https://github.com/nexu-io/open-design/blob/main/skills/docx/SKILL.md): Create, edit, and analyze Word documents with tracked changes, comments, and formatting. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#docx)
+- **84/100 · B** · [frontend-slides](https://github.com/nexu-io/open-design/blob/main/skills/frontend-slides/SKILL.md): Generate animation-rich HTML presentations with visual style previews. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#frontend-slides)
+- **84/100 · B** · [html-ppt-course-module](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-course-module/SKILL.md): A first-30-days onboarding module for new hospitality hires — the behaviors, the practice, the checks, and the manager follow-up. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-course-module)
+- **84/100 · B** · [html-ppt-graphify-dark-graph](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-graphify-dark-graph/SKILL.md): OpenDesign's feature business case for the plugin marketplace: the user pain, options, tradeoffs, and the measure of success. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-graphify-dark-graph)
+- **84/100 · B** · [html-ppt-hermes-cyber-terminal](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-hermes-cyber-terminal/SKILL.md): OpenDesign + BYOK: choosing and wiring your own model, hands-on — cost, quality, and the routing decision. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-hermes-cyber-terminal)
+- **84/100 · B** · [html-ppt-knowledge-arch-blueprint](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-knowledge-arch-blueprint/SKILL.md): OpenDesign's incident retro: the daemon-restart data bug, the root cause, the fix, and the systemic follow-ups. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-knowledge-arch-blueprint)
+- **84/100 · B** · [html-ppt-obsidian-claude-gradient](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-obsidian-claude-gradient/SKILL.md): OpenDesign's enterprise AI-adoption brief: local-first agents at work, the risk controls, the ROI, and the rollout plan. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-obsidian-claude-gradient)
+- **84/100 · B** · [html-ppt-pitch-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-pitch-deck/SKILL.md): OpenDesign's demo-day pitch: hook, traction, moat, and the raise — built to make a partner sit up by page three. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-pitch-deck)
+- **84/100 · B** · [html-ppt-taste-brutalist](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-taste-brutalist/SKILL.md): 16:9 HTML deck in tactical-telemetry / CRT-terminal taste. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-taste-brutalist)
+- **84/100 · B** · [html-ppt-taste-editorial](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-taste-editorial/SKILL.md): 16:9 HTML deck in editorial-minimalist taste. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-taste-editorial)
+- **84/100 · B** · [html-ppt-tech-sharing](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-tech-sharing/SKILL.md): OpenDesign internals: how the agent stream, sandbox, and artifacts work — an engineering deep-dive talk. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-tech-sharing)
+- **84/100 · B** · [html-ppt-testing-safety-alert](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-testing-safety-alert/SKILL.md): A hospital data-governance briefing: patient-data risk, the control framework, accountability, and the approval the board must give. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-testing-safety-alert)
+- **84/100 · B** · [html-ppt-xhs-pastel-card](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-xhs-pastel-card/SKILL.md): A personal manifesto: a year of saying yes — the premise, the scenes, the turn, and the meaning that lands. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-xhs-pastel-card)
+- **84/100 · B** · [html-ppt-xhs-white-editorial](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-xhs-white-editorial/SKILL.md): A staff-engineer promotion packet — scope, the proof moments, the artifacts, and the impact that clears the bar. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-xhs-white-editorial)
+- **84/100 · B** · [html-ppt-zhangzara-8-bit-orbit](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-8-bit-orbit/SKILL.md): A gamer's journey building a retro-arcade collection — the obsession, the hunt, and what the machines came to mean. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-8-bit-orbit)
+- **84/100 · B** · [html-ppt-zhangzara-biennale-yellow](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-biennale-yellow/SKILL.md): A curatorial deck for a contemporary art biennale — the thesis, the rooms, the works, and the visitor journey. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-biennale-yellow)
+- **84/100 · B** · [html-ppt-zhangzara-block-frame](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-block-frame/SKILL.md): Rescuing a messy startup deck into a board-grade system — the diagnosis, the page grammar, and the rebuilt proof pages. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-block-frame)
+- **84/100 · B** · [html-ppt-zhangzara-blue-professional](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-blue-professional/SKILL.md): OpenDesign's QBR for the executive committee: what moved, what stalled, and the resource reallocation ask. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-blue-professional)
+- **84/100 · B** · [html-ppt-zhangzara-bold-poster](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-bold-poster/SKILL.md): OpenDesign's Series A growth story: the traction curve, the expansion motion, and why it's venture-scale. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-bold-poster)
+- **84/100 · B** · [html-ppt-zhangzara-broadside](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-broadside/SKILL.md): OpenDesign's product-launch announcement and press narrative — the headline, the proof points, and the call to action. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-broadside)
+- **84/100 · B** · [html-ppt-zhangzara-capsule](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-capsule/SKILL.md): A year-end self-review for a product manager — the role, the outcomes, the learning, and the ask, all evidence-backed. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-capsule)
+- **84/100 · B** · [html-ppt-zhangzara-cartesian](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-cartesian/SKILL.md): An economics senior thesis on the employment effects of local minimum-wage increases — identification strategy, evidence, and limitations. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-cartesian)
+- **84/100 · B** · [html-ppt-zhangzara-creative-mode](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-creative-mode/SKILL.md): A brand visual-identity system reveal for an outdoor label — logo, color, type, and the rules that keep it consistent. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-creative-mode)
+- **84/100 · B** · [html-ppt-zhangzara-daisy-days](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-daisy-days/SKILL.md): A customer-success workshop onboarding users to a project-management app — the first-value path and the habits that retain. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-daisy-days)
+- **84/100 · B** · [html-ppt-zhangzara-grove](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-grove/SKILL.md): A municipal urban-tree-canopy policy proposal — the public need, the evidence, the options, and the funding decision. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-grove)
+- **84/100 · B** · [html-ppt-zhangzara-long-table](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-long-table/SKILL.md): OpenDesign's unit-economics and BYOK cost model: the assumptions, the sensitivity, and why it scales. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-long-table)
+- **84/100 · B** · [html-ppt-zhangzara-monochrome](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-monochrome/SKILL.md): A grant proposal on CRISPR base-editing for sickle-cell disease — the hypothesis, the approach, the milestones, and the risk. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-monochrome)
+- **84/100 · B** · [html-ppt-zhangzara-neo-grid-bold](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-neo-grid-bold/SKILL.md): A designer's portfolio narrative for a senior interview — three case studies, the craft, and the judgment behind each. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-neo-grid-bold)
+- **84/100 · B** · [html-ppt-zhangzara-peoples-platform](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-peoples-platform/SKILL.md): A public-transit funding proposal for a city council — ridership need, the plan, the risk controls, and the ask. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-peoples-platform)
+- **84/100 · B** · [html-ppt-zhangzara-pin-and-paper](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-pin-and-paper/SKILL.md): A field-biology capstone on urban pollinator decline — the survey design, the data, the contribution, and the caveats. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-pin-and-paper)
+- **84/100 · B** · [html-ppt-zhangzara-pink-script](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-pink-script/SKILL.md): A wedding-anniversary tribute photo essay — a decade in scenes, the turning points, and the quiet meaning of staying. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-pink-script)
+- **84/100 · B** · [html-ppt-zhangzara-playful](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-playful/SKILL.md): A retail sales-floor training on consultative selling — the flow, the role-plays, and the daily habit that lifts conversion. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-playful)
+- **84/100 · B** · [html-ppt-zhangzara-retro-windows](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-retro-windows/SKILL.md): An IT security-awareness training on spotting phishing — the tells, the drill, and what to do in the first 60 seconds. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-retro-windows)
+- **84/100 · B** · [html-ppt-zhangzara-retro-zine](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-retro-zine/SKILL.md): A neighborhood zine on the disappearing corner shops — portraits, voices, and what a block loses when they close. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-retro-zine)
+- **84/100 · B** · [html-ppt-zhangzara-sakura-chroma](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-sakura-chroma/SKILL.md): A cherry-blossom-season travel photo essay through Kyoto — the arrival, the peak bloom, and the moment that made the trip. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-sakura-chroma)
+- **84/100 · B** · [html-ppt-zhangzara-scatterbrain](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-scatterbrain/SKILL.md): A design-school graduation project: a civic wayfinding system for a transit hub — the brief, the process, and the outcome. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-scatterbrain)
+- **84/100 · B** · [html-ppt-zhangzara-signal](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-signal/SKILL.md): OpenDesign's strategy memo: should it monetize the plugin registry now or hold — options, risks, and the recommendation. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-signal)
+- **84/100 · B** · [html-ppt-zhangzara-soft-editorial](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-soft-editorial/SKILL.md): A digital-transformation roadmap for a legacy insurer — the diagnosis, the sequenced bets, and the operating rhythm to land them. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-soft-editorial)
+- **84/100 · B** · [html-ppt-zhangzara-stencil-tablet](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-stencil-tablet/SKILL.md): A workplace-safety compliance review for a manufacturing regulator — findings, the evidence chain, and the corrective mandate. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-stencil-tablet)
+- **84/100 · B** · [html-ppt-zhangzara-studio](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-studio/SKILL.md): A photography studio's portfolio-and-rate deck — the signature work, the process, and the packages that win the brief. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-studio)
+- **84/100 · B** · [html-ppt-zhangzara-vellum](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-vellum/SKILL.md): A humanities lecture: how Renaissance linear perspective reshaped early cartography — sources, argument, and evidence. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-vellum)
+- **84/100 · B** · [marketing-psychology](https://github.com/nexu-io/open-design/blob/main/skills/marketing-psychology/SKILL.md): Apply psychological principles and behavioral science to copy and design. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#marketing-psychology)
+- **84/100 · B** · [minimax-docx](https://github.com/nexu-io/open-design/blob/main/skills/minimax-docx/SKILL.md): Professional DOCX document creation and editing using OpenXML SDK. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#minimax-docx)
+- **84/100 · B** · [minimax-pdf](https://github.com/nexu-io/open-design/blob/main/skills/minimax-pdf/SKILL.md): Generate, fill, and reformat PDFs with a token-based design system and 15 cover styles. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#minimax-pdf)
+- **84/100 · B** · [nanobanana-ppt](https://github.com/nexu-io/open-design/blob/main/skills/nanobanana-ppt/SKILL.md): AI-powered PPT generation with document analysis and styled images via the NanoBanana stack. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#nanobanana-ppt)
+- **84/100 · B** · [pdf](https://github.com/nexu-io/open-design/blob/main/skills/pdf/SKILL.md): Extract text, create PDFs, and handle forms. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#pdf)
+- **84/100 · B** · [pptx](https://github.com/nexu-io/open-design/blob/main/skills/pptx/SKILL.md): Read, generate, and adjust PowerPoint slides, layouts, and templates. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#pptx)
+- **84/100 · B** · [pptx-generator](https://github.com/nexu-io/open-design/blob/main/skills/pptx-generator/SKILL.md): Create and edit PowerPoint presentations from scratch with PptxGenJS — MiniMax's production-tested deck pipeline. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#pptx-generator)
+- **84/100 · B** · [slides](https://github.com/nexu-io/open-design/blob/main/skills/slides/SKILL.md): Create and edit .pptx presentation decks with PptxGenJS. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#slides)
+- **84/100 · B** · [theme-factory](https://github.com/nexu-io/open-design/blob/main/skills/theme-factory/SKILL.md): Apply professional font and color themes to artifacts including slides, docs, reports, and HTML landing pages. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#theme-factory)
+- **80/100 · B** · [data-report](https://github.com/nexu-io/open-design/blob/main/skills/data-report/SKILL.md): Turns CSV, Excel, or JSON data into a polished visual report page. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#data-report)
+- **80/100 · B** · [ppt-keynote](https://github.com/nexu-io/open-design/blob/main/skills/ppt-keynote/SKILL.md): Apple Keynote-quality slides, one card per screen, with keyboard left/right navigation. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#ppt-keynote)
+- **80/100 · B** · [resume-modern](https://github.com/nexu-io/open-design/blob/main/skills/resume-modern/SKILL.md): Modern minimal resume, single A4 page, ready for print or PDF export. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#resume-modern)
+
+<a id="nexu-io--openmotion"></a>
+
+## nexu-io/openmotion
+
+[Repository](https://github.com/nexu-io/openmotion) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/openmotion/)
+
+- **94/100 · A** · [openmotion-doc-promo](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-doc-promo/SKILL.md): OpenMotion — Tell a short documentary-style brand story: one real person, a specific moment, honest subtitles, a cut to the product doing its job, and a quiet end card. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-doc-promo)
+- **91/100 · A** · [openmotion-card-carousel](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-card-carousel/SKILL.md): OpenMotion — Slide a row of bright benefit cards sideways like a carousel, each card one colour, one icon or object and two or three words. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-card-carousel)
+- **91/100 · A** · [openmotion-editorial-webinar](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-editorial-webinar/SKILL.md): OpenMotion — Build calm paper-textured course slides with typewriter type, staged timelines, comparisons and checklists, plus a round presenter bubble. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-editorial-webinar)
+- **91/100 · A** · [openmotion-liquid-glass-logo](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-liquid-glass-logo/SKILL.md): OpenMotion — Make a 4 second logo reveal where a glossy glass app icon ripples into focus, then slides aside for the wordmark. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-liquid-glass-logo)
+- **91/100 · A** · [openmotion-shutter-bands](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-shutter-bands/SKILL.md): OpenMotion — Make a bold typographic promo where horizontal colour bands slide across like a shutter to switch between scenes of big condensed words. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-shutter-bands)
+- **91/100 · A** · [openmotion-split-slot-type](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-split-slot-type/SKILL.md): OpenMotion — Cut words into slices that slide apart and reassemble, and spin a slot-machine column to swap one benefit word at a time. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-split-slot-type)
+
+<a id="oleenwang--docsmith-skills"></a>
+
+## oleenwang/docsmith-skills
+
+[Repository](https://github.com/oleenwang/docsmith-skills) · Publisher: [oleenwang](https://github.com/oleenwang) · [Suede listing](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/)
+
+- **86/100 · B** · [local-document-reader-and-invoice-field-extractor](https://github.com/oleenwang/docsmith-skills/blob/main/skills/local-document-reader-and-invoice-field-extractor/SKILL.md): Read DOCX, PDF, TXT, JSON and CSV files locally and pull invoice fields (vendor, invoice number, date, currency, total, tax, tax rate, line items) with a per-field confidence score and the exact source line as evidence. [Suede](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/#local-document-reader-and-invoice-field-extractor)
+
 <a id="openai--skills"></a>
 
 ## openai/skills
@@ -198,6 +412,14 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 [Repository](https://github.com/Orchestra-Research/AI-Research-SKILLs) · Publisher: [Orchestra-Research](https://github.com/Orchestra-Research) · [Suede listing](https://skills.suedeai.ai/directory/orchestra-research/ai-research-skills/)
 
 - **90/100 · A** · [presenting-conference-talks](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/20-ml-paper-writing/presenting-conference-talks/SKILL.md): Generates conference presentation slides (Beamer LaTeX PDF and editable PPTX) from a compiled paper with speaker notes and talk script. [Suede](https://skills.suedeai.ai/directory/orchestra-research/ai-research-skills/#presenting-conference-talks)
+
+<a id="paperclipai--paperclip"></a>
+
+## paperclipai/paperclip
+
+[Repository](https://github.com/paperclipai/paperclip) · Publisher: [paperclipai](https://github.com/paperclipai) · [Suede listing](https://skills.suedeai.ai/directory/paperclipai/paperclip/)
+
+- **84/100 · B** · [doc-maintenance](https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/docs/doc-maintenance/SKILL.md): Keep project docs aligned with recent code and feature changes — detect drift, update affected pages, and add release-relevant notes without rewriting unchanged sections. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#doc-maintenance)
 
 <a id="product-on-purpose--pm-skills"></a>
 
@@ -233,6 +455,31 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 - **89/100 · B** · [nano-pdf](https://github.com/swarmclawai/swarmclaw/blob/main/skills/nano-pdf/SKILL.md): Edits or creates PDFs from natural-language instructions with the nano-pdf CLI, including adding pages, changing text, and converting content to PDF. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/nano-pdf/)
 
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **97/100 · A** · [taskade-spreadsheet-to-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-spreadsheet-to-app/SKILL.md): Import a CSV or Excel file into a Taskade project or app, with sample rows first and no duplicate rows. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-spreadsheet-to-app)
+
+<a id="thedesignproject--agent-skills"></a>
+
+## thedesignproject/agent-skills
+
+[Repository](https://github.com/thedesignproject/agent-skills) · Publisher: [thedesignproject](https://github.com/thedesignproject) · [Suede listing](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/)
+
+- **91/100 · A** · [presentation](https://github.com/thedesignproject/agent-skills/blob/main/skills/presentation/SKILL.md): Creates polished single-file HTML/CSS/JS slide deck presentations with animations, keyboard/click/swipe navigation, and progressive bullet reveal. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#presentation)
+- **91/100 · A** · [reveal-pdf-check](https://github.com/thedesignproject/agent-skills/blob/main/skills/reveal-pdf-check/SKILL.md): Verify actual PDF exports when creating, editing, or deploying a Reveal.js deck. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#reveal-pdf-check)
+
+<a id="thedotmack--claude-mem"></a>
+
+## thedotmack/claude-mem
+
+[Repository](https://github.com/thedotmack/claude-mem) · Publisher: [thedotmack](https://github.com/thedotmack) · [Suede listing](https://skills.suedeai.ai/directory/thedotmack/claude-mem/)
+
+- **93/100 · A** · [wowerpoint](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/wowerpoint/SKILL.md): Turn one document into a kawaii NotebookLM slide deck. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#wowerpoint)
+
 <a id="tronghieu--agent-skills"></a>
 
 ## tronghieu/agent-skills
@@ -240,6 +487,51 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 [Repository](https://github.com/tronghieu/agent-skills) · Publisher: [tronghieu](https://github.com/tronghieu) · [Suede listing](https://skills.suedeai.ai/directory/tronghieu/agent-skills/)
 
 - **98/100 · A** · [slidewright](https://github.com/tronghieu/agent-skills/blob/main/skills/slidewright/SKILL.md): Builds interactive presentation websites for slide decks projected to a room, including slide editing, deck restyling, phone remote control, and PDF export. [Suede](https://skills.suedeai.ai/directory/tronghieu/agent-skills/slidewright/)
+
+<a id="tw93--kami"></a>
+
+## tw93/Kami
+
+[Repository](https://github.com/tw93/Kami) · Publisher: [tw93](https://github.com/tw93) · [Suede listing](https://skills.suedeai.ai/directory/tw93/kami/)
+
+- **96/100 · A** · [kami](https://github.com/tw93/Kami/blob/main/skills/kami/SKILL.md): Typeset professional documents with Kami templates: resumes, one-pagers, white papers, letters, portfolios, slide decks, and social media cards. [Suede](https://skills.suedeai.ai/directory/tw93/kami/#kami)
+
+<a id="wanshuiyin--auto-claude-code-research-in-sleep"></a>
+
+## wanshuiyin/Auto-claude-code-research-in-sleep
+
+[Repository](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · Publisher: [wanshuiyin](https://github.com/wanshuiyin) · [Suede listing](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/)
+
+- **94/100 · A** · [arxiv](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/arxiv/SKILL.md): Search, download, and summarize academic papers from arXiv. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#arxiv)
+- **94/100 · A** · [paper-compile](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/paper-compile/SKILL.md): Compile LaTeX paper to PDF, fix errors, and verify output. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#paper-compile)
+- **94/100 · A** · [paper-talk](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/paper-talk/SKILL.md): End-to-end conference talk pipeline: paper → slide outline → Beamer + PPTX → per-page polish → assurance checks (claim / citation / anonymity) → final export and report. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#paper-talk)
+- **94/100 · A** · [pixel-art](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/pixel-art/SKILL.md): Generate pixel art SVG illustrations for READMEs, docs, or slides. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#pixel-art)
+- **94/100 · A** · [research-pipeline](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/research-pipeline/SKILL.md): Full end-to-end research pipeline: from a broad research direction through idea discovery, experiments, and review all the way to a polished paper PDF. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#research-pipeline)
+- **87/100 · B** · [paper-slides](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/paper-slides/SKILL.md): Generate conference presentation slides (beamer LaTeX → PDF + editable PPTX) from a compiled paper, with speaker notes and full talk script. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#paper-slides)
+- **85/100 · B** · [webrouter-search](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/webrouter-search/SKILL.md): Search the web through WebRouter's keyless backends or read a linked public page or paper PDF as Markdown. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#webrouter-search)
+
+<a id="wshobson--agents"></a>
+
+## wshobson/agents
+
+[Repository](https://github.com/wshobson/agents) · Publisher: [wshobson](https://github.com/wshobson) · [Suede listing](https://skills.suedeai.ai/directory/wshobson/agents/)
+
+- **93/100 · A** · [pptx-reference-deck-analysis](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis/SKILL.md): Use when analyzing a reference PPTX for read-only structure, theme, typography, layout rhythm, diagnostics, derived template catalogs, or safe OOXML package inspection. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#pptx-reference-deck-analysis)
+- **92/100 · A** · [data-storytelling](https://github.com/wshobson/agents/blob/main/plugins/business-analytics/skills/data-storytelling/SKILL.md): Transform data into compelling narratives using visualization, context, and persuasive structure. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#data-storytelling)
+- **92/100 · A** · [pptx-deck-context](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-deck-context/SKILL.md): Use when preparing the narrative, sources, and design context for a new editable PPTX deck. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#pptx-deck-context)
+- **92/100 · A** · [pptx-quality-gates](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-quality-gates/SKILL.md): Use when validating or repairing an editable PPTX deck for geometry, accessibility, native editability, source lineage, and OOXML package integrity. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#pptx-quality-gates)
+- **92/100 · A** · [pptx-slide-specification](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-slide-specification/SKILL.md): Use when authoring or repairing a coordinate-explicit JSON specification for an editable PPTX deck. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#pptx-slide-specification)
+- **92/100 · A** · [pptx-visual-assets](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-visual-assets/SKILL.md): Use when selecting and placing approved supporting icons, images, SVGs, diagrams, or infographics in an editable PPTX deck. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#pptx-visual-assets)
+
+<a id="yuan1z0825--nature-skills"></a>
+
+## Yuan1z0825/nature-skills
+
+[Repository](https://github.com/Yuan1z0825/nature-skills) · Publisher: [Yuan1z0825](https://github.com/Yuan1z0825) · [Suede listing](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/)
+
+- **93/100 · A** · [nature-image2ppt](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-image2ppt/SKILL.md): Reconstruct slide images, screenshots, scanned PDFs, or image-only PPTX files as object-level editable PowerPoint. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#nature-image2ppt)
+- **93/100 · A** · [nature-paper-to-patent](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-paper-to-patent/SKILL.md): Turn research papers or inventor materials into evidence-grounded Chinese invention patent drafts and technical disclosures. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#nature-paper-to-patent)
+- **93/100 · A** · [nature-paper2ppt](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-paper2ppt/SKILL.md): Create or improve a Chinese academic PPTX from a scientific paper or research reading notes, with source figures and speaker notes. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#nature-paper2ppt)
 
 <a id="zarazhangrui--frontend-slides"></a>
 

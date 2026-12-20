@@ -1,0 +1,3937 @@
+{
+  "schema_version": 1,
+  "repository": "paperclipai/paperclip",
+  "listing_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 37,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "paperclipai/paperclip/agent-browser",
+      "name": "agent-browser",
+      "description": "Drive a real browser to inspect or interact with a web page or app — navigate, take screenshots, read console and network, fill simple forms — for verification tasks, not unattended automation.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/optional/browser/agent-browser/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/agent-browser/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/browser/agent-browser",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/browser/agent-browser",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/browser/agent-browser/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/agentmail",
+      "name": "agentmail",
+      "description": "Use your assigned AgentMail inbox to read email tasks, explicitly send or reply, and check delivery. Provided automatically by your inbox assignment.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/skills/agentmail/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/agentmail/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/skills/agentmail",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/skills/agentmail",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/complain",
+      "name": "complain",
+      "description": "Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, then continue the primary task.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/skills/complain/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/complain/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/skills/complain",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/skills/complain",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/content-calendar",
+      "name": "content-calendar",
+      "description": "Plan a weekly editorial calendar by mapping company goals to publishable topics, owners, status, and verification notes.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/teams-catalog/catalog/optional/content/content-machine/skills/content-calendar/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 3
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/content-calendar/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/teams-catalog/catalog/optional/content/content-machine/skills/content-calendar",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/teams-catalog/catalog/optional/content/content-machine/skills/content-calendar",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/teams-catalog/catalog/optional/content/content-machine/skills/content-calendar/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/delegate-work",
+      "name": "delegate-work",
+      "description": "Delegate user-requested work to an existing Paperclip agent, with a durable task reference and clear execution expectations.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/integrations/assistant-plugins/claude/paperclip/skills/delegate-work/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/delegate-work/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/integrations/assistant-plugins/claude/paperclip/skills/delegate-work",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/integrations/assistant-plugins/claude/paperclip/skills/delegate-work",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/claude/paperclip/skills/delegate-work/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/design-critique",
+      "name": "design-critique",
+      "description": "Give a structured product design critique — user job clarity, hierarchy, affordance, error states, accessibility, and consistency — focused on what to change, in what order, and why.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/optional/product/design-critique/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/design-critique/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/product/design-critique",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/product/design-critique",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/product/design-critique/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/doc-maintenance",
+      "name": "doc-maintenance",
+      "description": "Keep project docs aligned with recent code and feature changes — detect drift, update affected pages, and add release-relevant notes without rewriting unchanged sections.",
+      "category": "documents-office",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/bundled/docs/doc-maintenance/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/doc-maintenance/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/docs/doc-maintenance",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/docs/doc-maintenance",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/docs/doc-maintenance/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/first-task",
+      "name": "first-task",
+      "description": "Guide the user's first Paperclip task when its description invokes /first-task. Interpret the opening answer, clarify their goal, propose a plan or a single task, and wait for approval before hiring agents or executing approved work.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/server/src/onboarding-assets/first-task/skills/first-task/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/first-task/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/server/src/onboarding-assets/first-task/skills/first-task",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/server/src/onboarding-assets/first-task/skills/first-task",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/server/src/onboarding-assets/first-task/skills/first-task/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/follow-up-results",
+      "name": "follow-up-results",
+      "description": "Find progress or deliverables from earlier Paperclip work and add user-requested feedback with human attribution.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/follow-up-results/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/github-pr-workflow",
+      "name": "github-pr-workflow",
+      "description": "Prepare a GitHub pull request from a feature branch — branch hygiene, commit shape, title/body, verification notes, screenshots for UI work, and replies to review comments.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/github-pr-workflow/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/index-refresh",
+      "name": "index-refresh",
+      "description": "Use when an LLM Wiki operation issue requests an index refresh. Rebuild `wiki/index.md` from the actual wiki tree, reconcile missing/deleted entries, and log counts without editing page bodies.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/index-refresh/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/plugins/plugin-llm-wiki/skills/index-refresh",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/plugins/plugin-llm-wiki/skills/index-refresh",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/issue-triage",
+      "name": "issue-triage",
+      "description": "Triage Paperclip inbox issues that are stale, blocked, in-review, or assigned-but-not-progressing, and decide a single next action per issue (resume, reassign, unblock, escalate, or close).",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/issue-triage/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/paperclip",
+      "name": "paperclip",
+      "description": "Use for Paperclip-managed tasks and heartbeats: reading task context, delivering task documents or files, updating completion or blockers, coordinating or delegating work, and following company governance. Includes control plane API operations for assignments, comments, approvals, and routines.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/skills/paperclip/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": false,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/paperclip/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/skills/paperclip",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/paperclip-board",
+      "name": "paperclip-board",
+      "description": "Manage a Paperclip company as a user via chat. Use when the user wants onboarding, company or agent management, approvals, task monitoring, cost oversight, work product review, or help finding things in the Paperclip web UI.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/skills/paperclip-board/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": false,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/paperclip-board/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-board",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-board",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/paperclip-capsules",
+      "name": "paperclip-capsules",
+      "description": "Generate, implement, or review Paperclip capsule visuals. Use for capsule art, agent capsules, heartbeat status capsules, identicons, capsule banks, or brand-usage validation.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/paperclip-capsules/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/product/paperclip-capsules",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/product/paperclip-capsules",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/paperclip-converting-plans-to-tasks",
+      "name": "paperclip-converting-plans-to-tasks",
+      "description": "Decide whether Paperclip work needs delegation, and connect justified tasks with owners and real dependencies. Use when turning an authorized plan into work.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/skills/paperclip-converting-plans-to-tasks/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/paperclip-converting-plans-to-tasks/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-converting-plans-to-tasks",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-converting-plans-to-tasks",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-converting-plans-to-tasks/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/paperclip-create-agent",
+      "name": "paperclip-create-agent",
+      "description": "Create new agents in Paperclip with governance-aware hiring. Use when you need to inspect adapter configuration options, compare existing agent configs, draft a new agent prompt/config, and submit a hire request.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/skills/paperclip-create-agent/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/paperclip-create-agent/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-create-agent",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-create-agent",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/paperclip-distill",
+      "name": "paperclip-distill",
+      "description": "Use when an operation issue is a Paperclip cursor-window, distill, or backfill. Turn source-bundled Paperclip activity into wiki-insightful project standups, durable project pages, decisions, and history without asset dereferencing.",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/plugins/plugin-llm-wiki/skills/paperclip-distill/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/paperclip-distill/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/plugins/plugin-llm-wiki/skills/paperclip-distill",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/plugins/plugin-llm-wiki/skills/paperclip-distill",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/paperclip-distill/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/paperclip-lite",
+      "name": "paperclip-lite",
+      "description": "Coordinate on Paperclip channels, queues, and tasks using the `pc` CLI without raw curl boilerplate. Use for external coding agents (Claude Code, Codex, OpenCode, Gemini) reading threads, posting updates, claiming pooled tasks, renewing/completing fenced leases, and waiting on events.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/skills/paperclip-lite/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/paperclip-lite/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-lite",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-lite",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-lite/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/paperclip-proactive-automation",
+      "name": "paperclip-proactive-automation",
+      "description": "Introspect a person's Paperclip usage and connected tools to spot recurring manual work agents can automate, qualify interest quietly in chat, interview for guardrails, and create a skill and routine. Use on a primary agent's daily morning check-in or when setting up proactive delegation.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/skills/paperclip-proactive-automation/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/paperclip-proactive-automation/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-proactive-automation",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-proactive-automation",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-proactive-automation/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/paperclip-task-bridge",
+      "name": "paperclip-task-bridge",
+      "description": "Create, comment on, update, and list Paperclip tasks from Hermes using scoped Paperclip API credentials.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/packages/adapters/hermes/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/adapters/hermes/skills/paperclip-task-bridge/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/paperclip-task-bridge/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/adapters/hermes/skills/paperclip-task-bridge",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/adapters/hermes/skills/paperclip-task-bridge",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/adapters/hermes/skills/paperclip-task-bridge/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/para-memory-files",
+      "name": "para-memory-files",
+      "description": "Use a file-based PARA memory system to store, retrieve, and organize durable knowledge across sessions. Trigger on saving facts, daily notes, entity records, weekly synthesis, recall, tacit user patterns, or plan memory.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/skills/para-memory-files/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/para-memory-files/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/skills/para-memory-files",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/skills/para-memory-files",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/skills/para-memory-files/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/prepare-mcp-integration",
+      "name": "prepare-mcp-integration",
+      "description": "Prepare MCP/vendor integrations through cited research, a content PR, exact-revision human approval, and one governed Paperclip connector PR per approved connection. Use for new integration research and delivery; not for ad hoc connector coding that bypasses the playbooks.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/prepare-mcp-integration/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/qa-acceptance",
+      "name": "qa-acceptance",
+      "description": "Produce QA acceptance criteria and a manual validation plan for a feature change — golden path, edge cases, error states, performance limits, and explicit pass/fail evidence.",
+      "category": "testing-qa",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/qa-acceptance/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/quality/qa-acceptance",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/quality/qa-acceptance",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/ramp",
+      "name": "ramp",
+      "description": "Fetch and follow Ramp's published agent playbooks inside Paperclip, with mandatory approval gates for spend, incorporation, cards, account setup, and other financial actions.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/optional/finance/ramp/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/ramp/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/finance/ramp",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/finance/ramp",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/finance/ramp/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/reflection-coach",
+      "name": "reflection-coach",
+      "description": "Reflect on another agent's recent execution record and propose the smallest durable instruction, skill, or tool-description change. Use for evidence-backed coaching proposals, never hot-swaps.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/reflection-coach/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/release-announcement",
+      "name": "release-announcement",
+      "description": "Write a release announcement — changelog, blog post, in-app note, or social post — that leads with user impact, names the audience, and includes upgrade/migration steps without filler.",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/release-announcement/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/content/release-announcement",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/content/release-announcement",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/review-my-team",
+      "name": "review-my-team",
+      "description": "Review a connected Paperclip team's agents, tasks, blockers and pending approvals when the user asks for a team summary or what needs attention.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/integrations/assistant-plugins/claude/paperclip/skills/review-my-team/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/review-my-team/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/integrations/assistant-plugins/claude/paperclip/skills/review-my-team",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/integrations/assistant-plugins/claude/paperclip/skills/review-my-team",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/claude/paperclip/skills/review-my-team/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/simplified-english",
+      "name": "simplified-english",
+      "description": "Write user-facing comments, plans, and documents in ASD-STE100 Simplified Technical English — short, unambiguous sentences with approved words and one meaning each — so readers understand them the first time.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/optional/content/simplified-english/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/simplified-english/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/content/simplified-english",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/content/simplified-english",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/content/simplified-english/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/slack",
+      "name": "slack",
+      "description": "Use the assigned Slack bot from Slack conversations, Paperclip tasks, and routines to read shared discussions and collaborate.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/skills/slack/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/slack/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/skills/slack",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/skills/slack",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/skills/slack/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/status-card-query",
+      "name": "status-card-query",
+      "description": "Create and maintain agent-authored Paperclip status cards, or compile a prose interest prompt into bounded CompanySearchQuery objects and write the first summary from the assigned Summarizer run.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/status-card-query/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/suggestion-box",
+      "name": "suggestion-box",
+      "description": "Quietly suggest a concrete improvement after observing material, generalizable friction in agent work. Submit proactively without permission, preview, or announcement, then continue the primary task.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/skills/suggestion-box/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/skills/suggestion-box/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/suggestion-box/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/skills/suggestion-box",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/skills/suggestion-box",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/skills/suggestion-box/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/task-planning",
+      "name": "task-planning",
+      "description": "Write or revise a useful Paperclip plan with a clear outcome and verification. Use when a plan is requested or uncertainty needs resolving before execution.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/task-planning/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/wiki-ingest",
+      "name": "wiki-ingest",
+      "description": "Use when an operation issue asks to ingest a captured `raw/` source into the LLM Wiki, or the user says \"ingest <slug>\". Create durable source, entity, concept, synthesis, index, and log pages; use paperclip-distill for Paperclip bundles.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/plugins/plugin-llm-wiki/skills/wiki-ingest/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/wiki-ingest/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/plugins/plugin-llm-wiki/skills/wiki-ingest",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/plugins/plugin-llm-wiki/skills/wiki-ingest",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-ingest/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/wiki-lint",
+      "name": "wiki-lint",
+      "description": "Use when an LLM Wiki operation issue is a lint or health check. Audit for contradictions, orphans, weak provenance, broken links, missing concept pages, and index/log drift; return triage findings without auto-fixing.",
+      "category": "code-review-quality",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/plugins/plugin-llm-wiki/skills/wiki-lint/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/wiki-lint/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/plugins/plugin-llm-wiki/skills/wiki-lint",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/plugins/plugin-llm-wiki/skills/wiki-lint",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-lint/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/wiki-query",
+      "name": "wiki-query",
+      "description": "Use when an LLM Wiki operation issue asks a question. Answer from wiki pages and raw sources with citations, name gaps plainly, and offer to file durable synthesis when the answer should compound.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/plugins/plugin-llm-wiki/skills/wiki-query/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/wiki-query/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/plugins/plugin-llm-wiki/skills/wiki-query",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/plugins/plugin-llm-wiki/skills/wiki-query",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-query/SKILL.md"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip/wireframe",
+      "name": "wireframe",
+      "description": "Produce low-fidelity black-and-white UI wireframes as SVGs or viewer pages. Use when asked to wireframe, sketch a screen, draft a layout, make a low-fi mockup, or publish wireframes.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/paperclipai/paperclip/blob/master/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "master",
+        "revision": "acce4174185a036197e1a350c122c4936e95bd1f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/paperclipai/paperclip/blob/acce4174185a036197e1a350c122c4936e95bd1f/packages/skills-catalog/catalog/bundled/product/wireframe/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/paperclipai/paperclip/wireframe/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/product/wireframe",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/product/wireframe",
+        "publisher_setup_url": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/wireframe/SKILL.md"
+      }
+    }
+  ]
+}

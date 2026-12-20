@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "repository": "erkamyaman/rust-anything",
+  "listing_url": "https://skills.suedeai.ai/directory/erkamyaman/rust-anything/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 1,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "erkamyaman/rust-anything/rust-anything",
+      "name": "rust-anything",
+      "description": "Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust app - profile, plan, bridge one unit at a time, record the original's behavior, port, diff, bench, shadow and gate; batch hot loops so they run in Rust on all cores. Also writes a new CLI app in Rust spec first, checked against cases the user approved. Use when asked to rewrite, port or migrate code or an app to Rust, to plan such a migration, to make slow code faster with Rust, or to build a new command-line tool in Rust.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/erkamyaman/rust-anything/blob/main/LICENSE-MIT",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "f78a9d9f1268fbb18b80c9f4bffc8db8d64ce708",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-20",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/erkamyaman/rust-anything/blob/f78a9d9f1268fbb18b80c9f4bffc8db8d64ce708/skills/rust-anything/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": false,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/erkamyaman/rust-anything/rust-anything/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/erkamyaman/rust-anything/tree/main/skills/rust-anything",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/erkamyaman/rust-anything/tree/main/skills/rust-anything",
+        "publisher_setup_url": "https://github.com/erkamyaman/rust-anything/blob/main/skills/rust-anything/SKILL.md"
+      }
+    }
+  ]
+}

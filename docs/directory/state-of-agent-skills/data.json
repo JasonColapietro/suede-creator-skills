@@ -2,139 +2,139 @@
   "snapshot": "2026-10-22",
   "install_snapshot": "2026-12-13",
   "scope": "Third-party listed skills; Suede excluded",
-  "total": 3897,
+  "total": 6446,
   "grades": {
-    "A": 2353,
-    "B": 1503,
+    "A": 4086,
+    "B": 2319,
     "C": 41,
     "D": 0
   },
   "cost_lanes": [
     [
       "free-open-source",
-      3466
+      5740
     ],
     [
       "free-with-service",
-      324
+      534
     ],
     [
       "noncommercial",
-      80
+      88
     ],
     [
       "restricted",
-      27
+      84
     ]
   ],
   "categories": [
     [
-      "ai-agents-llm",
-      603
-    ],
-    [
       "developer-tools",
-      545
+      1246
     ],
     [
-      "devops-cloud",
-      360
-    ],
-    [
-      "marketing-seo",
-      353
-    ],
-    [
-      "productivity-knowledge",
-      239
-    ],
-    [
-      "product-management",
-      237
-    ],
-    [
-      "media-creative",
-      236
-    ],
-    [
-      "science-research",
-      210
+      "ai-agents-llm",
+      912
     ],
     [
       "frontend-design",
-      198
+      512
+    ],
+    [
+      "devops-cloud",
+      467
+    ],
+    [
+      "marketing-seo",
+      436
+    ],
+    [
+      "media-creative",
+      425
     ],
     [
       "testing-qa",
-      190
+      341
+    ],
+    [
+      "science-research",
+      311
+    ],
+    [
+      "productivity-knowledge",
+      308
     ],
     [
       "data-databases",
-      179
+      270
     ],
     [
-      "business-finance",
-      170
-    ],
-    [
-      "security",
-      115
+      "product-management",
+      261
     ],
     [
       "writing-content",
-      114
+      223
     ],
     [
-      "code-review-quality",
-      93
+      "business-finance",
+      215
     ],
     [
       "documents-office",
-      55
+      203
+    ],
+    [
+      "security",
+      160
+    ],
+    [
+      "code-review-quality",
+      156
     ]
   ],
   "components": [
     {
       "name": "Boundary clause",
       "max": 3,
-      "missing": 3385,
-      "lost": 10155
+      "missing": 5857,
+      "lost": 17571
     },
     {
       "name": "Structural checks",
       "max": 67,
-      "missing": 1320,
-      "lost": 9240
+      "missing": 2123,
+      "lost": 14861
     },
     {
       "name": "Example request",
       "max": 2,
-      "missing": 2918,
-      "lost": 5836
+      "missing": 5042,
+      "lost": 10084
     },
     {
       "name": "Compatibility declared",
       "max": 1,
-      "missing": 3369,
-      "lost": 3369
+      "missing": 5744,
+      "lost": 5744
     },
     {
       "name": "Tool permissions declared",
       "max": 1,
-      "missing": 3339,
-      "lost": 3339
+      "missing": 5625,
+      "lost": 5625
     },
     {
       "name": "Bundled scripts",
       "max": 1,
-      "missing": 3230,
-      "lost": 3230
+      "missing": 5132,
+      "lost": 5132
     },
     {
       "name": "Reference files",
       "max": 1,
-      "missing": 2064,
-      "lost": 2064
+      "missing": 3489,
+      "lost": 3489
     },
     {
       "name": "Curated-list citations",
@@ -151,14 +151,14 @@
     {
       "name": "Instruction depth",
       "max": 7,
-      "missing": 117,
-      "lost": 468
+      "missing": 147,
+      "lost": 588
     },
     {
       "name": "Description length",
       "max": 5,
-      "missing": 9,
-      "lost": 18
+      "missing": 12,
+      "lost": 24
     }
   ],
   "top_ten_overlap": 0

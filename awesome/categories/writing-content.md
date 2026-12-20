@@ -6,7 +6,7 @@
 
 Skills for drafting and editing prose: fiction, line editing, technical documentation and removing machine-sounding patterns. They give an agent a defined editorial standard to write to and check against.
 
-**118 accepted skills · 42 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**227 accepted skills · 60 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=writing-content&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -15,6 +15,9 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 <details>
 <summary>Browse publishers in this category</summary>
 
+- [addyosmani/agent-skills](#addyosmani--agent-skills)
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
+- [anbeime/skill](#anbeime--skill)
 - [anthropics/claude-plugins-official](#anthropics--claude-plugins-official)
 - [anthropics/skills](#anthropics--skills)
 - [appierun/appie-mcp](#appierun--appie-mcp)
@@ -23,8 +26,10 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 - [bitwize-music-studio/claude-ai-music-skills](#bitwize-music-studio--claude-ai-music-skills)
 - [conorbronsdon/avoid-ai-writing](#conorbronsdon--avoid-ai-writing)
 - [danjdewhurst/story-skills](#danjdewhurst--story-skills)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
 - [eduardo-sl/go-agent-skills](#eduardo-sl--go-agent-skills)
 - [flutter/skills](#flutter--skills)
+- [Gentleman-Programming/gentle-ai](#gentleman-programming--gentle-ai)
 - [getsentry/skills](#getsentry--skills)
 - [github/awesome-copilot](#github--awesome-copilot)
 - [gooseworks-ai/goose-skills](#gooseworks-ai--goose-skills)
@@ -34,9 +39,11 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 - [ilyautov/humanizer-ru](#ilyautov--humanizer-ru)
 - [infrasity-labs/dev-gtm-claude-skills](#infrasity-labs--dev-gtm-claude-skills)
 - [inhouseseo/superseo-skills](#inhouseseo--superseo-skills)
+- [Jakeschincariol/day-trader-skill](#jakeschincariol--day-trader-skill)
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
+- [K-Dense-AI/scientific-agent-skills](#k-dense-ai--scientific-agent-skills)
 - [korey2028-prog/resume-claim-guard](#korey2028-prog--resume-claim-guard)
 - [LambdaTest/agent-skills](#lambdatest--agent-skills)
 - [langchain-ai/langchain-skills](#langchain-ai--langchain-skills)
@@ -45,20 +52,84 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 - [mblode/agent-skills](#mblode--agent-skills)
 - [mcollina/skills](#mcollina--skills)
 - [mhattingpete/claude-skills-marketplace](#mhattingpete--claude-skills-marketplace)
+- [miqdadbadjuber/anti-slop](#miqdadbadjuber--anti-slop)
 - [MohamedAbdallah-14/unslop](#mohamedabdallah-14--unslop)
 - [Necmttn/ax](#necmttn--ax)
+- [nexu-io/open-design](#nexu-io--open-design)
+- [nexu-io/openmotion](#nexu-io--openmotion)
 - [NVIDIA/skills](#nvidia--skills)
 - [OakcoderX/awesome-agent-skills](#oakcoderx--awesome-agent-skills)
+- [OthmanAdi/planning-with-files](#othmanadi--planning-with-files)
+- [paperclipai/paperclip](#paperclipai--paperclip)
 - [phuryn/pm-skills](#phuryn--pm-skills)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [realkimbarrett/advertising-skills](#realkimbarrett--advertising-skills)
+- [rehan-remade/universal-modder](#rehan-remade--universal-modder)
 - [sergebulaev/linkedin-skills](#sergebulaev--linkedin-skills)
+- [thedotmack/claude-mem](#thedotmack--claude-mem)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [vercel-labs/agent-skills](#vercel-labs--agent-skills)
+- [wanshuiyin/Auto-claude-code-research-in-sleep](#wanshuiyin--auto-claude-code-research-in-sleep)
 - [wgwtest/novel-writing](#wgwtest--novel-writing)
 - [wondelai/skills](#wondelai--skills)
+- [wshobson/agents](#wshobson--agents)
+- [yikart/AiToEarn](#yikart--aitoearn)
+- [Yuan1z0825/nature-skills](#yuan1z0825--nature-skills)
 
 </details>
+
+<a id="addyosmani--agent-skills"></a>
+
+## addyosmani/agent-skills
+
+[Repository](https://github.com/addyosmani/agent-skills) · Publisher: [addyosmani](https://github.com/addyosmani) · [Suede listing](https://skills.suedeai.ai/directory/addyosmani/agent-skills/)
+
+- **91/100 · A** · [spec-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/spec-driven-development/SKILL.md): Creates specs before coding. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#spec-driven-development)
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **94/100 · A** · [content-creator](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/content-creator/SKILL.md): Use when someone asks for 'content creator' by name. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#content-creator)
+- **93/100 · A** · [aeo](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/aeo/SKILL.md): Use when content should be cited by ChatGPT, Perplexity, Claude or Gemini (answer engine optimization), before rewriting it. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#aeo)
+- **93/100 · A** · [agile-product-owner](https://github.com/alirezarezvani/claude-skills/blob/main/product-team/agile-product-owner/skills/agile-product-owner/SKILL.md): Use for backlog work: writing user stories and acceptance criteria, splitting epics, estimating or prioritizing for a sprint. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#agile-product-owner)
+- **93/100 · A** · [app-store-optimization](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/app-store-optimization/SKILL.md): Use for any App Store or Google Play listing, keyword, ranking or review question, before writing metadata. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#app-store-optimization)
+- **93/100 · A** · [commercial-policy](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/commercial-policy/SKILL.md): Use when writing or revising discount rules: discount matrix, approver thresholds, exception flows and the deal framework sales works under. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#commercial-policy)
+- **93/100 · A** · [content-humanizer](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/content-humanizer/SKILL.md): Make a draft sound less like AI: fix generic, robotic text with rhythm, specifics, personality and brand voice. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#content-humanizer)
+- **93/100 · A** · [content-production](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/content-production/SKILL.md): Write a blog post, article or guide end to end: research, outline, draft, SEO pass and quality gates. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#content-production)
+- **93/100 · A** · [content-strategy](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/content-strategy/SKILL.md): Use when deciding what content to create (topics, clusters, a blog or content plan), before listing ideas. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#content-strategy)
+- **93/100 · A** · [gdpr-dsgvo-expert](https://github.com/alirezarezvani/claude-skills/blob/main/ra-qm-team/skills/gdpr-dsgvo-expert/SKILL.md): Use for GDPR or DSGVO work: scanning a codebase for privacy risks, writing a DPIA or tracking data subject requests against the Art. 12(3) deadline. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#gdpr-dsgvo-expert)
+- **93/100 · A** · [helm-chart-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/helm-chart-builder/skills/helm-chart-builder/SKILL.md): Use for any Helm chart to create, review or harden (values.yaml, templates, subcharts, RBAC, pod security), before editing it. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#helm-chart-builder)
+- **93/100 · A** · [knowledge-ops](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/knowledge-ops/SKILL.md): Use when writing, checking or cleaning up SOPs and runbooks. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#knowledge-ops)
+- **93/100 · A** · [linkedin-content](https://github.com/alirezarezvani/claude-skills/blob/main/marketing/linkedin/skills/linkedin-content/SKILL.md): Write, edit or review a LinkedIn post: story, how-to, carousel, video script or poll. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#linkedin-content)
+- **93/100 · A** · [linkedin-profile](https://github.com/alirezarezvani/claude-skills/blob/main/marketing/linkedin/skills/linkedin-profile/SKILL.md): Use when auditing or rewriting a LinkedIn profile (headline, About, experience, Featured). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#linkedin-profile)
+- **93/100 · A** · [month-end-close](https://github.com/alirezarezvani/claude-skills/blob/main/finance/skills/month-end-close/SKILL.md): Use when running, planning or speeding up a month-end (or quarter-end) close — building or reviewing the close checklist and calendar, reconciling a bank statement or sub-ledger to the general ledger, writing or reviewing flux… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#month-end-close)
+- **93/100 · A** · [schema-markup](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/schema-markup/SKILL.md): Use for any JSON-LD, schema.org, rich-result or structured-data request, before writing markup. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#schema-markup)
+- **93/100 · A** · [skill-retro](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skill-retro/skills/skill-retro/SKILL.md): Use when the user wants their skills graded from real session history, asks which installed skills actually work, or wants evidence-backed skill edits. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#skill-retro)
+- **92/100 · A** · [boost-asio-pro](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/boost-asio-pro/SKILL.md): Use for any C++ networking code with Boost.Asio or standalone Asio (TCP/UDP, SSL, timers, strands, io\_context, co\_spawn, awaitable, completion handlers), before writing or reviewing it. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#boost-asio-pro)
+- **92/100 · A** · [internal-narrative](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/internal-narrative/SKILL.md): Use when preparing an all-hands, investor update, recruiting pitch or crisis message, or when stories told to different audiences drift apart. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#internal-narrative)
+- **91/100 · A** · [ar-resume](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/ar-resume/SKILL.md): Use for /ar-resume, or to continue a paused autoresearch experiment from its branch and results history. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#ar-resume)
+- **89/100 · B** · [source-audit](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/source-audit/SKILL.md): Use before publishing a draft that cites links: verify that each claim is actually supported by the source it points to, link by link. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#source-audit)
+
+<a id="anbeime--skill"></a>
+
+## anbeime/skill
+
+[Repository](https://github.com/anbeime/skill) · Publisher: [anbeime](https://github.com/anbeime) · [Suede listing](https://skills.suedeai.ai/directory/anbeime/skill/)
+
+- **92/100 · A** · [humanizer](https://github.com/anbeime/skill/blob/main/skills/humanizer/SKILL.md): Rewrite AI-sounding text so it reads like the writer without changing what it says. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#humanizer)
+- **92/100 · A** · [threejs-scroll-worlds](https://github.com/anbeime/skill/blob/main/skills/threejs-scroll-worlds/threejs-scroll-worlds/SKILL.md): Build rich, scroll-controlled real-time Three.js experiences as one persistent 3D world whose camera, lighting, atmosphere, materials, objects, DOM story, and interactions evolve across authored chapters. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#threejs-scroll-worlds)
+- **92/100 · A** · [writing-skills](https://github.com/anbeime/skill/blob/main/skills/superpowers/skills/writing-skills/SKILL.md): Use when creating new skills, editing existing skills, or verifying skills work before deployment [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#writing-skills)
+- **91/100 · A** · [scrollytelling-web](https://github.com/anbeime/skill/blob/main/skills/scrollytelling-web/scrollytelling-web/SKILL.md): Design and implement cinematic scroll-driven web narratives: pinned scenes, scrubbed timelines, product decomposition, image sequences, section transitions, spatial storytelling, and progressive 3D reveals. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#scrollytelling-web) · License: CC-BY-NC-4.0 (review terms)
+- **91/100 · A** · [writing-plans](https://github.com/anbeime/skill/blob/main/skills/superpowers/skills/writing-plans/SKILL.md): Use when you have a spec or requirements for a multi-step task, before touching code [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#writing-plans)
+- **87/100 · B** · [investigate-first](https://github.com/anbeime/skill/blob/main/skills/caveman/skills/investigate-first/SKILL.md): Diagnose ambiguous failures before editing. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#investigate-first) · License: Multiple license files; review terms (review terms)
+- **84/100 · B** · [cli-anything-audacity](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-audacity/SKILL.md): Command-line interface for Audacity - A stateful command-line interface for audio editing, following the same patterns as the GIMP and Ble... [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-audacity)
+- **84/100 · B** · [cli-anything-inkscape](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-inkscape/SKILL.md): Command-line interface for Inkscape - A stateful command-line interface for vector graphics editing, following the same patterns as the GI... [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-inkscape)
+- **84/100 · B** · [cli-anything-libreoffice](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-libreoffice/SKILL.md): Command-line interface for Libreoffice - A stateful command-line interface for document editing, producing real ODF files (ZIP archives with ... [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-libreoffice)
+- **84/100 · B** · [cli-anything-obs-studio](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-obs-studio/SKILL.md): Command-line interface for Obs Studio - A stateful command-line interface for OBS Studio scene collection editing, following the same patter... [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-obs-studio)
+- **84/100 · B** · [cli-anything-openscreen](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-openscreen/SKILL.md): Command-line interface for Openscreen — a screen recording editor. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-openscreen)
 
 <a id="anthropics--claude-plugins-official"></a>
 
@@ -153,6 +224,37 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 - **97/100 · A** · [worldbuilding](https://github.com/danjdewhurst/story-skills/blob/main/skills/worldbuilding/SKILL.md): This skill should be used when the user asks to "create a location", "add a location", "magic system", "political system", "build the world", "add culture", "world history", "technology system", "religion", "economy", "map", "travel… [Suede](https://skills.suedeai.ai/directory/danjdewhurst/story-skills/#worldbuilding)
 - **94/100 · A** · [research](https://github.com/danjdewhurst/story-skills/blob/main/skills/research/SKILL.md): This skill should be used when the user asks to "research", "fact-check", "check the history", "is this accurate", "research notes", "sources", "historical accuracy", "technical accuracy", "how would this really work", "verify a… [Suede](https://skills.suedeai.ai/directory/danjdewhurst/story-skills/#research)
 
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **95/100 · A** · [dream-queue](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/dream-queue/SKILL.md): End-of-day review that turns the project's real state into a short, prioritized plan for tomorrow morning. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#dream-queue)
+- **95/100 · A** · [platform-oauth-linked-billing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/platform-oauth-linked-billing/SKILL.md): Use when adding Claude Platform OAuth (linked billing) to an app, so that customers link their own Claude Console organization and the Claude calls they start are billed to them. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#platform-oauth-linked-billing)
+- **94/100 · A** · [humanizer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/humanizer/SKILL.md): Remove signs of AI-generated writing from text. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#humanizer)
+- **94/100 · A** · [star-history-chart](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/git/star-history-chart/SKILL.md): Add a self-hosted "Stargazers over time" chart to any GitHub repo's README. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#star-history-chart)
+- **93/100 · A** · [building-blog](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/web-development/building-blog/SKILL.md): Use when adding a blog to a Next.js + Sanity site, building a blog section from scratch, integrating Sanity CMS for editorial content, or setting up an SEO-optimized article surface. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#building-blog)
+- **93/100 · A** · [chisle](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/chisle/SKILL.md): Maximum-efficiency dev mode: terse zero-fluff prose + YAGNI/ladder-first code. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#chisle)
+- **93/100 · A** · [draw-io](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/draw-io/SKILL.md): draw.io diagram creation, editing, and review. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#draw-io)
+- **93/100 · A** · [memory-search](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-maestro/memory-search/SKILL.md): Search conversation history and semantic memory to recall previous discussions, decisions, and context. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#memory-search)
+- **92/100 · A** · [ai-release-hunter](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/ai-release-hunter/SKILL.md): Daily digest of AI releases from Anthropic, Meta, Vercel Labs, OpenAI and Google GitHub repos, the Claude Cowork changelog, the claude.dev blog and Hacker News, deduplicated against a local state file and sent by email. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#ai-release-hunter)
+- **92/100 · A** · [crafting-effective-readmes](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/crafting-effective-readmes/SKILL.md): Use when writing or improving README files. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#crafting-effective-readmes)
+- **92/100 · A** · [gmod-addon-maker](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/gmod-addon-maker/SKILL.md): A tool for creating and managing Garry's Mod addons, including Lua scripting, content creation, and addon packaging. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#gmod-addon-maker)
+- **91/100 · A** · [commit](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/sentry/commit/SKILL.md): Create commit messages following Sentry conventions. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#commit)
+- **91/100 · A** · [discernment-nudge](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/discernment-nudge/SKILL.md): After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data,… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#discernment-nudge)
+- **91/100 · A** · [scroll-experience](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/scroll-experience/SKILL.md): Expert in building immersive scroll-driven experiences - parallax storytelling, scroll animations, interactive narratives, and cinematic web experiences. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#scroll-experience)
+- **91/100 · A** · [writing-clearly-and-concisely](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely/SKILL.md): Use when writing prose humans will read—documentation, commit messages, error messages, explanations, reports, or UI text. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#writing-clearly-and-concisely)
+- **88/100 · B** · [agile-product-owner](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/agile-product-owner/SKILL.md): Agile product ownership toolkit for Senior Product Owner including INVEST-compliant user story generation, sprint planning, backlog management, and velocity tracking. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agile-product-owner)
+- **86/100 · B** · [avoid-ai-writing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/avoid-ai-writing/SKILL.md): Audit and rewrite content to remove AI writing patterns ("AI-isms"). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#avoid-ai-writing)
+- **86/100 · B** · [scholar-evaluation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/scholar-evaluation/SKILL.md): Apply the ScholarEval framework to systematically evaluate scholarly and research work. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#scholar-evaluation)
+- **86/100 · B** · [scientific-writing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/scientific-writing/SKILL.md): Core skill for the deep research and writing tool. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#scientific-writing)
+- **85/100 · B** · [ml-paper-writing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/ml-paper-writing/SKILL.md): Write publication-ready ML/AI papers for NeurIPS, ICML, ICLR, ACL, AAAI, COLM. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#ml-paper-writing)
+- **84/100 · B** · [changelog-generator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/changelog-generator/SKILL.md): Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#changelog-generator)
+- **84/100 · B** · [n8n-code-javascript](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/n8n/n8n-code-javascript/SKILL.md): Write JavaScript code in n8n Code nodes. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#n8n-code-javascript)
+- **84/100 · B** · [n8n-expression-syntax](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/n8n/n8n-expression-syntax/SKILL.md): Validate n8n expression syntax and fix common errors. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#n8n-expression-syntax)
+- **84/100 · B** · [zapier-make-patterns](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/zapier-make-patterns/SKILL.md): No-code automation democratizes workflow building. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#zapier-make-patterns)
+
 <a id="eduardo-sl--go-agent-skills"></a>
 
 ## eduardo-sl/go-agent-skills
@@ -169,6 +271,14 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 
 - **89/100 · B** · [dart-write-documentation](https://github.com/flutter/skills/blob/main/skills/dart-write-documentation/SKILL.md): Provides rules and formatting guidelines for writing Dart /// API documentation and doc comments, following Effective Dart for libraries, classes, methods, and variables. [Suede](https://skills.suedeai.ai/directory/flutter/skills/dart-write-documentation/)
 - **82/100 · B** · [dart-use-doc-examples](https://github.com/flutter/skills/blob/main/skills/dart-use-doc-examples/SKILL.md): How to inject external code examples into Dartdoc using the \{@example\} directive, and how to filter those files using #hide, #region, and #endregion tags. [Suede](https://skills.suedeai.ai/directory/flutter/skills/#dart-use-doc-examples)
+
+<a id="gentleman-programming--gentle-ai"></a>
+
+## Gentleman-Programming/gentle-ai
+
+[Repository](https://github.com/Gentleman-Programming/gentle-ai) · Publisher: [Gentleman-Programming](https://github.com/Gentleman-Programming) · [Suede listing](https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/)
+
+- **84/100 · B** · [gentle-ai-collab-perfect](https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/gentle-ai-collab-perfect/SKILL.md): Trigger: contributing to Gentleman-Programming/gentle-ai as an external collaborator. [Suede](https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/#gentle-ai-collab-perfect)
 
 <a id="getsentry--skills"></a>
 
@@ -271,6 +381,14 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 
 - **92/100 · A** · [expert-interview](https://github.com/inhouseseo/superseo-skills/blob/main/skills/expert-interview/SKILL.md): Extracts first-party expertise from a subject-matter expert before writing, producing a knowledge document of contrarian takes, specific examples, and surprising outcomes. [Suede](https://skills.suedeai.ai/directory/inhouseseo/superseo-skills/expert-interview/)
 
+<a id="jakeschincariol--day-trader-skill"></a>
+
+## Jakeschincariol/day-trader-skill
+
+[Repository](https://github.com/Jakeschincariol/day-trader-skill) · Publisher: [Jakeschincariol](https://github.com/Jakeschincariol) · [Suede listing](https://skills.suedeai.ai/directory/jakeschincariol/day-trader-skill/)
+
+- **93/100 · A** · [trader-timemachine](https://github.com/Jakeschincariol/day-trader-skill/blob/main/trader-timemachine/SKILL.md): Time Machine. [Suede](https://skills.suedeai.ai/directory/jakeschincariol/day-trader-skill/#trader-timemachine)
+
 <a id="jasoncolapietro--suede-creator-skills"></a>
 
 ## JasonColapietro/suede-creator-skills
@@ -299,6 +417,17 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 - **94/100 · A** · [markdown-mermaid-writing](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/markdown-mermaid-writing/SKILL.md): Writes scientific Markdown documentation and Mermaid diagrams for workflows, relationships, timelines, and schemas. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#markdown-mermaid-writing)
 - **94/100 · A** · [scientific-writing](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scientific-writing/SKILL.md): Drafts, revises, and audits scientific manuscripts or reports with evidence provenance, reporting-guideline coverage, authorship accountability, confidentiality controls, and local consistency checks. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/scientific-writing/)
 - **86/100 · B** · [dhdna-profiler](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/dhdna-profiler/SKILL.md): Applies the DHDNA framework as an exploratory rubric for reasoning and writing patterns in supplied text. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#dhdna-profiler)
+
+<a id="k-dense-ai--scientific-agent-skills"></a>
+
+## K-Dense-AI/scientific-agent-skills
+
+[Repository](https://github.com/K-Dense-AI/scientific-agent-skills) · Publisher: [K-Dense-AI](https://github.com/K-Dense-AI) · [Suede listing](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/)
+
+- **93/100 · A** · [networkx](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/networkx/SKILL.md): Creates, analyzes, and visualizes complex networks and graphs in Python with NetworkX. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#networkx)
+- **88/100 · B** · [pysam](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pysam/SKILL.md): Provides Python/HTSlib workflows for genomic files. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#pysam)
+- **87/100 · B** · [bids](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/bids/SKILL.md): Organizes, queries, validates, and converts Brain Imaging Data Structure (BIDS) datasets. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#bids)
+- **86/100 · B** · [dhdna-profiler](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/dhdna-profiler/SKILL.md): Applies the DHDNA framework as an exploratory rubric for reasoning and writing patterns in supplied text. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#dhdna-profiler)
 
 <a id="korey2028-prog--resume-claim-guard"></a>
 
@@ -368,6 +497,14 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 - **92/100 · A** · [technical-doc-creator](https://github.com/mhattingpete/claude-skills-marketplace/blob/main/visual-documentation-plugin/skills/technical-doc-creator/SKILL.md): Creates HTML technical documentation with code blocks, API workflows, system architecture diagrams, and syntax highlighting for API references and developer documentation. [Suede](https://skills.suedeai.ai/directory/mhattingpete/claude-skills-marketplace/technical-doc-creator/)
 - **91/100 · A** · [codebase-documenter](https://github.com/mhattingpete/claude-skills-marketplace/blob/main/productivity-skills-plugin/skills/codebase-documenter/SKILL.md): Generates documentation explaining how a codebase works, including architecture, key components, data flow, and development guidelines, for understanding unfamiliar code and onboarding. [Suede](https://skills.suedeai.ai/directory/mhattingpete/claude-skills-marketplace/codebase-documenter/)
 
+<a id="miqdadbadjuber--anti-slop"></a>
+
+## miqdadbadjuber/anti-slop
+
+[Repository](https://github.com/miqdadbadjuber/anti-slop) · Publisher: [miqdadbadjuber](https://github.com/miqdadbadjuber) · [Suede listing](https://skills.suedeai.ai/directory/miqdadbadjuber/anti-slop/)
+
+- **85/100 · B** · [antislop-copywriting](https://github.com/miqdadbadjuber/anti-slop/blob/main/skills/antislop-copywriting/SKILL.md): Copy and text skill for antislop. [Suede](https://skills.suedeai.ai/directory/miqdadbadjuber/anti-slop/#antislop-copywriting)
+
 <a id="mohamedabdallah-14--unslop"></a>
 
 ## MohamedAbdallah-14/unslop
@@ -389,6 +526,36 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 
 - **93/100 · A** · [release-announcement](https://github.com/Necmttn/ax/blob/main/skills/release-announcement/SKILL.md): Drafts or revises ax release announcements and website changelog pages using Release Please range evidence, git commits, and ax sessions. [Suede](https://skills.suedeai.ai/directory/necmttn/ax/release-announcement/)
 
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **94/100 · A** · [writing-guidelines](https://github.com/nexu-io/open-design/blob/main/skills/writing-guidelines/SKILL.md): Review docs/prose for Writing Guidelines compliance. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#writing-guidelines)
+- **93/100 · A** · [blog-post](https://github.com/nexu-io/open-design/blob/main/design-templates/blog-post/SKILL.md): A long-form article / blog post — masthead, hero image placeholder, article body with figures and pull quotes, author byline, related posts. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#blog-post)
+- **92/100 · A** · [after-hours-editorial-template](https://github.com/nexu-io/open-design/blob/main/skills/after-hours-editorial-template/SKILL.md): Luxury dark-editorial HyperFrames template for three-page cinematic storyboards, inspired by haute couture title cards and magazine chapter spreads. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#after-hours-editorial-template)
+- **84/100 · B** · [social-reddit-card](https://github.com/nexu-io/open-design/blob/main/skills/social-reddit-card/SKILL.md): Realistic Reddit post card with vote rail and comment count, suited to video overlays or story sharing. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#social-reddit-card)
+- **84/100 · B** · [youtube-clipper](https://github.com/nexu-io/open-design/blob/main/skills/youtube-clipper/SKILL.md): YouTube clip generation and editing with automated workflows — pull source video, slice highlights, add captions, and export. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#youtube-clipper)
+
+<a id="nexu-io--openmotion"></a>
+
+## nexu-io/openmotion
+
+[Repository](https://github.com/nexu-io/openmotion) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/openmotion/)
+
+- **94/100 · A** · [openmotion-retro-flat-scene](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-retro-flat-scene/SKILL.md): OpenMotion — Make a two-tone flat illustration story on orange, with a character at a computer, big gesture close-ups and a burst reveal of the product. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-retro-flat-scene)
+- **91/100 · A** · [openmotion-archive-collage](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-archive-collage/SKILL.md): OpenMotion — Make a retro biography explainer from paper-puppet cutouts, archive photos, op-art backdrops, big condensed numbers and taped notes on blueprint paper. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-archive-collage)
+- **91/100 · A** · [openmotion-article-illustrations](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-article-illustrations/SKILL.md): OpenMotion — Turn the key ideas of an article into hand-drawn line-illustration cards with a small mascot and handwritten captions. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-article-illustrations)
+- **91/100 · A** · [openmotion-clay-explainer](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-clay-explainer/SKILL.md): OpenMotion — Tell a simple science or story idea with plasticine characters, soft studio light and stop-motion timing. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-clay-explainer)
+- **91/100 · A** · [openmotion-ink-ribbon](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-ink-ribbon/SKILL.md): OpenMotion — Make a promo where one glossy ribbon sweeps through the frame and ties together outlined type, icon steps and the product name. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-ink-ribbon)
+- **91/100 · A** · [openmotion-paper-diorama](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-paper-diorama/SKILL.md): OpenMotion — Turn a history or process story into layered cut-paper diorama scenes with a slow camera push between paper planes. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-paper-diorama)
+- **91/100 · A** · [openmotion-red-pen-archive](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-red-pen-archive/SKILL.md): OpenMotion — Add archive-paper graphics to a presenter video where one red pen circles, strikes and corrects claims with cited sources. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-red-pen-archive)
+- **91/100 · A** · [openmotion-storyboard-to-motion](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-storyboard-to-motion/SKILL.md): OpenMotion — Turn an approved static storyboard into a multi-shot motion piece where every shot is its own editable composition that settles exactly on its storyboard frame. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-storyboard-to-motion)
+- **91/100 · A** · [openmotion-storybook-myth](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-storybook-myth/SKILL.md): OpenMotion — Tell a fable, myth or legend as painted picture-book scenes with a parchment text page and drifting light. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-storybook-myth)
+- **85/100 · B** · [openmotion-presenter-story](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-presenter-story/SKILL.md): OpenMotion — Adapt presenter-led videos using reusable motion design recipes for listicles, workflow demonstrations and product walkthroughs. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-presenter-story)
+- **84/100 · B** · [openmotion-shot-breakdown](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-shot-breakdown/SKILL.md): OpenMotion — Break a reference video into a shot-by-shot board: one card per shot with a frame grab, timecode, shot size, lens, movement, why it cuts there and what it adds to the story. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-shot-breakdown)
+
 <a id="nvidia--skills"></a>
 
 ## NVIDIA/skills
@@ -404,6 +571,23 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 [Repository](https://github.com/OakcoderX/awesome-agent-skills) · Publisher: [OakcoderX](https://github.com/OakcoderX) · [Suede listing](https://skills.suedeai.ai/directory/oakcoderx/awesome-agent-skills/)
 
 - **83/100 · B** · [socratic-story-cartographer](https://github.com/OakcoderX/awesome-agent-skills/blob/main/socratic-story-cartographer/SKILL.md): Diagnose and iteratively improve novels, screenplays, scenes, characters, and story outlines using competing hypotheses, falsification, counterfactual tests, evidence anchors, minimum-sufficient intervention, blind re-check, and… [Suede](https://skills.suedeai.ai/directory/oakcoderx/awesome-agent-skills/#socratic-story-cartographer)
+
+<a id="othmanadi--planning-with-files"></a>
+
+## OthmanAdi/planning-with-files
+
+[Repository](https://github.com/OthmanAdi/planning-with-files) · Publisher: [OthmanAdi](https://github.com/OthmanAdi) · [Suede listing](https://skills.suedeai.ai/directory/othmanadi/planning-with-files/)
+
+- **85/100 · B** · [secure-planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/secure-planning/skill/SKILL.md): Explicit Linux file-based planning for multi-step tasks. [Suede](https://skills.suedeai.ai/directory/othmanadi/planning-with-files/#secure-planning-with-files)
+
+<a id="paperclipai--paperclip"></a>
+
+## paperclipai/paperclip
+
+[Repository](https://github.com/paperclipai/paperclip) · Publisher: [paperclipai](https://github.com/paperclipai) · [Suede listing](https://skills.suedeai.ai/directory/paperclipai/paperclip/)
+
+- **91/100 · A** · [paperclip-distill](https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/paperclip-distill/SKILL.md): Use when an operation issue is a Paperclip cursor-window, distill, or backfill. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#paperclip-distill)
+- **84/100 · B** · [release-announcement](https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md): Write a release announcement — changelog, blog post, in-app note, or social post — that leads with user impact, names the audience, and includes upgrade/migration steps without filler. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#release-announcement)
 
 <a id="phuryn--pm-skills"></a>
 
@@ -430,6 +614,15 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 
 - **87/100 · B** · [generic-language-killer](https://github.com/realkimbarrett/advertising-skills/blob/main/skills/qa/generic-language-killer/SKILL.md): Removes vague, corporate, or AI-sounding language and replaces it with clear, specific, human wording when copy sounds generic or too fluffy. [Suede](https://skills.suedeai.ai/directory/realkimbarrett/advertising-skills/generic-language-killer/)
 
+<a id="rehan-remade--universal-modder"></a>
+
+## rehan-remade/universal-modder
+
+[Repository](https://github.com/rehan-remade/universal-modder) · Publisher: [rehan-remade](https://github.com/rehan-remade) · [Suede listing](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/)
+
+- **94/100 · A** · [game-recon](https://github.com/rehan-remade/universal-modder/blob/main/skills/game-recon/SKILL.md): Figure out how a specific installed game can be modded, before writing any mod code. [Suede](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/#game-recon)
+- **93/100 · A** · [game-research-websearch](https://github.com/rehan-remade/universal-modder/blob/main/skills/game-research-websearch/SKILL.md): Research a game, engine or modding technique on the open web with archive-aware, rate-limit-safe searches — Wayback Machine/archive.today for dead forums (XeNTaX, Zenhax, old threads), GitHub code/repo search, Nexus/Steam… [Suede](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/#game-research-websearch)
+
 <a id="sergebulaev--linkedin-skills"></a>
 
 ## sergebulaev/linkedin-skills
@@ -438,6 +631,19 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 
 - **95/100 · A** · [linkedin-interviewer](https://github.com/sergebulaev/linkedin-skills/blob/main/skills/linkedin-interviewer/SKILL.md): Interviews the user to gather raw material for posts, building a Story Bank of roles, numbers, turning points, and positions. [Suede](https://skills.suedeai.ai/directory/sergebulaev/linkedin-skills/linkedin-interviewer/)
 - **89/100 · B** · [linkedin-humanizer](https://github.com/sergebulaev/linkedin-skills/blob/main/skills/linkedin-humanizer/SKILL.md): Remove AI tells from LinkedIn posts/comments: 2026 vocabulary density, reveal bridges, staccato fragments, stacked triads, performed sincerity. [Suede](https://skills.suedeai.ai/directory/sergebulaev/linkedin-skills/#linkedin-humanizer)
+
+<a id="thedotmack--claude-mem"></a>
+
+## thedotmack/claude-mem
+
+[Repository](https://github.com/thedotmack/claude-mem) · Publisher: [thedotmack](https://github.com/thedotmack) · [Suede listing](https://skills.suedeai.ai/directory/thedotmack/claude-mem/)
+
+- **94/100 · A** · [request-progress](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/request-progress/SKILL.md): Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas and group each area's requests into sub focuses, and write the build story, so My Work shows… [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#request-progress)
+- **93/100 · A** · [set-mode](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/set-mode/SKILL.md): Set the claude-mem observation mode for one project only, by writing its .claude-mem.json. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#set-mode)
+- **93/100 · A** · [timeline-report](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/timeline-report/SKILL.md): Generate a "Journey Into \[Project\]" narrative report analyzing a project's entire development history from claude-mem's timeline. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#timeline-report)
+- **93/100 · A** · [weekly-digests](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/weekly-digests/SKILL.md): Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#weekly-digests)
+- **91/100 · A** · [screenpipe](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/screenpipe/SKILL.md): Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#screenpipe)
+- **87/100 · B** · [host-observer](https://github.com/thedotmack/claude-mem/blob/main/claude-mem-grok-bot/skills/host-observer/SKILL.md): Use this when fulfilling claude-mem observer jobs on Grok Bot: reply only skip\_summary or one full observation XML, never prose. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#host-observer)
 
 <a id="tronghieu--agent-skills"></a>
 
@@ -456,6 +662,22 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 
 - **93/100 · A** · [writing-guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/writing-guidelines/SKILL.md): Review docs/prose for Writing Guidelines compliance. [Suede](https://skills.suedeai.ai/directory/vercel-labs/agent-skills/#writing-guidelines)
 
+<a id="wanshuiyin--auto-claude-code-research-in-sleep"></a>
+
+## wanshuiyin/Auto-claude-code-research-in-sleep
+
+[Repository](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · Publisher: [wanshuiyin](https://github.com/wanshuiyin) · [Suede listing](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/)
+
+- **94/100 · A** · [experiment-audit](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/experiment-audit/SKILL.md): Audit experiment integrity before claiming results. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#experiment-audit)
+- **94/100 · A** · [idea-discovery-robot](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/idea-discovery-robot/SKILL.md): Workflow 1 adaptation for robotics and embodied AI. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#idea-discovery-robot)
+- **94/100 · A** · [integrity-forensics](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/integrity-forensics/SKILL.md): Run the Anti-Autoresearch integrity-forensics sweep (span-anchored evidence ledger → GPT auditors propose findings → a rules-only reporter that lists every proposal with what the auditor said about it) against a paper via a SHA-pinned… [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#integrity-forensics)
+- **94/100 · A** · [patent-novelty-check](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/patent-novelty-check/SKILL.md): Assess patent novelty and non-obviousness against prior art. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#patent-novelty-check)
+- **94/100 · A** · [specification-writing](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/specification-writing/SKILL.md): Write the full patent specification from claims and invention disclosure. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#specification-writing)
+- **94/100 · A** · [writing-systems-papers](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/writing-systems-papers/SKILL.md): Paragraph-level structural blueprint for 10-12 page systems papers targeting OSDI, SOSP, ASPLOS, NSDI, and EuroSys. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#writing-systems-papers)
+- **93/100 · A** · [novelty-check](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/skills-codex-claude-review/novelty-check/SKILL.md): Verify research idea novelty against recent literature. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#novelty-check)
+- **93/100 · A** · [paper-plan](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/skills-codex-claude-review/paper-plan/SKILL.md): Generate a structured paper outline from review conclusions and experiment results. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#paper-plan)
+- **87/100 · B** · [paper-writing](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/paper-writing/SKILL.md): Workflow 3: Full paper writing pipeline that goes from a narrative report to a polished, submission-ready PDF. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#paper-writing)
+
 <a id="wgwtest--novel-writing"></a>
 
 ## wgwtest/novel-writing
@@ -471,6 +693,37 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 [Repository](https://github.com/wondelai/skills) · Publisher: [wondelai](https://github.com/wondelai) · [Suede listing](https://skills.suedeai.ai/directory/wondelai/skills/)
 
 - **94/100 · A** · [technical-documentation](https://github.com/wondelai/skills/blob/main/technical-documentation/SKILL.md): Audit, write, and improve developer documentation using Google's Developer Documentation Style Guide and Technical Writing courses. [Suede](https://skills.suedeai.ai/directory/wondelai/skills/#technical-documentation)
+
+<a id="wshobson--agents"></a>
+
+## wshobson/agents
+
+[Repository](https://github.com/wshobson/agents) · Publisher: [wshobson](https://github.com/wshobson) · [Suede listing](https://skills.suedeai.ai/directory/wshobson/agents/)
+
+- **92/100 · A** · [avoid-ai-writing](https://github.com/wshobson/agents/blob/main/plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md): Audit and rewrite prose so it stops reading as machine-generated. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#avoid-ai-writing)
+- **92/100 · A** · [memory-safety-patterns](https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/memory-safety-patterns/SKILL.md): Implement memory-safe programming with RAII, ownership, smart pointers, and resource management across Rust, C++, and C. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#memory-safety-patterns)
+- **91/100 · A** · [hads](https://github.com/wshobson/agents/blob/main/plugins/documentation-standards/skills/hads/SKILL.md): Use when writing technical documentation that needs to be readable by both humans and AI models, converting existing docs to HADS format, validating a HADS document, or optimizing documentation for token-efficient AI consumption. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#hads)
+
+<a id="yikart--aitoearn"></a>
+
+## yikart/AiToEarn
+
+[Repository](https://github.com/yikart/AiToEarn) · Publisher: [yikart](https://github.com/yikart) · [Suede listing](https://skills.suedeai.ai/directory/yikart/aitoearn/)
+
+- **84/100 · B** · [byted-basic-working-principles](https://github.com/yikart/AiToEarn/blob/main/skills/claude-plugin-aitoearn/skills/byted-basic-working-principles/SKILL.md): Read before starting or continuing a video creation or editing task: reviewing source material, planning a script or storyboard, preparing visuals, assembling or revising a cut, adjusting captions or sound, checking results, or exporting. [Suede](https://skills.suedeai.ai/directory/yikart/aitoearn/#byted-basic-working-principles)
+
+<a id="yuan1z0825--nature-skills"></a>
+
+## Yuan1z0825/nature-skills
+
+[Repository](https://github.com/Yuan1z0825/nature-skills) · Publisher: [Yuan1z0825](https://github.com/Yuan1z0825) · [Suede listing](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/)
+
+- **96/100 · A** · [nature-academic-search](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-academic-search/SKILL.md): Search literature across sources, verify or manage citations, and build MeSH strategies or citation-impact audits. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#nature-academic-search)
+- **93/100 · A** · [nature-response](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-response/SKILL.md): Draft, audit, or revise responses to peer review, revision cover letters, and marked-manuscript or LaTeX revision packages. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#nature-response)
+- **92/100 · A** · [nature-polishing](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-polishing/SKILL.md): Polish, translate, or tighten existing academic prose while preserving facts, terminology, and evidence boundaries. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#nature-polishing)
+- **92/100 · A** · [nature-writing](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-writing/SKILL.md): Draft or restructure scientific manuscript arguments, sections, and initial-submission materials from author-provided evidence. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#nature-writing)
+- **86/100 · B** · [researchwrite](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-proposal-writer/SKILL.md): Compose, revise, or audit research proposals, opening reports, and research plans from supporting evidence. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#researchwrite)
+- **85/100 · B** · [nature-shared](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-shared/SKILL.md): Internal shared-reference support package for installed Nature Skills, including nature-writing, nature-polishing, nature-response, nature-reader, and nature-paper2ppt. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#nature-shared)
 
 ---
 

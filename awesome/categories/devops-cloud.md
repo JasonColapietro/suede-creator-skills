@@ -6,7 +6,7 @@
 
 Skills for deploying, operating and observing software: cloud platforms, infrastructure as code, CI/CD, monitoring and incident response. Many come from the platform vendors themselves, so the agent works from the provider's own guidance.
 
-**362 accepted skills · 39 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**469 accepted skills · 48 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=devops-cloud&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -15,12 +15,16 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 <details>
 <summary>Browse publishers in this category</summary>
 
+- [addyosmani/agent-skills](#addyosmani--agent-skills)
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
+- [anbeime/skill](#anbeime--skill)
 - [anthropics/claude-plugins-official](#anthropics--claude-plugins-official)
 - [antonbabenko/terraform-skill](#antonbabenko--terraform-skill)
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [browserbase/skills](#browserbase--skills)
 - [cloudflare/skills](#cloudflare--skills)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
 - [eduardo-sl/go-agent-skills](#eduardo-sl--go-agent-skills)
 - [expo/skills](#expo--skills)
 - [firebase/skills](#firebase--skills)
@@ -31,6 +35,7 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 - [gooseworks-ai/goose-skills](#gooseworks-ai--goose-skills)
 - [hashicorp/agent-skills](#hashicorp--agent-skills)
 - [huggingface/skills](#huggingface--skills)
+- [Jakeschincariol/replica-skill](#jakeschincariol--replica-skill)
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
@@ -41,6 +46,7 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 - [metalbear-co/skills](#metalbear-co--skills)
 - [microsoft/azure-skills](#microsoft--azure-skills)
 - [mrhy7176/cloudgpu-agent-skills](#mrhy7176--cloudgpu-agent-skills)
+- [nexu-io/open-design](#nexu-io--open-design)
 - [NVIDIA/skills](#nvidia--skills)
 - [obra/superpowers-lab](#obra--superpowers-lab)
 - [openai/skills](#openai--skills)
@@ -50,12 +56,57 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 - [redis/agent-skills](#redis--agent-skills)
 - [replicate/skills](#replicate--skills)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
+- [thedotmack/claude-mem](#thedotmack--claude-mem)
 - [vercel-labs/agent-skills](#vercel-labs--agent-skills)
+- [wanshuiyin/Auto-claude-code-research-in-sleep](#wanshuiyin--auto-claude-code-research-in-sleep)
 - [wondelai/skills](#wondelai--skills)
+- [wshobson/agents](#wshobson--agents)
 - [ykdojo/claude-code-tips](#ykdojo--claude-code-tips)
 - [zxkane/aws-skills](#zxkane--aws-skills)
 
 </details>
+
+<a id="addyosmani--agent-skills"></a>
+
+## addyosmani/agent-skills
+
+[Repository](https://github.com/addyosmani/agent-skills) · Publisher: [addyosmani](https://github.com/addyosmani) · [Suede listing](https://skills.suedeai.ai/directory/addyosmani/agent-skills/)
+
+- **92/100 · A** · [observability-and-instrumentation](https://github.com/addyosmani/agent-skills/blob/main/skills/observability-and-instrumentation/SKILL.md): Instruments code so production behavior is visible and diagnosable. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#observability-and-instrumentation)
+- **92/100 · A** · [shipping-and-launch](https://github.com/addyosmani/agent-skills/blob/main/skills/shipping-and-launch/SKILL.md): Prepares production launches. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#shipping-and-launch)
+- **91/100 · A** · [ci-cd-and-automation](https://github.com/addyosmani/agent-skills/blob/main/skills/ci-cd-and-automation/SKILL.md): Automates CI/CD pipeline setup. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#ci-cd-and-automation)
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **94/100 · A** · [run-without-you](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/run-without-you/SKILL.md): Use when a graded managed agent should run on a schedule, on an event trigger or on demand ('run it every morning'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#run-without-you)
+- **94/100 · A** · [team-communications](https://github.com/alirezarezvani/claude-skills/blob/main/project-management/skills/team-communications/SKILL.md): Use for any internal communication: 3P updates, weekly or status reports, newsletters, FAQs, incident reports, leadership updates ('write my update'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#team-communications)
+- **93/100 · A** · [aws-solution-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/aws-solution-architect/SKILL.md): Use when designing or costing an AWS architecture (serverless, Lambda, API Gateway, DynamoDB, ECS, Aurora, CloudFormation, migration to AWS). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#aws-solution-architect)
+- **93/100 · A** · [azure-cloud-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/azure-cloud-architect/SKILL.md): Use when designing or costing an Azure architecture (AKS, App Service, Functions, Cosmos DB, Bicep or ARM, Azure DevOps, migration to Azure). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#azure-cloud-architect)
+- **93/100 · A** · [cloud-finops](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/cloud-finops/SKILL.md): Use for any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service that spiked (NAT gateway, egress, storage), cost anomaly alert thresholds, untagged or unallocated spend and tag cleanup for showback or… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cloud-finops)
+- **93/100 · A** · [cloud-security](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/cloud-security/SKILL.md): Use when checking AWS, Azure or GCP for security misconfigurations: IAM privilege escalation, public buckets, open security groups, IaC gaps. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cloud-security)
+- **93/100 · A** · [docker-development](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/docker-development/skills/docker-development/SKILL.md): Use for any Dockerfile or docker-compose file to write, optimize or review, before editing it. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#docker-development)
+- **93/100 · A** · [gcp-cloud-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/gcp-cloud-architect/SKILL.md): Design, deploy and cut the cost of Google Cloud setups: Cloud Run, GKE, Functions, Cloud SQL, BigQuery, moving to GCP. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#gcp-cloud-architect)
+- **93/100 · A** · [incident-commander](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/incident-commander/SKILL.md): Use when declaring or running a production incident or outage, or writing its post-incident review. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#incident-commander)
+- **93/100 · A** · [incident-response](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/incident-response/SKILL.md): Handle a suspected security breach: triage, SEV1-SEV4 severity, escalation and forensic evidence, per NIST SP 800-61. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#incident-response)
+- **93/100 · A** · [kubernetes-operator](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/kubernetes-operator/SKILL.md): Use when building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF), before writing the controller. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#kubernetes-operator)
+- **93/100 · A** · [nis2-readiness](https://github.com/alirezarezvani/claude-skills/blob/main/ra-qm-team/skills/nis2-readiness/SKILL.md): Use when a cyberattack, ransomware or outage hits a hospital, utility, transport, digital-infrastructure or other EU company and it must report under NIS2 (Directive 2022/2555) or the German NIS2UmsuCG/BSIG - 24h early warning, 72h… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#nis2-readiness)
+- **93/100 · A** · [runbook-generator](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/runbook-generator/SKILL.md): Use when a service needs runbooks for deploy, incident response, maintenance or rollback, before launch. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#runbook-generator)
+- **93/100 · A** · [secrets-vault-manager](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/secrets-vault-manager/SKILL.md): Use when setting up HashiCorp Vault, AWS Secrets Manager, Azure Key Vault or GCP Secret Manager, rotating secrets or auditing secret access. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#secrets-vault-manager)
+- **93/100 · A** · [senior-devops](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-devops/SKILL.md): Set up CI/CD pipelines, infrastructure as code, containers and deployments on AWS, GCP or Azure. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#senior-devops)
+- **93/100 · A** · [terraform-patterns](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/terraform-patterns/skills/terraform-patterns/SKILL.md): Use for any Terraform module, state backend, provider setup or IaC security review, before editing .tf files. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#terraform-patterns)
+- **88/100 · B** · [ship-gate](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/ship-gate/SKILL.md): Use before deploying or going live ('am I ready to ship', 'can I deploy', 'preflight check'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#ship-gate)
+
+<a id="anbeime--skill"></a>
+
+## anbeime/skill
+
+[Repository](https://github.com/anbeime/skill) · Publisher: [anbeime](https://github.com/anbeime) · [Suede listing](https://skills.suedeai.ai/directory/anbeime/skill/)
+
+- **84/100 · B** · [cli-anything-eth2-quickstart](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-eth2-quickstart/SKILL.md): Use eth2-quickstart to autonomously deploy a hardened Ethereum node, install execution and consensus clients, configure validator metadata, expose RPC safely, and inspect node health with structured JSON output. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-eth2-quickstart)
 
 <a id="anthropics--claude-plugins-official"></a>
 
@@ -181,6 +232,70 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 - **84/100 · B** · [sandbox-migrate-to-next](https://github.com/cloudflare/skills/blob/main/skills/sandbox-migrate-to-next/SKILL.md): Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). [Suede](https://skills.suedeai.ai/directory/cloudflare/skills/#sandbox-migrate-to-next)
 - **84/100 · B** · [sandbox-stable](https://github.com/cloudflare/skills/blob/main/skills/sandbox-stable/SKILL.md): Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. [Suede](https://skills.suedeai.ai/directory/cloudflare/skills/#sandbox-stable)
 - **84/100 · B** · [workers-profiling](https://github.com/cloudflare/skills/blob/main/skills/workers-profiling/SKILL.md): Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. [Suede](https://skills.suedeai.ai/directory/cloudflare/skills/#workers-profiling)
+
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **94/100 · A** · [vercel-deploy](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/vercel-deploy/SKILL.md): Deploy applications and websites to Vercel. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#vercel-deploy)
+- **93/100 · A** · [helm-chart-scaffolding](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/helm-chart-scaffolding/SKILL.md): Comprehensive guidance for creating, organizing, and managing Helm charts for packaging and deploying Kubernetes applications. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#helm-chart-scaffolding)
+- **93/100 · A** · [incident-reporting-navigator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/incident-reporting-navigator/SKILL.md): Use when a security incident, data breach, or actively exploited vulnerability raises the question "who must we notify, where, and by when?" Screens one incident across the EU reporting regimes — NIS2, GDPR, DORA, and the Cyber… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#incident-reporting-navigator)
+- **93/100 · A** · [senior-devops](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/senior-devops/SKILL.md): Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud platforms (AWS, GCP, Azure). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#senior-devops)
+- **92/100 · A** · [cloud-run-basics](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/cloud-run-basics/SKILL.md): Manages Cloud Run services, jobs, and worker pools. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#cloud-run-basics)
+- **92/100 · A** · [cloudflare-deploy](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/cloudflare-deploy/SKILL.md): Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#cloudflare-deploy)
+- **92/100 · A** · [emerging-techniques-knowledge-distillation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/emerging-techniques-knowledge-distillation/SKILL.md): Compress large language models using knowledge distillation from teacher to student models. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#emerging-techniques-knowledge-distillation)
+- **92/100 · A** · [evaluation-nemo-evaluator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator/SKILL.md): Evaluates LLMs across 100+ benchmarks from 18+ harnesses (MMLU, HumanEval, GSM8K, safety, VLM) with multi-backend execution. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#evaluation-nemo-evaluator)
+- **92/100 · A** · [github-actions-creator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/github-actions-creator/SKILL.md): Use when the user wants to create, generate, or set up a GitHub Actions workflow. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#github-actions-creator)
+- **92/100 · A** · [infrastructure-modal](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/infrastructure-modal/SKILL.md): Serverless GPU cloud platform for running ML workloads. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#infrastructure-modal)
+- **92/100 · A** · [infrastructure-skypilot](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/infrastructure-skypilot/SKILL.md): Multi-cloud orchestration for ML workloads with automatic cost optimization. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#infrastructure-skypilot)
+- **92/100 · A** · [modal](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/modal/SKILL.md): Run Python code in the cloud with serverless containers, GPUs, and autoscaling. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#modal)
+- **92/100 · A** · [netlify-deploy](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/netlify-deploy/SKILL.md): Deploy web projects to Netlify using the Netlify CLI (\`npx netlify\`). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#netlify-deploy)
+- **92/100 · A** · [observability-phoenix](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/observability-phoenix/SKILL.md): Open-source AI observability platform for LLM tracing, evaluation, and monitoring. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#observability-phoenix)
+- **92/100 · A** · [optimization-gguf](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/optimization-gguf/SKILL.md): GGUF format and llama.cpp quantization for efficient CPU/GPU inference. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#optimization-gguf)
+- **92/100 · A** · [optimization-hqq](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/optimization-hqq/SKILL.md): Half-Quadratic Quantization for LLMs without calibration data. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#optimization-hqq)
+- **92/100 · A** · [render-deploy](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/render-deploy/SKILL.md): Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#render-deploy)
+- **91/100 · A** · [aws-serverless](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/aws-serverless/SKILL.md): Specialized skill for building production-ready serverless applications on AWS. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#aws-serverless)
+- **91/100 · A** · [azure-functions](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/azure-functions/SKILL.md): Expert patterns for Azure Functions development including isolated worker model, Durable Functions orchestration, cold start optimization, and production patterns. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#azure-functions)
+- **91/100 · A** · [gcp-cloud-run](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/gcp-cloud-run/SKILL.md): Specialized skill for building production-ready serverless applications on GCP. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#gcp-cloud-run)
+- **91/100 · A** · [internal-comms](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/internal-comms/SKILL.md): A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#internal-comms)
+- **91/100 · A** · [manifest](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/manifest/SKILL.md): Install and configure the Manifest observability plugin for your agents. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#manifest)
+- **91/100 · A** · [pb-deploy](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/pocketbase/pb-deploy/SKILL.md): Production deployment for PocketBase. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pb-deploy)
+- **91/100 · A** · [upstash-qstash](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/web-development/upstash-qstash/SKILL.md): Upstash QStash expert for serverless message queues, scheduled jobs, and reliable HTTP-based task delivery without managing infrastructure. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#upstash-qstash)
+- **91/100 · A** · [vercel-deployment](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/vercel-deployment/SKILL.md): Expert knowledge for deploying to Vercel with Next.js Use when: vercel, deploy, deployment, hosting, production. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#vercel-deployment)
+- **90/100 · A** · [railway-status](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/railway/status/SKILL.md): Check current Railway project status for this directory. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#railway-status)
+- **88/100 · B** · [loki-mode](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/loki-mode/SKILL.md): Multi-agent autonomous startup system for Claude Code. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#loki-mode)
+- **88/100 · B** · [railway-deployment](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/railway/deployment/SKILL.md): Manage Railway deployments - view logs, redeploy, restart, or remove deployments. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#railway-deployment)
+- **87/100 · B** · [file-uploads](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/file-uploads/SKILL.md): Expert at handling file uploads and cloud storage. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#file-uploads)
+- **87/100 · B** · [railway-deploy](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/railway/deploy/SKILL.md): Deploy code to Railway using "railway up". [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#railway-deploy)
+- **86/100 · B** · [devops-iac-engineer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/devops-iac-engineer/SKILL.md): Implements infrastructure as code using Terraform, Kubernetes, and cloud platforms. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#devops-iac-engineer)
+- **86/100 · B** · [supply-chain-guard](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/supply-chain-guard/SKILL.md): Detect and remediate software supply chain attacks in npm, PyPI, crates.io, GitHub Actions, and CI/CD pipelines by scanning for known compromised packages, malicious versions, filesystem IOCs, C2 indicators, and CI/CD misconfigurations. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#supply-chain-guard)
+- **85/100 · B** · [deployment-procedures](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/deployment-procedures/SKILL.md): Production deployment principles and decision-making. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#deployment-procedures)
+- **85/100 · B** · [emerging-techniques-model-merging](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/emerging-techniques-model-merging/SKILL.md): Merge multiple fine-tuned models using mergekit to combine capabilities without retraining. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#emerging-techniques-model-merging)
+- **85/100 · B** · [gitops-workflow](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/gitops-workflow/SKILL.md): Complete guide to implementing GitOps workflows with ArgoCD and Flux for automated Kubernetes deployments. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#gitops-workflow)
+- **85/100 · B** · [gke-basics](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/gke-basics/SKILL.md): Plans, creates, and configures production-ready Google Kubernetes Engine (GKE) clusters using the golden path Autopilot configuration. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#gke-basics)
+- **85/100 · B** · [google-cloud-onboarding](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/google-cloud-onboarding/SKILL.md): Guides developers through their first steps on Google Cloud, covering account creation, billing setup, project management, CLI installation, and deploying a first resource. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#google-cloud-onboarding)
+- **85/100 · B** · [infrastructure-lambda-labs](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/infrastructure-lambda-labs/SKILL.md): Reserved and on-demand GPU cloud instances for ML training and inference. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#infrastructure-lambda-labs)
+- **85/100 · B** · [it-operations](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/it-operations/SKILL.md): Manages IT infrastructure, monitoring, incident response, and service reliability. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#it-operations)
+- **85/100 · B** · [latchbio-integration](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/latchbio-integration/SKILL.md): Latch platform for bioinformatics workflows. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#latchbio-integration)
+- **85/100 · B** · [railway-environment](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/railway/environment/SKILL.md): Query, stage, and apply configuration changes for Railway environments. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#railway-environment)
+- **85/100 · B** · [railway-projects](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/railway/projects/SKILL.md): List, switch, and configure Railway projects. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#railway-projects)
+- **85/100 · B** · [railway-service](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/railway/service/SKILL.md): Check service status, rename services, change service icons, link services, or create services with Docker images. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#railway-service)
+- **84/100 · B** · [bash-pro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/bash-pro/SKILL.md): Master of defensive Bash scripting for production automation, CI/CD pipelines, and system utilities. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#bash-pro)
+- **84/100 · B** · [cf-crawl](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/utilities/cf-crawl/SKILL.md): Crawl entire websites using Cloudflare Browser Rendering /crawl API. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#cf-crawl)
+- **84/100 · B** · [cloud-architect](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/cloud-architect/SKILL.md): Expert cloud architect specializing in AWS/Azure/GCP multi-cloud infrastructure design, advanced IaC (Terraform/OpenTofu/CDK), FinOps cost optimization, and modern architectural patterns. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#cloud-architect)
+- **84/100 · B** · [cloud-devops](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/cloud-devops/SKILL.md): Cloud infrastructure and DevOps workflow covering AWS, Azure, GCP, Kubernetes, Terraform, CI/CD, monitoring, and cloud-native development. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#cloud-devops)
+- **84/100 · B** · [docker-expert](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/docker-expert/SKILL.md): Docker containerization expert with deep knowledge of multi-stage builds, image optimization, container security, Docker Compose orchestration, and production deployment patterns. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#docker-expert)
+- **84/100 · B** · [github-automation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/github-automation/SKILL.md): Automate GitHub repositories, issues, pull requests, branches, CI/CD, and permissions via Rube MCP (Composio). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#github-automation)
+- **84/100 · B** · [github-workflow-automation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/github-workflow-automation/SKILL.md): Automate GitHub workflows with AI assistance. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#github-workflow-automation)
+- **84/100 · B** · [hono](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/web-development/hono/SKILL.md): Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno, Bun, Node.js, and any WinterCG-compatible runtime. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#hono)
+- **84/100 · B** · [incident-responder](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/incident-responder/SKILL.md): Expert SRE incident responder specializing in rapid problem resolution, modern observability, and comprehensive incident management. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#incident-responder)
+- **84/100 · B** · [kubernetes-architect](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/kubernetes-architect/SKILL.md): Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and enterprise container orchestration. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#kubernetes-architect)
+- **84/100 · B** · [observability-engineer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/observability-engineer/SKILL.md): Build production-ready monitoring, logging, and tracing systems. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#observability-engineer)
+- **84/100 · B** · [safety-alignment-llamaguard](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/safety-alignment-llamaguard/SKILL.md): Meta's 7-8B specialized moderation model for LLM input/output filtering. 6 safety categories - violence/hate, sexual content, weapons, substances, self-harm, criminal planning. 94-95% accuracy. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#safety-alignment-llamaguard)
+- **84/100 · B** · [secrets-management](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/secrets-management/SKILL.md): Secure secrets management practices for CI/CD pipelines using Vault, AWS Secrets Manager, and other tools. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#secrets-management)
+- **84/100 · B** · [terraform-specialist](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/terraform-specialist/SKILL.md): Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructure patterns. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#terraform-specialist)
 
 <a id="eduardo-sl--go-agent-skills"></a>
 
@@ -402,6 +517,14 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 - **93/100 · A** · [hf-cloud-sagemaker-production-defaults](https://github.com/huggingface/skills/blob/main/skills/hf-cloud-sagemaker-production-defaults/SKILL.md): Creates SageMaker endpoints (real-time, scale-to-zero, or async) with autoscaling, CloudWatch alarms, and tagging enabled by default, using provided deploy scripts. [Suede](https://skills.suedeai.ai/directory/huggingface/skills/hf-cloud-sagemaker-production-defaults/)
 - **92/100 · A** · [huggingface-spaces](https://github.com/huggingface/skills/blob/main/skills/huggingface-spaces/SKILL.md): Builds, deploys, and maintains applications on Hugging Face Spaces, including Gradio, Docker, and Static SDKs, ZeroGPU, debugging build failures, and inference providers. [Suede](https://skills.suedeai.ai/directory/huggingface/skills/huggingface-spaces/)
 
+<a id="jakeschincariol--replica-skill"></a>
+
+## Jakeschincariol/replica-skill
+
+[Repository](https://github.com/Jakeschincariol/replica-skill) · Publisher: [Jakeschincariol](https://github.com/Jakeschincariol) · [Suede listing](https://skills.suedeai.ai/directory/jakeschincariol/replica-skill/)
+
+- **93/100 · A** · [replica-deploy](https://github.com/Jakeschincariol/replica-skill/blob/main/replica-deploy/SKILL.md): Ships an app clone live on the user's own domain: a preflight gate (tests green, parity must-haves done, rebrand sweep clean, listing linted, legal pages up), production database and env vars, the host, DNS records for the domain and… [Suede](https://skills.suedeai.ai/directory/jakeschincariol/replica-skill/#replica-deploy)
+
 <a id="jasoncolapietro--suede-creator-skills"></a>
 
 ## JasonColapietro/suede-creator-skills
@@ -545,6 +668,14 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 
 - **89/100 · B** · [cloudgpu-discover-compute](https://github.com/mrhy7176/cloudgpu-agent-skills/blob/main/cloudgpu-discover-compute/SKILL.md): Compare GPU capacity and task costs without creating a paid instance, then prepare a proposal for user approval. [Suede](https://skills.suedeai.ai/directory/mrhy7176/cloudgpu-agent-skills/cloudgpu-discover-compute/)
 
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **92/100 · A** · [clone-audit-mrlv3nl4](https://github.com/nexu-io/open-design/blob/main/plugins/community/clone-audit-mrlv3nl4/SKILL.md): Audit cloned or reimplemented websites for fidelity gaps, tracking scripts, source-brand and language residue, placeholders, and risky external dependencies. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#clone-audit-mrlv3nl4)
+
 <a id="nvidia--skills"></a>
 
 ## NVIDIA/skills
@@ -656,6 +787,14 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 - **94/100 · A** · [apple-container](https://github.com/sanjay3290/ai-skills/blob/main/skills/apple-container/SKILL.md): Guides use of Apple's container CLI to build, run, and manage OCI and Linux containers on Apple-silicon macOS without a Docker daemon. [Suede](https://skills.suedeai.ai/directory/sanjay3290/ai-skills/apple-container/)
 - **92/100 · A** · [azure-devops](https://github.com/sanjay3290/ai-skills/blob/main/skills/azure-devops/SKILL.md): Manages Azure DevOps projects, work items, repos, pull requests, pipelines, wikis, test plans, security alerts, variable groups, environments, branch policies, and attachments. [Suede](https://skills.suedeai.ai/directory/sanjay3290/ai-skills/azure-devops/)
 
+<a id="thedotmack--claude-mem"></a>
+
+## thedotmack/claude-mem
+
+[Repository](https://github.com/thedotmack/claude-mem) · Publisher: [thedotmack](https://github.com/thedotmack) · [Suede listing](https://skills.suedeai.ai/directory/thedotmack/claude-mem/)
+
+- **84/100 · B** · [childhood](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/childhood/SKILL.md): Babysit a shipped release after merge, publication, or deployment. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#childhood)
+
 <a id="vercel-labs--agent-skills"></a>
 
 ## vercel-labs/agent-skills
@@ -665,6 +804,15 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 - **93/100 · A** · [vercel-cli-with-tokens](https://github.com/vercel-labs/agent-skills/blob/main/skills/vercel-cli-with-tokens/SKILL.md): Deploy and manage projects on Vercel using token-based authentication. [Suede](https://skills.suedeai.ai/directory/vercel-labs/agent-skills/#vercel-cli-with-tokens)
 - **93/100 · A** · [vercel-optimize](https://github.com/vercel-labs/agent-skills/blob/main/skills/vercel-optimize/SKILL.md): Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. [Suede](https://skills.suedeai.ai/directory/vercel-labs/agent-skills/#vercel-optimize)
 
+<a id="wanshuiyin--auto-claude-code-research-in-sleep"></a>
+
+## wanshuiyin/Auto-claude-code-research-in-sleep
+
+[Repository](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · Publisher: [wanshuiyin](https://github.com/wanshuiyin) · [Suede listing](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/)
+
+- **94/100 · A** · [experiment-bridge](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/experiment-bridge/SKILL.md): Workflow 1.5: Bridge between idea discovery and auto review. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#experiment-bridge)
+- **94/100 · A** · [run-experiment](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/run-experiment/SKILL.md): Deploy and run ML experiments on local, remote, Vast.ai, or Modal serverless GPU. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#run-experiment)
+
 <a id="wondelai--skills"></a>
 
 ## wondelai/skills
@@ -672,6 +820,37 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 [Repository](https://github.com/wondelai/skills) · Publisher: [wondelai](https://github.com/wondelai) · [Suede listing](https://skills.suedeai.ai/directory/wondelai/skills/)
 
 - **94/100 · A** · [release-it](https://github.com/wondelai/skills/blob/main/release-it/SKILL.md): Build production-ready systems with stability patterns: circuit breakers, bulkheads, timeouts, and retry logic. [Suede](https://skills.suedeai.ai/directory/wondelai/skills/#release-it)
+
+<a id="wshobson--agents"></a>
+
+## wshobson/agents
+
+[Repository](https://github.com/wshobson/agents) · Publisher: [wshobson](https://github.com/wshobson) · [Suede listing](https://skills.suedeai.ai/directory/wshobson/agents/)
+
+- **93/100 · A** · [helm-chart-scaffolding](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/helm-chart-scaffolding/SKILL.md): Design, organize, and manage Helm charts for templating and packaging Kubernetes applications with reusable configurations. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#helm-chart-scaffolding)
+- **92/100 · A** · [bash-defensive-patterns](https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/bash-defensive-patterns/SKILL.md): Master defensive Bash programming techniques for production-grade scripts. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#bash-defensive-patterns)
+- **92/100 · A** · [cost-optimization](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/cost-optimization/SKILL.md): Optimize cloud costs across AWS, Azure, GCP, and OCI through resource rightsizing, tagging strategies, reserved instances, and spending analysis. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#cost-optimization)
+- **92/100 · A** · [deployment-pipeline-design](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/deployment-pipeline-design/SKILL.md): Design multi-stage CI/CD pipelines with approval gates, security checks, and deployment orchestration. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#deployment-pipeline-design)
+- **92/100 · A** · [gitops-workflow](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md): Implement GitOps workflows with ArgoCD and Flux for automated, declarative Kubernetes deployments with continuous reconciliation. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#gitops-workflow)
+- **92/100 · A** · [hybrid-cloud-networking](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md): Configure secure, high-performance connectivity between on-premises infrastructure and cloud platforms using VPN and dedicated connections. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#hybrid-cloud-networking)
+- **92/100 · A** · [incident-runbook-templates](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/incident-runbook-templates/SKILL.md): Create structured incident response runbooks with step-by-step procedures, escalation paths, and recovery actions. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#incident-runbook-templates)
+- **92/100 · A** · [k8s-manifest-generator](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/k8s-manifest-generator/SKILL.md): Create production-ready Kubernetes manifests for Deployments, Services, ConfigMaps, and Secrets following best practices and security standards. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#k8s-manifest-generator)
+- **92/100 · A** · [memory-forensics](https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/memory-forensics/SKILL.md): Master memory forensics techniques including memory acquisition, process analysis, and artifact extraction using Volatility and related tools. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#memory-forensics)
+- **92/100 · A** · [multi-cloud-architecture](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/multi-cloud-architecture/SKILL.md): Design multi-cloud architectures using a decision framework to select and integrate services across AWS, Azure, GCP, and OCI. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#multi-cloud-architecture)
+- **92/100 · A** · [on-call-handoff-patterns](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/on-call-handoff-patterns/SKILL.md): Master on-call shift handoffs with context transfer, escalation procedures, and documentation. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#on-call-handoff-patterns)
+- **92/100 · A** · [postmortem-writing](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/postmortem-writing/SKILL.md): Write effective blameless postmortems with root cause analysis, timelines, and action items. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#postmortem-writing)
+- **92/100 · A** · [prometheus-configuration](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/prometheus-configuration/SKILL.md): Set up Prometheus for comprehensive metric collection, storage, and monitoring of infrastructure and applications. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#prometheus-configuration)
+- **92/100 · A** · [python-observability](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-observability/SKILL.md): Python observability patterns including structured logging, metrics, and distributed tracing. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#python-observability)
+- **92/100 · A** · [service-mesh-observability](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/service-mesh-observability/SKILL.md): Implement comprehensive observability for service meshes including distributed tracing, metrics, and visualization. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#service-mesh-observability)
+- **92/100 · A** · [signed-audit-trails-recipe](https://github.com/wshobson/agents/blob/main/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/SKILL.md): Step-by-step cookbook for setting up cryptographically signed audit trails on Claude Code tool calls. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#signed-audit-trails-recipe)
+- **92/100 · A** · [terraform-module-library](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/terraform-module-library/SKILL.md): Build reusable Terraform modules for AWS, Azure, GCP, and OCI infrastructure following infrastructure-as-code best practices. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#terraform-module-library)
+- **92/100 · A** · [vector-index-tuning](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/vector-index-tuning/SKILL.md): Optimize vector index performance for latency, recall, and memory. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#vector-index-tuning)
+- **91/100 · A** · [github-actions-templates](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/github-actions-templates/SKILL.md): Create production-ready GitHub Actions workflows for automated testing, building, and deploying applications. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#github-actions-templates)
+- **91/100 · A** · [gitlab-ci-patterns](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/gitlab-ci-patterns/SKILL.md): Build GitLab CI/CD pipelines with multi-stage workflows, caching, and distributed runners for scalable automation. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#gitlab-ci-patterns)
+- **91/100 · A** · [istio-traffic-management](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/istio-traffic-management/SKILL.md): Configure Istio traffic management including routing, load balancing, circuit breakers, and canary deployments. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#istio-traffic-management)
+- **91/100 · A** · [linkerd-patterns](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/linkerd-patterns/SKILL.md): Implement Linkerd service mesh patterns for lightweight, security-focused service mesh deployments. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#linkerd-patterns)
+- **91/100 · A** · [ml-pipeline-workflow](https://github.com/wshobson/agents/blob/main/plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md): Build end-to-end MLOps pipelines from data preparation through model training, validation, and production deployment. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#ml-pipeline-workflow)
+- **91/100 · A** · [secrets-management](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/secrets-management/SKILL.md): Implement secure secrets management for CI/CD pipelines using Vault, AWS Secrets Manager, or native platform solutions. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#secrets-management)
 
 <a id="ykdojo--claude-code-tips"></a>
 

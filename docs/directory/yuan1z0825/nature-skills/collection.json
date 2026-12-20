@@ -1,0 +1,2029 @@
+{
+  "schema_version": 1,
+  "repository": "Yuan1z0825/nature-skills",
+  "listing_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 19,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "yuan1z0825/nature-skills/nature-academic-search",
+      "name": "nature-academic-search",
+      "description": "Search literature across sources, verify or manage citations, and build MeSH strategies or citation-impact audits. Use for 文献检索、引文核对、参考文献管理、严格他引 and evidence-backed citer profiles; not for translating a paper or drafting manuscript prose.",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-academic-search/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-academic-search/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-academic-search",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-academic-search",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-academic-search/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-citation",
+      "name": "nature-citation",
+      "description": "Find and verify Nature/CNS-family literature supporting manuscript claims, with claim-to-source mapping and reference-manager export. Use for Nature系列引用、CNS支撑文献、分段补引用 when this journal scope is requested; use broader literature search for unrestricted sources.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-citation/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-citation/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-citation",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-citation",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-citation/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-data",
+      "name": "nature-data",
+      "description": "Draft or audit manuscript Data/Code Availability statements, dataset access routes, repository plans, and FAIR metadata. Use for 数据可用性声明、数据共享、数据仓库选择 and dataset citations; not general data cleaning or statistical analysis.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-data/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-data/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-data",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-data",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-data/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-downloader",
+      "name": "nature-downloader",
+      "description": "Use when a user needs lawful academic full text, CNKI institutional access, English OA retrieval, publisher API access, institutional browser fallback, or supporting information downloads.",
+      "category": "science-research",
+      "license": "MIT",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-downloader/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-downloader/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-downloader/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-downloader",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-downloader",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-downloader/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-figure",
+      "name": "nature-figure",
+      "description": "Create, revise, audit, and export manuscript scientific figures in Python or R. Use for 论文配图、科研绘图、多面板图 and submission-ready plots, or explicitly requested AI-generated graphical abstracts and mechanism schematics. Not for interactive dashboards, data cleaning, or statistics-only analysis.",
+      "category": "data-databases",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-figure/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-figure/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-figure",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-figure",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-figure/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-image2ppt",
+      "name": "nature-image2ppt",
+      "description": "Reconstruct slide images, screenshots, scanned PDFs, or image-only PPTX files as object-level editable PowerPoint. Use for 图片转可编辑PPT、截图还原PPT and diagram reconstruction; not authoring a new deck from research notes.",
+      "category": "documents-office",
+      "license": "MIT",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-image2ppt/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-image2ppt/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-image2ppt/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-image2ppt",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-image2ppt",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-image2ppt/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-paper-card",
+      "name": "nature-paper-card",
+      "description": "Build a structured deep-reading Paper Card for one scientific paper, analysing methods, experiment-to-claim evidence, limitations, and research ideas. Use for 论文精读卡、方法拆解、证据链分析; not full-paper bilingual translation or formal peer review.",
+      "category": "science-research",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-paper-card/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-paper-card/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-paper-card",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-paper-card",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-paper-card/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-paper-to-patent",
+      "name": "nature-paper-to-patent",
+      "description": "Turn research papers or inventor materials into evidence-grounded Chinese invention patent drafts and technical disclosures. Use for 技术交底书、专利撰写、现有技术对比 and Chinese DOCX patent packages; not general manuscript writing.",
+      "category": "documents-office",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-paper-to-patent/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-paper-to-patent/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-paper-to-patent",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-paper-to-patent",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-paper-to-patent/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-paper-xray",
+      "name": "nature-paper-xray",
+      "description": "Read one supplied paper closely enough to reconstruct how its authors actually got there, rather than restating what the abstract claims. Use for 精读论文, 讲透这篇论文, 把这篇读懂, 作者为什么这么设计, 这个公式怎么推出来的, paper x-ray, and deep single-paper comprehension before building on, reviewing, presenting, or citing that paper. Recovers the real starting point and the bet the authors placed, separates load-bearing design from decoration, grounds each key formula in a worked micro-example with concrete numbers, and checks how far the evidence actually reaches, including where the authors are confident and where the paper does not report something. Delivers a structured Markdown long-read by default. Not a summary, not a translation, not a peer review.",
+      "category": "frontend-design",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-paper-xray/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-paper-xray/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-paper-xray",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-paper-xray",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-paper-xray/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-paper2ppt",
+      "name": "nature-paper2ppt",
+      "description": "Create or improve a Chinese academic PPTX from a scientific paper or research reading notes, with source figures and speaker notes. Use for 论文做PPT、文献汇报、组会PPT and paper-based conference or defense presentations.",
+      "category": "documents-office",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-paper2ppt/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-paper2ppt/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-paper2ppt",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-paper2ppt",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-paper2ppt/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-polishing",
+      "name": "nature-polishing",
+      "description": "Polish, translate, or tighten existing academic prose while preserving facts, terminology, and evidence boundaries. Use for 论文润色、学术翻译、正文精简, or manuscript LaTeX layout fixes. Use nature-writing when the main task is drafting new sections or rebuilding the manuscript argument.",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-polishing/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-polishing/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-polishing",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-polishing",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-polishing/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-reader",
+      "name": "nature-reader",
+      "description": "Create source-grounded Chinese-English paper readers with aligned text, figures, tables, and equations. Use for 全文翻译、中英文对照、论文精读 or source-linked questions about a paper; respect a requested excerpt or question without generating a full reader.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-reader/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-reader/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-reader",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-reader",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-reader/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-response",
+      "name": "nature-response",
+      "description": "Draft, audit, or revise responses to peer review, revision cover letters, and marked-manuscript or LaTeX revision packages. Use for 审稿意见回复、逐点回复、返修信、 rebuttals and edits to existing response drafts. Initial-submission materials belong to nature-writing; simulated peer review belongs to nature-reviewer.",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-response/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-response/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-response",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-response",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-response/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-reviewer",
+      "name": "nature-reviewer",
+      "description": "Provide evidence-grounded mock peer review of scientific manuscripts or excerpts, covering significance, validity, and major/minor concerns. Use for 模拟审稿、投稿前自审、审稿人视角评估; not author rebuttal drafting.",
+      "category": "science-research",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-reviewer/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-reviewer/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-reviewer",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-reviewer",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-reviewer/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-rockmech",
+      "name": "nature-rockmech",
+      "description": "NOT for Nature-portfolio targets. This is an overlay for English-language rock-mechanics and mining-engineering journals (IJRMMS, RMRE, TUST, IJMST, JRMGE); the `nature-` prefix is this repository's namespace, not the journal. Diagnose, restructure, or tighten manuscripts whose evidence is laboratory testing (uniaxial / triaxial / true-triaxial, cyclic, unloading, static-dynamic coupled, flawed or hole-containing specimens, acoustic emission and energy evolution, rock-backfill composites), numerical simulation (FLAC3D, PFC3D, DEM, phase field, MPM), or a mix of the two. Also covers borehole pressure relief and rockburst / coal-bump topics. Use for 岩石力学论文润色、采矿工程投稿、 中文稿投英文刊的改写、试验类或数值类稿件诊断. For Nature-family targets use nature-polishing instead: the stance conflicts.",
+      "category": "testing-qa",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-rockmech/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-rockmech/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-rockmech",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-rockmech",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-rockmech/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-shared",
+      "name": "nature-shared",
+      "description": "Internal shared-reference support package for installed Nature Skills, including nature-writing, nature-polishing, nature-response, nature-reader, and nature-paper2ppt. Do not invoke it as a standalone user workflow. Load only the specific core or journal-format file requested by another Nature skill.",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-shared/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-shared/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-shared",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-shared",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-shared/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-statistics",
+      "name": "nature-statistics",
+      "description": "Audit or improve manuscript statistical reporting, including experimental units, replication, uncertainty, tests, and figure statistics. Use for 统计审查、统计方法小节、图注统计 and reviewer concerns; compute new analyses only when requested with data.",
+      "category": "testing-qa",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-statistics/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-statistics/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-statistics",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-statistics",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-statistics/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/nature-writing",
+      "name": "nature-writing",
+      "description": "Draft or restructure scientific manuscript arguments, sections, and initial-submission materials from author-provided evidence. Use for 论文写作、章节起草、论证重构、正文压缩、首次投稿材料. Use nature-polishing for language-only edits to existing prose and nature-response for post-decision correspondence.",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-writing/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/nature-writing/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-writing",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-writing",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-writing/SKILL.md"
+      }
+    },
+    {
+      "id": "yuan1z0825/nature-skills/researchwrite",
+      "name": "researchwrite",
+      "description": "Compose, revise, or audit research proposals, opening reports, and research plans from supporting evidence. Use for 研究计划、开题报告、科研项目申请书. Invoked as researchwrite for compatibility; use nature-writing for general manuscript sections.",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Yuan1z0825/nature-skills/blob/4924448ea5bead6c0727f2bd28adf98a16cc32b1/skills/nature-proposal-writer/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": false,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/researchwrite/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-proposal-writer",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-proposal-writer",
+        "publisher_setup_url": "https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-proposal-writer/SKILL.md"
+      }
+    }
+  ]
+}

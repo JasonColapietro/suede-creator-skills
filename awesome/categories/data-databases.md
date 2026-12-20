@@ -6,7 +6,7 @@
 
 Skills for SQL, databases, vector stores, analytics and data pipelines. Several are published by the database vendors, so the agent queries, migrates and tunes with the vendor's own conventions.
 
-**181 accepted skills · 29 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**272 accepted skills · 43 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=data-databases&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -15,10 +15,14 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 <details>
 <summary>Browse publishers in this category</summary>
 
+- [addyosmani/agent-skills](#addyosmani--agent-skills)
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [cloudflare/skills](#cloudflare--skills)
+- [code-yeongyu/oh-my-openagent](#code-yeongyu--oh-my-openagent)
 - [costory-io/finops-skills](#costory-io--finops-skills)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
 - [eduardo-sl/go-agent-skills](#eduardo-sl--go-agent-skills)
 - [firebase/skills](#firebase--skills)
 - [firecrawl/skills](#firecrawl--skills)
@@ -27,11 +31,16 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 - [gooseworks-ai/goose-skills](#gooseworks-ai--goose-skills)
 - [honeydew-ai/honeydew-ai-coding-agents-plugins](#honeydew-ai--honeydew-ai-coding-agents-plugins)
 - [huggingface/skills](#huggingface--skills)
+- [Jakeschincariol/replica-skill](#jakeschincariol--replica-skill)
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
+- [K-Dense-AI/scientific-agent-skills](#k-dense-ai--scientific-agent-skills)
+- [KnowifyLab/Understand-Anything](#knowifylab--understand-anything)
 - [mhattingpete/claude-skills-marketplace](#mhattingpete--claude-skills-marketplace)
 - [neondatabase/agent-skills](#neondatabase--agent-skills)
+- [nexu-io/open-design](#nexu-io--open-design)
+- [nexu-io/openmotion](#nexu-io--openmotion)
 - [nowork-studio/NotFair](#nowork-studio--notfair)
 - [NVIDIA/skills](#nvidia--skills)
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
@@ -42,10 +51,41 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 - [shepsci/kaggle-skill](#shepsci--kaggle-skill)
 - [stripe/ai](#stripe--ai)
 - [supabase/agent-skills](#supabase--agent-skills)
+- [taskade/skills](#taskade--skills)
+- [thedotmack/claude-mem](#thedotmack--claude-mem)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
+- [wanshuiyin/Auto-claude-code-research-in-sleep](#wanshuiyin--auto-claude-code-research-in-sleep)
 - [wondelai/skills](#wondelai--skills)
+- [wshobson/agents](#wshobson--agents)
+- [Yuan1z0825/nature-skills](#yuan1z0825--nature-skills)
 
 </details>
+
+<a id="addyosmani--agent-skills"></a>
+
+## addyosmani/agent-skills
+
+[Repository](https://github.com/addyosmani/agent-skills) · Publisher: [addyosmani](https://github.com/addyosmani) · [Suede listing](https://skills.suedeai.ai/directory/addyosmani/agent-skills/)
+
+- **91/100 · A** · [deprecation-and-migration](https://github.com/addyosmani/agent-skills/blob/main/skills/deprecation-and-migration/SKILL.md): Manages deprecation and migration. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#deprecation-and-migration)
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **94/100 · A** · [zero-hallucination-coder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/zero-hallucination-coder/skills/zero-hallucination-coder/SKILL.md): Use before high-stakes or multi-file coding (auth, databases, migrations), or when asked to plan carefully and avoid invented APIs. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#zero-hallucination-coder)
+- **93/100 · A** · [chief-data-officer-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chief-data-officer-advisor/SKILL.md): Use for data strategy decisions: training models on customer data, warehouse vs lakehouse vs mesh, valuing data for a raise or M&amp;A, or data hiring order. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#chief-data-officer-advisor)
+- **93/100 · A** · [linkedin-skills](https://github.com/alirezarezvani/claude-skills/blob/main/marketing/linkedin/skills/linkedin-skills/SKILL.md): Use for any organic LinkedIn growth request (strategy, profile, posts, cadence, outreach, analytics). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#linkedin-skills)
+- **93/100 · A** · [product-analytics](https://github.com/alirezarezvani/claude-skills/blob/main/product-team/skills/product-analytics/SKILL.md): Use when defining product KPIs, building metric dashboards, running cohort or retention analysis, or interpreting feature adoption trends across product stages. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#product-analytics)
+- **93/100 · A** · [scrum-master](https://github.com/alirezarezvani/claude-skills/blob/main/project-management/skills/scrum-master/SKILL.md): Use for sprint and team analytics: velocity forecasts, sprint health, retrospectives, burndown or blockers. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#scrum-master)
+- **93/100 · A** · [snowflake-development](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/snowflake-development/skills/snowflake-development/SKILL.md): Use for Snowflake work: SQL, Dynamic Tables, Streams and Tasks, Cortex AI functions and agents, Snowpark Python, dbt on Snowflake, or Snowflake errors. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#snowflake-development)
+- **92/100 · A** · [database-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/database-designer/SKILL.md): Design a database schema: tables, relationships, indexes, normalization, SQL vs NoSQL, migration plans. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#database-designer)
+- **92/100 · A** · [embedded-iot-mentor](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/embedded-iot-mentor/SKILL.md): Use for any embedded or IoT hardware project (ESP32, STM32, Arduino, Pico, firmware, PCB, MQTT, Home Assistant, sensor dashboards), before buying parts. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#embedded-iot-mentor)
+- **86/100 · B** · [migration-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/migration-architect/SKILL.md): Plan a migration with zero or minimal downtime: phased plan, compatibility check, rollback scripts, for schemas, databases and services. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#migration-architect)
+- **86/100 · B** · [senior-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-architect/SKILL.md): System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADRs, Mermaid diagrams. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#senior-architect)
+- **86/100 · B** · [sql-database-assistant](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/sql-database-assistant/SKILL.md): Write, fix and speed up SQL: slow queries, EXPLAIN plans, indexes, ORM migrations (Prisma, Drizzle, SQLAlchemy). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#sql-database-assistant)
 
 <a id="avelikiy--great-cto"></a>
 
@@ -91,6 +131,14 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 
 - **92/100 · A** · [basin](https://github.com/cloudflare/skills/blob/main/skills/basin/SKILL.md): Builds and troubleshoots Cloudflare Basin analytics workflows with Basin Pipelines, Catalog, and SQL, such as streaming data into R2 Iceberg tables and querying them. [Suede](https://skills.suedeai.ai/directory/cloudflare/skills/basin/)
 
+<a id="code-yeongyu--oh-my-openagent"></a>
+
+## code-yeongyu/oh-my-openagent
+
+[Repository](https://github.com/code-yeongyu/oh-my-openagent) · Publisher: [code-yeongyu](https://github.com/code-yeongyu) · [Suede listing](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/)
+
+- **84/100 · B** · [visualize](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/omo-senpi/skills/visualize/SKILL.md): Builds a self-contained HTML page (chart, table, diagram, dashboard) to show inline in a thread. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#visualize) · License: See LICENSE file (review terms)
+
 <a id="costory-io--finops-skills"></a>
 
 ## costory-io/finops-skills
@@ -100,6 +148,63 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 - **96/100 · A** · [bigquery](https://github.com/costory-io/finops-skills/blob/main/plugins/costory/skills/bigquery/SKILL.md): Investigate BigQuery compute and storage costs, compare billing models, and map spend through the hosted Costory MCP. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/bigquery/)
 - **94/100 · A** · [bigquery-cost-audit](https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/skills/bigquery-cost-audit/SKILL.md): Rank repeated queries, storage billing choices, slot commitments and backup tables by estimated monthly impact. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/bigquery-cost-audit/)
 - **93/100 · A** · [virtual-dimensions](https://github.com/costory-io/finops-skills/blob/main/plugins/costory/skills/virtual-dimensions/SKILL.md): Create and preview custom cost-allocation dimensions with ordered CEL rules, leftover analysis and overlap checks. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/virtual-dimensions/)
+
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **93/100 · A** · [biorxiv-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/biorxiv-database/SKILL.md): Efficient database search tool for bioRxiv preprint server. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#biorxiv-database)
+- **93/100 · A** · [drugbank-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/drugbank-database/SKILL.md): Access and analyze comprehensive drug information from the DrugBank database including drug properties, interactions, targets, pathways, chemical structures, and pharmacology data. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#drugbank-database)
+- **93/100 · A** · [kegg-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/kegg-database/SKILL.md): Direct REST API access to KEGG (academic use only). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#kegg-database)
+- **93/100 · A** · [openalex-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/openalex-database/SKILL.md): Query and analyze scholarly literature using the OpenAlex database. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#openalex-database)
+- **93/100 · A** · [readonly-sql-guard](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/readonly-sql-guard/SKILL.md): Make an agent's database access provably read-only. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#readonly-sql-guard)
+- **93/100 · A** · [senior-backend](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/senior-backend/SKILL.md): Comprehensive backend development skill for building scalable backend systems using NodeJS, Express, Go, Python, Postgres, GraphQL, REST APIs. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#senior-backend)
+- **93/100 · A** · [sql-injection-testing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/sql-injection-testing/SKILL.md): This skill should be used when the user asks to "test for SQL injection vulnerabilities", "perform SQLi attacks", "bypass authentication using SQL injection", "extract database information through injection", "detect SQL injection… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#sql-injection-testing)
+- **93/100 · A** · [sqlmap-database-pentesting](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/sqlmap-database-pentesting/SKILL.md): This skill should be used when the user asks to "automate SQL injection testing," "enumerate database structure," "extract database credentials using sqlmap," "dump tables and columns from a vulnerable database," or "perform automated… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#sqlmap-database-pentesting)
+- **93/100 · A** · [uniprot-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/uniprot-database/SKILL.md): Direct REST API access to UniProt. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#uniprot-database)
+- **92/100 · A** · [bigquery-basics](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/bigquery-basics/SKILL.md): Manages datasets, tables, and jobs in BigQuery, and integrates with BigQuery ML and Gemini for advanced data analytics and AI-driven insights. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#bigquery-basics)
+- **92/100 · A** · [geopandas](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/geopandas/SKILL.md): Python library for working with geospatial vector data including shapefiles, GeoJSON, and GeoPackage files. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#geopandas)
+- **92/100 · A** · [google-analytics](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/analytics/google-analytics/SKILL.md): Analyze Google Analytics data, review website performance metrics, identify traffic patterns, and suggest data-driven improvements. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#google-analytics)
+- **92/100 · A** · [neon-instagres](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/neon-instagres/SKILL.md): Instantly provision production-ready Postgres databases with Neon Instagres. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#neon-instagres)
+- **92/100 · A** · [using-neon](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/using-neon/SKILL.md): Guides and best practices for working with Neon Serverless Postgres. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#using-neon)
+- **91/100 · A** · [bullmq-specialist](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/bullmq-specialist/SKILL.md): BullMQ expert for Redis-backed job queues, background processing, and reliable async execution in Node.js/TypeScript applications. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#bullmq-specialist)
+- **91/100 · A** · [claude-code-sessions](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/claude-code-sessions/SKILL.md): Search, analyze, and manage Claude Code session history. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#claude-code-sessions)
+- **91/100 · A** · [curviate-profile](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/curviate/curviate-profile/SKILL.md): Read and write LinkedIn profiles and company pages with the Curviate CLI, and resolve human search terms into the opaque filter ids the search commands need. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#curviate-profile)
+- **91/100 · A** · [drizzle-orm-expert](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/web-development/drizzle-orm-expert/SKILL.md): Expert in Drizzle ORM for TypeScript — schema design, relational queries, migrations, and serverless database integration. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#drizzle-orm-expert)
+- **91/100 · A** · [neon-postgres](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/neon-postgres/SKILL.md): Expert patterns for Neon serverless Postgres, branching, connection pooling, and Prisma/Drizzle integration Use when: neon database, serverless postgres, database branching, neon postgres, postgres serverless. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#neon-postgres)
+- **91/100 · A** · [railway-new](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/railway/new/SKILL.md): Create Railway projects, services, and databases with proper configuration. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#railway-new)
+- **91/100 · A** · [segment-cdp](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/web-development/segment-cdp/SKILL.md): Expert patterns for Segment Customer Data Platform including Analytics.js, server-side tracking, tracking plans with Protocols, identity resolution, destinations configuration, and data governance best practices. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#segment-cdp)
+- **91/100 · A** · [supabase-postgres-best-practices](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/supabase-postgres-best-practices/SKILL.md): Postgres performance optimization and best practices from Supabase. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#supabase-postgres-best-practices)
+- **87/100 · B** · [railway-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/railway/database/SKILL.md): Add official Railway database services (Postgres, Redis, MySQL, MongoDB). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#railway-database)
+- **86/100 · B** · [analytics-tracking](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/analytics-tracking/SKILL.md): When the user wants to set up, improve, or audit analytics tracking and measurement. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#analytics-tracking)
+- **86/100 · B** · [bioservices](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/bioservices/SKILL.md): Primary Python tool for 40+ bioinformatics services. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#bioservices)
+- **86/100 · B** · [chembl-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/chembl-database/SKILL.md): Query ChEMBL's bioactive molecules and drug discovery data. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#chembl-database)
+- **86/100 · B** · [cosmic-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/cosmic-database/SKILL.md): Access COSMIC cancer mutation database. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#cosmic-database)
+- **86/100 · B** · [gene-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/gene-database/SKILL.md): Query NCBI Gene via E-utilities/Datasets API. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#gene-database)
+- **86/100 · B** · [opentargets-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/opentargets-database/SKILL.md): Query Open Targets Platform for target-disease associations, drug target discovery, tractability/safety data, genetics/omics evidence, known drugs, for therapeutic target identification. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#opentargets-database)
+- **86/100 · B** · [reactome-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/reactome-database/SKILL.md): Query Reactome REST API for pathway analysis, enrichment, gene-pathway mapping, disease pathways, molecular interactions, expression analysis, for systems biology studies. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#reactome-database)
+- **85/100 · B** · [alloydb-basics](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/alloydb-basics/SKILL.md): Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB MCP tools for automated database operations including AI-powered search and vector capabilities. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#alloydb-basics)
+- **85/100 · B** · [benchling-integration](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/benchling-integration/SKILL.md): Benchling R&amp;D platform integration. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#benchling-integration)
+- **85/100 · B** · [cloud-sql-basics](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/cloud-sql-basics/SKILL.md): Creates and manages Cloud SQL instances for MySQL, PostgreSQL, and SQL Server. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#cloud-sql-basics)
+- **85/100 · B** · [hmdb-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/hmdb-database/SKILL.md): Access Human Metabolome Database (220K+ metabolites). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#hmdb-database)
+- **85/100 · B** · [metabolomics-workbench-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/metabolomics-workbench-database/SKILL.md): Access NIH Metabolomics Workbench via REST API (4,200+ studies). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#metabolomics-workbench-database)
+- **85/100 · B** · [zinc-database](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/zinc-database/SKILL.md): Access ZINC (230M+ purchasable compounds). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#zinc-database)
+- **84/100 · B** · [cc-skill-clickhouse-io](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/cc-skill-clickhouse-io/SKILL.md): ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#cc-skill-clickhouse-io)
+- **84/100 · B** · [data-engineer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/data-engineer/SKILL.md): Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#data-engineer)
+- **84/100 · B** · [data-scientist](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/data-scientist/SKILL.md): Expert data scientist for advanced analytics, machine learning, and statistical modeling. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#data-scientist)
+- **84/100 · B** · [database-architect](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/database-architect/SKILL.md): Expert database architect specializing in data layer design from scratch, technology selection, schema modeling, and scalable database architectures. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#database-architect)
+- **84/100 · B** · [database-migration](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/database-migration/SKILL.md): Master database schema and data migrations across ORMs (Sequelize, TypeORM, Prisma), including rollback strategies and zero-downtime deployments. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#database-migration)
+- **84/100 · B** · [database-optimizer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/database-optimizer/SKILL.md): Expert database optimizer specializing in modern performance tuning, query optimization, and scalable architectures. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#database-optimizer)
+- **84/100 · B** · [firebase](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/firebase/SKILL.md): Firebase gives you a complete backend in minutes - auth, database, storage, functions, hosting. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#firebase)
+- **84/100 · B** · [grafana-dashboards](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/grafana-dashboards/SKILL.md): Create and manage production-ready Grafana dashboards for comprehensive system observability. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#grafana-dashboards)
+- **84/100 · B** · [moodle-external-api-development](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/moodle-external-api-development/SKILL.md): Create custom external web service APIs for Moodle LMS. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#moodle-external-api-development)
+- **84/100 · B** · [pb-hooks](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/pocketbase/pb-hooks/SKILL.md): Server-side JavaScript hooks for PocketBase (pb\_hooks). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pb-hooks)
+- **84/100 · B** · [performance-optimizer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/performance-optimizer/SKILL.md): Identifies and fixes performance bottlenecks in code, databases, and APIs. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#performance-optimizer)
+- **84/100 · B** · [postgresql](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/postgresql/SKILL.md): Design a PostgreSQL-specific schema. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#postgresql)
+- **84/100 · B** · [postgresql-optimization](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/postgresql-optimization/SKILL.md): PostgreSQL database optimization workflow for query tuning, indexing strategies, performance analysis, and production database management. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#postgresql-optimization)
+- **84/100 · B** · [sql-pro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/database/sql-pro/SKILL.md): Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advanced query techniques. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#sql-pro)
 
 <a id="eduardo-sl--go-agent-skills"></a>
 
@@ -226,6 +331,14 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 
 - **91/100 · A** · [huggingface-datasets](https://github.com/huggingface/skills/blob/main/skills/huggingface-datasets/SKILL.md): Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download parquet URLs, and read size or statistics. [Suede](https://skills.suedeai.ai/directory/huggingface/skills/#huggingface-datasets)
 
+<a id="jakeschincariol--replica-skill"></a>
+
+## Jakeschincariol/replica-skill
+
+[Repository](https://github.com/Jakeschincariol/replica-skill) · Publisher: [Jakeschincariol](https://github.com/Jakeschincariol) · [Suede listing](https://skills.suedeai.ai/directory/jakeschincariol/replica-skill/)
+
+- **93/100 · A** · [replica-architect](https://github.com/Jakeschincariol/replica-skill/blob/main/replica-architect/SKILL.md): Plans the stack, database schema and API for an app clone, from the recon map replica-recon wrote. [Suede](https://skills.suedeai.ai/directory/jakeschincariol/replica-skill/#replica-architect)
+
 <a id="jasoncolapietro--suede-creator-skills"></a>
 
 ## JasonColapietro/suede-creator-skills
@@ -264,6 +377,25 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 - **86/100 · B** · [database-lookup](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/database-lookup/SKILL.md): Queries documented public database APIs with explicit endpoints, filters, pagination, and provenance. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#database-lookup)
 - **86/100 · B** · [umap-learn](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/umap-learn/SKILL.md): Applies UMAP-learn to nonlinear dimensionality reduction, 2D/3D embeddings, clustering preprocessing, supervised or semi-supervised UMAP, DensMAP, AlignedUMAP, and Parametric UMAP workflows. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#umap-learn)
 
+<a id="k-dense-ai--scientific-agent-skills"></a>
+
+## K-Dense-AI/scientific-agent-skills
+
+[Repository](https://github.com/K-Dense-AI/scientific-agent-skills) · Publisher: [K-Dense-AI](https://github.com/K-Dense-AI) · [Suede listing](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/)
+
+- **96/100 · A** · [torch-geometric](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/torch-geometric/SKILL.md): Supports PyTorch Geometric (PyG) graph neural networks — node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous graphs, neighbor sampling, and custom datasets. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#torch-geometric)
+- **87/100 · B** · [imaging-data-commons](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/imaging-data-commons/SKILL.md): Queries and downloads public cancer imaging data from NCI Imaging Data Commons. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#imaging-data-commons)
+- **87/100 · B** · [polars](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/polars/SKILL.md): High-performance DataFrame library for Python ETL, analytics, and pandas migration. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#polars)
+- **86/100 · B** · [database-lookup](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/database-lookup/SKILL.md): Queries documented public database APIs with explicit endpoints, filters, pagination, and provenance. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#database-lookup)
+
+<a id="knowifylab--understand-anything"></a>
+
+## KnowifyLab/Understand-Anything
+
+[Repository](https://github.com/KnowifyLab/Understand-Anything) · Publisher: [KnowifyLab](https://github.com/KnowifyLab) · [Suede listing](https://skills.suedeai.ai/directory/knowifylab/understand-anything/)
+
+- **84/100 · B** · [understand-dashboard](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md): Launch the interactive web dashboard to visualize a codebase's knowledge graph [Suede](https://skills.suedeai.ai/directory/knowifylab/understand-anything/#understand-dashboard)
+
 <a id="mhattingpete--claude-skills-marketplace"></a>
 
 ## mhattingpete/claude-skills-marketplace
@@ -284,6 +416,30 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 - **94/100 · A** · [neon-realtime](https://github.com/neondatabase/agent-skills/blob/main/skills/neon-realtime/SKILL.md): Neon Realtime makes any SQL query live. [Suede](https://skills.suedeai.ai/directory/neondatabase/agent-skills/#neon-realtime)
 - **93/100 · A** · [neon-object-storage](https://github.com/neondatabase/agent-skills/blob/main/skills/neon-object-storage/SKILL.md): S3-compatible object storage that branches with your database, so each branch gets its own copy of the files and the rows that point at them. [Suede](https://skills.suedeai.ai/directory/neondatabase/agent-skills/#neon-object-storage)
 - **93/100 · A** · [neon-postgres-egress-optimizer](https://github.com/neondatabase/agent-skills/blob/main/skills/neon-postgres-egress-optimizer/SKILL.md): Diagnose and fix excessive Postgres egress (network data transfer) in a codebase. [Suede](https://skills.suedeai.ai/directory/neondatabase/agent-skills/#neon-postgres-egress-optimizer)
+
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **93/100 · A** · [dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/dashboard/SKILL.md): Admin / analytics dashboard in a single HTML file. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#dashboard)
+- **93/100 · A** · [dating-web](https://github.com/nexu-io/open-design/blob/main/design-templates/dating-web/SKILL.md): A consumer-feeling dating / matchmaking dashboard — left rail navigation, ticker bar of community signals, headline KPIs, a 30-day mutual-matches bar chart, and a match-rate trend block. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#dating-web)
+- **93/100 · A** · [social-media-dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/social-media-dashboard/SKILL.md): Creator-facing social media analytics dashboard in a single HTML file. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#social-media-dashboard)
+- **92/100 · A** · [flowai-live-dashboard-template](https://github.com/nexu-io/open-design/blob/main/design-templates/flowai-live-dashboard-template/SKILL.md): Team-management dashboard skill in the FlowAI aesthetic — three tabs (Team Members, Team Details, Activity Log), KPI stat row, member table, role distribution bar chart, online presence and activity sparklines, and a top-contributors… [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#flowai-live-dashboard-template)
+- **92/100 · A** · [github-dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/github-dashboard/SKILL.md): GitHub repository analytics dashboard — stars, forks, contributors, issues, pull requests, recent activity, and top contributors. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#github-dashboard)
+- **92/100 · A** · [live-artifact](https://github.com/nexu-io/open-design/blob/main/design-templates/live-artifact/SKILL.md): Create refreshable, auditable OpenDesign artifacts backed by connector or local data. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#live-artifact)
+- **92/100 · A** · [trading-analysis-dashboard-template](https://github.com/nexu-io/open-design/blob/main/design-templates/trading-analysis-dashboard-template/SKILL.md): Professional trading analysis dashboard template (single-file HTML) with light/dark theme switch, dense market panels, chart interactions, demo/live playback, and command palette behavior. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#trading-analysis-dashboard-template)
+- **85/100 · B** · [live-dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/live-dashboard/SKILL.md): Notion-style team dashboard rendered as a Live Artifact. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#live-dashboard)
+
+<a id="nexu-io--openmotion"></a>
+
+## nexu-io/openmotion
+
+[Repository](https://github.com/nexu-io/openmotion) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/openmotion/)
+
+- **91/100 · A** · [openmotion-aurora-gradient](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-aurora-gradient/SKILL.md): OpenMotion — Make a SaaS hero film on a dark ground with slow, glowing aurora blobs, a short headline and a product dashboard that tilts into view. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-aurora-gradient)
+- **91/100 · A** · [openmotion-corner-frames](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-corner-frames/SKILL.md): OpenMotion — Make a clean tech promo where four corner brackets glide from target to target: headline, product card, key number, logo. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-corner-frames)
 
 <a id="nowork-studio--notfair"></a>
 
@@ -415,6 +571,23 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 - **92/100 · A** · [supabase](https://github.com/supabase/agent-skills/blob/main/skills/supabase/SKILL.md): Guides work on Supabase projects, including Database, Auth, Edge Functions, Realtime, Storage, client libraries, migrations, security audits, and debugging errors. [Suede](https://skills.suedeai.ai/directory/supabase/agent-skills/supabase/)
 - **85/100 · B** · [supabase-postgres-best-practices](https://github.com/supabase/agent-skills/blob/main/skills/supabase-postgres-best-practices/SKILL.md): Postgres best practices maintained by Supabase, for Postgres running anywhere. [Suede](https://skills.suedeai.ai/directory/supabase/agent-skills/#supabase-postgres-best-practices)
 
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **97/100 · A** · [taskade-build-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-build-app/SKILL.md): Plan a new Taskade Genesis app, write its build request for Taskade EVE and check the build. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-build-app)
+
+<a id="thedotmack--claude-mem"></a>
+
+## thedotmack/claude-mem
+
+[Repository](https://github.com/thedotmack/claude-mem) · Publisher: [thedotmack](https://github.com/thedotmack) · [Suede listing](https://skills.suedeai.ai/directory/thedotmack/claude-mem/)
+
+- **94/100 · A** · [backup-setup](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/backup-setup/SKILL.md): Set up, check, or restore local claude-mem database snapshots. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#backup-setup)
+- **94/100 · A** · [cloud-sync](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/cloud-sync/SKILL.md): Set up or check claude-mem cloud sync with cmem.ai Pro. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#cloud-sync)
+
 <a id="tronghieu--agent-skills"></a>
 
 ## tronghieu/agent-skills
@@ -423,6 +596,15 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 
 - **95/100 · A** · [data-scientist](https://github.com/tronghieu/agent-skills/blob/main/skills/data-scientist/SKILL.md): Turns business questions into data analysis, validated models, and decision-ready reports, including dataset profiling, A/B test checks, and predictive modeling. [Suede](https://skills.suedeai.ai/directory/tronghieu/agent-skills/data-scientist/)
 
+<a id="wanshuiyin--auto-claude-code-research-in-sleep"></a>
+
+## wanshuiyin/Auto-claude-code-research-in-sleep
+
+[Repository](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · Publisher: [wanshuiyin](https://github.com/wanshuiyin) · [Suede listing](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/)
+
+- **94/100 · A** · [exa-search](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/exa-search/SKILL.md): AI-powered web search via Exa with content extraction. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#exa-search)
+- **94/100 · A** · [prior-art-search](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/prior-art-search/SKILL.md): Search patent databases and academic literature for prior art relevant to an invention. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#prior-art-search)
+
 <a id="wondelai--skills"></a>
 
 ## wondelai/skills
@@ -430,6 +612,27 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 [Repository](https://github.com/wondelai/skills) · Publisher: [wondelai](https://github.com/wondelai) · [Suede listing](https://skills.suedeai.ai/directory/wondelai/skills/)
 
 - **94/100 · A** · [ddia-systems](https://github.com/wondelai/skills/blob/main/ddia-systems/SKILL.md): Design data systems by understanding storage engines, replication, partitioning, transactions, and consistency models. [Suede](https://skills.suedeai.ai/directory/wondelai/skills/#ddia-systems)
+
+<a id="wshobson--agents"></a>
+
+## wshobson/agents
+
+[Repository](https://github.com/wshobson/agents) · Publisher: [wshobson](https://github.com/wshobson) · [Suede listing](https://skills.suedeai.ai/directory/wshobson/agents/)
+
+- **92/100 · A** · [database-migration](https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/database-migration/SKILL.md): Execute database migrations across ORMs and platforms with zero-downtime strategies, data transformation, and rollback procedures. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#database-migration)
+- **92/100 · A** · [dbt-transformation-patterns](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/dbt-transformation-patterns/SKILL.md): Master dbt (data build tool) for analytics engineering with model organization, testing, documentation, and incremental strategies. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#dbt-transformation-patterns)
+- **92/100 · A** · [kpi-dashboard-design](https://github.com/wshobson/agents/blob/main/plugins/business-analytics/skills/kpi-dashboard-design/SKILL.md): Design effective KPI dashboards with metrics selection, visualization best practices, and real-time monitoring patterns. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#kpi-dashboard-design)
+- **92/100 · A** · [similarity-search-patterns](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/similarity-search-patterns/SKILL.md): Implement efficient similarity search with vector databases. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#similarity-search-patterns)
+- **92/100 · A** · [sql-optimization-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/sql-optimization-patterns/SKILL.md): Master SQL query optimization, indexing strategies, and EXPLAIN analysis to dramatically improve database performance and eliminate slow queries. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#sql-optimization-patterns)
+- **91/100 · A** · [grafana-dashboards](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/grafana-dashboards/SKILL.md): Create and manage production Grafana dashboards for real-time visualization of system and application metrics. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#grafana-dashboards)
+
+<a id="yuan1z0825--nature-skills"></a>
+
+## Yuan1z0825/nature-skills
+
+[Repository](https://github.com/Yuan1z0825/nature-skills) · Publisher: [Yuan1z0825](https://github.com/Yuan1z0825) · [Suede listing](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/)
+
+- **96/100 · A** · [nature-figure](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-figure/SKILL.md): Create, revise, audit, and export manuscript scientific figures in Python or R. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#nature-figure)
 
 ---
 

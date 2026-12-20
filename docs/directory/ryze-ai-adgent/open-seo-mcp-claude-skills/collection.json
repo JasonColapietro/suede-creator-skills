@@ -1,0 +1,863 @@
+{
+  "schema_version": 1,
+  "repository": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "listing_url": "https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 8,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "ryze-ai-adgent/open-seo-mcp-claude-skills/ai-visibility",
+      "name": "ai-visibility",
+      "description": "Measure real AI-engine visibility - traffic from ChatGPT, Perplexity, Claude, Gemini and which pages they cite - from actual GA4 referral data, not prompt sampling. Use when asked \"AI visibility\", \"GEO/AEO check\", \"do LLMs cite us\", \"traffic from ChatGPT\", or \"how do we show up in AI search\".",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8a417253da24e8378b609f71fd68411e42d7da7f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/8a417253da24e8378b609f71fd68411e42d7da7f/skills/ai-visibility/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/ai-visibility/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/ai-visibility",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/ai-visibility",
+        "publisher_setup_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/ai-visibility/SKILL.md"
+      }
+    },
+    {
+      "id": "ryze-ai-adgent/open-seo-mcp-claude-skills/backlink-check",
+      "name": "backlink-check",
+      "description": "Backlink profile for any domain - referring domains, authority, anchors, new/lost links, and a side-by-side vs a competitor. Use when asked \"check my backlinks\", \"backlink profile of X\", \"who links to them\", or \"link gap vs competitor\".",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8a417253da24e8378b609f71fd68411e42d7da7f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/8a417253da24e8378b609f71fd68411e42d7da7f/skills/backlink-check/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/backlink-check/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/backlink-check",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/backlink-check",
+        "publisher_setup_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/backlink-check/SKILL.md"
+      }
+    },
+    {
+      "id": "ryze-ai-adgent/open-seo-mcp-claude-skills/competitor-gap",
+      "name": "competitor-gap",
+      "description": "Find keywords a competitor ranks for that the user's site doesn't - the content gap, prioritized by volume and winnability. Use when asked \"what does competitor.com rank for\", \"keyword gap vs X\", \"steal competitor keywords\", or \"why do they outrank us\".",
+      "category": "product-management",
+      "license": "MIT",
+      "license_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8a417253da24e8378b609f71fd68411e42d7da7f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/8a417253da24e8378b609f71fd68411e42d7da7f/skills/competitor-gap/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/competitor-gap/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/competitor-gap",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/competitor-gap",
+        "publisher_setup_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/competitor-gap/SKILL.md"
+      }
+    },
+    {
+      "id": "ryze-ai-adgent/open-seo-mcp-claude-skills/content-brief",
+      "name": "content-brief",
+      "description": "SERP-driven content brief for a target keyword - what ranks, what to cover, headings, questions, internal links from your own data. Use when asked for a \"content brief\", \"outline to rank for X\", \"what should this article cover\", or before writing any SEO page.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8a417253da24e8378b609f71fd68411e42d7da7f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/8a417253da24e8378b609f71fd68411e42d7da7f/skills/content-brief/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/content-brief/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/content-brief",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/content-brief",
+        "publisher_setup_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/content-brief/SKILL.md"
+      }
+    },
+    {
+      "id": "ryze-ai-adgent/open-seo-mcp-claude-skills/keyword-research",
+      "name": "keyword-research",
+      "description": "Keyword research from a seed topic - ideas, real Google volume/CPC, intent, difficulty, clustered into a plan. Use when asked to \"find keywords\", \"keyword research for X\", \"what should I rank for\", or \"build a keyword plan\".",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8a417253da24e8378b609f71fd68411e42d7da7f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/8a417253da24e8378b609f71fd68411e42d7da7f/skills/keyword-research/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/keyword-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/keyword-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/keyword-research",
+        "publisher_setup_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/keyword-research/SKILL.md"
+      }
+    },
+    {
+      "id": "ryze-ai-adgent/open-seo-mcp-claude-skills/rank-tracking",
+      "name": "rank-tracking",
+      "description": "Rank tracking without a tracker subscription - position movers between any two periods from real Search Console data. Use when asked \"how are my rankings\", \"what moved this week/month\", \"track my keywords\", or \"did the update hit me\".",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8a417253da24e8378b609f71fd68411e42d7da7f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/8a417253da24e8378b609f71fd68411e42d7da7f/skills/rank-tracking/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/rank-tracking/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/rank-tracking",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/rank-tracking",
+        "publisher_setup_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/rank-tracking/SKILL.md"
+      }
+    },
+    {
+      "id": "ryze-ai-adgent/open-seo-mcp-claude-skills/seo-audit",
+      "name": "seo-audit",
+      "description": "Full SEO audit of a site from its real Search Console + GA4 data - indexation health, CTR anomalies, decaying pages, striking-distance keywords, quick wins. Use when asked to \"audit my site\", \"SEO audit\", \"why is my organic traffic down\", or \"SEO health check\".",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8a417253da24e8378b609f71fd68411e42d7da7f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/8a417253da24e8378b609f71fd68411e42d7da7f/skills/seo-audit/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/seo-audit/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/seo-audit",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/seo-audit",
+        "publisher_setup_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/seo-audit/SKILL.md"
+      }
+    },
+    {
+      "id": "ryze-ai-adgent/open-seo-mcp-claude-skills/seo-vs-ads",
+      "name": "seo-vs-ads",
+      "description": "Find money leaking between search ads and SEO - queries you pay for while already ranking organically, and paid queries with no organic coverage. Use when asked \"am I paying for clicks I'd get free\", \"brand bidding waste\", \"SEO vs ads overlap\", or \"cut wasted ad spend with SEO\".",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8a417253da24e8378b609f71fd68411e42d7da7f",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-03",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/8a417253da24e8378b609f71fd68411e42d7da7f/skills/seo-vs-ads/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/seo-vs-ads/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/seo-vs-ads",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/tree/main/skills/seo-vs-ads",
+        "publisher_setup_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/seo-vs-ads/SKILL.md"
+      }
+    }
+  ]
+}

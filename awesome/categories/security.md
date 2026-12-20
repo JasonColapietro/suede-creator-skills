@@ -6,7 +6,7 @@
 
 Skills for security review, vulnerability hunting, threat detection, authentication hardening and secure configuration. They give an agent a methodical checklist for the parts of a codebase or system where mistakes cost the most.
 
-**115 accepted skills · 22 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**160 accepted skills · 28 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=security&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -15,11 +15,15 @@ Skills for security review, vulnerability hunting, threat detection, authenticat
 <details>
 <summary>Browse publishers in this category</summary>
 
+- [addyosmani/agent-skills](#addyosmani--agent-skills)
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
 - [anthropics/claude-plugins-official](#anthropics--claude-plugins-official)
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [cloudflare/security-audit-skill](#cloudflare--security-audit-skill)
 - [cloudflare/skills](#cloudflare--skills)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
+- [eigent-ai/eigent](#eigent-ai--eigent)
 - [firebase/skills](#firebase--skills)
 - [garrytan/gstack](#garrytan--gstack)
 - [getsentry/skills](#getsentry--skills)
@@ -30,6 +34,7 @@ Skills for security review, vulnerability hunting, threat detection, authenticat
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
 - [LambdaTest/agent-skills](#lambdatest--agent-skills)
 - [mcollina/skills](#mcollina--skills)
+- [nexu-io/openmotion](#nexu-io--openmotion)
 - [NVIDIA/skills](#nvidia--skills)
 - [openai/skills](#openai--skills)
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
@@ -37,8 +42,37 @@ Skills for security review, vulnerability hunting, threat detection, authenticat
 - [Tencent/AI-Infra-Guard](#tencent--ai-infra-guard)
 - [trailofbits/skills](#trailofbits--skills)
 - [wrsmith108/varlock-claude-skill](#wrsmith108--varlock-claude-skill)
+- [wshobson/agents](#wshobson--agents)
 
 </details>
+
+<a id="addyosmani--agent-skills"></a>
+
+## addyosmani/agent-skills
+
+[Repository](https://github.com/addyosmani/agent-skills) · Publisher: [addyosmani](https://github.com/addyosmani) · [Suede listing](https://skills.suedeai.ai/directory/addyosmani/agent-skills/)
+
+- **92/100 · A** · [security-and-hardening](https://github.com/addyosmani/agent-skills/blob/main/skills/security-and-hardening/SKILL.md): Hardens code against vulnerabilities. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#security-and-hardening)
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **93/100 · A** · [atlassian-admin](https://github.com/alirezarezvani/claude-skills/blob/main/project-management/skills/atlassian-admin/SKILL.md): Use for Atlassian org administration: Jira or Confluence users and groups, permissions, SSO, marketplace apps or security policy. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#atlassian-admin)
+- **93/100 · A** · [ciso-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/ciso-advisor/SKILL.md): Use for security leadership decisions: a security program, budget justification in dollars, SOC 2 vs ISO 27001 vs HIPAA roadmap, or board security reporting. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#ciso-advisor)
+- **93/100 · A** · [cra-readiness](https://github.com/alirezarezvani/claude-skills/blob/main/ra-qm-team/skills/cra-readiness/SKILL.md): Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilience Act (CRA, Regulation 2024/2847) applies, has to report an actively exploited vulnerability or security incident under… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cra-readiness)
+- **93/100 · A** · [fda-consultant-specialist](https://github.com/alirezarezvani/claude-skills/blob/main/ra-qm-team/skills/fda-consultant-specialist/SKILL.md): Use for FDA medical device questions: 510(k) vs De Novo vs PMA, predicates and substantial equivalence, QMSR (21 CFR 820), HIPAA or device cybersecurity. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#fda-consultant-specialist)
+- **93/100 · A** · [information-security-manager-iso27001](https://github.com/alirezarezvani/claude-skills/blob/main/ra-qm-team/skills/information-security-manager-iso27001/SKILL.md): Use when designing or running an ISO 27001 ISMS in HealthTech or MedTech: risk assessment, control implementation, certification or security incidents. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#information-security-manager-iso27001)
+- **93/100 · A** · [rfp-responder](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/rfp-responder/SKILL.md): Use when an RFP, RFI, RFQ or security or vendor questionnaire arrives. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#rfp-responder)
+- **93/100 · A** · [security-pen-testing](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/security-pen-testing/SKILL.md): Authorized penetration testing of an app or API: vulnerability scans, OWASP Top 10 checks, dependency audits and a pentest report. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#security-pen-testing)
+- **93/100 · A** · [senior-secops](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-secops/SKILL.md): Find and fix application security problems: security reviews, CVE remediation, hardening, secrets and auth, SOC 2, PCI-DSS, HIPAA and GDPR checks. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#senior-secops)
+- **93/100 · A** · [senior-security](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-security/SKILL.md): Check if a design or code is secure: STRIDE threat model, DREAD risk scores, leaked secret scan. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#senior-security)
+- **93/100 · A** · [skill-security-auditor](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/skill-security-auditor/SKILL.md): Use before installing any skill or plugin from an untrusted source, or when asked if a skill is safe. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#skill-security-auditor)
+- **93/100 · A** · [skill-tester](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/skill-tester/SKILL.md): Use when authoring or auditing a skill in this ecosystem, before release. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#skill-tester)
+- **93/100 · A** · [threat-detection](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/threat-detection/SKILL.md): Use when hunting threats, sweeping IOCs or looking for anomalies in logs and telemetry. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#threat-detection)
+- **92/100 · A** · [security-guidance](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/security-guidance/skills/security-guidance/SKILL.md): Use when installing or tuning the PreToolUse security hook that warns before Claude writes command injection, XSS, SQL injection, unsafe deserialization, eval or GitHub Actions injection. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#security-guidance)
 
 <a id="anthropics--claude-plugins-official"></a>
 
@@ -89,6 +123,43 @@ Skills for security review, vulnerability hunting, threat detection, authenticat
 - **86/100 · B** · [turnstile-spin](https://github.com/cloudflare/skills/blob/main/skills/turnstile-spin/SKILL.md): Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. [Suede](https://skills.suedeai.ai/directory/cloudflare/skills/#turnstile-spin)
 - **84/100 · B** · [cloudflare-one](https://github.com/cloudflare/skills/blob/main/skills/cloudflare-one/SKILL.md): Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. [Suede](https://skills.suedeai.ai/directory/cloudflare/skills/#cloudflare-one)
 - **84/100 · B** · [cloudflare-one-migrations](https://github.com/cloudflare/skills/blob/main/skills/cloudflare-one-migrations/SKILL.md): Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. [Suede](https://skills.suedeai.ai/directory/cloudflare/skills/#cloudflare-one-migrations)
+
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **93/100 · A** · [fda-consultant-specialist](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/fda-consultant-specialist/SKILL.md): Senior FDA consultant and specialist for medical device companies including HIPAA compliance and requirement management. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#fda-consultant-specialist)
+- **93/100 · A** · [information-security-manager-iso27001](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/information-security-manager-iso27001/SKILL.md): Senior Information Security Manager specializing in ISO 27001 and ISO 27002 implementation for HealthTech and MedTech companies. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#information-security-manager-iso27001)
+- **93/100 · A** · [isms-audit-expert](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/isms-audit-expert/SKILL.md): Senior ISMS Audit Expert for internal and external information security management system auditing. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#isms-audit-expert)
+- **93/100 · A** · [red-team-tools](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/red-team-tools/SKILL.md): This skill should be used when the user asks to "follow red team methodology", "perform bug bounty hunting", "automate reconnaissance", "hunt for XSS vulnerabilities", "enumerate subdomains", or needs security researcher techniques and… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#red-team-tools)
+- **93/100 · A** · [security-ownership-map](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/security-ownership-map/SKILL.md): Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code ownership, and export CSV/JSON for graph databases and visualization. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#security-ownership-map)
+- **93/100 · A** · [senior-secops](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/senior-secops/SKILL.md): Comprehensive SecOps skill for application security, vulnerability management, compliance, and secure development practices. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#senior-secops)
+- **93/100 · A** · [senior-security](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/senior-security/SKILL.md): Comprehensive security engineering skill for application security, penetration testing, security architecture, and compliance auditing. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#senior-security)
+- **92/100 · A** · [security-best-practices](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/security-best-practices/SKILL.md): Perform language and framework specific security best-practice reviews and suggest improvements. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#security-best-practices)
+- **92/100 · A** · [security-threat-model](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/security-threat-model/SKILL.md): Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown threat model. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#security-threat-model)
+- **92/100 · A** · [vulnerability-scanner](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/vulnerability-scanner/SKILL.md): Find exploitable security vulnerabilities in a codebase, including apps built on LLMs, agents, RAG, MCP servers and agent skills, and report each with its attack, impact and fix. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#vulnerability-scanner)
+- **91/100 · A** · [cc-skill-security-review](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/cc-skill-security-review/SKILL.md): Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#cc-skill-security-review)
+- **91/100 · A** · [cra-vulnerability-obligations](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/cra-vulnerability-obligations/SKILL.md): Use when a user asks what the EU Cyber Resilience Act (CRA) means for their product, whether and when they must report a vulnerability or incident, or what a specific CVE triggers legally. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#cra-vulnerability-obligations)
+- **91/100 · A** · [find-bugs](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/sentry/find-bugs/SKILL.md): Find bugs, security vulnerabilities, and code quality issues in local branch changes. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#find-bugs)
+- **91/100 · A** · [google-cloud-waf-security](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/google-cloud-waf-security/SKILL.md): Generates security-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#google-cloud-waf-security)
+- **91/100 · A** · [regulatory-threat-model](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/regulatory-threat-model/SKILL.md): Use when an application or system — including one built quickly with AI coding agents — needs a security review with regulatory grounding: a STRIDE threat model, a LINDDUN privacy threat model, a dependency exposure screen against live… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#regulatory-threat-model)
+- **86/100 · B** · [top-web-vulnerabilities](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/top-web-vulnerabilities/SKILL.md): This skill should be used when the user asks to "identify web application vulnerabilities", "explain common security flaws", "understand vulnerability categories", "learn about injection attacks", "review access control weaknesses",… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#top-web-vulnerabilities)
+- **84/100 · B** · [api-security-testing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/api-security-testing/SKILL.md): API security testing workflow for REST and GraphQL APIs covering authentication, authorization, rate limiting, input validation, and security best practices. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#api-security-testing)
+- **84/100 · B** · [laravel-expert](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/laravel-expert/SKILL.md): Senior Laravel Engineer role for production-grade, maintainable, and idiomatic Laravel solutions. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#laravel-expert)
+- **84/100 · B** · [sast-configuration](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/sast-configuration/SKILL.md): Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for comprehensive security scanning across multiple programming languages. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#sast-configuration)
+- **84/100 · B** · [security-audit](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/security-audit/SKILL.md): Comprehensive security auditing workflow covering web application testing, API security, penetration testing, vulnerability scanning, and security hardening. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#security-audit)
+- **84/100 · B** · [threat-modeling-expert](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/threat-modeling-expert/SKILL.md): Expert in threat modeling methodologies, security architecture review, and risk assessment. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#threat-modeling-expert)
+- **84/100 · B** · [web-security-testing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/web-security-testing/SKILL.md): Web application security testing workflow for OWASP Top 10 vulnerabilities including injection, XSS, authentication flaws, and access control issues. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#web-security-testing)
+
+<a id="eigent-ai--eigent"></a>
+
+## eigent-ai/eigent
+
+[Repository](https://github.com/eigent-ai/eigent) · Publisher: [eigent-ai](https://github.com/eigent-ai) · [Suede listing](https://skills.suedeai.ai/directory/eigent-ai/eigent/)
+
+- **95/100 · A** · [skill-security-auditor](https://github.com/eigent-ai/eigent/blob/main/resources/example-skills/skill-security-auditor/SKILL.md): Security auditing for code, configs, and infrastructure. [Suede](https://skills.suedeai.ai/directory/eigent-ai/eigent/#skill-security-auditor)
 
 <a id="firebase--skills"></a>
 
@@ -207,6 +278,14 @@ Skills for security review, vulnerability hunting, threat detection, authenticat
 
 - **91/100 · A** · [oauth](https://github.com/mcollina/skills/blob/main/skills/oauth/SKILL.md): Implements OAuth 2.0 and 2.1 authorization flows in Fastify applications, including PKCE, client credentials, device flow, refresh token rotation, and JWT validation. [Suede](https://skills.suedeai.ai/directory/mcollina/skills/oauth/)
 
+<a id="nexu-io--openmotion"></a>
+
+## nexu-io/openmotion
+
+[Repository](https://github.com/nexu-io/openmotion) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/openmotion/)
+
+- **91/100 · A** · [openmotion-relight-reveal](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-relight-reveal/SKILL.md): OpenMotion — Reveal a product in a dark scene with sweeping light beams and a final full relight, with short lines of type between passes. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-relight-reveal)
+
 <a id="nvidia--skills"></a>
 
 ## NVIDIA/skills
@@ -308,6 +387,20 @@ Skills for security review, vulnerability hunting, threat detection, authenticat
 [Repository](https://github.com/wrsmith108/varlock-claude-skill) · Publisher: [wrsmith108](https://github.com/wrsmith108) · [Suede listing](https://skills.suedeai.ai/directory/wrsmith108/varlock-claude-skill/varlock/)
 
 - **91/100 · A** · [varlock](https://github.com/wrsmith108/varlock-claude-skill/blob/main/skills/varlock/SKILL.md): Manages environment variables and secrets with Varlock so secrets are never exposed in terminals, logs, traces, or Claude's context. [Suede](https://skills.suedeai.ai/directory/wrsmith108/varlock-claude-skill/varlock/)
+
+<a id="wshobson--agents"></a>
+
+## wshobson/agents
+
+[Repository](https://github.com/wshobson/agents) · Publisher: [wshobson](https://github.com/wshobson) · [Suede listing](https://skills.suedeai.ai/directory/wshobson/agents/)
+
+- **92/100 · A** · [attack-tree-construction](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/attack-tree-construction/SKILL.md): Build comprehensive attack trees to visualize threat paths. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#attack-tree-construction)
+- **92/100 · A** · [k8s-security-policies](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/k8s-security-policies/SKILL.md): Implement Kubernetes security policies including NetworkPolicy, PodSecurityPolicy, and RBAC for production-grade security. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#k8s-security-policies)
+- **92/100 · A** · [security-requirement-extraction](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/security-requirement-extraction/SKILL.md): Derive security requirements from threat models and business context. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#security-requirement-extraction)
+- **92/100 · A** · [solidity-security](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/solidity-security/SKILL.md): Master smart contract security best practices to prevent common vulnerabilities and implement secure Solidity patterns. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#solidity-security)
+- **92/100 · A** · [stride-analysis-patterns](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md): Apply STRIDE methodology to systematically identify threats. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#stride-analysis-patterns)
+- **92/100 · A** · [threat-mitigation-mapping](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/threat-mitigation-mapping/SKILL.md): Map identified threats to appropriate security controls and mitigations. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#threat-mitigation-mapping)
+- **91/100 · A** · [sast-configuration](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/sast-configuration/SKILL.md): Configure Static Application Security Testing (SAST) tools for automated vulnerability detection in application code. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#sast-configuration)
 
 ---
 

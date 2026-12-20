@@ -6,7 +6,7 @@
 
 Skills for everyday knowledge work: email, calendars, notes, workspace apps, project tracking, planning and research assistance. They connect an agent to the tools a team already uses and give it a consistent way to work inside them.
 
-**243 accepted skills · 40 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**312 accepted skills · 51 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=productivity-knowledge&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -16,19 +16,25 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 <summary>Browse publishers in this category</summary>
 
 - [activeloopai/hivemind](#activeloopai--hivemind)
+- [AgriciDaniel/claude-obsidian](#agricidaniel--claude-obsidian)
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
+- [anbeime/skill](#anbeime--skill)
 - [anthropics/skills](#anthropics--skills)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [bitwize-music-studio/claude-ai-music-skills](#bitwize-music-studio--claude-ai-music-skills)
 - [browserbase/skills](#browserbase--skills)
 - [cwong5/extra-caffeine-mcp](#cwong5--extra-caffeine-mcp)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
 - [firecrawl/skills](#firecrawl--skills)
 - [garrytan/gstack](#garrytan--gstack)
+- [Gentleman-Programming/gentle-ai](#gentleman-programming--gentle-ai)
 - [github/awesome-copilot](#github--awesome-copilot)
 - [googleworkspace/cli](#googleworkspace--cli)
 - [gooseworks-ai/goose-skills](#gooseworks-ai--goose-skills)
 - [infrasity-labs/dev-gtm-claude-skills](#infrasity-labs--dev-gtm-claude-skills)
 - [inhotel-io/govisit-toolkit](#inhotel-io--govisit-toolkit)
 - [jakedahn/pomodoro](#jakedahn--pomodoro)
+- [Jakeschincariol/replica-skill](#jakeschincariol--replica-skill)
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
@@ -38,7 +44,11 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - [mhattingpete/claude-skills-marketplace](#mhattingpete--claude-skills-marketplace)
 - [michalparkola/tapestry-skills-for-claude-code](#michalparkola--tapestry-skills-for-claude-code)
 - [NeoLabHQ/context-engineering-kit](#neolabhq--context-engineering-kit)
+- [nexu-io/open-design](#nexu-io--open-design)
+- [obsidianmd/obsidian-skills](#obsidianmd--obsidian-skills)
+- [oleenwang/docsmith-skills](#oleenwang--docsmith-skills)
 - [openai/skills](#openai--skills)
+- [paperclipai/paperclip](#paperclipai--paperclip)
 - [phuryn/pm-skills](#phuryn--pm-skills)
 - [PleasePrompto/notebooklm-skill](#pleaseprompto--notebooklm-skill)
 - [praneybehl/llm-wiki-plugin](#praneybehl--llm-wiki-plugin)
@@ -48,6 +58,7 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - [skillsforbots/grok-bot-skills](#skillsforbots--grok-bot-skills)
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
 - [swarmclawai/swarmvault](#swarmclawai--swarmvault)
+- [taskade/skills](#taskade--skills)
 - [tjboudreaux/cc-thinking-skills](#tjboudreaux--cc-thinking-skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [tubeagentkit/youtube-transcript-skills](#tubeagentkit--youtube-transcript-skills)
@@ -65,6 +76,60 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 [Repository](https://github.com/activeloopai/hivemind) · Publisher: [activeloopai](https://github.com/activeloopai) · [Suede listing](https://skills.suedeai.ai/directory/activeloopai/hivemind/)
 
 - **94/100 · A** · [hivemind-goals](https://github.com/activeloopai/hivemind/blob/main/harnesses/claude-code/skills/hivemind-goals/SKILL.md): Creates, tracks, and updates team goals and tasks through the Deeplake virtual filesystem, covering objectives, milestones, todos, and other actionable work items. [Suede](https://skills.suedeai.ai/directory/activeloopai/hivemind/hivemind-goals/)
+
+<a id="agricidaniel--claude-obsidian"></a>
+
+## AgriciDaniel/claude-obsidian
+
+[Repository](https://github.com/AgriciDaniel/claude-obsidian) · Publisher: [AgriciDaniel](https://github.com/AgriciDaniel) · [Suede listing](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/)
+
+- **94/100 · A** · [obsidian-markdown](https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/obsidian-markdown/SKILL.md): Explain, draft, or validate Obsidian Flavored Markdown syntax: properties, wikilinks, embeds, callouts, tags, comments, highlights, block references, math, and Mermaid. [Suede](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/#obsidian-markdown)
+- **94/100 · A** · [wiki-ingest](https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-ingest/SKILL.md): Ingest supplied source material into an Obsidian vault with provenance and claim tracking: pasted text, files staged in the selected vault's inbox or .raw archive, or explicitly approved URLs. [Suede](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/#wiki-ingest)
+- **92/100 · A** · [canvas](https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/canvas/SKILL.md): Create, inspect, and update Obsidian JSON Canvas boards with text, file, link, group, and edge nodes. [Suede](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/#canvas)
+- **92/100 · A** · [wiki](https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki/SKILL.md): Initialize, adopt, and route work for a separate Obsidian knowledge vault through the portable claude-obsidian core. [Suede](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/#wiki)
+- **92/100 · A** · [wiki-fold](https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-fold/SKILL.md): Create a bounded, extractive, structurally idempotent rollup of recent Obsidian wiki log entries, with dry-run preview by default and one optional transaction apply. [Suede](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/#wiki-fold)
+- **91/100 · A** · [obsidian-bases](https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/obsidian-bases/SKILL.md): Explain, draft, and validate Obsidian Bases .base files with filters, formulas, properties, summaries, and table, card, list, or version-gated kanban views. [Suede](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/#obsidian-bases)
+- **91/100 · A** · [save](https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/save/SKILL.md): Save a user-selected answer, decision, insight, or session summary into an Obsidian vault as one reviewed transaction. [Suede](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/#save)
+- **91/100 · A** · [wiki-cli](https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-cli/SKILL.md): Detect and use the official Obsidian command-line interface as a read-only vault transport; use for wiki-cli, Obsidian CLI, Obsidian read, Obsidian search, vault transport, which transport, transport detection, backlinks, tags, or… [Suede](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/#wiki-cli)
+- **91/100 · A** · [wiki-query](https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-query/SKILL.md): Answer an explicitly vault-scoped question from an Obsidian wiki without changing it. [Suede](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/#wiki-query)
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **95/100 · A** · [deep-work](https://github.com/alirezarezvani/claude-skills/blob/main/productivity/deep-work/skills/deep-work/SKILL.md): Use when someone wants to plan a deep work day, time-block their calendar or task list, budget or cut shallow work, protect focus hours, track deep-work sessions and streaks, run an end-of-day shutdown ritual, or says "/deep-work" or… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#deep-work)
+- **95/100 · A** · [dossier](https://github.com/alirezarezvani/claude-skills/blob/main/research/dossier/skills/dossier/SKILL.md): Use for diligence or meeting prep on a specific company, person or organization ('prep me for a meeting with X', 'due diligence on Y'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#dossier)
+- **95/100 · A** · [inbox-triage](https://github.com/alirezarezvani/claude-skills/blob/main/productivity/email/skills/inbox-triage/SKILL.md): Use when the user wants their inbox processed ('triage my inbox', 'check my email'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#inbox-triage)
+- **95/100 · A** · [meetings](https://github.com/alirezarezvani/claude-skills/blob/main/productivity/meetings/skills/meetings/SKILL.md): Use when someone wants to decide whether a meeting is worth calling, price a meeting in dollars, build a timeboxed agenda with desired outcomes, or turn messy meeting notes into owned action items — or says "should this be a meeting",… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#meetings)
+- **93/100 · A** · [atlassian-templates](https://github.com/alirezarezvani/claude-skills/blob/main/project-management/skills/atlassian-templates/SKILL.md): Use when creating or changing Jira or Confluence templates, blueprints or page layouts for reuse across the org. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#atlassian-templates)
+- **93/100 · A** · [cold-email](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/cold-email/SKILL.md): Use for any cold outreach or SDR email or follow-up sequence to prospects who did not opt in, before drafting. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cold-email)
+- **93/100 · A** · [confluence-expert](https://github.com/alirezarezvani/claude-skills/blob/main/project-management/skills/confluence-expert/SKILL.md): Use when building or restructuring a Confluence space: page hierarchy, permissions, templates, Jira macros or a content audit. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#confluence-expert)
+- **93/100 · A** · [email-sequence](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/email-sequence/SKILL.md): Use for any drip, nurture, onboarding, welcome or re-engagement email sequence to opted-in users, before writing emails. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#email-sequence)
+- **93/100 · A** · [executive-mentor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/executive-mentor/SKILL.md): Use when a founder or executive needs a plan stress-tested, a dreaded decision made, a hard board meeting prepared or an honest post-mortem. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#executive-mentor)
+- **93/100 · A** · [google-workspace-cli](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/google-workspace-cli/skills/google-workspace-cli/SKILL.md): Use for Google Workspace admin or automation from the gws CLI (Gmail, Drive, Sheets, Calendar, Docs, Chat, Tasks). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#google-workspace-cli)
+- **93/100 · A** · [internal-comms](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/internal-comms/SKILL.md): Use when announcing a reorg, tool rollout, policy change, leadership change, layoff or acquisition internally. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#internal-comms)
+- **93/100 · A** · [jira-expert](https://github.com/alirezarezvani/claude-skills/blob/main/project-management/skills/jira-expert/SKILL.md): Jira setup and queries: JQL, workflows, custom fields, automation, dashboards. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#jira-expert)
+- **93/100 · A** · [pm-skills](https://github.com/alirezarezvani/claude-skills/blob/main/project-management/skills/pm-skills/SKILL.md): Router for project-management skills: sprints, portfolio health, Jira, Confluence, stakeholder comms, plus a delivery loop. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#pm-skills)
+- **93/100 · A** · [regulatory-affairs-head](https://github.com/alirezarezvani/claude-skills/blob/main/ra-qm-team/skills/regulatory-affairs-head/SKILL.md): Use for medical device market access strategy: FDA 510(k), De Novo or PMA packages, CE marking under MDR, pre-sub meetings, agency deficiency responses or multi-market plans. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#regulatory-affairs-head)
+- **92/100 · A** · [chief-of-staff](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chief-of-staff/SKILL.md): Use when a founder question needs routing to the right C-suite advisor, or a cross-functional decision needs a board meeting convened. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#chief-of-staff)
+- **92/100 · A** · [decision-logger](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/decision-logger/SKILL.md): Use when logging a decision after a board meeting, reviewing past decisions or checking overdue actions. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#decision-logger)
+- **92/100 · A** · [founder-coach](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/founder-coach/SKILL.md): Use when a founder is the bottleneck, can't delegate, is burning out or is moving from IC to CEO. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#founder-coach)
+- **91/100 · A** · [c-level-skills](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/c-level-skills/SKILL.md): Find which C-level advisor fits a question: 14 C-suite roles, board meetings, culture, M&amp;A. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#c-level-skills)
+- **91/100 · A** · [compliance-readiness](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/compliance-readiness/SKILL.md): Use for /compliance-os:compliance-readiness, or before adding a framework or planning the annual audit calendar. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#compliance-readiness)
+- **91/100 · A** · [email-template-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/email-template-builder/SKILL.md): Use when adding or reworking transactional email (React Email templates, Resend, Postmark, SendGrid or SES, preview, i18n, dark mode, deliverability). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#email-template-builder)
+- **91/100 · A** · [meeting-analyzer](https://github.com/alirezarezvani/claude-skills/blob/main/project-management/skills/meeting-analyzer/SKILL.md): Use when the user shares meeting transcripts (.vtt, .srt, .txt, Otter, Granola, Zoom) or asks how they come across in meetings. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#meeting-analyzer)
+- **84/100 · B** · [board-prep](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/board-prep/SKILL.md): Use before a board meeting, investor update or fundraising pitch where the numbers will be challenged. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#board-prep)
+
+<a id="anbeime--skill"></a>
+
+## anbeime/skill
+
+[Repository](https://github.com/anbeime/skill) · Publisher: [anbeime](https://github.com/anbeime) · [Suede listing](https://skills.suedeai.ai/directory/anbeime/skill/)
+
+- **91/100 · A** · [email-concierge](https://github.com/anbeime/skill/blob/main/skills/email-concierge/SKILL.md): Local AI email assistant that automates unread-mail processing, offline-safe classification and reply drafting, local draft editing/approval queues, calendar conflict checks, voice transcription, and confirmed SMTP sending when… [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#email-concierge) · License: CC-BY-NC-4.0 (review terms)
+- **84/100 · B** · [cli-anything-obsidian](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-obsidian/SKILL.md): Command-line interface for Obsidian — Knowledge management and note-taking via Obsidian Local REST API. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-obsidian)
 
 <a id="anthropics--skills"></a>
 
@@ -118,6 +183,34 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 
 - **82/100 · B** · [extra-caffeine-workflow](https://github.com/cwong5/extra-caffeine-mcp/blob/main/skills/extra-caffeine-workflow/SKILL.md): Use Extra Caffeine to keep a local Mac awake for long AI or file-processing work, check awake state, or manage requested one-time schedules. [Suede](https://skills.suedeai.ai/directory/cwong5/extra-caffeine-mcp/#extra-caffeine-workflow) · License: All rights reserved (review terms)
 
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **94/100 · A** · [daily-meeting-update](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/daily-meeting-update/SKILL.md): Interactive daily standup/meeting update generator. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#daily-meeting-update)
+- **94/100 · A** · [jira](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/jira/SKILL.md): Use when the user mentions Jira issues (e.g., "PROJ-123"), asks about tickets, wants to create/view/update issues, check sprint status, or manage their Jira workflow. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#jira)
+- **93/100 · A** · [onboarding-cro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/onboarding-cro/SKILL.md): When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#onboarding-cro)
+- **93/100 · A** · [professional-communication](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/professional-communication/SKILL.md): Guide technical communication for software developers. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#professional-communication)
+- **92/100 · A** · [obsidian-clipper-template-creator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/SKILL.md): Guide for creating templates for the Obsidian Web Clipper. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#obsidian-clipper-template-creator)
+- **91/100 · A** · [email-composer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/email-composer/SKILL.md): Draft professional emails for various contexts including business, technical, and customer communication. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#email-composer)
+- **91/100 · A** · [email-systems](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/email-systems/SKILL.md): Email has the highest ROI of any marketing channel. $36 for every $1 spent. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#email-systems)
+- **91/100 · A** · [meeting-insights-analyzer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/meeting-insights-analyzer/SKILL.md): Analyzes meeting transcripts and recordings to uncover behavioral patterns, communication insights, and actionable feedback. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#meeting-insights-analyzer)
+- **91/100 · A** · [notion-knowledge-capture](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/notion-knowledge-capture/SKILL.md): Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#notion-knowledge-capture)
+- **91/100 · A** · [notion-meeting-intelligence](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/notion-meeting-intelligence/SKILL.md): Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#notion-meeting-intelligence)
+- **91/100 · A** · [notion-research-documentation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/notion-research-documentation/SKILL.md): Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#notion-research-documentation)
+- **91/100 · A** · [notion-spec-to-implementation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/notion-spec-to-implementation/SKILL.md): Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#notion-spec-to-implementation)
+- **91/100 · A** · [notion-template-business](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/notion-template-business/SKILL.md): Expert in building and selling Notion templates as a business - not just making templates, but building a sustainable digital product business. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#notion-template-business)
+- **91/100 · A** · [slack-bot-builder](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/slack-bot-builder/SKILL.md): Build Slack apps using the Bolt framework across Python, JavaScript, and Java. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#slack-bot-builder)
+- **86/100 · B** · [email-sequence](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/email-sequence/SKILL.md): When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#email-sequence)
+- **84/100 · B** · [jira-automation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/jira-automation/SKILL.md): Automate Jira tasks via Rube MCP (Composio): issues, projects, sprints, boards, comments, users. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#jira-automation)
+- **84/100 · B** · [json-canvas](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/document-processing/json-canvas/SKILL.md): Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#json-canvas)
+- **84/100 · B** · [obsidian-bases](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/document-processing/obsidian-bases/SKILL.md): Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#obsidian-bases)
+- **84/100 · B** · [obsidian-markdown](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/document-processing/obsidian-markdown/SKILL.md): Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#obsidian-markdown)
+- **84/100 · B** · [skill-share](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/utilities/skill-share/SKILL.md): A skill that creates new Claude skills and automatically shares them on Slack using Rube for seamless team collaboration and skill discovery. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#skill-share)
+- **84/100 · B** · [slack-automation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/slack-automation/SKILL.md): Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through Composio's Slack toolkit. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#slack-automation)
+
 <a id="firecrawl--skills"></a>
 
 ## firecrawl/skills
@@ -138,6 +231,14 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 [Repository](https://github.com/garrytan/gstack) · Publisher: [garrytan](https://github.com/garrytan) · [Suede listing](https://skills.suedeai.ai/directory/garrytan/gstack/)
 
 - **91/100 · A** · [gstack-openclaw-retro](https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-retro/SKILL.md): Runs a weekly engineering retrospective analyzing commit history, work patterns, and code quality metrics, with trend tracking and per-person contributions, praise, and growth areas. [Suede](https://skills.suedeai.ai/directory/garrytan/gstack/gstack-openclaw-retro/)
+
+<a id="gentleman-programming--gentle-ai"></a>
+
+## Gentleman-Programming/gentle-ai
+
+[Repository](https://github.com/Gentleman-Programming/gentle-ai) · Publisher: [Gentleman-Programming](https://github.com/Gentleman-Programming) · [Suede listing](https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/)
+
+- **84/100 · B** · [comment-writer](https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/comment-writer/SKILL.md): Write warm, direct collaboration comments. [Suede](https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/#comment-writer)
 
 <a id="github--awesome-copilot"></a>
 
@@ -289,6 +390,14 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 
 - **83/100 · B** · [pomodoro](https://github.com/jakedahn/pomodoro/blob/main/src/SKILL.md): Simple Pomodoro timer for focused work sessions with session tracking and productivity analytics. [Suede](https://skills.suedeai.ai/directory/jakedahn/pomodoro/#pomodoro)
 
+<a id="jakeschincariol--replica-skill"></a>
+
+## Jakeschincariol/replica-skill
+
+[Repository](https://github.com/Jakeschincariol/replica-skill) · Publisher: [Jakeschincariol](https://github.com/Jakeschincariol) · [Suede listing](https://skills.suedeai.ai/directory/jakeschincariol/replica-skill/)
+
+- **93/100 · A** · [replica-backend](https://github.com/Jakeschincariol/replica-skill/blob/main/replica-backend/SKILL.md): Builds the backend of an app clone: auth, database migrations and access rules, payments with Stripe, email, background jobs and third-party integrations through official APIs only, plus a security checklist. [Suede](https://skills.suedeai.ai/directory/jakeschincariol/replica-skill/#replica-backend)
+
 <a id="jasoncolapietro--suede-creator-skills"></a>
 
 ## JasonColapietro/suede-creator-skills
@@ -385,6 +494,36 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - **84/100 · B** · [plan-do-check-act](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/plan-do-check-act/SKILL.md): Iterative PDCA cycle for systematic experimentation and continuous improvement [Suede](https://skills.suedeai.ai/directory/neolabhq/context-engineering-kit/#plan-do-check-act)
 - **84/100 · B** · [why](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/why/SKILL.md): Iterative Five Whys root cause analysis drilling from symptoms to fundamentals [Suede](https://skills.suedeai.ai/directory/neolabhq/context-engineering-kit/#why)
 
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **93/100 · A** · [email-marketing](https://github.com/nexu-io/open-design/blob/main/design-templates/email-marketing/SKILL.md): A brand product-launch email — masthead with wordmark, hero image block, headline lockup with skewed-italic accent, body copy, primary CTA, and a specifications grid. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#email-marketing)
+- **91/100 · A** · [orbit-gmail](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-gmail/SKILL.md): Open Orbit briefing skill — selected by the Orbit pipeline when Gmail is the user's only connected connector, or when the user explicitly scopes their daily digest to Gmail. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#orbit-gmail)
+- **91/100 · A** · [orbit-notion](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-notion/SKILL.md): Open Orbit briefing skill — selected by the Orbit pipeline when Notion is the user's only connected connector, or when the user explicitly scopes their daily digest to Notion. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#orbit-notion)
+- **89/100 · B** · [meeting-notes](https://github.com/nexu-io/open-design/blob/main/design-templates/meeting-notes/SKILL.md): Meeting notes page — title bar with attendees, agenda checklist, decisions block, action items table with owners + dates, and a "next meeting" footer. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#meeting-notes)
+- **86/100 · B** · [orbit-general](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-general/SKILL.md): Open Orbit briefing skill — selected by the Orbit pipeline when the user has two or more connectors connected. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#orbit-general)
+- **84/100 · B** · [contact-widget](https://github.com/nexu-io/open-design/blob/main/design-templates/contact-widget/SKILL.md): Self-contained floating chat widget with welcome screen, social links, meeting button, and message input. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#contact-widget)
+
+<a id="obsidianmd--obsidian-skills"></a>
+
+## obsidianmd/obsidian-skills
+
+[Repository](https://github.com/obsidianmd/obsidian-skills) · Publisher: [obsidianmd](https://github.com/obsidianmd) · [Suede listing](https://skills.suedeai.ai/directory/obsidianmd/obsidian-skills/)
+
+- **91/100 · A** · [obsidian-cli](https://github.com/obsidianmd/obsidian-skills/blob/main/plugins/obsidian/skills/obsidian-cli/SKILL.md): Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. [Suede](https://skills.suedeai.ai/directory/obsidianmd/obsidian-skills/#obsidian-cli)
+- **91/100 · A** · [obsidian-headless](https://github.com/obsidianmd/obsidian-skills/blob/main/plugins/obsidian/skills/obsidian-headless/SKILL.md): Sync and publish Obsidian vaults from the command line with Obsidian Headless (\`ob\`), without the desktop app. [Suede](https://skills.suedeai.ai/directory/obsidianmd/obsidian-skills/#obsidian-headless)
+
+<a id="oleenwang--docsmith-skills"></a>
+
+## oleenwang/docsmith-skills
+
+[Repository](https://github.com/oleenwang/docsmith-skills) · Publisher: [oleenwang](https://github.com/oleenwang) · [Suede listing](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/)
+
+- **86/100 · B** · [checksum-verified-pii-redactor-for-logs-and-transcripts](https://github.com/oleenwang/docsmith-skills/blob/main/skills/checksum-verified-pii-redactor-for-logs-and-transcripts/SKILL.md): Take the personal data out of a log, a support transcript or a document before you send it to anybody. [Suede](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/#checksum-verified-pii-redactor-for-logs-and-transcripts)
+
 <a id="openai--skills"></a>
 
 ## openai/skills
@@ -395,6 +534,16 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - **90/100 · A** · [notion-meeting-intelligence](https://github.com/openai/skills/blob/main/skills/.curated/notion-meeting-intelligence/SKILL.md): Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees. [Suede](https://skills.suedeai.ai/directory/openai/skills/#notion-meeting-intelligence)
 - **90/100 · A** · [notion-research-documentation](https://github.com/openai/skills/blob/main/skills/.curated/notion-research-documentation/SKILL.md): Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations. [Suede](https://skills.suedeai.ai/directory/openai/skills/#notion-research-documentation)
 - **90/100 · A** · [notion-spec-to-implementation](https://github.com/openai/skills/blob/main/skills/.curated/notion-spec-to-implementation/SKILL.md): Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them. [Suede](https://skills.suedeai.ai/directory/openai/skills/#notion-spec-to-implementation)
+
+<a id="paperclipai--paperclip"></a>
+
+## paperclipai/paperclip
+
+[Repository](https://github.com/paperclipai/paperclip) · Publisher: [paperclipai](https://github.com/paperclipai) · [Suede listing](https://skills.suedeai.ai/directory/paperclipai/paperclip/)
+
+- **84/100 · B** · [agentmail](https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md): Use your assigned AgentMail inbox to read email tasks, explicitly send or reply, and check delivery. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#agentmail)
+- **84/100 · B** · [slack](https://github.com/paperclipai/paperclip/blob/master/skills/slack/SKILL.md): Use the assigned Slack bot from Slack conversations, Paperclip tasks, and routines to read shared discussions and collaborate. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#slack)
+- **80/100 · B** · [content-calendar](https://github.com/paperclipai/paperclip/blob/master/packages/teams-catalog/catalog/optional/content/content-machine/skills/content-calendar/SKILL.md): Plan a weekly editorial calendar by mapping company goals to publishable topics, owners, status, and verification notes. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#content-calendar)
 
 <a id="phuryn--pm-skills"></a>
 
@@ -479,6 +628,14 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 [Repository](https://github.com/swarmclawai/swarmvault) · Publisher: [swarmclawai](https://github.com/swarmclawai) · [Suede listing](https://skills.suedeai.ai/directory/swarmclawai/swarmvault/swarmvault/)
 
 - **90/100 · A** · [swarmvault](https://github.com/swarmclawai/swarmvault/blob/main/skills/swarmvault/SKILL.md): Builds a local-first knowledge vault that writes markdown, graph, search, dashboard, and MCP artifacts to disk from books, notes, transcripts, datasets, URLs, and code. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmvault/swarmvault/)
+
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **96/100 · A** · [taskade-fix-flows](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-fix-flows/SKILL.md): Fix, change, turn on or turn off Taskade automations, each with a preview and the owner's yes. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-fix-flows)
 
 <a id="tjboudreaux--cc-thinking-skills"></a>
 

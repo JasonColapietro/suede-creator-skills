@@ -1,0 +1,3831 @@
+{
+  "schema_version": 1,
+  "repository": "thedotmack/claude-mem",
+  "listing_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 36,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "thedotmack/claude-mem/2026",
+      "name": "2026",
+      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/claude-mem-cursor/skills/2026/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/2026/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/2026",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/2026",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/2026/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/agent-cost-report",
+      "name": "agent-cost-report",
+      "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a sanctioned source exists, note-taker cost separate, Timing-style HTML/PDF plus report.json, line-items.csv, evidence.json.",
+      "category": "ai-agents-llm",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/claude-mem-cursor/skills/agent-cost-report/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/agent-cost-report/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/agent-cost-report",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/agent-cost-report",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/babysit",
+      "name": "babysit",
+      "description": "Watch a pull request or review cycle until it is ready to merge. Use when asked to babysit, monitor, or keep checking PR comments, reviews, and CI until all actionable issues are resolved.",
+      "category": "code-review-quality",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/babysit/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/babysit/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/babysit",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/babysit",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/babysit/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/backup-setup",
+      "name": "backup-setup",
+      "description": "Set up, check, or restore local claude-mem database snapshots. Use when the user says \"set up backups\", \"back up my memories\", \"backup status\", or \"restore my database\".",
+      "category": "data-databases",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/backup-setup/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/backup-setup/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/backup-setup",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/backup-setup",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/backup-setup/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/build-and-release",
+      "name": "build-and-release",
+      "description": "Fully automate building and releasing a coding task.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/build-and-release/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 3
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/build-and-release/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/build-and-release",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/build-and-release",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/build-and-release/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/ccs-align",
+      "name": "ccs-align",
+      "description": "Run the CCS Align seat's hourly breathing cycle — prove the local claude-mem worker is healthy, pull needle observations through search → timeline → get_observations, land them in a seat-owned middle cache via atomic grab → append → filter exclude-marks → replace, manage exclude marks, and walk house → project → seat rules to detect conflicts (SHADOW_HOUSE, DENY_ALLOW, DRIFT, CLOCK_HEADER) with an append-only rules-report.md. Use when asked to run CCS Align, breathe the alignment seat, refresh the middle cache, exclude or restore an observation, walk rules, check rules conflicts, or check the Worker Watch board.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/ccs-align/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/ccs-align/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/ccs-align",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/ccs-align",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/ccs-align/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/childhood",
+      "name": "childhood",
+      "description": "Babysit a shipped release after merge, publication, or deployment. Verify published packages, production behavior, installed plugins, and late CI or user reports until the observation window is clean; use babysit for PR readiness before release.",
+      "category": "devops-cloud",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/childhood/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/childhood/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/childhood",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/childhood",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/childhood/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/claude-mem-install",
+      "name": "claude-mem-install",
+      "description": "Use this when setting up claude-mem on Cursor: local or remote worker, local host-login observer or remote cmem.ai inference.",
+      "category": "ai-agents-llm",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/claude-mem-cursor/skills/install/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": false,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/claude-mem-install/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/install",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/install",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/install/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/cloud-sync",
+      "name": "cloud-sync",
+      "description": "Set up or check claude-mem cloud sync with cmem.ai Pro. Use when the user says \"set up cloud sync\", \"sync my memories\", \"cmem pro\", \"cloud backup\", \"sync status\", or wants their memory database backed up or synced to their cmem.ai account.",
+      "category": "data-databases",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/cloud-sync/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/cloud-sync/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/cloud-sync",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/cloud-sync",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/cloud-sync/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/codex-setup",
+      "name": "codex-setup",
+      "description": "Verify Claude-Mem in Codex Desktop after installation or when the user asks whether this Codex checkout captures and recalls memory. Run a synthetic capture check and guide a separate fresh-chat recall check.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/codex-setup/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/codex-setup/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/codex-setup",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/codex-setup",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/codex-setup/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/design-is",
+      "name": "design-is",
+      "description": "Audit a design against Dieter Rams' ten \"Good design is...\" principles, then hand off a /make-plan prompt for one of three outcomes — new design, refine design, or redesign. Use when the user says \"audit this design\", \"design review\", \"check this UI against Rams\", \"is this UI good\", \"critique this design\", \"design audit\", or asks for a critique that should lead to a plan.",
+      "category": "frontend-design",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/design-is/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/design-is/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/design-is",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/design-is",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/design-is/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/do",
+      "name": "do",
+      "description": "Execute a phased implementation plan using subagents. Use when asked to execute, run, or carry out a plan — especially one created by make-plan.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/openclaw/skills/do/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/do/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/openclaw/skills/do",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/openclaw/skills/do",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/openclaw/skills/do/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/gbrain",
+      "name": "gbrain",
+      "description": "Bring the user's GBrain pages into Claude-Mem as observations, then search them with mem-search. Use when the user wants to import, feed or sync their GBrain (garrytan/gbrain) into Claude-Mem, asks \"what does my GBrain say about X\" through Claude-Mem, or wants to search their GBrain knowledge alongside their coding memory.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/gbrain/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/gbrain/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/gbrain",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/gbrain",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/gbrain/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/handoff",
+      "name": "handoff",
+      "description": "Generate a HANDOFF.md that captures goal, current state, files touched, failed attempts, and next steps — so a fresh Claude session can continue exactly where this one left off. Use when sessions are getting long, Claude keeps retrying the same broken solution, or the user wants to step away and resume later.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/handoff/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/handoff/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/handoff",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/handoff",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/handoff/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/host-observer",
+      "name": "host-observer",
+      "description": "Use this when fulfilling claude-mem observer jobs on Grok Bot: reply only skip_summary or one full observation XML, never prose.",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/claude-mem-grok-bot/skills/host-observer/SKILL.md"
+      },
+      "quality": {
+        "score": 87,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 3
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/host-observer/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-grok-bot/skills/host-observer",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/claude-mem-grok-bot/skills/host-observer",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-grok-bot/skills/host-observer/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/how-it-works",
+      "name": "how-it-works",
+      "description": "Explain how claude-mem captures observations, when memory injection kicks in, and where data lives. Use when the user asks \"how does claude-mem work?\" or \"what is this thing doing?\".",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/how-it-works/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/how-it-works/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/how-it-works",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/how-it-works",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/how-it-works/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/knowledge-agent",
+      "name": "knowledge-agent",
+      "description": "Build and query AI-powered knowledge bases from claude-mem observations. Use when users want to create focused \"brains\" from their observation history, ask questions about past work patterns, or compile expertise on specific topics.",
+      "category": "ai-agents-llm",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/knowledge-agent/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/knowledge-agent/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/knowledge-agent",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/knowledge-agent",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/knowledge-agent/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/learn-codebase",
+      "name": "learn-codebase",
+      "description": "Prime a codebase by reading every source file in full. Use when starting work on a new or unfamiliar project, or when the user asks to \"learn the codebase\", \"read the codebase\", \"prime\", or \"get up to speed\".",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/learn-codebase/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/learn-codebase/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/learn-codebase",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/learn-codebase",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/learn-codebase/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/make-plan",
+      "name": "make-plan",
+      "description": "Create a detailed, phased implementation plan with documentation discovery. Use when asked to plan a feature, task, or multi-step implementation — especially before executing with do.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/openclaw/skills/make-plan/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/make-plan/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/openclaw/skills/make-plan",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/openclaw/skills/make-plan",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/openclaw/skills/make-plan/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/mem-search",
+      "name": "mem-search",
+      "description": "Use this when the user asks to search memory, \"did we already solve this?\", \"how did we do X last time?\", or wants work from previous sessions.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/claude-mem-cursor/skills/mem-search/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/mem-search/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/mem-search",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/mem-search",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/mem-search/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/mem-setup",
+      "name": "mem-setup",
+      "description": "This skill should be used when the user asks to \"set up claude-mem\", \"pair claude-mem\", \"connect cmem\", \"add my cmem key\", \"set up cloud sync in Cowork\" or in the Claude app, or provides cmem.ai Connect values (sync token, user id, SyncHub URL) for this plugin. Configures the CMEM Pro plugin credentials.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/cowork/skills/mem-setup/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/mem-setup/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/cowork/skills/mem-setup",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/cowork/skills/mem-setup",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/cowork/skills/mem-setup/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/memory",
+      "name": "memory",
+      "description": "Search and save Claude-Mem observations from a goose session.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/integrations/goose-plugin/skills/memory/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/memory/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/integrations/goose-plugin/skills/memory",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/integrations/goose-plugin/skills/memory",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/integrations/goose-plugin/skills/memory/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/oh-my-issues",
+      "name": "oh-my-issues",
+      "description": "Cluster a GitHub issue backlog by root cause into a small set of plan-master issues, redirect children with a standardized comment, and bundle architectural-fix PRs that close clusters atomically. Use when an issue tracker has accumulated dozens of reports that share underlying defects, when asked to triage / consolidate / cluster / dedupe issues, when asked to build a plan series or roadmap from open issues, or when routing a new incoming bug into an existing plan.",
+      "category": "product-management",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/oh-my-issues/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/oh-my-issues/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/oh-my-issues",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/oh-my-issues",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/oh-my-issues/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/owner-goals",
+      "name": "owner-goals",
+      "description": "Map what the owner wants from the prompts they typed themselves (prompts an agent wrote are left out), then sort it into focus areas, asks and rules, each with dated quotes, and save them to My Work (areas as My Focus suggestions, rules as My Rules suggestions). Use when asked for \"owner goals\", \"my goals\", \"what do I want\", \"what am I asking for\", \"map my prompts\", or to refresh Goals in My Work.",
+      "category": "ai-agents-llm",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/owner-goals/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/owner-goals/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/owner-goals",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/owner-goals",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/owner-goals/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/pathfinder",
+      "name": "pathfinder",
+      "description": "Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. Use when asked to \"find the ideal path,\" unify duplicated systems, or audit architecture before a refactor. Emits a proposed unified flowchart plus per-system /make-plan prompts.",
+      "category": "code-review-quality",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/pathfinder/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/pathfinder/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/pathfinder",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/pathfinder",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/pathfinder/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/release",
+      "name": "release",
+      "description": "Fully automate a release with version-bump and childhood.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/release/SKILL.md"
+      },
+      "quality": {
+        "score": 80,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 3
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/release/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/release",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/release",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/release/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/request-progress",
+      "name": "request-progress",
+      "description": "Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas and group each area's requests into sub focuses, and write the build story, so My Work shows progress meters, shipping velocity and learned working preferences. Use when asked to \"group requests\", \"group by overall request\", \"review request progress\", \"refresh progress\", \"build story\", \"shipping velocity\", or \"how do I like to work with agents\".",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/request-progress/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/request-progress/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/request-progress",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/request-progress",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/request-progress/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/screenpipe",
+      "name": "screenpipe",
+      "description": "Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. Use when the user asks to recall desktop activity, a meeting, or something seen in another app through Screenpipe.",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/screenpipe/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/screenpipe/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/screenpipe",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/screenpipe",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/screenpipe/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/set-mode",
+      "name": "set-mode",
+      "description": "Set the claude-mem observation mode for one project only, by writing its .claude-mem.json. Use when asked to \"set mode\", \"change mode for this project\", \"use gstack mode\", \"Gary mode\", or \"switch this repo to code mode\". Other projects keep the global CLAUDE_MEM_MODE.",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/set-mode/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/set-mode/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/set-mode",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/set-mode",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/set-mode/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/smart-explore",
+      "name": "smart-explore",
+      "description": "Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a codebase efficiently.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/smart-explore/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/smart-explore/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/smart-explore",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/smart-explore",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/smart-explore/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/standup",
+      "name": "standup",
+      "description": "Facilitate a read-only standup across git worktrees, branches, or PRs to compare changes and produce one consolidation plan.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/standup/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/standup/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/standup",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/standup",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/standup/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/timeline-report",
+      "name": "timeline-report",
+      "description": "Generate a \"Journey Into [Project]\" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project history analysis, development journey, or full project report.",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/timeline-report/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/timeline-report/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/timeline-report",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/timeline-report",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/timeline-report/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/version-bump",
+      "name": "version-bump",
+      "description": "Maintainer release workflow for the thedotmack/claude-mem repository only. Handles version increments across package.json, marketplace.json, plugin.json manifests, build verification, git tagging, GitHub releases, and changelog generation. npm publishing is done by the tag-triggered GitHub Actions workflow through npm trusted publishing. Does not apply to any other repository or npm package.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/version-bump/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/version-bump/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/version-bump",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/version-bump",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/version-bump/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/weekly-digests",
+      "name": "weekly-digests",
+      "description": "Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then runs one consecutive subagent per week — each receiving the prior week's carry-forward block — to produce one chapter per ISO week of data. Use when asked for \"weekly digests\", \"week-by-week story\", \"serial timeline\", or \"narrative chapters\" of a project's history.",
+      "category": "writing-content",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/weekly-digests/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/weekly-digests/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/weekly-digests",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/weekly-digests",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/weekly-digests/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/what-the",
+      "name": "what-the",
+      "description": "What the? Use when the user wants a plain-English breakdown of something technical — the who, what, where, why, and when.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/what-the/SKILL.md"
+      },
+      "quality": {
+        "score": 87,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 3
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/what-the/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/what-the",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/what-the",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/what-the/SKILL.md"
+      }
+    },
+    {
+      "id": "thedotmack/claude-mem/wowerpoint",
+      "name": "wowerpoint",
+      "description": "Turn one document into a kawaii NotebookLM slide deck. Use for \"wowerpoint this\", \"make a deck about <file>\", \"turn this report into slides\", or any request to render a single document as shareable narrative slides.",
+      "category": "documents-office",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "ece817f34596077871f6e16c4d986e109aa32e84",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/thedotmack/claude-mem/blob/ece817f34596077871f6e16c4d986e109aa32e84/plugin/skills/wowerpoint/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thedotmack/claude-mem/wowerpoint/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/wowerpoint",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/wowerpoint",
+        "publisher_setup_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/wowerpoint/SKILL.md"
+      }
+    }
+  ]
+}

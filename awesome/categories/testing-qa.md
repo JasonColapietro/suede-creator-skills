@@ -6,7 +6,7 @@
 
 Skills for writing and running tests, browser automation, visual regression and systematic debugging. They help an agent prove a change works before anyone merges it.
 
-**192 accepted skills · 35 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**343 accepted skills · 53 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=testing-qa&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -15,24 +15,35 @@ Skills for writing and running tests, browser automation, visual regression and 
 <details>
 <summary>Browse publishers in this category</summary>
 
+- [addyosmani/agent-skills](#addyosmani--agent-skills)
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
+- [anbeime/skill](#anbeime--skill)
 - [anthropics/skills](#anthropics--skills)
 - [apify/agent-skills](#apify--agent-skills)
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [browser-use/browser-use](#browser-use--browser-use)
 - [browserbase/skills](#browserbase--skills)
+- [CherryHQ/cherry-studio](#cherryhq--cherry-studio)
+- [citrolabs/ego-lite](#citrolabs--ego-lite)
+- [code-yeongyu/oh-my-openagent](#code-yeongyu--oh-my-openagent)
 - [conorluddy/ios-simulator-skill](#conorluddy--ios-simulator-skill)
 - [cypress-io/ai-toolkit](#cypress-io--ai-toolkit)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
+- [DietrichGebert/ponytail](#dietrichgebert--ponytail)
 - [eduardo-sl/go-agent-skills](#eduardo-sl--go-agent-skills)
 - [firecrawl/skills](#firecrawl--skills)
 - [flutter/skills](#flutter--skills)
 - [garrytan/gstack](#garrytan--gstack)
+- [Gentleman-Programming/gentle-ai](#gentleman-programming--gentle-ai)
 - [github/awesome-copilot](#github--awesome-copilot)
 - [gooseworks-ai/goose-skills](#gooseworks-ai--goose-skills)
 - [hashicorp/agent-skills](#hashicorp--agent-skills)
 - [infrasity-labs/dev-gtm-claude-skills](#infrasity-labs--dev-gtm-claude-skills)
+- [Jakeschincariol/replica-skill](#jakeschincariol--replica-skill)
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
+- [K-Dense-AI/scientific-agent-skills](#k-dense-ai--scientific-agent-skills)
 - [lackeyjb/playwright-skill](#lackeyjb--playwright-skill)
 - [LambdaTest/agent-skills](#lambdatest--agent-skills)
 - [mailtrap/mailtrap-skills](#mailtrap--mailtrap-skills)
@@ -40,18 +51,88 @@ Skills for writing and running tests, browser automation, visual regression and 
 - [mblode/agent-skills](#mblode--agent-skills)
 - [metalbear-co/skills](#metalbear-co--skills)
 - [mhattingpete/claude-skills-marketplace](#mhattingpete--claude-skills-marketplace)
+- [nanocoai/nanoclaw](#nanocoai--nanoclaw)
 - [NeoLabHQ/context-engineering-kit](#neolabhq--context-engineering-kit)
 - [neondatabase/agent-skills](#neondatabase--agent-skills)
+- [nexu-io/open-design](#nexu-io--open-design)
 - [NVIDIA/skills](#nvidia--skills)
 - [obra/superpowers](#obra--superpowers)
 - [openai/skills](#openai--skills)
+- [paperclipai/paperclip](#paperclipai--paperclip)
 - [phuryn/pm-skills](#phuryn--pm-skills)
+- [rehan-remade/universal-modder](#rehan-remade--universal-modder)
 - [testdino-hq/playwright-skill](#testdino-hq--playwright-skill)
 - [trailofbits/skills](#trailofbits--skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [vostride/agent-qa](#vostride--agent-qa)
+- [wanshuiyin/Auto-claude-code-research-in-sleep](#wanshuiyin--auto-claude-code-research-in-sleep)
+- [wshobson/agents](#wshobson--agents)
+- [Yuan1z0825/nature-skills](#yuan1z0825--nature-skills)
 
 </details>
+
+<a id="addyosmani--agent-skills"></a>
+
+## addyosmani/agent-skills
+
+[Repository](https://github.com/addyosmani/agent-skills) · Publisher: [addyosmani](https://github.com/addyosmani) · [Suede listing](https://skills.suedeai.ai/directory/addyosmani/agent-skills/)
+
+- **94/100 · A** · [idea-refine](https://github.com/addyosmani/agent-skills/blob/main/skills/idea-refine/SKILL.md): Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#idea-refine)
+- **93/100 · A** · [interview-me](https://github.com/addyosmani/agent-skills/blob/main/skills/interview-me/SKILL.md): Extracts what the user actually wants instead of what they think they should want. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#interview-me)
+- **92/100 · A** · [debugging-and-error-recovery](https://github.com/addyosmani/agent-skills/blob/main/skills/debugging-and-error-recovery/SKILL.md): Guides systematic root-cause debugging. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#debugging-and-error-recovery)
+- **92/100 · A** · [doubt-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/doubt-driven-development/SKILL.md): Subjects every non-trivial decision to a fresh-context adversarial review before it stands. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#doubt-driven-development)
+- **92/100 · A** · [test-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/test-driven-development/SKILL.md): Drives development with tests using the red-green-refactor loop. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#test-driven-development)
+- **91/100 · A** · [browser-testing-with-devtools](https://github.com/addyosmani/agent-skills/blob/main/skills/browser-testing-with-devtools/SKILL.md): Tests in real browsers via Chrome DevTools MCP. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#browser-testing-with-devtools)
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **94/100 · A** · [red-green-proof](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/red-green-proof/SKILL.md): Turns a suspected bug into a proven one. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#red-green-proof)
+- **93/100 · A** · [ab-test-setup](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/ab-test-setup/SKILL.md): Use before planning or launching any A/B, split or multivariate test, or when asked if a result is significant. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#ab-test-setup)
+- **93/100 · A** · [browser-automation](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/browser-automation/SKILL.md): Automate a browser: scrape websites, fill forms, pull structured data from web pages. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#browser-automation)
+- **93/100 · A** · [browserstack](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/browserstack/SKILL.md): Use when running Playwright tests on BrowserStack or across a browser matrix ('browserstack', 'cross-browser', 'test on safari or firefox', 'browser compatibility'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#browserstack)
+- **93/100 · A** · [experiment-designer](https://github.com/alirezarezvani/claude-skills/blob/main/product-team/skills/experiment-designer/SKILL.md): Plan A/B tests and product experiments: hypotheses, sample size, priority, reading results. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#experiment-designer)
+- **93/100 · A** · [generate](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/generate/SKILL.md): Use when asked to write Playwright or e2e tests for a page, component or feature ('write tests', 'add tests for', 'e2e test'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#generate)
+- **93/100 · A** · [linkedin-analytics](https://github.com/alirezarezvani/claude-skills/blob/main/marketing/linkedin/skills/linkedin-analytics/SKILL.md): Use when someone asks why their LinkedIn reach dropped, which posts worked, whether a pattern is real or how to test one. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#linkedin-analytics)
+- **93/100 · A** · [medical-device-software](https://github.com/alirezarezvani/claude-skills/blob/main/ra-qm-team/skills/medical-device-software/SKILL.md): Use for any question about the software inside a medical device, SaMD or regulated health app - which IEC 62304 safety class (A/B/C) it is and how much process and documentation that class needs, what to record about open-source or… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#medical-device-software)
+- **93/100 · A** · [migrate](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/migrate/SKILL.md): Use when moving tests from Cypress or Selenium to Playwright ('migrate tests', 'convert tests', 'replace selenium'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#migrate)
+- **93/100 · A** · [passive-deal-screener](https://github.com/alirezarezvani/claude-skills/blob/main/finance/skills/passive-deal-screener/SKILL.md): Use when a passive investor shares a private deal (syndication, preferred equity, bridge fund, private credit) to screen as an LP. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#passive-deal-screener)
+- **93/100 · A** · [performance-profiler](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/performance-profiler/SKILL.md): Use for a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.js, Python or Go, before optimizing. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#performance-profiler)
+- **93/100 · A** · [product-discovery](https://github.com/alirezarezvani/claude-skills/blob/main/product-team/skills/product-discovery/SKILL.md): Validate product ideas: map assumptions, plan discovery sprints, test problem-solution fit. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#product-discovery)
+- **93/100 · A** · [pw-init](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/pw-init/SKILL.md): Use when setting up Playwright in a project ('set up playwright', 'add e2e tests', 'configure playwright', 'init playwright'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#pw-init)
+- **93/100 · A** · [pw-review](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/pw-review/SKILL.md): Use when reviewing Playwright tests for quality ('review tests', 'audit tests', 'playwright best practices check'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#pw-review)
+- **93/100 · A** · [roast](https://github.com/alirezarezvani/claude-skills/blob/main/productivity/roast/skills/roast/SKILL.md): Roast an idea: a 5-angle panel (Critic, Champion, Analyst, Investigator, Customer) attacks it, then a Judge returns one GO / RESHAPE / KILL verdict with the cheapest test to de-risk it. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#roast)
+- **93/100 · A** · [senior-backend](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-backend/SKILL.md): Build and fix backend services: REST or GraphQL APIs, auth, microservices, PostgreSQL queries, migrations and load tests. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#senior-backend)
+- **93/100 · A** · [senior-data-scientist](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-data-scientist/SKILL.md): Design experiments and analyze tabular data: A/B tests, causal inference, feature engineering, model evaluation. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#senior-data-scientist)
+- **93/100 · A** · [senior-qa](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-qa/SKILL.md): Write and improve tests for React or Next.js apps: Jest, React Testing Library, MSW mocks, Playwright E2E, coverage gaps. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#senior-qa)
+- **93/100 · A** · [spec-driven-workflow](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/spec-driven-workflow/SKILL.md): Use when a feature should be specified before coding (acceptance criteria, spec-first, tests from specs). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#spec-driven-workflow)
+- **93/100 · A** · [tdd-guide](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/tdd-guide/SKILL.md): Test-first development and test generation for Jest, Pytest, JUnit, Vitest or Mocha: red-green-refactor, fixtures and mocks, coverage gaps. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#tdd-guide)
+- **93/100 · A** · [testrail](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/testrail/SKILL.md): Use when syncing Playwright tests with TestRail ('testrail', 'sync test cases', 'push results to testrail', 'import from testrail'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#testrail)
+- **92/100 · A** · [api-test-suite-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/api-test-suite-builder/SKILL.md): Use when asked to write API, integration or contract tests for REST endpoints. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#api-test-suite-builder)
+- **92/100 · A** · [business-name-fit](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/business-name-fit/SKILL.md): Use when naming a company, brand or product, or checking whether a name works abroad, before committing to one. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#business-name-fit)
+- **92/100 · A** · [pw](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/pw/SKILL.md): Use for any Playwright or end-to-end browser testing work: writing tests, fixing flaky ones, migrating from Cypress or Selenium, CI setup, TestRail or BrowserStack. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#pw)
+- **91/100 · A** · [coverage](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/coverage/SKILL.md): Find what is not tested: map untested pages and flows and coverage gaps. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#coverage)
+- **91/100 · A** · [fix](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/fix/SKILL.md): Diagnose and fix a failing or flaky Playwright test. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#fix)
+- **91/100 · A** · [report](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/report/SKILL.md): Summarize Playwright results. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#report)
+- **91/100 · A** · [stress-test](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/stress-test/SKILL.md): Stress-test a plan built on untested assumptions. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#stress-test)
+- **91/100 · A** · [stripe-integration-expert](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/stripe-integration-expert/SKILL.md): Use for any Stripe integration: subscriptions, trials, proration, checkout, usage billing, webhooks, customer portal or invoicing in Next.js, Express or Django. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#stripe-integration-expert)
+- **86/100 · B** · [ci-cd-pipeline-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/ci-cd-pipeline-builder/SKILL.md): Generate a CI/CD workflow for a repo from its detected stack: lint, test, build, deploy. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#ci-cd-pipeline-builder)
+- **86/100 · B** · [statistical-analyst](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/statistical-analyst/skills/statistical-analyst/SKILL.md): Is a difference real? [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#statistical-analyst)
+
+<a id="anbeime--skill"></a>
+
+## anbeime/skill
+
+[Repository](https://github.com/anbeime/skill) · Publisher: [anbeime](https://github.com/anbeime) · [Suede listing](https://skills.suedeai.ai/directory/anbeime/skill/)
+
+- **91/100 · A** · [finishing-a-development-branch](https://github.com/anbeime/skill/blob/main/skills/superpowers/skills/finishing-a-development-branch/SKILL.md): Use when implementation is complete, all tests pass, and you need to decide how to integrate the work [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#finishing-a-development-branch)
+- **91/100 · A** · [systematic-debugging](https://github.com/anbeime/skill/blob/main/skills/superpowers/skills/systematic-debugging/SKILL.md): Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#systematic-debugging)
+- **91/100 · A** · [test-driven-development](https://github.com/anbeime/skill/blob/main/skills/superpowers/skills/test-driven-development/SKILL.md): Use when implementing any feature or bugfix, before writing implementation code [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#test-driven-development)
+- **87/100 · B** · [surgical-patch](https://github.com/anbeime/skill/blob/main/skills/caveman/skills/surgical-patch/SKILL.md): Fix bugs and small behavior changes at the narrowest responsible layer. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#surgical-patch) · License: Multiple license files; review terms (review terms)
+- **84/100 · B** · [cli-anything-cloudanalyzer](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-cloudanalyzer/SKILL.md): Command-line interface for CloudAnalyzer — Agent-friendly harness for CloudAnalyzer, a QA platform for mapping, localization, and perception outputs. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-cloudanalyzer)
 
 <a id="anthropics--skills"></a>
 
@@ -109,6 +190,37 @@ Skills for writing and running tests, browser automation, visual regression and 
 - **92/100 · A** · [browser-trace](https://github.com/browserbase/skills/blob/main/skills/browser-trace/SKILL.md): Captures a DevTools-protocol trace of browser automation, including CDP events, screenshots, and DOM dumps, and splits it into per-page searchable buckets for debugging. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/browser-trace/)
 - **85/100 · B** · [ui-test](https://github.com/browserbase/skills/blob/main/skills/ui-test/SKILL.md): AI-powered adversarial UI testing via the browse CLI. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/#ui-test)
 
+<a id="cherryhq--cherry-studio"></a>
+
+## CherryHQ/cherry-studio
+
+[Repository](https://github.com/CherryHQ/cherry-studio) · Publisher: [CherryHQ](https://github.com/CherryHQ) · [Suede listing](https://skills.suedeai.ai/directory/cherryhq/cherry-studio/)
+
+- **85/100 · B** · [cherry-browser](https://github.com/CherryHQ/cherry-studio/blob/main/resources/skills/cherry-browser/SKILL.md): Control the user's visible Agent browser: navigate, click, type, screenshot, debug. [Suede](https://skills.suedeai.ai/directory/cherryhq/cherry-studio/#cherry-browser)
+
+<a id="citrolabs--ego-lite"></a>
+
+## citrolabs/ego-lite
+
+[Repository](https://github.com/citrolabs/ego-lite) · Publisher: [citrolabs](https://github.com/citrolabs) · [Suede listing](https://skills.suedeai.ai/directory/citrolabs/ego-lite/)
+
+- **93/100 · A** · [ego-browser](https://github.com/citrolabs/ego-lite/blob/main/skills/ego-browser/SKILL.md): When you need a browser, read this Skill by default. [Suede](https://skills.suedeai.ai/directory/citrolabs/ego-lite/#ego-browser)
+
+<a id="code-yeongyu--oh-my-openagent"></a>
+
+## code-yeongyu/oh-my-openagent
+
+[Repository](https://github.com/code-yeongyu/oh-my-openagent) · Publisher: [code-yeongyu](https://github.com/code-yeongyu) · [Suede listing](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/)
+
+- **96/100 · A** · [browser](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/shared-skills/skills/browser/SKILL.md): Drives a real browser through the omowright library from the js eval kernel: sites the user is already signed into, forms and clicks, JS-rendered pages, screenshots, web QA, extension popups, a human handoff for login, CAPTCHA or OTP,… [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#browser) · License: See LICENSE file (review terms)
+- **94/100 · A** · [dev-browser](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/skills-loader-core/src/features/builtin-skills/dev-browser/SKILL.md): Browser automation with persistent page state. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#dev-browser) · License: See LICENSE file (review terms)
+- **94/100 · A** · [ulw-research](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/omo-senpi/skills/ulw-research/SKILL.md): Runs maximum-saturation research with a cooperating team, claim-graph gating, and a cited, QA'd deliverable. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#ulw-research) · License: See LICENSE file (review terms)
+- **93/100 · A** · [programming](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/shared-skills/skills/programming/SKILL.md): Applies strict, modern language practice (typed errors, exhaustive match, tests that can fail) for Python, Rust, TypeScript, JavaScript, and Go. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#programming) · License: See LICENSE file (review terms)
+- **92/100 · A** · [debugging](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/shared-skills/skills/debugging/SKILL.md): Runs a hypothesis-driven debugging loop across any language or binary, escalating to orthogonal oracle angles and locking the fix with a failing test. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#debugging) · License: See LICENSE file (review terms)
+- **92/100 · A** · [lcx-contribute-bug-fix](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/omo-codex/plugin/components/lcx/skills/lcx-contribute-bug-fix/SKILL.md): Contribute a verified bug fix for LazyCodex, lazycodex-ai, omo-codex, bundled Codex skills, or upstream Codex CLI bugs. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#lcx-contribute-bug-fix) · License: See LICENSE file (review terms)
+- **91/100 · A** · [remove-ai-slops](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/shared-skills/skills/remove-ai-slops/SKILL.md): Removes AI-generated code smells from branch changes or an explicit file list behind regression tests, including junk tests (prose pins, source greps, copied inventories, mock echoes), each proven by its class's rule before a cut. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#remove-ai-slops) · License: See LICENSE file (review terms)
+- **91/100 · A** · [review-work](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/shared-skills/skills/review-work/SKILL.md): Post-implementation gate review: run manual QA on the real surface yourself, then launch ONE gate reviewer (never a panel) to audit goal, constraints, code quality, security, missed context, and QA evidence. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#review-work) · License: See LICENSE file (review terms)
+
 <a id="conorluddy--ios-simulator-skill"></a>
 
 ## conorluddy/ios-simulator-skill
@@ -128,6 +240,74 @@ Skills for writing and running tests, browser automation, visual regression and 
 - **95/100 · A** · [cypress-tap](https://github.com/cypress-io/ai-toolkit/blob/main/skills/cypress-tap/SKILL.md): Drives a running Cypress open-mode session to run and rerun specs, wait for results, inspect logs, and query or rewind the app under test. [Suede](https://skills.suedeai.ai/directory/cypress-io/ai-toolkit/cypress-tap/)
 - **92/100 · A** · [cypress-cloud-cli](https://github.com/cypress-io/ai-toolkit/blob/main/skills/cypress-cloud-cli/SKILL.md): Runs the cy-cloud CLI to inspect Cypress Cloud organizations, projects, runs, specs, tests, failure screenshots, and Test Replay data. [Suede](https://skills.suedeai.ai/directory/cypress-io/ai-toolkit/cypress-cloud-cli/)
 - **84/100 · B** · [cypress-docs](https://github.com/cypress-io/ai-toolkit/blob/main/skills/cypress-docs/SKILL.md): Search and extract Cypress information from official documentation (docs.cypress.io, cypress.io); prefer LLM markdown under /llm/\* and refuse unverified API or behavior claims. [Suede](https://skills.suedeai.ai/directory/cypress-io/ai-toolkit/#cypress-docs)
+
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **96/100 · A** · [systematic-debugging](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/systematic-debugging/SKILL.md): You MUST use this whenever something is broken, before proposing or making any fix, including quick fixes and when the user is in a hurry: a bug, a failing or red test, a build or CI failure, a crash, a performance problem, unexpected… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#systematic-debugging)
+- **94/100 · A** · [pre-mortem](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/pre-mortem/SKILL.md): Use for a pre-mortem, or before committing to a plan, launch or migration: "what could go wrong?", "stress test this plan", "how might this fail?", "risks before we ship". [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pre-mortem)
+- **94/100 · A** · [tradeoff-analysis](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/tradeoff-analysis/SKILL.md): Use for tradeoff analysis, or when the user must pick between concrete options: "A or B?", "which library should we use?", "build vs buy", "compare these approaches". [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#tradeoff-analysis)
+- **93/100 · A** · [broken-authentication](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/broken-authentication/SKILL.md): This skill should be used when the user asks to "test for broken authentication vulnerabilities", "assess session management security", "perform credential stuffing tests", "evaluate password policies", "test for session fixation", or… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#broken-authentication)
+- **93/100 · A** · [burp-suite-testing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/burp-suite-testing/SKILL.md): This skill should be used when the user asks to "intercept HTTP traffic", "modify web requests", "use Burp Suite for testing", "perform web vulnerability scanning", "test with Burp Repeater", "analyze HTTP history", or "configure proxy… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#burp-suite-testing)
+- **93/100 · A** · [develop-web-game](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/develop-web-game/SKILL.md): Use when Codex is building or iterating on a web game (HTML/JS) and needs a reliable development + testing loop: implement small changes, run a Playwright-based test script with short input bursts and intentional pauses, inspect… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#develop-web-game)
+- **93/100 · A** · [html-injection-testing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/html-injection-testing/SKILL.md): This skill should be used when the user asks to "test for HTML injection", "inject HTML into web pages", "perform HTML injection attacks", "deface web applications", or "test content injection vulnerabilities". [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#html-injection-testing)
+- **93/100 · A** · [idor-testing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/idor-testing/SKILL.md): This skill should be used when the user asks to "test for insecure direct object references," "find IDOR vulnerabilities," "exploit broken access control," "enumerate user IDs or object references," or "bypass authorization to access… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#idor-testing)
+- **93/100 · A** · [pentest-checklist](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/pentest-checklist/SKILL.md): This skill should be used when the user asks to "plan a penetration test", "create a security assessment checklist", "prepare for penetration testing", "define pentest scope", "follow security testing best practices", or needs a… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pentest-checklist)
+- **93/100 · A** · [playwright](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/playwright/SKILL.md): Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via \`playwright-cli\` or the bundled wrapper script. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#playwright)
+- **93/100 · A** · [senior-qa](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/senior-qa/SKILL.md): Comprehensive QA and testing skill for quality assurance, test automation, and testing strategies for ReactJS, NextJS, NodeJS applications. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#senior-qa)
+- **93/100 · A** · [skill-creator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/skill-creator/SKILL.md): Create new skills, modify and improve existing skills, and measure skill performance. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#skill-creator)
+- **93/100 · A** · [smtp-penetration-testing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/smtp-penetration-testing/SKILL.md): This skill should be used when the user asks to "perform SMTP penetration testing", "enumerate email users", "test for open mail relays", "grab SMTP banners", "brute force email credentials", or "assess mail server security". [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#smtp-penetration-testing)
+- **92/100 · A** · [behavioral-modes](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/behavioral-modes/SKILL.md): AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#behavioral-modes)
+- **92/100 · A** · [evaluation-bigcode-evaluation-harness](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/evaluation-bigcode-evaluation-harness/SKILL.md): Evaluates code generation models across HumanEval, MBPP, MultiPL-E, and 15+ benchmarks with pass@k metrics. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#evaluation-bigcode-evaluation-harness)
+- **92/100 · A** · [google-cloud-networking-observability](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/google-cloud-networking-observability/SKILL.md): Investigates Google Cloud networking issues by analyzing logs, metrics, and diagnostics. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#google-cloud-networking-observability)
+- **92/100 · A** · [mechanistic-interpretability-pyvene](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene/SKILL.md): Provides guidance for performing causal interventions on PyTorch models using pyvene's declarative intervention framework. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#mechanistic-interpretability-pyvene)
+- **92/100 · A** · [observability-langsmith](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/observability-langsmith/SKILL.md): LLM observability platform for tracing, evaluation, and monitoring. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#observability-langsmith)
+- **92/100 · A** · [rex-claude](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/rex-claude/SKILL.md): Open other Claude Code sessions in Rex terminal panes or tabs and drive them: launch claude in a directory, answer the workspace trust dialog, send prompts, wait for each turn by its reported status (working, done, blocked on a… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#rex-claude)
+- **92/100 · A** · [test-driven-development](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/test-driven-development/SKILL.md): You MUST use this before writing or changing any production code, including one-line fixes and when the user is in a hurry: a new feature, a bug fix, a refactor, a behavior change. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#test-driven-development)
+- **91/100 · A** · [backend-dev-guidelines](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/backend-dev-guidelines/SKILL.md): Comprehensive backend development guide for Node.js/Express/TypeScript microservices. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#backend-dev-guidelines)
+- **91/100 · A** · [debugger](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/debugger/SKILL.md): Debugging specialist for errors, test failures, and unexpected behavior. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#debugger)
+- **91/100 · A** · [finishing-a-development-branch](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/finishing-a-development-branch/SKILL.md): Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#finishing-a-development-branch)
+- **91/100 · A** · [gh-fix-ci](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/gh-fix-ci/SKILL.md): Inspect GitHub PR checks with gh, pull failing GitHub Actions logs, summarize failure context, then create a fix plan and implement after user approval. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#gh-fix-ci)
+- **91/100 · A** · [playwright-skill](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/utilities/playwright-skill/SKILL.md): Complete browser automation with Playwright. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#playwright-skill)
+- **91/100 · A** · [python-testing-patterns](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/python-testing-patterns/SKILL.md): Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#python-testing-patterns)
+- **91/100 · A** · [safety-stock-review](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/operations/safety-stock-review/SKILL.md): Size or audit safety stock with assumption checks - the z\*sigma\*sqrt(LT) formula plus an empirical stress test of what it actually delivers (cycle service vs fill rate) per variability class. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#safety-stock-review)
+- **91/100 · A** · [skill-developer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/skill-developer/SKILL.md): Create and manage Claude Code skills following Anthropic best practices. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#skill-developer)
+- **91/100 · A** · [test-fixing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/test-fixing/SKILL.md): Run tests and systematically fix all failing tests using smart error grouping. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#test-fixing)
+- **91/100 · A** · [testing-patterns](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/testing-patterns/SKILL.md): Jest testing patterns, factory functions, mocking strategies, and TDD workflow. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#testing-patterns)
+- **91/100 · A** · [viral-generator-builder](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/viral-generator-builder/SKILL.md): Expert in building shareable generator tools that go viral - name generators, quiz makers, avatar creators, personality tests, and calculator tools. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#viral-generator-builder)
+- **86/100 · B** · [ab-test-setup](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/ab-test-setup/SKILL.md): When the user wants to plan, design, or implement an A/B test or experiment. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#ab-test-setup)
+- **85/100 · B** · [hypogenic](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/hypogenic/SKILL.md): Automated hypothesis generation and testing using large language models. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#hypogenic)
+- **85/100 · B** · [shap](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/shap/SKILL.md): Model interpretability and explainability using SHAP (SHapley Additive exPlanations). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#shap)
+- **85/100 · B** · [tdd-workflow](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/tdd-workflow/SKILL.md): Test-Driven Development workflow principles. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#tdd-workflow)
+- **85/100 · B** · [webapp-testing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/webapp-testing/SKILL.md): Toolkit for interacting with and testing local web applications using Playwright. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#webapp-testing)
+- **84/100 · B** · [browser-automation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/utilities/browser-automation/SKILL.md): Browser automation powers web testing, scraping, and AI agent interactions. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#browser-automation)
+- **84/100 · B** · [bun-development](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/bun-development/SKILL.md): Modern JavaScript/TypeScript development with Bun runtime. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#bun-development)
+- **84/100 · B** · [csharp-pro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/csharp-pro/SKILL.md): Write modern C# code with advanced features like records, pattern matching, and async/await. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#csharp-pro)
+- **84/100 · B** · [debugging-strategies](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/debugging-strategies/SKILL.md): Transform debugging from frustrating guesswork into systematic problem-solving with proven strategies, powerful tools, and methodical approaches. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#debugging-strategies)
+- **84/100 · B** · [django-pro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/django-pro/SKILL.md): Master Django 5.x with async views, DRF, Celery, and Django Channels. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#django-pro)
+- **84/100 · B** · [e2e-testing-patterns](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/e2e-testing-patterns/SKILL.md): Build reliable, fast, and maintainable end-to-end test suites that provide confidence to ship code quickly and catch regressions before users do. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#e2e-testing-patterns)
+- **84/100 · B** · [fastapi-endpoint](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/web-development/fastapi-endpoint/SKILL.md): Plan and build production-ready FastAPI endpoints with async SQLAlchemy, Pydantic v2 models, dependency injection for auth, and pytest tests. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#fastapi-endpoint)
+- **84/100 · B** · [github-actions-templates](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/github-actions-templates/SKILL.md): Production-ready GitHub Actions workflow patterns for testing, building, and deploying applications. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#github-actions-templates)
+- **84/100 · B** · [javascript-mastery](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/javascript-mastery/SKILL.md): Comprehensive JavaScript reference covering 33+ essential concepts every developer should know. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#javascript-mastery)
+- **84/100 · B** · [javascript-testing-patterns](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/javascript-testing-patterns/SKILL.md): Comprehensive guide for implementing robust testing strategies in JavaScript/TypeScript applications using modern testing frameworks and best practices. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#javascript-testing-patterns)
+- **84/100 · B** · [kotlin-coroutines-expert](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/kotlin-coroutines-expert/SKILL.md): Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#kotlin-coroutines-expert)
+- **84/100 · B** · [ml-engineer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/ml-engineer/SKILL.md): Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#ml-engineer)
+- **84/100 · B** · [playwright-java](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/playwright-java/SKILL.md): Scaffold, write, debug, and enhance enterprise-grade Playwright E2E tests in Java using Page Object Model, JUnit 5, Allure reporting, and parallel execution. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#playwright-java)
+- **84/100 · B** · [ruby-pro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/ruby-pro/SKILL.md): Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#ruby-pro)
+- **84/100 · B** · [tdd-orchestrator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/tdd-orchestrator/SKILL.md): Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehensive test-driven development practices. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#tdd-orchestrator)
+- **84/100 · B** · [test-detect](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/test-detect/SKILL.md): Auto-detect testing framework and run relevant tests. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#test-detect)
+
+<a id="dietrichgebert--ponytail"></a>
+
+## DietrichGebert/ponytail
+
+[Repository](https://github.com/DietrichGebert/ponytail) · Publisher: [DietrichGebert](https://github.com/DietrichGebert) · [Suede listing](https://skills.suedeai.ai/directory/dietrichgebert/ponytail/)
+
+- **93/100 · A** · [ponytail-audit](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-audit/SKILL.md): Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. [Suede](https://skills.suedeai.ai/directory/dietrichgebert/ponytail/#ponytail-audit)
+- **91/100 · A** · [ponytail-task-to-pr](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-task-to-pr/SKILL.md): Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review agent that posts inline comments, which get fixed, answered… [Suede](https://skills.suedeai.ai/directory/dietrichgebert/ponytail/#ponytail-task-to-pr)
 
 <a id="eduardo-sl--go-agent-skills"></a>
 
@@ -169,6 +349,15 @@ Skills for writing and running tests, browser automation, visual regression and 
 - **91/100 · A** · [gstack-openclaw-investigate](https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-investigate/SKILL.md): Debugs errors, fixes bugs, and performs root cause analysis when users report errors, stack traces, unexpected behavior, or something that stopped working. [Suede](https://skills.suedeai.ai/directory/garrytan/gstack/gstack-openclaw-investigate/)
 - **86/100 · B** · [browse](https://github.com/garrytan/gstack/blob/main/browse/SKILL.md): Drive a real browser through Aside: open a page, read it, click through a flow, take screenshots, check console errors. (gstack) [Suede](https://skills.suedeai.ai/directory/garrytan/gstack/#browse)
 - **85/100 · B** · [test-audit](https://github.com/garrytan/gstack/blob/main/test-audit/SKILL.md): Find low-value or duplicate tests and the test-only code they keep alive. (gstack) [Suede](https://skills.suedeai.ai/directory/garrytan/gstack/#test-audit)
+
+<a id="gentleman-programming--gentle-ai"></a>
+
+## Gentleman-Programming/gentle-ai
+
+[Repository](https://github.com/Gentleman-Programming/gentle-ai) · Publisher: [Gentleman-Programming](https://github.com/Gentleman-Programming) · [Suede listing](https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/)
+
+- **84/100 · B** · [gentle-ai-bench](https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/gentle-ai-bench/SKILL.md): Trigger: bench, journey, journeys, driven mode, gentle-ai-bench, journey corpus, j-numbers, bench axis. [Suede](https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/#gentle-ai-bench)
+- **84/100 · B** · [work-unit-commits](https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/work-unit-commits/SKILL.md): Plan commits as reviewable work units. [Suede](https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/#work-unit-commits)
 
 <a id="github--awesome-copilot"></a>
 
@@ -245,6 +434,15 @@ Skills for writing and running tests, browser automation, visual regression and 
 
 - **82/100 · B** · [accessibility-test-plan](https://github.com/infrasity-labs/dev-gtm-claude-skills/blob/main/product-designers/accessibility-test-plan/SKILL.md): Create accessibility testing plans covering assistive technologies and WCAG criteria. [Suede](https://skills.suedeai.ai/directory/infrasity-labs/dev-gtm-claude-skills/#accessibility-test-plan)
 
+<a id="jakeschincariol--replica-skill"></a>
+
+## Jakeschincariol/replica-skill
+
+[Repository](https://github.com/Jakeschincariol/replica-skill) · Publisher: [Jakeschincariol](https://github.com/Jakeschincariol) · [Suede listing](https://skills.suedeai.ai/directory/jakeschincariol/replica-skill/)
+
+- **93/100 · A** · [replica-diff](https://github.com/Jakeschincariol/replica-skill/blob/main/replica-diff/SKILL.md): Compares an app clone against the original: a feature parity score from the feature matrix (weighted by must, should, could) with the missing list in build order, plus a screenshot layout diff that ignores colour so a rebrand does not… [Suede](https://skills.suedeai.ai/directory/jakeschincariol/replica-skill/#replica-diff)
+- **93/100 · A** · [replica-test](https://github.com/Jakeschincariol/replica-skill/blob/main/replica-test/SKILL.md): Clicks through every flow of an app clone and tests it for bugs: a test plan generated from the recon flows with happy paths and edge cases, Playwright end-to-end tests where possible, a browser click-through where not, and bug reports… [Suede](https://skills.suedeai.ai/directory/jakeschincariol/replica-skill/#replica-test)
+
 <a id="jasoncolapietro--suede-creator-skills"></a>
 
 ## JasonColapietro/suede-creator-skills
@@ -263,6 +461,23 @@ Skills for writing and running tests, browser automation, visual regression and 
 - **92/100 · A** · [debugging-wizard](https://github.com/jeffallan/claude-skills/blob/main/skills/debugging-wizard/SKILL.md): Parses error messages, traces execution flow through stack traces, correlates log entries to identify failure points, and applies systematic hypothesis-driven methodology to isolate and resolve bugs. [Suede](https://skills.suedeai.ai/directory/jeffallan/claude-skills/#debugging-wizard)
 - **92/100 · A** · [playwright-expert](https://github.com/jeffallan/claude-skills/blob/main/skills/playwright-expert/SKILL.md): Use when writing E2E tests with Playwright, setting up test infrastructure, or debugging flaky browser tests. [Suede](https://skills.suedeai.ai/directory/jeffallan/claude-skills/#playwright-expert)
 - **92/100 · A** · [test-master](https://github.com/jeffallan/claude-skills/blob/main/skills/test-master/SKILL.md): Generates test files, creates mocking strategies, analyzes code coverage, designs test architectures, and produces test plans and defect reports across functional, performance, and security testing disciplines. [Suede](https://skills.suedeai.ai/directory/jeffallan/claude-skills/#test-master)
+
+<a id="k-dense-ai--scientific-agent-skills"></a>
+
+## K-Dense-AI/scientific-agent-skills
+
+[Repository](https://github.com/K-Dense-AI/scientific-agent-skills) · Publisher: [K-Dense-AI](https://github.com/K-Dense-AI) · [Suede listing](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/)
+
+- **98/100 · A** · [iso-standards-readiness](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/iso-standards-readiness/SKILL.md): Prepares and structurally reviews readiness evidence for ISO management-system and laboratory-competence standards - ISO 13485 medical device QMS, ISO 14971 device risk management, ISO/IEC 17025 testing and calibration laboratories, and… [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#iso-standards-readiness)
+- **97/100 · A** · [analytical-method-validation](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/analytical-method-validation/SKILL.md): Plans, executes, and documents validation, verification, and transfer of analytical procedures under the governing framework - ICH Q2(R2) and Q14, USP &lt;1220&gt;/&lt;1225&gt;/&lt;1226&gt;, ICH M10 bioanalytical, CLSI EP, or ISO/IEC 17025. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#analytical-method-validation)
+- **95/100 · A** · [matlab](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/matlab/SKILL.md): Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#matlab)
+- **95/100 · A** · [simpy](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/simpy/SKILL.md): Builds, inspects, tests, and analyzes bounded process-based discrete-event simulations with SimPy. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#simpy)
+- **94/100 · A** · [get-available-resources](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/get-available-resources/SKILL.md): Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning or before a clearly resource-sensitive local workload. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#get-available-resources)
+- **94/100 · A** · [mageck](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/mageck/SKILL.md): Analyzes pooled CRISPR screen FASTQ reads and guide-count matrices with MAGeCK, validates guide libraries and contrasts, measures replicate and library QC, and produces gene hit rankings with effect sizes and FDR. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#mageck)
+- **94/100 · A** · [statistical-analysis](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statistical-analysis/SKILL.md): Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-formatted reporting. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#statistical-analysis)
+- **93/100 · A** · [astropy](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/astropy/SKILL.md): Core Python library for astronomy and astrophysics workflows that need Astropy APIs, including units/quantities, coordinates, FITS I/O, tables, time systems, WCS, and cosmology. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#astropy)
+- **93/100 · A** · [nextflow](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/nextflow/SKILL.md): Builds, runs, and debugs Nextflow DSL2 pipelines and nf-core workflows. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#nextflow)
+- **92/100 · A** · [what-if-oracle](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/what-if-oracle/SKILL.md): Supports structured what-if scenario analysis for research planning, experimental contingencies, and scientific project decisions. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#what-if-oracle)
 
 <a id="lackeyjb--playwright-skill"></a>
 
@@ -378,6 +593,14 @@ Skills for writing and running tests, browser automation, visual regression and 
 
 - **91/100 · A** · [test-fixing](https://github.com/mhattingpete/claude-skills-marketplace/blob/main/engineering-workflow-plugin/skills/test-fixing/SKILL.md): Run tests and systematically fix all failing tests using smart error grouping. [Suede](https://skills.suedeai.ai/directory/mhattingpete/claude-skills-marketplace/#test-fixing)
 
+<a id="nanocoai--nanoclaw"></a>
+
+## nanocoai/nanoclaw
+
+[Repository](https://github.com/nanocoai/nanoclaw) · Publisher: [nanocoai](https://github.com/nanocoai) · [Suede listing](https://skills.suedeai.ai/directory/nanocoai/nanoclaw/)
+
+- **92/100 · A** · [agent-browser](https://github.com/nanocoai/nanoclaw/blob/main/container/skills/agent-browser/SKILL.md): Browse the web for any task — research topics, read articles, interact with web apps, fill forms, take screenshots, extract data, and test web pages. [Suede](https://skills.suedeai.ai/directory/nanocoai/nanoclaw/#agent-browser)
+
 <a id="neolabhq--context-engineering-kit"></a>
 
 ## NeoLabHQ/context-engineering-kit
@@ -396,6 +619,15 @@ Skills for writing and running tests, browser automation, visual regression and 
 [Repository](https://github.com/neondatabase/agent-skills) · Publisher: [neondatabase](https://github.com/neondatabase) · [Suede listing](https://skills.suedeai.ai/directory/neondatabase/agent-skills/)
 
 - **93/100 · A** · [neon-postgres-branches](https://github.com/neondatabase/agent-skills/blob/main/skills/neon-postgres-branches/SKILL.md): Choose and create the right Neon branch type for testing and development. [Suede](https://skills.suedeai.ai/directory/neondatabase/agent-skills/#neon-postgres-branches)
+
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **91/100 · A** · [agent-browser](https://github.com/nexu-io/open-design/blob/main/skills/agent-browser/SKILL.md): Browser automation CLI for AI agents. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#agent-browser)
+- **84/100 · B** · [export-download-debugging](https://github.com/nexu-io/open-design/blob/main/skills/export-download-debugging/SKILL.md): Diagnose and fix browser, preview, or Electron export/download failures, especially image export issues involving Save As, Blob/Data URLs, the File System Access API, createWritable failures, and 0 KB files. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#export-download-debugging)
 
 <a id="nvidia--skills"></a>
 
@@ -430,6 +662,14 @@ Skills for writing and running tests, browser automation, visual regression and 
 - **90/100 · A** · [gh-fix-ci](https://github.com/openai/skills/blob/main/skills/.curated/gh-fix-ci/SKILL.md): Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions; use \`gh\` to inspect checks and logs, summarize failure context, draft a fix plan, and implement only after explicit approval. [Suede](https://skills.suedeai.ai/directory/openai/skills/#gh-fix-ci)
 - **84/100 · B** · [hatch-pet](https://github.com/openai/skills/blob/main/skills/.curated/hatch-pet/SKILL.md): Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character art, generated images, company or prospect brand cues, or visual references. [Suede](https://skills.suedeai.ai/directory/openai/skills/#hatch-pet)
 
+<a id="paperclipai--paperclip"></a>
+
+## paperclipai/paperclip
+
+[Repository](https://github.com/paperclipai/paperclip) · Publisher: [paperclipai](https://github.com/paperclipai) · [Suede listing](https://skills.suedeai.ai/directory/paperclipai/paperclip/)
+
+- **84/100 · B** · [qa-acceptance](https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md): Produce QA acceptance criteria and a manual validation plan for a feature change — golden path, edge cases, error states, performance limits, and explicit pass/fail evidence. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#qa-acceptance)
+
 <a id="phuryn--pm-skills"></a>
 
 ## phuryn/pm-skills
@@ -437,6 +677,15 @@ Skills for writing and running tests, browser automation, visual regression and 
 [Repository](https://github.com/phuryn/pm-skills) · Publisher: [phuryn](https://github.com/phuryn) · [Suede listing](https://skills.suedeai.ai/directory/phuryn/pm-skills/)
 
 - **91/100 · A** · [test-scenarios](https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/test-scenarios/SKILL.md): Create comprehensive test scenarios from user stories with test objectives, starting conditions, user roles, step-by-step actions, and expected outcomes. [Suede](https://skills.suedeai.ai/directory/phuryn/pm-skills/#test-scenarios)
+
+<a id="rehan-remade--universal-modder"></a>
+
+## rehan-remade/universal-modder
+
+[Repository](https://github.com/rehan-remade/universal-modder) · Publisher: [rehan-remade](https://github.com/rehan-remade) · [Suede listing](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/)
+
+- **92/100 · A** · [port-a-mod](https://github.com/rehan-remade/universal-modder/blob/main/skills/port-a-mod/SKILL.md): Port an existing mod to a newer game version or another mod loader while keeping its behaviour, values and quirks. [Suede](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/#port-a-mod)
+- **91/100 · A** · [game-automation](https://github.com/rehan-remade/universal-modder/blob/main/skills/game-automation/SKILL.md): Launch, see and drive a real game so an agent can test its own mods. [Suede](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/#game-automation)
 
 <a id="testdino-hq--playwright-skill"></a>
 
@@ -489,6 +738,52 @@ Skills for writing and running tests, browser automation, visual regression and 
 - **92/100 · A** · [agent-qa-authoring](https://github.com/vostride/agent-qa/blob/main/skills/agent-qa-authoring/SKILL.md): Guides creating, editing, validating, and running agent-qa tests, suites, and hooks, preferring agent-qa MCP tools, canonical IDs, and the bundled schema reference. [Suede](https://skills.suedeai.ai/directory/vostride/agent-qa/agent-qa-authoring/)
 - **92/100 · A** · [agent-qa-result-triage](https://github.com/vostride/agent-qa/blob/main/skills/agent-qa-result-triage/SKILL.md): Investigates failed agent-qa runs by inspecting artifacts, classifying failures, and comparing recent runs, using agent-qa MCP tools to produce evidence-backed triage. [Suede](https://skills.suedeai.ai/directory/vostride/agent-qa/agent-qa-result-triage/)
 - **84/100 · B** · [agent-qa-debug-fix](https://github.com/vostride/agent-qa/blob/main/skills/agent-qa-debug-fix/SKILL.md): Use after an agent-qa run has failed and you need to debug, patch, and verify the issue using MCP evidence, logs, artifacts, and local code changes instead of generated fix suggestions. [Suede](https://skills.suedeai.ai/directory/vostride/agent-qa/#agent-qa-debug-fix)
+
+<a id="wanshuiyin--auto-claude-code-research-in-sleep"></a>
+
+## wanshuiyin/Auto-claude-code-research-in-sleep
+
+[Repository](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · Publisher: [wanshuiyin](https://github.com/wanshuiyin) · [Suede listing](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/)
+
+- **92/100 · A** · [web-debug-search](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/web-debug-search/SKILL.md): Search GitHub, Stack Exchange, Chinese technical communities, official documentation, and general developer web sources for software errors, compatibility problems, API usage questions, and real-world workarounds. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#web-debug-search)
+
+<a id="wshobson--agents"></a>
+
+## wshobson/agents
+
+[Repository](https://github.com/wshobson/agents) · Publisher: [wshobson](https://github.com/wshobson) · [Suede listing](https://skills.suedeai.ai/directory/wshobson/agents/)
+
+- **92/100 · A** · [airflow-dag-patterns](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md): Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deployment. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#airflow-dag-patterns)
+- **92/100 · A** · [anti-reversing-techniques](https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/anti-reversing-techniques/SKILL.md): Understand anti-reversing, obfuscation, and protection techniques encountered during software analysis. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#anti-reversing-techniques)
+- **92/100 · A** · [auth-implementation-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md): Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#auth-implementation-patterns)
+- **92/100 · A** · [backtesting-frameworks](https://github.com/wshobson/agents/blob/main/plugins/quantitative-trading/skills/backtesting-frameworks/SKILL.md): Build robust backtesting systems for trading strategies with proper handling of look-ahead bias, survivorship bias, and transaction costs. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#backtesting-frameworks)
+- **92/100 · A** · [bats-testing-patterns](https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/bats-testing-patterns/SKILL.md): Master Bash Automated Testing System (Bats) for comprehensive shell script testing. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#bats-testing-patterns)
+- **92/100 · A** · [connectivity-triage](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/connectivity-triage/SKILL.md): Use this skill when debugging active macOS connectivity failures, when an API or MCP service times out or disconnects, when DNS resolution is failing or inconsistent, or when video calls or other interactive traffic show packet loss or… [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#connectivity-triage)
+- **92/100 · A** · [debugging-strategies](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/debugging-strategies/SKILL.md): Master systematic debugging techniques, profiling tools, and root cause analysis to efficiently track down bugs across any codebase or technology stack. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#debugging-strategies)
+- **92/100 · A** · [distributed-tracing](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/distributed-tracing/SKILL.md): Implement distributed tracing with Jaeger and Tempo to track requests across microservices and identify performance bottlenecks. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#distributed-tracing)
+- **92/100 · A** · [e2e-testing-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/e2e-testing-patterns/SKILL.md): Master end-to-end testing with Playwright and Cypress to build reliable test suites that catch bugs, improve confidence, and enable fast deployment. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#e2e-testing-patterns)
+- **92/100 · A** · [go-concurrency-patterns](https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/go-concurrency-patterns/SKILL.md): Master Go concurrency with goroutines, channels, sync primitives, and context. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#go-concurrency-patterns)
+- **92/100 · A** · [parallel-debugging](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/parallel-debugging/SKILL.md): Debug complex issues using competing hypotheses with parallel investigation, evidence collection, and root cause arbitration. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#parallel-debugging)
+- **92/100 · A** · [preference-optimization](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/preference-optimization/SKILL.md): Align a fine-tuned model with preference data using DPO, ORPO, KTO, or SimPO. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#preference-optimization)
+- **92/100 · A** · [protocol-reverse-engineering](https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/protocol-reverse-engineering/SKILL.md): Master network protocol reverse engineering including packet analysis, protocol dissection, and custom protocol documentation. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#protocol-reverse-engineering)
+- **92/100 · A** · [screen-reader-testing](https://github.com/wshobson/agents/blob/main/plugins/accessibility-compliance/skills/screen-reader-testing/SKILL.md): Test web applications with screen readers including VoiceOver, NVDA, and JAWS. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#screen-reader-testing)
+- **92/100 · A** · [spark-optimization](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/spark-optimization/SKILL.md): Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#spark-optimization)
+- **92/100 · A** · [team-communication-protocols](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/team-communication-protocols/SKILL.md): Structured messaging protocols for agent team communication including message type selection, plan approval, shutdown procedures, and anti-patterns to avoid. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#team-communication-protocols)
+- **92/100 · A** · [web3-testing](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/web3-testing/SKILL.md): Test smart contracts comprehensively using Hardhat and Foundry with unit tests, integration tests, and mainnet forking. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#web3-testing)
+- **92/100 · A** · [workflow-patterns](https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/workflow-patterns/SKILL.md): Use this skill when implementing tasks according to Conductor's TDD workflow, handling phase checkpoints, managing git commits for tasks, or understanding the verification protocol. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#workflow-patterns)
+- **91/100 · A** · [dependency-upgrade](https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/dependency-upgrade/SKILL.md): Manage major dependency version upgrades with compatibility analysis, staged rollout, and comprehensive testing. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#dependency-upgrade)
+- **91/100 · A** · [temporal-python-testing](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/temporal-python-testing/SKILL.md): Test Temporal workflows with pytest, time-skipping, and mocking strategies. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#temporal-python-testing)
+- **85/100 · B** · [javascript-testing-patterns](https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/javascript-testing-patterns/SKILL.md): Implement comprehensive testing strategies using Jest, Vitest, and Testing Library for unit tests, integration tests, and end-to-end testing with mocking, fixtures, and test-driven development. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#javascript-testing-patterns)
+- **85/100 · B** · [quantized-export](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/quantized-export/SKILL.md): Export a promoted fine-tuned model in the right deployment format — merged safetensors, LoRA-only, GGUF with imatrix, or FP8. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#quantized-export)
+
+<a id="yuan1z0825--nature-skills"></a>
+
+## Yuan1z0825/nature-skills
+
+[Repository](https://github.com/Yuan1z0825/nature-skills) · Publisher: [Yuan1z0825](https://github.com/Yuan1z0825) · [Suede listing](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/)
+
+- **95/100 · A** · [nature-rockmech](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-rockmech/SKILL.md): NOT for Nature-portfolio targets. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#nature-rockmech)
+- **92/100 · A** · [nature-statistics](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-statistics/SKILL.md): Audit or improve manuscript statistical reporting, including experimental units, replication, uncertainty, tests, and figure statistics. [Suede](https://skills.suedeai.ai/directory/yuan1z0825/nature-skills/#nature-statistics)
 
 ---
 

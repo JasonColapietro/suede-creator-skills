@@ -1,0 +1,1075 @@
+{
+  "schema_version": 1,
+  "repository": "google/elephant-goldfish-model",
+  "listing_url": "https://skills.suedeai.ai/directory/google/elephant-goldfish-model/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 10,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "google/elephant-goldfish-model/egm",
+      "name": "egm",
+      "description": "Start or resume EGM from the user's task, project context, and available tools. Use when the user asks to use EGM or invokes /egm, including action arguments such as review or draft. Adapt guidance to stated preferences and observed familiarity.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google/elephant-goldfish-model/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/google/elephant-goldfish-model/blob/15c1636b749f143a81c4b63d0b2ab32ef4ee7829/skills/egm/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/google/elephant-goldfish-model/egm/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/google/elephant-goldfish-model/tree/main/skills/egm",
+        "publisher_setup_url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/SKILL.md"
+      }
+    },
+    {
+      "id": "google/elephant-goldfish-model/egm-bootstrap",
+      "name": "egm-bootstrap",
+      "description": "Bootstrap directory README.md files across a repository subtree.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google/elephant-goldfish-model/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/google/elephant-goldfish-model/blob/15c1636b749f143a81c4b63d0b2ab32ef4ee7829/skills/egm-bootstrap/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/google/elephant-goldfish-model/egm-bootstrap/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-bootstrap",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-bootstrap",
+        "publisher_setup_url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-bootstrap/SKILL.md"
+      }
+    },
+    {
+      "id": "google/elephant-goldfish-model/egm-brainstorm",
+      "name": "egm-brainstorm",
+      "description": "Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked concepts into structured hypotheses via clarifying questions, review, and iterative refinement. Produces an RFC summary for human review or more detailed design with egm-draft.",
+      "category": "frontend-design",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google/elephant-goldfish-model/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/google/elephant-goldfish-model/blob/15c1636b749f143a81c4b63d0b2ab32ef4ee7829/skills/egm-brainstorm/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/google/elephant-goldfish-model/egm-brainstorm/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-brainstorm",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-brainstorm",
+        "publisher_setup_url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-brainstorm/SKILL.md"
+      }
+    },
+    {
+      "id": "google/elephant-goldfish-model/egm-draft",
+      "name": "egm-draft",
+      "description": "Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This is the second step in the Elephant-Goldfish (EGM) feature flow. Use when you are ready to write a design doc after aligning on requirements + solution.",
+      "category": "frontend-design",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google/elephant-goldfish-model/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/google/elephant-goldfish-model/blob/15c1636b749f143a81c4b63d0b2ab32ef4ee7829/skills/egm-draft/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/google/elephant-goldfish-model/egm-draft/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-draft",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-draft",
+        "publisher_setup_url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/SKILL.md"
+      }
+    },
+    {
+      "id": "google/elephant-goldfish-model/egm-drift-report",
+      "name": "egm-drift-report",
+      "description": "Runs drift detection on all design documents to check for document and code consistency. Produces an actionable report with differences. Use when the user asks to detect drift or check for consistency across all design documents or READMEs in a directory.",
+      "category": "frontend-design",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google/elephant-goldfish-model/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/google/elephant-goldfish-model/blob/15c1636b749f143a81c4b63d0b2ab32ef4ee7829/skills/egm-drift-report/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/google/elephant-goldfish-model/egm-drift-report/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-drift-report",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-drift-report",
+        "publisher_setup_url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-drift-report/SKILL.md"
+      }
+    },
+    {
+      "id": "google/elephant-goldfish-model/egm-in-chat",
+      "name": "egm-in-chat",
+      "description": "Use for a lightweight, document-first EGM brainstorm, plan, or proposal review in ChatGPT on web or desktop, especially when the user is not doing software engineering. Requires no shell or independent reviewers.",
+      "category": "developer-tools",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google/elephant-goldfish-model/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/google/elephant-goldfish-model/blob/15c1636b749f143a81c4b63d0b2ab32ef4ee7829/openai/skills/egm-in-chat/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/google/elephant-goldfish-model/egm-in-chat/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/google/elephant-goldfish-model/tree/main/openai/skills/egm-in-chat",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/google/elephant-goldfish-model/tree/main/openai/skills/egm-in-chat",
+        "publisher_setup_url": "https://github.com/google/elephant-goldfish-model/blob/main/openai/skills/egm-in-chat/SKILL.md"
+      }
+    },
+    {
+      "id": "google/elephant-goldfish-model/egm-lite",
+      "name": "egm-lite",
+      "description": "Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol for small, rapid iterations, specification revisions, code refactors, and bug fixes. Use when the user invokes /egm-lite, issues a phase command (checklist, exec, review, goldfish), or resolves a subagent review response. Don't use for large multi-component features requiring a formal design doc (use egm-brainstorm).",
+      "category": "frontend-design",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google/elephant-goldfish-model/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/google/elephant-goldfish-model/blob/15c1636b749f143a81c4b63d0b2ab32ef4ee7829/skills/egm-lite/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/google/elephant-goldfish-model/egm-lite/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-lite",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-lite",
+        "publisher_setup_url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-lite/SKILL.md"
+      }
+    },
+    {
+      "id": "google/elephant-goldfish-model/egm-resolve",
+      "name": "egm-resolve",
+      "description": "The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX items via UI multiple-choice gates, and presents interactive negotiation/re-sync checkpoints.",
+      "category": "frontend-design",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google/elephant-goldfish-model/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/google/elephant-goldfish-model/blob/15c1636b749f143a81c4b63d0b2ab32ef4ee7829/skills/egm-resolve/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/google/elephant-goldfish-model/egm-resolve/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-resolve",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-resolve",
+        "publisher_setup_url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-resolve/SKILL.md"
+      }
+    },
+    {
+      "id": "google/elephant-goldfish-model/egm-review",
+      "name": "egm-review",
+      "description": "Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews. Executes five review phases: Initial Zoom Out Review, Comprehension Review, Design Critique, Intermediate Zoom Out Review, and Implementation Readiness.",
+      "category": "frontend-design",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google/elephant-goldfish-model/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/google/elephant-goldfish-model/blob/15c1636b749f143a81c4b63d0b2ab32ef4ee7829/skills/egm-review/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/google/elephant-goldfish-model/egm-review/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-review",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-review",
+        "publisher_setup_url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review/SKILL.md"
+      }
+    },
+    {
+      "id": "google/elephant-goldfish-model/egm-review-loop",
+      "name": "egm-review-loop",
+      "description": "Executes the Antagonistic-Review process from the Elephant-Goldfish Model (EGM) via an automated multi-agent review loop to audit documents against qualitative standards and structural templates, and automatically apply approved fixes. Use when reviewing design docs, READMEs, feature specifications, implementation plans, or verifying document completeness and tone.",
+      "category": "frontend-design",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google/elephant-goldfish-model/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/google/elephant-goldfish-model/blob/15c1636b749f143a81c4b63d0b2ab32ef4ee7829/skills/egm-review-loop/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/google/elephant-goldfish-model/egm-review-loop/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-review-loop",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-review-loop",
+        "publisher_setup_url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review-loop/SKILL.md"
+      }
+    }
+  ]
+}

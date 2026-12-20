@@ -6,7 +6,7 @@
 
 Skills for making and editing media: video production, image generation and editing, music, audio, diagrams and generative art. They pair an agent with the prompts, tools and file formats each medium needs.
 
-**240 accepted skills · 41 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**429 accepted skills · 58 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **80–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=media-creative&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -15,16 +15,21 @@ Skills for making and editing media: video production, image generation and edit
 <details>
 <summary>Browse publishers in this category</summary>
 
+- [Agents365-ai/drawio-skill](#agents365-ai--drawio-skill)
 - [AgriciDaniel/claude-seo](#agricidaniel--claude-seo)
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
 - [Alisa0808/vibe-creating-skill](#alisa0808--vibe-creating-skill)
 - [Alisa0808/vox-director](#alisa0808--vox-director)
 - [alonw0/web-asset-generator](#alonw0--web-asset-generator)
+- [anbeime/skill](#anbeime--skill)
 - [anthropics/skills](#anthropics--skills)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [bitwize-music-studio/claude-ai-music-skills](#bitwize-music-studio--claude-ai-music-skills)
 - [Bria-AI/bria-skill](#bria-ai--bria-skill)
+- [cathrynlavery/diagram-design](#cathrynlavery--diagram-design)
 - [coreyhaines31/marketingskills](#coreyhaines31--marketingskills)
 - [csthink/dashmotion](#csthink--dashmotion)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
 - [fal-ai-community/skills](#fal-ai-community--skills)
 - [garrytan/gstack](#garrytan--gstack)
 - [github/awesome-copilot](#github--awesome-copilot)
@@ -34,8 +39,13 @@ Skills for making and editing media: video production, image generation and edit
 - [HUANGCHIHHUNGLeo/claude-real-video](#huangchihhungleo--claude-real-video)
 - [infrasity-labs/dev-gtm-claude-skills](#infrasity-labs--dev-gtm-claude-skills)
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
+- [JimLiu/baoyu-skills](#jimliu--baoyu-skills)
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
+- [K-Dense-AI/scientific-agent-skills](#k-dense-ai--scientific-agent-skills)
+- [kajisho5/ffmpeg-skill](#kajisho5--ffmpeg-skill)
 - [klingai-tech/claude-plugin](#klingai-tech--claude-plugin)
+- [krillinai/OpenCreator](#krillinai--opencreator)
+- [latent-spaces/brag](#latent-spaces--brag)
 - [Leonxlnx/taste-skill](#leonxlnx--taste-skill)
 - [mcollina/skills](#mcollina--skills)
 - [MelMayssonOwen/agent-skills](#melmayssonowen--agent-skills)
@@ -43,12 +53,16 @@ Skills for making and editing media: video production, image generation and edit
 - [MiniMax-AI/skills](#minimax-ai--skills)
 - [mrhy7176/cloudgpu-agent-skills](#mrhy7176--cloudgpu-agent-skills)
 - [muthuishere/hand-drawn-diagrams](#muthuishere--hand-drawn-diagrams)
+- [mutonby/openshorts](#mutonby--openshorts)
+- [nexu-io/open-design](#nexu-io--open-design)
+- [nexu-io/openmotion](#nexu-io--openmotion)
 - [NVIDIA/skills](#nvidia--skills)
 - [ohad6k/emulo](#ohad6k--emulo)
 - [openai/skills](#openai--skills)
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
 - [Orkas-AI/Orkas-VideoStudio](#orkas-ai--orkas-videostudio)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
+- [rehan-remade/universal-modder](#rehan-remade--universal-modder)
 - [renezander030/capcut-cli](#renezander030--capcut-cli)
 - [replicate/skills](#replicate--skills)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
@@ -56,8 +70,19 @@ Skills for making and editing media: video production, image generation and edit
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
 - [tt-a1i/archify](#tt-a1i--archify)
 - [veniceai/skills](#veniceai--skills)
+- [wanshuiyin/Auto-claude-code-research-in-sleep](#wanshuiyin--auto-claude-code-research-in-sleep)
+- [wshobson/agents](#wshobson--agents)
+- [yikart/AiToEarn](#yikart--aitoearn)
 
 </details>
+
+<a id="agents365-ai--drawio-skill"></a>
+
+## Agents365-ai/drawio-skill
+
+[Repository](https://github.com/Agents365-ai/drawio-skill) · Publisher: [Agents365-ai](https://github.com/Agents365-ai) · [Suede listing](https://skills.suedeai.ai/directory/agents365-ai/drawio-skill/)
+
+- **94/100 · A** · [drawio-skill](https://github.com/Agents365-ai/drawio-skill/blob/main/skills/drawio-skill/SKILL.md): Create and edit draw.io/diagrams.net diagrams as editable \`.drawio\` files. [Suede](https://skills.suedeai.ai/directory/agents365-ai/drawio-skill/#drawio-skill)
 
 <a id="agricidaniel--claude-seo"></a>
 
@@ -66,6 +91,24 @@ Skills for making and editing media: video production, image generation and edit
 [Repository](https://github.com/AgriciDaniel/claude-seo) · Publisher: [AgriciDaniel](https://github.com/AgriciDaniel) · [Suede listing](https://skills.suedeai.ai/directory/agricidaniel/claude-seo/)
 
 - **95/100 · A** · [seo-image-gen](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-image-gen/SKILL.md): Generates AI images for SEO assets such as social preview images, blog hero images, product photos, and infographics, using Gemini through the nanobanana server. [Suede](https://skills.suedeai.ai/directory/agricidaniel/claude-seo/seo-image-gen/)
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **96/100 · A** · [figure-view](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/figure-view/SKILL.md): Use when an agent produces or hands over a diagram, chart, screenshot or other image file: render HTML, SVG, PNG, JPG, GIF or WebP figures to a PNG the agent can look at before claiming the figure is right, deliver figures as file://… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#figure-view)
+- **95/100 · A** · [video-beat-board](https://github.com/alirezarezvani/claude-skills/blob/main/video/skills/video-beat-board/SKILL.md): Use whenever the user asks "will this voice-over fit in 30 seconds?", "is my reel script too long?", "what should I cut?", or wants a video script turned into a timed shot list. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#video-beat-board)
+- **93/100 · A** · [game-universe-studio](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/game-universe-studio/SKILL.md): Use when building a browser game prototype (Canvas, WebGL, Three.js, PixiJS, Babylon) and its character turnaround sheet, sprite set, procedural Web Audio sound effects or showcase card. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#game-universe-studio)
+- **93/100 · A** · [notebooklm](https://github.com/alirezarezvani/claude-skills/blob/main/research/notebooklm/skills/notebooklm/SKILL.md): Use for anything in Google NotebookLM: querying notebooks, adding sources, generating Audio or Video Overviews, reports, flashcards or slides. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#notebooklm)
+- **93/100 · A** · [senior-computer-vision](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-computer-vision/SKILL.md): Computer vision models: object detection, segmentation, training a custom model, and optimizing or deploying inference (YOLO, DETR, SAM, ONNX, TensorRT). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#senior-computer-vision)
+- **93/100 · A** · [video-conform](https://github.com/alirezarezvani/claude-skills/blob/main/video/skills/video-conform/SKILL.md): Use when finishing a video for delivery - mix voice-over and music, normalize loudness, add or burn in captions, and export a checked MP4 that plays everywhere. conform.py builds the ffmpeg command, then fails the export if duration or… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#video-conform)
+- **93/100 · A** · [video-director](https://github.com/alirezarezvani/claude-skills/blob/main/video/skills/video-director/SKILL.md): Use whenever the user asks you to make, plan or produce a whole video - a launch teaser, promo, explainer, trailer, social clip or short film - from an idea, a brief, a changelog or data. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#video-director)
+- **92/100 · A** · [demo-video](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/demo-video/skills/demo-video/SKILL.md): Use when asked for a demo video, product walkthrough, feature showcase or GIF from screenshots or scene descriptions. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#demo-video)
+- **92/100 · A** · [full-page-screenshot](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/full-page-screenshot/SKILL.md): Use when asked for a full-page or long screenshot of a web page. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#full-page-screenshot)
+- **91/100 · A** · [video-content-strategist](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/video-content-strategist/skills/video-content-strategist/SKILL.md): Use for video strategy, scripts, YouTube SEO, short-form pipelines (Reels, TikTok, Shorts) or turning long content into video, before scripting. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#video-content-strategist)
+- **91/100 · A** · [youtube-full](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/youtube-full/SKILL.md): Use for any YouTube URL, video ID or @handle, or a request for transcripts, video search, channel, playlist or new-upload monitoring. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#youtube-full)
 
 <a id="alisa0808--vibe-creating-skill"></a>
 
@@ -90,6 +133,30 @@ Skills for making and editing media: video production, image generation and edit
 [Repository](https://github.com/alonw0/web-asset-generator) · Publisher: [alonw0](https://github.com/alonw0) · [Suede listing](https://skills.suedeai.ai/directory/alonw0/web-asset-generator/)
 
 - **84/100 · B** · [web-asset-generator](https://github.com/alonw0/web-asset-generator/blob/main/skills/web-asset-generator/SKILL.md): Generate web assets including favicons, app icons (PWA), and social media meta images (Open Graph) for Facebook, Twitter, WhatsApp, and LinkedIn. [Suede](https://skills.suedeai.ai/directory/alonw0/web-asset-generator/#web-asset-generator)
+
+<a id="anbeime--skill"></a>
+
+## anbeime/skill
+
+[Repository](https://github.com/anbeime/skill) · Publisher: [anbeime](https://github.com/anbeime) · [Suede listing](https://skills.suedeai.ai/directory/anbeime/skill/)
+
+- **95/100 · A** · [lemo-opuscar](https://github.com/anbeime/skill/blob/main/skills/lemo-opuscar/lemo-opuscar/SKILL.md): Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#lemo-opuscar) · License: CC-BY-NC-4.0 (review terms)
+- **94/100 · A** · [style-library-importer](https://github.com/anbeime/skill/blob/main/skills/handraw-style/handraw-style/skills/style-library-importer/SKILL.md): Add a named or text-defined visual style to the numbered hand-drawn style library, generating a square representative image without number badges when none is supplied. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#style-library-importer)
+- **93/100 · A** · [img2threejs](https://github.com/anbeime/skill/blob/main/skills/img2threejs/img2threejs/SKILL.md): Turn an object or character reference image into a quality-gated, animation-ready procedural Three.js model built in code. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#img2threejs)
+- **91/100 · A** · [archify](https://github.com/anbeime/skill/blob/main/skills/archify/SKILL.md): Create polished, validated architecture, workflow, sequence, data-flow, and lifecycle/state diagrams as explorable standalone HTML with inline SVG, dark/light themes, optional trace motion, and PNG/JPEG/WebP/SVG/WebM export. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#archify) · License: CC-BY-NC-4.0 (review terms)
+- **91/100 · A** · [ip-as-logo](https://github.com/anbeime/skill/blob/main/skills/ip-as-logo/ip-as-logo/SKILL.md): Generate extremely simple, cute, personified square character images with rounded heavy forms, two purposeful character colors, one solid background color, and a dominant lower-corner composition. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#ip-as-logo)
+- **91/100 · A** · [jack-scroll-3d-sites](https://github.com/anbeime/skill/blob/main/skills/jack-scroll-3d-sites/jack-scroll-3d-sites/SKILL.md): Build or review scroll-driven 3D/video/frame-sequence websites where a product, object, or visual transforms as the user scrolls. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#jack-scroll-3d-sites) · License: CC-BY-NC-4.0 (review terms)
+- **88/100 · B** · [machine](https://github.com/anbeime/skill/blob/main/skills/machine-skill/machine-skill/SKILL.md): Turn one line ("a turbofan jet engine", "a mechanical watch", "an LVAD heart pump") into a photoreal, physics based, interactive 3D simulation of that machine in a single HTML file, plus a 20 to 30 second film to post it. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#machine)
+- **86/100 · B** · [couple-photo-orchestrator](https://github.com/anbeime/skill/blob/main/skills/handraw-style/handraw-style/skills/couple-photo-orchestrator/SKILL.md): Orchestrates professional portrait, couple, wedding, family, cosplay, and themed photography planning from direction selection through Look, scene micro-zones, Shot List, and on-demand image generation. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#couple-photo-orchestrator)
+- **86/100 · B** · [diagram-design](https://github.com/anbeime/skill/blob/main/skills/diagram-design/skills/diagram-design/SKILL.md): Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, timeline, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org… [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#diagram-design)
+- **86/100 · B** · [RuiC-card-skill](https://github.com/anbeime/skill/blob/main/skills/RuiC-card-skill/RuiC-card-skill/SKILL.md): Generate interactive 3D holographic collectible-card websites from a user description or reference image, using layered artwork, Blender and Three.js. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#ruic-card-skill)
+- **85/100 · B** · [graphify](https://github.com/anbeime/skill/blob/main/skills/graphify/skills/graphify/SKILL.md): Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#graphify) · License: Multiple license files; review terms (review terms)
+- **84/100 · B** · [cli-anything-blender](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-blender/SKILL.md): Command-line interface for Blender - A stateful command-line interface for 3D scene editing, following the same patterns as the GIMP CLI ... [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-blender)
+- **84/100 · B** · [cli-anything-comfyui](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-comfyui/SKILL.md): Command-line interface for ComfyUI - AI image generation workflow management via ComfyUI REST API. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-comfyui)
+- **84/100 · B** · [cli-anything-kdenlive](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-kdenlive/SKILL.md): Command-line interface for Kdenlive - A stateful command-line interface for video editing, following the same patterns as the Blender CLI ... [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-kdenlive)
+- **84/100 · B** · [cli-anything-mermaid](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-mermaid/SKILL.md): Command-line interface for Mermaid Live Editor - Create, edit, and render Mermaid diagrams via stateful project files and mermaid.ink renderer URLs. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-mermaid)
+- **84/100 · B** · [cli-anything-musescore](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-musescore/SKILL.md): CLI for music notation — transpose, export PDF/audio/MIDI, extract parts, manage instruments [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-musescore)
+- **84/100 · B** · [cli-anything-videocaptioner](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-videocaptioner/SKILL.md): AI-powered video captioning — transcribe speech, optimize/translate subtitles, and burn them into video via the stable VideoCaptioner backend. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-videocaptioner)
 
 <a id="anthropics--skills"></a>
 
@@ -167,6 +234,14 @@ Skills for making and editing media: video production, image generation and edit
 - **92/100 · A** · [vgl](https://github.com/Bria-AI/bria-skill/blob/dev/skills/vgl/SKILL.md): Controls AI image generation by writing structured VGL JSON that sets object placement, lighting direction, camera angle, lens focal length, composition, and color scheme. [Suede](https://skills.suedeai.ai/directory/bria-ai/bria-skill/vgl/)
 - **91/100 · A** · [ecommerce](https://github.com/Bria-AI/bria-skill/blob/dev/skills/ecommerce/SKILL.md): Turns a folder of raw product photos into packshots, cutouts, dimensions images, lifestyle scenes, and marketplace-ready listing variants for Amazon, Shopify, and Etsy. [Suede](https://skills.suedeai.ai/directory/bria-ai/bria-skill/ecommerce/)
 
+<a id="cathrynlavery--diagram-design"></a>
+
+## cathrynlavery/diagram-design
+
+[Repository](https://github.com/cathrynlavery/diagram-design) · Publisher: [cathrynlavery](https://github.com/cathrynlavery) · [Suede listing](https://skills.suedeai.ai/directory/cathrynlavery/diagram-design/)
+
+- **86/100 · B** · [diagram-design](https://github.com/cathrynlavery/diagram-design/blob/main/skills/diagram-design/SKILL.md): Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested,… [Suede](https://skills.suedeai.ai/directory/cathrynlavery/diagram-design/#diagram-design)
+
 <a id="coreyhaines31--marketingskills"></a>
 
 ## coreyhaines31/marketingskills
@@ -183,6 +258,46 @@ Skills for making and editing media: video production, image generation and edit
 [Repository](https://github.com/csthink/dashmotion) · Publisher: [csthink](https://github.com/csthink) · [Suede listing](https://skills.suedeai.ai/directory/csthink/dashmotion/dashmotion/)
 
 - **93/100 · A** · [dashmotion](https://github.com/csthink/dashmotion/blob/main/skills/dashmotion/SKILL.md): Creates dark-themed animated technical diagrams as self-contained HTML and SVG files, including flowcharts with flowing connectors and architecture diagrams with traveling light dots. [Suede](https://skills.suedeai.ai/directory/csthink/dashmotion/dashmotion/)
+
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **95/100 · A** · [generate-image](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/generate-image/SKILL.md): Generate or edit images using AI models (FLUX, Gemini). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#generate-image)
+- **95/100 · A** · [sora](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/video/sora/SKILL.md): Use when the user asks to generate, remix, poll, list, download, or delete Sora videos via OpenAI’s video API using the bundled CLI (\`scripts/sora.py\`), including requests like “generate AI video,” “Sora,” “video remix,” “download… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#sora)
+- **94/100 · A** · [blockrun](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/web-development/blockrun/SKILL.md): Use when user needs capabilities Claude lacks (image generation, real-time X/Twitter data) or explicitly requests external models ("blockrun", "use grok", "use gpt", "dall-e", "deepseek") [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#blockrun)
+- **94/100 · A** · [c4-architecture](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/c4-architecture/SKILL.md): Generate architecture documentation using C4 model Mermaid diagrams. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#c4-architecture)
+- **94/100 · A** · [mermaid-diagrams](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/mermaid-diagrams/SKILL.md): Comprehensive guide for creating software diagrams using Mermaid syntax. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#mermaid-diagrams)
+- **93/100 · A** · [imagegen](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/imagegen/SKILL.md): Use when the user asks to generate or edit images via the OpenAI Image API (for example: generate image, edit/inpaint/mask, background removal or replacement, transparent background, product shots, concept art, covers, or batch… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#imagegen)
+- **93/100 · A** · [pydicom](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/pydicom/SKILL.md): Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pydicom)
+- **93/100 · A** · [senior-computer-vision](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/senior-computer-vision/SKILL.md): World-class computer vision skill for image/video processing, object detection, segmentation, and visual AI systems. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#senior-computer-vision)
+- **93/100 · A** · [slack-gif-creator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/slack-gif-creator/SKILL.md): Knowledge and utilities for creating animated GIFs optimized for Slack. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#slack-gif-creator)
+- **93/100 · A** · [transcribe](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/media/transcribe/SKILL.md): Transcribe audio files to text with optional diarization and known-speaker hints. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#transcribe)
+- **92/100 · A** · [data-processing-nemo-curator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/data-processing-nemo-curator/SKILL.md): GPU-accelerated data curation for LLM training. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#data-processing-nemo-curator)
+- **92/100 · A** · [game-development](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/game-development/SKILL.md): Use when building, fixing or tuning any video game. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#game-development)
+- **92/100 · A** · [luma-imagegen](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/luma-imagegen/SKILL.md): Use when the user asks to generate images via the Luma AI API (Dream Machine / Photon); collects a prompt and options interactively, then calls the API using the bundled script. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#luma-imagegen)
+- **92/100 · A** · [multimodal-clip](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/multimodal-clip/SKILL.md): OpenAI's model connecting vision and language. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#multimodal-clip)
+- **92/100 · A** · [multimodal-llava](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/multimodal-llava/SKILL.md): Large Language and Vision Assistant. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#multimodal-llava)
+- **92/100 · A** · [multimodal-segment-anything](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/multimodal-segment-anything/SKILL.md): Foundation model for image segmentation with zero-shot transfer. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#multimodal-segment-anything)
+- **92/100 · A** · [multimodal-whisper](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/multimodal-whisper/SKILL.md): OpenAI's general-purpose speech recognition model. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#multimodal-whisper)
+- **92/100 · A** · [transformers](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/transformers/SKILL.md): This skill should be used when working with pre-trained transformer models for natural language processing, computer vision, audio, or multimodal tasks. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#transformers)
+- **91/100 · A** · [diagrammer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/diagrammer/SKILL.md): Render clean blueprint-style SVG diagrams from JSON specs. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#diagrammer)
+- **91/100 · A** · [excalidraw](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/excalidraw/SKILL.md): Use when working with \*.excalidraw or \*.excalidraw.json files, user mentions diagrams/flowcharts, or requests architecture visualization - delegates all Excalidraw operations to subagents to prevent context exhaustion from verbose JSON… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#excalidraw)
+- **85/100 · B** · [claude-d3js-skill](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/claude-d3js-skill/SKILL.md): Creating interactive data visualisations using d3.js. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#claude-d3js-skill)
+- **85/100 · B** · [histolab](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/histolab/SKILL.md): Digital pathology image processing toolkit for whole slide images (WSI). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#histolab)
+- **85/100 · B** · [motion-canvas](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/video/motion-canvas/SKILL.md): Complete production-ready guide for Motion Canvas with ESM/CommonJS workarounds, full setup templates, and troubleshooting for programmatic video creation using TypeScript [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#motion-canvas)
+- **85/100 · B** · [multimodal-audiocraft](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/multimodal-audiocraft/SKILL.md): PyTorch library for audio generation including text-to-music (MusicGen) and text-to-sound (AudioGen). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#multimodal-audiocraft)
+- **85/100 · B** · [multimodal-blip-2](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/multimodal-blip-2/SKILL.md): Vision-language pre-training framework bridging frozen image encoders and LLMs. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#multimodal-blip-2)
+- **85/100 · B** · [multimodal-stable-diffusion](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/multimodal-stable-diffusion/SKILL.md): State-of-the-art text-to-image generation with Stable Diffusion models via HuggingFace Diffusers. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#multimodal-stable-diffusion)
+- **85/100 · B** · [omero-integration](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/omero-integration/SKILL.md): Microscopy data management platform. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#omero-integration)
+- **85/100 · B** · [remotion](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/video/remotion/SKILL.md): Best practices and comprehensive guide for Remotion - programmatic video creation in React with animations, compositions, and media handling [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#remotion)
+- **84/100 · B** · [deep-research-notebooklm](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/deep-research-notebooklm/SKILL.md): Deep research skill powered by NotebookLM MCP. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#deep-research-notebooklm)
+- **84/100 · B** · [image-enhancer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/media/image-enhancer/SKILL.md): Improves the quality of images, especially screenshots, by enhancing resolution, sharpness, and clarity. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#image-enhancer)
+- **84/100 · B** · [mermaid-diagram-specialist](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/mermaid-diagram-specialist/SKILL.md): Mermaid diagram specialist for creating flowcharts, sequence diagrams, ERDs, and architecture visualizations [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#mermaid-diagram-specialist)
+- **84/100 · B** · [remotion-best-practices](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/remotion-best-practices/SKILL.md): Best practices for Remotion - Video creation in React [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#remotion-best-practices)
+- **84/100 · B** · [video-downloader](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/media/video-downloader/SKILL.md): Downloads videos from YouTube and other platforms for offline viewing, editing, or archival. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#video-downloader)
 
 <a id="fal-ai-community--skills"></a>
 
@@ -371,6 +486,22 @@ Skills for making and editing media: video production, image generation and edit
 - **97/100 · A** · [Suede Image Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-image/SKILL.md): Use when asked "create an Open Graph image" or to produce marketing heroes, banners, social graphics, mockups or image workflows. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-image)
 - **97/100 · A** · [Suede Video Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-video/SKILL.md): Plan or produce marketing video with scripts, storyboards, shot and asset lists, consent-aware AI or avatar choices, programmatic rendering, edit decisions, pacing, export specs, and video-search metadata. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-video)
 
+<a id="jimliu--baoyu-skills"></a>
+
+## JimLiu/baoyu-skills
+
+[Repository](https://github.com/JimLiu/baoyu-skills) · Publisher: [JimLiu](https://github.com/JimLiu) · [Suede listing](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/)
+
+- **95/100 · A** · [baoyu-comic](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-comic/SKILL.md): Knowledge comic creator supporting multiple art styles and tones. [Suede](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/#baoyu-comic)
+- **95/100 · A** · [baoyu-diagram](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-diagram/SKILL.md): Create professional diagrams with configurable dark/light theme via CSS custom properties. [Suede](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/#baoyu-diagram)
+- **95/100 · A** · [baoyu-post-to-x](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-post-to-x/SKILL.md): Posts content and articles to X (Twitter). [Suede](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/#baoyu-post-to-x)
+- **94/100 · A** · [baoyu-article-illustrator](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-article-illustrator/SKILL.md): Analyzes article structure, identifies positions requiring visual aids, generates illustrations with Type × Style × Palette three-dimension approach. [Suede](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/#baoyu-article-illustrator)
+- **94/100 · A** · [baoyu-compress-image](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-compress-image/SKILL.md): Compresses images to WebP (default) or PNG with automatic tool selection. [Suede](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/#baoyu-compress-image)
+- **94/100 · A** · [baoyu-cover-image](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-cover-image/SKILL.md): Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles. [Suede](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/#baoyu-cover-image)
+- **94/100 · A** · [baoyu-danger-gemini-web](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-danger-gemini-web/SKILL.md): Generates images and text via reverse-engineered Gemini Web API. [Suede](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/#baoyu-danger-gemini-web)
+- **94/100 · A** · [baoyu-youtube-transcript](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-youtube-transcript/SKILL.md): Downloads YouTube video transcripts/subtitles and cover images by URL or video ID. [Suede](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/#baoyu-youtube-transcript)
+- **93/100 · A** · [baoyu-image-gen](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-image-gen/SKILL.md): AI image generation with OpenAI GPT Image 2.5, Azure OpenAI, Google, OpenRouter, DashScope, Z.AI GLM-Image, MiniMax, Jimeng, Seedream, Replicate and Agnes APIs. [Suede](https://skills.suedeai.ai/directory/jimliu/baoyu-skills/#baoyu-image-gen)
+
 <a id="k-dense-ai--claude-scientific-skills"></a>
 
 ## K-Dense-AI/claude-scientific-skills
@@ -381,6 +512,29 @@ Skills for making and editing media: video production, image generation and edit
 - **95/100 · A** · [infographics](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/infographics/SKILL.md): Creates and reviews infographics with Nano Banana 2 via OpenRouter. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#infographics)
 - **88/100 · B** · [scientific-schematics](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scientific-schematics/SKILL.md): Generates scientific diagram drafts using Nano Banana 2 AI with smart iterative refinement. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#scientific-schematics)
 
+<a id="k-dense-ai--scientific-agent-skills"></a>
+
+## K-Dense-AI/scientific-agent-skills
+
+[Repository](https://github.com/K-Dense-AI/scientific-agent-skills) · Publisher: [K-Dense-AI](https://github.com/K-Dense-AI) · [Suede listing](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/)
+
+- **98/100 · A** · [generate-image](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/generate-image/SKILL.md): Generates or edits images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow). [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#generate-image)
+- **95/100 · A** · [openpiv](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/openpiv/SKILL.md): Performs Particle Image Velocimetry (PIV) analysis with OpenPIV. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#openpiv)
+- **95/100 · A** · [pymatgen](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pymatgen/SKILL.md): Analyzes, validates, converts, and transforms materials structures and computed materials data with pymatgen. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#pymatgen)
+- **94/100 · A** · [markdown-mermaid-writing](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/markdown-mermaid-writing/SKILL.md): Writes scientific Markdown documentation and Mermaid diagrams for workflows, relationships, timelines, and schemas. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#markdown-mermaid-writing)
+- **94/100 · A** · [open-notebook](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/open-notebook/SKILL.md): Organizes research with the self-hosted Open Notebook alternative to NotebookLM. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#open-notebook)
+- **93/100 · A** · [optimize-for-gpu](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/optimize-for-gpu/SKILL.md): GPU-accelerates scientific Python on NVIDIA hardware and verifies that the result is correct and faster. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#optimize-for-gpu)
+- **88/100 · B** · [exploratory-data-analysis](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/exploratory-data-analysis/SKILL.md): Performs bounded, local exploratory analysis of explicitly supported scientific files. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#exploratory-data-analysis)
+- **87/100 · B** · [cellprofiler](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/cellprofiler/SKILL.md): Runs reproducible CellProfiler microscopy pipelines for nuclear segmentation, cell counts, and per-object fluorescence measurements. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#cellprofiler)
+
+<a id="kajisho5--ffmpeg-skill"></a>
+
+## kajisho5/ffmpeg-skill
+
+[Repository](https://github.com/kajisho5/ffmpeg-skill) · Publisher: [kajisho5](https://github.com/kajisho5) · [Suede listing](https://skills.suedeai.ai/directory/kajisho5/ffmpeg-skill/)
+
+- **95/100 · A** · [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill/blob/main/SKILL.md): Edit video and audio with local FFmpeg: cut, join, reframe, speed, captions, overlays, silence removal, sync, loudness, HDR to SDR, platform exports and checks. [Suede](https://skills.suedeai.ai/directory/kajisho5/ffmpeg-skill/#ffmpeg-skill)
+
 <a id="klingai-tech--claude-plugin"></a>
 
 ## klingai-tech/claude-plugin
@@ -390,6 +544,27 @@ Skills for making and editing media: video production, image generation and edit
 - **90/100 · A** · [kling-ai-generate-image](https://github.com/klingai-tech/claude-plugin/blob/main/skills/kling-ai-generate-image/SKILL.md): Write or refine Kling AI image prompts, including prompt-only requests, or generate and edit images through the Kling AI MCP in Claude Code. [Suede](https://skills.suedeai.ai/directory/klingai-tech/claude-plugin/#kling-ai-generate-image) MIT-licensed client skills connect to Kling’s hosted service. Generation uses paid Personal-workspace credits. Global and China accounts, credits and tasks are separate. [Service and data terms](https://kling.ai/app/mcp/guide).
 - **83/100 · B** · [kling-ai](https://github.com/klingai-tech/claude-plugin/blob/main/skills/kling-ai/SKILL.md): Handle Kling AI / 可灵 requests in Claude Code, including prompt-only planning, missing-asset next steps, generation preparation and approved image/video creation. [Suede](https://skills.suedeai.ai/directory/klingai-tech/claude-plugin/#kling-ai) MIT-licensed client skills connect to Kling’s hosted service. Generation uses paid Personal-workspace credits. Global and China accounts, credits and tasks are separate. [Service and data terms](https://kling.ai/app/mcp/guide).
 - **83/100 · B** · [kling-ai-generate-video](https://github.com/klingai-tech/claude-plugin/blob/main/skills/kling-ai-generate-video/SKILL.md): Write Kling AI / 可灵 video prompts and storyboards, prepare video settings including HDR for approval, and submit authorized text-to-video, image-to-video, omni reference, keyframe, or motion-control requests in Claude Code. [Suede](https://skills.suedeai.ai/directory/klingai-tech/claude-plugin/#kling-ai-generate-video) MIT-licensed client skills connect to Kling’s hosted service. Generation uses paid Personal-workspace credits. Global and China accounts, credits and tasks are separate. [Service and data terms](https://kling.ai/app/mcp/guide).
+
+<a id="krillinai--opencreator"></a>
+
+## krillinai/OpenCreator
+
+[Repository](https://github.com/krillinai/OpenCreator) · Publisher: [krillinai](https://github.com/krillinai) · [Suede listing](https://skills.suedeai.ai/directory/krillinai/opencreator/)
+
+- **91/100 · A** · [krillinai-cover](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-cover/SKILL.md): Use when generating a cover image with the KrillinAI CLI from a complete image prompt, including validating image-provider configuration and inspecting the generated image and saved prompt. [Suede](https://skills.suedeai.ai/directory/krillinai/opencreator/#krillinai-cover)
+- **91/100 · A** · [krillinai-render-horizontal](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-render-horizontal/SKILL.md): Use when rendering landscape videos with KrillinAI CLI, including original video plus bilingual subtitles or dubbed video plus target-language subtitles. [Suede](https://skills.suedeai.ai/directory/krillinai/opencreator/#krillinai-render-horizontal)
+- **91/100 · A** · [krillinai-render-vertical](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-render-vertical/SKILL.md): Use when rendering portrait videos with KrillinAI CLI, including converting source video to vertical format, adding short bilingual subtitles, rendering dubbed vertical videos, and checking vertical subtitle readability. [Suede](https://skills.suedeai.ai/directory/krillinai/opencreator/#krillinai-render-vertical)
+- **91/100 · A** · [krillinai-subtitle](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-subtitle/SKILL.md): Use when generating subtitles with KrillinAI CLI from a YouTube link, Bilibili/local video, or existing media, including platform caption download, Whisper fallback, translation, bilingual SRT, and short vertical subtitle output. [Suede](https://skills.suedeai.ai/directory/krillinai/opencreator/#krillinai-subtitle)
+- **91/100 · A** · [krillinai-tts](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-tts/SKILL.md): Use when generating target-language dubbing with KrillinAI CLI from SRT subtitles, including TTS audio creation and optional dubbed video generation. [Suede](https://skills.suedeai.ai/directory/krillinai/opencreator/#krillinai-tts)
+
+<a id="latent-spaces--brag"></a>
+
+## latent-spaces/brag
+
+[Repository](https://github.com/latent-spaces/brag) · Publisher: [latent-spaces](https://github.com/latent-spaces) · [Suede listing](https://skills.suedeai.ai/directory/latent-spaces/brag/)
+
+- **95/100 · A** · [brag](https://github.com/latent-spaces/brag/blob/main/skills/brag/SKILL.md): Turn the current project website into a short, polished, shareable launch video using Hyperframes. [Suede](https://skills.suedeai.ai/directory/latent-spaces/brag/#brag)
+- **93/100 · A** · [brag-slim](https://github.com/latent-spaces/brag/blob/main/skills/brag-slim/SKILL.md): Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. [Suede](https://skills.suedeai.ai/directory/latent-spaces/brag/#brag-slim)
 
 <a id="leonxlnx--taste-skill"></a>
 
@@ -454,6 +629,111 @@ Skills for making and editing media: video production, image generation and edit
 [Repository](https://github.com/muthuishere/hand-drawn-diagrams) · Publisher: [muthuishere](https://github.com/muthuishere) · [Suede listing](https://skills.suedeai.ai/directory/muthuishere/hand-drawn-diagrams/hand-drawn-diagrams/)
 
 - **93/100 · A** · [hand-drawn-diagrams](https://github.com/muthuishere/hand-drawn-diagrams/blob/main/SKILL.md): Creates hand-drawn Excalidraw diagrams, flows, explainers, wireframes, and page mockups, defaulting to monochrome sketch output. [Suede](https://skills.suedeai.ai/directory/muthuishere/hand-drawn-diagrams/hand-drawn-diagrams/)
+
+<a id="mutonby--openshorts"></a>
+
+## mutonby/openshorts
+
+[Repository](https://github.com/mutonby/openshorts) · Publisher: [mutonby](https://github.com/mutonby) · [Suede listing](https://skills.suedeai.ai/directory/mutonby/openshorts/)
+
+- **91/100 · A** · [get-started](https://github.com/mutonby/openshorts/blob/main/integrations/chatgpt-app/plugin/skills/get-started/SKILL.md): Use OpenShorts to turn a long video (YouTube link or video file) into vertical 9:16 clips with captions and titles, restyle or re-cut those clips, and publish them to TikTok, Instagram Reels and YouTube Shorts. [Suede](https://skills.suedeai.ai/directory/mutonby/openshorts/#get-started)
+- **91/100 · A** · [openshorts](https://github.com/mutonby/openshorts/blob/main/skills/openshorts/SKILL.md): Turn long videos (podcasts, webinars, streams) into vertical 9:16 clips with subtitles, re-cut them, and publish them to TikTok, Instagram, YouTube, Facebook, LinkedIn, Threads and Bluesky via the OpenShorts API or MCP server. [Suede](https://skills.suedeai.ai/directory/mutonby/openshorts/#openshorts)
+
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **93/100 · A** · [chat-motion-overlay](https://github.com/nexu-io/open-design/blob/main/skills/chat-motion-overlay/SKILL.md): Generate configurable chat motion overlays from a transcript or screenshot, including plain bubble scenes, app-style chat containers, optional device frames, preset or uploaded avatars, nickname display rules, and… [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#chat-motion-overlay)
+- **93/100 · A** · [hatch-pet](https://github.com/nexu-io/open-design/blob/main/skills/hatch-pet/SKILL.md): Create, repair, validate, preview, and package Codex-compatible animated pet spritesheets from character art, screenshots, generated images, or visual references. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#hatch-pet)
+- **93/100 · A** · [hyperframes](https://github.com/nexu-io/open-design/blob/main/design-templates/hyperframes/SKILL.md): Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene transitions in HyperFrames HTML. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#hyperframes)
+- **93/100 · A** · [library-curator](https://github.com/nexu-io/open-design/blob/main/skills/library-curator/SKILL.md): Search the OD Library (the global asset registry) and apply matching assets into the current project mid-task. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#library-curator)
+- **92/100 · A** · [8-bit-orbit-video-template](https://github.com/nexu-io/open-design/blob/main/skills/8-bit-orbit-video-template/SKILL.md): Hyperframes-based video template for retro pixel deck motion design. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#8-bit-orbit-video-template)
+- **92/100 · A** · [ecommerce-image-workflow](https://github.com/nexu-io/open-design/blob/main/skills/ecommerce-image-workflow/SKILL.md): Reference-product ecommerce image workflow for generating a compact set of product-faithful main, feature, and lifestyle images from real product reference photos. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#ecommerce-image-workflow)
+- **92/100 · A** · [weread-year-in-review-video-template](https://github.com/nexu-io/open-design/blob/main/skills/weread-year-in-review-video-template/SKILL.md): WeRead-inspired HyperFrames video template for vertical annual reading reports, personal reading dashboards, book-note recaps, and shareable year-in-review stories. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#weread-year-in-review-video-template)
+- **84/100 · B** · [ai-music-album](https://github.com/nexu-io/open-design/blob/main/skills/ai-music-album/SKILL.md): Full-lifecycle AI music album production — concept, lyric drafting, track sequencing, and export. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#ai-music-album)
+- **84/100 · B** · [audio-jingle](https://github.com/nexu-io/open-design/blob/main/design-templates/audio-jingle/SKILL.md): Audio generation skill — jingles, beds, voiceover, and sound effects. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#audio-jingle)
+- **84/100 · B** · [brandkit](https://github.com/nexu-io/open-design/blob/main/skills/brandkit/SKILL.md): Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#brandkit)
+- **84/100 · B** · [fal-3d](https://github.com/nexu-io/open-design/blob/main/skills/fal-3d/SKILL.md): Generate 3D models from text or images via fal.ai. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-3d)
+- **84/100 · B** · [fal-generate](https://github.com/nexu-io/open-design/blob/main/skills/fal-generate/SKILL.md): Generate images and videos using fal.ai AI models. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-generate)
+- **84/100 · B** · [fal-image-edit](https://github.com/nexu-io/open-design/blob/main/skills/fal-image-edit/SKILL.md): AI-powered image editing with style transfer, background removal, object removal, and inpainting via fal.ai hosted models. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-image-edit)
+- **84/100 · B** · [fal-kling-o3](https://github.com/nexu-io/open-design/blob/main/skills/fal-kling-o3/SKILL.md): Generate images and videos with Kling O3 — Kling's most powerful model family — via fal.ai. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-kling-o3)
+- **84/100 · B** · [fal-lip-sync](https://github.com/nexu-io/open-design/blob/main/skills/fal-lip-sync/SKILL.md): Create talking head videos and lip sync audio to video via fal.ai. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-lip-sync)
+- **84/100 · B** · [fal-realtime](https://github.com/nexu-io/open-design/blob/main/skills/fal-realtime/SKILL.md): Real-time and streaming AI image generation via fal.ai. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-realtime)
+- **84/100 · B** · [fal-restore](https://github.com/nexu-io/open-design/blob/main/skills/fal-restore/SKILL.md): Restore and fix image quality — deblur, denoise, fix faces, and restore old documents using fal.ai's hosted restoration models. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-restore)
+- **84/100 · B** · [fal-train](https://github.com/nexu-io/open-design/blob/main/skills/fal-train/SKILL.md): Train custom AI models (LoRA) on fal.ai for personalized image generation tailored to a brand, character, or style. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-train)
+- **84/100 · B** · [fal-upscale](https://github.com/nexu-io/open-design/blob/main/skills/fal-upscale/SKILL.md): Upscale and enhance image and video resolution using AI super-resolution models hosted on fal.ai. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-upscale)
+- **84/100 · B** · [fal-video-edit](https://github.com/nexu-io/open-design/blob/main/skills/fal-video-edit/SKILL.md): Edit existing videos using AI — remix style, upscale, remove background, and add audio via fal.ai's hosted video models. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-video-edit)
+- **84/100 · B** · [fal-vision](https://github.com/nexu-io/open-design/blob/main/skills/fal-vision/SKILL.md): Analyze images — segment objects, detect, run OCR, describe, and answer visual questions via fal.ai vision models. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-vision)
+- **84/100 · B** · [frame-glitch-title](https://github.com/nexu-io/open-design/blob/main/skills/frame-glitch-title/SKILL.md): Digital glitch, chromatic offset, and data-corruption title frame for video transitions or cyberpunk heroes. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#frame-glitch-title)
+- **84/100 · B** · [frame-liquid-bg-hero](https://github.com/nexu-io/open-design/blob/main/skills/frame-liquid-bg-hero/SKILL.md): WebGL-style fluid displacement background with a quote overlay, suited to video intros, landing heroes, or posters. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#frame-liquid-bg-hero)
+- **84/100 · B** · [frame-logo-outro](https://github.com/nexu-io/open-design/blob/main/skills/frame-logo-outro/SKILL.md): Segmented logo assembly, glow bloom, and tagline reveal for video outros or brand closing frames. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#frame-logo-outro)
+- **84/100 · B** · [frame-macos-notification](https://github.com/nexu-io/open-design/blob/main/skills/frame-macos-notification/SKILL.md): Realistic macOS notification banner with app icon, title, and body, suited to video overlays or product teasers. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#frame-macos-notification)
+- **84/100 · B** · [gif-sticker-maker](https://github.com/nexu-io/open-design/blob/main/skills/gif-sticker-maker/SKILL.md): Convert photos into animated GIF stickers in Funko Pop / Pop Mart style via the MiniMax API. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#gif-sticker-maker)
+- **84/100 · B** · [image-enhancer](https://github.com/nexu-io/open-design/blob/main/skills/image-enhancer/SKILL.md): Improve image and screenshot quality by enhancing resolution, sharpness, and clarity for professional presentations and documentation. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#image-enhancer)
+- **84/100 · B** · [image-poster](https://github.com/nexu-io/open-design/blob/main/design-templates/image-poster/SKILL.md): Single-image generation skill for posters, key art, and editorial illustrations. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#image-poster)
+- **84/100 · B** · [imagegen](https://github.com/nexu-io/open-design/blob/main/skills/imagegen/SKILL.md): Generate and edit images using OpenAI's Image API for project assets — UI mockups, icons, illustrations, social cards, and visual references. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#imagegen)
+- **84/100 · B** · [imagegen-frontend-mobile](https://github.com/nexu-io/open-design/blob/main/skills/imagegen-frontend-mobile/SKILL.md): Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#imagegen-frontend-mobile)
+- **84/100 · B** · [imagegen-frontend-web](https://github.com/nexu-io/open-design/blob/main/skills/imagegen-frontend-web/SKILL.md): Elite frontend image-direction skill for generating premium, conversion-aware website design references. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#imagegen-frontend-web)
+- **84/100 · B** · [imagen](https://github.com/nexu-io/open-design/blob/main/skills/imagen/SKILL.md): Generate images using Google Gemini's image generation API for UI mockups, icons, illustrations, and visual assets. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#imagen)
+- **84/100 · B** · [pixelbin-media](https://github.com/nexu-io/open-design/blob/main/skills/pixelbin-media/SKILL.md): Generate and edit images and videos with an 85+ API portfolio and build visually appealing website pages via Pixelbin. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#pixelbin-media)
+- **84/100 · B** · [remotion](https://github.com/nexu-io/open-design/blob/main/skills/remotion/SKILL.md): Programmatic video creation with React. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#remotion)
+- **84/100 · B** · [replicate](https://github.com/nexu-io/open-design/blob/main/skills/replicate/SKILL.md): Discover, compare, and run AI models using Replicate's API. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#replicate)
+- **84/100 · B** · [slack-gif-creator](https://github.com/nexu-io/open-design/blob/main/skills/slack-gif-creator/SKILL.md): Create animated GIFs optimized for Slack with validators for size constraints and composable animation primitives. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#slack-gif-creator)
+- **84/100 · B** · [social-spotify-card](https://github.com/nexu-io/open-design/blob/main/skills/social-spotify-card/SKILL.md): Spotify Now Playing-style card with album art, progress bar, and playback controls, suited to video overlays or personal homepages. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#social-spotify-card)
+- **84/100 · B** · [social-x-post-card](https://github.com/nexu-io/open-design/blob/main/skills/social-x-post-card/SKILL.md): Realistic X post card with engagement metrics (likes, reposts, views), suited to video overlays or shareable image cards. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#social-x-post-card)
+- **84/100 · B** · [sora](https://github.com/nexu-io/open-design/blob/main/skills/sora/SKILL.md): Generate, remix, and manage short video clips via OpenAI's Sora API. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#sora)
+- **84/100 · B** · [speech](https://github.com/nexu-io/open-design/blob/main/skills/speech/SKILL.md): Generate spoken audio from text using OpenAI's API with built-in voices. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#speech)
+- **84/100 · B** · [venice-audio-music](https://github.com/nexu-io/open-design/blob/main/skills/venice-audio-music/SKILL.md): Music generation queueing, retrieval, and completion endpoints via Venice.ai. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#venice-audio-music)
+- **84/100 · B** · [venice-image-edit](https://github.com/nexu-io/open-design/blob/main/skills/venice-image-edit/SKILL.md): Image edits, upscaling, and background removal via the Venice.ai API. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#venice-image-edit)
+- **84/100 · B** · [venice-image-generate](https://github.com/nexu-io/open-design/blob/main/skills/venice-image-generate/SKILL.md): Image generation endpoints and available styles via the Venice.ai API. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#venice-image-generate)
+- **84/100 · B** · [venice-video](https://github.com/nexu-io/open-design/blob/main/skills/venice-video/SKILL.md): Video generation and transcription workflows via the Venice.ai API. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#venice-video)
+- **84/100 · B** · [vfx-text-cursor](https://github.com/nexu-io/open-design/blob/main/skills/vfx-text-cursor/SKILL.md): Cursor light trail, chromatic rays, and directional flares for word-by-word quote reveals in video intros. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#vfx-text-cursor)
+- **84/100 · B** · [video-downloader](https://github.com/nexu-io/open-design/blob/main/skills/video-downloader/SKILL.md): Download videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#video-downloader)
+- **84/100 · B** · [video-shortform](https://github.com/nexu-io/open-design/blob/main/design-templates/video-shortform/SKILL.md): Short-form video generation skill — 3-10 second clips for product reveals, motion teasers, ambient loops. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#video-shortform)
+- **80/100 · B** · [poster-hero](https://github.com/nexu-io/open-design/blob/main/skills/poster-hero/SKILL.md): Vertical poster or Moments-style share image with strong visual impact. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#poster-hero)
+- **80/100 · B** · [video-hyperframes](https://github.com/nexu-io/open-design/blob/main/skills/video-hyperframes/SKILL.md): Hyperframes / Remotion-compatible continuous frame animation with autoplay support. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#video-hyperframes)
+
+<a id="nexu-io--openmotion"></a>
+
+## nexu-io/openmotion
+
+[Repository](https://github.com/nexu-io/openmotion) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/openmotion/)
+
+- **95/100 · A** · [openmotion-sale-carousel](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-sale-carousel/SKILL.md): OpenMotion — Turn 3 to 7 sale products into one carousel video: a title card, one card per product with its photo, the regular price struck through, the sale price and a discount badge, then a grid of every pick with the code and a call… [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-sale-carousel)
+- **95/100 · A** · [openmotion-sale-countdown](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-sale-countdown/SKILL.md): OpenMotion — Make a short sale countdown teaser: giant digits roll down to the true number of days or hours left, then the date, the offer teaser and a call to action. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-sale-countdown)
+- **93/100 · A** · [openmotion-sale-promo](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-sale-promo/SKILL.md): OpenMotion — Turn one sale offer into a punchy 10 or 15 second promo video: the occasion, the discount, the old price struck through as the new price lands, the promo code with its real deadline, and a call to action. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-sale-promo)
+- **92/100 · A** · [openmotion-director](https://github.com/nexu-io/openmotion/blob/main/skills/openmotion-director/SKILL.md): Plan and create original motion videos and motion graphics with OpenMotion, including esports recaps, explainers, product demos, and brand films, or first planning how a video should be presented. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-director)
+- **92/100 · A** · [openmotion-video-to-template](https://github.com/nexu-io/openmotion/blob/main/skills/openmotion-video-to-template/SKILL.md): Rebuild a reference video (pure motion graphics or mixed media with products, people, or audio) into a reusable editable OpenMotion template with source files, assets, preview, editing guide, and folder or ZIP delivery. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-video-to-template)
+- **91/100 · A** · [openmotion](https://github.com/nexu-io/openmotion/blob/main/skills/openmotion/SKILL.md): Build and remix playable browser games with OpenGame, or create and edit videos with OpenMotion. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion)
+- **91/100 · A** · [openmotion-before-after](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-before-after/SKILL.md): OpenMotion — Make a before-and-after product video: show the problem, the product being used, then the visible result with a split wipe and clear labels. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-before-after)
+- **91/100 · A** · [openmotion-bilingual-captions](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-bilingual-captions/SKILL.md): OpenMotion — Add two-line bilingual captions to a talking video: the spoken line on top, its translation underneath, timed and styled as one readable pair. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-bilingual-captions)
+- **91/100 · A** · [openmotion-bubble-field](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-bubble-field/SKILL.md): OpenMotion — Make a playful brand promo on a full field of bobbing gradient bubbles that clear for heavy serif headlines, with one hero bubble that rolls across the type and floods the screen for the brand word. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-bubble-field)
+- **91/100 · A** · [openmotion-caption-styling](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-caption-styling/SKILL.md): OpenMotion — Restyle the word-timed captions on a talking video and let the user compare a few looks, such as clean sentence captions, bold pop words or a marker box on key words. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-caption-styling)
+- **91/100 · A** · [openmotion-cards-and-text](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-cards-and-text/SKILL.md): OpenMotion — Make a two-colour product promo that alternates bold short lines with stacks of duotone photo cards: cards fan in, gather, frame a big number, then line up under the closing line. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-cards-and-text)
+- **91/100 · A** · [openmotion-content-cover](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-content-cover/SKILL.md): OpenMotion — Read a video or article, pull its strongest line, and lay out a set of cover options in bold and safe styles, then pick and finish one. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-content-cover)
+- **91/100 · A** · [openmotion-coral-title-cards](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-coral-title-cards/SKILL.md): OpenMotion — Make an app launch video that alternates full-screen coral title cards with phone mockups of the real app. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-coral-title-cards)
+- **91/100 · A** · [openmotion-dark-premium-poster](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-dark-premium-poster/SKILL.md): OpenMotion — Animate a dark premium product poster: near-black stage, one spotlight, slow reveal of the product with a light sweep and refined condensed type. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-dark-premium-poster)
+- **91/100 · A** · [openmotion-editorial-explainer](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-editorial-explainer/SKILL.md): OpenMotion — Package a presenter video as a calm news explainer: lined-notebook agenda pages, grey-paper data charts with serif figures and one yellow accent. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-editorial-explainer)
+- **91/100 · A** · [openmotion-flat-beat](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-flat-beat/SKILL.md): OpenMotion — Make a punchy product promo that hard-cuts full-screen solid colours on the music beat, one rounded word or simple shape per cut, ending on a big wordmark. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-flat-beat)
+- **91/100 · A** · [openmotion-highlighter-notes](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-highlighter-notes/SKILL.md): OpenMotion — Add calm highlighter-note graphics to a presenter video: off-white paper cards, charcoal text and one yellow highlighter stroke on the key line. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-highlighter-notes)
+- **91/100 · A** · [openmotion-monochrome-magazine](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-monochrome-magazine/SKILL.md): OpenMotion — Package a presenter video as a black-and-white magazine spread: alternating black and warm-white pages, giant keywords that frame the speaker, thin page furniture and an outlined closing line. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-monochrome-magazine)
+- **91/100 · A** · [openmotion-motion-graphic-placement](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-motion-graphic-placement/SKILL.md): OpenMotion — Plan where motion graphics go in a talking video: tie each graphic to a line that earns it, such as a number, a list or a quote, match the graphic type to that line and keep face and captions clear. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-motion-graphic-placement)
+- **91/100 · A** · [openmotion-mystery-box-reveal](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-mystery-box-reveal/SKILL.md): OpenMotion — Build a playful product reveal around a choice of mystery boxes: pick one, shake, pop the lid and lift the product out with its name and price. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-mystery-box-reveal)
+- **91/100 · A** · [openmotion-neon-outline-type](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-neon-outline-type/SKILL.md): OpenMotion — Make a dark kinetic-type promo where outlined words glow, fill letter by letter and sit inside nested light frames. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-neon-outline-type)
+- **91/100 · A** · [openmotion-orange-unfiltered](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-orange-unfiltered/SKILL.md): OpenMotion — Stamp grainy orange keywords straight onto a presenter video: heavy uppercase words typed in letter by letter around the face, with no boxes or panels. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-orange-unfiltered)
+- **91/100 · A** · [openmotion-paper-map-journey](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-paper-map-journey/SKILL.md): OpenMotion — Make a paper-cut map video: a red route drawn between stops with pop-up landmarks and one fact per stop. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-paper-map-journey)
+- **91/100 · A** · [openmotion-premium-halo](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-premium-halo/SKILL.md): OpenMotion — Make a high-end product promo on deep blue: a comet draws a glowing halo around the headline, the halo tilts into a light floor, the product rises into it and frosted glass spec chips orbit in. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-premium-halo)
+- **91/100 · A** · [openmotion-runway-rebel](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-runway-rebel/SKILL.md): OpenMotion — Pair bold white uppercase words with thin yellow serif numerals over a presenter video, plus an occasional full-screen yellow card. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-runway-rebel)
+- **91/100 · A** · [openmotion-sticker-peel](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-sticker-peel/SKILL.md): OpenMotion — Peel each scene off like a sticker to reveal the next: a corner curls, the paper back shows, and the next frame sits underneath. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-sticker-peel)
+- **91/100 · A** · [openmotion-talking-head-recreation](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-talking-head-recreation/SKILL.md): OpenMotion — Re-edit the creator's own talking-head footage with the cutting rhythm and packaging of a reference video they like: punch-ins, caption style, text cards, name tags and pacing, mapped beat by beat to their own words. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-talking-head-recreation)
+- **91/100 · A** · [openmotion-whiteboard-marker](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-whiteboard-marker/SKILL.md): OpenMotion — Add hand-written whiteboard graphics to a presenter video: marker keywords in blue and coral, arrows that link ideas as they are said. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-whiteboard-marker)
+- **91/100 · A** · [openmotion-wireframe-style](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-wireframe-style/SKILL.md): OpenMotion — Package a presenter video with letter-by-letter wide red keywords, small script lead-ins and quick cuts to hollow line-drawn wireframes of the objects being named. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-wireframe-style)
+- **89/100 · B** · [openmotion-recreate](https://github.com/nexu-io/openmotion/blob/main/skills/openmotion-recreate/SKILL.md): Recreate a reference video (a link or file) as the user's own film with OpenMotion: rebuild it as an editable OpenMotion project and hand it over open in the editor, keeping the original content or swapping in the user's copy, brand and… [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-recreate)
+- **86/100 · B** · [openmotion-template-to-video](https://github.com/nexu-io/openmotion/blob/main/skills/openmotion-template-to-video/SKILL.md): Browse, compare and recommend OpenMotion catalog templates with a visible library preview, or make a video from an existing editable template, project folder, ZIP or selected gallery source. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-template-to-video)
+- **85/100 · B** · [openmotion-media](https://github.com/nexu-io/openmotion/blob/main/skills/openmotion-media/SKILL.md): Generate, poll and inspect individual image, video, speech or music assets through openmotion\_assets\_use after openmotion\_media\_use discovery (configured Atlas Cloud, fal.ai, WaveSpeedAI or OpenDesign Cloud BYOK providers, or a… [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-media)
+- **85/100 · B** · [openmotion-production](https://github.com/nexu-io/openmotion/blob/main/skills/openmotion-production/SKILL.md): Execute local edits, asset or audio replacements, previews, technical troubleshooting, exports, and delivery on an existing OpenMotion project under established creative decisions. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-production)
 
 <a id="nvidia--skills"></a>
 
@@ -520,6 +800,15 @@ Skills for making and editing media: video production, image generation and edit
 
 - **85/100 · B** · [utility-mermaid-diagrams](https://github.com/product-on-purpose/pm-skills/blob/main/skills/utility-mermaid-diagrams/SKILL.md): Teaches PMs to create syntactically valid mermaid diagrams by selecting the right diagram type for their communication need, following syntax validity rules, and validating before shipping. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#utility-mermaid-diagrams)
 
+<a id="rehan-remade--universal-modder"></a>
+
+## rehan-remade/universal-modder
+
+[Repository](https://github.com/rehan-remade/universal-modder) · Publisher: [rehan-remade](https://github.com/rehan-remade) · [Suede listing](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/)
+
+- **91/100 · A** · [fal-assets](https://github.com/rehan-remade/universal-modder/blob/main/skills/fal-assets/SKILL.md): Generate game assets with fal (fal.ai) through the fal MCP server, the \`um fal\` CLI (REST) or \`fal api\`. [Suede](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/#fal-assets)
+- **91/100 · A** · [showcase-video](https://github.com/rehan-remade/universal-modder/blob/main/skills/showcase-video/SKILL.md): Record and cut a short showcase video of a game mod, or a compilation of clips, ready to post on X/YouTube. [Suede](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/#showcase-video)
+
 <a id="renezander030--capcut-cli"></a>
 
 ## renezander030/capcut-cli
@@ -585,6 +874,42 @@ Skills for making and editing media: video production, image generation and edit
 - **84/100 · B** · [venice-image-edit](https://github.com/veniceai/skills/blob/main/skills/venice-image-edit/SKILL.md): Transform existing images with Venice. [Suede](https://skills.suedeai.ai/directory/veniceai/skills/#venice-image-edit)
 - **84/100 · B** · [venice-image-generate](https://github.com/veniceai/skills/blob/main/skills/venice-image-generate/SKILL.md): Generate images with Venice. [Suede](https://skills.suedeai.ai/directory/veniceai/skills/#venice-image-generate)
 - **84/100 · B** · [venice-video](https://github.com/veniceai/skills/blob/main/skills/venice-video/SKILL.md): Generate videos via Venice. [Suede](https://skills.suedeai.ai/directory/veniceai/skills/#venice-video)
+
+<a id="wanshuiyin--auto-claude-code-research-in-sleep"></a>
+
+## wanshuiyin/Auto-claude-code-research-in-sleep
+
+[Repository](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · Publisher: [wanshuiyin](https://github.com/wanshuiyin) · [Suede listing](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/)
+
+- **95/100 · A** · [figure-spec](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/figure-spec/SKILL.md): Generate deterministic publication-quality architecture, workflow, and pipeline diagrams from structured JSON (FigureSpec) into editable SVG. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#figure-spec)
+- **87/100 · B** · [paper-illustration](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/paper-illustration/SKILL.md): Generate publication-quality AI illustrations for academic papers using Gemini image generation. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#paper-illustration)
+- **86/100 · B** · [paper-illustration-image2](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/paper-illustration-image2/SKILL.md): Generate publication-quality academic illustrations through a local Codex app-server bridge that uses Codex native image generation. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#paper-illustration-image2)
+- **85/100 · B** · [mermaid-diagram](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/mermaid-diagram/SKILL.md): Generate Mermaid diagrams from user requirements. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#mermaid-diagram)
+
+<a id="wshobson--agents"></a>
+
+## wshobson/agents
+
+[Repository](https://github.com/wshobson/agents) · Publisher: [wshobson](https://github.com/wshobson) · [Suede listing](https://skills.suedeai.ai/directory/wshobson/agents/)
+
+- **92/100 · A** · [shot-sheet-qc](https://github.com/wshobson/agents/blob/main/plugins/motion-design/skills/shot-sheet-qc/SKILL.md): Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#shot-sheet-qc)
+- **91/100 · A** · [file-conversion](https://github.com/wshobson/agents/blob/main/plugins/file-conversion/skills/file-conversion/SKILL.md): Use when the user needs a local file converted between common image, audio, video, document, or data formats. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#file-conversion)
+
+<a id="yikart--aitoearn"></a>
+
+## yikart/AiToEarn
+
+[Repository](https://github.com/yikart/AiToEarn) · Publisher: [yikart](https://github.com/yikart) · [Suede listing](https://skills.suedeai.ai/directory/yikart/aitoearn/)
+
+- **96/100 · A** · [byted-mediakit-asr](https://github.com/yikart/AiToEarn/blob/main/skills/claude-plugin-aitoearn/skills/byted-mediakit-asr/SKILL.md): Extract speech subtitles from videos via MediaKit MCP. [Suede](https://skills.suedeai.ai/directory/yikart/aitoearn/#byted-mediakit-asr)
+- **96/100 · A** · [byted-mediakit-audiogen](https://github.com/yikart/AiToEarn/blob/main/skills/claude-plugin-aitoearn/skills/byted-mediakit-audiogen/SKILL.md): Generate audio with Seed Audio through MediaKit MCP. [Suede](https://skills.suedeai.ai/directory/yikart/aitoearn/#byted-mediakit-audiogen)
+- **95/100 · A** · [image-edit](https://github.com/yikart/AiToEarn/blob/main/skills/claude-plugin-aitoearn/skills/image-edit/SKILL.md): Edit an existing image with deterministic pixel operations via image\_edit — rotate, flip, crop (free/ratio/circle), resize, compress/format-convert, adjust brightness/saturation/contrast, sharpen, blur, mosaic, rounded corners, negate,… [Suede](https://skills.suedeai.ai/directory/yikart/aitoearn/#image-edit)
+- **93/100 · A** · [byted-audio-continuity](https://github.com/yikart/AiToEarn/blob/main/skills/claude-plugin-aitoearn/skills/byted-audio-continuity/SKILL.md): Check and repair audio continuity after trimming, splitting, reordering, or retiming audible clips, when cuts produce clicks, abrupt noise changes, or distracting gaps, or when source audio overlaps background music and needs balancing. [Suede](https://skills.suedeai.ai/directory/yikart/aitoearn/#byted-audio-continuity)
+- **93/100 · A** · [byted-mediakit-cloudedit-basic](https://github.com/yikart/AiToEarn/blob/main/skills/claude-plugin-aitoearn/skills/byted-mediakit-cloudedit-basic/SKILL.md): Read this skill before using CloudEdit, a cloud-based video editor, to inspect, create, edit, or export video projects. [Suede](https://skills.suedeai.ai/directory/yikart/aitoearn/#byted-mediakit-cloudedit-basic)
+- **93/100 · A** · [byted-mediakit-cloudedit-planner](https://github.com/yikart/AiToEarn/blob/main/skills/claude-plugin-aitoearn/skills/byted-mediakit-cloudedit-planner/SKILL.md): Turn editing intent and video, audio, or image sources into an evidence-backed, executable CloudEdit plan. [Suede](https://skills.suedeai.ai/directory/yikart/aitoearn/#byted-mediakit-cloudedit-planner)
+- **93/100 · A** · [byted-mediakit-media-understand](https://github.com/yikart/AiToEarn/blob/main/skills/claude-plugin-aitoearn/skills/byted-mediakit-media-understand/SKILL.md): Understand videos, audio and images with MediaKit MCP tools. [Suede](https://skills.suedeai.ai/directory/yikart/aitoearn/#byted-mediakit-media-understand)
+- **93/100 · A** · [image-creation](https://github.com/yikart/AiToEarn/blob/main/skills/claude-plugin-aitoearn/skills/image-creation/SKILL.md): Generate or edit raster images for social posts, product shots, covers, mockups, and variants. [Suede](https://skills.suedeai.ai/directory/yikart/aitoearn/#image-creation)
+- **93/100 · A** · [video-generation](https://github.com/yikart/AiToEarn/blob/main/skills/claude-plugin-aitoearn/skills/video-generation/SKILL.md): Generate, edit, or extend videos with available video models via list\_video\_generation\_models and generate\_video; optimizes prompts per model's conventions. [Suede](https://skills.suedeai.ai/directory/yikart/aitoearn/#video-generation)
 
 ---
 

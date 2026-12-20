@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "repository": "mutonby/openshorts",
+  "listing_url": "https://skills.suedeai.ai/directory/mutonby/openshorts/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 2,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "mutonby/openshorts/get-started",
+      "name": "get-started",
+      "description": "Use OpenShorts to turn a long video (YouTube link or video file) into vertical 9:16 clips with captions and titles, restyle or re-cut those clips, and publish them to TikTok, Instagram Reels and YouTube Shorts. Use when the user wants shorts, reels or clips from a video, the best moments of a podcast or interview, or to post a clip.",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/mutonby/openshorts/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "3abc54c62d41eb1bcd8738a7b8fe6019c5ce8830",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/mutonby/openshorts/blob/3abc54c62d41eb1bcd8738a7b8fe6019c5ce8830/integrations/chatgpt-app/plugin/skills/get-started/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/mutonby/openshorts/get-started/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/mutonby/openshorts/tree/main/integrations/chatgpt-app/plugin/skills/get-started",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/mutonby/openshorts/tree/main/integrations/chatgpt-app/plugin/skills/get-started",
+        "publisher_setup_url": "https://github.com/mutonby/openshorts/blob/main/integrations/chatgpt-app/plugin/skills/get-started/SKILL.md"
+      }
+    },
+    {
+      "id": "mutonby/openshorts/openshorts",
+      "name": "openshorts",
+      "description": "Turn long videos (podcasts, webinars, streams) into vertical 9:16 clips with subtitles, re-cut them, and publish them to TikTok, Instagram, YouTube, Facebook, LinkedIn, Threads and Bluesky via the OpenShorts API or MCP server. Use when the user wants to clip a video into shorts, find the best moments of a video, restyle captions on a clip, re-cut a clip, schedule or post clips to social platforms, or automate a clipping pipeline.",
+      "category": "media-creative",
+      "license": "MIT",
+      "license_url": "https://github.com/mutonby/openshorts/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "3abc54c62d41eb1bcd8738a7b8fe6019c5ce8830",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-18",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/mutonby/openshorts/blob/3abc54c62d41eb1bcd8738a7b8fe6019c5ce8830/skills/openshorts/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/mutonby/openshorts/openshorts/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/mutonby/openshorts/tree/main/skills/openshorts",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/mutonby/openshorts/tree/main/skills/openshorts",
+        "publisher_setup_url": "https://github.com/mutonby/openshorts/blob/main/skills/openshorts/SKILL.md"
+      }
+    }
+  ]
+}

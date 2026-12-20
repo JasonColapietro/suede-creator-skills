@@ -6,7 +6,7 @@
 
 Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Product managers use them to get structured drafts and reviews from an agent that already knows the framework, the template and the questions to ask.
 
-**239 accepted skills · 17 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**263 accepted skills · 25 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=product-management&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -15,8 +15,10 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 <details>
 <summary>Browse publishers in this category</summary>
 
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [coreyhaines31/marketingskills](#coreyhaines31--marketingskills)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
 - [deanpeters/Product-Manager-Skills](#deanpeters--product-manager-skills)
 - [Digidai/product-manager-skills](#digidai--product-manager-skills)
 - [firecrawl/skills](#firecrawl--skills)
@@ -27,13 +29,36 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
 - [michalparkola/tapestry-skills-for-claude-code](#michalparkola--tapestry-skills-for-claude-code)
+- [nexu-io/open-design](#nexu-io--open-design)
 - [phuryn/pm-skills](#phuryn--pm-skills)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
+- [Ryze-AI-Adgent/open-seo-mcp-claude-skills](#ryze-ai-adgent--open-seo-mcp-claude-skills)
 - [takechanman1228/claude-persona](#takechanman1228--claude-persona)
+- [taskade/skills](#taskade--skills)
+- [thedesignproject/agent-skills](#thedesignproject--agent-skills)
+- [thedotmack/claude-mem](#thedotmack--claude-mem)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
+- [wanshuiyin/Auto-claude-code-research-in-sleep](#wanshuiyin--auto-claude-code-research-in-sleep)
 - [wondelai/skills](#wondelai--skills)
 
 </details>
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **93/100 · A** · [code-to-prd](https://github.com/alirezarezvani/claude-skills/blob/main/product-team/code-to-prd/skills/code-to-prd/SKILL.md): Use when asked to write a PRD or product spec from an existing codebase (reverse-engineer requirements, document pages, fields, routes and endpoints). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#code-to-prd)
+- **93/100 · A** · [coo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/coo-advisor/SKILL.md): Use for operations leadership: process design, OKR execution, operating cadence, bottlenecks or scaling playbooks. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#coo-advisor)
+- **93/100 · A** · [inbox-setup](https://github.com/alirezarezvani/claude-skills/blob/main/productivity/email/skills/inbox-setup/SKILL.md): Use when setting up email triage for the first time, before inbox-triage, or when priorities change. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#inbox-setup)
+- **93/100 · A** · [product-manager-toolkit](https://github.com/alirezarezvani/claude-skills/blob/main/product-team/skills/product-manager-toolkit/SKILL.md): PM toolkit: RICE prioritization, customer interview synthesis, PRDs and go-to-market. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#product-manager-toolkit)
+- **93/100 · A** · [product-skills](https://github.com/alirezarezvani/claude-skills/blob/main/product-team/skills/product-skills/SKILL.md): Use when a product request needs routing across the product-team skills (prioritization, OKRs, UX research, experiments, discovery, roadmaps), or to run the continuous discovery loop. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#product-skills)
+- **93/100 · A** · [product-strategist](https://github.com/alirezarezvani/claude-skills/blob/main/product-team/skills/product-strategist/SKILL.md): Head of Product: quarterly OKRs cascaded from company to team, product vision, roadmap, team structure. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#product-strategist)
+- **93/100 · A** · [roadmap-communicator](https://github.com/alirezarezvani/claude-skills/blob/main/product-team/skills/roadmap-communicator/SKILL.md): Write roadmap narratives, release notes, changelogs, stakeholder updates. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#roadmap-communicator)
+- **93/100 · A** · [strategic-alignment](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/strategic-alignment/SKILL.md): Use when teams pull in different directions, OKRs don't connect or departments optimize locally. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#strategic-alignment)
+- **92/100 · A** · [company-os](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/company-os/SKILL.md): Use when choosing or setting up how the company runs: EOS, Scaling Up or OKRs, accountability chart, scorecard, meeting rhythm, quarterly rocks. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#company-os)
+- **92/100 · A** · [competitive-intel](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/competitive-intel/SKILL.md): Use for competitor analysis, battlecards, win/loss review or positioning against alternatives. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#competitive-intel)
 
 <a id="avelikiy--great-cto"></a>
 
@@ -58,6 +83,18 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 
 - **97/100 · A** · [onboarding](https://github.com/coreyhaines31/marketingskills/blob/main/skills/onboarding/SKILL.md): When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. [Suede](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/#onboarding)
 - **94/100 · A** · [customer-research](https://github.com/coreyhaines31/marketingskills/blob/main/skills/customer-research/SKILL.md): When the user wants to conduct, analyze, or synthesize customer research. [Suede](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/#customer-research)
+
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **93/100 · A** · [product-manager-toolkit](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/product-manager-toolkit/SKILL.md): Comprehensive toolkit for product managers including RICE prioritization, customer interview analysis, PRD templates, discovery frameworks, and go-to-market strategies. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#product-manager-toolkit)
+- **91/100 · A** · [recommerce-collect](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/recommerce-collect/SKILL.md): Assess whether a new or pre-owned item can realistically be collected and moved from the seller's pickup location to the buyer's destination. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#recommerce-collect)
+- **91/100 · A** · [tech-resume-optimizer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/career/tech-resume-optimizer/SKILL.md): Optimize resumes for software engineering, product management, and technical roles. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#tech-resume-optimizer)
+- **88/100 · B** · [devil](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/devil/SKILL.md): Reviews a product document (PRD, spec, design brief) BEFORE implementation to surface holes — undefined edge cases, missing states, policy gaps — by attacking what the document is SILENT about (things unwritten, and things written only… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#devil)
+- **86/100 · B** · [medchem](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/medchem/SKILL.md): Medicinal chemistry filters. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#medchem)
 
 <a id="deanpeters--product-manager-skills"></a>
 
@@ -239,6 +276,17 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 
 - **90/100 · A** · [scrum-sage](https://github.com/michalparkola/tapestry-skills-for-claude-code/blob/main/scrum-sage/SKILL.md): Acts as a Scrum Master and agility coach for Scrum questions, sprint analysis, backlog refinement, scaling advice, impediment removal, and team dynamics. [Suede](https://skills.suedeai.ai/directory/michalparkola/tapestry-skills-for-claude-code/scrum-sage/)
 
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **93/100 · A** · [pm-spec](https://github.com/nexu-io/open-design/blob/main/design-templates/pm-spec/SKILL.md): Product spec / PRD as a single page — problem, success metrics, scope, user stories, design notes, rollout plan, open questions. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#pm-spec)
+- **89/100 · B** · [team-okrs](https://github.com/nexu-io/open-design/blob/main/design-templates/team-okrs/SKILL.md): OKR tracker page — quarter banner, three objectives with their key results as progress bars, owner avatars, status pills, and a "this quarter at a glance" sidebar. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#team-okrs)
+- **87/100 · B** · [replit-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/replit-deck/SKILL.md): For product and technical management work: turn PRDs, roadmaps, RFCs, architecture reviews, and retros into decision documents. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#replit-deck)
+- **84/100 · B** · [html-ppt-zhangzara-mat](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-mat/SKILL.md): A margin-recovery diagnosis for a regional grocery chain — the governing thought, the driver tree, the priorities, and the roadmap. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-mat)
+
 <a id="phuryn--pm-skills"></a>
 
 ## phuryn/pm-skills
@@ -353,6 +401,14 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 - **85/100 · B** · [tool-foundation-sprint-magic-lenses](https://github.com/product-on-purpose/pm-skills/blob/main/skills/tool-foundation-sprint-magic-lenses/SKILL.md): Day 2 afternoon move of a Foundation Sprint. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#tool-foundation-sprint-magic-lenses)
 - **85/100 · B** · [utility-pm-critic](https://github.com/product-on-purpose/pm-skills/blob/main/skills/utility-pm-critic/SKILL.md): Run adversarial review on a PM artifact via the pm-critic sub-agent. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#utility-pm-critic)
 
+<a id="ryze-ai-adgent--open-seo-mcp-claude-skills"></a>
+
+## Ryze-AI-Adgent/open-seo-mcp-claude-skills
+
+[Repository](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) · Publisher: [Ryze-AI-Adgent](https://github.com/Ryze-AI-Adgent) · [Suede listing](https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/)
+
+- **93/100 · A** · [competitor-gap](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/competitor-gap/SKILL.md): Find keywords a competitor ranks for that the user's site doesn't - the content gap, prioritized by volume and winnability. [Suede](https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/#competitor-gap)
+
 <a id="takechanman1228--claude-persona"></a>
 
 ## takechanman1228/claude-persona
@@ -360,6 +416,30 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 [Repository](https://github.com/takechanman1228/claude-persona) · Publisher: [takechanman1228](https://github.com/takechanman1228) · [Suede listing](https://skills.suedeai.ai/directory/takechanman1228/claude-persona/)
 
 - **83/100 · B** · [persona](https://github.com/takechanman1228/claude-persona/blob/main/skills/persona/SKILL.md): Build a persona panel, explore customer motivations through open-ended questions, and pressure-test product concepts before spending on fieldwork. [Suede](https://skills.suedeai.ai/directory/takechanman1228/claude-persona/#persona)
+
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **96/100 · A** · [taskade-repo-to-project](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-repo-to-project/SKILL.md): Turn the plan of a repo (PRD, roadmap, TODO comments, GitHub issues) into a Taskade project, and update it with no duplicates. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-repo-to-project)
+
+<a id="thedesignproject--agent-skills"></a>
+
+## thedesignproject/agent-skills
+
+[Repository](https://github.com/thedesignproject/agent-skills) · Publisher: [thedesignproject](https://github.com/thedesignproject) · [Suede listing](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/)
+
+- **85/100 · B** · [create-prd](https://github.com/thedesignproject/agent-skills/blob/main/skills/create-prd/SKILL.md): Generate a PRD from a feature request transcript or description [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#create-prd)
+
+<a id="thedotmack--claude-mem"></a>
+
+## thedotmack/claude-mem
+
+[Repository](https://github.com/thedotmack/claude-mem) · Publisher: [thedotmack](https://github.com/thedotmack) · [Suede listing](https://skills.suedeai.ai/directory/thedotmack/claude-mem/)
+
+- **91/100 · A** · [oh-my-issues](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/oh-my-issues/SKILL.md): Cluster a GitHub issue backlog by root cause into a small set of plan-master issues, redirect children with a standardized comment, and bundle architectural-fix PRs that close clusters atomically. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#oh-my-issues)
 
 <a id="tronghieu--agent-skills"></a>
 
@@ -369,6 +449,14 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 
 - **98/100 · A** · [design-thinking](https://github.com/tronghieu/agent-skills/blob/main/skills/design-thinking/SKILL.md): Facilitate a full design-thinking engagement (Empathize, Define, Ideate, Prototype, Test) grounded in real user evidence. [Suede](https://skills.suedeai.ai/directory/tronghieu/agent-skills/#design-thinking)
 - **98/100 · A** · [product-manager](https://github.com/tronghieu/agent-skills/blob/main/skills/product-manager/SKILL.md): Act as a product-manager copilot that turns evidence into product decisions and artifacts: backlogs and prioritization, PRDs and user stories, metrics and OKRs, experiments, launch plans, feedback triage, and pricing/packaging, kept in… [Suede](https://skills.suedeai.ai/directory/tronghieu/agent-skills/#product-manager)
+
+<a id="wanshuiyin--auto-claude-code-research-in-sleep"></a>
+
+## wanshuiyin/Auto-claude-code-research-in-sleep
+
+[Repository](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · Publisher: [wanshuiyin](https://github.com/wanshuiyin) · [Suede listing](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/)
+
+- **94/100 · A** · [research-refine-pipeline](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/research-refine-pipeline/SKILL.md): Run an end-to-end workflow that chains \`research-refine\` and \`experiment-plan\`. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#research-refine-pipeline)
 
 <a id="wondelai--skills"></a>
 

@@ -6,7 +6,7 @@
 
 Skills that help an agent build, steer and evaluate other AI systems: prompt and context engineering, MCP servers, evals, subagent workflows, and model training and inference. Each one ships as a SKILL.md folder your agent loads only when the task calls for it.
 
-**609 accepted skills · 72 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**918 accepted skills · 101 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=ai-agents-llm&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -18,6 +18,10 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 <summary>Browse publishers in this category</summary>
 
 - [activeloopai/hivemind](#activeloopai--hivemind)
+- [addyosmani/agent-skills](#addyosmani--agent-skills)
+- [alibaba/open-code-review](#alibaba--open-code-review)
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
+- [anbeime/skill](#anbeime--skill)
 - [andrewsiah/agentswarm-work-skill](#andrewsiah--agentswarm-work-skill)
 - [anthropics/claude-plugins-official](#anthropics--claude-plugins-official)
 - [anthropics/skills](#anthropics--skills)
@@ -27,10 +31,14 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [browserbase/skills](#browserbase--skills)
+- [CherryHQ/cherry-studio](#cherryhq--cherry-studio)
 - [cloudflare/skills](#cloudflare--skills)
+- [code-yeongyu/oh-my-openagent](#code-yeongyu--oh-my-openagent)
 - [composiohq/skills](#composiohq--skills)
 - [Continuum-AI-Corp/OrcaReplay](#continuum-ai-corp--orcareplay)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
 - [deanpeters/Product-Manager-Skills](#deanpeters--product-manager-skills)
+- [eigent-ai/eigent](#eigent-ai--eigent)
 - [fal-ai-community/skills](#fal-ai-community--skills)
 - [firebase/skills](#firebase--skills)
 - [firecrawl/skills](#firecrawl--skills)
@@ -46,7 +54,9 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
+- [K-Dense-AI/scientific-agent-skills](#k-dense-ai--scientific-agent-skills)
 - [k-kolomeitsev/data-structure-protocol](#k-kolomeitsev--data-structure-protocol)
+- [KnowifyLab/Understand-Anything](#knowifylab--understand-anything)
 - [LambdaTest/agent-skills](#lambdatest--agent-skills)
 - [langchain-ai/langchain-skills](#langchain-ai--langchain-skills)
 - [luoyuctl/agenttrace](#luoyuctl--agenttrace)
@@ -57,34 +67,53 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - [mcollina/skills](#mcollina--skills)
 - [mhattingpete/claude-skills-marketplace](#mhattingpete--claude-skills-marketplace)
 - [microsoft/azure-skills](#microsoft--azure-skills)
+- [microsoft/SkillOpt](#microsoft--skillopt)
+- [miqdadbadjuber/anti-slop](#miqdadbadjuber--anti-slop)
 - [mrhy7176/cloudgpu-agent-skills](#mrhy7176--cloudgpu-agent-skills)
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](#muratcankoylan--agent-skills-for-context-engineering)
+- [nanocoai/nanoclaw](#nanocoai--nanoclaw)
 - [Necmttn/ax](#necmttn--ax)
 - [NeoLabHQ/context-engineering-kit](#neolabhq--context-engineering-kit)
 - [neondatabase/agent-skills](#neondatabase--agent-skills)
+- [NevaMind-AI/memU](#nevamind-ai--memu)
+- [nexu-io/open-design](#nexu-io--open-design)
+- [nexu-io/openmotion](#nexu-io--openmotion)
+- [nidhinjs/prompt-master](#nidhinjs--prompt-master)
 - [nowork-studio/NotFair](#nowork-studio--notfair)
 - [NVIDIA/skills](#nvidia--skills)
+- [NVIDIA/SkillSpector](#nvidia--skillspector)
 - [obra/superpowers](#obra--superpowers)
 - [obra/superpowers-lab](#obra--superpowers-lab)
 - [ohad6k/emulo](#ohad6k--emulo)
 - [openai/skills](#openai--skills)
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
+- [OthmanAdi/planning-with-files](#othmanadi--planning-with-files)
+- [paperclipai/paperclip](#paperclipai--paperclip)
+- [pascalorg/editor](#pascalorg--editor)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [Qiuner/birdview](#qiuner--birdview)
 - [redis/agent-skills](#redis--agent-skills)
+- [rehan-remade/universal-modder](#rehan-remade--universal-modder)
 - [replicate/skills](#replicate--skills)
 - [resend/resend-skills](#resend--resend-skills)
+- [Ryze-AI-Adgent/open-seo-mcp-claude-skills](#ryze-ai-adgent--open-seo-mcp-claude-skills)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
 - [serpapi/skills](#serpapi--skills)
 - [skillsforbots/grok-bot-skills](#skillsforbots--grok-bot-skills)
 - [stripe/ai](#stripe--ai)
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
+- [taskade/skills](#taskade--skills)
+- [thedesignproject/agent-skills](#thedesignproject--agent-skills)
+- [thedotmack/claude-mem](#thedotmack--claude-mem)
 - [trailofbits/skills](#trailofbits--skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [unbrowse-ai/unbrowse](#unbrowse-ai--unbrowse)
 - [veniceai/skills](#veniceai--skills)
 - [vercel-labs/skills](#vercel-labs--skills)
+- [virgiliojr94/book-to-skill](#virgiliojr94--book-to-skill)
 - [VoltAgent/skills](#voltagent--skills)
+- [wanshuiyin/Auto-claude-code-research-in-sleep](#wanshuiyin--auto-claude-code-research-in-sleep)
+- [wshobson/agents](#wshobson--agents)
 - [ykdojo/claude-code-tips](#ykdojo--claude-code-tips)
 - [yusufkaraaslan/Skill\_Seekers](#yusufkaraaslan--skill-seekers)
 - [yzfly/Mind-Cloning-Engineering](#yzfly--mind-cloning-engineering)
@@ -99,6 +128,126 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 [Repository](https://github.com/activeloopai/hivemind) · Publisher: [activeloopai](https://github.com/activeloopai) · [Suede listing](https://skills.suedeai.ai/directory/activeloopai/hivemind/)
 
 - **85/100 · B** · [hivemind-memory](https://github.com/activeloopai/hivemind/blob/main/harnesses/claude-code/skills/hivemind-memory/SKILL.md): Global team and org memory powered by Activeloop. [Suede](https://skills.suedeai.ai/directory/activeloopai/hivemind/#hivemind-memory)
+
+<a id="addyosmani--agent-skills"></a>
+
+## addyosmani/agent-skills
+
+[Repository](https://github.com/addyosmani/agent-skills) · Publisher: [addyosmani](https://github.com/addyosmani) · [Suede listing](https://skills.suedeai.ai/directory/addyosmani/agent-skills/)
+
+- **95/100 · A** · [constraint-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/constraint-driven-development/SKILL.md): Establishes a project's quality bar as a written contract and stops agents quietly lowering it. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#constraint-driven-development)
+- **92/100 · A** · [context-engineering](https://github.com/addyosmani/agent-skills/blob/main/skills/context-engineering/SKILL.md): Optimizes agent context setup. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#context-engineering)
+- **92/100 · A** · [using-agent-skills](https://github.com/addyosmani/agent-skills/blob/main/skills/using-agent-skills/SKILL.md): Discovers and invokes agent skills. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#using-agent-skills)
+
+<a id="alibaba--open-code-review"></a>
+
+## alibaba/open-code-review
+
+[Repository](https://github.com/alibaba/open-code-review) · Publisher: [alibaba](https://github.com/alibaba) · [Suede listing](https://skills.suedeai.ai/directory/alibaba/open-code-review/)
+
+- **92/100 · A** · [open-code-review-delegate](https://github.com/alibaba/open-code-review/blob/main/skills/open-code-review-delegate/SKILL.md): Review workspace changes, PRs, commits, or branch comparisons with the host agent's model. [Suede](https://skills.suedeai.ai/directory/alibaba/open-code-review/#open-code-review-delegate)
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **95/100 · A** · [agent-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-designer/SKILL.md): Design multi-agent systems (supervisor, swarm, pipeline) and tool schemas; find bottlenecks in run logs. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#agent-designer)
+- **95/100 · A** · [claude-coach](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/claude-coach/skills/claude-coach/SKILL.md): Use when the user wants to get better at using Claude ('coach me', 'teach me Claude tricks', 'make me a power user'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#claude-coach)
+- **95/100 · A** · [fable-goal](https://github.com/alirezarezvani/claude-skills/blob/main/productivity/fable-goal/skills/fable-goal/SKILL.md): Use when the user wants a /goal prompt rather than the build itself ('/fable-goal', 'turn this into a goal prompt', 'write the prompt that builds X'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#fable-goal)
+- **94/100 · A** · [agent-launcher-orchestrator](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/agent-launcher-orchestrator/SKILL.md): Use when someone wants to build, launch, grade or schedule a Claude Managed Agent in their own Anthropic account ('build me an agent', 'run this nightly'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#agent-launcher-orchestrator)
+- **94/100 · A** · [grade-iterate](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/grade-iterate/SKILL.md): Use when a launched managed agent needs grading against a rubric and improving ('grade my agent', 'is it good enough'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#grade-iterate)
+- **94/100 · A** · [interview](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/interview/SKILL.md): Use when someone has an agent idea to scope before launch ('help me scope an agent'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#interview)
+- **94/100 · A** · [stage-launch](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/stage-launch/SKILL.md): Use when a managed-agent build sheet is ready to launch ('launch it', 'deploy the agent'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#stage-launch)
+- **94/100 · A** · [wrap-up](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/wrap-up/SKILL.md): Use when closing out a launched managed agent ('wrap up', 'what do I own now'). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#wrap-up)
+- **93/100 · A** · [agent-decision-receipts](https://github.com/alirezarezvani/claude-skills/blob/main/ra-qm-team/skills/agent-decision-receipts/SKILL.md): Use when an autonomous agent takes a side-effecting action (deploy, delete, pay, grant access) that may need proving later, or for EU AI Act Art. 12 record-keeping. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#agent-decision-receipts)
+- **93/100 · A** · [agent-harness](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agent-harness/skills/agent-harness/SKILL.md): Use when an agent should drive a goal in one of this repo's domains to a verified close, before starting the work. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#agent-harness)
+- **93/100 · A** · [agent-memory](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agent-memory/skills/agent-memory/SKILL.md): Use when an agent keeps relearning the same correction, CLAUDE.md has grown unreadable, or you need to trace where a remembered rule came from. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#agent-memory)
+- **93/100 · A** · [agent-run-forensics](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-run-forensics/SKILL.md): Use when asked why an agent did something, what a past session or run changed, whether tests really passed, or to verify a session summary. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#agent-run-forensics)
+- **93/100 · A** · [agent-workflow-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-workflow-designer/SKILL.md): Use when architecting a multi-step LLM or agent pipeline, choosing single vs multi-agent, or fixing context bloat and broken handoffs. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#agent-workflow-designer)
+- **93/100 · A** · [agenthub](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/agenthub/SKILL.md): Run several agents on one task in parallel and keep the best result: faster code, copy variants, research angles. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#agenthub)
+- **93/100 · A** · [autoresearch-agent](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/autoresearch-agent/SKILL.md): Make a file measurably better by trial: faster code, smaller bundle, higher pass rate or prompt score. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#autoresearch-agent)
+- **93/100 · A** · [capacity-planner](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/capacity-planner/SKILL.md): Size an ops or support team and plan headcount: Erlang C queue models, utilization risk, hiring order. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#capacity-planner)
+- **93/100 · A** · [chief-ai-officer-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chief-ai-officer-advisor/SKILL.md): Use for AI strategy decisions: API vs fine-tune vs build, EU AI Act or US state risk classification, when self-hosting pays off, or AI hiring order. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#chief-ai-officer-advisor)
+- **93/100 · A** · [cinematic-shot-prompting](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/cinematic-shot-prompting/SKILL.md): Use when creating camera movement, cinematic angles, or motion prompts for AI video generators like Runway Gen-3, Kling, and Luma. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cinematic-shot-prompting)
+- **93/100 · A** · [coding-agent-rollout](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/coding-agent-rollout/SKILL.md): Roll out Claude Code to a team: shared or managed settings, MCP and plugin approval, layered CLAUDE.md, adoption. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#coding-agent-rollout)
+- **93/100 · A** · [git-worktree-manager](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/git-worktree-manager/SKILL.md): Use when running several branches or agents in parallel on one repo. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#git-worktree-manager)
+- **93/100 · A** · [handoff](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/handoff/skills/handoff/SKILL.md): Compact the current conversation into a handoff document for another agent to pick up, referencing existing artifacts (PRDs, plans, ADRs, issues, commits, diffs) by path or URL instead of duplicating them. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#handoff)
+- **93/100 · A** · [llm-wiki](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/llm-wiki/skills/llm-wiki/SKILL.md): Use when building or maintaining an Obsidian second brain that an LLM keeps up to date, or when ingesting a paper, article or book into it. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#llm-wiki)
+- **93/100 · A** · [mcp-oauth-triage](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/mcp-oauth-triage/SKILL.md): Use when an MCP connector that used to authenticate now fails (tool calls 401 after a good token exchange, breaks after refresh, returns another account's data), before changing code. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#mcp-oauth-triage)
+- **93/100 · A** · [mcp-server-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/mcp-server-builder/SKILL.md): Use when exposing an API as an MCP server or scaffolding a new MCP server in Python or TypeScript, before hand-writing tool wrappers. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#mcp-server-builder)
+- **93/100 · A** · [prompt-engineer-toolkit](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/prompt-engineer-toolkit/SKILL.md): Use when a marketing team's AI prompts need testing, versioning or governance, before shipping a prompt. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#prompt-engineer-toolkit)
+- **93/100 · A** · [senior-ml-engineer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-ml-engineer/SKILL.md): Use for putting ML models or LLM features into production: deployment, MLOps, drift monitoring, RAG pipelines, LLM API cost and retries. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#senior-ml-engineer)
+- **93/100 · A** · [senior-prompt-engineer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-prompt-engineer/SKILL.md): Improve prompts and measure LLM quality: fix inconsistent prompts, build eval sets, score RAG retrieval, check agent tool configs. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#senior-prompt-engineer)
+- **93/100 · A** · [support-ops](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/support-ops/SKILL.md): Use for any customer support operations question - SLA attainment and breaches (first response, resolution, business hours, weekends, tickets about to breach), how many agents to schedule per hour for a phone, chat or email queue and… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#support-ops)
+- **93/100 · A** · [workflow-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/workflow-builder/skills/workflow-builder/SKILL.md): Use when writing or running a Claude Code Workflow-tool script (.js in .claude/workflows/) for fan-out, pipeline, loop or judge-panel sub-agents. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#workflow-builder)
+- **93/100 · A** · [write-a-skill](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/write-a-skill/skills/write-a-skill/SKILL.md): Create new agent skills with proper structure, progressive disclosure, and bundled resources. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#write-a-skill)
+- **92/100 · A** · [agent-protocol](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/agent-protocol/SKILL.md): Use when C-suite advisor agents need to call each other or run a multi-role meeting. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#agent-protocol)
+- **92/100 · A** · [board-meeting](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/board-meeting/SKILL.md): Use for /c-level-agents:boardroom or a strategic question that needs a structured multi-executive deliberation. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#board-meeting)
+- **92/100 · A** · [loop-library](https://github.com/alirezarezvani/claude-skills/blob/main/loop-library/SKILL.md): Discover, find, compare, audit, repair, adapt, and design repeatable AI-agent loops with explicit triggers, actions, verification, stopping conditions, guardrails, and handoffs. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#loop-library)
+- **92/100 · A** · [meta-research](https://github.com/alirezarezvani/claude-skills/blob/main/research/meta-research/skills/meta-research/SKILL.md): Use when a wrong answer is expensive: strategy research, comparing several products or markets, validating a hypothesis with outside data. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#meta-research)
+- **92/100 · A** · [rag-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/rag-architect/SKILL.md): Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#rag-architect)
+- **91/100 · A** · [ai-decision-authority](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/ai-decision-authority/SKILL.md): Use before letting AI or an agent act on a marketing or GTM task without human review, or when writing an AI review policy. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#ai-decision-authority)
+- **91/100 · A** · [board](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/board/SKILL.md): Use to post or read messages on the AgentHub coordination board between competing agents. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#board)
+- **91/100 · A** · [boardroom](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/boardroom/SKILL.md): Use for /c-level-agents:boardroom, or a decision spanning several executive domains (a pricing change, raise vs cut). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#boardroom)
+- **91/100 · A** · [brief](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/brief/SKILL.md): Use for /c-level-agents:brief, or to frame a strategic question (options, assumptions, success criteria) as a one-page brief before deliberation. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#brief)
+- **91/100 · A** · [c-level-agents](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/c-level-agents/SKILL.md): Use when the founder wants a virtual executive team or a /c-level-agents command. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#c-level-agents)
+- **91/100 · A** · [caio-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/caio-review/SKILL.md): Use for /c-level-agents:caio-review, or to challenge a plan involving AI (no eval set, API vs fine-tune vs self-host, EU AI Act class). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#caio-review)
+- **91/100 · A** · [cco-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cco-review/SKILL.md): Challenge a churn, retention, segment or CS hiring plan. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cco-review)
+- **91/100 · A** · [cdo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cdo-review/SKILL.md): Use for /c-level-agents:cdo-review, or to challenge a plan touching training-data rights, data architecture or data monetization. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cdo-review)
+- **91/100 · A** · [cfo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cfo-review/SKILL.md): Challenge a plan that spends real money: hiring wave, raise, channel budget. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cfo-review)
+- **91/100 · A** · [ciso-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/ciso-review/SKILL.md): Challenge a plan touching customer data, compliance or prod access. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#ciso-review)
+- **91/100 · A** · [cmo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cmo-review/SKILL.md): Use for /c-level-agents:cmo-review, or to challenge positioning, ICP, messaging or channel mix before a launch. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cmo-review)
+- **91/100 · A** · [cpo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cpo-review/SKILL.md): Challenge a roadmap, PMF claim or feature kill. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cpo-review)
+- **91/100 · A** · [cro-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cro-review/SKILL.md): Challenge a forecast, win-rate drop or sales hires. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cro-review)
+- **91/100 · A** · [cross-eval](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cross-eval/SKILL.md): Use for /c-level-agents:cross-eval, or when a high-stakes memo needs independent review by several models before the boardroom. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cross-eval)
+- **91/100 · A** · [cto-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cto-review/SKILL.md): Challenge an architecture bet, 10x scaling plan or rebuild vs buy. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cto-review)
+- **91/100 · A** · [decide](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/decide/SKILL.md): Use for /c-level-agents:decide, or right after the founder approves a boardroom memo, to log it as a durable decision. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#decide)
+- **91/100 · A** · [engineering-advanced-skills](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/engineering-advanced-skills/SKILL.md): Pick the right advanced engineering skill: agents, RAG, MCP, CI/CD, databases, observability, release. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#engineering-advanced-skills)
+- **91/100 · A** · [eval](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/eval/SKILL.md): Rank finished AgentHub agents by metric or judge. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#eval)
+- **91/100 · A** · [execute](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/execute/SKILL.md): Use for /c-level-agents:execute, or to turn an approved decision into a 90-day plan with weekly milestones and owners. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#execute)
+- **91/100 · A** · [founder-mode](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/founder-mode/SKILL.md): Use for /c-level-agents:founder-mode, or any founder strategy question that hasn't been routed yet. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#founder-mode)
+- **91/100 · A** · [freeze](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/freeze/SKILL.md): Use for /c-level-agents:freeze, or to put a cooling-off lock on an irreversible decision made under pressure. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#freeze)
+- **91/100 · A** · [gc-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/gc-review/SKILL.md): Use for /c-level-agents:gc-review, or to challenge a term sheet, customer MSA, IP assignment or regulatory exposure before signing. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#gc-review)
+- **91/100 · A** · [hub-init](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/hub-init/SKILL.md): Use for /hub-init, or to start an AgentHub competition: task, agent count and evaluation criteria. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#hub-init)
+- **91/100 · A** · [hub-run](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/hub-run/SKILL.md): Use for /hub-run, or to run a whole AgentHub competition end to end: init, baseline, spawn, eval and merge. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#hub-run)
+- **91/100 · A** · [hub-status](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/hub-status/SKILL.md): Use for /hub-status, or to check AgentHub agent progress, branches and DAG state. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#hub-status)
+- **91/100 · A** · [llm-cost-optimizer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/llm-cost-optimizer/skills/llm-cost-optimizer/SKILL.md): Use whenever an LLM feature is being built or its costs come up (model choice, prompt caching, token limits, per-feature spend). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#llm-cost-optimizer)
+- **91/100 · A** · [memory-review](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/memory-review/SKILL.md): Review what the agent has learned in auto-memory: what to promote to permanent rules, stale entries to prune, duplicates to merge. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#memory-review)
+- **91/100 · A** · [memory-status](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/memory-status/SKILL.md): Health check of agent auto-memory: line counts, topic files, capacity, stale entries and what to prune. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#memory-status)
+- **91/100 · A** · [office-hours](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/office-hours/SKILL.md): Founder advice after six YC-style questions. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#office-hours)
+- **91/100 · A** · [post-mortem](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/post-mortem/SKILL.md): Use for /c-level-agents:post-mortem, or when a decision hits its 90-day review or kill criteria. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#post-mortem)
+- **91/100 · A** · [prompt-governance](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/prompt-governance/skills/prompt-governance/SKILL.md): Use when prompts run in production and need versioning, a registry, A/B tests, regression checks or an eval pipeline. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#prompt-governance)
+- **91/100 · A** · [self-eval](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/self-eval/SKILL.md): Grade finished work honestly on two axes with a devil's-advocate pass against inflation. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#self-eval)
+- **91/100 · A** · [self-improving-agent](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/self-improving-agent/SKILL.md): Curate what the agent has learned into durable project knowledge. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#self-improving-agent)
+- **91/100 · A** · [setup](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/setup/SKILL.md): Use for /autoresearch-agent:setup, or to start a new autoresearch experiment: target, eval command, metric, direction, evaluator. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#setup)
+- **91/100 · A** · [spawn](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/spawn/SKILL.md): Launch the competing agents in isolated worktrees. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#spawn)
+- **91/100 · A** · [spinning-up-deep-rl](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/spinning-up-deep-rl/skills/spinning-up-deep-rl/SKILL.md): Learn or apply deep reinforcement learning with OpenAI Spinning Up: policy gradients, VPG, PPO, SAC, TD3, DDPG, TRPO. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#spinning-up-deep-rl)
+- **91/100 · A** · [vpe-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/vpe-review/SKILL.md): Challenge a plan on delivery speed, eng hiring, team structure or on-call. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#vpe-review)
+- **86/100 · B** · [agent-regression-evals](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-regression-evals/SKILL.md): Use before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#agent-regression-evals)
+- **86/100 · B** · [memory-engineering](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/memory-engineering/skills/memory-engineering/SKILL.md): Use before adding memory to an agent or when a memory store keeps growing (long context vs RAG vs graph vs agentic memory, what to expire). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#memory-engineering)
+
+<a id="anbeime--skill"></a>
+
+## anbeime/skill
+
+[Repository](https://github.com/anbeime/skill) · Publisher: [anbeime](https://github.com/anbeime) · [Suede listing](https://skills.suedeai.ai/directory/anbeime/skill/)
+
+- **96/100 · A** · [awesome-jev](https://github.com/anbeime/skill/blob/main/skills/awesome-jev/awesome-jev/SKILL.md): Find and compare JEV-related GitHub projects for a user's task, language or agent workflow using the curated Awesome JEV catalogue and scenario references. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#awesome-jev)
+- **94/100 · A** · [layout-library-importer](https://github.com/anbeime/skill/blob/main/skills/handraw-style/handraw-style/skills/layout-library-importer/SKILL.md): Add a supplied layout image and bilingual layout prompt to the local handdraw-style layout library and gallery. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#layout-library-importer)
+- **93/100 · A** · [caveman-discover](https://github.com/anbeime/skill/blob/main/skills/caveman/skills/caveman-discover/SKILL.md): Find and label every LLM workflow in the repository so Caveman Cloud groups spend by workflow instead of one bucket. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#caveman-discover) · License: Multiple license files; review terms (review terms)
+- **93/100 · A** · [caveman-setup](https://github.com/anbeime/skill/blob/main/skills/caveman/skills/caveman-setup/SKILL.md): Wire a repository through the Caveman Cloud gateway so every LLM request is measured, with no behavior change. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#caveman-setup) · License: Multiple license files; review terms (review terms)
+- **91/100 · A** · [caveman-evidence-review](https://github.com/anbeime/skill/blob/main/skills/caveman/skills/caveman-evidence-review/SKILL.md): Read-only review of Caveman Cloud evidence: cost, Cave Score, workflows, traces, latency, errors, routing, savings. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#caveman-evidence-review) · License: Multiple license files; review terms (review terms)
+- **91/100 · A** · [caveman-learn](https://github.com/anbeime/skill/blob/main/skills/caveman/skills/caveman-learn/SKILL.md): Act on a Caveman learn report - review the ranked token sinks, apply cost-lowering fixes with per-edit consent, and report what those fixes returned. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#caveman-learn) · License: Multiple license files; review terms (review terms)
+- **91/100 · A** · [dispatching-parallel-agents](https://github.com/anbeime/skill/blob/main/skills/superpowers/skills/dispatching-parallel-agents/SKILL.md): Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#dispatching-parallel-agents)
+- **91/100 · A** · [ledger-tasks-yylo](https://github.com/anbeime/skill/blob/main/skills/ledger-tasks-yylo/SKILL.md): Drive multi-step coding-agent work through a git-native Kanban/task ledger. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#ledger-tasks-yylo) · License: CC-BY-NC-4.0 (review terms)
+- **88/100 · B** · [distilly](https://github.com/anbeime/skill/blob/main/skills/distilly/SKILL.md): Set up the owner profile so a personal agent knows who it works for (first-run setup, "get to know me"), or distill colleague, relationship, or celebrity source material into reusable Person Profiles for agents. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#distilly)
+- **84/100 · B** · [cli-anything-browser](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-browser/SKILL.md): Browser automation CLI using DOMShell MCP server. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-browser)
+- **84/100 · B** · [cli-anything-ollama](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-ollama/SKILL.md): Command-line interface for Ollama - Local LLM inference and model management via Ollama REST API. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-ollama)
+- **84/100 · B** · [cli-anything-safari](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-safari/SKILL.md): Safari browser automation CLI on macOS via safari-mcp. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-safari)
+- **84/100 · B** · [cli-hub-meta-skill](https://github.com/anbeime/skill/blob/main/skills/cli-anything/cli-hub-meta-skill/SKILL.md): Discover agent-native CLIs for professional software. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-hub-meta-skill)
+- **84/100 · B** · [ontoly-software-graph](https://github.com/anbeime/skill/blob/main/skills/ontoly-software-graph/SKILL.md): Use Ontoly's deterministic Software Graph and MCP capabilities for architecture review, request tracing, dependency analysis, configuration lookup, and impact analysis before falling back to source-file search. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#ontoly-software-graph) · License: CC-BY-NC-4.0 (review terms)
 
 <a id="andrewsiah--agentswarm-work-skill"></a>
 
@@ -206,6 +355,17 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **92/100 · A** · [webmcp-gen](https://github.com/browserbase/skills/blob/main/skills/webmcp-gen/SKILL.md): Create, compile, and validate site-specific WebMCP init scripts from a target URL and desired tool capability. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/#webmcp-gen)
 - **91/100 · A** · [safe-browser](https://github.com/browserbase/skills/blob/main/skills/safe-browser/SKILL.md): Builds constrained-browser agents whose safe\_browser tool enforces a domain allowlist, so an agent can browse without raw browser, shell, or CDP access. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/safe-browser/)
 
+<a id="cherryhq--cherry-studio"></a>
+
+## CherryHQ/cherry-studio
+
+[Repository](https://github.com/CherryHQ/cherry-studio) · Publisher: [CherryHQ](https://github.com/CherryHQ) · [Suede listing](https://skills.suedeai.ai/directory/cherryhq/cherry-studio/)
+
+- **91/100 · A** · [code-mate-hermes](https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-hermes/SKILL.md): Run Hermes Agent non-interactively for local coding tasks. [Suede](https://skills.suedeai.ai/directory/cherryhq/cherry-studio/#code-mate-hermes)
+- **91/100 · A** · [code-mate-openclaw](https://github.com/CherryHQ/cherry-studio/blob/main/resources/code-cli-skills/code-mate-openclaw/SKILL.md): Run the local OpenClaw agent non-interactively. [Suede](https://skills.suedeai.ai/directory/cherryhq/cherry-studio/#code-mate-openclaw)
+- **91/100 · A** · [find-skills](https://github.com/CherryHQ/cherry-studio/blob/main/resources/skills/find-skills/SKILL.md): Find and install agent skills when the user asks for a capability that may already exist as a skill. [Suede](https://skills.suedeai.ai/directory/cherryhq/cherry-studio/#find-skills)
+- **85/100 · B** · [cherry-tool-guide](https://github.com/CherryHQ/cherry-studio/blob/main/resources/skills/cherry-tool-guide/SKILL.md): Cherry tool routing: bun, uv, rg, knowledge, memory, schedules, skills, MCP, web. [Suede](https://skills.suedeai.ai/directory/cherryhq/cherry-studio/#cherry-tool-guide)
+
 <a id="cloudflare--skills"></a>
 
 ## cloudflare/skills
@@ -213,6 +373,21 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 [Repository](https://github.com/cloudflare/skills) · Publisher: [cloudflare](https://github.com/cloudflare) · [Suede listing](https://skills.suedeai.ai/directory/cloudflare/skills/)
 
 - **85/100 · B** · [agents-sdk](https://github.com/cloudflare/skills/blob/main/skills/agents-sdk/SKILL.md): Build, debug, or review Cloudflare Agents SDK applications using the agents package. [Suede](https://skills.suedeai.ai/directory/cloudflare/skills/#agents-sdk)
+
+<a id="code-yeongyu--oh-my-openagent"></a>
+
+## code-yeongyu/oh-my-openagent
+
+[Repository](https://github.com/code-yeongyu/oh-my-openagent) · Publisher: [code-yeongyu](https://github.com/code-yeongyu) · [Suede listing](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/)
+
+- **95/100 · A** · [lsp-setup](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/shared-skills/skills/lsp-setup/SKILL.md): Configures a language server so editor/agent tooling (diagnostics, go-to-definition, references, rename) works. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#lsp-setup) · License: See LICENSE file (review terms)
+- **93/100 · A** · [coding-agent-sessions](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/shared-skills/skills/coding-agent-sessions/SKILL.md): Finds, reads, and reconstructs coding-agent sessions across Codex, Claude, OpenCode, OMO/Senpi, agy (Antigravity), omo-harness threads from the fap-drivers skill (agy, Claude Agent SDK, Codex app-server, omp, omo children) and 20 other… [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#coding-agent-sessions) · License: See LICENSE file (review terms)
+- **93/100 · A** · [omo-relay](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/omo-senpi/skills/omo-relay/SKILL.md): Works on the account's other devices through omo's built-in relay from a js eval cell: run a command or a long job on another machine, read, write, edit or search its files, copy a directory tree to or from it, and run one operation on… [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#omo-relay) · License: See LICENSE file (review terms)
+- **92/100 · A** · [mass-ulw](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/omo-senpi/skills/mass-ulw/SKILL.md): Drives dependency-ordered child work through the native workflow tool: a graph sized to the request, one run per phase, with retry/amend/send recovery, plus a library that stores a definition once and re-runs it by name. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#mass-ulw) · License: See LICENSE file (review terms)
+- **91/100 · A** · [hyperplan](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/omo-senpi/skills/hyperplan/SKILL.md): Adversarial multi-agent planning: a hostile team cross-critiques a plan before it is formalized. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#hyperplan) · License: See LICENSE file (review terms)
+- **91/100 · A** · [init-deep](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/omo-senpi/skills/init-deep/SKILL.md): Initializes a hierarchical AGENTS.md knowledge base for a project. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#init-deep) · License: See LICENSE file (review terms)
+- **84/100 · B** · [eval-integrity](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/shared-skills/skills/eval-integrity/SKILL.md): Assess integrity of an eval, benchmark, metric, A/B test, holdout, LLM-judge, or user-study claim when the question is whether measurement, comparison, or evidence is independent and trustworthy. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#eval-integrity) · License: See LICENSE file (review terms)
+- **83/100 · B** · [teammode](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/omo-codex/plugin/components/teammode/skills/teammode/SKILL.md): Codex-only team orchestration: run a named team of cooperating Codex workers with durable, script-managed state. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#teammode) · License: See LICENSE file (review terms)
 
 <a id="composiohq--skills"></a>
 
@@ -230,6 +405,119 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 
 - **92/100 · A** · [orca-replay](https://github.com/Continuum-AI-Corp/OrcaReplay/blob/main/skills/orca-replay/SKILL.md): Answers questions about a past agent run from its recording rather than memory, and replays or forks that run. [Suede](https://skills.suedeai.ai/directory/continuum-ai-corp/orcareplay/orca-replay/)
 
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **94/100 · A** · [doordash-order-ledger](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/doordash/doordash-order-ledger/SKILL.md): Accountability layer for agent-driven DoorDash ordering. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#doordash-order-ledger)
+- **94/100 · A** · [nowait](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/nowait/SKILL.md): Implements the NOWAIT technique for efficient reasoning in R1-style LLMs. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#nowait)
+- **93/100 · A** · [academy-guide](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/academy-guide/SKILL.md): Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#academy-guide)
+- **93/100 · A** · [agent-development](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/agent-development/SKILL.md): Use when someone asks to create, add or write a Claude Code agent or subagent (.claude/agents/, ~/.claude/agents/ or a plugin's agents/), to split work into specialist agents, to review or trim an existing set of agents, or asks how… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agent-development)
+- **93/100 · A** · [agent-management](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-maestro/agent-management/SKILL.md): Create, manage, and orchestrate AI agents using the AI Maestro CLI. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agent-management)
+- **93/100 · A** · [agent-messaging](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-maestro/agent-messaging/SKILL.md): Send and receive cryptographically signed messages between AI agents using the Agent Messaging Protocol (AMP). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agent-messaging)
+- **93/100 · A** · [ai-wrapper-product](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/ai-wrapper-product/SKILL.md): Expert in building products that wrap AI APIs (OpenAI, Anthropic, etc.) into focused tools people will pay for. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#ai-wrapper-product)
+- **93/100 · A** · [cma-orphaned-resources](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/cma-orphaned-resources/SKILL.md): Find orphaned resources in a Claude Managed Agents (CMA) account: audit it for orphaned and unused agents, environments, sessions, files, vaults and skills, and write a Markdown report. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#cma-orphaned-resources)
+- **93/100 · A** · [context-architecture](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/context-architecture/SKILL.md): Audit a codebase and bind every claim it makes about itself to a mechanism that fails when the claim stops being true, so it is legible to people and AI agents. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#context-architecture)
+- **93/100 · A** · [mcp-builder](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/mcp-builder/SKILL.md): Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#mcp-builder)
+- **93/100 · A** · [npm-supply-chain-check](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/npm-supply-chain-check/SKILL.md): Check whether an npm package is safe to install before adding or upgrading it — known malware, vulnerabilities for the exact version, recent publisher or maintainer changes (the account-takeover pattern behind ua-parser-js, event-stream… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#npm-supply-chain-check)
+- **93/100 · A** · [pufferlib](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/pufferlib/SKILL.md): This skill should be used when working with reinforcement learning tasks including high-performance RL training, custom environment development, vectorized parallel simulation, multi-agent systems, or integration with existing RL… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pufferlib)
+- **93/100 · A** · [senior-ml-engineer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/senior-ml-engineer/SKILL.md): World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML systems. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#senior-ml-engineer)
+- **93/100 · A** · [senior-prompt-engineer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/senior-prompt-engineer/SKILL.md): World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs, and AI product development. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#senior-prompt-engineer)
+- **93/100 · A** · [stable-baselines3](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/stable-baselines3/SKILL.md): Use this skill for reinforcement learning tasks including training RL agents (PPO, SAC, DQN, TD3, DDPG, A2C, etc.), creating custom Gym environments, implementing callbacks for monitoring and control, using vectorized environments for… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#stable-baselines3)
+- **93/100 · A** · [system-prompt-defense-audit](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/system-prompt-defense-audit/SKILL.md): Audit a system prompt, agent instructions file or MCP tool descriptions for missing prompt-injection defenses before they ship, using the open-source UltraProbe CLI (MIT, zero dependencies, no API key; the scan itself makes no network… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#system-prompt-defense-audit)
+- **93/100 · A** · [workorai](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/career/workorai/SKILL.md): WorkorAI talent marketplace skill: candidate job search and employer hiring with white-box match explanations via the WorkorAI MCP server (https://workorai.com/mcp). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#workorai)
+- **92/100 · A** · [agents-autogpt](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/agents-autogpt/SKILL.md): Autonomous AI agent platform for building and deploying continuous agents. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agents-autogpt)
+- **92/100 · A** · [agents-crewai](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/agents-crewai/SKILL.md): Multi-agent orchestration framework for autonomous AI collaboration. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agents-crewai)
+- **92/100 · A** · [agents-langchain](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/agents-langchain/SKILL.md): Framework for building LLM-powered applications with agents, chains, and RAG. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agents-langchain)
+- **92/100 · A** · [claude-opus-4-5-migration](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/claude-opus-4-5-migration/SKILL.md): Migrate prompts and code from Claude Sonnet 4.0, Sonnet 4.5, or Opus 4.1 to Opus 4.5. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#claude-opus-4-5-migration)
+- **92/100 · A** · [data-processing-ray-data](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/data-processing-ray-data/SKILL.md): Scalable data processing for ML workloads. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#data-processing-ray-data)
+- **92/100 · A** · [denario](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/denario/SKILL.md): Multiagent AI system for scientific research assistance that automates research workflows from data analysis to publication. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#denario)
+- **92/100 · A** · [emerging-techniques-model-pruning](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/emerging-techniques-model-pruning/SKILL.md): Reduce LLM size and accelerate inference using pruning techniques like Wanda and SparseGPT. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#emerging-techniques-model-pruning)
+- **92/100 · A** · [emerging-techniques-speculative-decoding](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/emerging-techniques-speculative-decoding/SKILL.md): Accelerate LLM inference using speculative decoding, Medusa multiple heads, and lookahead decoding techniques. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#emerging-techniques-speculative-decoding)
+- **92/100 · A** · [fastmcp-server](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/fastmcp-server/SKILL.md): Complete guide for building MCP servers with FastMCP 3.0 - tools, resources, authentication, providers, middleware, and deployment. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#fastmcp-server)
+- **92/100 · A** · [fine-tuning-peft](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/fine-tuning-peft/SKILL.md): Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#fine-tuning-peft)
+- **92/100 · A** · [gepetto](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/gepetto/SKILL.md): Creates detailed, sectionized implementation plans through research, stakeholder interviews, and multi-LLM review. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#gepetto)
+- **92/100 · A** · [inference-serving-llama-cpp](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/inference-serving-llama-cpp/SKILL.md): Runs LLM inference on CPU, Apple Silicon, and consumer GPUs without NVIDIA hardware. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#inference-serving-llama-cpp)
+- **92/100 · A** · [inference-serving-sglang](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/inference-serving-sglang/SKILL.md): Fast structured generation and serving for LLMs with RadixAttention prefix caching. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#inference-serving-sglang)
+- **92/100 · A** · [inference-serving-tensorrt-llm](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/inference-serving-tensorrt-llm/SKILL.md): Optimizes LLM inference with NVIDIA TensorRT for maximum throughput and lowest latency. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#inference-serving-tensorrt-llm)
+- **92/100 · A** · [inference-serving-vllm](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/inference-serving-vllm/SKILL.md): Serves LLMs with high throughput using vLLM's PagedAttention and continuous batching. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#inference-serving-vllm)
+- **92/100 · A** · [model-architecture-litgpt](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/model-architecture-litgpt/SKILL.md): Implements and trains LLMs using Lightning AI's LitGPT with 20+ pretrained architectures (Llama, Gemma, Phi, Qwen, Mistral). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#model-architecture-litgpt)
+- **92/100 · A** · [model-architecture-torchtitan](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/model-architecture-torchtitan/SKILL.md): Provides PyTorch-native distributed LLM pretraining using torchtitan with 4D parallelism (FSDP2, TP, PP, CP). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#model-architecture-torchtitan)
+- **92/100 · A** · [optimization-awq](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/optimization-awq/SKILL.md): Activation-aware weight quantization for 4-bit LLM compression with 3x speedup and minimal accuracy loss. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#optimization-awq)
+- **92/100 · A** · [optimization-bitsandbytes](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/optimization-bitsandbytes/SKILL.md): Quantizes LLMs to 8-bit or 4-bit for 50-75% memory reduction with minimal accuracy loss. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#optimization-bitsandbytes)
+- **92/100 · A** · [optimization-flash-attention](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/optimization-flash-attention/SKILL.md): Optimizes transformer attention with Flash Attention for 2-4x speedup and 10-20x memory reduction. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#optimization-flash-attention)
+- **92/100 · A** · [optimization-gptq](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/optimization-gptq/SKILL.md): Post-training 4-bit quantization for LLMs with minimal accuracy loss. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#optimization-gptq)
+- **92/100 · A** · [parallel-agents](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/parallel-agents/SKILL.md): Multi-agent orchestration patterns. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#parallel-agents)
+- **92/100 · A** · [post-training-miles](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/post-training-miles/SKILL.md): Provides guidance for enterprise-grade RL training using miles, a production-ready fork of slime. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#post-training-miles)
+- **92/100 · A** · [post-training-simpo](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/post-training-simpo/SKILL.md): Simple Preference Optimization for LLM alignment. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#post-training-simpo)
+- **92/100 · A** · [post-training-slime](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/post-training-slime/SKILL.md): Provides guidance for LLM post-training with RL using slime, a Megatron+SGLang framework. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#post-training-slime)
+- **92/100 · A** · [post-training-trl-fine-tuning](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/SKILL.md): Fine-tune LLMs using reinforcement learning with TRL - SFT for instruction tuning, DPO for preference alignment, PPO/GRPO for reward optimization, and reward model training. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#post-training-trl-fine-tuning)
+- **92/100 · A** · [post-training-verl](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/post-training-verl/SKILL.md): Provides guidance for training LLMs with reinforcement learning using verl (Volcano Engine RL). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#post-training-verl)
+- **92/100 · A** · [rag-chroma](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/rag-chroma/SKILL.md): Open-source embedding database for AI applications. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#rag-chroma)
+- **92/100 · A** · [rag-faiss](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/rag-faiss/SKILL.md): Facebook's library for efficient similarity search and clustering of dense vectors. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#rag-faiss)
+- **92/100 · A** · [rag-pinecone](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/rag-pinecone/SKILL.md): Managed vector database for production AI applications. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#rag-pinecone)
+- **92/100 · A** · [rag-qdrant](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/rag-qdrant/SKILL.md): High-performance vector similarity search engine for RAG and semantic search. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#rag-qdrant)
+- **92/100 · A** · [rag-sentence-transformers](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/rag-sentence-transformers/SKILL.md): Framework for state-of-the-art sentence, text, and image embeddings. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#rag-sentence-transformers)
+- **92/100 · A** · [skill-over-mcp](https://github.com/davila7/claude-code-templates/blob/main/cloudflare-workers/mcp/skills/skill-over-mcp/SKILL.md): Build an MCP server that serves skills (Skills over MCP, extension io.modelcontextprotocol/skills) with the official TypeScript SDK. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#skill-over-mcp)
+- **91/100 · A** · [agent-evaluation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/agent-evaluation/SKILL.md): Testing and benchmarking LLM agents including behavioral testing, capability assessment, reliability metrics, and production monitoring—where even top agents achieve less than 50% on real-world benchmarks Use when: agent testing, agent… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agent-evaluation)
+- **91/100 · A** · [ai-agents-architect](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/ai-agents-architect/SKILL.md): Expert in designing and building autonomous AI agents. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#ai-agents-architect)
+- **91/100 · A** · [ai-directory-submitter](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/ai-directory-submitter/SKILL.md): Lists an AI product on free AI directories, launch sites and MCP or agent directories, one at a time, from FalcoScan's checked list of free directories, and keeps a record of each submission. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#ai-directory-submitter)
+- **91/100 · A** · [ai-product](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/ai-product/SKILL.md): Every product will be AI-powered. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#ai-product)
+- **91/100 · A** · [computer-use-agents](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/computer-use-agents/SKILL.md): Build AI agents that interact with computers like humans do - viewing screens, moving cursors, clicking buttons, and typing text. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#computer-use-agents)
+- **91/100 · A** · [context-window-management](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/context-window-management/SKILL.md): Strategies for managing LLM context windows including summarization, trimming, routing, and avoiding context rot Use when: context window, token limit, context management, context engineering, long context. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#context-window-management)
+- **91/100 · A** · [conversation-memory](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/conversation-memory/SKILL.md): Persistent memory systems for LLM conversations including short-term, long-term, and entity-based memory Use when: conversation memory, remember, memory persistence, long-term memory, chat history. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#conversation-memory)
+- **91/100 · A** · [crewai](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/crewai/SKILL.md): Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#crewai)
+- **91/100 · A** · [curviate](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/curviate/curviate/SKILL.md): Entry point for driving LinkedIn work through the Curviate CLI: which skill answers which task, how to resolve the \`curviate\` binary, the retrieval-mode concept and the flags only four commands accept, and the rule that an agent… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#curviate)
+- **91/100 · A** · [healthcare-job-search](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/career/healthcare-job-search/SKILL.md): Find open US healthcare jobs (nursing, CNA, allied health, therapy, imaging, pharmacy, physicians and more) and the hourly pay employers post, using CareJobs.Now's free MCP server or its public JSON endpoints. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#healthcare-job-search)
+- **91/100 · A** · [internet-court](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/internet-court/SKILL.md): The trust layer for agent-to-agent commerce — natural-language mandates, delegated permissions (ERC-7710), x402 payments, escrow, and dispute resolution as one open, catch-all skill. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#internet-court)
+- **91/100 · A** · [langfuse](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/langfuse/SKILL.md): Expert in Langfuse - the open-source LLM observability platform. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#langfuse)
+- **91/100 · A** · [langgraph](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/langgraph/SKILL.md): Expert in LangGraph - the production-grade framework for building stateful, multi-actor AI applications. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#langgraph)
+- **91/100 · A** · [n8n-mcp-tools-expert](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/n8n/n8n-mcp-tools-expert/SKILL.md): Expert guide for using n8n-mcp MCP tools effectively. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#n8n-mcp-tools-expert)
+- **91/100 · A** · [pricewin-travel-search](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/web-data/pricewin-travel-search/SKILL.md): Search and compare live hotel and flight prices with the PriceWin MCP server, look up one named hotel, inspect OpenTravel direct listings, send a booking request to a partner hotel (no payment; the guest pays at the property), and… [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pricewin-travel-search)
+- **91/100 · A** · [prompt-caching](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/prompt-caching/SKILL.md): Caching strategies for LLM prompts including Anthropic prompt caching, response caching, and CAG (Cache Augmented Generation) Use when: prompt caching, cache prompt, response cache, cag, cache augmented. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#prompt-caching)
+- **91/100 · A** · [prompt-engineer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/prompt-engineer/SKILL.md): Expert in designing effective prompts for LLM-powered applications. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#prompt-engineer)
+- **91/100 · A** · [prompt-engineering](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/prompt-engineering/SKILL.md): Expert guide on prompt engineering patterns, best practices, and optimization techniques. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#prompt-engineering)
+- **91/100 · A** · [prompt-library](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/prompt-library/SKILL.md): Curated collection of high-quality prompts for various use cases. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#prompt-library)
+- **91/100 · A** · [rag-engineer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/rag-engineer/SKILL.md): Expert in building Retrieval-Augmented Generation systems. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#rag-engineer)
+- **91/100 · A** · [rag-implementation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/rag-implementation/SKILL.md): Retrieval-Augmented Generation patterns including chunking, embeddings, vector stores, and retrieval optimization Use when: rag, retrieval augmented, vector search, embeddings, semantic search. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#rag-implementation)
+- **91/100 · A** · [rag-milvus](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/rag-milvus/SKILL.md): Builds and evaluates persistent document retrieval with Milvus and Milvus Lite. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#rag-milvus)
+- **91/100 · A** · [rote](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/rote/SKILL.md): Compile a proven agent skill (a SKILL.md plus references) into a deterministic pipeline that runs without an LLM in the loop, then serve it back to Claude as an MCP tool. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#rote)
+- **91/100 · A** · [voice-ai-development](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/voice-ai-development/SKILL.md): Expert in building voice AI applications - from real-time voice agents to voice-enabled apps. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#voice-ai-development)
+- **91/100 · A** · [witness](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/witness/SKILL.md): Proves that a coding task is actually complete instead of only claimed. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#witness)
+- **88/100 · B** · [session-handoff](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/session-handoff/SKILL.md): Creates comprehensive handoff documents for seamless AI agent session transfers. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#session-handoff)
+- **87/100 · B** · [zapier-workflows](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/zapier-workflows/SKILL.md): Manage and trigger pre-built Zapier workflows and MCP tool orchestration. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#zapier-workflows)
+- **86/100 · B** · [claude-code-guide](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/claude-code-guide/SKILL.md): Master guide for using Claude Code effectively. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#claude-code-guide)
+- **86/100 · B** · [paywall-upgrade-cro](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/paywall-upgrade-cro/SKILL.md): When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#paywall-upgrade-cro)
+- **86/100 · B** · [prompt-engineering-patterns](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/prompt-engineering-patterns/SKILL.md): Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controllability. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#prompt-engineering-patterns)
+- **85/100 · B** · [agents-llamaindex](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/agents-llamaindex/SKILL.md): Data framework for building LLM applications with RAG. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agents-llamaindex)
+- **85/100 · B** · [app-builder](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/business-marketing/app-builder/SKILL.md): Main application building orchestrator. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#app-builder)
+- **85/100 · B** · [dependency-updater](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/dependency-updater/SKILL.md): Smart dependency management for any language. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#dependency-updater)
+- **85/100 · B** · [emerging-techniques-long-context](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/emerging-techniques-long-context/SKILL.md): Extend context windows of transformer models using RoPE, YaRN, ALiBi, and position interpolation techniques. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#emerging-techniques-long-context)
+- **85/100 · B** · [emerging-techniques-moe-training](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/emerging-techniques-moe-training/SKILL.md): Train Mixture of Experts (MoE) models using DeepSpeed or HuggingFace. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#emerging-techniques-moe-training)
+- **85/100 · B** · [fine-tuning-axolotl](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/fine-tuning-axolotl/SKILL.md): Expert guidance for fine-tuning LLMs with Axolotl - YAML configs, 100+ models, LoRA/QLoRA, DPO/KTO/ORPO/GRPO, multimodal support [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#fine-tuning-axolotl)
+- **85/100 · B** · [fine-tuning-llama-factory](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/fine-tuning-llama-factory/SKILL.md): Expert guidance for fine-tuning LLMs with LLaMA-Factory - WebUI no-code, 100+ models, 2/3/4/5/6/8-bit QLoRA, multimodal support [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#fine-tuning-llama-factory)
+- **85/100 · B** · [fine-tuning-unsloth](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/fine-tuning-unsloth/SKILL.md): Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#fine-tuning-unsloth)
+- **85/100 · B** · [model-architecture-rwkv](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/model-architecture-rwkv/SKILL.md): RNN+Transformer hybrid with O(n) inference. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#model-architecture-rwkv)
+- **84/100 · B** · [agent-manager-skill](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/agent-manager-skill/SKILL.md): Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) with cron-friendly scheduling. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agent-manager-skill)
+- **84/100 · B** · [agent-md-refactor](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/agent-md-refactor/SKILL.md): Refactor bloated AGENTS.md, CLAUDE.md, or similar agent instruction files to follow progressive disclosure principles. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agent-md-refactor)
+- **84/100 · B** · [agent-memory-mcp](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/agent-memory-mcp/SKILL.md): A hybrid memory system that provides persistent, searchable knowledge management for AI agents (Architecture, Patterns, Decisions). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agent-memory-mcp)
+- **84/100 · B** · [agent-memory-systems](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/agent-memory-systems/SKILL.md): Memory is the cornerstone of intelligent agents. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agent-memory-systems)
+- **84/100 · B** · [agent-tool-builder](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/agent-tool-builder/SKILL.md): Tools are how AI agents interact with the world. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#agent-tool-builder)
+- **84/100 · B** · [autonomous-agent-patterns](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/autonomous-agent-patterns/SKILL.md): Design patterns for building autonomous coding agents. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#autonomous-agent-patterns)
+- **84/100 · B** · [autonomous-agents](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/autonomous-agents/SKILL.md): Autonomous agents are AI systems that can independently decompose goals, plan actions, execute tools, and self-correct without constant human guidance. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#autonomous-agents)
+- **84/100 · B** · [eval-genius](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/eval-genius/SKILL.md): Decide whether an AI/LLM/agent/retrieval system needs an eval, where it fits in the dev process, which one to run, and how to read the result; then design, gate, judge, and defend it. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#eval-genius)
+- **84/100 · B** · [gh-address-comments](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/gh-address-comments/SKILL.md): Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#gh-address-comments)
+- **84/100 · B** · [linear-automation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/linear-automation/SKILL.md): Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#linear-automation)
+- **84/100 · B** · [llm-app-patterns](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/llm-app-patterns/SKILL.md): Production-ready patterns for building LLM applications. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#llm-app-patterns)
+- **84/100 · B** · [llm-evaluation](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/llm-evaluation/SKILL.md): Master comprehensive evaluation strategies for LLM applications, from automated metrics to human evaluation and A/B testing. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#llm-evaluation)
+- **84/100 · B** · [llm-ops](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/llm-ops/SKILL.md): LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de qualidade e arquiteturas de IA para producao. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#llm-ops)
+- **84/100 · B** · [pydantic-ai](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/pydantic-ai/SKILL.md): Build production-ready AI agents with PydanticAI — type-safe tool use, structured outputs, dependency injection, and multi-model support. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#pydantic-ai)
+- **84/100 · B** · [safety-alignment-nemo-guardrails](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails/SKILL.md): NVIDIA's runtime safety framework for LLM applications. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#safety-alignment-nemo-guardrails)
+- **84/100 · B** · [voice-agents](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/voice-agents/SKILL.md): Voice agents represent the frontier of AI interaction - humans speaking naturally with AI systems. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#voice-agents)
+- **84/100 · B** · [zod-validation-expert](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/web-development/zod-validation-expert/SKILL.md): Expert in Zod — TypeScript-first schema validation. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#zod-validation-expert)
+
 <a id="deanpeters--product-manager-skills"></a>
 
 ## deanpeters/Product-Manager-Skills
@@ -241,6 +529,14 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **91/100 · A** · [skill-authoring-workflow](https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/skill-authoring-workflow/SKILL.md): Turn raw PM content into a compliant, publish-ready skill. [Suede](https://skills.suedeai.ai/directory/deanpeters/product-manager-skills/#skill-authoring-workflow) · License: CC-BY-NC-SA-4.0 (review terms)
 - **84/100 · B** · [agent-orchestration-advisor](https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/agent-orchestration-advisor/SKILL.md): Design multi-agent AI workflows with clear boundaries, handoffs, and monitoring. [Suede](https://skills.suedeai.ai/directory/deanpeters/product-manager-skills/#agent-orchestration-advisor) · License: CC-BY-NC-SA-4.0 (review terms)
 - **84/100 · B** · [context-engineering-advisor](https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/context-engineering-advisor/SKILL.md): Diagnose context stuffing vs. context engineering. [Suede](https://skills.suedeai.ai/directory/deanpeters/product-manager-skills/#context-engineering-advisor) · License: CC-BY-NC-SA-4.0 (review terms)
+
+<a id="eigent-ai--eigent"></a>
+
+## eigent-ai/eigent
+
+[Repository](https://github.com/eigent-ai/eigent) · Publisher: [eigent-ai](https://github.com/eigent-ai) · [Suede listing](https://skills.suedeai.ai/directory/eigent-ai/eigent/)
+
+- **93/100 · A** · [skill-creator](https://github.com/eigent-ai/eigent/blob/main/resources/example-skills/skill-creator/SKILL.md): Guide for creating effective skills. [Suede](https://skills.suedeai.ai/directory/eigent-ai/eigent/#skill-creator)
 
 <a id="fal-ai-community--skills"></a>
 
@@ -501,6 +797,31 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **88/100 · B** · [stable-baselines3](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/stable-baselines3/SKILL.md): Trains and evaluates single-agent reinforcement learning with Stable Baselines3 (PPO, SAC, DQN, TD3, DDPG, A2C), Gymnasium custom environments, vectorized rollouts, callbacks, and checkpoint normalization. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#stable-baselines3)
 - **88/100 · B** · [timesfm-forecasting](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/timesfm-forecasting/SKILL.md): Performs zero-shot time-series forecasting with Google's TimesFM, including regular-grid CSV preparation, quantile forecasts, XReg covariates, and held-out evaluation. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#timesfm-forecasting)
 
+<a id="k-dense-ai--scientific-agent-skills"></a>
+
+## K-Dense-AI/scientific-agent-skills
+
+[Repository](https://github.com/K-Dense-AI/scientific-agent-skills) · Publisher: [K-Dense-AI](https://github.com/K-Dense-AI) · [Suede listing](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/)
+
+- **98/100 · A** · [hypogenic](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/hypogenic/SKILL.md): Plans and audits use of ChicagoHAI HypoGeniC/HypoRefine for LLM-assisted hypothesis generation from labeled text datasets. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#hypogenic)
+- **98/100 · A** · [ncats-arax](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/ncats-arax/SKILL.md): Queries the NCATS Translator ARAX production API for bounded, typed, provenance-rich one-hop and endpoint-pinned two-hop biomedical knowledge-graph relationships. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#ncats-arax)
+- **95/100 · A** · [autoskill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/autoskill/SKILL.md): Analyzes user-requested Screenpipe history windows to detect repeated research workflows, match existing scientific skills, and stage new skill drafts or composition recipes for review. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#autoskill)
+- **95/100 · A** · [pymc](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pymc/SKILL.md): Builds and checks Bayesian models with PyMC, including hierarchical models, NUTS MCMC, variational inference, mutable-data predictions, posterior predictive checks, diagnostics, and PSIS-LOO model comparison. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#pymc)
+- **94/100 · A** · [13c-metabolic-flux](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/13c-metabolic-flux/SKILL.md): Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated atom maps, mfapy isotope simulation, constrained multistart fitting, and flux-profile diagnostics. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#13c-metabolic-flux)
+- **94/100 · A** · [cellxgene-census](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/cellxgene-census/SKILL.md): Queries the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#cellxgene-census)
+- **94/100 · A** · [transformers](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/transformers/SKILL.md): Hugging Face Transformers for loading Hub models, running pipeline inference, text generation, and Trainer fine-tuning on NLP, vision, audio, and multimodal tasks. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#transformers)
+- **93/100 · A** · [pi-agent](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pi-agent/SKILL.md): Builds with and operates Pi, the minimal terminal coding harness. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#pi-agent)
+- **88/100 · B** · [arbor](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/arbor/SKILL.md): Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable evaluators, including model training, agent harnesses, data synthesis and benchmark optimization. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#arbor)
+- **88/100 · B** · [etetoolkit](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/etetoolkit/SKILL.md): Analyzes, manipulates, compares, annotates, and visualizes phylogenetic or other hierarchical trees with ETE 4. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#etetoolkit)
+- **88/100 · B** · [protocolsio-integration](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/protocolsio-integration/SKILL.md): Reads, validates, and safely exports protocols.io data with current official REST/MCP contracts, or creates non-executing mutation plans. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#protocolsio-integration)
+- **88/100 · B** · [stable-baselines3](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/stable-baselines3/SKILL.md): Trains and evaluates single-agent reinforcement learning with Stable Baselines3 (PPO, SAC, DQN, TD3, DDPG, A2C), Gymnasium custom environments, vectorized rollouts, callbacks, and checkpoint normalization. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#stable-baselines3)
+- **87/100 · B** · [esm](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/esm/SKILL.md): Uses the Biohub esm Python SDK for ESM3 protein generation, ESMC embeddings, and ESMFold2 all-atom folding. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#esm)
+- **87/100 · B** · [markitdown](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/markitdown/SKILL.md): Converts heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#markitdown)
+- **87/100 · B** · [molfeat](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/molfeat/SKILL.md): Featurizes small molecules with Molfeat for QSAR/QSPR, chemical similarity, virtual screening, and molecular ML. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#molfeat)
+- **87/100 · B** · [waypoint-bio](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/waypoint-bio/SKILL.md): Supports work with Outpost Bio's open microbiome foundation models - the Waypoint checkpoints (Waypoint-6m, Waypoint-45m, Waypoint-170m), the Atlas pretraining corpus, the Compass eight-task benchmark, or the \`waypoint\` CLI from the… [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#waypoint-bio)
+- **86/100 · B** · [folklore-variant-evidence](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/folklore-variant-evidence/SKILL.md): Retrieves ClinGen gene-disease validity assertions for a public gene or disease, and reviews source-linked public evidence and literature for one supported GRCh38 germline nuclear SNV or simple indel through Folklore Clinical Variant… [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#folklore-variant-evidence)
+- **86/100 · B** · [umap-learn](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/umap-learn/SKILL.md): Applies UMAP-learn to nonlinear dimensionality reduction, 2D/3D embeddings, clustering preprocessing, supervised or semi-supervised UMAP, DensMAP, AlignedUMAP, and Parametric UMAP workflows. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/scientific-agent-skills/#umap-learn)
+
 <a id="k-kolomeitsev--data-structure-protocol"></a>
 
 ## k-kolomeitsev/data-structure-protocol
@@ -508,6 +829,14 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 [Repository](https://github.com/k-kolomeitsev/data-structure-protocol) · Publisher: [k-kolomeitsev](https://github.com/k-kolomeitsev) · [Suede listing](https://skills.suedeai.ai/directory/k-kolomeitsev/data-structure-protocol/data-structure-protocol/)
 
 - **93/100 · A** · [data-structure-protocol](https://github.com/k-kolomeitsev/data-structure-protocol/blob/main/skills/data-structure-protocol/SKILL.md): Builds and navigates a graph-based structural memory of codebases for LLM agents, storing modules, functions, dependencies, public APIs, and the reasons for each connection. [Suede](https://skills.suedeai.ai/directory/k-kolomeitsev/data-structure-protocol/data-structure-protocol/)
+
+<a id="knowifylab--understand-anything"></a>
+
+## KnowifyLab/Understand-Anything
+
+[Repository](https://github.com/KnowifyLab/Understand-Anything) · Publisher: [KnowifyLab](https://github.com/KnowifyLab) · [Suede listing](https://skills.suedeai.ai/directory/knowifylab/understand-anything/)
+
+- **84/100 · B** · [understand-knowledge](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-knowledge/SKILL.md): Analyze a Karpathy-pattern LLM wiki knowledge base and generate an interactive knowledge graph with entity extraction, implicit relationships, and topic clustering. [Suede](https://skills.suedeai.ai/directory/knowifylab/understand-anything/#understand-knowledge)
 
 <a id="lambdatest--agent-skills"></a>
 
@@ -619,6 +948,22 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **84/100 · B** · [azure-aigateway](https://github.com/microsoft/azure-skills/blob/main/skills/azure-aigateway/SKILL.md): Configure Azure API Management as an AI Gateway for AI models, MCP tools, and agents. [Suede](https://skills.suedeai.ai/directory/microsoft/azure-skills/#azure-aigateway)
 - **84/100 · B** · [foundry-iq](https://github.com/microsoft/azure-skills/blob/main/.github/plugins/foundry-iq-skills/skills/foundry-iq/SKILL.md): Foundry IQ knowledge bases. [Suede](https://skills.suedeai.ai/directory/microsoft/azure-skills/#foundry-iq)
 
+<a id="microsoft--skillopt"></a>
+
+## microsoft/SkillOpt
+
+[Repository](https://github.com/microsoft/SkillOpt) · Publisher: [microsoft](https://github.com/microsoft) · [Suede listing](https://skills.suedeai.ai/directory/microsoft/skillopt/)
+
+- **93/100 · A** · [skillopt-sleep](https://github.com/microsoft/SkillOpt/blob/main/plugins/claude-code/skills/skillopt-sleep/SKILL.md): Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream' cycle, memory/skill consolidation, or says things like 'make my agent better the more I use it', 'review my past… [Suede](https://skills.suedeai.ai/directory/microsoft/skillopt/#skillopt-sleep)
+
+<a id="miqdadbadjuber--anti-slop"></a>
+
+## miqdadbadjuber/anti-slop
+
+[Repository](https://github.com/miqdadbadjuber/anti-slop) · Publisher: [miqdadbadjuber](https://github.com/miqdadbadjuber) · [Suede listing](https://skills.suedeai.ai/directory/miqdadbadjuber/anti-slop/)
+
+- **85/100 · B** · [antislop-code](https://github.com/miqdadbadjuber/anti-slop/blob/main/skills/antislop-code/SKILL.md): Code comment hygiene for AI coding agents: remove generic AI-slop comments, keep the valuable ones, never touch the code. [Suede](https://skills.suedeai.ai/directory/miqdadbadjuber/anti-slop/#antislop-code)
+
 <a id="mrhy7176--cloudgpu-agent-skills"></a>
 
 ## mrhy7176/cloudgpu-agent-skills
@@ -653,6 +998,14 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **92/100 · A** · [self-managed-context](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/self-managed-context/SKILL.md): This skill should be used when a model gets read-write control over its own live context window instead of a harness-scheduled compaction policy: the context exposed as an editable file the model rewrites with code tools, model-driven… [Suede](https://skills.suedeai.ai/directory/muratcankoylan/agent-skills-for-context-engineering/#self-managed-context)
 - **91/100 · A** · [harness-engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/harness-engineering/SKILL.md): This skill should be used when designing autonomous agent harnesses: research loops, evaluation scaffolds, locked and editable surfaces, durable logs, novelty gates, pruning, rollback, PR preparation, and human approval boundaries. [Suede](https://skills.suedeai.ai/directory/muratcankoylan/agent-skills-for-context-engineering/#harness-engineering)
 - **85/100 · B** · [context-engineering-collection](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/SKILL.md): A comprehensive collection of Agent Skills for context engineering, harness engineering, multi-agent architectures, and production agent systems. [Suede](https://skills.suedeai.ai/directory/muratcankoylan/agent-skills-for-context-engineering/#context-engineering-collection)
+
+<a id="nanocoai--nanoclaw"></a>
+
+## nanocoai/nanoclaw
+
+[Repository](https://github.com/nanocoai/nanoclaw) · Publisher: [nanocoai](https://github.com/nanocoai) · [Suede listing](https://skills.suedeai.ai/directory/nanocoai/nanoclaw/)
+
+- **91/100 · A** · [self-customize](https://github.com/nanocoai/nanoclaw/blob/main/container/skills/self-customize/SKILL.md): Customize your own agent — add capabilities, install packages, add MCP servers, edit code or CLAUDE.md. [Suede](https://skills.suedeai.ai/directory/nanocoai/nanoclaw/#self-customize)
 
 <a id="necmttn--ax"></a>
 
@@ -710,6 +1063,41 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 [Repository](https://github.com/neondatabase/agent-skills) · Publisher: [neondatabase](https://github.com/neondatabase) · [Suede listing](https://skills.suedeai.ai/directory/neondatabase/agent-skills/)
 
 - **93/100 · A** · [neon-ai-gateway](https://github.com/neondatabase/agent-skills/blob/main/skills/neon-ai-gateway/SKILL.md): One API and one credential for frontier and open-source LLMs and embedding models, built into your Neon branch and powered by Databricks. [Suede](https://skills.suedeai.ai/directory/neondatabase/agent-skills/#neon-ai-gateway)
+
+<a id="nevamind-ai--memu"></a>
+
+## NevaMind-AI/memU
+
+[Repository](https://github.com/NevaMind-AI/memU) · Publisher: [NevaMind-AI](https://github.com/NevaMind-AI) · [Suede listing](https://skills.suedeai.ai/directory/nevamind-ai/memu/)
+
+- **86/100 · B** · [install-memu](https://github.com/NevaMind-AI/memU/blob/main/SKILL.md): Install or uninstall memU for whatever agent you are — identify your host, print its packaged guide, and follow it to wire (or unwire) both seams (record and inject). [Suede](https://skills.suedeai.ai/directory/nevamind-ai/memu/#install-memu)
+
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **84/100 · B** · [d3-visualization](https://github.com/nexu-io/open-design/blob/main/skills/d3-visualization/SKILL.md): Teaches the agent to produce D3 charts and interactive data visualizations. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#d3-visualization)
+- **84/100 · B** · [hand-drawn-diagrams](https://github.com/nexu-io/open-design/blob/main/skills/hand-drawn-diagrams/SKILL.md): Generate hand-drawn Excalidraw diagrams from a prompt — animated SVG, hosted edit link, and PNG export. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#hand-drawn-diagrams)
+- **84/100 · B** · [venice-audio-speech](https://github.com/nexu-io/open-design/blob/main/skills/venice-audio-speech/SKILL.md): Text-to-speech models, voices, formats, and streaming via Venice.ai. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#venice-audio-speech)
+
+<a id="nexu-io--openmotion"></a>
+
+## nexu-io/openmotion
+
+[Repository](https://github.com/nexu-io/openmotion) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/openmotion/)
+
+- **91/100 · A** · [openmotion-ai-assistant-tour](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-ai-assistant-tour/SKILL.md): OpenMotion — Make an AI assistant feature tour: orb intro, a prompt that types a real request, a tilted answer card that streams in, and quick result actions. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-ai-assistant-tour)
+- **86/100 · B** · [openmotion-game](https://github.com/nexu-io/openmotion/blob/main/skills/openmotion-game/SKILL.md): Build, remix, validate, and port playable 2D, 3D, and 9:16 browser games (including Playable Ads, WeChat Mini Games, and TapTap H5 packages) across both Stage 1 Cloud MCP local workspaces and Stage 2 cloud-hosted workspaces. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-game)
+
+<a id="nidhinjs--prompt-master"></a>
+
+## nidhinjs/prompt-master
+
+[Repository](https://github.com/nidhinjs/prompt-master) · Publisher: [nidhinjs](https://github.com/nidhinjs) · [Suede listing](https://skills.suedeai.ai/directory/nidhinjs/prompt-master/)
+
+- **92/100 · A** · [prompt-master](https://github.com/nidhinjs/prompt-master/blob/main/SKILL.md): Generates optimized prompts for AI tools. [Suede](https://skills.suedeai.ai/directory/nidhinjs/prompt-master/#prompt-master)
 
 <a id="nowork-studio--notfair"></a>
 
@@ -899,6 +1287,14 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **84/100 · B** · [nemo-mbridge-perf-tp-dp-comm-overlap](https://github.com/NVIDIA/skills/blob/main/skills/nemo-mbridge-perf-tp-dp-comm-overlap/SKILL.md): Operational guide for enabling TP, DP, and PP communication overlap in Megatron-Bridge, including config knobs, code anchors, pitfalls, and verification. [Suede](https://skills.suedeai.ai/directory/nvidia/skills/#nemo-mbridge-perf-tp-dp-comm-overlap)
 - **84/100 · B** · [nemo-mbridge-resiliency](https://github.com/NVIDIA/skills/blob/main/skills/nemo-mbridge-resiliency/SKILL.md): Resiliency features in Megatron Bridge including fault tolerance, straggler detection, in-process restart, preemption, and re-run state machine. [Suede](https://skills.suedeai.ai/directory/nvidia/skills/#nemo-mbridge-resiliency)
 
+<a id="nvidia--skillspector"></a>
+
+## NVIDIA/SkillSpector
+
+[Repository](https://github.com/NVIDIA/SkillSpector) · Publisher: [NVIDIA](https://github.com/NVIDIA) · [Suede listing](https://skills.suedeai.ai/directory/nvidia/skillspector/)
+
+- **91/100 · A** · [skill-inspector](https://github.com/NVIDIA/SkillSpector/blob/main/skills/skill-inspector/SKILL.md): Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. [Suede](https://skills.suedeai.ai/directory/nvidia/skillspector/#skill-inspector)
+
 <a id="obra--superpowers"></a>
 
 ## obra/superpowers
@@ -1012,6 +1408,46 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **83/100 · B** · [verl-rl-training](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/06-post-training/verl/SKILL.md): Provides guidance for training LLMs with reinforcement learning using verl (Volcano Engine RL). [Suede](https://skills.suedeai.ai/directory/orchestra-research/ai-research-skills/#verl-rl-training)
 - **82/100 · B** · [llamaguard](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/07-safety-alignment/llamaguard/SKILL.md): Meta's 7-8B specialized moderation model for LLM input/output filtering. 6 safety categories - violence/hate, sexual content, weapons, substances, self-harm, criminal planning. 94-95% accuracy. [Suede](https://skills.suedeai.ai/directory/orchestra-research/ai-research-skills/#llamaguard)
 
+<a id="othmanadi--planning-with-files"></a>
+
+## OthmanAdi/planning-with-files
+
+[Repository](https://github.com/OthmanAdi/planning-with-files) · Publisher: [OthmanAdi](https://github.com/OthmanAdi) · [Suede listing](https://skills.suedeai.ai/directory/othmanadi/planning-with-files/)
+
+- **93/100 · A** · [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/planning-with-files/SKILL.md): Persistent file-based planning for multi-step AI-agent work. [Suede](https://skills.suedeai.ai/directory/othmanadi/planning-with-files/#planning-with-files)
+
+<a id="paperclipai--paperclip"></a>
+
+## paperclipai/paperclip
+
+[Repository](https://github.com/paperclipai/paperclip) · Publisher: [paperclipai](https://github.com/paperclipai) · [Suede listing](https://skills.suedeai.ai/directory/paperclipai/paperclip/)
+
+- **94/100 · A** · [prepare-mcp-integration](https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/SKILL.md): Prepare MCP/vendor integrations through cited research, a content PR, exact-revision human approval, and one governed Paperclip connector PR per approved connection. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#prepare-mcp-integration)
+- **93/100 · A** · [wiki-ingest](https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-ingest/SKILL.md): Use when an operation issue asks to ingest a captured \`raw/\` source into the LLM Wiki, or the user says "ingest &lt;slug&gt;". [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#wiki-ingest)
+- **92/100 · A** · [paperclip-capsules](https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/SKILL.md): Generate, implement, or review Paperclip capsule visuals. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#paperclip-capsules)
+- **92/100 · A** · [paperclip-create-agent](https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/SKILL.md): Create new agents in Paperclip with governance-aware hiring. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#paperclip-create-agent)
+- **91/100 · A** · [index-refresh](https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md): Use when an LLM Wiki operation issue requests an index refresh. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#index-refresh)
+- **91/100 · A** · [paperclip-lite](https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-lite/SKILL.md): Coordinate on Paperclip channels, queues, and tasks using the \`pc\` CLI without raw curl boilerplate. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#paperclip-lite)
+- **91/100 · A** · [reflection-coach](https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md): Reflect on another agent's recent execution record and propose the smallest durable instruction, skill, or tool-description change. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#reflection-coach)
+- **91/100 · A** · [review-my-team](https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/claude/paperclip/skills/review-my-team/SKILL.md): Review a connected Paperclip team's agents, tasks, blockers and pending approvals when the user asks for a team summary or what needs attention. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#review-my-team)
+- **91/100 · A** · [wiki-query](https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-query/SKILL.md): Use when an LLM Wiki operation issue asks a question. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#wiki-query)
+- **84/100 · B** · [agent-browser](https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/browser/agent-browser/SKILL.md): Drive a real browser to inspect or interact with a web page or app — navigate, take screenshots, read console and network, fill simple forms — for verification tasks, not unattended automation. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#agent-browser)
+- **84/100 · B** · [complain](https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md): Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#complain)
+- **84/100 · B** · [delegate-work](https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/claude/paperclip/skills/delegate-work/SKILL.md): Delegate user-requested work to an existing Paperclip agent, with a durable task reference and clear execution expectations. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#delegate-work)
+- **84/100 · B** · [first-task](https://github.com/paperclipai/paperclip/blob/master/server/src/onboarding-assets/first-task/skills/first-task/SKILL.md): Guide the user's first Paperclip task when its description invokes /first-task. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#first-task)
+- **84/100 · B** · [paperclip-proactive-automation](https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-proactive-automation/SKILL.md): Introspect a person's Paperclip usage and connected tools to spot recurring manual work agents can automate, qualify interest quietly in chat, interview for guardrails, and create a skill and routine. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#paperclip-proactive-automation)
+- **84/100 · B** · [ramp](https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/finance/ramp/SKILL.md): Fetch and follow Ramp's published agent playbooks inside Paperclip, with mandatory approval gates for spend, incorporation, cards, account setup, and other financial actions. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#ramp)
+- **84/100 · B** · [status-card-query](https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query/SKILL.md): Create and maintain agent-authored Paperclip status cards, or compile a prose interest prompt into bounded CompanySearchQuery objects and write the first summary from the assigned Summarizer run. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#status-card-query)
+- **84/100 · B** · [suggestion-box](https://github.com/paperclipai/paperclip/blob/master/skills/suggestion-box/SKILL.md): Quietly suggest a concrete improvement after observing material, generalizable friction in agent work. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#suggestion-box)
+
+<a id="pascalorg--editor"></a>
+
+## pascalorg/editor
+
+[Repository](https://github.com/pascalorg/editor) · Publisher: [pascalorg](https://github.com/pascalorg) · [Suede listing](https://skills.suedeai.ai/directory/pascalorg/editor/)
+
+- **93/100 · A** · [pascal-3d](https://github.com/pascalorg/editor/blob/main/skills/pascal-3d/SKILL.md): Connect to Pascal and use its MCP tools to create, inspect, edit, validate, save, or hand off editable 3D building scenes. [Suede](https://skills.suedeai.ai/directory/pascalorg/editor/#pascal-3d)
+
 <a id="product-on-purpose--pm-skills"></a>
 
 ## product-on-purpose/pm-skills
@@ -1043,6 +1479,15 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **92/100 · A** · [iris-development](https://github.com/redis/agent-skills/blob/main/skills/iris-development/SKILL.md): Guides work with the Iris Redis Agent Memory data plane on Redis Cloud, covering session events, long-term memories, store configuration, and memory promotion. [Suede](https://skills.suedeai.ai/directory/redis/agent-skills/iris-development/)
 - **92/100 · A** · [redis-semantic-cache](https://github.com/redis/agent-skills/blob/main/skills/redis-semantic-cache/SKILL.md): Guides semantic caching of LLM responses with Redis LangCache on Redis Cloud, including search and set calls, similarity threshold tuning, and per-task caches. [Suede](https://skills.suedeai.ai/directory/redis/agent-skills/redis-semantic-cache/)
 
+<a id="rehan-remade--universal-modder"></a>
+
+## rehan-remade/universal-modder
+
+[Repository](https://github.com/rehan-remade/universal-modder) · Publisher: [rehan-remade](https://github.com/rehan-remade) · [Suede listing](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/)
+
+- **94/100 · A** · [mashup-mods](https://github.com/rehan-remade/universal-modder/blob/main/skills/mashup-mods/SKILL.md): Build cross-game mashups and total conversions, the "Minecraft inside Elden Ring" or "skateboarding in MW2" kind. [Suede](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/#mashup-mods)
+- **94/100 · A** · [reverse-engineering](https://github.com/rehan-remade/universal-modder/blob/main/skills/reverse-engineering/SKILL.md): Read how a game actually works so a mod can hook it. [Suede](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/#reverse-engineering)
+
 <a id="replicate--skills"></a>
 
 ## replicate/skills
@@ -1061,6 +1506,14 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 [Repository](https://github.com/resend/resend-skills) · Publisher: [resend](https://github.com/resend) · [Suede listing](https://skills.suedeai.ai/directory/resend/resend-skills/)
 
 - **94/100 · A** · [agent-email-inbox](https://github.com/resend/resend-skills/blob/main/skills/agent-email-inbox/SKILL.md): Guides building email-triggered systems like AI agent inboxes, using sender allowlists, content filtering, and sandboxed processing to keep untrusted email from controlling the system. [Suede](https://skills.suedeai.ai/directory/resend/resend-skills/agent-email-inbox/)
+
+<a id="ryze-ai-adgent--open-seo-mcp-claude-skills"></a>
+
+## Ryze-AI-Adgent/open-seo-mcp-claude-skills
+
+[Repository](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) · Publisher: [Ryze-AI-Adgent](https://github.com/Ryze-AI-Adgent) · [Suede listing](https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/)
+
+- **93/100 · A** · [ai-visibility](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills/blob/main/skills/ai-visibility/SKILL.md): Measure real AI-engine visibility - traffic from ChatGPT, Perplexity, Claude, Gemini and which pages they cite - from actual GA4 referral data, not prompt sampling. [Suede](https://skills.suedeai.ai/directory/ryze-ai-adgent/open-seo-mcp-claude-skills/#ai-visibility)
 
 <a id="sanjay3290--ai-skills"></a>
 
@@ -1107,6 +1560,35 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **92/100 · A** · [skill-creator](https://github.com/swarmclawai/swarmclaw/blob/main/skills/skill-creator/SKILL.md): Creates, edits, improves, and audits skills for SwarmClaw agents, including restructuring a skill directory or tidying an existing SKILL.md file. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/skill-creator/)
 - **89/100 · B** · [swarmclaw](https://github.com/swarmclawai/swarmclaw/blob/main/swarmclaw/SKILL.md): Teaches agents running on SwarmClaw how to use its 6 primitive tools, persistent memory, dreaming, delegation, connectors, credentials, and the skill system. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/swarmclaw/)
 - **82/100 · B** · [resourceful-problem-solving](https://github.com/swarmclawai/swarmclaw/blob/main/skills/resourceful-problem-solving/SKILL.md): Always-on guidance for solving tasks resourcefully. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/#resourceful-problem-solving)
+
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **96/100 · A** · [taskade-build-agent](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-build-agent/SKILL.md): Create, tune, test, share or delete a custom AI agent in Taskade. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-build-agent)
+- **96/100 · A** · [taskade-know-my-business](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-know-my-business/SKILL.md): Write the user's business profile once as a Taskade project (offers, prices, customers, voice) from approved facts, so that later jobs and agents read it. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-know-my-business)
+- **94/100 · A** · [taskade](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade/SKILL.md): Connect the Taskade MCP server and run a workspace (projects, tasks, agents, automations). [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade)
+
+<a id="thedesignproject--agent-skills"></a>
+
+## thedesignproject/agent-skills
+
+[Repository](https://github.com/thedesignproject/agent-skills) · Publisher: [thedesignproject](https://github.com/thedesignproject) · [Suede listing](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/)
+
+- **92/100 · A** · [setup-chromatic](https://github.com/thedesignproject/agent-skills/blob/main/skills/setup-chromatic/SKILL.md): Set up Chromatic visual testing for existing Storybook components, application screens, or both, including the agent's MCP connection, authenticated project setup, CI, and verification. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#setup-chromatic)
+
+<a id="thedotmack--claude-mem"></a>
+
+## thedotmack/claude-mem
+
+[Repository](https://github.com/thedotmack/claude-mem) · Publisher: [thedotmack](https://github.com/thedotmack) · [Suede listing](https://skills.suedeai.ai/directory/thedotmack/claude-mem/)
+
+- **94/100 · A** · [owner-goals](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/owner-goals/SKILL.md): Map what the owner wants from the prompts they typed themselves (prompts an agent wrote are left out), then sort it into focus areas, asks and rules, each with dated quotes, and save them to My Work (areas as My Focus suggestions, rules… [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#owner-goals)
+- **93/100 · A** · [knowledge-agent](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/knowledge-agent/SKILL.md): Build and query AI-powered knowledge bases from claude-mem observations. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#knowledge-agent)
+- **86/100 · B** · [agent-cost-report](https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md): Believable agent cost report for any period, default the last 7 full days PT, not counting today. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#agent-cost-report)
+- **84/100 · B** · [claude-mem-install](https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/install/SKILL.md): Use this when setting up claude-mem on Cursor: local or remote worker, local host-login observer or remote cmem.ai inference. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#claude-mem-install)
 
 <a id="trailofbits--skills"></a>
 
@@ -1159,6 +1641,14 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 
 - **93/100 · A** · [find-skills](https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md): Helps users discover and install agent skills when they ask how to do something or look for a skill that extends capabilities. [Suede](https://skills.suedeai.ai/directory/vercel-labs/skills/find-skills/)
 
+<a id="virgiliojr94--book-to-skill"></a>
+
+## virgiliojr94/book-to-skill
+
+[Repository](https://github.com/virgiliojr94/book-to-skill) · Publisher: [virgiliojr94](https://github.com/virgiliojr94) · [Suede listing](https://skills.suedeai.ai/directory/virgiliojr94/book-to-skill/)
+
+- **86/100 · B** · [book-to-skill](https://github.com/virgiliojr94/book-to-skill/blob/master/SKILL.md): Converts books and documents into structured agent skills from local files (PDF, EPUB, DOCX, HTML, Markdown, TXT, RTF, MOBI/AZW) or remote MCP book search (\`/book-to-skill search &lt;query&gt;\`), extracting frameworks, mental models,… [Suede](https://skills.suedeai.ai/directory/virgiliojr94/book-to-skill/#book-to-skill)
+
 <a id="voltagent--skills"></a>
 
 ## VoltAgent/skills
@@ -1168,6 +1658,57 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **89/100 · B** · [create-voltagent](https://github.com/VoltAgent/skills/blob/main/skills/create-voltagent/SKILL.md): Guides creating AI agent projects with the VoltAgent framework, using either CLI setup or manual bootstrapping. [Suede](https://skills.suedeai.ai/directory/voltagent/skills/create-voltagent/)
 - **89/100 · B** · [voltagent-docs-bundle](https://github.com/VoltAgent/skills/blob/main/skills/voltagent-docs-bundle/SKILL.md): Looks up VoltAgent documentation embedded in node\_modules for version-matched API signatures, guides, and examples. [Suede](https://skills.suedeai.ai/directory/voltagent/skills/voltagent-docs-bundle/)
 - **82/100 · B** · [voltagent-best-practices](https://github.com/VoltAgent/skills/blob/main/skills/voltagent-best-practices/SKILL.md): VoltAgent architectural patterns and conventions. [Suede](https://skills.suedeai.ai/directory/voltagent/skills/#voltagent-best-practices)
+
+<a id="wanshuiyin--auto-claude-code-research-in-sleep"></a>
+
+## wanshuiyin/Auto-claude-code-research-in-sleep
+
+[Repository](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · Publisher: [wanshuiyin](https://github.com/wanshuiyin) · [Suede listing](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/)
+
+- **97/100 · A** · [alphaxiv](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/alphaxiv/SKILL.md): Quick single-paper lookup via AlphaXiv LLM-optimized summaries with tiered source fallback. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#alphaxiv)
+- **97/100 · A** · [auto-review-loop-minimax](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/auto-review-loop-minimax/SKILL.md): Autonomous multi-round research review loop using MiniMax API. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#auto-review-loop-minimax)
+- **94/100 · A** · [research-wiki](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/research-wiki/SKILL.md): Persistent research knowledge base that accumulates papers, ideas, experiments, claims, and their relationships across the entire research lifecycle. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#research-wiki)
+- **94/100 · A** · [serverless-modal](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/serverless-modal/SKILL.md): Run GPU workloads on Modal — training, fine-tuning, inference, batch processing. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#serverless-modal)
+- **93/100 · A** · [research-review](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/skills-codex-claude-review/research-review/SKILL.md): Get a deep critical review of research from Claude via claude-review MCP. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#research-review)
+- **92/100 · A** · [experiment-plan](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/experiment-plan/SKILL.md): Turn a refined research proposal or method idea into a detailed, claim-driven experiment roadmap. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#experiment-plan)
+- **92/100 · A** · [result-to-claim](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/result-to-claim/SKILL.md): Use when experiments complete to judge what claims the results support, what they don't, and what evidence is still missing. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#result-to-claim)
+- **88/100 · B** · [citation-crosscheck](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/citation-crosscheck/SKILL.md): Double-blind bibliographic cross-check: one agent extracts each cited entry verbatim from the local .bib, a second independently re-fetches the same paper's record from the web while blind to the .bib, and a third extractor emits a… [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#citation-crosscheck)
+- **87/100 · B** · [auto-review-loop-llm](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/auto-review-loop-llm/SKILL.md): Autonomous research review loop using any OpenAI-compatible LLM API. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#auto-review-loop-llm)
+- **86/100 · B** · [auto-paper-improvement-loop](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/skills-codex-claude-review/auto-paper-improvement-loop/SKILL.md): Autonomously improve a generated paper via Claude review through claude-review MCP → implement fixes → recompile, for 2 rounds. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#auto-paper-improvement-loop)
+- **86/100 · B** · [auto-review-loop](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/skills-codex-claude-review/auto-review-loop/SKILL.md): Autonomous multi-round research review loop. [Suede](https://skills.suedeai.ai/directory/wanshuiyin/auto-claude-code-research-in-sleep/#auto-review-loop)
+
+<a id="wshobson--agents"></a>
+
+## wshobson/agents
+
+[Repository](https://github.com/wshobson/agents) · Publisher: [wshobson](https://github.com/wshobson) · [Suede listing](https://skills.suedeai.ai/directory/wshobson/agents/)
+
+- **95/100 · A** · [prompt-engineering-patterns](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md): This skill should be used when the user asks to "optimize a prompt", "improve prompt performance", "design a prompt template", "write better prompts", "debug prompt issues", "use chain-of-thought", "structured prompting", "few-shot… [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#prompt-engineering-patterns)
+- **92/100 · A** · [before-you-build](https://github.com/wshobson/agents/blob/main/plugins/before-you-build/skills/before-you-build/SKILL.md): Pre-build product and feature risk review for founders, product managers, and AI-assisted builders. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#before-you-build)
+- **92/100 · A** · [dataset-curation](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/dataset-curation/SKILL.md): Prepare, format, and validate datasets for supervised fine-tuning and preference training. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#dataset-curation)
+- **92/100 · A** · [embedding-strategies](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/embedding-strategies/SKILL.md): Select and optimize embedding models for semantic search and RAG applications. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#embedding-strategies)
+- **92/100 · A** · [eval-harness-first](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/eval-harness-first/SKILL.md): Build the evaluation harness that gates every fine-tuning run — golden sets, per-failure-mode graders, judge calibration, and base-model baselines. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#eval-harness-first)
+- **92/100 · A** · [finetuning-method-selection](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/finetuning-method-selection/SKILL.md): Decide whether to fine-tune at all, and route to the right method (SFT, DPO/ORPO/KTO, GRPO/RLVR, continued pretraining) and base model. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#finetuning-method-selection)
+- **92/100 · A** · [grounded-vault](https://github.com/wshobson/agents/blob/main/plugins/documentation-standards/skills/grounded-vault/SKILL.md): Use when maintaining a durable Markdown knowledge store that agents compile from sources, when every number or quote in a wiki page must trace back to an immutable source, or when compiled pages need cheap drift detection against the… [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#grounded-vault)
+- **92/100 · A** · [hermes-tweet](https://github.com/wshobson/agents/blob/main/plugins/hermes-tweet/skills/hermes-tweet/SKILL.md): Install and operate Hermes Tweet, a Hermes Agent plugin for X/Twitter research, timeline reading, tweet analysis, and approval-gated private or state-changing operations. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#hermes-tweet)
+- **92/100 · A** · [hybrid-search-implementation](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/hybrid-search-implementation/SKILL.md): Combine vector and keyword search for improved retrieval. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#hybrid-search-implementation)
+- **92/100 · A** · [langchain-architecture](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/langchain-architecture/SKILL.md): Design LLM applications using LangChain 1.x and LangGraph for agents, memory, and tool integration. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#langchain-architecture)
+- **92/100 · A** · [llm-evaluation](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/llm-evaluation/SKILL.md): Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchmarking. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#llm-evaluation)
+- **92/100 · A** · [lora-qlora-recipes](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/lora-qlora-recipes/SKILL.md): Configure LoRA and QLoRA supervised fine-tuning with current best-practice hyperparameters. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#lora-qlora-recipes)
+- **92/100 · A** · [parallel-feature-development](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/parallel-feature-development/SKILL.md): Coordinate parallel feature development with file ownership strategies, conflict avoidance rules, and integration patterns for multi-agent implementation. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#parallel-feature-development)
+- **92/100 · A** · [protect-mcp-setup](https://github.com/wshobson/agents/blob/main/plugins/protect-mcp/skills/protect-mcp-setup/SKILL.md): Configure Cedar policy enforcement and Ed25519 signed receipts for Claude Code tool calls. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#protect-mcp-setup)
+- **92/100 · A** · [rag-implementation](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/rag-implementation/SKILL.md): Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#rag-implementation)
+- **92/100 · A** · [scan](https://github.com/wshobson/agents/blob/main/plugins/ship-mate/skills/scan/SKILL.md): Scans the codebase to generate project-doc.md and AGENTS.md. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#scan)
+- **92/100 · A** · [spark-environment-setup](https://github.com/wshobson/agents/blob/main/plugins/dgx-spark-ops/skills/spark-environment-setup/SKILL.md): Set up a working ML training/inference environment on NVIDIA DGX Spark (GB10, aarch64, CUDA 13). [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#spark-environment-setup)
+- **92/100 · A** · [task-coordination-strategies](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/task-coordination-strategies/SKILL.md): Decompose complex tasks, design dependency graphs, and coordinate multi-agent work with proper task descriptions and workload balancing. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#task-coordination-strategies)
+- **92/100 · A** · [team-composition-patterns](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/team-composition-patterns/SKILL.md): Design optimal agent team compositions with sizing heuristics, preset configurations, and agent type selection. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#team-composition-patterns)
+- **92/100 · A** · [vision-sft](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/vision-sft/SKILL.md): Fine-tune vision-language models (VLMs) with supervised learning on image+text data. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#vision-sft)
+- **91/100 · A** · [ai-debt-detector](https://github.com/wshobson/agents/blob/main/plugins/skill-forge-essentials/skills/ai-debt-detector/SKILL.md): Use after generating code, after accepting AI suggestions, or when reviewing AI-written modules. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#ai-debt-detector)
+- **91/100 · A** · [block-no-verify-hook](https://github.com/wshobson/agents/blob/main/plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md): Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit hooks with --no-verify and other bypass flags. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#block-no-verify-hook)
+- **91/100 · A** · [review-agent-setup](https://github.com/wshobson/agents/blob/main/plugins/review-agent-governance/skills/review-agent-setup/SKILL.md): Configure human-in-the-loop gating for AI agent review actions in Claude Code. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#review-agent-setup)
+- **91/100 · A** · [session-guard](https://github.com/wshobson/agents/blob/main/plugins/skill-forge-essentials/skills/session-guard/SKILL.md): Use when working on complex multi-step tasks, when a session is getting long (40+ tool calls), when the agent starts ignoring rules it followed earlier, when conventions drift, when output quality seems to degrade, or after any context… [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#session-guard)
+- **91/100 · A** · [superself](https://github.com/wshobson/agents/blob/main/plugins/superself/skills/superself/SKILL.md): Use when a project keeps its state in Superself (a \`&lt;!-- superself:begin\` block in AGENTS.md or CLAUDE.md, or \`self setup\` resolves the directory to a registered project): read \`self context\` at session start, attach work to a work… [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#superself)
+- **85/100 · B** · [checkpoint-promotion](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/checkpoint-promotion/SKILL.md): Gate fine-tuned checkpoints with drift budgets, paired comparison, and forgetting checks before promotion. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#checkpoint-promotion)
 
 <a id="ykdojo--claude-code-tips"></a>
 

@@ -1,0 +1,969 @@
+{
+  "schema_version": 1,
+  "repository": "Gentleman-Programming/gentle-ai",
+  "listing_url": "https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 9,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "gentleman-programming/gentle-ai/cognitive-doc-design",
+      "name": "cognitive-doc-design",
+      "description": "Design docs that reduce cognitive load. Trigger: writing guides, READMEs, RFCs, onboarding, architecture, or review-facing docs.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "f12d4da2d7fb982bbdb2732723257ff1b37f6029",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/f12d4da2d7fb982bbdb2732723257ff1b37f6029/skills/cognitive-doc-design/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/cognitive-doc-design/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/cognitive-doc-design",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/cognitive-doc-design",
+        "publisher_setup_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/cognitive-doc-design/SKILL.md"
+      }
+    },
+    {
+      "id": "gentleman-programming/gentle-ai/comment-writer",
+      "name": "comment-writer",
+      "description": "Write warm, direct collaboration comments. Trigger: PR feedback, issue replies, reviews, Slack messages, or GitHub comments.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "f12d4da2d7fb982bbdb2732723257ff1b37f6029",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/f12d4da2d7fb982bbdb2732723257ff1b37f6029/skills/comment-writer/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/comment-writer/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/comment-writer",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/comment-writer",
+        "publisher_setup_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/comment-writer/SKILL.md"
+      }
+    },
+    {
+      "id": "gentleman-programming/gentle-ai/gentle-ai-bench",
+      "name": "gentle-ai-bench",
+      "description": "Trigger: bench, journey, journeys, driven mode, gentle-ai-bench, journey corpus, j-numbers, bench axis. Author and verify gentle-ai bench journeys; go test ./bench never proves driven execution.",
+      "category": "testing-qa",
+      "license": "MIT",
+      "license_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "f12d4da2d7fb982bbdb2732723257ff1b37f6029",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/f12d4da2d7fb982bbdb2732723257ff1b37f6029/skills/gentle-ai-bench/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/gentle-ai-bench/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/gentle-ai-bench",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/gentle-ai-bench",
+        "publisher_setup_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/gentle-ai-bench/SKILL.md"
+      }
+    },
+    {
+      "id": "gentleman-programming/gentle-ai/gentle-ai-collab-perfect",
+      "name": "gentle-ai-collab-perfect",
+      "description": "Trigger: contributing to Gentleman-Programming/gentle-ai as an external collaborator. Strict issue-first workflow, honest PR bodies, contributor-vs-maintainer scope, chained-PR strategy, verification protocol, docstring coverage. Load whenever the active repo is Gentleman-Programming/gentle-ai and any part of the contribution flow is in scope: opening an issue, drafting or editing a PR body, splitting a change into chained/stacked PRs, or auditing a PR before requesting review.",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "f12d4da2d7fb982bbdb2732723257ff1b37f6029",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/f12d4da2d7fb982bbdb2732723257ff1b37f6029/skills/gentle-ai-collab-perfect/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/gentle-ai-collab-perfect/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/gentle-ai-collab-perfect",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/gentle-ai-collab-perfect",
+        "publisher_setup_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/gentle-ai-collab-perfect/SKILL.md"
+      }
+    },
+    {
+      "id": "gentleman-programming/gentle-ai/issue-root-resolution",
+      "name": "issue-root-resolution",
+      "description": "Trigger: root audit, atacar la raíz, issue roots, backlog roots, mechanism map, deletion-driven fix, resolver issues de raíz, close outdated issues. Audit and resolve issue clusters by verified root cause.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "f12d4da2d7fb982bbdb2732723257ff1b37f6029",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/f12d4da2d7fb982bbdb2732723257ff1b37f6029/skills/issue-root-resolution/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/issue-root-resolution/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/issue-root-resolution",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/issue-root-resolution",
+        "publisher_setup_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/issue-root-resolution/SKILL.md"
+      }
+    },
+    {
+      "id": "gentleman-programming/gentle-ai/rdd-advisory-transport",
+      "name": "rdd-advisory-transport",
+      "description": "Trigger: reviewer transport, advisory transport, review adapter, lens prompt/schema, OpenCode reviewer plugin, Codex reviewer, ReviewProviderContract. Enforce the shared Go advisory reviewer transport contract.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "f12d4da2d7fb982bbdb2732723257ff1b37f6029",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/f12d4da2d7fb982bbdb2732723257ff1b37f6029/skills/rdd-advisory-transport/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/rdd-advisory-transport/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/rdd-advisory-transport",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/rdd-advisory-transport",
+        "publisher_setup_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/rdd-advisory-transport/SKILL.md"
+      }
+    },
+    {
+      "id": "gentleman-programming/gentle-ai/rdd-defect-workflow",
+      "name": "rdd-defect-workflow",
+      "description": "Trigger: fixing RDD defects (review authority, receipts/lineage, correction/recovery, delivery gate). Not for using or toggling RDD.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "f12d4da2d7fb982bbdb2732723257ff1b37f6029",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/f12d4da2d7fb982bbdb2732723257ff1b37f6029/skills/rdd-defect-workflow/SKILL.md"
+      },
+      "quality": {
+        "score": 87,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/rdd-defect-workflow/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/rdd-defect-workflow",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/rdd-defect-workflow",
+        "publisher_setup_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/rdd-defect-workflow/SKILL.md"
+      }
+    },
+    {
+      "id": "gentleman-programming/gentle-ai/systemic-issue-triage",
+      "name": "systemic-issue-triage",
+      "description": "Trigger: new issue, bug report, triage, backlog, issue flood, community report, root cause, dead-end, blocked user. Attack issues by root class, never one-by-one; fixes must shrink the system, not grow it.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "f12d4da2d7fb982bbdb2732723257ff1b37f6029",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/f12d4da2d7fb982bbdb2732723257ff1b37f6029/skills/systemic-issue-triage/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/systemic-issue-triage/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/systemic-issue-triage",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/systemic-issue-triage",
+        "publisher_setup_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/systemic-issue-triage/SKILL.md"
+      }
+    },
+    {
+      "id": "gentleman-programming/gentle-ai/work-unit-commits",
+      "name": "work-unit-commits",
+      "description": "Plan commits as reviewable work units. Trigger: commit splitting, chained PRs, or keeping tests and docs with code.",
+      "category": "testing-qa",
+      "license": "MIT",
+      "license_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "f12d4da2d7fb982bbdb2732723257ff1b37f6029",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/f12d4da2d7fb982bbdb2732723257ff1b37f6029/skills/work-unit-commits/SKILL.md"
+      },
+      "quality": {
+        "score": 84,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/work-unit-commits/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/work-unit-commits",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/Gentleman-Programming/gentle-ai/tree/main/skills/work-unit-commits",
+        "publisher_setup_url": "https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/work-unit-commits/SKILL.md"
+      }
+    }
+  ]
+}

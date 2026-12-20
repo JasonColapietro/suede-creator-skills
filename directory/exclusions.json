@@ -4,6 +4,14 @@
   {
    "id": "salespeak-ai/buyer-eval-skill/buyer-eval-skill",
    "reason": "Its description matches the pack's reserved-text guard (scripts/reserved-signatures.json), which every file published from this repository must pass."
+  },
+  {
+   "id": "alirezarezvani/claude-skills/vpe-advisor",
+   "reason": "Its description names a file ('eng_team_structure_designer.py') that matches the pack's private account-id leak guard (team_ followed by 8+ characters), which every file published from this repository must pass."
+  },
+  {
+   "id": "JimLiu/baoyu-skills/baoyu-post-to-wechat",
+   "reason": "Automates posting to a social platform (listing policy), and its text trips the pack's public-copy phrase guard in tests/test_neutral_oss_positioning.py."
   }
  ]
 }

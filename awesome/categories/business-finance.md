@@ -6,7 +6,7 @@
 
 Skills for sales outreach, finance, legal review, e-commerce, payments and careers. They give an agent the playbooks and checklists that business work depends on, so drafts arrive structured and reviewable.
 
-**176 accepted skills · 29 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**221 accepted skills · 37 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=business-finance&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -15,23 +15,30 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 <details>
 <summary>Browse publishers in this category</summary>
 
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [browserbase/skills](#browserbase--skills)
+- [career-ops-hq/career-ops](#career-ops-hq--career-ops)
 - [coinpaprika/skills](#coinpaprika--skills)
 - [coreyhaines31/marketingskills](#coreyhaines31--marketingskills)
 - [costory-io/finops-skills](#costory-io--finops-skills)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
 - [deanpeters/Product-Manager-Skills](#deanpeters--product-manager-skills)
 - [EmblemCompany/Agent-skills](#emblemcompany--agent-skills)
 - [Ericyoung-183/alpha-insights](#ericyoung-183--alpha-insights)
 - [firecrawl/skills](#firecrawl--skills)
+- [Gentleman-Programming/gentle-ai](#gentleman-programming--gentle-ai)
 - [getsentry/skills](#getsentry--skills)
 - [github/awesome-copilot](#github--awesome-copilot)
 - [googleworkspace/cli](#googleworkspace--cli)
 - [gooseworks-ai/goose-skills](#gooseworks-ai--goose-skills)
 - [infrasity-labs/dev-gtm-claude-skills](#infrasity-labs--dev-gtm-claude-skills)
+- [Jakeschincariol/day-trader-skill](#jakeschincariol--day-trader-skill)
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
 - [MelMayssonOwen/agent-skills](#melmayssonowen--agent-skills)
+- [nexu-io/open-design](#nexu-io--open-design)
+- [nexu-io/openmotion](#nexu-io--openmotion)
 - [nowork-studio/NotFair](#nowork-studio--notfair)
 - [NVIDIA/skills](#nvidia--skills)
 - [Octav-Labs/octav-api-skill](#octav-labs--octav-api-skill)
@@ -44,8 +51,29 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 - [veniceai/skills](#veniceai--skills)
 - [vonarmen-wq/forward-deployed-selling](#vonarmen-wq--forward-deployed-selling)
 - [wondelai/skills](#wondelai--skills)
+- [wshobson/agents](#wshobson--agents)
 
 </details>
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **96/100 · A** · [dora-readiness](https://github.com/alirezarezvani/claude-skills/blob/main/ra-qm-team/skills/dora-readiness/SKILL.md): Use when a bank, payment or e-money institution, investment firm, insurer, crypto-asset service provider or fund manager in the EU faces DORA (Regulation 2022/2554, Digital Operational Resilience Act) - is an ICT outage or cyber… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#dora-readiness)
+- **93/100 · A** · [andreessen](https://github.com/alirezarezvani/claude-skills/blob/main/productivity/andreessen/skills/andreessen/SKILL.md): Blunt market-first verdict on an idea, venture or career bet, leading with the strongest counterargument, or a 3x5-card daily plan. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#andreessen)
+- **93/100 · A** · [cmmc-readiness](https://github.com/alirezarezvani/claude-skills/blob/main/ra-qm-team/skills/cmmc-readiness/SKILL.md): Use when a defense contractor or subcontractor is preparing for a CMMC 2.0 Level 2 self-assessment or C3PAO assessment, calculating or checking an SPRS score against NIST SP 800-171 Rev 2, deciding what can go on a POA&amp;M, tracking POA&amp;M… [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cmmc-readiness)
+- **93/100 · A** · [cro-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cro-advisor/SKILL.md): Use for B2B revenue leadership: forecasting, quotas, sales model, NRR and churn, pricing or sales capacity. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cro-advisor)
+- **93/100 · A** · [financial-analyst](https://github.com/alirezarezvani/claude-skills/blob/main/finance/skills/financial-analyst/SKILL.md): Analyze financial statements, value a company with a DCF, explain budget variance, build rolling forecasts. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#financial-analyst)
+- **93/100 · A** · [general-counsel-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/general-counsel-advisor/SKILL.md): Legal review of contracts and term sheets (MSA, SaaS, NDA, DPA, employment), IP strategy and regulatory exposure (HIPAA, GDPR, FDA, fintech). [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#general-counsel-advisor)
+- **93/100 · A** · [research-finance](https://github.com/alirezarezvani/claude-skills/blob/main/research-ops/skills/research-finance/SKILL.md): Use for R&amp;D program money: multi-period budgets with indirect cost split, burn and runway against milestones, or capitalize vs expense routing. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#research-finance)
+- **93/100 · A** · [revenue-operations](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/revenue-operations/SKILL.md): Check sales pipeline and forecasts: pipeline coverage, forecast accuracy, magic number, CAC payback. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#revenue-operations)
+- **93/100 · A** · [sales-engineer](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/sales-engineer/SKILL.md): Use for pre-sales work: RFP coverage gaps, competitive feature matrices or planning and scoring a proof of concept. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#sales-engineer)
+- **92/100 · A** · [page-cro](https://github.com/alirezarezvani/claude-skills/blob/main/marketing-skill/skills/page-cro/SKILL.md): Fix a page that is not converting: section by section audit with fixes ranked by impact. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#page-cro)
+- **91/100 · A** · [contract-and-proposal-writer](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/contract-and-proposal-writer/SKILL.md): Use when drafting a freelance contract, proposal, SOW, NDA or MSA for US, EU, UK or DACH jurisdictions. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#contract-and-proposal-writer)
+- **91/100 · A** · [finance-skills](https://github.com/alirezarezvani/claude-skills/blob/main/finance/skills/finance-skills/SKILL.md): Pick the right finance skill: ratios, DCF, forecasts (financial-analyst), ARR, churn, CAC, LTV (saas-metrics-coach), month-end-close. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#finance-skills)
+- **86/100 · B** · [cfo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cfo-advisor/SKILL.md): Startup finance: runway and burn, unit economics (LTV, CAC, payback), fundraising and dilution. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#cfo-advisor)
 
 <a id="avelikiy--great-cto"></a>
 
@@ -66,6 +94,14 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 - **95/100 · A** · [company-research](https://github.com/browserbase/skills/blob/main/skills/company-research/SKILL.md): Researches a company's product and ICP, discovers target companies with the Browserbase Search API, researches each deeply, and scores ICP fit. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/company-research/)
 - **95/100 · A** · [competitor-analysis](https://github.com/browserbase/skills/blob/main/skills/competitor-analysis/SKILL.md): Researches competitors by auto-discovering them with the Browserbase Search API and studying each across a four-lane pattern, starting from the user's company. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/competitor-analysis/)
 - **95/100 · A** · [event-prospecting](https://github.com/browserbase/skills/blob/main/skills/event-prospecting/SKILL.md): Extracts speakers from a conference page, filters their companies against the user's ICP, and researches ICP-fit speakers into a person-first HTML report. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/event-prospecting/)
+
+<a id="career-ops-hq--career-ops"></a>
+
+## career-ops-hq/career-ops
+
+[Repository](https://github.com/career-ops-hq/career-ops) · Publisher: [career-ops-hq](https://github.com/career-ops-hq) · [Suede listing](https://skills.suedeai.ai/directory/career-ops-hq/career-ops/)
+
+- **91/100 · A** · [career-ops](https://github.com/career-ops-hq/career-ops/blob/main/claude-directory/skills/career-ops/SKILL.md): Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. [Suede](https://skills.suedeai.ai/directory/career-ops-hq/career-ops/#career-ops)
 
 <a id="coinpaprika--skills"></a>
 
@@ -100,6 +136,23 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 - **95/100 · A** · [llm-cost-allocation](https://github.com/costory-io/finops-skills/blob/main/plugins/finops-skills/skills/llm-cost-allocation/SKILL.md): Attribute Anthropic and OpenAI API spend to teams, keys and projects, then reconcile the allocation against the provider’s reported total. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/llm-cost-allocation/)
 - **93/100 · A** · [cost-change-investigation](https://github.com/costory-io/finops-skills/blob/main/plugins/costory/skills/cost-change-investigation/SKILL.md): Explain cost changes using contributor, timing, usage and event evidence from the hosted Costory MCP. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/cost-change-investigation/)
 - **92/100 · A** · [costory-finops](https://github.com/costory-io/finops-skills/blob/main/powers/costory/skills/costory-finops/SKILL.md): Route cloud-spend questions to Costory cost queries, investigations, allocation, dashboards and reports. [Suede](https://skills.suedeai.ai/directory/costory-io/finops-skills/costory-finops/)
+
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **94/100 · A** · [post-quantum-cryptography-check](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/post-quantum-cryptography-check/SKILL.md): Read-only check of whether a project's public site, API or MCP endpoint is ready for post-quantum cryptography and protected in transit, with a level from 0 to 4 and what to do next. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#post-quantum-cryptography-check)
+- **92/100 · A** · [recommerce-buy](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/recommerce-buy/SKILL.md): Find and compare new and pre-owned listings against the buyer's needs, complete cost, compatibility, and collection or delivery constraints. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#recommerce-buy)
+- **91/100 · A** · [career-changer-translator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/career/career-changer-translator/SKILL.md): Translate skills from one industry to another and identify transferable skills for career pivots. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#career-changer-translator)
+- **91/100 · A** · [curviate-premium](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/curviate/curviate-premium/SKILL.md): Drive LinkedIn Sales Navigator and Recruiter through the Curviate CLI. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#curviate-premium)
+- **91/100 · A** · [open-banking-io](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/open-banking-io/open-banking-io/SKILL.md): Read bank account balances and transactions from EU/UK banks via the open-banking.io PSD2 API. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#open-banking-io)
+- **91/100 · A** · [recommerce-inspect](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/recommerce-inspect/SKILL.md): Assess a supplied new or pre-owned listing against the buyer's needs and prepare a concise inspection card before purchase or collection. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#recommerce-inspect)
+- **91/100 · A** · [recommerce-keep](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/recommerce-keep/SKILL.md): Compare keeping, repairing, or upgrading an owned item with a new or pre-owned replacement. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#recommerce-keep)
+- **91/100 · A** · [recommerce-second-look](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/recommerce-second-look/SKILL.md): Reassess an existing shortlist of new or pre-owned items or a planned purchase against newer evidence before commitment. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#recommerce-second-look)
+- **91/100 · A** · [stripe-integration](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/stripe-integration/SKILL.md): Build or review a Stripe integration with current Stripe guidance: Checkout Sessions, Payment Element, Setup Intents, subscriptions and the Customer Portal, webhook-driven fulfillment, idempotency, restricted API keys and Stripe Tax. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#stripe-integration)
+- **91/100 · A** · [weekly-ops-report](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/operations/weekly-ops-report/SKILL.md): Turn raw operational data into a weekly management report that answers exactly three questions - what changed, where is it concentrated, what needs a decision. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#weekly-ops-report)
 
 <a id="deanpeters--product-manager-skills"></a>
 
@@ -147,6 +200,14 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 - **92/100 · A** · [firecrawl-lead-gen](https://github.com/firecrawl/skills/blob/main/skills/workflows/firecrawl-lead-gen/SKILL.md): Find and qualify new prospects with Firecrawl Alexandria people and company data: people by role, seniority, company, industry, size, location or technology, target accounts that match criteria, or the right contacts at companies,… [Suede](https://skills.suedeai.ai/directory/firecrawl/skills/#firecrawl-lead-gen)
 - **89/100 · B** · [firecrawl-job-postings](https://github.com/firecrawl/skills/blob/main/skills/workflows/firecrawl-job-postings/SKILL.md): Find current job postings on employer career pages and job boards. [Suede](https://skills.suedeai.ai/directory/firecrawl/skills/#firecrawl-job-postings)
 - **89/100 · B** · [firecrawl-market-research](https://github.com/firecrawl/skills/blob/main/skills/workflows/firecrawl-market-research/SKILL.md): Research markets and companies with Firecrawl using current, cited figures: market size, growth, trends, financials and earnings. [Suede](https://skills.suedeai.ai/directory/firecrawl/skills/#firecrawl-market-research)
+
+<a id="gentleman-programming--gentle-ai"></a>
+
+## Gentleman-Programming/gentle-ai
+
+[Repository](https://github.com/Gentleman-Programming/gentle-ai) · Publisher: [Gentleman-Programming](https://github.com/Gentleman-Programming) · [Suede listing](https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/)
+
+- **85/100 · B** · [rdd-advisory-transport](https://github.com/Gentleman-Programming/gentle-ai/blob/main/skills/rdd-advisory-transport/SKILL.md): Trigger: reviewer transport, advisory transport, review adapter, lens prompt/schema, OpenCode reviewer plugin, Codex reviewer, ReviewProviderContract. [Suede](https://skills.suedeai.ai/directory/gentleman-programming/gentle-ai/#rdd-advisory-transport)
 
 <a id="getsentry--skills"></a>
 
@@ -284,6 +345,18 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 - **82/100 · B** · [salary-negotiation-prep](https://github.com/infrasity-labs/dev-gtm-claude-skills/blob/main/job-search/salary-negotiation-prep/SKILL.md): Research market rates, build negotiation strategy, and create counter-offer scripts [Suede](https://skills.suedeai.ai/directory/infrasity-labs/dev-gtm-claude-skills/#salary-negotiation-prep)
 - **82/100 · B** · [tech-resume-optimizer](https://github.com/infrasity-labs/dev-gtm-claude-skills/blob/main/job-search/tech-resume-optimizer/SKILL.md): Optimize resumes for software engineering, PM, and technical roles [Suede](https://skills.suedeai.ai/directory/infrasity-labs/dev-gtm-claude-skills/#tech-resume-optimizer)
 
+<a id="jakeschincariol--day-trader-skill"></a>
+
+## Jakeschincariol/day-trader-skill
+
+[Repository](https://github.com/Jakeschincariol/day-trader-skill) · Publisher: [Jakeschincariol](https://github.com/Jakeschincariol) · [Suede listing](https://skills.suedeai.ai/directory/jakeschincariol/day-trader-skill/)
+
+- **93/100 · A** · [trader-analyst](https://github.com/Jakeschincariol/day-trader-skill/blob/main/trader-analyst/SKILL.md): The Earnings Analyst. [Suede](https://skills.suedeai.ai/directory/jakeschincariol/day-trader-skill/#trader-analyst)
+- **93/100 · A** · [trader-broker](https://github.com/Jakeschincariol/day-trader-skill/blob/main/trader-broker/SKILL.md): Order Executor. [Suede](https://skills.suedeai.ai/directory/jakeschincariol/day-trader-skill/#trader-broker)
+- **93/100 · A** · [trader-news](https://github.com/Jakeschincariol/day-trader-skill/blob/main/trader-news/SKILL.md): News Monitor. [Suede](https://skills.suedeai.ai/directory/jakeschincariol/day-trader-skill/#trader-news)
+- **93/100 · A** · [trader-risk](https://github.com/Jakeschincariol/day-trader-skill/blob/main/trader-risk/SKILL.md): Risk Manager. [Suede](https://skills.suedeai.ai/directory/jakeschincariol/day-trader-skill/#trader-risk)
+- **93/100 · A** · [trader-scanner](https://github.com/Jakeschincariol/day-trader-skill/blob/main/trader-scanner/SKILL.md): Chart Scanner. [Suede](https://skills.suedeai.ai/directory/jakeschincariol/day-trader-skill/#trader-scanner)
+
 <a id="jasoncolapietro--suede-creator-skills"></a>
 
 ## JasonColapietro/suede-creator-skills
@@ -315,6 +388,26 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 [Repository](https://github.com/MelMayssonOwen/agent-skills) · Publisher: [MelMayssonOwen](https://github.com/MelMayssonOwen) · [Suede listing](https://skills.suedeai.ai/directory/melmayssonowen/agent-skills/)
 
 - **90/100 · A** · [sheetfolk-budget-builder](https://github.com/MelMayssonOwen/agent-skills/blob/main/skills/sheetfolk-budget-builder/SKILL.md): Create a local Excel budget workbook with household, sinking-fund, and side-hustle inputs. [Suede](https://skills.suedeai.ai/directory/melmayssonowen/agent-skills/sheetfolk-budget-builder/)
+
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **93/100 · A** · [finance-report](https://github.com/nexu-io/open-design/blob/main/design-templates/finance-report/SKILL.md): Quarterly / monthly financial report — masthead with KPIs, revenue and burn charts, P&amp;L summary table, top-line highlights, and an outlook paragraph. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#finance-report)
+- **93/100 · A** · [invoice](https://github.com/nexu-io/open-design/blob/main/design-templates/invoice/SKILL.md): A printable invoice page — sender + recipient block, line items table, tax breakdown, totals, and payment instructions. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#invoice)
+- **84/100 · B** · [fal-tryon](https://github.com/nexu-io/open-design/blob/main/skills/fal-tryon/SKILL.md): Virtual try-on — see how clothes look on a person via fal.ai's hosted try-on models. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#fal-tryon)
+- **84/100 · B** · [html-ppt-zhangzara-cobalt-grid](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-cobalt-grid/SKILL.md): OpenDesign renewal + seat-expansion business case for a growing customer: realized value, usage proof, and the expansion ROI. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#html-ppt-zhangzara-cobalt-grid)
+
+<a id="nexu-io--openmotion"></a>
+
+## nexu-io/openmotion
+
+[Repository](https://github.com/nexu-io/openmotion) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/openmotion/)
+
+- **91/100 · A** · [openmotion-color-pop-poster](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-color-pop-poster/SKILL.md): OpenMotion — Animate a colour-pop promo poster: two high-contrast saturated colours, a huge headline that slams in, the product in the centre and callout arrows. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-color-pop-poster)
+- **91/100 · A** · [openmotion-retro-print-poster](https://github.com/nexu-io/openmotion/blob/main/library/skills/openmotion-retro-print-poster/SKILL.md): OpenMotion — Build a two-ink risograph-style poster: cream paper, halftone shapes, condensed type, slight misregistration and grain, with each ink layer stamping in. [Suede](https://skills.suedeai.ai/directory/nexu-io/openmotion/#openmotion-retro-print-poster)
 
 <a id="nowork-studio--notfair"></a>
 
@@ -425,6 +518,22 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 - **94/100 · A** · [negotiation](https://github.com/wondelai/skills/blob/main/negotiation/SKILL.md): Prepare and execute negotiations using tactical empathy, calibrated questions, and the Ackerman method. [Suede](https://skills.suedeai.ai/directory/wondelai/skills/#negotiation)
 - **94/100 · A** · [predictable-revenue](https://github.com/wondelai/skills/blob/main/predictable-revenue/SKILL.md): Build a scalable outbound B2B sales machine with specialized roles (SDR, AE, CSM). [Suede](https://skills.suedeai.ai/directory/wondelai/skills/#predictable-revenue)
 - **94/100 · A** · [traction-eos](https://github.com/wondelai/skills/blob/main/traction-eos/SKILL.md): Implement the Entrepreneurial Operating System (EOS) to align vision and execution across a company. [Suede](https://skills.suedeai.ai/directory/wondelai/skills/#traction-eos)
+
+<a id="wshobson--agents"></a>
+
+## wshobson/agents
+
+[Repository](https://github.com/wshobson/agents) · Publisher: [wshobson](https://github.com/wshobson) · [Suede listing](https://skills.suedeai.ai/directory/wshobson/agents/)
+
+- **92/100 · A** · [billing-automation](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/billing-automation/SKILL.md): Build automated billing systems for recurring payments, invoicing, subscription lifecycle, and dunning management. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#billing-automation)
+- **92/100 · A** · [data-quality-frameworks](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/data-quality-frameworks/SKILL.md): Implement data quality validation with Great Expectations, dbt tests, and data contracts. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#data-quality-frameworks)
+- **92/100 · A** · [defi-protocol-templates](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/defi-protocol-templates/SKILL.md): Implement DeFi protocols with production-ready templates for staking, AMMs, governance, and flash loans. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#defi-protocol-templates)
+- **92/100 · A** · [employment-contract-templates](https://github.com/wshobson/agents/blob/main/plugins/hr-legal-compliance/skills/employment-contract-templates/SKILL.md): Create employment contracts, offer letters, and HR policy documents following legal best practices. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#employment-contract-templates)
+- **92/100 · A** · [nft-standards](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/nft-standards/SKILL.md): Implement NFT standards (ERC-721, ERC-1155) with proper metadata handling, minting strategies, and marketplace integration. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#nft-standards)
+- **92/100 · A** · [paypal-integration](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/paypal-integration/SKILL.md): Integrate PayPal payment processing with support for express checkout, subscriptions, and refund management. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#paypal-integration)
+- **92/100 · A** · [pci-compliance](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/pci-compliance/SKILL.md): Implement PCI DSS compliance requirements for secure handling of payment card data and payment systems. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#pci-compliance)
+- **92/100 · A** · [startup-financial-modeling](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/startup-financial-modeling/SKILL.md): Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scenario planning for early-stage startups. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#startup-financial-modeling)
+- **92/100 · A** · [stripe-integration](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/stripe-integration/SKILL.md): Implement Stripe payment processing for robust, PCI-compliant payment flows including checkout, subscriptions, and webhooks. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#stripe-integration)
 
 ---
 

@@ -6,7 +6,7 @@
 
 Skills for reviewing pull requests, refactoring, linting and enforcing code standards. They turn review into a repeatable pass with named checks, so findings are consistent across every change.
 
-**94 accepted skills · 29 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**157 accepted skills · 43 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=code-review-quality&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -16,10 +16,18 @@ Skills for reviewing pull requests, refactoring, linting and enforcing code stan
 <summary>Browse publishers in this category</summary>
 
 - [1NickPappas/move-code-quality-skill](#1nickpappas--move-code-quality-skill)
+- [addyosmani/agent-skills](#addyosmani--agent-skills)
+- [AgriciDaniel/claude-obsidian](#agricidaniel--claude-obsidian)
+- [alibaba/open-code-review](#alibaba--open-code-review)
+- [alirezarezvani/claude-skills](#alirezarezvani--claude-skills)
+- [anbeime/skill](#anbeime--skill)
 - [anthropics/claude-plugins-official](#anthropics--claude-plugins-official)
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
+- [code-yeongyu/oh-my-openagent](#code-yeongyu--oh-my-openagent)
 - [coderabbitai/skills](#coderabbitai--skills)
+- [davila7/claude-code-templates](#davila7--claude-code-templates)
+- [DietrichGebert/ponytail](#dietrichgebert--ponytail)
 - [eduardo-sl/go-agent-skills](#eduardo-sl--go-agent-skills)
 - [flutter/skills](#flutter--skills)
 - [garrytan/gstack](#garrytan--gstack)
@@ -27,6 +35,7 @@ Skills for reviewing pull requests, refactoring, linting and enforcing code stan
 - [github/awesome-copilot](#github--awesome-copilot)
 - [hashicorp/agent-skills](#hashicorp--agent-skills)
 - [infrasity-labs/dev-gtm-claude-skills](#infrasity-labs--dev-gtm-claude-skills)
+- [Jakeschincariol/replica-skill](#jakeschincariol--replica-skill)
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
 - [mattpocock/skills](#mattpocock--skills)
@@ -35,15 +44,20 @@ Skills for reviewing pull requests, refactoring, linting and enforcing code stan
 - [mhattingpete/claude-skills-marketplace](#mhattingpete--claude-skills-marketplace)
 - [modem-dev/skills](#modem-dev--skills)
 - [NeoLabHQ/context-engineering-kit](#neolabhq--context-engineering-kit)
+- [nexu-io/open-design](#nexu-io--open-design)
 - [NVIDIA/skills](#nvidia--skills)
 - [obra/superpowers](#obra--superpowers)
 - [obra/superpowers-lab](#obra--superpowers-lab)
 - [openai/skills](#openai--skills)
+- [paperclipai/paperclip](#paperclipai--paperclip)
 - [phuryn/pm-skills](#phuryn--pm-skills)
 - [Qiuner/birdview](#qiuner--birdview)
+- [rehan-remade/universal-modder](#rehan-remade--universal-modder)
+- [thedotmack/claude-mem](#thedotmack--claude-mem)
 - [trailofbits/skills](#trailofbits--skills)
 - [vercel-labs/agent-skills](#vercel-labs--agent-skills)
 - [wondelai/skills](#wondelai--skills)
+- [wshobson/agents](#wshobson--agents)
 
 </details>
 
@@ -54,6 +68,56 @@ Skills for reviewing pull requests, refactoring, linting and enforcing code stan
 [Repository](https://github.com/1NickPappas/move-code-quality-skill) · Publisher: [1NickPappas](https://github.com/1NickPappas) · [Suede listing](https://skills.suedeai.ai/directory/1nickpappas/move-code-quality-skill/)
 
 - **82/100 · B** · [move-code-quality](https://github.com/1NickPappas/move-code-quality-skill/blob/main/SKILL.md): Analyzes Move language packages against the official Move Book Code Quality Checklist. [Suede](https://skills.suedeai.ai/directory/1nickpappas/move-code-quality-skill/#move-code-quality)
+
+<a id="addyosmani--agent-skills"></a>
+
+## addyosmani/agent-skills
+
+[Repository](https://github.com/addyosmani/agent-skills) · Publisher: [addyosmani](https://github.com/addyosmani) · [Suede listing](https://skills.suedeai.ai/directory/addyosmani/agent-skills/)
+
+- **92/100 · A** · [code-review-and-quality](https://github.com/addyosmani/agent-skills/blob/main/skills/code-review-and-quality/SKILL.md): Conducts multi-axis code review. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#code-review-and-quality)
+- **91/100 · A** · [code-simplification](https://github.com/addyosmani/agent-skills/blob/main/skills/code-simplification/SKILL.md): Simplifies code for clarity. [Suede](https://skills.suedeai.ai/directory/addyosmani/agent-skills/#code-simplification)
+
+<a id="agricidaniel--claude-obsidian"></a>
+
+## AgriciDaniel/claude-obsidian
+
+[Repository](https://github.com/AgriciDaniel/claude-obsidian) · Publisher: [AgriciDaniel](https://github.com/AgriciDaniel) · [Suede listing](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/)
+
+- **91/100 · A** · [wiki-lint](https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-lint/SKILL.md): Run a deterministic, read-only health check on an Obsidian wiki. [Suede](https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/#wiki-lint)
+
+<a id="alibaba--open-code-review"></a>
+
+## alibaba/open-code-review
+
+[Repository](https://github.com/alibaba/open-code-review) · Publisher: [alibaba](https://github.com/alibaba) · [Suede listing](https://skills.suedeai.ai/directory/alibaba/open-code-review/)
+
+- **93/100 · A** · [open-code-review](https://github.com/alibaba/open-code-review/blob/main/skills/open-code-review/SKILL.md): Review workspace changes, PRs, commits, or branch comparisons with OCR's native review pipeline and independently configured model provider. [Suede](https://skills.suedeai.ai/directory/alibaba/open-code-review/#open-code-review)
+
+<a id="alirezarezvani--claude-skills"></a>
+
+## alirezarezvani/claude-skills
+
+[Repository](https://github.com/alirezarezvani/claude-skills) · Publisher: [alirezarezvani](https://github.com/alirezarezvani) · [Suede listing](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/)
+
+- **93/100 · A** · [changelog-generator](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/changelog-generator/SKILL.md): Write release notes and CHANGELOG.md from commits and pick the next semver version. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#changelog-generator)
+- **93/100 · A** · [md-review](https://github.com/alirezarezvani/claude-skills/blob/main/markdown-html/skills/md-review/SKILL.md): Use when converting a markdown code review with diff blocks and severity callouts into a two-column HTML review. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#md-review)
+- **93/100 · A** · [monetize](https://github.com/alirezarezvani/claude-skills/blob/main/productivity/monetize/SKILL.md): Use when someone asks how to earn more from their own experience: side income, side hustle, monetizing a skill, salary ceiling, career leverage, 副业, 变现, 外快, 技能变现, 薪资天花板, or pastes a résumé asking what they could do with it. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#monetize)
+- **93/100 · A** · [senior-fullstack](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-fullstack/SKILL.md): Start a fullstack project or audit a codebase: pick a stack (Next.js, FastAPI, MERN, Django), scaffold it and score code quality. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#senior-fullstack)
+- **93/100 · A** · [tech-debt-tracker](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/tech-debt-tracker/SKILL.md): Find, rank and track tech debt in a codebase. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#tech-debt-tracker)
+- **84/100 · B** · [pr-review-expert](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/pr-review-expert/SKILL.md): File-by-file pull request review for bugs, security and quality, with a merge verdict. [Suede](https://skills.suedeai.ai/directory/alirezarezvani/claude-skills/#pr-review-expert)
+
+<a id="anbeime--skill"></a>
+
+## anbeime/skill
+
+[Repository](https://github.com/anbeime/skill) · Publisher: [anbeime](https://github.com/anbeime) · [Suede listing](https://skills.suedeai.ai/directory/anbeime/skill/)
+
+- **93/100 · A** · [caveman-review](https://github.com/anbeime/skill/blob/main/skills/caveman/skills/caveman-review/SKILL.md): Compressed code review - one line per finding with location, problem and fix. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#caveman-review) · License: Multiple license files; review terms (review terms)
+- **91/100 · A** · [receiving-code-review](https://github.com/anbeime/skill/blob/main/skills/superpowers/skills/receiving-code-review/SKILL.md): Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#receiving-code-review)
+- **91/100 · A** · [requesting-code-review](https://github.com/anbeime/skill/blob/main/skills/superpowers/skills/requesting-code-review/SKILL.md): Use when completing tasks, implementing major features, or before merging to verify work meets requirements [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#requesting-code-review)
+- **87/100 · B** · [safe-refactor](https://github.com/anbeime/skill/blob/main/skills/caveman/skills/safe-refactor/SKILL.md): Restructure code while preserving behavior. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#safe-refactor) · License: Multiple license files; review terms (review terms)
+- **84/100 · B** · [cli-anything-live2d](https://github.com/anbeime/skill/blob/main/skills/cli-anything/skills/cli-anything-live2d/SKILL.md): Inspect, validate, edit, lint, diff, batch-manage, and deploy Live2D Cubism models (.model3.json) from the command line. [Suede](https://skills.suedeai.ai/directory/anbeime/skill/#cli-anything-live2d)
 
 <a id="anthropics--claude-plugins-official"></a>
 
@@ -83,6 +147,14 @@ Skills for reviewing pull requests, refactoring, linting and enforcing code stan
 - **90/100 · A** · [creating-secrets-using-best-practices](https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/specialized-skills/security-and-identity-skills/creating-secrets-using-best-practices/SKILL.md): Creates and manages secrets in AWS Secrets Manager following security best practices. [Suede](https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/#creating-secrets-using-best-practices)
 - **90/100 · A** · [launching-ec2-instance-with-best-practices](https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/specialized-skills/ec2-skills/launching-ec2-instance-with-best-practices/SKILL.md): Launches an EC2 instance with secure, cost-efficient defaults including AMI selection, burstable instance sizing, least-privilege IAM roles, hardened security groups, encrypted EBS volumes, and comprehensive tagging. [Suede](https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/#launching-ec2-instance-with-best-practices)
 
+<a id="code-yeongyu--oh-my-openagent"></a>
+
+## code-yeongyu/oh-my-openagent
+
+[Repository](https://github.com/code-yeongyu/oh-my-openagent) · Publisher: [code-yeongyu](https://github.com/code-yeongyu) · [Suede listing](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/)
+
+- **84/100 · B** · [refactor](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/packages/shared-skills/skills/refactor/SKILL.md): Guides a refactor, cleanup, or restructure with the right decomposition. [Suede](https://skills.suedeai.ai/directory/code-yeongyu/oh-my-openagent/#refactor) · License: See LICENSE file (review terms)
+
 <a id="coderabbitai--skills"></a>
 
 ## coderabbitai/skills
@@ -91,6 +163,52 @@ Skills for reviewing pull requests, refactoring, linting and enforcing code stan
 
 - **92/100 · A** · [code-review](https://github.com/coderabbitai/skills/blob/main/skills/code-review/SKILL.md): Runs CodeRabbit CLI reviews, retrieves saved local or GitHub PR fix prompts, and interprets CodeRabbit authentication and review output. [Suede](https://skills.suedeai.ai/directory/coderabbitai/skills/code-review/)
 - **84/100 · B** · [autofix](https://github.com/coderabbitai/skills/blob/main/skills/autofix/SKILL.md): Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts directly [Suede](https://skills.suedeai.ai/directory/coderabbitai/skills/#autofix)
+
+<a id="davila7--claude-code-templates"></a>
+
+## davila7/claude-code-templates
+
+[Repository](https://github.com/davila7/claude-code-templates) · Publisher: [davila7](https://github.com/davila7) · [Suede listing](https://skills.suedeai.ai/directory/davila7/claude-code-templates/)
+
+- **97/100 · A** · [code-reviewer](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/code-reviewer/SKILL.md): You MUST use this when asked to review code: a pull request, a branch, a commit, staged or uncommitted changes, or "check this before I merge". [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#code-reviewer)
+- **94/100 · A** · [command-creator](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/command-creator/SKILL.md): This skill should be used when creating a Claude Code slash command. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#command-creator)
+- **93/100 · A** · [code-simplifier](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/code-simplifier/SKILL.md): Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#code-simplifier)
+- **93/100 · A** · [lint-and-validate](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/lint-and-validate/SKILL.md): Automatic quality control, linting, and static analysis procedures. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#lint-and-validate)
+- **93/100 · A** · [senior-fullstack](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/senior-fullstack/SKILL.md): Comprehensive fullstack development skill for building complete web applications with React, Next.js, Node.js, GraphQL, and PostgreSQL. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#senior-fullstack)
+- **93/100 · A** · [technical-debt-auditor](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/technical-debt-auditor/SKILL.md): Scans a codebase and produces a quantified technical debt report with a prioritized remediation plan. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#technical-debt-auditor)
+- **92/100 · A** · [distributed-training-pytorch-lightning](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning/SKILL.md): High-level PyTorch framework with Trainer class, automatic distributed training (DDP/FSDP/DeepSpeed), callbacks system, and minimal boilerplate. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#distributed-training-pytorch-lightning)
+- **92/100 · A** · [plan-writing](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/plan-writing/SKILL.md): Structured task planning with clear breakdowns, dependencies, and verification criteria. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#plan-writing)
+- **91/100 · A** · [address-github-comments](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/address-github-comments/SKILL.md): Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#address-github-comments)
+- **91/100 · A** · [code-review](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/sentry/code-review/SKILL.md): Perform code reviews following Sentry engineering practices. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#code-review)
+- **91/100 · A** · [codex](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/codex/SKILL.md): Use when the user asks to run Codex CLI (codex exec, codex resume) or references OpenAI Codex for code analysis, refactoring, or automated editing. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#codex)
+- **91/100 · A** · [create-pr](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/sentry/create-pr/SKILL.md): Create pull requests following Sentry conventions. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#create-pr)
+- **91/100 · A** · [gemini](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/gemini/SKILL.md): Use when the user asks to run Gemini CLI for code review, plan review, or big context (&gt;200k) processing. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#gemini)
+- **91/100 · A** · [move-code-quality](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/move-code-quality/SKILL.md): Analyzes Move language packages against the official Move Book Code Quality Checklist. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#move-code-quality)
+- **91/100 · A** · [nodejs-backend-patterns](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/nodejs-backend-patterns/SKILL.md): Comprehensive guidance for building scalable, maintainable, and production-ready Node.js backend applications with modern frameworks, architectural patterns, and best practices. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#nodejs-backend-patterns)
+- **91/100 · A** · [plaid-fintech](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/plaid-fintech/SKILL.md): Expert patterns for Plaid API integration including Link token flows, transactions sync, identity verification, Auth for ACH, balance checks, webhook handling, and fintech compliance best practices. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#plaid-fintech)
+- **91/100 · A** · [react-best-practices](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/react-best-practices/SKILL.md): React and Next.js performance optimization guidelines from Vercel Engineering. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#react-best-practices)
+- **91/100 · A** · [react-useeffect](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/react-useeffect/SKILL.md): React useEffect best practices from official docs. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#react-useeffect)
+- **91/100 · A** · [yeet](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/workflow-automation/yeet/SKILL.md): Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (\`gh\`). [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#yeet)
+- **86/100 · B** · [best-practices](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/best-practices/SKILL.md): Apply modern web development best practices for security, compatibility, and code quality. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#best-practices)
+- **86/100 · B** · [scikit-learn](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/scikit-learn/SKILL.md): Machine learning in Python with scikit-learn. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#scikit-learn)
+- **85/100 · B** · [nodejs-best-practices](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/nodejs-best-practices/SKILL.md): Node.js development principles and decision-making. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#nodejs-best-practices)
+- **85/100 · B** · [react-patterns](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/react-patterns/SKILL.md): Modern React patterns and principles. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#react-patterns)
+- **84/100 · B** · [code-review-checklist](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/code-review-checklist/SKILL.md): Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#code-review-checklist)
+- **84/100 · B** · [code-review-excellence](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/code-review-excellence/SKILL.md): Transform code reviews from gatekeeping to knowledge sharing through constructive feedback, systematic analysis, and collaborative improvement. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#code-review-excellence)
+- **84/100 · B** · [codex-review](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/codex-review/SKILL.md): Professional code review with auto CHANGELOG generation, integrated with Codex AI [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#codex-review)
+- **84/100 · B** · [commit-smart](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/git/commit-smart/SKILL.md): Analyze staged/unstaged changes and create semantic conventional commits with context about WHY, not just WHAT. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#commit-smart)
+- **84/100 · B** · [google-cloud-auth](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/security/google-cloud-auth/SKILL.md): Provides expert guidance on authenticating and authorizing to Google Cloud services and APIs, covering human users, service identities, Application Default Credentials (ADC), and best practices for secure access. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#google-cloud-auth)
+- **84/100 · B** · [heygen-best-practices](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/development/heygen-best-practices/SKILL.md): Best practices for HeyGen - AI avatar video creation API [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#heygen-best-practices)
+- **84/100 · B** · [kaizen](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/kaizen/SKILL.md): Guide for continuous improvement, error proofing, and standardization. [Suede](https://skills.suedeai.ai/directory/davila7/claude-code-templates/#kaizen)
+
+<a id="dietrichgebert--ponytail"></a>
+
+## DietrichGebert/ponytail
+
+[Repository](https://github.com/DietrichGebert/ponytail) · Publisher: [DietrichGebert](https://github.com/DietrichGebert) · [Suede listing](https://skills.suedeai.ai/directory/dietrichgebert/ponytail/)
+
+- **93/100 · A** · [ponytail](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md): Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. [Suede](https://skills.suedeai.ai/directory/dietrichgebert/ponytail/#ponytail)
+- **93/100 · A** · [ponytail-review](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-review/SKILL.md): Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. [Suede](https://skills.suedeai.ai/directory/dietrichgebert/ponytail/#ponytail-review)
 
 <a id="eduardo-sl--go-agent-skills"></a>
 
@@ -177,6 +295,14 @@ Skills for reviewing pull requests, refactoring, linting and enforcing code stan
 - **90/100 · A** · [code-reviewer](https://github.com/infrasity-labs/dev-gtm-claude-skills/blob/main/coding-skills/code-reviewer/SKILL.md): Code review automation for TypeScript, JavaScript, Python, Go, Swift, Kotlin, C#, .NET, Java, C, C++, Rust, Ruby, PHP, and Dart/Flutter. [Suede](https://skills.suedeai.ai/directory/infrasity-labs/dev-gtm-claude-skills/#code-reviewer)
 - **89/100 · B** · [pr-review-expert](https://github.com/infrasity-labs/dev-gtm-claude-skills/blob/main/coding-skills/pr-review-expert/SKILL.md): Use when the user asks to review pull requests, analyze code changes, check for security issues in PRs, or assess code quality of diffs. [Suede](https://skills.suedeai.ai/directory/infrasity-labs/dev-gtm-claude-skills/#pr-review-expert)
 
+<a id="jakeschincariol--replica-skill"></a>
+
+## Jakeschincariol/replica-skill
+
+[Repository](https://github.com/Jakeschincariol/replica-skill) · Publisher: [Jakeschincariol](https://github.com/Jakeschincariol) · [Suede listing](https://skills.suedeai.ai/directory/jakeschincariol/replica-skill/)
+
+- **93/100 · A** · [replica-launch](https://github.com/Jakeschincariol/replica-skill/blob/main/replica-launch/SKILL.md): Writes the launch for an app clone: the landing page built on the positioning angle, pricing set against the original's public pricing and its users' complaints, and the App Store and Google Play listing linted against the stores'… [Suede](https://skills.suedeai.ai/directory/jakeschincariol/replica-skill/#replica-launch)
+
 <a id="jasoncolapietro--suede-creator-skills"></a>
 
 ## JasonColapietro/suede-creator-skills
@@ -254,6 +380,14 @@ Skills for reviewing pull requests, refactoring, linting and enforcing code stan
 - **84/100 · B** · [kaizen](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/kaizen/SKILL.md): Use when Code implementation and refactoring, architecturing or designing systems, process and workflow improvements, error handling and validation. [Suede](https://skills.suedeai.ai/directory/neolabhq/context-engineering-kit/#kaizen)
 - **84/100 · B** · [resolve-fixed-pr-comments](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/resolve-fixed-pr-comments/SKILL.md): Verify what PR review comments have been addressed (committed/pushed OR uncommitted local changes) and resolve the threads that are genuinely fixed or no longer relevant. [Suede](https://skills.suedeai.ai/directory/neolabhq/context-engineering-kit/#resolve-fixed-pr-comments)
 
+<a id="nexu-io--open-design"></a>
+
+## nexu-io/open-design
+
+[Repository](https://github.com/nexu-io/open-design) · Publisher: [nexu-io](https://github.com/nexu-io) · [Suede listing](https://skills.suedeai.ai/directory/nexu-io/open-design/)
+
+- **84/100 · B** · [pr-feedback-quality-gate](https://github.com/nexu-io/open-design/blob/main/skills/pr-feedback-quality-gate/SKILL.md): Safely track pull request feedback, resolve review comments or merge conflicts, validate fixes, and use a read-only cross-review before committing or pushing follow-up changes. [Suede](https://skills.suedeai.ai/directory/nexu-io/open-design/#pr-feedback-quality-gate)
+
 <a id="nvidia--skills"></a>
 
 ## NVIDIA/skills
@@ -288,6 +422,14 @@ Skills for reviewing pull requests, refactoring, linting and enforcing code stan
 
 - **89/100 · B** · [yeet](https://github.com/openai/skills/blob/main/skills/.curated/yeet/SKILL.md): Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (\`gh\`). [Suede](https://skills.suedeai.ai/directory/openai/skills/#yeet)
 
+<a id="paperclipai--paperclip"></a>
+
+## paperclipai/paperclip
+
+[Repository](https://github.com/paperclipai/paperclip) · Publisher: [paperclipai](https://github.com/paperclipai) · [Suede listing](https://skills.suedeai.ai/directory/paperclipai/paperclip/)
+
+- **91/100 · A** · [wiki-lint](https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-lint/SKILL.md): Use when an LLM Wiki operation issue is a lint or health check. [Suede](https://skills.suedeai.ai/directory/paperclipai/paperclip/#wiki-lint)
+
 <a id="phuryn--pm-skills"></a>
 
 ## phuryn/pm-skills
@@ -306,6 +448,24 @@ Skills for reviewing pull requests, refactoring, linting and enforcing code stan
 
 - **93/100 · A** · [birdview](https://github.com/Qiuner/birdview/blob/main/SKILL.md): Maps evidence-linked architecture, constraints and change scope, and reviews architecture improvement opportunities when requested or when a project enables auto mode. [Suede](https://skills.suedeai.ai/directory/qiuner/birdview/birdview/)
 - **84/100 · B** · [birdview-review](https://github.com/Qiuner/birdview/blob/main/review-skill/SKILL.md): Review and improve codebase architecture with source-backed current/proposed diagrams, tradeoffs and verification. [Suede](https://skills.suedeai.ai/directory/qiuner/birdview/#birdview-review)
+
+<a id="rehan-remade--universal-modder"></a>
+
+## rehan-remade/universal-modder
+
+[Repository](https://github.com/rehan-remade/universal-modder) · Publisher: [rehan-remade](https://github.com/rehan-remade) · [Suede listing](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/)
+
+- **91/100 · A** · [publish-mod](https://github.com/rehan-remade/universal-modder/blob/main/skills/publish-mod/SKILL.md): Package and release a finished game mod. [Suede](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/#publish-mod)
+- **86/100 · B** · [share-field-notes](https://github.com/rehan-remade/universal-modder/blob/main/skills/share-field-notes/SKILL.md): Search and contribute to the shared AI-modding knowledge base, where field notes record how specific games were modded, decompiled or reverse-engineered (exact versions, route, engine facts, verification, gotchas). [Suede](https://skills.suedeai.ai/directory/rehan-remade/universal-modder/#share-field-notes)
+
+<a id="thedotmack--claude-mem"></a>
+
+## thedotmack/claude-mem
+
+[Repository](https://github.com/thedotmack/claude-mem) · Publisher: [thedotmack](https://github.com/thedotmack) · [Suede listing](https://skills.suedeai.ai/directory/thedotmack/claude-mem/)
+
+- **93/100 · A** · [pathfinder](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/pathfinder/SKILL.md): Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#pathfinder)
+- **91/100 · A** · [babysit](https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/babysit/SKILL.md): Watch a pull request or review cycle until it is ready to merge. [Suede](https://skills.suedeai.ai/directory/thedotmack/claude-mem/#babysit)
 
 <a id="trailofbits--skills"></a>
 
@@ -343,6 +503,21 @@ Skills for reviewing pull requests, refactoring, linting and enforcing code stan
 - **94/100 · A** · [remove-technical-debt](https://github.com/wondelai/skills/blob/main/remove-technical-debt/SKILL.md): Guided journey from a large aged codebase everyone fears to touch to one that is safe to change, legible, bounded, and resilient - paid down in place without a rewrite. [Suede](https://skills.suedeai.ai/directory/wondelai/skills/#remove-technical-debt)
 - **94/100 · A** · [software-design-philosophy](https://github.com/wondelai/skills/blob/main/software-design-philosophy/SKILL.md): Manage software complexity through deep modules, information hiding, and strategic programming. [Suede](https://skills.suedeai.ai/directory/wondelai/skills/#software-design-philosophy)
 - **94/100 · A** · [working-with-legacy-code](https://github.com/wondelai/skills/blob/main/working-with-legacy-code/SKILL.md): Safely change and test untested codebases using Feathers' "Working Effectively with Legacy Code". [Suede](https://skills.suedeai.ai/directory/wondelai/skills/#working-with-legacy-code)
+
+<a id="wshobson--agents"></a>
+
+## wshobson/agents
+
+[Repository](https://github.com/wshobson/agents) · Publisher: [wshobson](https://github.com/wshobson) · [Suede listing](https://skills.suedeai.ai/directory/wshobson/agents/)
+
+- **92/100 · A** · [architecture-decision-records](https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/skills/architecture-decision-records/SKILL.md): Write and maintain Architecture Decision Records (ADRs) following best practices for technical decision documentation. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#architecture-decision-records)
+- **92/100 · A** · [code-review-excellence](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/code-review-excellence/SKILL.md): Master effective code review practices to provide constructive feedback, catch bugs early, and foster knowledge sharing while maintaining team morale. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#code-review-excellence)
+- **92/100 · A** · [godot-gdscript-patterns](https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/godot-gdscript-patterns/SKILL.md): Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#godot-gdscript-patterns)
+- **92/100 · A** · [modern-javascript-patterns](https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md): Master ES6+ features including async/await, destructuring, spread operators, arrow functions, promises, modules, iterators, generators, and functional programming patterns for writing clean, efficient JavaScript code. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#modern-javascript-patterns)
+- **92/100 · A** · [multi-reviewer-patterns](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/multi-reviewer-patterns/SKILL.md): Coordinate parallel code reviews across multiple quality dimensions with finding deduplication, severity calibration, and consolidated reporting. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#multi-reviewer-patterns)
+- **92/100 · A** · [shellcheck-configuration](https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/shellcheck-configuration/SKILL.md): Master ShellCheck static analysis configuration and usage for shell script quality. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#shellcheck-configuration)
+- **92/100 · A** · [track-management](https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/track-management/SKILL.md): Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, and refactors. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#track-management)
+- **91/100 · A** · [python-code-style](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-code-style/SKILL.md): Python code style, linting, formatting, naming conventions, and documentation standards. [Suede](https://skills.suedeai.ai/directory/wshobson/agents/#python-code-style)
 
 ---
 

@@ -33,6 +33,14 @@
   "AI agent agent skills",
   "agent skills directory"
  ],
+ "directory/addyosmani/agent-skills/index.html": [
+  "addyosmani/agent-skills skills",
+  "agent-skills skills",
+  "addyosmani agent skills",
+  "agent-skills claude skills",
+  "testing and QA agent skills",
+  "agent skills directory"
+ ],
  "directory/agentrhq/authsome/authsome/index.html": [
   "authsome skill by agentrhq",
   "authsome skill",
@@ -77,6 +85,14 @@
   "AI agent directory",
   "agent evidence ratings"
  ],
+ "directory/agents365-ai/drawio-skill/index.html": [
+  "Agents365-ai/drawio-skill skills",
+  "drawio-skill skills",
+  "Agents365-ai agent skills",
+  "drawio-skill claude skills",
+  "video image and audio agent skills",
+  "agent skills directory"
+ ],
  "directory/agiwhitelist/auteur/auteur/alternatives/index.html": [
   "auteur alternatives",
   "auteur skill alternatives",
@@ -91,6 +107,14 @@
   "agiwhitelist skills",
   "frontend and design agent skills",
   "SKILL.md"
+ ],
+ "directory/agricidaniel/claude-obsidian/index.html": [
+  "AgriciDaniel/claude-obsidian skills",
+  "claude-obsidian skills",
+  "AgriciDaniel agent skills",
+  "claude-obsidian claude skills",
+  "productivity agent skills",
+  "agent skills directory"
  ],
  "directory/agricidaniel/claude-seo/index.html": [
   "AgriciDaniel/claude-seo skills",
@@ -289,6 +313,22 @@
   "marketing and SEO agent skills",
   "agent skills directory"
  ],
+ "directory/alibaba/open-code-review/index.html": [
+  "alibaba/open-code-review skills",
+  "open-code-review skills",
+  "alibaba agent skills",
+  "open-code-review claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
+ ],
+ "directory/alirezarezvani/claude-skills/index.html": [
+  "alirezarezvani/claude-skills skills",
+  "claude-skills skills",
+  "alirezarezvani agent skills",
+  "claude-skills claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
  "directory/alisa0808/vibe-creating-skill/vibe-creating-prompt/alternatives/index.html": [
   "vibe-creating-prompt alternatives",
   "vibe-creating-prompt skill alternatives",
@@ -325,6 +365,14 @@
   "alonw0 agent skills",
   "web-asset-generator claude skills",
   "video image and audio agent skills",
+  "agent skills directory"
+ ],
+ "directory/anbeime/skill/index.html": [
+  "anbeime/skill skills",
+  "skill skills",
+  "anbeime agent skills",
+  "skill claude skills",
+  "developer tools agent skills",
   "agent skills directory"
  ],
  "directory/andrewsiah/agentswarm-work-skill/agentswarm-work/index.html": [
@@ -843,6 +891,14 @@
   "DevOps and cloud agent skills",
   "agent skills directory"
  ],
+ "directory/ayghri/i-have-adhd/index.html": [
+  "ayghri/i-have-adhd skills",
+  "i-have-adhd skills",
+  "ayghri agent skills",
+  "i-have-adhd claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
  "directory/badges/index.html": [
   "agent skill badge",
   "Claude Code skill badge",
@@ -1220,11 +1276,43 @@
   "best business and finance skills",
   "agent skills directory"
  ],
+ "directory/career-ops-hq/career-ops/index.html": [
+  "career-ops-hq/career-ops skills",
+  "career-ops skills",
+  "career-ops-hq agent skills",
+  "career-ops claude skills",
+  "business and finance agent skills",
+  "agent skills directory"
+ ],
+ "directory/cathrynlavery/diagram-design/index.html": [
+  "cathrynlavery/diagram-design skills",
+  "diagram-design skills",
+  "cathrynlavery agent skills",
+  "diagram-design claude skills",
+  "video image and audio agent skills",
+  "agent skills directory"
+ ],
  "directory/check/index.html": [
   "skill ai visibility check",
   "agent skill score check",
   "check my claude skill",
   "skill description best practices"
+ ],
+ "directory/cherryhq/cherry-studio/index.html": [
+  "CherryHQ/cherry-studio skills",
+  "cherry-studio skills",
+  "CherryHQ agent skills",
+  "cherry-studio claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
+ "directory/citrolabs/ego-lite/index.html": [
+  "citrolabs/ego-lite skills",
+  "ego-lite skills",
+  "citrolabs agent skills",
+  "ego-lite claude skills",
+  "testing and QA agent skills",
+  "agent skills directory"
  ],
  "directory/cloudflare/security-audit-skill/security-audit/alternatives/index.html": [
   "security-audit alternatives",
@@ -1378,6 +1466,14 @@
   "code review claude skills",
   "code review skills for codex",
   "best code review skills",
+  "agent skills directory"
+ ],
+ "directory/code-yeongyu/oh-my-openagent/index.html": [
+  "code-yeongyu/oh-my-openagent skills",
+  "oh-my-openagent skills",
+  "code-yeongyu agent skills",
+  "oh-my-openagent claude skills",
+  "developer tools agent skills",
   "agent skills directory"
  ],
  "directory/coderabbitai/skills/code-review/alternatives/index.html": [
@@ -2490,6 +2586,14 @@
   "best data and database skills",
   "agent skills directory"
  ],
+ "directory/davila7/claude-code-templates/index.html": [
+  "davila7/claude-code-templates skills",
+  "claude-code-templates skills",
+  "davila7 agent skills",
+  "claude-code-templates claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
  "directory/deanpeters/product-manager-skills/autonomous-investigation/index.html": [
   "autonomous-investigation skill by deanpeters",
   "autonomous-investigation skill",
@@ -2618,6 +2722,14 @@
   "DevOps and cloud claude skills",
   "DevOps and cloud skills for codex",
   "best DevOps and cloud skills",
+  "agent skills directory"
+ ],
+ "directory/dietrichgebert/ponytail/index.html": [
+  "DietrichGebert/ponytail skills",
+  "ponytail skills",
+  "DietrichGebert agent skills",
+  "ponytail claude skills",
+  "developer tools agent skills",
   "agent skills directory"
  ],
  "directory/digidai/product-manager-skills/index.html": [
@@ -2852,6 +2964,14 @@
   "developer tools agent skills",
   "agent skills directory"
  ],
+ "directory/eigent-ai/eigent/index.html": [
+  "eigent-ai/eigent skills",
+  "eigent skills",
+  "eigent-ai agent skills",
+  "eigent claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
+ ],
  "directory/emblemcompany/agent-skills/emblem-ai-agent-wallet/index.html": [
   "emblem-ai-agent-wallet skill by EmblemCompany",
   "emblem-ai-agent-wallet skill",
@@ -2953,12 +3073,28 @@
   "business and finance agent skills",
   "agent skills directory"
  ],
+ "directory/emilkowalski/skills/index.html": [
+  "emilkowalski/skills skills",
+  "skills skills",
+  "emilkowalski agent skills",
+  "skills claude skills",
+  "frontend and design agent skills",
+  "agent skills directory"
+ ],
  "directory/ericyoung-183/alpha-insights/index.html": [
   "Ericyoung-183/alpha-insights skills",
   "alpha-insights skills",
   "Ericyoung-183 agent skills",
   "alpha-insights claude skills",
   "business and finance agent skills",
+  "agent skills directory"
+ ],
+ "directory/erkamyaman/rust-anything/index.html": [
+  "erkamyaman/rust-anything skills",
+  "rust-anything skills",
+  "erkamyaman agent skills",
+  "rust-anything claude skills",
+  "developer tools agent skills",
   "agent skills directory"
  ],
  "directory/expo/skills/eas-app-stores/index.html": [
@@ -3857,6 +3993,14 @@
   "developer tools agent skills",
   "SKILL.md"
  ],
+ "directory/gentleman-programming/gentle-ai/index.html": [
+  "Gentleman-Programming/gentle-ai skills",
+  "gentle-ai skills",
+  "Gentleman-Programming agent skills",
+  "gentle-ai claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
  "directory/getsentry/skills/blog-writing-guide/index.html": [
   "blog-writing-guide skill by getsentry",
   "blog-writing-guide skill",
@@ -4117,6 +4261,14 @@
   "taste-design skill by google-labs-code/stitch-skills",
   "frontend and design agent skills",
   "agent skill assessment"
+ ],
+ "directory/google/elephant-goldfish-model/index.html": [
+  "google/elephant-goldfish-model skills",
+  "elephant-goldfish-model skills",
+  "google agent skills",
+  "elephant-goldfish-model claude skills",
+  "frontend and design agent skills",
+  "agent skills directory"
  ],
  "directory/google/skills/agent-platform-alert-configuration/index.html": [
   "agent-platform-alert-configuration skill by google/skills",
@@ -6145,6 +6297,22 @@
   "productivity agent skills",
   "agent skills directory"
  ],
+ "directory/jakeschincariol/day-trader-skill/index.html": [
+  "Jakeschincariol/day-trader-skill skills",
+  "day-trader-skill skills",
+  "Jakeschincariol agent skills",
+  "day-trader-skill claude skills",
+  "business and finance agent skills",
+  "agent skills directory"
+ ],
+ "directory/jakeschincariol/replica-skill/index.html": [
+  "Jakeschincariol/replica-skill skills",
+  "replica-skill skills",
+  "Jakeschincariol agent skills",
+  "replica-skill claude skills",
+  "frontend and design agent skills",
+  "agent skills directory"
+ ],
  "directory/jasoncolapietro/suede-creator-skills/index.html": [
   "marketing and workflow agent skills",
   "code review agent skills",
@@ -6316,6 +6484,14 @@
   "jeffallan skills",
   "data and database agent skills",
   "SKILL.md"
+ ],
+ "directory/jimliu/baoyu-skills/index.html": [
+  "JimLiu/baoyu-skills skills",
+  "baoyu-skills skills",
+  "JimLiu agent skills",
+  "baoyu-skills claude skills",
+  "video image and audio agent skills",
+  "agent skills directory"
  ],
  "directory/k-dense-ai/claude-scientific-skills/analytical-method-validation/index.html": [
   "analytical-method-validation skill by K-Dense-AI",
@@ -6598,6 +6774,14 @@
   "science and research agent skills",
   "agent skill assessment"
  ],
+ "directory/k-dense-ai/scientific-agent-skills/index.html": [
+  "K-Dense-AI/scientific-agent-skills skills",
+  "scientific-agent-skills skills",
+  "K-Dense-AI agent skills",
+  "scientific-agent-skills claude skills",
+  "science and research agent skills",
+  "agent skills directory"
+ ],
  "directory/k-kolomeitsev/data-structure-protocol/data-structure-protocol/index.html": [
   "data-structure-protocol skill by k-kolomeitsev",
   "data-structure-protocol skill",
@@ -6607,6 +6791,22 @@
   "AI agent agent skills",
   "SKILL.md"
  ],
+ "directory/kaankiziltug/logo-design-skill/index.html": [
+  "kaankiziltug/logo-design-skill skills",
+  "logo-design-skill skills",
+  "kaankiziltug agent skills",
+  "logo-design-skill claude skills",
+  "frontend and design agent skills",
+  "agent skills directory"
+ ],
+ "directory/kajisho5/ffmpeg-skill/index.html": [
+  "kajisho5/ffmpeg-skill skills",
+  "ffmpeg-skill skills",
+  "kajisho5 agent skills",
+  "ffmpeg-skill claude skills",
+  "video image and audio agent skills",
+  "agent skills directory"
+ ],
  "directory/klingai-tech/claude-plugin/index.html": [
   "klingai-tech/claude-plugin skills",
   "claude-plugin skills",
@@ -6615,12 +6815,28 @@
   "video image and audio agent skills",
   "agent skills directory"
  ],
+ "directory/knowifylab/understand-anything/index.html": [
+  "KnowifyLab/Understand-Anything skills",
+  "Understand-Anything skills",
+  "KnowifyLab agent skills",
+  "Understand-Anything claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
  "directory/korey2028-prog/resume-claim-guard/index.html": [
   "korey2028-prog/resume-claim-guard skills",
   "resume-claim-guard skills",
   "korey2028-prog agent skills",
   "resume-claim-guard claude skills",
   "writing and editing agent skills",
+  "agent skills directory"
+ ],
+ "directory/krillinai/opencreator/index.html": [
+  "krillinai/OpenCreator skills",
+  "OpenCreator skills",
+  "krillinai agent skills",
+  "OpenCreator claude skills",
+  "video image and audio agent skills",
   "agent skills directory"
  ],
  "directory/lackeyjb/playwright-skill/playwright-skill/alternatives/index.html": [
@@ -6827,6 +7043,14 @@
   "langgraph-persistence skill by langchain-ai/langchain-skills",
   "writing and editing agent skills",
   "agent skill assessment"
+ ],
+ "directory/latent-spaces/brag/index.html": [
+  "latent-spaces/brag skills",
+  "brag skills",
+  "latent-spaces agent skills",
+  "brag claude skills",
+  "video image and audio agent skills",
+  "agent skills directory"
  ],
  "directory/leonxlnx/taste-skill/brandkit/index.html": [
   "brandkit skill by Leonxlnx/taste-skill",
@@ -8042,6 +8266,14 @@
   "DevOps and cloud agent skills",
   "agent skill assessment"
  ],
+ "directory/microsoft/skillopt/index.html": [
+  "microsoft/SkillOpt skills",
+  "SkillOpt skills",
+  "microsoft agent skills",
+  "SkillOpt claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
+ ],
  "directory/minimax-ai/skills/design-style-skill/index.html": [
   "design-style-skill skill by MiniMax-AI",
   "design-style-skill skill",
@@ -8181,6 +8413,14 @@
   "MiniMax-AI skills",
   "video image and audio agent skills",
   "SKILL.md"
+ ],
+ "directory/miqdadbadjuber/anti-slop/index.html": [
+  "miqdadbadjuber/anti-slop skills",
+  "anti-slop skills",
+  "miqdadbadjuber agent skills",
+  "anti-slop claude skills",
+  "frontend and design agent skills",
+  "agent skills directory"
  ],
  "directory/modem-dev/skills/write-discoverable-code/index.html": [
   "write-discoverable-code skill by modem-dev",
@@ -8447,6 +8687,22 @@
   "muthuishere skills",
   "video image and audio agent skills",
   "SKILL.md"
+ ],
+ "directory/mutonby/openshorts/index.html": [
+  "mutonby/openshorts skills",
+  "openshorts skills",
+  "mutonby agent skills",
+  "openshorts claude skills",
+  "video image and audio agent skills",
+  "agent skills directory"
+ ],
+ "directory/nanocoai/nanoclaw/index.html": [
+  "nanocoai/nanoclaw skills",
+  "nanoclaw skills",
+  "nanocoai agent skills",
+  "nanoclaw claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
  ],
  "directory/necmttn/ax/ax-extract-workflow/index.html": [
   "ax-extract-workflow skill by Necmttn",
@@ -8720,6 +8976,14 @@
   "data and database agent skills",
   "agent skill assessment"
  ],
+ "directory/nevamind-ai/memu/index.html": [
+  "NevaMind-AI/memU skills",
+  "memU skills",
+  "NevaMind-AI agent skills",
+  "memU claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
+ ],
  "directory/new/index.html": [
   "new claude code skills",
   "new agent skills",
@@ -8768,6 +9032,30 @@
   "ui-ux-pro-max skill by nextlevelbuilder/ui-ux-pro-max-skill",
   "frontend and design agent skills",
   "agent skill assessment"
+ ],
+ "directory/nexu-io/open-design/index.html": [
+  "nexu-io/open-design skills",
+  "open-design skills",
+  "nexu-io agent skills",
+  "open-design claude skills",
+  "frontend and design agent skills",
+  "agent skills directory"
+ ],
+ "directory/nexu-io/openmotion/index.html": [
+  "nexu-io/openmotion skills",
+  "openmotion skills",
+  "nexu-io agent skills",
+  "openmotion claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
+ "directory/nidhinjs/prompt-master/index.html": [
+  "nidhinjs/prompt-master skills",
+  "prompt-master skills",
+  "nidhinjs agent skills",
+  "prompt-master claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
  ],
  "directory/nowork-studio/notfair/backlink-audit/alternatives/index.html": [
   "backlink-audit alternatives",
@@ -9362,6 +9650,14 @@
   "developer tools agent skills",
   "SKILL.md"
  ],
+ "directory/nvidia/skillspector/index.html": [
+  "NVIDIA/SkillSpector skills",
+  "SkillSpector skills",
+  "NVIDIA agent skills",
+  "SkillSpector claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
+ ],
  "directory/oakcoderx/awesome-agent-skills/index.html": [
   "OakcoderX/awesome-agent-skills skills",
   "awesome-agent-skills skills",
@@ -9560,6 +9856,14 @@
   "AI agent agent skills",
   "agent skill assessment"
  ],
+ "directory/obsidianmd/obsidian-skills/index.html": [
+  "obsidianmd/obsidian-skills skills",
+  "obsidian-skills skills",
+  "obsidianmd agent skills",
+  "obsidian-skills claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
  "directory/octav-labs/octav-api-skill/index.html": [
   "Octav-Labs/octav-api-skill skills",
   "octav-api-skill skills",
@@ -9617,6 +9921,14 @@
   "ohad6k skills",
   "marketing and SEO agent skills",
   "SKILL.md"
+ ],
+ "directory/oleenwang/docsmith-skills/index.html": [
+  "oleenwang/docsmith-skills skills",
+  "docsmith-skills skills",
+  "oleenwang agent skills",
+  "docsmith-skills claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
  ],
  "directory/openai/skills/index.html": [
   "openai/skills skills",
@@ -9791,6 +10103,38 @@
   "Orkas-AI skills",
   "video image and audio agent skills",
   "SKILL.md"
+ ],
+ "directory/othmanadi/planning-with-files/index.html": [
+  "OthmanAdi/planning-with-files skills",
+  "planning-with-files skills",
+  "OthmanAdi agent skills",
+  "planning-with-files claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
+ "directory/paperclipai/paperclip/index.html": [
+  "paperclipai/paperclip skills",
+  "paperclip skills",
+  "paperclipai agent skills",
+  "paperclip claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
+ ],
+ "directory/pascalorg/editor/index.html": [
+  "pascalorg/editor skills",
+  "editor skills",
+  "pascalorg agent skills",
+  "editor claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
+ ],
+ "directory/patch-gg/pixelfx/index.html": [
+  "patch-gg/pixelfx skills",
+  "pixelfx skills",
+  "patch-gg agent skills",
+  "pixelfx claude skills",
+  "frontend and design agent skills",
+  "agent skills directory"
  ],
  "directory/pbakaus/impeccable/impeccable/index.html": [
   "impeccable skill by pbakaus",
@@ -10142,6 +10486,13 @@
   "activeloopai claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/addyosmani/index.html": [
+  "addyosmani agent skills by score",
+  "addyosmani agent skills",
+  "addyosmani skills",
+  "addyosmani claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/agricidaniel/index.html": [
   "AgriciDaniel agent skills by score",
   "AgriciDaniel agent skills",
@@ -10156,11 +10507,32 @@
   "aistudio12 claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/alibaba/index.html": [
+  "alibaba agent skills by score",
+  "alibaba agent skills",
+  "alibaba skills",
+  "alibaba claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/alirezarezvani/index.html": [
+  "alirezarezvani agent skills by score",
+  "alirezarezvani agent skills",
+  "alirezarezvani skills",
+  "alirezarezvani claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/alisa0808/index.html": [
   "Alisa0808 agent skills by score",
   "Alisa0808 agent skills",
   "Alisa0808 skills",
   "Alisa0808 claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/anbeime/index.html": [
+  "anbeime agent skills by score",
+  "anbeime agent skills",
+  "anbeime skills",
+  "anbeime claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/angular/index.html": [
@@ -10242,11 +10614,25 @@
   "Browserbase claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/cherryhq/index.html": [
+  "CherryHQ agent skills by score",
+  "CherryHQ agent skills",
+  "CherryHQ skills",
+  "CherryHQ claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/cloudflare/index.html": [
   "cloudflare agent skills by score",
   "Cloudflare agent skills",
   "cloudflare skills",
   "Cloudflare claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/code-yeongyu/index.html": [
+  "code-yeongyu agent skills by score",
+  "code-yeongyu agent skills",
+  "code-yeongyu skills",
+  "code-yeongyu claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/coderabbitai/index.html": [
@@ -10300,11 +10686,25 @@
   "danjdewhurst claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/davila7/index.html": [
+  "davila7 agent skills by score",
+  "davila7 agent skills",
+  "davila7 skills",
+  "davila7 claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/deanpeters/index.html": [
   "deanpeters agent skills by score",
   "deanpeters agent skills",
   "deanpeters skills",
   "deanpeters claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/dietrichgebert/index.html": [
+  "DietrichGebert agent skills by score",
+  "DietrichGebert agent skills",
+  "DietrichGebert skills",
+  "DietrichGebert claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/eduardo-sl/index.html": [
@@ -10314,11 +10714,25 @@
   "eduardo-sl claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/eigent-ai/index.html": [
+  "eigent-ai agent skills by score",
+  "eigent-ai agent skills",
+  "eigent-ai skills",
+  "eigent-ai claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/emblemcompany/index.html": [
   "EmblemCompany agent skills by score",
   "EmblemCompany agent skills",
   "EmblemCompany skills",
   "EmblemCompany claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/emilkowalski/index.html": [
+  "emilkowalski agent skills by score",
+  "emilkowalski agent skills",
+  "emilkowalski skills",
+  "emilkowalski claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/expo/index.html": [
@@ -10369,6 +10783,13 @@
   "garrytan agent skills",
   "garrytan skills",
   "garrytan claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/gentleman-programming/index.html": [
+  "Gentleman-Programming agent skills by score",
+  "Gentleman-Programming agent skills",
+  "Gentleman-Programming skills",
+  "Gentleman-Programming claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/getsentry/index.html": [
@@ -10492,11 +10913,25 @@
   "inhouseseo claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/jakeschincariol/index.html": [
+  "Jakeschincariol agent skills by score",
+  "Jakeschincariol agent skills",
+  "Jakeschincariol skills",
+  "Jakeschincariol claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/jeffallan/index.html": [
   "jeffallan agent skills by score",
   "jeffallan agent skills",
   "jeffallan skills",
   "jeffallan claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/jimliu/index.html": [
+  "JimLiu agent skills by score",
+  "JimLiu agent skills",
+  "JimLiu skills",
+  "JimLiu claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/k-dense-ai/index.html": [
@@ -10513,6 +10948,20 @@
   "klingai-tech claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/knowifylab/index.html": [
+  "KnowifyLab agent skills by score",
+  "KnowifyLab agent skills",
+  "KnowifyLab skills",
+  "KnowifyLab claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/krillinai/index.html": [
+  "krillinai agent skills by score",
+  "krillinai agent skills",
+  "krillinai skills",
+  "krillinai claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/lambdatest/index.html": [
   "LambdaTest agent skills by score",
   "LambdaTest agent skills",
@@ -10525,6 +10974,13 @@
   "langchain-ai agent skills",
   "langchain-ai skills",
   "langchain-ai claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/latent-spaces/index.html": [
+  "latent-spaces agent skills by score",
+  "latent-spaces agent skills",
+  "latent-spaces skills",
+  "latent-spaces claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/leonxlnx/index.html": [
@@ -10613,6 +11069,13 @@
   "MiniMax skills",
   "agent skill publishers"
  ],
+ "directory/publishers/miqdadbadjuber/index.html": [
+  "miqdadbadjuber agent skills by score",
+  "miqdadbadjuber agent skills",
+  "miqdadbadjuber skills",
+  "miqdadbadjuber claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/mohamedabdallah-14/index.html": [
   "MohamedAbdallah-14 agent skills by score",
   "MohamedAbdallah-14 agent skills",
@@ -10639,6 +11102,20 @@
   "muratcankoylan agent skills",
   "muratcankoylan skills",
   "muratcankoylan claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/mutonby/index.html": [
+  "mutonby agent skills by score",
+  "mutonby agent skills",
+  "mutonby skills",
+  "mutonby claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/nanocoai/index.html": [
+  "nanocoai agent skills by score",
+  "nanocoai agent skills",
+  "nanocoai skills",
+  "nanocoai claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/necmttn/index.html": [
@@ -10670,6 +11147,13 @@
   "nextlevelbuilder claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/nexu-io/index.html": [
+  "nexu-io agent skills by score",
+  "nexu-io agent skills",
+  "nexu-io skills",
+  "nexu-io claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/nowork-studio/index.html": [
   "nowork-studio agent skills by score",
   "nowork-studio agent skills",
@@ -10691,11 +11175,25 @@
   "obra claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/obsidianmd/index.html": [
+  "obsidianmd agent skills by score",
+  "obsidianmd agent skills",
+  "obsidianmd skills",
+  "obsidianmd claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/ohad6k/index.html": [
   "ohad6k agent skills by score",
   "ohad6k agent skills",
   "ohad6k skills",
   "ohad6k claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/oleenwang/index.html": [
+  "oleenwang agent skills by score",
+  "oleenwang agent skills",
+  "oleenwang skills",
+  "oleenwang claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/openai/index.html": [
@@ -10717,6 +11215,27 @@
   "Orkas-AI agent skills",
   "Orkas-AI skills",
   "Orkas-AI claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/othmanadi/index.html": [
+  "OthmanAdi agent skills by score",
+  "OthmanAdi agent skills",
+  "OthmanAdi skills",
+  "OthmanAdi claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/paperclipai/index.html": [
+  "paperclipai agent skills by score",
+  "paperclipai agent skills",
+  "paperclipai skills",
+  "paperclipai claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/pascalorg/index.html": [
+  "pascalorg agent skills by score",
+  "pascalorg agent skills",
+  "pascalorg skills",
+  "pascalorg claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/phuryn/index.html": [
@@ -10761,6 +11280,13 @@
   "Redis claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/rehan-remade/index.html": [
+  "rehan-remade agent skills by score",
+  "rehan-remade agent skills",
+  "rehan-remade skills",
+  "rehan-remade claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/replicate/index.html": [
   "replicate agent skills by score",
   "Replicate agent skills",
@@ -10773,6 +11299,13 @@
   "Resend agent skills",
   "resend skills",
   "Resend claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/ryze-ai-adgent/index.html": [
+  "Ryze-AI-Adgent agent skills by score",
+  "Ryze-AI-Adgent agent skills",
+  "Ryze-AI-Adgent skills",
+  "Ryze-AI-Adgent claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/sanity-io/index.html": [
@@ -10846,6 +11379,13 @@
   "takechanman1228 claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/taskade/index.html": [
+  "taskade agent skills by score",
+  "taskade agent skills",
+  "taskade skills",
+  "taskade claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/tencent/index.html": [
   "Tencent agent skills by score",
   "Tencent agent skills",
@@ -10858,6 +11398,20 @@
   "testdino-hq agent skills",
   "testdino-hq skills",
   "testdino-hq claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/thedesignproject/index.html": [
+  "thedesignproject agent skills by score",
+  "thedesignproject agent skills",
+  "thedesignproject skills",
+  "thedesignproject claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/thedotmack/index.html": [
+  "thedotmack agent skills by score",
+  "thedotmack agent skills",
+  "thedotmack skills",
+  "thedotmack claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/tjboudreaux/index.html": [
@@ -10918,6 +11472,13 @@
   "vostride claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/wanshuiyin/index.html": [
+  "wanshuiyin agent skills by score",
+  "wanshuiyin agent skills",
+  "wanshuiyin skills",
+  "wanshuiyin claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/wondelai/index.html": [
   "wondelai agent skills by score",
   "wondelai agent skills",
@@ -10925,11 +11486,32 @@
   "wondelai claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/wshobson/index.html": [
+  "wshobson agent skills by score",
+  "wshobson agent skills",
+  "wshobson skills",
+  "wshobson claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/yikart/index.html": [
+  "yikart agent skills by score",
+  "yikart agent skills",
+  "yikart skills",
+  "yikart claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/ykdojo/index.html": [
   "ykdojo agent skills by score",
   "ykdojo agent skills",
   "ykdojo skills",
   "ykdojo claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/yuan1z0825/index.html": [
+  "Yuan1z0825 agent skills by score",
+  "Yuan1z0825 agent skills",
+  "Yuan1z0825 skills",
+  "Yuan1z0825 claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/zeropointrepo/index.html": [
@@ -11287,6 +11869,14 @@
   "AI agent agent skills",
   "SKILL.md"
  ],
+ "directory/rehan-remade/universal-modder/index.html": [
+  "rehan-remade/universal-modder skills",
+  "universal-modder skills",
+  "rehan-remade agent skills",
+  "universal-modder claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
+ ],
  "directory/renezander030/capcut-cli/capcut-edit/alternatives/index.html": [
   "capcut-edit alternatives",
   "capcut-edit skill alternatives",
@@ -11486,6 +12076,14 @@
   "agents.md examples",
   "claude.md examples",
   "prompt libraries"
+ ],
+ "directory/ryze-ai-adgent/open-seo-mcp-claude-skills/index.html": [
+  "Ryze-AI-Adgent/open-seo-mcp-claude-skills skills",
+  "open-seo-mcp-claude-skills skills",
+  "Ryze-AI-Adgent agent skills",
+  "open-seo-mcp-claude-skills claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
  ],
  "directory/sanity-io/agent-toolkit/index.html": [
   "sanity-io/agent-toolkit skills",
@@ -12134,6 +12732,14 @@
   "product management agent skills",
   "agent skills directory"
  ],
+ "directory/taskade/skills/index.html": [
+  "taskade/skills skills",
+  "skills skills",
+  "taskade agent skills",
+  "skills claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
  "directory/tencent/ai-infra-guard/aig-scanner/alternatives/index.html": [
   "aig-scanner alternatives",
   "aig-scanner skill alternatives",
@@ -12155,6 +12761,14 @@
   "Tencent agent skills",
   "AI-Infra-Guard claude skills",
   "security agent skills",
+  "agent skills directory"
+ ],
+ "directory/teng-lin/notebooklm-py/index.html": [
+  "teng-lin/notebooklm-py skills",
+  "notebooklm-py skills",
+  "teng-lin agent skills",
+  "notebooklm-py claude skills",
+  "developer tools agent skills",
   "agent skills directory"
  ],
  "directory/testdino-hq/playwright-skill/index.html": [
@@ -12185,6 +12799,22 @@
   "testing and QA claude skills",
   "testing and QA skills for codex",
   "best testing and QA skills",
+  "agent skills directory"
+ ],
+ "directory/thedesignproject/agent-skills/index.html": [
+  "thedesignproject/agent-skills skills",
+  "agent-skills skills",
+  "thedesignproject agent skills",
+  "agent-skills claude skills",
+  "frontend and design agent skills",
+  "agent skills directory"
+ ],
+ "directory/thedotmack/claude-mem/index.html": [
+  "thedotmack/claude-mem skills",
+  "claude-mem skills",
+  "thedotmack agent skills",
+  "claude-mem claude skills",
+  "developer tools agent skills",
   "agent skills directory"
  ],
  "directory/tjboudreaux/cc-thinking-skills/index.html": [
@@ -12356,6 +12986,13 @@
   "best app builder skills",
   "app builder skills for codex"
  ],
+ "directory/topics/audio-editing/index.html": [
+  "audio editing and mastering skills for claude code and codex",
+  "audio editing agent skills",
+  "audio editing claude skills",
+  "best audio editing skills",
+  "audio editing skills for codex"
+ ],
  "directory/topics/authentication/index.html": [
   "authentication and login skills for claude code and codex",
   "authentication agent skills",
@@ -12441,6 +13078,20 @@
   "character and avatar claude skills",
   "best character and avatar skills",
   "character and avatar skills for codex"
+ ],
+ "directory/topics/chatbot-builders/index.html": [
+  "chatbot builders skills for claude code and codex",
+  "chatbot builder agent skills",
+  "chatbot builder claude skills",
+  "best chatbot builder skills",
+  "chatbot builder skills for codex"
+ ],
+ "directory/topics/chatbots/index.html": [
+  "chatbots skills for claude code and codex",
+  "chatbot agent skills",
+  "chatbot claude skills",
+  "best chatbot skills",
+  "chatbot skills for codex"
  ],
  "directory/topics/chemistry/index.html": [
   "chemistry and drug discovery skills for claude code and codex",
@@ -12734,6 +13385,13 @@
   "best fun skills",
   "fun skills for codex"
  ],
+ "directory/topics/game-development/index.html": [
+  "game development skills for claude code and codex",
+  "game development agent skills",
+  "game development claude skills",
+  "best game development skills",
+  "game development skills for codex"
+ ],
  "directory/topics/general-writing/index.html": [
   "general writing skills for claude code and codex",
   "writing agent skills",
@@ -12831,6 +13489,13 @@
   "image generation claude skills",
   "best image generation skills",
   "image generation skills for codex"
+ ],
+ "directory/topics/image-upscaling/index.html": [
+  "photo enhancement and upscaling skills for claude code and codex",
+  "image upscaling agent skills",
+  "image upscaling claude skills",
+  "best image upscaling skills",
+  "image upscaling skills for codex"
  ],
  "directory/topics/incident-response/index.html": [
   "incident response and sre skills for claude code and codex",
@@ -13028,12 +13693,26 @@
   "best music release and rights skills",
   "music release and rights skills for codex"
  ],
+ "directory/topics/music-theory/index.html": [
+  "guitar and music theory skills for claude code and codex",
+  "music theory agent skills",
+  "music theory claude skills",
+  "best music theory skills",
+  "music theory skills for codex"
+ ],
  "directory/topics/newsletters/index.html": [
   "newsletters skills for claude code and codex",
   "newsletter agent skills",
   "newsletter claude skills",
   "best newsletter skills",
   "newsletter skills for codex"
+ ],
+ "directory/topics/nonprofits-grants/index.html": [
+  "nonprofits and grants skills for claude code and codex",
+  "nonprofit and grant agent skills",
+  "nonprofit and grant claude skills",
+  "best nonprofit and grant skills",
+  "nonprofit and grant skills for codex"
  ],
  "directory/topics/note-taking/index.html": [
   "note taking skills for claude code and codex",
@@ -13320,6 +13999,13 @@
   "best serverless skills",
   "serverless skills for codex"
  ],
+ "directory/topics/shopify-ecommerce-dev/index.html": [
+  "shopify and e-commerce development skills for claude code and codex",
+  "Shopify and e-commerce development agent skills",
+  "Shopify and e-commerce development claude skills",
+  "best Shopify and e-commerce development skills",
+  "Shopify and e-commerce development skills for codex"
+ ],
  "directory/topics/short-form-clips/index.html": [
   "short-form clips and reels skills for claude code and codex",
   "short-form video agent skills",
@@ -13354,6 +14040,13 @@
   "social media claude skills",
   "best social media skills",
   "social media skills for codex"
+ ],
+ "directory/topics/sound-effects/index.html": [
+  "sound effects skills for claude code and codex",
+  "sound effect agent skills",
+  "sound effect claude skills",
+  "best sound effect skills",
+  "sound effect skills for codex"
  ],
  "directory/topics/speech-to-text/index.html": [
   "transcription and speech to text skills for claude code and codex",
@@ -13551,6 +14244,20 @@
   "video analysis claude skills",
   "best video analysis skills",
   "video analysis skills for codex"
+ ],
+ "directory/topics/voice-agents/index.html": [
+  "voice agents skills for claude code and codex",
+  "voice agent agent skills",
+  "voice agent claude skills",
+  "best voice agent skills",
+  "voice agent skills for codex"
+ ],
+ "directory/topics/vue-nuxt/index.html": [
+  "vue and nuxt skills for claude code and codex",
+  "Vue and Nuxt agent skills",
+  "Vue and Nuxt claude skills",
+  "best Vue and Nuxt skills",
+  "Vue and Nuxt skills for codex"
  ],
  "directory/topics/vulnerability-scanning/index.html": [
   "vulnerability scanning skills for claude code and codex",
@@ -14080,6 +14787,14 @@
   "productivity agent skills",
   "SKILL.md"
  ],
+ "directory/tw93/kami/index.html": [
+  "tw93/Kami skills",
+  "Kami skills",
+  "tw93 agent skills",
+  "Kami claude skills",
+  "document and office file agent skills",
+  "agent skills directory"
+ ],
  "directory/unbrowse-ai/unbrowse/unbrowse/index.html": [
   "unbrowse skill by unbrowse-ai",
   "unbrowse skill",
@@ -14193,6 +14908,14 @@
   "developer tools agent skills",
   "agent skills directory"
  ],
+ "directory/virgiliojr94/book-to-skill/index.html": [
+  "virgiliojr94/book-to-skill skills",
+  "book-to-skill skills",
+  "virgiliojr94 agent skills",
+  "book-to-skill claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
+ ],
  "directory/voltagent/skills/create-voltagent/index.html": [
   "create-voltagent skill by VoltAgent",
   "create-voltagent skill",
@@ -14252,6 +14975,14 @@
   "vostride agent skills",
   "agent-qa claude skills",
   "testing and QA agent skills",
+  "agent skills directory"
+ ],
+ "directory/wanshuiyin/auto-claude-code-research-in-sleep/index.html": [
+  "wanshuiyin/Auto-claude-code-research-in-sleep skills",
+  "Auto-claude-code-research-in-sleep skills",
+  "wanshuiyin agent skills",
+  "Auto-claude-code-research-in-sleep claude skills",
+  "developer tools agent skills",
   "agent skills directory"
  ],
  "directory/waynehamadi/datacircle/index.html": [
@@ -14403,6 +15134,22 @@
   "security agent skills",
   "SKILL.md"
  ],
+ "directory/wshobson/agents/index.html": [
+  "wshobson/agents skills",
+  "agents skills",
+  "wshobson agent skills",
+  "agents claude skills",
+  "developer tools agent skills",
+  "agent skills directory"
+ ],
+ "directory/yikart/aitoearn/index.html": [
+  "yikart/AiToEarn skills",
+  "AiToEarn skills",
+  "yikart agent skills",
+  "AiToEarn claude skills",
+  "video image and audio agent skills",
+  "agent skills directory"
+ ],
  "directory/ykdojo/claude-code-tips/hn-summarize/index.html": [
   "hn-summarize skill by ykdojo",
   "hn-summarize skill",
@@ -14437,6 +15184,14 @@
   "ykdojo skills",
   "developer tools agent skills",
   "SKILL.md"
+ ],
+ "directory/yuan1z0825/nature-skills/index.html": [
+  "Yuan1z0825/nature-skills skills",
+  "nature-skills skills",
+  "Yuan1z0825 agent skills",
+  "nature-skills claude skills",
+  "writing and editing agent skills",
+  "agent skills directory"
  ],
  "directory/yusufkaraaslan/skill-seekers/skill-builder/index.html": [
   "skill-builder skill by yusufkaraaslan",

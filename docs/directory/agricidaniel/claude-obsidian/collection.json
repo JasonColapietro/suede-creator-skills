@@ -1,0 +1,1605 @@
+{
+  "schema_version": 1,
+  "repository": "AgriciDaniel/claude-obsidian",
+  "listing_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d0cd55689de04f958059616f4768c0ec",
+    "dataset_sha256": "f2f0eb2e79c6f792d6047a7dd171666b15f8692051762383ff9ec4694c5f7cc8"
+  },
+  "listed_skill_count": 15,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "agricidaniel/claude-obsidian/autoresearch",
+      "name": "autoresearch",
+      "description": "Run a bounded, source-grounded research loop, draft a cited dossier, and optionally propose a separately reviewed canonical vault merge. Use when the user wants autonomous or deep research that may access the public web. Triggers: /autoresearch, autoresearch, research this topic, deep dive into, investigate, find everything about, research and file, go research, build a wiki on.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/autoresearch/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/autoresearch/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/autoresearch",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/autoresearch",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/autoresearch/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/canvas",
+      "name": "canvas",
+      "description": "Create, inspect, and update Obsidian JSON Canvas boards with text, file, link, group, and edge nodes. Use for canvas status, canvas lists, visual maps, zones, spatial layouts, adding vault notes or media to a .canvas file, and requests such as create canvas, add to canvas, or put this on the canvas.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/canvas/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/canvas/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/canvas",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/canvas",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/canvas/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/defuddle",
+      "name": "defuddle",
+      "description": "Plan optional Defuddle extraction and retain already available local source files through reviewed filesystem capture. Use for defuddle, clean this URL, strip page clutter, readable Markdown from a web page, or preparing a web source for later wiki ingestion. Network extraction remains unavailable until an enforcing adapter is verified.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/defuddle/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/defuddle/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/defuddle",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/defuddle",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/defuddle/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/obsidian-bases",
+      "name": "obsidian-bases",
+      "description": "Explain, draft, and validate Obsidian Bases .base files with filters, formulas, properties, summaries, and table, card, list, or version-gated kanban views. Use for Obsidian Bases, database-like vault views, dynamic tables, reading lists, task trackers, filters, formulas, summaries, and .base file edits.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/obsidian-bases/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/obsidian-bases/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/obsidian-bases",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/obsidian-bases",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/obsidian-bases/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/obsidian-markdown",
+      "name": "obsidian-markdown",
+      "description": "Explain, draft, or validate Obsidian Flavored Markdown syntax: properties, wikilinks, embeds, callouts, tags, comments, highlights, block references, math, and Mermaid. Use when the user explicitly requests Obsidian note formatting or syntax help, not for general Markdown or broad vault operations.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/obsidian-markdown/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/obsidian-markdown/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/obsidian-markdown",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/obsidian-markdown",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/obsidian-markdown/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/save",
+      "name": "save",
+      "description": "Save a user-selected answer, decision, insight, or session summary into an Obsidian vault as one reviewed transaction. Use only when the user explicitly asks to preserve specific conversation content, not when they supply a file or URL to ingest. Triggers: /save, save this, save that answer, file this conversation, save this analysis, keep this insight, preserve this chat result.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/save/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/save/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/save",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/save",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/save/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/think",
+      "name": "think",
+      "description": "Apply the Fable-derived 10-stage OBSERVE, OBSERVE, LISTEN, THINK, CONNECT, CONNECT, FEEL, ACCEPT, CREATE, GROW loop to consequential or ambiguous vault and knowledge-base decisions. Use only on explicit /think requests or vault decision reviews (think this through for the wiki, vault tradeoff analysis, knowledge-base assumptions), not for generic coding or repository architecture reviews. This is a reasoning review, not a deterministic vault health check or repair workflow.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/think/SKILL.md"
+      },
+      "quality": {
+        "score": 87,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/think/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/think",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/think",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/think/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/wiki",
+      "name": "wiki",
+      "description": "Initialize, adopt, and route work for a separate Obsidian knowledge vault through the portable claude-obsidian core. Use for vault setup, scaffolding, workspace selection, cross-project configuration, or choosing the correct wiki sub-skill. Triggers: /wiki, set up wiki, scaffold vault, create knowledge base, adopt this vault, Obsidian vault, second brain setup, persistent wiki.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/wiki/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/wiki/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/wiki-cli",
+      "name": "wiki-cli",
+      "description": "Detect and use the official Obsidian command-line interface as a read-only vault transport; use for wiki-cli, Obsidian CLI, Obsidian read, Obsidian search, vault transport, which transport, transport detection, backlinks, tags, or Obsidian command line. Route general vault Q&A to wiki-query and BM25 indexing or reranking to wiki-retrieve. Mutations always go through the claude-obsidian transaction core.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/wiki-cli/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/wiki-cli/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-cli",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-cli",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-cli/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/wiki-fold",
+      "name": "wiki-fold",
+      "description": "Create a bounded, extractive, structurally idempotent rollup of recent Obsidian wiki log entries, with dry-run preview by default and one optional transaction apply. Use for manual log compression without modifying child pages. Triggers: fold the log, run a fold, run wiki-fold, log rollup, roll up log entries, commit the fold.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/wiki-fold/SKILL.md"
+      },
+      "quality": {
+        "score": 92,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/wiki-fold/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-fold",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-fold",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-fold/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/wiki-ingest",
+      "name": "wiki-ingest",
+      "description": "Ingest supplied source material into an Obsidian vault with provenance and claim tracking: pasted text, files staged in the selected vault's inbox or .raw archive, or explicitly approved URLs. Use for a single source or bounded batch, not for saving an assistant answer. Triggers: ingest, ingest this file, ingest this URL, process this source, read and file this source, batch ingest, ingest these sources.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/wiki-ingest/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/wiki-ingest/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-ingest",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-ingest",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-ingest/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/wiki-lint",
+      "name": "wiki-lint",
+      "description": "Run a deterministic, read-only health check on an Obsidian wiki. Use for lint, vault health check, audit wiki health, find orphans, find dead links, frontmatter audit, provenance audit, or wiki audit. Reports graph, link, frontmatter, provenance-ledger, empty-section, and stale-index findings; it does not reason broadly or repair files.",
+      "category": "code-review-quality",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/wiki-lint/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/wiki-lint/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-lint",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-lint",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-lint/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/wiki-mode",
+      "name": "wiki-mode",
+      "description": "Read or configure the vault filing methodology and suggest destinations for planned knowledge creation under Generic, LYT, PARA, or Zettelkasten. Use for wiki mode, methodology mode, what is my vault mode, set vault mode, switch to PARA, use LYT, Zettelkasten setup, change mode, configure mode, or methodology routing. This skill does not save content or migrate notes.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/wiki-mode/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/wiki-mode/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-mode",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-mode",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-mode/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/wiki-query",
+      "name": "wiki-query",
+      "description": "Answer an explicitly vault-scoped question from an Obsidian wiki without changing it. Use when the user selects the vault as the evidence source: query the wiki, query quick, query deep, explain from the wiki, summarize the vault, find in wiki, search the wiki, or based on the wiki. Do not route ordinary general-knowledge questions here.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/wiki-query/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/wiki-query/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-query",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-query",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-query/SKILL.md"
+      }
+    },
+    {
+      "id": "agricidaniel/claude-obsidian/wiki-retrieve",
+      "name": "wiki-retrieve",
+      "description": "Build, benchmark, diagnose, and query a vault-local contextual BM25 retrieval index with optional multilingual Nomic cosine reranking; use for retrieve index setup, hybrid retrieval, BM25, rerank, contextual prefixing, retrieval benchmarks, or chunk-search diagnostics. Route general vault Q&A to wiki-query and Obsidian CLI transport checks to wiki-cli. Derived caches stay under .vault-meta, remote egress requires explicit consent, and unavailable reranking falls back deterministically.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-17",
+        "assessment_date": "2026-12-20",
+        "skill_md_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/skills/wiki-retrieve/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/agricidaniel/claude-obsidian/wiki-retrieve/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-retrieve",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/AgriciDaniel/claude-obsidian/tree/main/skills/wiki-retrieve",
+        "publisher_setup_url": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/skills/wiki-retrieve/SKILL.md"
+      }
+    }
+  ]
+}
