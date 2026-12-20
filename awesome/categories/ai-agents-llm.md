@@ -6,7 +6,7 @@
 
 Skills that help an agent build, steer and evaluate other AI systems: prompt and context engineering, MCP servers, evals, subagent workflows, and model training and inference. Each one ships as a SKILL.md folder your agent loads only when the task calls for it.
 
-**613 accepted skills · 74 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**616 accepted skills · 75 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=ai-agents-llm&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -71,6 +71,7 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [Qiuner/birdview](#qiuner--birdview)
+- [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [redis/agent-skills](#redis--agent-skills)
 - [replicate/skills](#replicate--skills)
 - [resend/resend-skills](#resend--resend-skills)
@@ -1035,6 +1036,16 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 [Repository](https://github.com/Qiuner/birdview) · Publisher: [Qiuner](https://github.com/Qiuner) · [Suede listing](https://skills.suedeai.ai/directory/qiuner/birdview/)
 
 - **85/100 · B** · [birdview-compatibility](https://github.com/Qiuner/birdview/blob/main/compatibility-audit/SKILL.md): Audit the installed AI skill environment for duplicate installations, broad triggers and possible instruction conflicts. [Suede](https://skills.suedeai.ai/directory/qiuner/birdview/#birdview-compatibility)
+
+<a id="realjaymes--marketingagentskills"></a>
+
+## realjaymes/marketingagentskills
+
+[Repository](https://github.com/realjaymes/marketingagentskills) · Publisher: [realjaymes](https://github.com/realjaymes) · [Suede listing](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/)
+
+- **97/100 · A** · [agent-skill-builder](https://github.com/realjaymes/marketingagentskills/blob/main/skills/agent-skill-builder/SKILL.md): Quickly creates new Claude Code skills or translates ChatGPT projects into Claude Code skills. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#agent-skill-builder)
+- **94/100 · A** · [n8n-automation](https://github.com/realjaymes/marketingagentskills/blob/main/skills/n8n-automation/SKILL.md): Designs, builds, debugs, and documents n8n workflows and AI agent automations. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#n8n-automation)
+- **94/100 · A** · [skill-to-prompt](https://github.com/realjaymes/marketingagentskills/blob/main/skills/skill-to-prompt/SKILL.md): Converts Claude skills into ChatGPT Project format (prompt instructions + 1 knowledge file as .docx). [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#skill-to-prompt)
 
 <a id="redis--agent-skills"></a>
 

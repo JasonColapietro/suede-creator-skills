@@ -6,7 +6,7 @@
 
 Skills for interface design and frontend engineering: UI systems, CSS, components, motion and accessibility. They help an agent produce interfaces with deliberate visual decisions instead of default templates.
 
-**210 accepted skills · 34 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**212 accepted skills · 35 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **80–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=frontend-design&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -43,6 +43,7 @@ Skills for interface design and frontend engineering: UI systems, CSS, component
 - [ohad6k/emulo](#ohad6k--emulo)
 - [openai/skills](#openai--skills)
 - [pbakaus/impeccable](#pbakaus--impeccable)
+- [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [sanity-io/agent-toolkit](#sanity-io--agent-toolkit)
 - [stripe/ai](#stripe--ai)
 - [superdesigndev/superdesign-skill](#superdesigndev--superdesign-skill)
@@ -428,6 +429,15 @@ Skills for interface design and frontend engineering: UI systems, CSS, component
 [Repository](https://github.com/pbakaus/impeccable) · Publisher: [pbakaus](https://github.com/pbakaus) · [Suede listing](https://skills.suedeai.ai/directory/pbakaus/impeccable/impeccable/)
 
 - **94/100 · A** · [impeccable](https://github.com/pbakaus/impeccable/blob/main/cursor-plugin/skills/impeccable/SKILL.md): Guides frontend and native interface design through focused playbooks for hierarchy, typography, accessibility, responsive layouts, motion and UX copy. [Suede](https://skills.suedeai.ai/directory/pbakaus/impeccable/impeccable/)
+
+<a id="realjaymes--marketingagentskills"></a>
+
+## realjaymes/marketingagentskills
+
+[Repository](https://github.com/realjaymes/marketingagentskills) · Publisher: [realjaymes](https://github.com/realjaymes) · [Suede listing](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/)
+
+- **94/100 · A** · [vibe-coding](https://github.com/realjaymes/marketingagentskills/blob/main/skills/vibe-coding/SKILL.md): Guides beginner-to-intermediate developers through web development, Claude Code skills creation, and AI-assisted coding workflows. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#vibe-coding)
+- **93/100 · A** · [product-onboarding-activation](https://github.com/realjaymes/marketingagentskills/blob/main/skills/product-onboarding-activation/SKILL.md): Designs complete onboarding, activation, retention, and expansion lifecycles for SaaS products. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#product-onboarding-activation)
 
 <a id="sanity-io--agent-toolkit"></a>
 

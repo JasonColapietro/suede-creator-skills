@@ -2,17 +2,17 @@
   "snapshot": "2026-10-22",
   "install_snapshot": "2026-12-15",
   "scope": "Third-party listed skills; Suede excluded",
-  "total": 3933,
+  "total": 3967,
   "grades": {
-    "A": 2378,
-    "B": 1514,
+    "A": 2409,
+    "B": 1517,
     "C": 41,
     "D": 0
   },
   "cost_lanes": [
     [
       "free-open-source",
-      3502
+      3536
     ],
     [
       "free-with-service",
@@ -30,23 +30,23 @@
   "categories": [
     [
       "ai-agents-llm",
-      607
+      610
     ],
     [
       "developer-tools",
-      560
+      571
+    ],
+    [
+      "marketing-seo",
+      362
     ],
     [
       "devops-cloud",
       360
     ],
     [
-      "marketing-seo",
-      353
-    ],
-    [
       "productivity-knowledge",
-      241
+      243
     ],
     [
       "product-management",
@@ -54,7 +54,7 @@
     ],
     [
       "media-creative",
-      236
+      238
     ],
     [
       "science-research",
@@ -62,11 +62,11 @@
     ],
     [
       "frontend-design",
-      206
+      208
     ],
     [
       "testing-qa",
-      190
+      192
     ],
     [
       "data-databases",
@@ -77,12 +77,12 @@
       170
     ],
     [
-      "security",
-      115
+      "writing-content",
+      117
     ],
     [
-      "writing-content",
-      114
+      "security",
+      115
     ],
     [
       "code-review-quality",
@@ -97,44 +97,44 @@
     {
       "name": "Boundary clause",
       "max": 3,
-      "missing": 3406,
-      "lost": 10218
+      "missing": 3438,
+      "lost": 10314
     },
     {
       "name": "Structural checks",
       "max": 67,
-      "missing": 1331,
-      "lost": 9317
+      "missing": 1334,
+      "lost": 9338
     },
     {
       "name": "Example request",
       "max": 2,
-      "missing": 2935,
-      "lost": 5870
+      "missing": 2939,
+      "lost": 5878
     },
     {
       "name": "Compatibility declared",
       "max": 1,
-      "missing": 3405,
-      "lost": 3405
+      "missing": 3439,
+      "lost": 3439
     },
     {
       "name": "Tool permissions declared",
       "max": 1,
-      "missing": 3372,
-      "lost": 3372
+      "missing": 3406,
+      "lost": 3406
     },
     {
       "name": "Bundled scripts",
       "max": 1,
-      "missing": 3261,
-      "lost": 3261
+      "missing": 3294,
+      "lost": 3294
     },
     {
       "name": "Reference files",
       "max": 1,
-      "missing": 2084,
-      "lost": 2084
+      "missing": 2090,
+      "lost": 2090
     },
     {
       "name": "Curated-list citations",

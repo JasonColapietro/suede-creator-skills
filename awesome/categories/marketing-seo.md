@@ -6,7 +6,7 @@
 
 Skills for search, ads, launches and growth: SEO audits, keyword and content briefs, ad creative, social posts and conversion work. They turn a marketing request into a repeatable procedure your agent runs the same way every time.
 
-**390 accepted skills · 29 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**399 accepted skills · 30 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=marketing-seo&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -41,6 +41,7 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 - [nowork-studio/NotFair](#nowork-studio--notfair)
 - [ohad6k/emulo](#ohad6k--emulo)
 - [phuryn/pm-skills](#phuryn--pm-skills)
+- [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [realkimbarrett/advertising-skills](#realkimbarrett--advertising-skills)
 - [rnthking/redya-skills](#rnthking--redya-skills)
 - [sanity-io/agent-toolkit](#sanity-io--agent-toolkit)
@@ -570,6 +571,22 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 - **91/100 · A** · [positioning-ideas](https://github.com/phuryn/pm-skills/blob/main/pm-marketing-growth/skills/positioning-ideas/SKILL.md): Brainstorm product positioning ideas differentiated from competitors. [Suede](https://skills.suedeai.ai/directory/phuryn/pm-skills/#positioning-ideas)
 - **91/100 · A** · [product-name](https://github.com/phuryn/pm-skills/blob/main/pm-marketing-growth/skills/product-name/SKILL.md): Brainstorm 5 unique, memorable product names with rationale aligned to brand values and target audience. [Suede](https://skills.suedeai.ai/directory/phuryn/pm-skills/#product-name)
 - **91/100 · A** · [value-prop-statements](https://github.com/phuryn/pm-skills/blob/main/pm-marketing-growth/skills/value-prop-statements/SKILL.md): Generate value proposition statements for marketing, sales, and onboarding from existing value propositions. [Suede](https://skills.suedeai.ai/directory/phuryn/pm-skills/#value-prop-statements)
+
+<a id="realjaymes--marketingagentskills"></a>
+
+## realjaymes/marketingagentskills
+
+[Repository](https://github.com/realjaymes/marketingagentskills) · Publisher: [realjaymes](https://github.com/realjaymes) · [Suede listing](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/)
+
+- **95/100 · A** · [outbound-engine](https://github.com/realjaymes/marketingagentskills/blob/main/skills/outbound-engine/SKILL.md): The campaign half of cold outbound. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#outbound-engine)
+- **94/100 · A** · [competitive-intelligence](https://github.com/realjaymes/marketingagentskills/blob/main/skills/competitive-intelligence/SKILL.md): Builds a complete competitive intelligence pipeline: gather intel, synthesize it into a SWOT, construct a one-per-competitor battlecard, then validate and refresh it with win-loss interview evidence. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#competitive-intelligence)
+- **94/100 · A** · [lifecycle-marketing-campaigns](https://github.com/realjaymes/marketingagentskills/blob/main/skills/lifecycle-marketing-campaigns/SKILL.md): Creates lifecycle marketing campaign flows for SaaS, digital products, and service businesses. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#lifecycle-marketing-campaigns)
+- **94/100 · A** · [marketing-product-ideas](https://github.com/realjaymes/marketingagentskills/blob/main/skills/marketing-product-ideas/SKILL.md): When the user needs marketing or product ideas grounded in behavioral principles and proven experiments. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#marketing-product-ideas)
+- **94/100 · A** · [performance-marketing](https://github.com/realjaymes/marketingagentskills/blob/main/skills/performance-marketing/SKILL.md): Plans, reviews, and optimizes paid advertising campaigns across Google, Meta, LinkedIn, TikTok, YouTube, Reddit, X, Snapchat, and ChatGPT / AI answer engines. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#performance-marketing)
+- **94/100 · A** · [product-marketing-metrics](https://github.com/realjaymes/marketingagentskills/blob/main/skills/product-marketing-metrics/SKILL.md): Creates complete product marketing measurement frameworks. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#product-marketing-metrics)
+- **93/100 · A** · [marketing-advantages](https://github.com/realjaymes/marketingagentskills/blob/main/skills/marketing-advantages/SKILL.md): Identifies a product's marketing advantages and develops strategies to leverage them for growth. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#marketing-advantages)
+- **87/100 · B** · [ad-creative](https://github.com/realjaymes/marketingagentskills/blob/main/skills/ad-creative/SKILL.md): When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advertising platform. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#ad-creative)
+- **87/100 · B** · [seo-audit](https://github.com/realjaymes/marketingagentskills/blob/main/skills/seo-audit/SKILL.md): When the user wants to audit, review, or diagnose SEO issues on their site. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#seo-audit)
 
 <a id="realkimbarrett--advertising-skills"></a>
 

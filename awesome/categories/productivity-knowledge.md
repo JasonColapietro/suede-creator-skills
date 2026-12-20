@@ -6,7 +6,7 @@
 
 Skills for everyday knowledge work: email, calendars, notes, workspace apps, project tracking, planning and research assistance. They connect an agent to the tools a team already uses and give it a consistent way to work inside them.
 
-**245 accepted skills · 42 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**247 accepted skills · 44 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=productivity-knowledge&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -20,6 +20,7 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [bitwize-music-studio/claude-ai-music-skills](#bitwize-music-studio--claude-ai-music-skills)
 - [browserbase/skills](#browserbase--skills)
+- [cherry-nft/shuffle-social-calendar](#cherry-nft--shuffle-social-calendar)
 - [cwong5/extra-caffeine-mcp](#cwong5--extra-caffeine-mcp)
 - [firecrawl/skills](#firecrawl--skills)
 - [garrytan/gstack](#garrytan--gstack)
@@ -44,6 +45,7 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - [PleasePrompto/notebooklm-skill](#pleaseprompto--notebooklm-skill)
 - [praneybehl/llm-wiki-plugin](#praneybehl--llm-wiki-plugin)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
+- [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
 - [serpapi/skills](#serpapi--skills)
 - [skillsforbots/grok-bot-skills](#skillsforbots--grok-bot-skills)
@@ -111,6 +113,14 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 [Repository](https://github.com/browserbase/skills) · Publisher: [browserbase](https://github.com/browserbase) · [Suede listing](https://skills.suedeai.ai/directory/browserbase/skills/)
 
 - **91/100 · A** · [search](https://github.com/browserbase/skills/blob/main/skills/search/SKILL.md): Use this skill when the user wants to search the web without a full browser session: find URLs, titles, and metadata for a query. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/#search)
+
+<a id="cherry-nft--shuffle-social-calendar"></a>
+
+## cherry-nft/shuffle-social-calendar
+
+[Repository](https://github.com/cherry-nft/shuffle-social-calendar) · Publisher: [cherry-nft](https://github.com/cherry-nft) · [Suede listing](https://skills.suedeai.ai/directory/cherry-nft/shuffle-social-calendar/)
+
+- **91/100 · A** · [shuffle-social-calendar](https://github.com/cherry-nft/shuffle-social-calendar/blob/main/SKILL.md): Find gaps in a business’s Shuffle posting calendar across connected social profiles. [Suede](https://skills.suedeai.ai/directory/cherry-nft/shuffle-social-calendar/#shuffle-social-calendar)
 
 <a id="cwong5--extra-caffeine-mcp"></a>
 
@@ -440,6 +450,14 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - **85/100 · B** · [foundation-meeting-brief](https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-meeting-brief/SKILL.md): Produces a private strategic preparation document for the user before a meeting that matters. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#foundation-meeting-brief)
 - **85/100 · B** · [foundation-meeting-recap](https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-meeting-recap/SKILL.md): Produces a topic-segmented post-meeting summary for attendees with decisions highlighted and actions captured inline per topic (plus a consolidated action view at the end). [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#foundation-meeting-recap)
 - **85/100 · B** · [foundation-meeting-synthesize](https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-meeting-synthesize/SKILL.md): Cross-meeting archaeology skill. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#foundation-meeting-synthesize)
+
+<a id="realjaymes--marketingagentskills"></a>
+
+## realjaymes/marketingagentskills
+
+[Repository](https://github.com/realjaymes/marketingagentskills) · Publisher: [realjaymes](https://github.com/realjaymes) · [Suede listing](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/)
+
+- **95/100 · A** · [domain-health](https://github.com/realjaymes/marketingagentskills/blob/main/skills/domain-health/SKILL.md): When the user wants to check email deliverability posture, domain authentication, or sending reputation for a domain. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#domain-health)
 
 <a id="sanjay3290--ai-skills"></a>
 

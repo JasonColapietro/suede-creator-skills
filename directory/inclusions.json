@@ -42,7 +42,10 @@
   "aistudio12/socialmediascraper-skills",
   "taskade/skills",
   "oleenwang/docsmith-skills",
-  "thedesignproject/agent-skills"
+  "thedesignproject/agent-skills",
+  "Mary4Beauty/mary4beauty-skills",
+  "cherry-nft/shuffle-social-calendar",
+  "realjaymes/marketingagentskills"
  ],
  "skills": {
   "appierun/appie-mcp": [
@@ -1137,6 +1140,12 @@
    "reveal-pdf-check",
    "setup-chromatic",
    "ux-audit"
+  ],
+  "Mary4Beauty/mary4beauty-skills": [
+   "mary4beauty"
+  ],
+  "cherry-nft/shuffle-social-calendar": [
+   "shuffle-social-calendar"
   ]
  },
  "skill_roots": {
@@ -1402,6 +1411,12 @@
    "skills/reveal-pdf-check",
    "skills/setup-chromatic",
    "skills/ux-audit"
+  ],
+  "Mary4Beauty/mary4beauty-skills": [
+   "skills/mary4beauty"
+  ],
+  "cherry-nft/shuffle-social-calendar": [
+   "."
   ]
  },
  "install_contexts": {
