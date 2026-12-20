@@ -21,7 +21,8 @@ const simplifierReceipt = read('directory/intake/2026-12-12-suede-skills.json');
 const edgeReceipt = read('directory/intake/2026-12-15-suede-skills.json');
 const linksReceipt = read('directory/intake/2026-12-15-links-suede-skills.json');
 const agentsReceipt = read('directory/intake/2026-12-18-suede-skills.json');
-const receiptText = read('directory/intake/2026-12-18-redirects-suede-skills.json');
+const redirectsReceipt = read('directory/intake/2026-12-18-redirects-suede-skills.json');
+const receiptText = read('directory/intake/2026-12-19-suede-skills.json');
 const receipt = JSON.parse(receiptText);
 const updatePath = 'directory/intake/first-party-listing-updates.json';
 const updates = fs.existsSync(path.join(root, updatePath)) ? JSON.parse(read(updatePath)) : [];
@@ -64,6 +65,7 @@ test('first-party reports and retained source inventories describe the exact rev
   assert.equal(sha256(edgeReceipt), '1938095ac88f6ff6d6794c3eb2c8dd31f37f2bc8baed54cbfffafe78db3a3ede');
   assert.equal(sha256(linksReceipt), '95b728ffaf96969ab2b6448e5d33b4af7562fde8ef5ccd2f89faa74d69287093');
   assert.equal(sha256(agentsReceipt), 'c68524650e561acfe38eebf9d79ef95d084d77027f3d66fa727610bf760fcf02');
+  assert.equal(sha256(redirectsReceipt), '5c98ed7233f943c5f31fa2214be9ac136c451259459841064c7107d38caa589e');
   assert.equal(sha256(decemberIntegration), '135ec8bcb98bf103d01f5961e7bcc64079a5a1b1a6078971ca8f5cf92f2575d8');
   assert.equal(sha256(simplifierReceipt), 'a0fa67eaf0592ae971c36e688affd1589bf065c4ed907ad88b2d926a6722e99b');
   assert.equal(receipt.external_before_sha256, receipt.external_after_sha256);
@@ -140,9 +142,8 @@ test('the integrated intake preserves the reviewed SEO audit package and score',
   assert.equal(review.listing.score, 96);
   assert.equal(score, qualityScore(current, data.repos[repo], data.generated));
   assert.equal(grade, 'A');
-  const integratedFiles = Object.fromEntries(Object.entries(receipt.source_files)
-    .filter(([relative]) => relative.startsWith(review.listing.dir + '/')));
-  assert.deepEqual(integratedFiles, review.source_files);
+  // The December 3 integration absorbed the reviewed package byte for byte. Later
+  // intakes may revise the skill; the current receipt pins those bytes on its own.
   assert.deepEqual(Object.fromEntries(Object.entries(integration.source_files)
     .filter(([relative]) => relative.startsWith(review.listing.dir + '/'))), review.source_files);
   for (const [relative, digest] of Object.entries(review.source_files)) {
