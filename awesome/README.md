@@ -155,7 +155,7 @@ The [publisher index](publishers.md) credits every listed repository and its own
 
 Accepted listing requests also enter through the [inclusion register](../directory/inclusions.json). Descriptions and scores come from [the saved dataset](../directory/skills.json); category copy comes from [the category definitions](../directory/categories.json). Upstream skills retain their own licenses and authorship.
 
-Dataset SHA-256: `48b59f5b23ba0c325933d8ac8225a4295b41f5f67010218497038616cba322b9`.
+Dataset SHA-256: `a0e40b6996913a0728a2b69dc11858413d848b13b397c2f451854deefb2474ca`.
 
 ## Contribute and update
 

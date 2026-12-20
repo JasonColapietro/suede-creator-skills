@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/skillsforbots/grok-bot-skills/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "89f0eada82e9475cb48b1573cb641037",
-    "dataset_sha256": "48b59f5b23ba0c325933d8ac8225a4295b41f5f67010218497038616cba322b9"
+    "id": "c88601bb65174a84a2727bd25dc3c115",
+    "dataset_sha256": "a0e40b6996913a0728a2b69dc11858413d848b13b397c2f451854deefb2474ca"
   },
   "listed_skill_count": 2,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
