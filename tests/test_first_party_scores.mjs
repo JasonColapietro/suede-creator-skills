@@ -142,9 +142,8 @@ test('the integrated intake preserves the reviewed SEO audit package and score',
   assert.equal(review.listing.score, 96);
   assert.equal(score, qualityScore(current, data.repos[repo], data.generated));
   assert.equal(grade, 'A');
-  const integratedFiles = Object.fromEntries(Object.entries(receipt.source_files)
-    .filter(([relative]) => relative.startsWith(review.listing.dir + '/')));
-  assert.deepEqual(integratedFiles, review.source_files);
+  // The December 3 integration absorbed the reviewed package byte for byte. Later
+  // intakes may revise the skill; the current receipt pins those bytes on its own.
   assert.deepEqual(Object.fromEntries(Object.entries(integration.source_files)
     .filter(([relative]) => relative.startsWith(review.listing.dir + '/'))), review.source_files);
   for (const [relative, digest] of Object.entries(review.source_files)) {

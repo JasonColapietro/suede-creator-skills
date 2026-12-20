@@ -1,0 +1,1412 @@
+{
+  "source": "coreyhaines31/marketingskills",
+  "from": "21c2750c238b62efe3746f637d53bfb3b655b7c5",
+  "to": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "columns": [
+    "changedSourcePath",
+    "disposition",
+    "suedeWorkflow"
+  ],
+  "files": [
+    [
+      "ab-testing/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ab-testing/references/worked-contract.md"
+    ],
+    [
+      "ab-testing/references/sample-size-guide.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-ab-testing/references/worked-contract.md"
+    ],
+    [
+      "ad-creative/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ad-creative/references/worked-contract.md"
+    ],
+    [
+      "ad-creative/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-ad-creative/references/worked-contract.md"
+    ],
+    [
+      "ad-creative/references/generative-tools.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ad-creative/references/worked-contract.md"
+    ],
+    [
+      "ad-creative/references/hook-system.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ad-creative/references/worked-contract.md"
+    ],
+    [
+      "ad-creative/references/imessage-video-ads.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ad-creative/references/worked-contract.md"
+    ],
+    [
+      "ad-creative/references/meta-creative-formats.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ad-creative/references/worked-contract.md"
+    ],
+    [
+      "ad-creative/references/motion-video-ads.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ad-creative/references/worked-contract.md"
+    ],
+    [
+      "ad-creative/references/static-ad-templates.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ad-creative/references/worked-contract.md"
+    ],
+    [
+      "ads/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ads/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ads/references/audit-guardrails.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ads/references/conversion-tracking.md",
+      "Removed upstream; no deletion of a Suede workflow",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ads/references/creative-research-automation.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ads/references/google-ads-audit-checklist.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ads/references/google-search-playbook.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ads/references/linkedin-b2b-playbook.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ads/references/meta-andromeda-playbook.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ads/references/meta-decision-system.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ads/references/operating-check.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ads/references/platform-setup-checklists.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-ads/references/worked-contract.md"
+    ],
+    [
+      "ai-seo/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ai-seo/references/worked-contract.md"
+    ],
+    [
+      "ai-seo/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-ai-seo/references/worked-contract.md"
+    ],
+    [
+      "ai-seo/references/agent-defaults.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ai-seo/references/worked-contract.md"
+    ],
+    [
+      "ai-seo/references/agent-readiness.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ai-seo/references/worked-contract.md"
+    ],
+    [
+      "ai-seo/references/ai-attribution.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-ai-seo/references/worked-contract.md"
+    ],
+    [
+      "ai-seo/references/answer-accuracy.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-ai-seo/references/worked-contract.md"
+    ],
+    [
+      "ai-seo/references/citations-vs-recommendations.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ai-seo/references/worked-contract.md"
+    ],
+    [
+      "ai-seo/references/content-patterns.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ai-seo/references/worked-contract.md"
+    ],
+    [
+      "ai-seo/references/multilingual-and-commerce.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-ai-seo/references/worked-contract.md"
+    ],
+    [
+      "ai-seo/references/platform-ranking-factors.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-ai-seo/references/worked-contract.md"
+    ],
+    [
+      "ai-seo/references/prompt-portfolio.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-ai-seo/references/worked-contract.md"
+    ],
+    [
+      "analytics/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "analytics/references/event-library.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "analytics/references/ga4-implementation.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "aso/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-aso/references/worked-contract.md"
+    ],
+    [
+      "aso/references/apple-specs.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-aso/references/worked-contract.md"
+    ],
+    [
+      "aso/references/scoring-criteria.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-aso/references/worked-contract.md"
+    ],
+    [
+      "attribution/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-attribution/references/worked-contract.md"
+    ],
+    [
+      "attribution/references/by-business-type.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-attribution/references/worked-contract.md"
+    ],
+    [
+      "attribution/references/measurement-paradigms.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-attribution/references/worked-contract.md"
+    ],
+    [
+      "churn-prevention/SKILL.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-churn-prevention/references/worked-contract.md"
+    ],
+    [
+      "churn-prevention/references/dunning-playbook.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-churn-prevention/references/worked-contract.md"
+    ],
+    [
+      "co-marketing/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-co-marketing/references/worked-contract.md"
+    ],
+    [
+      "co-marketing/references/partnership-types.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-co-marketing/references/worked-contract.md"
+    ],
+    [
+      "cold-email/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-cold-email/references/usage-contract.md"
+    ],
+    [
+      "cold-email/references/benchmarks.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-cold-email/references/usage-contract.md"
+    ],
+    [
+      "cold-email/references/deliverability.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-cold-email/references/usage-contract.md"
+    ],
+    [
+      "cold-email/references/follow-up-sequences.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-cold-email/references/usage-contract.md"
+    ],
+    [
+      "cold-email/references/frameworks.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-cold-email/references/usage-contract.md"
+    ],
+    [
+      "community-marketing/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-community-marketing/references/usage-contract.md"
+    ],
+    [
+      "community-marketing/references/community-models.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-community-marketing/references/usage-contract.md"
+    ],
+    [
+      "competitor-profiling/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-competitor-profiling/references/usage-contract.md"
+    ],
+    [
+      "competitors/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-competitors/references/usage-contract.md"
+    ],
+    [
+      "content-strategy/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-content-strategy/references/usage-contract.md"
+    ],
+    [
+      "conversion-tracking/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/README.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-acuity-scheduling.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-cal-com.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-calendly.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-contact-form-7.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-divi-forms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-elementor-forms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-file-download.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-fluent-forms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-formidable-forms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-forminator.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-framer-forms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-generic-ajax-form.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-gravity-forms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-hubspot-forms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-jotform.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-ninja-forms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-phone-click.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-squarespace-forms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-tally.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-thank-you-page.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-typeform.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-webflow-forms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-wix-forms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-wix-scheduling.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-wpforms.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/detect/detect-ws-form.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/event-map.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/send/ga4.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/send/google-ads.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/send/linkedin.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/send/meta.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/send/microsoft.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/gtm-recipes/send/tiktok.json",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/README.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/acuity-scheduling-field.html",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/acuity-scheduling.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/cal-com.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/calendly.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/contact-form-7.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/divi-forms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/elementor-forms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/file-download.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/fluent-forms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/formidable-forms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/forminator.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/framer-forms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/generic-ajax-form.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/gravity-forms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/hubspot-forms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/jotform.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/ninja-forms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/phone-click.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/squarespace-forms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/tally.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/thank-you-page.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/typeform.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/webflow-forms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/wix-forms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/wix-scheduling.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/wpforms.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/assets/snippets/ws-form.js",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/references/audit-playbook.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/references/browser-side.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/references/conversion-moments.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/references/discrepancies.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/references/ecommerce-platforms.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/references/google-ads.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/references/meta.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/references/other-platforms.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/references/server-side.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/scripts/build_recipe.py",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "conversion-tracking/scripts/check_recipes.py",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-analytics/references/worked-contract.md"
+    ],
+    [
+      "copy-editing/SKILL.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-copy/references/usage-contract.md"
+    ],
+    [
+      "copy-editing/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-copy/references/usage-contract.md"
+    ],
+    [
+      "copy-editing/references/checklist.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-copy/references/usage-contract.md"
+    ],
+    [
+      "copywriting/SKILL.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-copy/references/usage-contract.md"
+    ],
+    [
+      "copywriting/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-copy/references/usage-contract.md"
+    ],
+    [
+      "copywriting/references/ai-tells.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-copy/references/usage-contract.md"
+    ],
+    [
+      "copywriting/references/copy-frameworks.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-copy/references/usage-contract.md"
+    ],
+    [
+      "cro/SKILL.md",
+      "Existing adjacent workflow retained; no upstream replacement",
+      "skills/suede-site-alchemy/SKILL.md"
+    ],
+    [
+      "customer-research/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-customer-research/references/usage-contract.md"
+    ],
+    [
+      "customer-research/references/source-guides.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-customer-research/references/usage-contract.md"
+    ],
+    [
+      "directory-submissions/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-directory-submissions/references/usage-contract.md"
+    ],
+    [
+      "directory-submissions/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-directory-submissions/references/usage-contract.md"
+    ],
+    [
+      "directory-submissions/references/agent-registry-files.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-directory-submissions/references/usage-contract.md"
+    ],
+    [
+      "directory-submissions/references/directory-list.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-directory-submissions/references/usage-contract.md"
+    ],
+    [
+      "directory-submissions/references/listing-kit.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-directory-submissions/references/usage-contract.md"
+    ],
+    [
+      "directory-submissions/references/positioning-variations.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-directory-submissions/references/usage-contract.md"
+    ],
+    [
+      "directory-submissions/references/submission-tracker-template.csv",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-directory-submissions/references/usage-contract.md"
+    ],
+    [
+      "emails/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-emails/references/usage-contract.md"
+    ],
+    [
+      "emails/references/copy-guidelines.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-emails/references/usage-contract.md"
+    ],
+    [
+      "events/SKILL.md",
+      "No verified public Suede equivalent",
+      null
+    ],
+    [
+      "free-tools/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-free-tools/references/usage-contract.md"
+    ],
+    [
+      "free-tools/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-free-tools/references/usage-contract.md"
+    ],
+    [
+      "free-tools/references/tool-benchmarks.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-free-tools/references/usage-contract.md"
+    ],
+    [
+      "image/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-image/references/usage-contract.md"
+    ],
+    [
+      "image/references/ai-image-prompting.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-image/references/usage-contract.md"
+    ],
+    [
+      "influencer-marketing/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-influencer-outreach/references/usage-contract.md"
+    ],
+    [
+      "influencer-marketing/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-influencer-outreach/references/usage-contract.md"
+    ],
+    [
+      "influencer-marketing/references/newsletter-sponsorships.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-influencer-outreach/references/usage-contract.md"
+    ],
+    [
+      "influencer-marketing/references/paid-ads-creator-program.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-influencer-outreach/references/usage-contract.md"
+    ],
+    [
+      "influencer-marketing/references/telegram-channels.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-influencer-outreach/references/usage-contract.md"
+    ],
+    [
+      "launch/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-launch-packaging/references/worked-contract.md"
+    ],
+    [
+      "lead-magnets/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-lead-magnets/references/worked-contract.md"
+    ],
+    [
+      "lead-magnets/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-lead-magnets/references/worked-contract.md"
+    ],
+    [
+      "lead-magnets/references/content-to-skill-corpus-design.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-lead-magnets/references/worked-contract.md"
+    ],
+    [
+      "link-building/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-link-outreach/references/prospect-worksheet.md"
+    ],
+    [
+      "link-building/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-link-outreach/references/prospect-worksheet.md"
+    ],
+    [
+      "link-building/references/prospecting-and-outreach.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-link-outreach/references/prospect-worksheet.md"
+    ],
+    [
+      "link-building/references/risk-policy.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-link-outreach/references/prospect-worksheet.md"
+    ],
+    [
+      "link-building/references/tactics.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-link-outreach/references/prospect-worksheet.md"
+    ],
+    [
+      "marketing-council/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-marketing-council/references/worked-contract.md"
+    ],
+    [
+      "marketing-ideas/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-marketing-plan/references/worked-contract.md"
+    ],
+    [
+      "marketing-loops/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-marketing-loops/references/worked-contract.md"
+    ],
+    [
+      "marketing-loops/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-marketing-loops/references/worked-contract.md"
+    ],
+    [
+      "marketing-loops/references/loop-catalog.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-marketing-loops/references/worked-contract.md"
+    ],
+    [
+      "marketing-loops/references/loop-orchestration.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-marketing-loops/references/worked-contract.md"
+    ],
+    [
+      "marketing-loops/references/loop-state.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-marketing-loops/references/worked-contract.md"
+    ],
+    [
+      "marketing-loops/references/outbound-operator.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-marketing-loops/references/worked-contract.md"
+    ],
+    [
+      "marketing-plan/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-marketing-plan/references/worked-contract.md"
+    ],
+    [
+      "marketing-plan/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-marketing-plan/references/worked-contract.md"
+    ],
+    [
+      "marketing-plan/references/example-quietude.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-marketing-plan/references/worked-contract.md"
+    ],
+    [
+      "marketing-plan/references/methodology.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-marketing-plan/references/worked-contract.md"
+    ],
+    [
+      "marketing-plan/references/plan-template.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-marketing-plan/references/worked-contract.md"
+    ],
+    [
+      "marketing-psychology/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-product-marketing/references/worked-contract.md"
+    ],
+    [
+      "offers/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-offers/references/worked-contract.md"
+    ],
+    [
+      "offers/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-offers/references/worked-contract.md"
+    ],
+    [
+      "offers/references/offer-formats.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-offers/references/worked-contract.md"
+    ],
+    [
+      "onboarding/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-onboarding/references/worked-contract.md"
+    ],
+    [
+      "onboarding/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-onboarding/references/worked-contract.md"
+    ],
+    [
+      "onboarding/references/activation-models.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-onboarding/references/worked-contract.md"
+    ],
+    [
+      "paywalls/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-paywalls/references/worked-contract.md"
+    ],
+    [
+      "paywalls/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-paywalls/references/worked-contract.md"
+    ],
+    [
+      "paywalls/references/experiments.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-paywalls/references/worked-contract.md"
+    ],
+    [
+      "paywalls/references/mobile-subscription-paywalls.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-paywalls/references/worked-contract.md"
+    ],
+    [
+      "popups/SKILL.md",
+      "Existing adjacent workflow retained; no upstream replacement",
+      "skills/suede-site-alchemy/SKILL.md"
+    ],
+    [
+      "pricing/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-pricing/references/worked-contract.md"
+    ],
+    [
+      "pricing/references/research-methods.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-pricing/references/worked-contract.md"
+    ],
+    [
+      "product-marketing/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-product-marketing/references/worked-contract.md"
+    ],
+    [
+      "product-marketing/references/brand-voice.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-product-marketing/references/worked-contract.md"
+    ],
+    [
+      "programmatic-seo/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-programmatic-seo/references/worked-contract.md"
+    ],
+    [
+      "programmatic-seo/references/playbooks.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-programmatic-seo/references/worked-contract.md"
+    ],
+    [
+      "prospecting/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-prospecting/references/worked-handoff.md"
+    ],
+    [
+      "prospecting/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-prospecting/references/worked-handoff.md"
+    ],
+    [
+      "prospecting/references/compliance.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-prospecting/references/worked-handoff.md"
+    ],
+    [
+      "prospecting/references/data-sources.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-prospecting/references/worked-handoff.md"
+    ],
+    [
+      "prospecting/references/signal-plays.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-prospecting/references/worked-handoff.md"
+    ],
+    [
+      "public-relations/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-public-relations/references/worked-handoff.md"
+    ],
+    [
+      "public-relations/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-public-relations/references/worked-handoff.md"
+    ],
+    [
+      "public-relations/references/press-releases.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-public-relations/references/worked-handoff.md"
+    ],
+    [
+      "referrals/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-referrals/references/worked-handoff.md"
+    ],
+    [
+      "referrals/references/program-examples.md",
+      "Updated Suede source; see scoped diff",
+      "skills/suede-referrals/references/worked-handoff.md"
+    ],
+    [
+      "reverse-engineer-marketing/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/content-teardown.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/data-sources.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/funnel-hack.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/go-inside.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/hidden-signals.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/agencies-b2b-services.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/automotive.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/care-services.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/consumer-hardware.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/cpg-food-beverage.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/crypto-web3.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/ecommerce-dtc.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/education.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/events-entertainment.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/finance.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/fitness-wellness.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/franchising.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/gambling-betting.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/games-pc-console.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/govtech-public-sector.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/healthcare.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/hospitality-travel.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/insurance.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/legal-professional-services.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/local-services.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/logistics-transportation.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/manufacturing-industrial.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/marketplaces.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/media-creators.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/mobile-apps-games.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/nonprofit.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/real-estate.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/regulated-goods.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/retail.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/saas.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/industries/solar-home-energy.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/landscape.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/play-routing.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/playbook-template.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/team-voices.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/timeline-analysis.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/references/weak-spots.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "reverse-engineer-marketing/scripts/teardown.mjs",
+      "Not installed: executable, asset or machine fixture",
+      "skills/suede-reverse-engineer-anyone/references/usage-contract.md"
+    ],
+    [
+      "revops/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-revops/references/worked-handoff.md"
+    ],
+    [
+      "revops/references/automation-playbooks.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-revops/references/worked-handoff.md"
+    ],
+    [
+      "revops/references/lifecycle-definitions.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-revops/references/worked-handoff.md"
+    ],
+    [
+      "revops/references/scoring-models.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-revops/references/worked-handoff.md"
+    ],
+    [
+      "sales-enablement/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-sales-enablement/references/worked-handoff.md"
+    ],
+    [
+      "schema/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-seo-audit/references/worked-handoff.md"
+    ],
+    [
+      "schema/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-seo-audit/references/worked-handoff.md"
+    ],
+    [
+      "seo-audit/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-seo-audit/references/worked-handoff.md"
+    ],
+    [
+      "seo-audit/references/international-seo.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-seo-audit/references/worked-handoff.md"
+    ],
+    [
+      "seo-audit/references/rankings-push.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-seo-audit/references/worked-handoff.md"
+    ],
+    [
+      "signup/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-onboarding/references/worked-contract.md"
+    ],
+    [
+      "site-architecture/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-seo-audit/references/worked-handoff.md"
+    ],
+    [
+      "sms/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-sms/references/worked-handoff.md"
+    ],
+    [
+      "social/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-social/references/worked-handoff.md"
+    ],
+    [
+      "social/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-social/references/worked-handoff.md"
+    ],
+    [
+      "social/references/chinese-platforms.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-social/references/worked-handoff.md"
+    ],
+    [
+      "social/references/listening.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-social/references/worked-handoff.md"
+    ],
+    [
+      "social/references/platforms.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-social/references/worked-handoff.md"
+    ],
+    [
+      "social/references/ship-post.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-social/references/worked-handoff.md"
+    ],
+    [
+      "social/references/short-form-video.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-social/references/worked-handoff.md"
+    ],
+    [
+      "video/SKILL.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-video/references/worked-handoff.md"
+    ],
+    [
+      "video/evals/evals.json",
+      "External evaluation fixture; not installed",
+      "skills/suede-video/references/worked-handoff.md"
+    ],
+    [
+      "video/references/ai-video-prompting.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-video/references/worked-handoff.md"
+    ],
+    [
+      "video/references/code-rendered-product-films.md",
+      "Compared; Suede adaptation / retained local workflow, not verbatim",
+      "skills/suede-video/references/worked-handoff.md"
+    ]
+  ]
+}
