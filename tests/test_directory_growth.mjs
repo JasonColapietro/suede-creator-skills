@@ -208,7 +208,7 @@ test('finder scripts retry through the environment proxy when fetch cannot reach
 
 // Weekly newsletter generator and breakout picks
 import { buildIssue, demandScore, toolsScore } from '../scripts/directory/newsletter-issue.mjs';
-import { pickBreakouts, isLikelyLure, validateBreakout } from '../scripts/directory/breakout.mjs';
+import { pickBreakouts, isLikelyLure, isLikelyLureEntry, validateBreakout } from '../scripts/directory/breakout.mjs';
 
 const readJson = (p) => JSON.parse(fs.readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'));
 const nlIndex = readJson('docs/directory/search-index.json');
@@ -235,8 +235,38 @@ test('breakout picks drop forks, old repos, duplicates and malware-style lures',
   assert.equal(isLikelyLure({ full_name: 'maker2024/blender-mcp', description: 'MCP server for Blender' }), false);
 });
 
+// Descriptions as GitHub search returned them for repositories the weekly list
+// picked, which GitHub then took down or which turned out to be spam.
+test('breakout picks drop download lures, trial resets and keyword spam that reached past weeks', () => {
+  const lure = (full_name, language, description) => isLikelyLure({ full_name, language, description });
+  // A Windows build, desktop agent or automation script with no code in the repository.
+  assert.equal(lure('andrey-wilson-lab95d5/ai-ide-system-utilities-cursor-pro-v0-47-portable-x64', 'Jupyter Notebook', 'AI IDE & System Utilities Cursor Pro v0.47 Machine-ID, Telemetry & quota Quota manager: native 64-bit Windows 10/11 portable x64 build'), true);
+  assert.equal(lure('Outpostkrewhirl86/Capri-AI', null, 'Capri: a local-first desktop AI agent with a cyberpunk HUD. Your personal Jarvis for Windows. Controls files, apps, terminal and browser'), true);
+  assert.equal(lure('mmrdaveloper-ui/aion-2-prompt-engineering', 'HTML', 'Aion 2 Prompt Engineering automation script for streamlined setup and prompt workflows'), true);
+  // A template whose product name was left blank, and a run of search phrases.
+  assert.equal(lure('thakordipak8347/antigravity-skills-engine', 'HTML', ': Claude library with 16+ professional tracks for AI agents'), true);
+  assert.equal(lure('lmdk321321/AI-API-Gateway-Rankings', 'HTML', 'AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking'), true);
+  // Trial resets and cracked paid tools give themselves away whatever the language.
+  assert.equal(lure('x/cursor-helper', 'Python', 'Reset the Cursor trial and machine ID in one click'), true);
+  assert.equal(lure('x/cursor-pro-free', 'Python', 'Cursor Pro portable build, all features'), true);
+  // The same words from repositories that hold the program pass.
+  assert.equal(lure('Outpostkrewhirl86/Capri-AI', 'Python', 'Capri: a local-first desktop AI agent with a cyberpunk HUD. Your personal Jarvis for Windows.'), false);
+  assert.equal(lure('QwinkleTee/fastsh', 'Rust', 'Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe'), false);
+  assert.equal(lure('sarvarbekabdupattoyev/dictator-win', 'Python', 'Dictator for Windows: an AI agent for your PC that types what you say.'), false);
+  assert.equal(lure('Illson/RustText', 'C#', 'Portable Windows text editor with Sublime Text-style multi-cursor editing'), false);
+  assert.equal(lure('andrew-babo/muse4ai', 'TypeScript', 'Let your AI agent make the pictures and the videos. Local Windows bridge for Muse via REST, MCP, and OAuth.'), false);
+  assert.equal(lure('xuliang2024/lowb', 'TypeScript', 'AI subscription & API relay price comparison tracker.'), false);
+  // README-only skills and browser pages with ordinary descriptions pass.
+  assert.equal(lure('danielwh2/sprite-stacking', 'HTML', 'Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.'), false);
+  assert.equal(lure('JamesDimachkie/make-the-film', null, 'Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief'), false);
+  assert.equal(lure('kaomei/explainer-video', 'HTML', 'Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas)'), false);
+  assert.equal(lure('lizhenjie137/intelligent-organization', 'Python', '智能组织 · Intelligent Organization | 人与 AI Agent 按原子能力协作'), false);
+  // Saved entries use repo in place of full_name.
+  assert.equal(isLikelyLureEntry({ repo: 'mmrdaveloper-ui/aion-2-prompt-engineering', language: 'HTML', description: 'Aion 2 Prompt Engineering automation script' }), true);
+});
+
 test('breakout picks drop clone campaigns: one repo name under several owners', () => {
-  const repo = (full_name, stars) => ({ full_name, stargazers_count: stars, html_url: `https://github.com/${full_name}`, created_at: '2026-11-10T00:00:00Z', description: 'Agent-native desktop app', fork: false, archived: false });
+  const repo = (full_name, stars) => ({ full_name, stargazers_count: stars, html_url: `https://github.com/${full_name}`, created_at: '2026-11-10T00:00:00Z', description: 'Agent-native desktop app', language: 'TypeScript', fork: false, archived: false });
   const picked = pickBreakouts([
     repo('real/lot-map', 800), repo('spamA/GitHub-Copilot-app', 672), repo('spamB/GitHub-Copilot-app', 670),
     repo('spamC/ai--manus2.0', 678), repo('spamD/AI--Manus2.0', 666),
@@ -377,11 +407,14 @@ test('the Rising Skills archive keeps every recorded week, links from Rising and
   assert.ok(history.length >= 5);
   const hub = assertSeoPage('directory/rising/archive/', 'trending github repos');
   assert.match(hub.html, /Top GitHub repos for AI agents/);
+  const caught = [];
   for (const w of history) {
     const week = assertSeoPage(`directory/rising/archive/${w.date}/`, 'repos');
     assert.ok(!/trending github repos/i.test(week.title), 'week pages do not repeat the archive target phrase');
     assert.ok(hub.html.includes(`${w.date}/`), `hub links ${w.date}`);
     for (const r of w.repos) {
+      // The current lure filter applies to past weeks: a repository it catches is not named at all.
+      if (isLikelyLureEntry(r)) { caught.push(r.repo); assert.ok(!week.html.includes(r.repo) && !hub.html.includes(r.repo), `${w.date} drops ${r.repo}, which fails the lure filter`); continue; }
       if (!removedRepos.has(r.repo.toLowerCase())) { assert.ok(week.html.includes(`>${r.repo}</a>`), `${w.date} lists ${r.repo}`); continue; }
       // GitHub took these down: keep the recorded row, drop the dead link and the description.
       assert.ok(week.html.includes(`${r.repo} (removed from GitHub)`), `${w.date} still lists removed ${r.repo}`);
@@ -390,7 +423,8 @@ test('the Rising Skills archive keeps every recorded week, links from Rising and
     }
   }
   assert.match(pageOf('directory/rising/'), /href="archive\/"/);
-  assert.match(pageOf('directory/rising/'), new RegExp(`${history[0].repos[0].repo}</a>`));
+  assert.ok(caught.length > 0, 'the recorded weeks include repositories the lure filter now catches');
+  assert.match(pageOf('directory/rising/'), new RegExp(`${history[0].repos.find(r => !isLikelyLureEntry(r)).repo}</a>`));
 });
 
 test('the best Claude skills guide ranks third-party skills by the directory score and is linked from related pages', () => {

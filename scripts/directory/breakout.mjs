@@ -17,19 +17,38 @@ export const QUERIES = ['claude skills', 'agent skills', 'claude code', 'mcp ser
 // trainers, cracks and keygens, or a description that names no real function.
 const LURE = /\b(trainer|cheats?|crack(ed)?|keygen|activator|loader|injector|executor|spoofer|aimbot|unlocker|free[- ]download|mod menu)\b/i;
 // Pirated-software installers name a paid product next to setup wording.
-const PAID_APP = /\b(adobe|acrobat|photoshop|illustrator|premiere|after effects|lightroom|autocad|sketchup|fl studio|ableton|microsoft office|office 365|filmora|capcut pro|coreldraw)\b/i;
-const INSTALLER = /\b(setup|installer|desktop app|full version|license key|portable|20\d\d desktop)\b/i;
+const PAID_APP = /\b(adobe|acrobat|photoshop|illustrator|premiere|after effects|lightroom|autocad|sketchup|fl studio|ableton|microsoft office|office 365|filmora|capcut pro|coreldraw|cursor pro)\b/i;
+const INSTALLER = /\b(setup|installer|desktop app|full version|license key|portable|20\d\d desktop|x64|x86|64-bit|\.exe)\b/i;
+// Trial and quota resets for paid tools: the hook of the cracked-IDE lures.
+const TRIAL_RESET = /\b(machine[- ]?id|trial (reset|bypass)|reset (the )?trial|quota (reset|bypass)|bypass (the )?(quota|trial)|telemetry (reset|bypass|patch))\b/i;
+// A lure repository holds a README and a download link, so GitHub reports no
+// language, or HTML, CSS or a notebook. When such a repository claims to be a
+// Windows program, a desktop agent or an automation script, the program is
+// somewhere else: behind the download.
+const NO_CODE = new Set([null, undefined, '', 'HTML', 'CSS', 'Jupyter Notebook']);
+const NATIVE_CLAIM = /\b(for windows|windows (1[01]|pc|app|desktop|client|build|version)|x64|x86|64-bit|\.exe|executable|installer|portable (build|version|edition|app)|desktop (app|agent|ai|client|assistant)|automation script)\b/i;
+// A description that opens on a separator is a template with its product name
+// left blank; one that is a run of search phrases is keyword stuffing.
+const BLANK_NAME = /^\s*[:|·•–—-]/;
+const stuffed = (d) => d.split(/\s[·•|]\s/).length >= 5;
 // Repo names that clone and star-farm campaigns reuse week after week from
 // fresh throwaway accounts (one copy at a time slips past the family rules).
 const KNOWN_CAMPAIGN = /^(github-copilot-app|ai--manus2\.0|blender-ai-(copilot|mcp)[\w-]*)$/i;
+// repo is a GitHub search item, or a saved breakout entry mapped to
+// { full_name, description, language }.
 export function isLikelyLure(repo) {
   if (KNOWN_CAMPAIGN.test(repo.full_name.split('/')[1] || '')) return true;
-  const text = `${repo.full_name.replace(/[-_]/g, ' ')} ${repo.description || ''}`;
+  const description = (repo.description || '').trim();
+  const text = `${repo.full_name.replace(/[-_]/g, ' ')} ${description}`;
   // The Blender add-on campaign rotates repo names but posts from throwaway
   // accounts named word + birth year (okimesem1983, liebridunin1973).
   if (/blender/i.test(text) && /^[a-z]+(19[4-9]\d|200\d)$/i.test(repo.full_name.split('/')[0])) return true;
-  return LURE.test(text) || (PAID_APP.test(text) && INSTALLER.test(text)) || !(repo.description || '').trim();
+  if (NO_CODE.has(repo.language) && (NATIVE_CLAIM.test(text) || BLANK_NAME.test(description))) return true;
+  return LURE.test(text) || TRIAL_RESET.test(text) || (PAID_APP.test(text) && INSTALLER.test(text)) || stuffed(description) || !description;
 }
+
+// The same check for an entry already saved in breakout.json or the history.
+export const isLikelyLureEntry = (r) => isLikelyLure({ full_name: r.repo, description: r.description, language: r.language });
 
 // Clone campaigns push one repo name from many throwaway accounts at once (nine
 // "GitHub-Copilot-app" copies in one week). A name under two or more owners is

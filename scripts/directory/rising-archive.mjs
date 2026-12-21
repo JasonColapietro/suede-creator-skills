@@ -5,7 +5,7 @@
 // GitHub search result, with the date it was recorded.
 import fs from 'node:fs';
 import path from 'node:path';
-import { validateBreakout } from './breakout.mjs';
+import { validateBreakout, isLikelyLureEntry } from './breakout.mjs';
 
 // Same phrase guard as scripts/build-directory.mjs (see
 // tests/test_neutral_oss_positioning.py): a third-party description that
@@ -27,6 +27,8 @@ export function loadRemovedRepos(root) {
   return new Set(doc.repos.map(r => r.toLowerCase()));
 }
 
+// Every week is re-checked against the current lure filter, so a rule added
+// later takes its catches off the past weeks' pages too.
 export function loadBreakoutHistory(root) {
   const dir = path.join(root, 'directory/growth/breakout-history');
   if (!fs.existsSync(dir)) return [];
@@ -34,7 +36,7 @@ export function loadBreakoutHistory(root) {
   return fs.readdirSync(dir).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().reverse().map(f => {
     const doc = validateBreakout(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
     if (`${doc.date}.json` !== f) throw new Error(`breakout-history/${f}: date ${doc.date} does not match the file name`);
-    return { ...doc, repos: doc.repos.map(r => removed.has(r.repo.toLowerCase()) ? { ...r, removed: true } : r) };
+    return { ...doc, repos: doc.repos.filter(r => !isLikelyLureEntry(r)).map(r => removed.has(r.repo.toLowerCase()) ? { ...r, removed: true } : r) };
   });
 }
 
@@ -52,7 +54,7 @@ export function renderRisingArchive({ history, emit, rel, esc, fmt, table, faqSe
   const heads = ['#', 'Repository', 'Stars', 'Created', 'Language', 'License', 'Description'];
   const total = history.reduce((n, w) => n + w.repos.length, 0);
   const faq = faqSection(ARCHIVE_PATH, [
-    ['How are the trending GitHub repos chosen?', 'Each week the directory searches GitHub for repositories created in the previous seven days that match agent topics such as Claude skills, agent skills, Claude Code, MCP servers, Codex, Cursor and AI automation. It drops forks, archived repositories and repositories that look like malware lures or star-farm clones, then ranks the rest by GitHub stars and keeps the top twelve.'],
+    ['How are the trending GitHub repos chosen?', 'Each week the directory searches GitHub for repositories created in the previous seven days that match agent topics such as Claude skills, agent skills, Claude Code, MCP servers, Codex, Cursor and AI automation. It drops forks, archived repositories and repositories that look like malware lures, keyword spam or star-farm clones, then ranks the rest by GitHub stars and keeps the top twelve. Past weeks are re-checked whenever the filter gains a rule, and a repository that fails comes off the page.'],
     ['What do the star counts mean?', 'They are the GitHub star counts on the date the week was recorded. A repository keeps gaining stars after that date, so an older week shows the count it had then, not its count today.'],
     ['Are these repos graded like the skills in the directory?', 'No. They are too new to have a Suede Skill Check score. The graded listings are in the directory and on Rising Skills; read a repository’s source before you install anything from it.'],
     ['Where do I find this week’s list?', 'Rising Skills shows the current week. This archive keeps every recorded week at its own address.'],
