@@ -27,10 +27,10 @@ Files that currently host imports:
 | Host file | Runs in | Imports tests for |
 | --- | --- | --- |
 | `test_directory_seo.mjs` | `test:directory` | directory page templates, browse pages, applications, Q&A pages, kind bar, rebuild, publisher routes, repository utility, workflow builder and recommender, publisher profiles, compact listings and saved comparisons |
-| `test_directory_site.mjs` | `test:directory` | agents catalog, ungraded agents, share pages |
+| `test_directory_site.mjs` | `test:directory` | directory maker claims and publishing (CI also runs these in their own step), agents catalog, ungraded agents, share pages |
 | `test_directory_reports.mjs` | `test:directory` | editorial ratings, GoVisit publisher intake and the dataset receipt chain |
 | `test_featured_projects.mjs` | `test:directory` | featured projects, application acceptances, SEO Skill Bench |
-| `test_first_party_branding.mjs` | `npm test` | founder recognition, visibility scope |
+| `test_first_party_branding.mjs` | `npm test` | founder recognition, visibility scope, skills-site structured data and blog images |
 | `test_directory_browser.mjs` | `test:directory:browser` (a separate CI job, not `npm test`) | Playwright checks, from the `*_browser.mjs` and `*_client.mjs` helpers |
 
 Python tests (`tests/test_*.py`) need no wiring: `npm run test:python` discovers every file matching
