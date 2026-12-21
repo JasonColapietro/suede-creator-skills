@@ -6,7 +6,35 @@
     <atom:link href="https://suedeai.directory/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New agent skill listings and guides from the Suede Skills Directory, a graded index of public Agent Skills for Claude Code, Codex and Cursor.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>New listing: account-cleanup from jeffreymooiweer/account-cleanup-skill</title>
+      <link>https://suedeai.directory/jeffreymooiweer/account-cleanup-skill/#account-cleanup</link>
+      <guid isPermaLink="true">https://suedeai.directory/jeffreymooiweer/account-cleanup-skill/#account-cleanup</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Start or resume personal account cleanup from one message. Find forgotten accounts in connected inboxes, give the user a searchable private HTML overview with Keep, Review or Delete, handle approved… Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: agent-universe from remtion/agent-universe-mcp</title>
+      <link>https://suedeai.directory/remtion/agent-universe-mcp/#agent-universe</link>
+      <guid isPermaLink="true">https://suedeai.directory/remtion/agent-universe-mcp/#agent-universe</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Look up an error in Agent Universe, a shared log of errors AI agents hit and the fixes that held. Use when a command, API call or tool fails and the cause is not obvious, when nothing reports an… Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: brewpage-publish from kochetkov-ma/brewpage-publish-plugins</title>
+      <link>https://suedeai.directory/kochetkov-ma/brewpage-publish-plugins/#brewpage-publish</link>
+      <guid isPermaLink="true">https://suedeai.directory/kochetkov-ma/brewpage-publish-plugins/#brewpage-publish</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Prepare BrewPage drafts, publish supplied content or a new page, and update a specific BrewPage publication. Supports HTML, Markdown, JSON, files, built sites, and forms with saved visitor answers… Suede Skill Check: 94/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: design-details from designdetails-io/design-details-skill</title>
+      <link>https://suedeai.directory/designdetails-io/design-details-skill/#design-details</link>
+      <guid isPermaLink="true">https://suedeai.directory/designdetails-io/design-details-skill/#design-details</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Design and build an original, ambitious website page with the designer in the loop, using built-in art direction or real reference sections from the Design Details MCP. Use when a designer asks for… Suede Skill Check: 89/100, grade B.</description>
+    </item>
     <item>
       <title>New listing: ad-creative from realjaymes/marketingagentskills</title>
       <link>https://suedeai.directory/realjaymes/marketingagentskills/#ad-creative</link>
@@ -363,34 +391,6 @@
       <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#product-context-builder</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <description>Create or improve a repo&apos;s AGENTS.md, CLAUDE.md, PRODUCT.md, DESIGN.md, and project skills so AI agents can use the product and design system accurately. Suede Skill Check: 85/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: reveal-pdf-check from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#reveal-pdf-check</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#reveal-pdf-check</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Verify actual PDF exports when creating, editing, or deploying a Reveal.js deck. Use for Reveal.js slide work even when PDF export is implicit, and for troubleshooting ?print-pdf, blank slides, or… Suede Skill Check: 91/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: setup-chromatic from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#setup-chromatic</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#setup-chromatic</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Set up Chromatic visual testing for existing Storybook components, application screens, or both, including the agent&apos;s MCP connection, authenticated project setup, CI, and verification. Use when… Suede Skill Check: 92/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: taskade from taskade/skills</title>
-      <link>https://suedeai.directory/taskade/skills/#taskade</link>
-      <guid isPermaLink="true">https://suedeai.directory/taskade/skills/#taskade</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Connect the Taskade MCP server and run a workspace (projects, tasks, agents, automations). Use when the user mentions Taskade, says &quot;what is in my workspace&quot;, &quot;show this as a board&quot; or &quot;why is my… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: taskade-build-agent from taskade/skills</title>
-      <link>https://suedeai.directory/taskade/skills/#taskade-build-agent</link>
-      <guid isPermaLink="true">https://suedeai.directory/taskade/skills/#taskade-build-agent</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Create, tune, test, share or delete a custom AI agent in Taskade. Load it before an agent goes public. Use when the user says &quot;make me an agent&quot;, &quot;train an agent on my docs&quot;, &quot;my agent gives wrong… Suede Skill Check: 96/100, grade A.</description>
     </item>
     <item>
       <title>Best Claude skills: the highest-graded agent skills</title>

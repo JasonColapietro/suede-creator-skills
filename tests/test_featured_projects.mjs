@@ -3,6 +3,7 @@ import './test_nov13_applicants.mjs';
 import './test_nov21_application_acceptances.mjs';
 import './test_dec14_application_acceptances.mjs';
 import './test_dec20_application_acceptances.mjs';
+import './test_dec21_application_acceptances.mjs';
 import './test_seo_skill_bench.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';

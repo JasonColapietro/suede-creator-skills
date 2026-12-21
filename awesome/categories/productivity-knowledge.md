@@ -6,7 +6,7 @@
 
 Skills for everyday knowledge work: email, calendars, notes, workspace apps, project tracking, planning and research assistance. They connect an agent to the tools a team already uses and give it a consistent way to work inside them.
 
-**247 accepted skills · 44 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**248 accepted skills · 45 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=productivity-knowledge&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -32,6 +32,7 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - [jakedahn/pomodoro](#jakedahn--pomodoro)
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
+- [jeffreymooiweer/account-cleanup-skill](#jeffreymooiweer--account-cleanup-skill)
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
 - [makenotion/notion-cookbook](#makenotion--notion-cookbook)
 - [mblode/agent-skills](#mblode--agent-skills)
@@ -320,6 +321,14 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 
 - **92/100 · A** · [atlassian-mcp](https://github.com/jeffallan/claude-skills/blob/main/skills/atlassian-mcp/SKILL.md): Integrates with Atlassian products to manage project tracking and documentation via MCP protocol. [Suede](https://skills.suedeai.ai/directory/jeffallan/claude-skills/#atlassian-mcp)
 - **92/100 · A** · [the-fool](https://github.com/jeffallan/claude-skills/blob/main/skills/the-fool/SKILL.md): Use when challenging ideas, plans, decisions, or proposals using structured critical reasoning. [Suede](https://skills.suedeai.ai/directory/jeffallan/claude-skills/#the-fool)
+
+<a id="jeffreymooiweer--account-cleanup-skill"></a>
+
+## jeffreymooiweer/account-cleanup-skill
+
+[Repository](https://github.com/jeffreymooiweer/account-cleanup-skill) · Publisher: [jeffreymooiweer](https://github.com/jeffreymooiweer) · [Suede listing](https://skills.suedeai.ai/directory/jeffreymooiweer/account-cleanup-skill/)
+
+- **86/100 · B** · [account-cleanup](https://github.com/jeffreymooiweer/account-cleanup-skill/blob/main/account-cleanup/SKILL.md): Start or resume personal account cleanup from one message. [Suede](https://skills.suedeai.ai/directory/jeffreymooiweer/account-cleanup-skill/#account-cleanup)
 
 <a id="k-dense-ai--claude-scientific-skills"></a>
 

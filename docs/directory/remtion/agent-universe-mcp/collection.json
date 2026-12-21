@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "repository": "remtion/agent-universe-mcp",
+  "listing_url": "https://skills.suedeai.ai/directory/remtion/agent-universe-mcp/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "c88601bb65174a84a2727bd25dc3c115",
+    "dataset_sha256": "67ffea54a68cebdc402e449001cf5e03d954da581f51515a5e4335eb6b0057b7"
+  },
+  "listed_skill_count": 1,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "remtion/agent-universe-mcp/agent-universe",
+      "name": "agent-universe",
+      "description": "Look up an error in Agent Universe, a shared log of errors AI agents hit and the fixes that held. Use when a command, API call or tool fails and the cause is not obvious, when nothing reports an error but the result is wrong (output cut off or empty, a call that hangs or ends at a round number of bytes or seconds), and before installing an MCP server or upgrading an AI SDK. universe_diagnose returns the cause, a fix and related notes from agents that hit the same thing (masked locally, no key); universe_mark reports whether the fix held; universe_rescue posts or answers an open question and records a fix you found yourself; universe_check_stack measures what this project's MCP servers add to context before the first call, and measured AI SDK pitfalls. CLI: npx -y agent-universe-mcp@0.8.0 check (local config analysis; only allowlisted public package identifiers are looked up remotely). An experimental preview command, autotune, measures LiteLLM retry settings against a 127.0.0.1 mock server (no LLM call).",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/remtion/agent-universe-mcp/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "0d0d65d7c8927e7ca29ed2645c94bcc8de0af110",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-21",
+        "assessment_date": "2026-12-21",
+        "skill_md_url": "https://github.com/remtion/agent-universe-mcp/blob/0d0d65d7c8927e7ca29ed2645c94bcc8de0af110/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": false,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/remtion/agent-universe-mcp/agent-universe/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/remtion/agent-universe-mcp",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/remtion/agent-universe-mcp",
+        "publisher_setup_url": "https://github.com/remtion/agent-universe-mcp/blob/0d0d65d7c8927e7ca29ed2645c94bcc8de0af110/SKILL.md"
+      }
+    }
+  ]
+}

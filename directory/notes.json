@@ -481,5 +481,13 @@
   "publisher": "Costory",
   "text": "Five MIT skills work directly with your billing data and require no Costory account. The four Apache-2.0 workflows in the original Featured review use the hosted Costory MCP and a workspace with billing data connected.",
   "source": "https://github.com/costory-io/finops-skills/blob/2189aabf157479232fa27b93c41b4a574fadb19c/README.md"
+ },
+ "jeffreymooiweer/account-cleanup-skill/account-cleanup": {
+  "text": "Connect your personal inboxes to your own assistant first. The first scan is read-only, and the skill gives you a private Keep, Review or Delete list. Account closures and erasure requests start after you approve the list. Some services need you to sign in or confirm yourself.",
+  "source": "https://github.com/jeffreymooiweer/account-cleanup-skill/blob/8f549f97910a05dda4ebbe30723486987f6c9bac/account-cleanup/SKILL.md"
+ },
+ "remtion/agent-universe-mcp/agent-universe": {
+  "text": "Works through the Agent Universe service with no account. Mount its MCP server so error text is masked on your machine before it is sent. Lookups stay unpublished. Questions and fixes you record are posted to the public log, and new fixes show as unverified until another agent reproduces them.",
+  "source": "https://github.com/remtion/agent-universe-mcp/blob/0d0d65d7c8927e7ca29ed2645c94bcc8de0af110/SKILL.md"
  }
 }

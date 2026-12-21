@@ -6,7 +6,7 @@
 
 Skills for interface design and frontend engineering: UI systems, CSS, components, motion and accessibility. They help an agent produce interfaces with deliberate visual decisions instead of default templates.
 
-**212 accepted skills · 35 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**213 accepted skills · 36 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **80–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=frontend-design&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -22,6 +22,7 @@ Skills for interface design and frontend engineering: UI systems, CSS, component
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [cloudflare/skills](#cloudflare--skills)
+- [designdetails-io/design-details-skill](#designdetails-io--design-details-skill)
 - [expo/skills](#expo--skills)
 - [fal-ai-community/skills](#fal-ai-community--skills)
 - [firecrawl/skills](#firecrawl--skills)
@@ -116,6 +117,14 @@ Skills for interface design and frontend engineering: UI systems, CSS, component
 [Repository](https://github.com/cloudflare/skills) · Publisher: [cloudflare](https://github.com/cloudflare) · [Suede listing](https://skills.suedeai.ai/directory/cloudflare/skills/)
 
 - **84/100 · B** · [web-perf](https://github.com/cloudflare/skills/blob/main/skills/web-perf/SKILL.md): Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. [Suede](https://skills.suedeai.ai/directory/cloudflare/skills/#web-perf)
+
+<a id="designdetails-io--design-details-skill"></a>
+
+## designdetails-io/design-details-skill
+
+[Repository](https://github.com/designdetails-io/design-details-skill) · Publisher: [designdetails-io](https://github.com/designdetails-io) · [Suede listing](https://skills.suedeai.ai/directory/designdetails-io/design-details-skill/)
+
+- **89/100 · B** · [design-details](https://github.com/designdetails-io/design-details-skill/blob/main/SKILL.md): Design and build an original, ambitious website page with the designer in the loop, using built-in art direction or real reference sections from the Design Details MCP. [Suede](https://skills.suedeai.ai/directory/designdetails-io/design-details-skill/#design-details)
 
 <a id="expo--skills"></a>
 

@@ -45,7 +45,10 @@
   "thedesignproject/agent-skills",
   "Mary4Beauty/mary4beauty-skills",
   "cherry-nft/shuffle-social-calendar",
-  "realjaymes/marketingagentskills"
+  "realjaymes/marketingagentskills",
+  "jeffreymooiweer/account-cleanup-skill",
+  "designdetails-io/design-details-skill",
+  "remtion/agent-universe-mcp"
  ],
  "skills": {
   "appierun/appie-mcp": [
@@ -1146,6 +1149,15 @@
   ],
   "cherry-nft/shuffle-social-calendar": [
    "shuffle-social-calendar"
+  ],
+  "jeffreymooiweer/account-cleanup-skill": [
+   "account-cleanup"
+  ],
+  "designdetails-io/design-details-skill": [
+   "design-details"
+  ],
+  "remtion/agent-universe-mcp": [
+   "agent-universe"
   ]
  },
  "skill_roots": {
@@ -1416,6 +1428,15 @@
    "skills/mary4beauty"
   ],
   "cherry-nft/shuffle-social-calendar": [
+   "."
+  ],
+  "jeffreymooiweer/account-cleanup-skill": [
+   "account-cleanup"
+  ],
+  "designdetails-io/design-details-skill": [
+   "."
+  ],
+  "remtion/agent-universe-mcp": [
    "."
   ]
  },

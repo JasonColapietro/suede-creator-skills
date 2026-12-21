@@ -2,21 +2,21 @@
   "snapshot": "2026-10-22",
   "install_snapshot": "2026-12-20",
   "scope": "Third-party listed skills; Suede excluded",
-  "total": 3967,
+  "total": 3971,
   "grades": {
-    "A": 2409,
-    "B": 1517,
+    "A": 2410,
+    "B": 1520,
     "C": 41,
     "D": 0
   },
   "cost_lanes": [
     [
       "free-open-source",
-      3536
+      3537
     ],
     [
       "free-with-service",
-      324
+      327
     ],
     [
       "noncommercial",
@@ -30,11 +30,11 @@
   "categories": [
     [
       "ai-agents-llm",
-      610
+      611
     ],
     [
       "developer-tools",
-      571
+      572
     ],
     [
       "marketing-seo",
@@ -46,7 +46,7 @@
     ],
     [
       "productivity-knowledge",
-      243
+      244
     ],
     [
       "product-management",
@@ -62,7 +62,7 @@
     ],
     [
       "frontend-design",
-      208
+      209
     ],
     [
       "testing-qa",
@@ -97,32 +97,32 @@
     {
       "name": "Boundary clause",
       "max": 3,
-      "missing": 3438,
-      "lost": 10314
+      "missing": 3441,
+      "lost": 10323
     },
     {
       "name": "Structural checks",
       "max": 67,
-      "missing": 1334,
-      "lost": 9338
+      "missing": 1337,
+      "lost": 9359
     },
     {
       "name": "Example request",
       "max": 2,
-      "missing": 2939,
-      "lost": 5878
+      "missing": 2943,
+      "lost": 5886
     },
     {
       "name": "Compatibility declared",
       "max": 1,
-      "missing": 3439,
-      "lost": 3439
+      "missing": 3443,
+      "lost": 3443
     },
     {
       "name": "Tool permissions declared",
       "max": 1,
-      "missing": 3406,
-      "lost": 3406
+      "missing": 3409,
+      "lost": 3409
     },
     {
       "name": "Bundled scripts",

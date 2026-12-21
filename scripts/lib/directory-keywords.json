@@ -2614,6 +2614,14 @@
   "product management agent skills",
   "SKILL.md"
  ],
+ "directory/designdetails-io/design-details-skill/index.html": [
+  "designdetails-io/design-details-skill skills",
+  "design-details-skill skills",
+  "designdetails-io agent skills",
+  "design-details-skill claude skills",
+  "frontend and design agent skills",
+  "agent skills directory"
+ ],
  "directory/developer-tools/index.html": [
   "developer tools agent skills",
   "developer tools claude skills",
@@ -6325,6 +6333,14 @@
   "data and database agent skills",
   "SKILL.md"
  ],
+ "directory/jeffreymooiweer/account-cleanup-skill/index.html": [
+  "jeffreymooiweer/account-cleanup-skill skills",
+  "account-cleanup-skill skills",
+  "jeffreymooiweer agent skills",
+  "account-cleanup-skill claude skills",
+  "productivity agent skills",
+  "agent skills directory"
+ ],
  "directory/k-dense-ai/claude-scientific-skills/analytical-method-validation/index.html": [
   "analytical-method-validation skill by K-Dense-AI",
   "analytical-method-validation skill",
@@ -6621,6 +6637,14 @@
   "klingai-tech agent skills",
   "claude-plugin claude skills",
   "video image and audio agent skills",
+  "agent skills directory"
+ ],
+ "directory/kochetkov-ma/brewpage-publish-plugins/index.html": [
+  "kochetkov-ma/brewpage-publish-plugins skills",
+  "brewpage-publish-plugins skills",
+  "kochetkov-ma agent skills",
+  "brewpage-publish-plugins claude skills",
+  "developer tools agent skills",
   "agent skills directory"
  ],
  "directory/korey2028-prog/resume-claim-guard/index.html": [
@@ -11346,6 +11370,14 @@
   "redis skills",
   "AI agent agent skills",
   "SKILL.md"
+ ],
+ "directory/remtion/agent-universe-mcp/index.html": [
+  "remtion/agent-universe-mcp skills",
+  "agent-universe-mcp skills",
+  "remtion agent skills",
+  "agent-universe-mcp claude skills",
+  "AI agent agent skills",
+  "agent skills directory"
  ],
  "directory/renezander030/capcut-cli/capcut-edit/alternatives/index.html": [
   "capcut-edit alternatives",
