@@ -402,3 +402,51 @@ test("/agents.md and /AGENTS.md rewrite to each site's own llms.txt as noindex m
     }
   }
 });
+
+test("both hosts state who Suede is: canon company and founder facts, official sites, and a same-host breadcrumb", async () => {
+  const { rehomeWebsite, ORG_FACTS } = await import("../scripts/build-directory-site.mjs");
+  const ld = (data) => `<script type="application/ld+json">\n${JSON.stringify(data)}\n</script>`;
+  const parse = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+  const org = { "@type": "Organization", "@id": "https://suedeai.ai/#organization", name: "Suede", url: "https://suedeai.ai", sameAs: ["https://suedeai.org"] };
+  const person = { "@type": "Person", "@id": "https://suedeai.ai/founder#person", name: "Jason Colapietro", sameAs: ["https://jasoncolapietro.com"] };
+  const crumbs = { "@type": "BreadcrumbList", itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${OLD}/` },
+    { "@type": "ListItem", position: 2, name: "Directory", item: `${NEW}/` },
+  ] };
+  const [page] = parse(rehomeWebsite(ld({ "@context": "https://schema.org", "@graph": [org, person, crumbs, { "@type": "Organization", "@id": org["@id"], name: "Suede" }] })));
+  const [o, p, b, ref] = page["@graph"];
+  assert.equal(o.disambiguatingDescription, "Suede's official sites are suedeai.ai, suedeai.agency, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.");
+  assert.equal(o.foundingDate, "2024");
+  assert.match(o.description, /AI engineering and digital marketing company/);
+  assert.deepEqual(p.alternateName, ["Johnny Suede", "Jay Colapietro"]);
+  assert.deepEqual(p.worksFor, { "@id": org["@id"] });
+  assert.deepEqual(b.itemListElement, [{ "@type": "ListItem", position: 1, name: "Directory", item: `${NEW}/` }], "the directory trail stays on its own host");
+  assert.deepEqual(ref, { "@type": "Organization", "@id": org["@id"], name: "Suede" }, "a bare @id reference stays a reference");
+  // A fact a page already states is kept.
+  const [kept] = parse(rehomeWebsite(ld({ ...org, foundingDate: "2025" })));
+  assert.equal(kept.foundingDate, "2025");
+
+  const pageUrl = `${OLD}/index.html`;
+  const html = `<link rel="canonical" href="${OLD}/">\n${ld({ "@context": "https://schema.org", "@graph": [org, person] })}\n</head>`;
+  const [skills] = parse(enrichStructuredData(html, pageUrl, new Map()));
+  assert.equal(skills["@graph"][0].disambiguatingDescription, ORG_FACTS.disambiguatingDescription);
+  assert.deepEqual(skills["@graph"][1].alternateName, ["Johnny Suede", "Jay Colapietro"]);
+
+  const official = ORG_FACTS.disambiguatingDescription;
+  const pack = fs.readFileSync(new URL("../docs/llms.txt", import.meta.url), "utf8");
+  assert.ok(pack.includes(official), "skills.suedeai.ai/llms.txt names Suede's official sites");
+  const founderRecord = pack.slice(pack.indexOf("## Founder record and coverage"));
+  assert.ok(!founderRecord.includes(`${OLD}/skills/`), "skill links belong in the skill sections, not the founder record");
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), "entity-directory-"));
+  try {
+    buildDirectory(out);
+    const guide = fs.readFileSync(path.join(out, "llms.txt"), "utf8");
+    assert.ok(guide.includes(official), "suedeai.directory/llms.txt names Suede's official sites");
+    assert.ok(guide.includes("https://suedeai.ai/blog/suede-ap2-implementer-agentic-commerce"));
+    const home = parse(fs.readFileSync(path.join(out, "index.html"), "utf8"));
+    const trail = home.flatMap((d) => d["@graph"] || [d]).find((n) => n["@type"] === "BreadcrumbList");
+    assert.ok(trail.itemListElement.every((it) => !it.item || it.item.startsWith(`${NEW}/`)), "the directory home trail names no other host");
+  } finally {
+    fs.rmSync(out, { recursive: true, force: true });
+  }
+});

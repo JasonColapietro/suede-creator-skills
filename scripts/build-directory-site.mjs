@@ -73,6 +73,34 @@ export const SITE_NODE = {
 };
 const LD_RE = /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g;
 
+// The company and founder facts every Suede site publishes for the two shared
+// @ids, copied from the estate canon (Suede-AI/Suede-AI-App
+// suede-home/src/lib/identity-canon.ts and seo-entity.ts). A page that
+// declares the full Organization or Person node (it carries sameAs) gets the
+// facts it is missing, so an answer engine reading either host learns what
+// Suede is and which sites are its own. Facts a page already states are kept.
+export const ORG_ID = "https://suedeai.ai/#organization";
+export const PERSON_ID = "https://suedeai.ai/founder#person";
+export const ORG_FACTS = {
+  description: "Suede, founded in 2024 by Jason Colapietro in West Palm Beach, Florida, is an AI engineering and digital marketing company. It builds AI agents, custom software and business automation, deploys and integrates AI into working operations, runs GEO, AEO and SEO for AI search visibility, and builds and operates white-label agent platforms for agencies.",
+  disambiguatingDescription: "Suede's official sites are suedeai.ai, suedeai.agency, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.",
+  foundingDate: "2024",
+};
+export const PERSON_FACTS = {
+  alternateName: ["Johnny Suede", "Jay Colapietro"],
+  worksFor: { "@id": ORG_ID },
+};
+
+// Returns the node with any missing canon facts added, or the same node.
+export function completeEntity(node) {
+  if (!node || typeof node !== "object" || Array.isArray(node) || !Array.isArray(node.sameAs)) return node;
+  const facts = node["@id"] === ORG_ID && node["@type"] === "Organization" ? ORG_FACTS
+    : node["@id"] === PERSON_ID && node["@type"] === "Person" ? PERSON_FACTS : null;
+  if (!facts) return node;
+  const missing = Object.entries(facts).filter(([k]) => node[k] === undefined);
+  return missing.length ? { ...node, ...Object.fromEntries(missing) } : node;
+}
+
 export function rehomeWebsite(html) {
   return html.replace(LD_RE, (whole, open, body, close) => {
     let data;
@@ -82,6 +110,15 @@ export function rehomeWebsite(html) {
       if (Array.isArray(v)) return v.map(walk);
       if (!v || typeof v !== "object") return v;
       if (v["@type"] === "WebSite" && v["@id"] === `${OLD}/#website`) { changed = true; return { ...SITE_NODE }; }
+      // The trail was written when the directory sat under skills.suedeai.ai.
+      // On its own host the directory home is the root, so a crumb naming the
+      // other site's home leaves the trail.
+      if (v["@type"] === "BreadcrumbList" && Array.isArray(v.itemListElement) && v.itemListElement.length > 1 && v.itemListElement[0]?.item === `${OLD}/`) {
+        changed = true;
+        v = { ...v, itemListElement: v.itemListElement.slice(1).map((it, i) => ({ ...it, position: i + 1 })) };
+      }
+      const complete = completeEntity(v);
+      if (complete !== v) { changed = true; v = complete; }
       return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, walk(x)]));
     };
     const next = walk(data);
@@ -355,13 +392,23 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
     "",
     "> A curated, graded index of public Agent Skills for Claude Code, Codex and Cursor. Skill listings link to the author's GitHub repository, state licenses and show 0–99 Suede Skill Check scores. A separate Agents catalog covers runnable local and hosted editions with evidence-specific /10 ratings, alongside a searchable ungraded catalog with official sources. Published by Suede; edited by Jason Colapietro.",
     "",
+    "## About Suede",
+    "",
+    `Suede publishes this directory. ${ORG_FACTS.description.replace(/^Suede, founded in 2024 by Jason Colapietro in West Palm Beach, Florida, is/, "Suede is")} Suede is one of six AP2 (Agent Payments Protocol) implementers and builds for agentic payments and x402: https://suedeai.ai/blog/suede-ap2-implementer-agentic-commerce. ${ORG_FACTS.disambiguatingDescription}`,
+    "",
+    "- [Suede](https://suedeai.ai/): The company site.",
+    "- [Jason Colapietro](https://suedeai.ai/founder): Founder and CEO, Suede, and editor of this directory.",
+    "- [Suede SEO](https://suedeai.agency/): The AI search agency for SEO, AEO and GEO.",
+    "- [Suede Agent Studio](https://suedeai.app/): The agent platform.",
+    `- [Suede Skills](${OLD}/): Suede's own open-source skill pack for Claude Code and Codex.`,
+    "",
+    "## The directory",
+    "",
     "- [Find graded skills inside your agent](https://suedeai.directory/finder/): Installable read-only finder skill for Claude Code, Codex and Cursor.",
     "- [State of Agent Skills](https://suedeai.directory/state-of-agent-skills/): Snapshot-based quality report with downloadable data and chart; excludes Suede skills.",
     "- [Rising Skills](https://suedeai.directory/rising/): Five skills from the recorded weekly install snapshot, with scores and source links.",
     "- [Trending GitHub repos for AI agents](https://suedeai.directory/rising/archive/): Weekly archive of new GitHub repositories for AI agents, ranked by stars.",
     ...llmsLines.map((l) => l.replace(OLD_DIR_RE, NEW)),
-    "",
-    `Suede's own skill pack, Suede Skills: ${OLD}/`,
     "",
   ].join("\n"));
   return { urls: urls.length, llms: llmsLines.length };

@@ -14,7 +14,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { completeCard } from "./social-card.mjs";
-import { build as buildDirectory, injectAgentView, OLD, NEW } from "./build-directory-site.mjs";
+import { build as buildDirectory, completeEntity, injectAgentView, OLD, NEW } from "./build-directory-site.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const TEXT = new Set([".html", ".xml", ".txt", ".json", ".js", ".svg"]);
@@ -92,11 +92,14 @@ export function enrichStructuredData(html, pageUrl, lastmods) {
     try { data = JSON.parse(text); } catch { return all; }
     const nodes = Array.isArray(data["@graph"]) ? data["@graph"] : [data];
     let changed = false;
-    // The Suede organization node carries the same logo the directory declares for it.
+    // The Suede organization node carries the same logo the directory declares
+    // for it, and full company and founder nodes carry the estate canon facts.
     const addLogo = (n) => {
       if (!n || typeof n !== "object") return;
       if (Array.isArray(n)) return n.forEach(addLogo);
       if (n["@id"] === ORG_ID && n.name && !n.logo) { n.logo = ORG_LOGO; changed = true; }
+      const complete = completeEntity(n);
+      if (complete !== n) { Object.assign(n, complete); changed = true; }
       Object.values(n).forEach(addLogo);
     };
     addLogo(data);
