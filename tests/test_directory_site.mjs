@@ -6,6 +6,7 @@ import './test_maker_runtime_v2.mjs';
 import './test_maker_store_v2.mjs';
 import './test_maker_frontend_v2.mjs';
 import './test_maker_build_v2.mjs';
+import './test_maker_alerts_v2.mjs';
 import './test_agents_model.mjs';
 import './test_agents_site.mjs';
 import './test_agents_ungraded.mjs';
@@ -334,3 +335,12 @@ function checkListingMetadata(out) {
   assert.ok(plan.includes('<title>Prioritized Action Plan Skill for Claude Code | PM Skills</title>'));
   assert.match(plan, /<a href="https:\/\/github\.com\/product-on-purpose\/pm-skills\/blob\/[0-9a-f]{40}\/skills\/foundation-prioritized-action-plan\/references\/EXAMPLE\.md"><code>references\/EXAMPLE\.md<\/code><\/a>/);
 }
+
+// Nothing globs tests/test_maker*.mjs, so a maker test file runs only if one of these hosts imports it.
+test("every maker test file is imported by a test file that runs", () => {
+  const dir = path.dirname(fileURLToPath(import.meta.url));
+  const hosts = ["test_directory_site.mjs", "test_directory_browser.mjs"].map(file => fs.readFileSync(path.join(dir, file), "utf8")).join("\n");
+  const orphans = fs.readdirSync(dir).filter(file => /^test_maker.*\.mjs$/.test(file)
+    && !new RegExp(`^import\\b.*['"]\\./${file.replaceAll(".", "\\.")}['"]`, "m").test(hosts));
+  assert.deepEqual(orphans, []);
+});
