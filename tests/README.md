@@ -27,7 +27,7 @@ Files that currently host imports:
 | Host file | Runs in | Imports tests for |
 | --- | --- | --- |
 | `test_directory_seo.mjs` | `test:directory` | directory page templates, browse pages, applications, Q&A pages, kind bar, rebuild, publisher routes, repository utility, workflow builder and recommender, publisher profiles, compact listings and saved comparisons |
-| `test_directory_site.mjs` | `test:directory` | directory maker claims and publishing (CI also runs these in their own step), agents catalog, ungraded agents, share pages |
+| `test_directory_site.mjs` | `test:directory` | directory maker claims, publishing and alerts, agents catalog, ungraded agents, share pages |
 | `test_directory_reports.mjs` | `test:directory` | editorial ratings, GoVisit publisher intake and the dataset receipt chain |
 | `test_featured_projects.mjs` | `test:directory` | featured projects, application acceptances, SEO Skill Bench |
 | `test_first_party_branding.mjs` | `npm test` | founder recognition, visibility scope, skills-site structured data and blog images |
@@ -43,7 +43,8 @@ grep -n "test_example.mjs" package.json .github/workflows/*.yml tests/*.mjs
 ```
 
 A file that appears nowhere in that output runs in neither `npm test` nor CI, unless a pattern picks
-it up: CI runs `tests/test_maker*.mjs` by glob, and `npm run test:python` discovers `tests/test_*.py`.
+it up: `npm run test:python` discovers `tests/test_*.py`. A new `tests/test_maker*.mjs` file needs an
+import like any other; a test in `test_directory_site.mjs` fails until it has one.
 
 ## When a new npm script is unavoidable
 
