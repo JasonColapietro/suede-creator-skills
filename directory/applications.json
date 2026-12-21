@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "applications": [
+    {
+      "issue": 587,
+      "applicant": "remtion",
+      "repo": "remtion/agent-universe-mcp",
+      "scope_version": "0875e0ecad7a2182ae1dfd99797cf58f13d12f9535a04e4cd8ca6cb77d0c388f",
+      "kind": "skill",
+      "scope": [
+        "agent-universe"
+      ],
+      "applied_at": "2026-12-20T20:43:10Z",
+      "issue_state": "open"
+    },
+    {
+      "issue": 586,
+      "applicant": "designdetails-io",
+      "repo": "designdetails-io/design-details-skill",
+      "scope_version": "d0448ea75a3f52a263ec5b0da270daa62d76fc97788e93ee722d5c7ba274c82a",
+      "kind": "skill",
+      "scope": [
+        "design-details"
+      ],
+      "applied_at": "2026-12-20T11:29:35Z",
+      "issue_state": "open"
+    },
     {
       "issue": 578,
       "applicant": "jeffreymooiweer",

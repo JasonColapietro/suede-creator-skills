@@ -61,6 +61,10 @@
     "microsoft/azure-skills/entra-agent-id"
   ],
   "new_listings": [
+    "kochetkov-ma/brewpage-publish-plugins/brewpage-publish",
+    "designdetails-io/design-details-skill/design-details",
+    "jeffreymooiweer/account-cleanup-skill/account-cleanup",
+    "remtion/agent-universe-mcp/agent-universe",
     "realjaymes/marketingagentskills/agent-skill-builder",
     "realjaymes/marketingagentskills/domain-health",
     "realjaymes/marketingagentskills/outbound-engine",
@@ -106,11 +110,7 @@
     "taskade/skills/taskade-know-my-business",
     "taskade/skills/taskade-launch-app",
     "taskade/skills/taskade-publish-app",
-    "taskade/skills/taskade-repo-to-project",
-    "taskade/skills/taskade-secure-app",
-    "thedesignproject/agent-skills/agentic-design-systems",
-    "thedesignproject/agent-skills/build-my-designer-brain",
-    "taskade/skills/taskade"
+    "taskade/skills/taskade-repo-to-project"
   ],
   "topics": [
     {
@@ -1640,7 +1640,7 @@
     {
       "id": "hr-recruiting",
       "name": "HR and Recruiting",
-      "skills": 34,
+      "skills": 35,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
@@ -5642,6 +5642,19 @@
       "cost_lane": "noncommercial",
       "listing": "https://suedeai.directory/deanpeters/product-manager-skills/#press-release"
     },
+    "designdetails-io/design-details-skill/design-details": {
+      "id": "designdetails-io/design-details-skill/design-details",
+      "name": "design-details",
+      "repo": "designdetails-io/design-details-skill",
+      "description": "Design and build an original, ambitious website page with the designer in the loop, using built-in art direction or real reference sections from the Design Details MCP. Use when a designer asks for a new landing page, ho",
+      "score": 89,
+      "grade": "B",
+      "category": "frontend-design",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/designdetails-io/design-details-skill/#design-details"
+    },
     "eduardo-sl/go-agent-skills/git-commit": {
       "id": "eduardo-sl/go-agent-skills/git-commit",
       "name": "git-commit",
@@ -8377,6 +8390,21 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/jeffallan/claude-skills/#wordpress-pro"
     },
+    "jeffreymooiweer/account-cleanup-skill/account-cleanup": {
+      "id": "jeffreymooiweer/account-cleanup-skill/account-cleanup",
+      "name": "account-cleanup",
+      "repo": "jeffreymooiweer/account-cleanup-skill",
+      "description": "Start or resume personal account cleanup from one message. Find forgotten accounts in connected inboxes, give the user a searchable private HTML overview with Keep, Review or Delete, handle approved account closures and ",
+      "score": 86,
+      "grade": "B",
+      "category": "productivity-knowledge",
+      "topics": [
+        "hr-recruiting"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/jeffreymooiweer/account-cleanup-skill/#account-cleanup"
+    },
     "k-dense-ai/claude-scientific-skills/alphagenome": {
       "id": "k-dense-ai/claude-scientific-skills/alphagenome",
       "name": "alphagenome",
@@ -8783,6 +8811,19 @@
       "license": "CC-BY-NC-SA-4.0",
       "cost_lane": "noncommercial",
       "listing": "https://suedeai.directory/k-dense-ai/claude-scientific-skills/#what-if-oracle"
+    },
+    "kochetkov-ma/brewpage-publish-plugins/brewpage-publish": {
+      "id": "kochetkov-ma/brewpage-publish-plugins/brewpage-publish",
+      "name": "brewpage-publish",
+      "repo": "kochetkov-ma/brewpage-publish-plugins",
+      "description": "Prepare BrewPage drafts, publish supplied content or a new page, and update a specific BrewPage publication. Supports HTML, Markdown, JSON, files, built sites, and forms with saved visitor answers. Use for BrewPage, shar",
+      "score": 94,
+      "grade": "A",
+      "category": "developer-tools",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/kochetkov-ma/brewpage-publish-plugins/#brewpage-publish"
     },
     "korey2028-prog/resume-claim-guard/resume-claim-guard": {
       "id": "korey2028-prog/resume-claim-guard/resume-claim-guard",
@@ -11904,6 +11945,19 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#vibe-coding"
     },
+    "remtion/agent-universe-mcp/agent-universe": {
+      "id": "remtion/agent-universe-mcp/agent-universe",
+      "name": "agent-universe",
+      "repo": "remtion/agent-universe-mcp",
+      "description": "Look up an error in Agent Universe, a shared log of errors AI agents hit and the fixes that held. Use when a command, API call or tool fails and the cause is not obvious, when nothing reports an error but the result is w",
+      "score": 86,
+      "grade": "B",
+      "category": "ai-agents-llm",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/remtion/agent-universe-mcp/#agent-universe"
+    },
     "renezander030/capcut-cli/capcut-edit": {
       "id": "renezander030/capcut-cli/capcut-edit",
       "name": "capcut-edit",
@@ -12241,21 +12295,6 @@
       "weekly_installs": 8401,
       "change_pct": -1
     },
-    "taskade/skills/taskade": {
-      "id": "taskade/skills/taskade",
-      "name": "taskade",
-      "repo": "taskade/skills",
-      "description": "Connect the Taskade MCP server and run a workspace (projects, tasks, agents, automations). Use when the user mentions Taskade, says \"what is in my workspace\", \"show this as a board\" or \"why is my calendar empty\", or a Ta",
-      "score": 94,
-      "grade": "A",
-      "category": "ai-agents-llm",
-      "topics": [
-        "mcp-servers"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade"
-    },
     "taskade/skills/taskade-build-agent": {
       "id": "taskade/skills/taskade-build-agent",
       "name": "taskade-build-agent",
@@ -12401,21 +12440,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/taskade/skills/#taskade-repo-to-project"
     },
-    "taskade/skills/taskade-secure-app": {
-      "id": "taskade/skills/taskade-secure-app",
-      "name": "taskade-secure-app",
-      "repo": "taskade/skills",
-      "description": "Make a Taskade Genesis app safe to share, so that private lists stay private and only the right people can sign up. Use when the user says \"who can see my app\", \"make my app private\", \"clients see each other\" or \"is my a",
-      "score": 96,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [
-        "security-auditing"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-secure-app"
-    },
     "taskade/skills/taskade-spreadsheet-to-app": {
       "id": "taskade/skills/taskade-spreadsheet-to-app",
       "name": "taskade-spreadsheet-to-app",
@@ -12460,19 +12484,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/thedesignproject/agent-skills/#agentic-design-systems"
-    },
-    "thedesignproject/agent-skills/build-my-designer-brain": {
-      "id": "thedesignproject/agent-skills/build-my-designer-brain",
-      "name": "build-my-designer-brain",
-      "repo": "thedesignproject/agent-skills",
-      "description": "Use when a designer wants to create, resume, use, or evolve a personal design brain containing critique methods, AI collaboration preferences, optional references and visual taste, and reusable lessons. Also use for corr",
-      "score": 95,
-      "grade": "A",
-      "category": "frontend-design",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/thedesignproject/agent-skills/#build-my-designer-brain"
     },
     "tjboudreaux/cc-thinking-skills/thinking-thought-experiment": {
       "id": "tjboudreaux/cc-thinking-skills/thinking-thought-experiment",

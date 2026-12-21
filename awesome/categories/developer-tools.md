@@ -6,7 +6,7 @@
 
 Framework, language, SDK and CLI skills that teach an agent the conventions of a specific stack, from Flutter, Angular and Expo to GraphQL, Go and mobile builds. Install the ones that match your codebase and the agent follows that stack's rules without a long prompt.
 
-**578 accepted skills · 72 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**579 accepted skills · 73 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=developer-tools&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -51,6 +51,7 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
+- [kochetkov-ma/brewpage-publish-plugins](#kochetkov-ma--brewpage-publish-plugins)
 - [LambdaTest/agent-skills](#lambdatest--agent-skills)
 - [langchain-ai/langchain-skills](#langchain-ai--langchain-skills)
 - [mailtrap/mailtrap-skills](#mailtrap--mailtrap-skills)
@@ -646,6 +647,14 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - **95/100 · A** · [matlab](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/matlab/SKILL.md): Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#matlab)
 - **94/100 · A** · [get-available-resources](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/get-available-resources/SKILL.md): Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning or before a clearly resource-sensitive local workload. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#get-available-resources)
 - **93/100 · A** · [optimize-for-gpu](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/optimize-for-gpu/SKILL.md): GPU-accelerates scientific Python on NVIDIA hardware and verifies that the result is correct and faster. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#optimize-for-gpu)
+
+<a id="kochetkov-ma--brewpage-publish-plugins"></a>
+
+## kochetkov-ma/brewpage-publish-plugins
+
+[Repository](https://github.com/kochetkov-ma/brewpage-publish-plugins) · Publisher: [kochetkov-ma](https://github.com/kochetkov-ma) · [Suede listing](https://skills.suedeai.ai/directory/kochetkov-ma/brewpage-publish-plugins/)
+
+- **94/100 · A** · [brewpage-publish](https://github.com/kochetkov-ma/brewpage-publish-plugins/blob/main/skills/brewpage-publish/SKILL.md): Prepare BrewPage drafts, publish supplied content or a new page, and update a specific BrewPage publication. [Suede](https://skills.suedeai.ai/directory/kochetkov-ma/brewpage-publish-plugins/#brewpage-publish)
 
 <a id="lambdatest--agent-skills"></a>
 

@@ -200,5 +200,17 @@
   "577": {
     "review": "directory/reviews/2026-12-20-marketing-agent-skills.md",
     "scope_version": "64d3cc86a6be13c621eb80f892bf2c200bf31dd01b8d3f76bbbc68a1ff600000"
+  },
+  "578": {
+    "review": "directory/reviews/2026-12-21-account-cleanup.md",
+    "scope_version": "c1cb54eff8532d96e525205e97414da3dd3858432a0478e237a9c2eb7d3de304"
+  },
+  "586": {
+    "review": "directory/reviews/2026-12-21-design-details.md",
+    "scope_version": "d0448ea75a3f52a263ec5b0da270daa62d76fc97788e93ee722d5c7ba274c82a"
+  },
+  "587": {
+    "review": "directory/reviews/2026-12-21-agent-universe.md",
+    "scope_version": "0875e0ecad7a2182ae1dfd99797cf58f13d12f9535a04e4cd8ca6cb77d0c388f"
   }
 }

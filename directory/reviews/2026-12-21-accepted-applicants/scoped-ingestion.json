@@ -1,0 +1,31 @@
+{
+ "assessment_date": "2026-12-21",
+ "ingested": "2026-12-21",
+ "method": "scripts/directory/ingest-accepted.py: unchanged parser and curator, scoped to the listed repositories, at the existing snapshot date",
+ "snapshot_date": "2026-10-22",
+ "unchanged_existing_skills": 4048,
+ "unchanged_existing_repositories": 183,
+ "existing_before_sha256": "071efc953504890541356e55bcd89e701c2754199c4c5cd74dd1ec212bfb0451",
+ "existing_after_sha256": "071efc953504890541356e55bcd89e701c2754199c4c5cd74dd1ec212bfb0451",
+ "existing_digest_method": "sha256 of sorted-key compact JSON of {repos, skills} without the added repositories",
+ "dataset_before_sha256": "679183b1fc53a8d51888da74fd73b63aec2dd8eac5d394c3fff3c13a6c1eacfd",
+ "dataset_after_sha256": "67ffea54a68cebdc402e449001cf5e03d954da581f51515a5e4335eb6b0057b7",
+ "source_revisions": {
+  "designdetails-io/design-details-skill": "a10c06605b74cccd8696406ca8163c1dd74cce25",
+  "jeffreymooiweer/account-cleanup-skill": "8f549f97910a05dda4ebbe30723486987f6c9bac",
+  "kochetkov-ma/brewpage-publish-plugins": "65d60607ea34cd23e0f203c37d04ea435dd307ad",
+  "remtion/agent-universe-mcp": "0d0d65d7c8927e7ca29ed2645c94bcc8de0af110"
+ },
+ "added_repositories": [
+  "designdetails-io/design-details-skill",
+  "jeffreymooiweer/account-cleanup-skill",
+  "kochetkov-ma/brewpage-publish-plugins",
+  "remtion/agent-universe-mcp"
+ ],
+ "added_skills": [
+  "designdetails-io/design-details-skill/design-details",
+  "jeffreymooiweer/account-cleanup-skill/account-cleanup",
+  "kochetkov-ma/brewpage-publish-plugins/brewpage-publish",
+  "remtion/agent-universe-mcp/agent-universe"
+ ]
+}

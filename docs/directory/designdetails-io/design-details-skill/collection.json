@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "repository": "designdetails-io/design-details-skill",
+  "listing_url": "https://skills.suedeai.ai/directory/designdetails-io/design-details-skill/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "c88601bb65174a84a2727bd25dc3c115",
+    "dataset_sha256": "67ffea54a68cebdc402e449001cf5e03d954da581f51515a5e4335eb6b0057b7"
+  },
+  "listed_skill_count": 1,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "designdetails-io/design-details-skill/design-details",
+      "name": "design-details",
+      "description": "Design and build an original, ambitious website page with the designer in the loop, using built-in art direction or real reference sections from the Design Details MCP. Use when a designer asks for a new landing page, homepage, marketing page or a substantial redesign of one. Not for small styling fixes, app flows or copying a website.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/designdetails-io/design-details-skill/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "a10c06605b74cccd8696406ca8163c1dd74cce25",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-19",
+        "assessment_date": "2026-12-21",
+        "skill_md_url": "https://github.com/designdetails-io/design-details-skill/blob/a10c06605b74cccd8696406ca8163c1dd74cce25/SKILL.md"
+      },
+      "quality": {
+        "score": 89,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": false,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/designdetails-io/design-details-skill/design-details/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/designdetails-io/design-details-skill",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/designdetails-io/design-details-skill",
+        "publisher_setup_url": "https://github.com/designdetails-io/design-details-skill/blob/main/SKILL.md"
+      }
+    }
+  ]
+}

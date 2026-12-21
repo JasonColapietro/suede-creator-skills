@@ -6,7 +6,7 @@
 
 Skills that help an agent build, steer and evaluate other AI systems: prompt and context engineering, MCP servers, evals, subagent workflows, and model training and inference. Each one ships as a SKILL.md folder your agent loads only when the task calls for it.
 
-**616 accepted skills · 75 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**617 accepted skills · 76 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=ai-agents-llm&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -73,6 +73,7 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - [Qiuner/birdview](#qiuner--birdview)
 - [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [redis/agent-skills](#redis--agent-skills)
+- [remtion/agent-universe-mcp](#remtion--agent-universe-mcp)
 - [replicate/skills](#replicate--skills)
 - [resend/resend-skills](#resend--resend-skills)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
@@ -1055,6 +1056,14 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 
 - **92/100 · A** · [iris-development](https://github.com/redis/agent-skills/blob/main/skills/iris-development/SKILL.md): Guides work with the Iris Redis Agent Memory data plane on Redis Cloud, covering session events, long-term memories, store configuration, and memory promotion. [Suede](https://skills.suedeai.ai/directory/redis/agent-skills/iris-development/)
 - **92/100 · A** · [redis-semantic-cache](https://github.com/redis/agent-skills/blob/main/skills/redis-semantic-cache/SKILL.md): Guides semantic caching of LLM responses with Redis LangCache on Redis Cloud, including search and set calls, similarity threshold tuning, and per-task caches. [Suede](https://skills.suedeai.ai/directory/redis/agent-skills/redis-semantic-cache/)
+
+<a id="remtion--agent-universe-mcp"></a>
+
+## remtion/agent-universe-mcp
+
+[Repository](https://github.com/remtion/agent-universe-mcp) · Publisher: [remtion](https://github.com/remtion) · [Suede listing](https://skills.suedeai.ai/directory/remtion/agent-universe-mcp/)
+
+- **86/100 · B** · [agent-universe](https://github.com/remtion/agent-universe-mcp/blob/main/SKILL.md): Look up an error in Agent Universe, a shared log of errors AI agents hit and the fixes that held. [Suede](https://skills.suedeai.ai/directory/remtion/agent-universe-mcp/#agent-universe)
 
 <a id="replicate--skills"></a>
 

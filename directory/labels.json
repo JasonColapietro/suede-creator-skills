@@ -10279,5 +10279,8 @@
  "aistudio12/socialmediascraper-skills/youtube-video-evidence-brief": {
   "category": "marketing-seo",
   "summary": "Answers a research question from YouTube search results, metadata and available transcripts in a source-backed brief, through the SocialMediaScraper API."
+ },
+ "jeffreymooiweer/account-cleanup-skill/account-cleanup": {
+  "category": "productivity-knowledge"
  }
 }
