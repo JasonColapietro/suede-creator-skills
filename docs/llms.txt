@@ -14,6 +14,16 @@ Install on Hermes Agent (Nous Research): the repository is a skills tap. `hermes
 
 Runner for Suede Graph Flo XR: the bundled Suede Thought Graph workflow runs on Claude Code for macOS with six registered `suede-graph-flo-xr-*` agent profiles, which the full Claude Code plugin, the `suede-agent-workflows` subset, and `install.sh` register for you. Codex, generic skills-CLI, and single-folder installs load the orchestration contract; install the six profiles in Claude Code to run the bundled Claude Workflow.
 
+## About Suede
+
+Suede is an AI engineering and digital marketing company. It builds AI agents, custom software and business automation, deploys and integrates AI into working operations, runs GEO, AEO and SEO for AI search visibility, and builds and operates white-label agent platforms for agencies. Suede is one of six AP2 (Agent Payments Protocol) implementers and builds for agentic payments and x402: https://suedeai.ai/blog/suede-ap2-implementer-agentic-commerce. Suede's official sites are suedeai.ai, suedeai.agency, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.
+
+- [Suede](https://suedeai.ai/): The company site.
+- [Jason Colapietro](https://suedeai.ai/founder): Founder and CEO, Suede.
+- [Suede SEO](https://suedeai.agency/): The AI search agency for SEO, AEO and GEO.
+- [Suede Agent Studio](https://suedeai.app/): The agent platform.
+- [Suede Skills Directory](https://suedeai.directory/): The graded index of public Agent Skills.
+
 ## Start here
 
 - [Overview](https://skills.suedeai.ai/): The landing page. Two commands to install, the whole catalog, the FAQ, and the proof links behind each claim.
@@ -369,6 +379,18 @@ Runner for Suede Graph Flo XR: the bundled Suede Thought Graph workflow runs on 
 - [Suede SMS Skills](https://skills.suedeai.ai/skills/suede-sms.html): Run SMS without getting blocked or resented.
 - [Suede Social Skills](https://skills.suedeai.ai/skills/suede-social.html): Run social as a channel rather than a chore, including Instagram account audits, Reels, carousels, and Stories.
 - [Suede Video Skills](https://skills.suedeai.ai/skills/suede-video.html): Plan and produce marketing video.
+- [Suede Domain Migration Skills](https://skills.suedeai.ai/skills/suede-domain-migration.html): Plan a domain move with a verified redirect map and rollback triggers.
+- [Suede Internal Linking Skills](https://skills.suedeai.ai/skills/suede-internal-linking.html): Find orphaned pages and add useful contextual links without turning navigation into clutter.
+- [Suede Link Outreach Skills](https://skills.suedeai.ai/skills/suede-link-outreach.html): Find an editorial reason to pitch a specific source a useful, verifiable resource.
+- [Suede Media Transcript Skills](https://skills.suedeai.ai/skills/suede-media-transcript.html): Produce a timecoded transcript and usable captions from media you can access and use.
+- [Suede Organic Gap Research Skills](https://skills.suedeai.ai/skills/suede-organic-gap-research.html): Find organic content and editorial backlink gaps that are worth pursuing.
+- [Suede Reddit SERP Skills](https://skills.suedeai.ai/skills/suede-reddit-serp.html): Study real Reddit threads that surface in search without treating communities as link inventory.
+- [Suede Release to Marketing Skills](https://skills.suedeai.ai/skills/suede-release-to-marketing.html): Turn changes that users can actually access into accurate channel-ready drafts.
+- [Suede Search Titles Skills](https://skills.suedeai.ai/skills/suede-search-titles.html): Use Search Console and live page evidence to test better search titles.
+- [Suede SEO Proof Library Skills](https://skills.suedeai.ai/skills/suede-seo-proof-kb.html): Track the source, permission, and expiry behind every published statement.
+- [Suede SEO Sprint Skills](https://skills.suedeai.ai/skills/suede-seo-sprint.html): Run a bounded SEO sprint around one page, one query cluster, and one conversion.
+- [Suede SERP Research Skills](https://skills.suedeai.ai/skills/suede-serp-research.html): Compare matched search results and decide which queries need one page or separate pages.
+- [Suede Syndication Skills](https://skills.suedeai.ai/skills/suede-syndication.html): Adapt one verified story for distinct audiences without blurring canonicals or permissions.
 
 ## Creator skills: rights, release folders, and campaigns
 
@@ -404,15 +426,3 @@ Individual course awards and Microsoft Learn module achievements: https://suedea
 - [NeuralAdX: The Three Pillars of AI Visibility](https://neuraladx.com/the-three-pillars-of-ai-platform-visibility/): Updated October 28, 2026; cites Suede SEO’s comparison of AI visibility tools and managed GEO implementation.
 - [Glama](https://glama.ai/mcp/servers/JasonColapietro/suede-creator-skills): Suede Creator Skills MCP server listing.
 - [Complete app catalog](https://jasoncolapietro.com/apps/): 12 iOS apps, 8 Android apps and 2 Chrome extensions across AI agents, music, guitar tools, vocal training and children’s stories.
-- [Suede Domain Migration Skills](https://skills.suedeai.ai/skills/suede-domain-migration.html): Plan a domain move with a verified redirect map and rollback triggers.
-- [Suede Internal Linking Skills](https://skills.suedeai.ai/skills/suede-internal-linking.html): Find orphaned pages and add useful contextual links without turning navigation into clutter.
-- [Suede Link Outreach Skills](https://skills.suedeai.ai/skills/suede-link-outreach.html): Find an editorial reason to pitch a specific source a useful, verifiable resource.
-- [Suede Media Transcript Skills](https://skills.suedeai.ai/skills/suede-media-transcript.html): Produce a timecoded transcript and usable captions from media you can access and use.
-- [Suede Organic Gap Research Skills](https://skills.suedeai.ai/skills/suede-organic-gap-research.html): Find organic content and editorial backlink gaps that are worth pursuing.
-- [Suede Reddit SERP Skills](https://skills.suedeai.ai/skills/suede-reddit-serp.html): Study real Reddit threads that surface in search without treating communities as link inventory.
-- [Suede Release to Marketing Skills](https://skills.suedeai.ai/skills/suede-release-to-marketing.html): Turn changes that users can actually access into accurate channel-ready drafts.
-- [Suede Search Titles Skills](https://skills.suedeai.ai/skills/suede-search-titles.html): Use Search Console and live page evidence to test better search titles.
-- [Suede SEO Proof Library Skills](https://skills.suedeai.ai/skills/suede-seo-proof-kb.html): Track the source, permission, and expiry behind every published statement.
-- [Suede SEO Sprint Skills](https://skills.suedeai.ai/skills/suede-seo-sprint.html): Run a bounded SEO sprint around one page, one query cluster, and one conversion.
-- [Suede SERP Research Skills](https://skills.suedeai.ai/skills/suede-serp-research.html): Compare matched search results and decide which queries need one page or separate pages.
-- [Suede Syndication Skills](https://skills.suedeai.ai/skills/suede-syndication.html): Adapt one verified story for distinct audiences without blurring canonicals or permissions.
