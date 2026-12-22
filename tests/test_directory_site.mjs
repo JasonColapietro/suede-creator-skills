@@ -344,3 +344,13 @@ test("every maker test file is imported by a test file that runs", () => {
     && !new RegExp(`^import\\b.*['"]\\./${file.replaceAll(".", "\\.")}['"]`, "m").test(hosts));
   assert.deepEqual(orphans, []);
 });
+
+test("adds one cookieless analytics tag, limited to the production host", async () => {
+  const { injectAnalytics, ANALYTICS_ID } = await import("../scripts/build-directory-site.mjs");
+  const once = injectAnalytics("<html><head></head><body></body></html>");
+  assert.equal(once.split('data-analytics="ga4"').length, 2);
+  assert.ok(once.includes(ANALYTICS_ID) && once.includes('client_storage:"none"'));
+  assert.ok(once.includes('location.hostname!=="suedeai.directory"'));
+  assert.equal(injectAnalytics(once), once);
+  assert.equal(injectAnalytics("<p>x</p>"), "<p>x</p>");
+});
