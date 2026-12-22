@@ -126,6 +126,9 @@
         "suede-programmatic-seo",
         "suede-prospecting",
         "suede-public-relations",
+        "suede-patient-reviews",
+        "suede-rea-healthcare",
+        "suede-rea-practice",
         "suede-reddit-serp",
         "suede-referrals",
         "suede-release-to-marketing",
@@ -187,11 +190,11 @@
       "key": "found",
       "label": "Get found",
       "summary": "Be discoverable by search, by AI answers, and by an audience.",
-      "count": 22,
+      "count": 25,
       "lanes": [
         {
           "label": "Search & AI visibility",
-          "count": 13
+          "count": 16
         },
         {
           "label": "Content & audience",
@@ -1007,6 +1010,33 @@
       "description": "Adapt an owned launch, benchmark or report to external publications with rights, privacy checks and canonical decisions. Use when asked \"Adapt our benchmark for three publications.\" Return review-ready, channel-specific packets. NOT FOR: journalist relationships (use suede-public-relations) or editorial team design (use suede-newsroom).",
       "useWhen": "Adapt one verified story for distinct audiences without blurring canonicals or permissions.",
       "displayName": "Suede Syndication Skills"
+    },
+    {
+      "name": "suede-patient-reviews",
+      "area": "marketing",
+      "specialty": "found",
+      "lane": "Search & AI visibility",
+      "description": "Use when asked to \"mine patient reviews\", \"find what patients complain about\", \"turn reviews into pages\", or \"what should my practice site answer\". Pulls public App Store reviews for healthcare apps in a specialty, sorts them into patient concerns, and drafts one cited page brief per concern for clinician sign-off. NOT FOR: replying to reviews, scoring a named clinician, or publishing pages.",
+      "useWhen": "Turn public patient reviews into cited page briefs for clinician sign-off.",
+      "displayName": "Suede Patient Reviews Skills"
+    },
+    {
+      "name": "suede-rea-healthcare",
+      "area": "marketing",
+      "specialty": "found",
+      "lane": "Search & AI visibility",
+      "description": "Use when asked \"how does this health brand rank\", \"reverse engineer a clinic's SEO\", \"why does ChatGPT or Claude cite them\", or \"build a healthcare SEO playbook\". Reads a healthcare site's public article library, measures topics, publishing pace, clinical review and page features, checks which patient questions surface it, and turns the evidence into a playbook. NOT FOR: medical advice, copying articles, or a full company growth history (use suede-reverse-engineer-anyone).",
+      "useWhen": "Reverse engineer a healthcare site's article library and build a search playbook from it.",
+      "displayName": "Suede REA Healthcare Skills"
+    },
+    {
+      "name": "suede-rea-practice",
+      "area": "marketing",
+      "specialty": "found",
+      "lane": "Search & AI visibility",
+      "description": "Use when asked \"how do local practices get patients\", \"what are dentists near me doing online\", \"reverse engineer practices in my county\", or \"where are local clinics weak\". Lists practices in an area from open map data, reads each public homepage once, counts channels and booking tools by practice type, and ranks the user's gaps. NOT FOR: tearing down one named company (use suede-reverse-engineer-anyone), collecting contacts, or outreach lists.",
+      "useWhen": "See how local practices get found and booked, then rank the gaps on your own site.",
+      "displayName": "Suede REA Practice Skills"
     }
   ],
   "mcp": {

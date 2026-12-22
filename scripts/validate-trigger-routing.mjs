@@ -77,6 +77,7 @@ export function validateContract(contract = loadContract(), catalog = loadCatalo
     "activation",
     "ship-release",
     "growth-loops",
+    "healthcare-seo",
   ]);
   const catalogByName = new Map(catalog.skills.map((skill) => [skill.name, skill]));
   const seenGroups = new Set();

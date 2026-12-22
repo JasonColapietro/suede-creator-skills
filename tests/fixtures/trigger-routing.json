@@ -1438,6 +1438,109 @@
           "expected": "clarify"
         }
       ]
+    },
+    {
+      "id": "healthcare-seo",
+      "skills": [
+        "suede-patient-reviews",
+        "suede-rea-healthcare",
+        "suede-rea-practice"
+      ],
+      "fallback": "clarify",
+      "routes": [
+        {
+          "skill": "suede-patient-reviews",
+          "positive": [
+            "patient reviews",
+            "patients complain",
+            "turn reviews into pages"
+          ],
+          "negative": [
+            "health brand",
+            "clinic s seo",
+            "healthcare seo playbook",
+            "local practices",
+            "dentists near me",
+            "local clinics"
+          ],
+          "metadataMustContain": [
+            "reviews"
+          ]
+        },
+        {
+          "skill": "suede-rea-healthcare",
+          "positive": [
+            "health brand",
+            "clinic s seo",
+            "healthcare seo playbook"
+          ],
+          "negative": [
+            "patient reviews",
+            "patients complain",
+            "turn reviews into pages",
+            "local practices",
+            "dentists near me",
+            "local clinics"
+          ],
+          "metadataMustContain": [
+            "healthcare"
+          ]
+        },
+        {
+          "skill": "suede-rea-practice",
+          "positive": [
+            "local practices",
+            "dentists near me",
+            "local clinics"
+          ],
+          "negative": [
+            "patient reviews",
+            "patients complain",
+            "turn reviews into pages",
+            "health brand",
+            "clinic s seo",
+            "healthcare seo playbook"
+          ],
+          "metadataMustContain": [
+            "practices"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "id": "healthcare-reviews-positive",
+          "mode": "positive",
+          "prompt": "Find what patients complain about in telehealth apps and turn reviews into pages.",
+          "expected": "suede-patient-reviews"
+        },
+        {
+          "id": "healthcare-library-positive",
+          "mode": "positive",
+          "prompt": "How does this health brand rank, and why does ChatGPT cite them?",
+          "expected": "suede-rea-healthcare"
+        },
+        {
+          "id": "healthcare-practice-positive",
+          "mode": "positive",
+          "prompt": "How do local practices get patients in Palm Beach County?",
+          "expected": "suede-rea-practice"
+        },
+        {
+          "id": "healthcare-reviews-not-library-negative",
+          "mode": "negative",
+          "prompt": "Turn reviews into pages, not a healthcare teardown.",
+          "expected": "suede-patient-reviews",
+          "forbidden": [
+            "suede-rea-healthcare"
+          ]
+        },
+        {
+          "id": "healthcare-ambiguous-fallback",
+          "mode": "ambiguous",
+          "prompt": "Help my clinic with marketing.",
+          "expected": "clarify"
+        }
+      ]
     }
   ]
 }

@@ -84,6 +84,9 @@ cap.
 | Scored technical and content SEO audit, schema, E-E-A-T | `suede-seo-audit` |
 | Visibility in AI answers (ChatGPT, Gemini, Perplexity, AI Overviews) | `suede-ai-seo` |
 | Template pages at scale from a dataset | `suede-programmatic-seo` |
+| Healthcare page ideas from public patient reviews | `suede-patient-reviews` |
+| How a healthcare site earns search traffic and AI citations | `suede-rea-healthcare` |
+| How local medical and dental practices get found and booked in one area | `suede-rea-practice` |
 | A-F grade of one public page: findability, first screen, CTA, citation readiness | `suede-visibility-grader` |
 | Directory and listing submissions | `suede-directory-submissions` |
 | Topic plan and editorial calendar | `suede-content-strategy` |

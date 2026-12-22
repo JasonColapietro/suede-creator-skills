@@ -72,6 +72,9 @@ match, and the page must list exactly these three.
 | `suede-seo-proof-kb` | Track the source, permission, and expiry behind every published statement. |
 | `suede-search-titles` | Use Search Console and live page evidence to test better search titles. |
 | `suede-organic-gap-research` | Find organic content and editorial backlink gaps that are worth pursuing. |
+| `suede-patient-reviews` | You want public app reviews in a healthcare specialty sorted into patient concerns, with a cited page brief for each |
+| `suede-rea-healthcare` | You want to know how a healthcare site earns search and AI visibility, with a count behind every move in the playbook |
+| `suede-rea-practice` | You want to compare how dental, chiropractic, medspa, physical therapy or dermatology practices in one area get found and booked |
 | `suede-internal-linking` | Find orphaned pages and add useful contextual links without turning navigation into clutter. |
 | `suede-domain-migration` | Plan a domain move with a verified redirect map and rollback triggers. |
 | `suede-free-tools` | You want engineering-as-marketing: calculators, graders, generators, scored and scoped |
