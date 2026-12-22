@@ -302,6 +302,26 @@ function addMakerLinks(html) {
   });
 }
 
+// Cookieless GA4 for suedeai.directory, reported into the Suede property. The tag
+// runs only on the production host and stays off for Do Not Track and GPC.
+export const ANALYTICS_ID = "G-K2298XNBD8";
+const ANALYTICS_TAG = `<script data-analytics="ga4">(function(){
+var n=navigator;
+if(location.hostname!=="suedeai.directory"||n.doNotTrack==="1"||n.globalPrivacyControl)return;
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag("js",new Date());
+gtag("config","${ANALYTICS_ID}",{client_storage:"none",allow_google_signals:false,allow_ad_personalization_signals:false});
+var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=${ANALYTICS_ID}";
+document.head.appendChild(s);
+})();</script>`;
+
+export function injectAnalytics(html) {
+  const i = html.indexOf("</head>");
+  if (i < 0 || html.includes('data-analytics="ga4"')) return html;
+  return `${html.slice(0, i)}${ANALYTICS_TAG}\n${html.slice(i)}`;
+}
+
 export function build(out, { env = process.env, makerProjection = makerProfiles } = {}) {
   const docs = path.join(ROOT, "docs");
   const dirSrc = path.join(docs, "directory");
@@ -323,7 +343,7 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
   copyTree(dirSrc, out, (text, ext, file) => {
     const rel = path.relative(dirSrc, file).split(path.sep).join("/");
     const original = rewriteText(text, ext, `${OLD}/directory/${rel}`, { agentView: !rel.startsWith("maker/") });
-    const rewritten = ext === ".html" ? compactNavigation(original) : original;
+    const rewritten = ext === ".html" ? injectAnalytics(compactNavigation(original)) : original;
     if (rel === "index.html") return addCrackedDevs(rewritten);
     if (rel === "featured/index.html") {
       const featured = publish
