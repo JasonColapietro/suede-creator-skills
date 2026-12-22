@@ -158,12 +158,12 @@ class NeutralOssPositioningTests(unittest.TestCase):
 
     def test_public_copy_names_the_company_suede(self) -> None:
         """The company is "Suede". "Suede AI" and "Suede Labs" appear only as
-        schema.org alternateName aliases and at most one "formerly known as"
+        schema.org alternateName aliases and at most one "also known as"
         line per discovery file. Domains (suedeai.ai, SuedeAI.directory) and
         copyright/license notices are not brand copy and are not scanned."""
         old_name = re.compile(r"suede\s+(?:ai|labs)\b", re.IGNORECASE)
         alias_array = re.compile(r'"?alternateName"?\s*:\s*\[[^\]]*\]')
-        alias_line = "formerly known as Suede Labs AI and Suede AI"
+        alias_line = "Suede is also known as Suede AI and Suede Labs."
         exempt = (
             "LICENSE", "licenses/", "tests/", "AGENTS.md", "CLAUDE.md", ".agents/docs/", "docs/plans/", "docs/superpowers/",
             "directory/intake/", "directory/reviews/", "directory/agents/evidence/",
