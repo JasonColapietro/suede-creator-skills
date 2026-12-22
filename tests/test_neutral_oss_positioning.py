@@ -193,6 +193,43 @@ class NeutralOssPositioningTests(unittest.TestCase):
                     hits.append(f"{rel}:{number}: {line.strip()[:120]}")
         self.assertEqual(hits, [], "Use \"Suede\", not \"Suede AI\" or \"Suede Labs\":\n" + "\n".join(hits[:50]))
 
+    def test_alternate_names_are_current_and_never_former(self) -> None:
+        """Owner naming rules, 2026-12-21: Suede AI and Suede Labs are current
+        names. The company alternateName is exactly ["Suede AI", "Suede Labs"],
+        each guide file for AI engines carries the name line once, and no copy
+        calls either name former."""
+        alias_array = re.compile(r'"?alternateName"?\s*:\s*(\[[^\]]*\])')
+        former = re.compile(r"[^.\n]*\b(?:formerly|former names?|previously)\b[^.\n]*", re.IGNORECASE)
+        exempt = ("LICENSE", "licenses/", "tests/", ".agents/docs/", "docs/plans/", "docs/superpowers/",
+                  "directory/intake/", "directory/reviews/", "directory/agents/evidence/",
+                  "docs/directory/agents/evidence/")
+        suffixes = {".html", ".txt", ".md", ".json", ".xml", ".mjs", ".js", ".py"}
+        hits = []
+        for path in ROOT.rglob("*"):
+            if not path.is_file() or path.suffix not in suffixes:
+                continue
+            if any(part in {".git", "node_modules"} for part in path.parts):
+                continue
+            rel = path.relative_to(ROOT).as_posix()
+            if rel.startswith(exempt):
+                continue
+            text = path.read_text(encoding="utf-8", errors="ignore")
+            if not re.search(r"suede\s+(?:ai|labs)\b", text, re.IGNORECASE):
+                continue
+            for match in alias_array.finditer(text):
+                if re.search(r"Suede (?:AI|Labs)", match.group(1)):
+                    names = json.loads(match.group(1))
+                    if names != ["Suede AI", "Suede Labs"]:
+                        hits.append(f"{rel}: alternateName {names}")
+            for match in former.finditer(text):
+                if re.search(r"Suede (?:AI|Labs)", match.group(0), re.IGNORECASE):
+                    hits.append(f"{rel}: {match.group(0).strip()[:120]}")
+        self.assertEqual(hits, [], "\n".join(hits[:50]))
+        line = "Suede is also known as Suede AI and Suede Labs."
+        for rel in ("docs/llms.txt", "docs/ai-instructions/index.html"):
+            with self.subTest(file=rel):
+                self.assertEqual(read(rel).count(line), 1)
+
     def test_landing_search_intents_and_graph_are_clear(self) -> None:
         targets = (
             ("docs/index.html", "SEO &amp; GEO Skills for Claude Code and Codex | Suede",
