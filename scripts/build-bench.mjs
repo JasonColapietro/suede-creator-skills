@@ -300,7 +300,7 @@ ${suede.map((r) => row(r, null)).join("\n")}
         <div class="footer-inner">
           <div class="footer-brand">
             <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" onerror="this.style.display='none'">
-            <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+            <span>Built by <strong>Jason Colapietro</strong> / Suede (Suede AI)</span>
           </div>
           <div class="footer-links">
             <a href="https://x.com/johnnysuede" target="_blank" rel="noopener">@johnnysuede</a>

@@ -219,9 +219,12 @@ test("the directory display brand is Suede Skills Directory", () => {
     // This named membership category is distinct from the Directory display brand.
     // Allow its exact kicker only; titles, metadata and all other copy keep the brand guard.
     const visibleCopy = html.replace(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi, "");
-    const brandCopy = rel === "directory/featured/"
+    // Owner naming rule 2 (2026-12-21): the footer credit names the company in
+    // the label form "Suede (Suede AI)"; that form and the sentence form are the
+    // only Suede AI wording allowed.
+    const brandCopy = (rel === "directory/featured/"
       ? visibleCopy.replaceAll('<p class="featured-kind">Suede Directory Member</p>', '')
-      : visibleCopy;
+      : visibleCopy).replace(/Suede \((?:also known as )?Suede AI\)/g, "Suede");
     assert.match(html, /<meta property="og:site_name" content="Suede Skills Directory">/, rel);
     assert.doesNotMatch(brandCopy, /Suede AI\b|Suede Directory\b|Suede Labs/, rel);
   }

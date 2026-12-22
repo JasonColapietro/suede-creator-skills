@@ -852,7 +852,7 @@ function footer(here, note, absolute = false) {
         <div class="footer-inner">
           <div class="footer-brand">
             <img src="${a}suede-ai-logo-transparent.webp" alt="Suede" width="24" height="24" onerror="this.style.display='none'">
-            <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+            <span>Built by <strong>Jason Colapietro</strong> / Suede (Suede AI)</span>
           </div>
           <div class="footer-links">
 ${FOOTER_LINKS.map(([p, label]) => `            <a href="${rel(here, p)}">${label}</a>`).join(`\n            <span class="footer-divider" aria-hidden="true">|</span>\n`)}
