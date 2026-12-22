@@ -72,7 +72,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 <a name="spec-found"></a>
 
-### Get found · 22
+### Get found · 25
 
 *Be discoverable by search, by AI answers, and by an audience.*
 
@@ -84,7 +84,10 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 | [`suede-domain-migration`](skills/suede-domain-migration) | Search & AI visibility | “move this site without breaking search” |
 | [`suede-internal-linking`](skills/suede-internal-linking) | Search & AI visibility | “find our orphan pages” |
 | [`suede-organic-gap-research`](skills/suede-organic-gap-research) | Search & AI visibility | “find competitor keyword or backlink gaps” |
+| [`suede-patient-reviews`](skills/suede-patient-reviews) | Search & AI visibility | “mine patient reviews” |
 | [`suede-programmatic-seo`](skills/suede-programmatic-seo) | Search & AI visibility | “build location pages at scale” |
+| [`suede-rea-healthcare`](skills/suede-rea-healthcare) | Search & AI visibility | “how does this health brand rank” |
+| [`suede-rea-practice`](skills/suede-rea-practice) | Search & AI visibility | “how do local practices get patients” |
 | [`suede-search-titles`](skills/suede-search-titles) | Search & AI visibility | “rewrite these SEO titles” |
 | [`suede-seo-audit`](skills/suede-seo-audit) | Search & AI visibility | “audit this site for SEO” |
 | [`suede-seo-proof-kb`](skills/suede-seo-proof-kb) | Search & AI visibility | “prove the claims on this page” |
@@ -172,7 +175,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 /plugin install suede-skills@suede
 ```
 
-`suede-skills` installs every skill. Want less? Three focused subsets: `/plugin install suede-marketing@suede` (53 marketing and growth skills), `/plugin install suede-agent-workflows@suede` (Suede Thought Graph shipping, orchestration, workflows, evals), and `/plugin install suede-code@suede` (review, grade, ship-gate).
+`suede-skills` installs every skill. Want less? Three focused subsets: `/plugin install suede-marketing@suede` (56 marketing and growth skills), `/plugin install suede-agent-workflows@suede` (Suede Thought Graph shipping, orchestration, workflows, evals), and `/plugin install suede-code@suede` (review, grade, ship-gate).
 
 **Codex** — add the Codex-native marketplace, install the complete plugin:
 
@@ -315,7 +318,7 @@ Suede Skills gives founders, marketers, and small teams reusable workflows for S
 
 These are **public, broadly reusable, open-source skill folders**, installable from one path. Every `skills/<name>/SKILL.md` is readable on GitHub. The pack also covers campaign planning, code review, app delivery, and music release prep. Original work is MIT licensed; adapted components keep their upstream licenses, listed in [NOTICE.md](NOTICE.md). No binaries, no telemetry, no accounts.
 
-<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 81 skills in six specialties. Ship 15, Craft 11, Get found 22, Demand channels 9, Revenue and retention 12, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
+<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 81 skills in six specialties. Ship 15, Craft 11, Get found 25, Demand channels 9, Revenue and retention 12, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
 
 ## Suede Awesome Everything
 
@@ -337,7 +340,7 @@ The SEO skill is [listed on seoskills.sh](https://seoskills.sh/jasoncolapietro/s
 <details>
 <summary>Project badges and listings</summary>
 
-[![Skills: 81](https://img.shields.io/badge/skills-81-c8a96e?labelColor=080808)](#the-skills)
+[![Skills: 84](https://img.shields.io/badge/skills-84-c8a96e?labelColor=080808)](#the-skills)
 [![Licenses: MIT + BSD](https://img.shields.io/badge/licenses-MIT_%2B_BSD-c8a96e?labelColor=080808)](NOTICE.md)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
 [![Codex](https://img.shields.io/badge/Codex-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)

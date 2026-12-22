@@ -855,3 +855,9 @@ export function keywordsContent(page) {
   const list = keywordsFor(page);
   return list ? list.join(", ") : null;
 }
+
+Object.assign(SEO_KEYWORDS, { "skills/suede-patient-reviews.html": ["patient reviews skills", "healthcare content strategy", "patient review analysis", "medical practice SEO", "Suede Skills"] });
+
+Object.assign(SEO_KEYWORDS, { "skills/suede-rea-healthcare.html": ["rea healthcare skills", "healthcare SEO", "reverse engineer healthcare SEO", "medical SEO", "clinical content review", "AI search healthcare", "Suede Skills"] });
+
+Object.assign(SEO_KEYWORDS, { "skills/suede-rea-practice.html": ["rea practice skills", "local practice SEO", "dental SEO", "medical practice marketing", "healthcare local SEO", "online booking", "Suede Skills"] });
