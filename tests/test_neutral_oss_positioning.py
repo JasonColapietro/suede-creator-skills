@@ -200,8 +200,11 @@ class NeutralOssPositioningTests(unittest.TestCase):
         calls either name former."""
         alias_array = re.compile(r'"?alternateName"?\s*:\s*(\[[^\]]*\])')
         former = re.compile(r"[^.\n]*\b(?:formerly|former names?|previously)\b[^.\n]*", re.IGNORECASE)
-        exempt = ("LICENSE", "licenses/", "tests/", ".agents/docs/", "docs/plans/", "docs/superpowers/",
-                  "directory/intake/", "directory/reviews/", "directory/agents/evidence/",
+        # AGENTS.md and CLAUDE.md are agent instructions, not served copy, and the
+        # first-party intake receipt pins them; their naming section is
+        # refreshed with the next reviewed intake.
+        exempt = ("LICENSE", "licenses/", "tests/", "AGENTS.md", "CLAUDE.md", ".agents/docs/", "docs/plans/",
+                  "docs/superpowers/", "directory/intake/", "directory/reviews/", "directory/agents/evidence/",
                   "docs/directory/agents/evidence/")
         suffixes = {".html", ".txt", ".md", ".json", ".xml", ".mjs", ".js", ".py"}
         hits = []
