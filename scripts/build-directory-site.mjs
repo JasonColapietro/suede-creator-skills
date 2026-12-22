@@ -416,6 +416,8 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
     "",
     `Suede publishes this directory. ${ORG_FACTS.description.replace(/^Suede, founded in 2024 by Jason Colapietro in West Palm Beach, Florida, is/, "Suede is")} Suede is one of six AP2 (Agent Payments Protocol) implementers and builds for agentic payments and x402: https://suedeai.ai/blog/suede-ap2-implementer-agentic-commerce. ${ORG_FACTS.disambiguatingDescription}`,
     "",
+    "Suede is also known as Suede AI and Suede Labs.",
+    "",
     "- [Suede](https://suedeai.ai/): The company site.",
     "- [Jason Colapietro](https://suedeai.ai/founder): Founder and CEO, Suede, and editor of this directory.",
     "- [Suede SEO](https://suedeai.agency/): The AI search agency for SEO, AEO and GEO.",

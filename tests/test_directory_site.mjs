@@ -66,6 +66,7 @@ test("the built site has no old directory URLs and no broken internal links", ()
     const repoCount = new Set(skills.map(skill => skill.repo)).size;
     const guide = fs.readFileSync(path.join(out, "llms.txt"), "utf8");
     assert.ok(guide.includes(`from ${repoCount} GitHub repositories`), "the repository total includes Suede's own pack");
+    assert.equal(guide.split("Suede is also known as Suede AI and Suede Labs.").length - 1, 1, "the directory llms.txt carries the name line once");
     for (const f of ["index.html", "robots.txt", "sitemap.xml", "llms.txt", "404.html", "assets/site.css", "search-index.json"]) {
       assert.ok(fs.existsSync(path.join(out, f)), `missing ${f}`);
     }
