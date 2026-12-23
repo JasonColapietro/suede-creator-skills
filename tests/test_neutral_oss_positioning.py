@@ -218,9 +218,8 @@ class NeutralOssPositioningTests(unittest.TestCase):
             before = re.split(r"[.\n]", before)[-1]
             after = re.split(r"[.\n]", after)[0]
             return before + match.group(0) + after
-        # AGENTS.md and CLAUDE.md are agent instructions, not served copy, and the
-        # first-party intake receipt pins them; their naming section is
-        # refreshed with the next reviewed intake.
+        # AGENTS.md and CLAUDE.md are agent instructions, not served copy; they
+        # state the rule itself ("never 'formerly'") and quote banned spellings.
         exempt = ("LICENSE", "licenses/", "tests/", "AGENTS.md", "CLAUDE.md", ".agents/docs/", "docs/plans/",
                   "docs/superpowers/", "directory/intake/", "directory/reviews/", "directory/agents/evidence/",
                   "docs/directory/agents/evidence/")

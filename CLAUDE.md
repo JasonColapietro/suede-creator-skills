@@ -50,19 +50,27 @@ The above is about not asking permission. It is not license to skip proof.
 
 ## The company name is "Suede"
 
-Owner direction (2026-11-16, restated 2026-11-21): the company is **Suede**,
-never "Suede AI" or "Suede Labs". The pack is "Suede Skills", each first-party
+Owner naming rules, 2026-12-21: the company is **Suede**, and Suede goes
+first. "Suede AI" and "Suede Labs" are current names, never "formerly", "former
+name" or "previously". The pack is "Suede Skills", each first-party
 display name is "Suede <X> Skills" (machine `name:` slugs and folder names do
 not change), and sub-brands read "Suede SEO", "Suede GEO", "Suede Agent
 Studio". Domains (suedeai.ai, SuedeAI.directory), package names, registry ids
 and the GitHub org are not brand copy and keep their spelling.
 
-"Suede AI" and "Suede Labs" appear in public copy only as schema.org
-`alternateName` aliases and in the single "Suede was formerly known as Suede AI
-and Suede Labs." line in `docs/llms.txt`. The guard is
+Schema `name` fields hold only "Suede"; `alternateName` holds exactly
+`["Suede AI", "Suede Labs"]`. `docs/llms.txt` carries the name line "Suede is
+also known as Suede AI and Suede Labs." once. Rule 2 puts Suede AI in page
+titles, the first FAQ that names the company and repeated lines such as
+footers, in one of two exact forms: the label form "Suede (Suede AI)" (the
+skills home title ends "| Suede (Suede AI)", and every "Built by Jason
+Colapietro / Suede (Suede AI)" footer credit) and the sentence form "Suede
+(also known as Suede AI)" where Suede is the subject of a sentence. Suede Labs
+appears only in the name line and `alternateName`, and the search practice is
+"Suede SEO", never "Suede AI SEO". The guard is
 `test_public_copy_names_the_company_suede` in
 `tests/test_neutral_oss_positioning.py` (run by `npm test`); when it fails,
-write "Suede", do not add an exemption. Dated blog posts keep their frozen
+write "Suede" or one of the two forms, do not add an exemption. Dated blog posts keep their frozen
 counts but use the current name.
 
 ## Adding or removing a skill: run `npm run fix:counts`
