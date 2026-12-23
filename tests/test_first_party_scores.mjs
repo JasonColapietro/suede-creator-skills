@@ -25,7 +25,8 @@ const redirectsReceipt = read('directory/intake/2026-12-18-redirects-suede-skill
 const refreshReceipt = read('directory/intake/2026-12-19-suede-skills.json');
 const evidenceReceipt = read('directory/intake/2026-12-19-evidence-suede-skills.json');
 const influencerReceipt = read('directory/intake/2026-12-20-suede-skills.json');
-const receiptText = read('directory/intake/2026-12-22-suede-skills.json');
+const healthcareReceipt = read('directory/intake/2026-12-22-suede-skills.json');
+const receiptText = read('directory/intake/2026-12-23-suede-skills.json');
 const receipt = JSON.parse(receiptText);
 const updatePath = 'directory/intake/first-party-listing-updates.json';
 const updates = fs.existsSync(path.join(root, updatePath)) ? JSON.parse(read(updatePath)) : [];
@@ -72,6 +73,7 @@ test('first-party reports and retained source inventories describe the exact rev
   assert.equal(sha256(refreshReceipt), '04fa49b33622722308e8200f8a70620a18a0fc8abc8c6c228afa164775543f4a');
   assert.equal(sha256(evidenceReceipt), 'de972f86e258214e007bc228ea2c6306d523ed6b0b5e38bcce14fd9d651468f0');
   assert.equal(sha256(influencerReceipt), '436ea94e6caac3596aea8b36d33cc81c079bbe8be67a4121bcc650d750a14ddf');
+  assert.equal(sha256(healthcareReceipt), 'cd2cfa90e489db89a664d2a80d34cd654467eee97406cccbfd93344a72b7cbfe');
   assert.equal(sha256(decemberIntegration), '135ec8bcb98bf103d01f5961e7bcc64079a5a1b1a6078971ca8f5cf92f2575d8');
   assert.equal(sha256(simplifierReceipt), 'a0fa67eaf0592ae971c36e688affd1589bf065c4ed907ad88b2d926a6722e99b');
   assert.equal(receipt.external_before_sha256, receipt.external_after_sha256);
