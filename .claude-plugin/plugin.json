@@ -1,0 +1,39 @@
+{
+  "name": "suede-skills",
+  "displayName": "Suede Skills",
+  "version": "0.19.4",
+  "description": "Open-source AI skills for SEO, marketing, and business operations in Claude Code and Codex. Includes code review, app delivery, creator tools, and reusable workflows.",
+  "icon": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "Jason Colapietro",
+    "url": "https://github.com/JasonColapietro"
+  },
+  "homepage": "https://skills.suedeai.ai/",
+  "repository": "https://github.com/JasonColapietro/suede-creator-skills",
+  "license": "MIT AND BSD-3-Clause",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "codex-cli",
+    "agent-skills",
+    "multi-agent",
+    "agent-orchestration",
+    "code-review",
+    "ship-gate",
+    "ci",
+    "ai-eval",
+    "llm-evaluation",
+    "developer-tools",
+    "seo",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "agents": [
+    "./skills/suede-graph-flo-xr/agents/suede-graph-flo-xr-scout.md",
+    "./skills/suede-graph-flo-xr/agents/suede-graph-flo-xr-code-reader.md",
+    "./skills/suede-graph-flo-xr/agents/suede-graph-flo-xr-web-reader.md",
+    "./skills/suede-graph-flo-xr/agents/suede-graph-flo-xr-patch-author.md",
+    "./skills/suede-graph-flo-xr/agents/suede-graph-flo-xr-applier.md",
+    "./skills/suede-graph-flo-xr/agents/suede-graph-flo-xr-verifier.md"
+  ]
+}
