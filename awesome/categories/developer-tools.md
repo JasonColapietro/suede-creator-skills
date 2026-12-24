@@ -6,7 +6,7 @@
 
 Framework, language, SDK and CLI skills that teach an agent the conventions of a specific stack, from Flutter, Angular and Expo to GraphQL, Go and mobile builds. Install the ones that match your codebase and the agent follows that stack's rules without a long prompt.
 
-**579 accepted skills · 73 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**582 accepted skills · 74 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=developer-tools&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -75,6 +75,7 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [resend/resend-skills](#resend--resend-skills)
+- [samber/cc-skills](#samber--cc-skills)
 - [sanity-io/agent-toolkit](#sanity-io--agent-toolkit)
 - [SawyerHood/dev-browser](#sawyerhood--dev-browser)
 - [stripe/ai](#stripe--ai)
@@ -1042,6 +1043,16 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - **92/100 · A** · [email-best-practices](https://github.com/resend/resend-skills/blob/main/skills/email-best-practices/SKILL.md): Guides email feature work, including spam and bounce problems, SPF/DKIM/DMARC setup, compliance, webhooks, retry logic, accessibility, and transactional versus marketing email. [Suede](https://skills.suedeai.ai/directory/resend/resend-skills/email-best-practices/)
 - **92/100 · A** · [react-email](https://github.com/resend/resend-skills/blob/main/skills/react-email/SKILL.md): Guides building HTML email templates with React components, rendering them to HTML, adding the visual email editor, and sending with Resend. [Suede](https://skills.suedeai.ai/directory/resend/resend-skills/react-email/)
 - **92/100 · A** · [resend-cli](https://github.com/resend/resend-skills/blob/main/skills/resend-cli/SKILL.md): Operates the Resend platform from the terminal with the resend CLI, covering sending emails, domains, contacts, broadcasts, templates, webhooks, API keys, automations, and events. [Suede](https://skills.suedeai.ai/directory/resend/resend-skills/resend-cli/)
+
+<a id="samber--cc-skills"></a>
+
+## samber/cc-skills
+
+[Repository](https://github.com/samber/cc-skills) · Publisher: [samber](https://github.com/samber) · [Suede listing](https://skills.suedeai.ai/directory/samber/cc-skills/)
+
+- **97/100 · A** · [chrome-extension](https://github.com/samber/cc-skills/blob/main/skills/chrome-extension/SKILL.md): Builds Chrome extensions on Manifest V3, from choosing the right context for each job to messaging, storage, permissions and Web Store publishing. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/chrome-extension/)
+- **95/100 · A** · [crxjs](https://github.com/samber/cc-skills/blob/main/skills/crxjs/SKILL.md): CRXJS Chrome extension development — true HMR for popup, options, content scripts, side panels, manifest-driven builds, dynamic content script imports (\`?script\`, \`?script&amp;module\`), and \`defineManifest\` for type-safe manifests. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#crxjs)
+- **93/100 · A** · [conventional-git](https://github.com/samber/cc-skills/blob/main/skills/conventional-git/SKILL.md): Conventional Commits v1.0.0 branch naming, worktree naming, and commit message standards for GitHub and GitLab projects. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#conventional-git)
 
 <a id="sanity-io--agent-toolkit"></a>
 

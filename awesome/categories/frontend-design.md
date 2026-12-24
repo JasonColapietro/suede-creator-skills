@@ -6,7 +6,7 @@
 
 Skills for interface design and frontend engineering: UI systems, CSS, components, motion and accessibility. They help an agent produce interfaces with deliberate visual decisions instead of default templates.
 
-**213 accepted skills · 36 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**216 accepted skills · 38 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **80–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=frontend-design&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -21,6 +21,7 @@ Skills for interface design and frontend engineering: UI systems, CSS, component
 - [anthropics/skills](#anthropics--skills)
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
+- [buildermethods/bm-skills](#buildermethods--bm-skills)
 - [cloudflare/skills](#cloudflare--skills)
 - [designdetails-io/design-details-skill](#designdetails-io--design-details-skill)
 - [expo/skills](#expo--skills)
@@ -45,6 +46,7 @@ Skills for interface design and frontend engineering: UI systems, CSS, component
 - [openai/skills](#openai--skills)
 - [pbakaus/impeccable](#pbakaus--impeccable)
 - [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
+- [samber/cc-skills](#samber--cc-skills)
 - [sanity-io/agent-toolkit](#sanity-io--agent-toolkit)
 - [stripe/ai](#stripe--ai)
 - [superdesigndev/superdesign-skill](#superdesigndev--superdesign-skill)
@@ -109,6 +111,15 @@ Skills for interface design and frontend engineering: UI systems, CSS, component
 - **90/100 · A** · [arc-region-switch](https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/specialized-skills/resilience-skills/arc-region-switch/SKILL.md): Answers questions about Amazon Application Recovery Controller (ARC) Region switch including architecture, plans, execution blocks, workflows, triggers, active/active vs active/passive, cross-account support, recovery time, dashboards,… [Suede](https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/#arc-region-switch)
 - **89/100 · B** · [resilience-program-design](https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/specialized-skills/resilience-skills/resilience-program-design/SKILL.md): Designs a resilience program: how to structure and standardize resilience policies across an organization, team, or portfolio (tiered policy model with availability/RTO/RPO targets and DR approach selection), and how often to run… [Suede](https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/#resilience-program-design)
 - **86/100 · B** · [amazon-dynamodb](https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/specialized-skills/database-skills/amazon-dynamodb/SKILL.md): Designs, reviews, and debugs DynamoDB data layers from design axioms — enumerates access patterns, chooses partition/sort keys and GSIs, decides single-table vs. multi-table, configures Streams, Global Tables, TTL, vector indexes for… [Suede](https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/#amazon-dynamodb)
+
+<a id="buildermethods--bm-skills"></a>
+
+## buildermethods/bm-skills
+
+[Repository](https://github.com/buildermethods/bm-skills) · Publisher: [buildermethods](https://github.com/buildermethods) · [Suede listing](https://skills.suedeai.ai/directory/buildermethods/bm-skills/)
+
+- **91/100 · A** · [bm-favicon-creator](https://github.com/buildermethods/bm-skills/blob/main/skills/bm-favicon-creator/SKILL.md): Generates a complete favicon set from a Lucide icon or your own SVG in your chosen colors, then adds the favicon tags to your layout. [Suede](https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-favicon-creator/)
+- **85/100 · B** · [bm-design-system](https://github.com/buildermethods/bm-skills/blob/main/skills/bm-design-system/SKILL.md): Guides you through creating and implementing a design system for your application. [Suede](https://skills.suedeai.ai/directory/buildermethods/bm-skills/#bm-design-system)
 
 <a id="cloudflare--skills"></a>
 
@@ -447,6 +458,14 @@ Skills for interface design and frontend engineering: UI systems, CSS, component
 
 - **94/100 · A** · [vibe-coding](https://github.com/realjaymes/marketingagentskills/blob/main/skills/vibe-coding/SKILL.md): Guides beginner-to-intermediate developers through web development, Claude Code skills creation, and AI-assisted coding workflows. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#vibe-coding)
 - **93/100 · A** · [product-onboarding-activation](https://github.com/realjaymes/marketingagentskills/blob/main/skills/product-onboarding-activation/SKILL.md): Designs complete onboarding, activation, retention, and expansion lifecycles for SaaS products. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#product-onboarding-activation)
+
+<a id="samber--cc-skills"></a>
+
+## samber/cc-skills
+
+[Repository](https://github.com/samber/cc-skills) · Publisher: [samber](https://github.com/samber) · [Suede listing](https://skills.suedeai.ai/directory/samber/cc-skills/)
+
+- **99/100 · A** · [frontend-design-deslop](https://github.com/samber/cc-skills/blob/main/skills/frontend-design-deslop/SKILL.md): Gives a web interface its own look by setting strategy, typography, color and design tokens before any code, then auditing the result. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/frontend-design-deslop/)
 
 <a id="sanity-io--agent-toolkit"></a>
 

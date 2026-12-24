@@ -2,21 +2,21 @@
   "snapshot": "2026-10-22",
   "install_snapshot": "2026-12-20",
   "scope": "Third-party listed skills; Suede excluded",
-  "total": 3971,
+  "total": 4008,
   "grades": {
-    "A": 2410,
-    "B": 1520,
+    "A": 2443,
+    "B": 1524,
     "C": 41,
     "D": 0
   },
   "cost_lanes": [
     [
       "free-open-source",
-      3537
+      3567
     ],
     [
       "free-with-service",
-      327
+      334
     ],
     [
       "noncommercial",
@@ -30,19 +30,19 @@
   "categories": [
     [
       "ai-agents-llm",
-      611
+      613
     ],
     [
       "developer-tools",
-      572
+      575
     ],
     [
       "marketing-seo",
-      362
+      378
     ],
     [
       "devops-cloud",
-      360
+      361
     ],
     [
       "productivity-knowledge",
@@ -50,19 +50,19 @@
     ],
     [
       "product-management",
-      239
+      240
     ],
     [
       "media-creative",
       238
     ],
     [
-      "science-research",
-      210
+      "frontend-design",
+      212
     ],
     [
-      "frontend-design",
-      209
+      "science-research",
+      211
     ],
     [
       "testing-qa",
@@ -74,15 +74,15 @@
     ],
     [
       "business-finance",
-      170
+      171
     ],
     [
       "writing-content",
-      117
+      123
     ],
     [
       "security",
-      115
+      116
     ],
     [
       "code-review-quality",
@@ -90,51 +90,51 @@
     ],
     [
       "documents-office",
-      59
+      61
     ]
   ],
   "components": [
     {
       "name": "Boundary clause",
       "max": 3,
-      "missing": 3441,
-      "lost": 10323
+      "missing": 3453,
+      "lost": 10359
     },
     {
       "name": "Structural checks",
       "max": 67,
-      "missing": 1337,
-      "lost": 9359
+      "missing": 1343,
+      "lost": 9401
     },
     {
       "name": "Example request",
       "max": 2,
-      "missing": 2943,
-      "lost": 5886
+      "missing": 2956,
+      "lost": 5912
     },
     {
       "name": "Compatibility declared",
       "max": 1,
-      "missing": 3443,
-      "lost": 3443
+      "missing": 3459,
+      "lost": 3459
     },
     {
       "name": "Tool permissions declared",
       "max": 1,
-      "missing": 3409,
-      "lost": 3409
+      "missing": 3424,
+      "lost": 3424
     },
     {
       "name": "Bundled scripts",
       "max": 1,
-      "missing": 3294,
-      "lost": 3294
+      "missing": 3331,
+      "lost": 3331
     },
     {
       "name": "Reference files",
       "max": 1,
-      "missing": 2090,
-      "lost": 2090
+      "missing": 2109,
+      "lost": 2109
     },
     {
       "name": "Curated-list citations",
@@ -157,8 +157,8 @@
     {
       "name": "Description length",
       "max": 5,
-      "missing": 9,
-      "lost": 18
+      "missing": 10,
+      "lost": 20
     }
   ],
   "top_ten_overlap": 0

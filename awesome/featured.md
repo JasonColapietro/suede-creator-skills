@@ -6,7 +6,7 @@
 
 Editorial selection highlights a project’s workflow and accepted scope. It is separate from structural quality grades, security certification and README-badge verification. A plugin feature does not add its contents to the scored skill catalog.
 
-Selections updated **2026-12-12**. [View on Suede](https://skills.suedeai.ai/directory/featured/).
+Selections updated **2026-12-24**. [View on Suede](https://skills.suedeai.ai/directory/featured/).
 
 - [Appie](#appie)
 - [CoalWash](#coalwash)
@@ -51,6 +51,10 @@ Selections updated **2026-12-12**. [View on Suede](https://skills.suedeai.ai/dir
 - [Lead Scorer](#lead-scorer)
 - [AlphaSift](#alphasift)
 - [ZeroAi](#zeroai)
+- [Platinum SEO Engine](#platinum-seo-engine)
+- [cc-skills](#cc-skills)
+- [OpenHop](#openhop)
+- [Builder Methods Skills](#bm-skills)
 
 <a id="appie"></a>
 
@@ -915,6 +919,97 @@ ZeroAi lets an agent look up membership and digital code products in an independ
 The public catalog needs no API key. The merchant handles checkout. Review product terms and restrictions on the storefront.
 
 [Website](https://zeroai.si) · [Read the roundup](https://skills.suedeai.ai/blog/seven-agent-workflows.html) · [Repository](https://github.com/shaodianzuo-code/zeroai-mcp) · [Intake review](../directory/reviews/2026-12-12-zeroai.md) · [Reviewed source 9cc45a4](https://github.com/shaodianzuo-code/zeroai-mcp/tree/9cc45a4f2769a556525e7ad7db36ec65a864daa9) · [Suede feature](https://skills.suedeai.ai/directory/featured/#zeroai)
+
+---
+
+<a id="platinum-seo-engine"></a>
+
+## Platinum SEO Engine
+
+**Claude Code plugin · SEO operations** · License: AGPL-3.0 · Publisher: [popiliadam](https://github.com/popiliadam)
+
+Platinum SEO Engine turns search work into repeatable workflows. Every input and output is checked against a schema, and every change is added to an append-only log, so an agency can trace a number back to the run that produced it.
+
+- **[Find the closest ranking gains](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/quick-wins/)** (quick-wins). Rank pages at positions 11 to 20 by the clicks they could gain.
+- **[Catch pages losing clicks](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/content-decay/)** (content-decay). Compare two 90-day Search Console windows and see what to refresh.
+- **[Resolve competing pages](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/cannibalization/)** (cannibalization). Find queries where two of your own pages compete for the same search.
+- **[Measure AI search visibility](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/geo-analysis/)** (geo-analysis). Compare brand mentions in AI answers with organic rankings, query by query.
+- **[Report across every site](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/portfolio-weekly-brief/)** (portfolio-weekly-brief). Roll seven days of activity from all active projects into one brief.
+
+### Setup
+
+Install the plugin in Claude Code with Python 3.11+ and Node.js 18+. Connect a Google service account for Search Console and choose a workspace folder for project data. geo-analysis and the AI Overview check in quick-wins use a paid DataForSEO account, and Screaming Frog exports feed the crawl workflows. The skills are written in Turkish with English trigger phrases. The plugin adds hooks that run at session start, on prompts and around tool use.
+
+Accepted scope: **5 skills**. Follow each linked skill’s individual setup instructions.
+
+[Repository](https://github.com/popiliadam/platinum-seo-engine) · [Intake review](../directory/reviews/2026-12-24-platinum-seo-engine.md) · [Reviewed source eee6301](https://github.com/popiliadam/platinum-seo-engine/tree/eee630198a0c92a85a26a49f6775a8fe7e2e7b37) · [Suede feature](https://skills.suedeai.ai/directory/featured/#platinum-seo-engine)
+
+---
+
+<a id="cc-skills"></a>
+
+## cc-skills
+
+**Twenty-one skills · Marketing and engineering** · License: MIT · Publisher: [samber](https://github.com/samber)
+
+Samuel Berthe's collection covers the writing around a product and the engineering behind it: brand voice, hooks, articles, press releases and launch checks beside Chrome extensions, commit conventions and Prometheus queries.
+
+- **[Define a brand voice](https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-tone-of-voice-creator/)** (copywriting-tone-of-voice-creator). Build a TONE.md guide that the other content skills can read.
+- **[Write for developers](https://skills.suedeai.ai/directory/samber/cc-skills/technical-article-writer/)** (technical-article-writer). Draft tutorials, benchmarks, bug hunts and postmortems with title variants.
+- **[Design a distinctive interface](https://skills.suedeai.ai/directory/samber/cc-skills/frontend-design-deslop/)** (frontend-design-deslop). Set type, color and tokens first, then build and audit the page.
+- **[Check a site before launch](https://skills.suedeai.ai/directory/samber/cc-skills/#site-launch-checklist)** (site-launch-checklist). Work through analytics, security, SEO, accessibility and launch steps.
+- **[Build a Chrome extension](https://skills.suedeai.ai/directory/samber/cc-skills/chrome-extension/)** (chrome-extension). Choose the right Manifest V3 context, messaging and permissions for the job.
+
+### Setup
+
+Install the whole collection or one skill at a time with the skills CLI. The writing and design skills run inside your agent with bundled references. promql-cli needs the promql tool and your own Prometheus-compatible server, and deep-research uses web search. Each skill declares the tools it may use.
+
+Accepted scope: **5 skills**. Follow each linked skill’s individual setup instructions.
+
+[Repository](https://github.com/samber/cc-skills) · [Intake review](../directory/reviews/2026-12-24-cc-skills.md) · [Reviewed source e5d716e](https://github.com/samber/cc-skills/tree/e5d716ee487337a59875121469094e8fa0e84fbe) · [Suede feature](https://skills.suedeai.ai/directory/featured/#cc-skills)
+
+---
+
+<a id="openhop"></a>
+
+## OpenHop
+
+**Agent skill and local app · Interactive diagrams** · License: MIT · Publisher: [naorsabag](https://github.com/naorsabag)
+
+Ask your agent how a login, checkout or pipeline works and OpenHop answers with a diagram you can play, pause and scrub. The agent writes compact YAML at about 100 tokens a step, and the diagram opens from your own computer.
+
+- **[Turn an explanation into a diagram](https://skills.suedeai.ai/directory/naorsabag/openhop/openhop/)** (openhop). Map the parts, the steps between them and the data that crosses each one.
+
+### Setup
+
+Run npx openhop init and restart your agent. It needs Node.js 20.19 or later. The skill starts a server bound to your own computer and stores flows there. Sharing a flow puts it inside the link itself, so anyone with the link can read it.
+
+Accepted scope: **1 skills**. Follow each linked skill’s individual setup instructions.
+
+[Live demo](https://naorsabag.github.io/openhop/) · [Repository](https://github.com/naorsabag/openhop) · [Intake review](../directory/reviews/2026-12-24-openhop.md) · [Reviewed source 927015a](https://github.com/naorsabag/openhop/tree/927015aebbeeb2559e6296946b57b2594c9a1d37) · [Suede feature](https://skills.suedeai.ai/directory/featured/#openhop)
+
+---
+
+<a id="bm-skills"></a>
+
+## Builder Methods Skills
+
+**Four skills · Planning and building apps** · License: MIT · Publisher: [buildermethods](https://github.com/buildermethods)
+
+Brian Casel's skills for people building with agents: write the requirements, set up a design system future agents will follow, make the favicon, and turn your own process into a skill.
+
+- **[Write the requirements](https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-prd-creator/)** (bm-prd-creator). Turn a raw idea into a PRD and a prompt for each build milestone.
+- **[Set up a design system](https://skills.suedeai.ai/directory/buildermethods/bm-skills/#bm-design-system)** (bm-design-system). Add documented components and rules to a React and Tailwind v4 app.
+- **[Make the favicon](https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-favicon-creator/)** (bm-favicon-creator). Generate the full icon set and add the tags to your layout.
+- **[Build your own skill](https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-skill-builder/)** (bm-skill-builder). Turn a process you repeat into an agent skill, checked with a real run.
+
+### Setup
+
+Copy the skills into your agent's skills folder or install the bm-skills plugin. bm-design-system needs React and Tailwind CSS v4, and bm-favicon-creator needs rsvg-convert and ImageMagick. The skills write files into your project and send nothing to Builder Methods.
+
+Accepted scope: **4 skills**. Follow each linked skill’s individual setup instructions.
+
+[Website](https://buildermethods.com) · [Repository](https://github.com/buildermethods/bm-skills) · [Intake review](../directory/reviews/2026-12-24-bm-skills.md) · [Reviewed source 8e044d2](https://github.com/buildermethods/bm-skills/tree/8e044d23db3d7d06e327141fa152f391dd6dfdbc) · [Suede feature](https://skills.suedeai.ai/directory/featured/#bm-skills)
 
 ---
 

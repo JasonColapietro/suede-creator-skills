@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "repository": "buildermethods/bm-skills",
+  "listing_url": "https://skills.suedeai.ai/directory/buildermethods/bm-skills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d4aaf48f82f049748cf415b52a327f89",
+    "dataset_sha256": "75c3effce9e0ee5da09398e4d2ebd61167f957548f1e1b36495b5b22cf559124"
+  },
+  "listed_skill_count": 4,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "buildermethods/bm-skills/bm-favicon-creator",
+      "name": "bm-favicon-creator",
+      "description": "Generate a complete favicon set (SVG, PNGs, multi-resolution .ico, Apple touch icon) from a Lucide icon (default) or another source SVG, then wire the favicon meta tags into the codebase. Use when the user wants to set up a favicon, replace a placeholder favicon, or brand the app icon.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/buildermethods/bm-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8e044d23db3d7d06e327141fa152f391dd6dfdbc",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/buildermethods/bm-skills/blob/8e044d23db3d7d06e327141fa152f391dd6dfdbc/skills/bm-favicon-creator/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-favicon-creator/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-favicon-creator/",
+      "source_folder_url": "https://github.com/buildermethods/bm-skills/tree/main/skills/bm-favicon-creator",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/buildermethods/bm-skills/tree/main/skills/bm-favicon-creator",
+        "publisher_setup_url": "https://github.com/buildermethods/bm-skills/blob/8e044d23db3d7d06e327141fa152f391dd6dfdbc/README.md"
+      }
+    },
+    {
+      "id": "buildermethods/bm-skills/bm-prd-creator",
+      "name": "bm-prd-creator",
+      "description": "Use when the user wants to create a Product Requirements Document (PRD) for a new app, feature, or project. Guides the user through a structured interview and produces a complete PRD (as a visual single-file HTML page, a markdown file, or both) along with ready-to-build milestones.",
+      "category": "product-management",
+      "license": "MIT",
+      "license_url": "https://github.com/buildermethods/bm-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8e044d23db3d7d06e327141fa152f391dd6dfdbc",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/buildermethods/bm-skills/blob/8e044d23db3d7d06e327141fa152f391dd6dfdbc/skills/bm-prd-creator/SKILL.md"
+      },
+      "quality": {
+        "score": 91,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-prd-creator/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-prd-creator/",
+      "source_folder_url": "https://github.com/buildermethods/bm-skills/tree/main/skills/bm-prd-creator",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/buildermethods/bm-skills/tree/main/skills/bm-prd-creator",
+        "publisher_setup_url": "https://github.com/buildermethods/bm-skills/blob/main/skills/bm-prd-creator/SKILL.md"
+      }
+    },
+    {
+      "id": "buildermethods/bm-skills/bm-skill-builder",
+      "name": "bm-skill-builder",
+      "description": "Build a new agent skill (or restructure an existing one) following Builder Methods conventions. Use when the user wants to create a skill, turn a repeatable process into a skill, or restructure a skill that has outgrown its shape — \"create a skill\", \"make this a skill\", \"turn my proposal process into a skill\", \"restructure this skill\".",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/buildermethods/bm-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8e044d23db3d7d06e327141fa152f391dd6dfdbc",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/buildermethods/bm-skills/blob/8e044d23db3d7d06e327141fa152f391dd6dfdbc/skills/bm-skill-builder/SKILL.md"
+      },
+      "quality": {
+        "score": 94,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-skill-builder/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-skill-builder/",
+      "source_folder_url": "https://github.com/buildermethods/bm-skills/tree/main/skills/bm-skill-builder",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/buildermethods/bm-skills/tree/main/skills/bm-skill-builder",
+        "publisher_setup_url": "https://github.com/buildermethods/bm-skills/blob/main/skills/bm-skill-builder/SKILL.md"
+      }
+    },
+    {
+      "id": "buildermethods/bm-skills/bm-design-system",
+      "name": "bm-design-system",
+      "description": "Guides you through creating and implementing a design system for your application.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/buildermethods/bm-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "8e044d23db3d7d06e327141fa152f391dd6dfdbc",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-11-30",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/buildermethods/bm-skills/blob/8e044d23db3d7d06e327141fa152f391dd6dfdbc/skills/bm-design-system/SKILL.md"
+      },
+      "quality": {
+        "score": 85,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-design-system/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/buildermethods/bm-skills/tree/main/skills/bm-design-system",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/buildermethods/bm-skills/tree/main/skills/bm-design-system",
+        "publisher_setup_url": "https://github.com/buildermethods/bm-skills/blob/main/skills/bm-design-system/SKILL.md"
+      }
+    }
+  ]
+}

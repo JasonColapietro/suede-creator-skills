@@ -61,6 +61,43 @@
     "microsoft/azure-skills/entra-agent-id"
   ],
   "new_listings": [
+    "samber/cc-skills/copywriting-cta",
+    "samber/cc-skills/frontend-design-deslop",
+    "samber/cc-skills/press-release-writer",
+    "samber/cc-skills/substack-ghostwriting",
+    "samber/cc-skills/technical-article-writer",
+    "samber/cc-skills/chrome-extension",
+    "samber/cc-skills/copywriting-hooks",
+    "samber/cc-skills/copywriting-prose-creator",
+    "samber/cc-skills/copywriting-tone-of-voice-creator",
+    "samber/cc-skills/linkedin-ghostwriting",
+    "popiliadam/platinum-seo-engine/brand-onboarding",
+    "popiliadam/platinum-seo-engine/cannibalization",
+    "popiliadam/platinum-seo-engine/content-decay",
+    "popiliadam/platinum-seo-engine/geo-analysis",
+    "popiliadam/platinum-seo-engine/gsc-pull",
+    "popiliadam/platinum-seo-engine/init-project",
+    "popiliadam/platinum-seo-engine/portfolio-weekly-brief",
+    "popiliadam/platinum-seo-engine/quick-wins",
+    "popiliadam/platinum-seo-engine/sf-import",
+    "popiliadam/platinum-seo-engine/weekly-summary",
+    "popiliadam/platinum-seo-engine/whats-next",
+    "samber/cc-skills/humanizer-en-asd-ste100",
+    "samber/cc-skills/influence-and-negotiation",
+    "samber/cc-skills/training-report",
+    "samber/cc-skills/crxjs",
+    "samber/cc-skills/skill-progressive-disclosure-design",
+    "buildermethods/bm-skills/bm-skill-builder",
+    "naorsabag/openhop/openhop",
+    "samber/cc-skills/conventional-git",
+    "buildermethods/bm-skills/bm-favicon-creator",
+    "buildermethods/bm-skills/bm-prd-creator",
+    "samber/cc-skills/deep-research",
+    "samber/cc-skills/snyk-agent-scan-compliance",
+    "samber/cc-skills/humaniseur-fr",
+    "samber/cc-skills/site-launch-checklist",
+    "samber/cc-skills/promql-cli",
+    "buildermethods/bm-skills/bm-design-system",
     "kochetkov-ma/brewpage-publish-plugins/brewpage-publish",
     "designdetails-io/design-details-skill/design-details",
     "jeffreymooiweer/account-cleanup-skill/account-cleanup",
@@ -73,44 +110,7 @@
     "realjaymes/marketingagentskills/case-study-builder",
     "realjaymes/marketingagentskills/clay-gtm-outbound",
     "realjaymes/marketingagentskills/competitive-intelligence",
-    "realjaymes/marketingagentskills/experimentation",
-    "realjaymes/marketingagentskills/icp-persona",
-    "realjaymes/marketingagentskills/landing-page",
-    "realjaymes/marketingagentskills/lifecycle-marketing-campaigns",
-    "realjaymes/marketingagentskills/marketing-product-ideas",
-    "realjaymes/marketingagentskills/n8n-automation",
-    "realjaymes/marketingagentskills/performance-marketing",
-    "realjaymes/marketingagentskills/portfolio-positioning",
-    "realjaymes/marketingagentskills/press-release",
-    "realjaymes/marketingagentskills/product-launch-gtm",
-    "realjaymes/marketingagentskills/product-marketing-metrics",
-    "realjaymes/marketingagentskills/product-messaging",
-    "realjaymes/marketingagentskills/product-positioning",
-    "realjaymes/marketingagentskills/saas-landing-pages",
-    "realjaymes/marketingagentskills/skill-to-prompt",
-    "realjaymes/marketingagentskills/storytelling-framework",
-    "realjaymes/marketingagentskills/vibe-coding",
-    "realjaymes/marketingagentskills/copy-anatomy",
-    "realjaymes/marketingagentskills/customer-segments",
-    "realjaymes/marketingagentskills/marketing-advantages",
-    "realjaymes/marketingagentskills/product-onboarding-activation",
-    "cherry-nft/shuffle-social-calendar/shuffle-social-calendar",
-    "mary4beauty/mary4beauty-skills/mary4beauty",
-    "realjaymes/marketingagentskills/ad-creative",
-    "realjaymes/marketingagentskills/seo-audit",
-    "realjaymes/marketingagentskills/remotion",
-    "taskade/skills/taskade-build-app",
-    "taskade/skills/taskade-clone-kit",
-    "taskade/skills/taskade-fix-first-screen",
-    "taskade/skills/taskade-markdown",
-    "taskade/skills/taskade-spreadsheet-to-app",
-    "taskade/skills/taskade-build-agent",
-    "taskade/skills/taskade-check-app",
-    "taskade/skills/taskade-fix-flows",
-    "taskade/skills/taskade-know-my-business",
-    "taskade/skills/taskade-launch-app",
-    "taskade/skills/taskade-publish-app",
-    "taskade/skills/taskade-repo-to-project"
+    "realjaymes/marketingagentskills/experimentation"
   ],
   "topics": [
     {
@@ -140,7 +140,7 @@
     {
       "id": "skill-authoring",
       "name": "Skill Authoring",
-      "skills": 38,
+      "skills": 40,
       "weekly_installs": 138386,
       "change_pct": -4,
       "best": [
@@ -200,7 +200,7 @@
     {
       "id": "security-auditing",
       "name": "Security Auditing and Review",
-      "skills": 109,
+      "skills": 110,
       "weekly_installs": 87440,
       "change_pct": 52,
       "best": [
@@ -296,7 +296,7 @@
     {
       "id": "infrastructure-as-code",
       "name": "Terraform and Infrastructure as Code",
-      "skills": 32,
+      "skills": 33,
       "weekly_installs": 67017,
       "change_pct": 95,
       "best": [
@@ -332,7 +332,7 @@
     {
       "id": "observability",
       "name": "Observability and Monitoring",
-      "skills": 54,
+      "skills": 55,
       "weekly_installs": 67008,
       "change_pct": 95,
       "best": [
@@ -380,7 +380,7 @@
     {
       "id": "git-version-control",
       "name": "Git and Version Control",
-      "skills": 40,
+      "skills": 41,
       "weekly_installs": 46222,
       "change_pct": 2,
       "best": [
@@ -404,7 +404,7 @@
     {
       "id": "pull-requests",
       "name": "Pull Requests",
-      "skills": 40,
+      "skills": 41,
       "weekly_installs": 36937,
       "change_pct": -3,
       "best": [
@@ -428,13 +428,13 @@
     {
       "id": "seo",
       "name": "SEO",
-      "skills": 102,
+      "skills": 110,
       "weekly_installs": 36114,
       "change_pct": 1,
       "best": [
-        "agricidaniel/claude-seo/seo-dataforseo",
-        "agricidaniel/claude-seo/seo-image-gen",
-        "coreyhaines31/marketingskills/seo-audit"
+        "samber/cc-skills/substack-ghostwriting",
+        "popiliadam/platinum-seo-engine/brand-onboarding",
+        "popiliadam/platinum-seo-engine/cannibalization"
       ]
     },
     {
@@ -512,7 +512,7 @@
     {
       "id": "marketing-strategy",
       "name": "Marketing Strategy",
-      "skills": 26,
+      "skills": 27,
       "weekly_installs": 25040,
       "change_pct": 1,
       "best": [
@@ -536,7 +536,7 @@
     {
       "id": "research",
       "name": "Research",
-      "skills": 46,
+      "skills": 47,
       "weekly_installs": 24182,
       "change_pct": -1,
       "best": [
@@ -560,37 +560,37 @@
     {
       "id": "color-typography",
       "name": "Color and Typography",
-      "skills": 14,
+      "skills": 15,
       "weekly_installs": 22016,
       "change_pct": -1,
       "best": [
+        "samber/cc-skills/frontend-design-deslop",
         "pbakaus/impeccable/impeccable",
-        "wondelai/skills/web-typography",
-        "mblode/agent-skills/typography-audit"
+        "wondelai/skills/web-typography"
       ]
     },
     {
       "id": "copywriting",
       "name": "Copywriting",
-      "skills": 12,
+      "skills": 16,
       "weekly_installs": 18675,
       "change_pct": 1,
       "best": [
-        "coreyhaines31/marketingskills/copywriting",
-        "coreyhaines31/marketingskills/copy-editing",
-        "coreyhaines31/marketingskills/ad-creative"
+        "samber/cc-skills/copywriting-cta",
+        "samber/cc-skills/copywriting-hooks",
+        "samber/cc-skills/copywriting-prose-creator"
       ]
     },
     {
       "id": "sales",
       "name": "Sales",
-      "skills": 68,
+      "skills": 69,
       "weekly_installs": 18024,
       "change_pct": 1,
       "best": [
+        "samber/cc-skills/influence-and-negotiation",
         "browserbase/skills/company-research",
-        "browserbase/skills/event-prospecting",
-        "realjaymes/marketingagentskills/outbound-engine"
+        "browserbase/skills/event-prospecting"
       ]
     },
     {
@@ -608,13 +608,13 @@
     {
       "id": "email",
       "name": "Email",
-      "skills": 37,
+      "skills": 39,
       "weekly_installs": 15841,
       "change_pct": 3,
       "best": [
-        "realjaymes/marketingagentskills/domain-health",
-        "coreyhaines31/marketingskills/cold-email",
-        "coreyhaines31/marketingskills/emails"
+        "samber/cc-skills/copywriting-cta",
+        "samber/cc-skills/copywriting-hooks",
+        "realjaymes/marketingagentskills/domain-health"
       ]
     },
     {
@@ -692,19 +692,19 @@
     {
       "id": "marketing-analytics",
       "name": "Marketing Analytics",
-      "skills": 17,
+      "skills": 18,
       "weekly_installs": 9173,
       "change_pct": 0,
       "best": [
+        "samber/cc-skills/copywriting-cta",
         "google/skills/google-analytics-data-api-basics",
-        "coreyhaines31/marketingskills/analytics",
-        "coreyhaines31/marketingskills/ab-testing"
+        "coreyhaines31/marketingskills/analytics"
       ]
     },
     {
       "id": "general-writing",
       "name": "General Writing",
-      "skills": 11,
+      "skills": 12,
       "weekly_installs": 9038,
       "change_pct": -8,
       "best": [
@@ -752,7 +752,7 @@
     {
       "id": "vulnerability-scanning",
       "name": "Vulnerability Scanning",
-      "skills": 55,
+      "skills": 56,
       "weekly_installs": 7612,
       "change_pct": -29,
       "best": [
@@ -836,13 +836,13 @@
     {
       "id": "ai-search-visibility",
       "name": "AI Search Visibility",
-      "skills": 27,
+      "skills": 28,
       "weekly_installs": 6098,
       "change_pct": 3,
       "best": [
+        "popiliadam/platinum-seo-engine/geo-analysis",
         "coreyhaines31/marketingskills/ai-seo",
-        "mblode/agent-skills/seo",
-        "infrasity-labs/dev-gtm-claude-skills/blog-rewrite"
+        "mblode/agent-skills/seo"
       ]
     },
     {
@@ -860,13 +860,13 @@
     {
       "id": "social-media",
       "name": "Social Media",
-      "skills": 57,
+      "skills": 59,
       "weekly_installs": 5776,
       "change_pct": 0,
       "best": [
         "sergebulaev/linkedin-skills/linkedin-profile-optimizer",
         "sergebulaev/linkedin-skills/linkedin-employee-advocacy",
-        "sergebulaev/linkedin-skills/linkedin-post-writer"
+        "samber/cc-skills/copywriting-hooks"
       ]
     },
     {
@@ -908,13 +908,13 @@
     {
       "id": "documents",
       "name": "Documents",
-      "skills": 20,
+      "skills": 21,
       "weekly_installs": 5103,
       "change_pct": 6,
       "best": [
         "anthropics/skills/docx",
-        "k-dense-ai/claude-scientific-skills/liteparse",
-        "minimax-ai/skills/minimax-docx"
+        "samber/cc-skills/training-report",
+        "k-dense-ai/claude-scientific-skills/liteparse"
       ]
     },
     {
@@ -1052,25 +1052,25 @@
     {
       "id": "branding",
       "name": "Branding",
-      "skills": 23,
+      "skills": 25,
       "weekly_installs": 2465,
       "change_pct": -4,
       "best": [
-        "wondelai/skills/storybrand-messaging",
-        "wondelai/skills/obviously-awesome",
-        "gooseworks-ai/goose-skills/render-brand-identity-reveal"
+        "samber/cc-skills/copywriting-tone-of-voice-creator",
+        "popiliadam/platinum-seo-engine/brand-onboarding",
+        "wondelai/skills/storybrand-messaging"
       ]
     },
     {
       "id": "logo-generation",
       "name": "Logos and Brand Identity",
-      "skills": 5,
+      "skills": 6,
       "weekly_installs": 2465,
       "change_pct": -4,
       "best": [
+        "popiliadam/platinum-seo-engine/brand-onboarding",
         "gooseworks-ai/goose-skills/update-brand-kit",
-        "anthropics/skills/brand-guidelines",
-        "nextlevelbuilder/ui-ux-pro-max-skill/design"
+        "anthropics/skills/brand-guidelines"
       ]
     },
     {
@@ -1208,13 +1208,13 @@
     {
       "id": "ai-humanizer",
       "name": "AI Detection and Humanizing",
-      "skills": 21,
+      "skills": 23,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
+        "samber/cc-skills/humanizer-en-asd-ste100",
         "conorbronsdon/avoid-ai-writing/avoid-ai-writing",
-        "realjaymes/marketingagentskills/ai-humanizer",
-        "mohamedabdallah-14/unslop/unslop"
+        "realjaymes/marketingagentskills/ai-humanizer"
       ]
     },
     {
@@ -1280,13 +1280,13 @@
     {
       "id": "blog-writing",
       "name": "Blog Writing",
-      "skills": 37,
+      "skills": 40,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
-        "infrasity-labs/dev-gtm-claude-skills/blog-outline",
-        "infrasity-labs/dev-gtm-claude-skills/blog-rewrite",
-        "getsentry/skills/blog-writing-guide"
+        "samber/cc-skills/copywriting-cta",
+        "samber/cc-skills/technical-article-writer",
+        "samber/cc-skills/copywriting-hooks"
       ]
     },
     {
@@ -1472,13 +1472,13 @@
     {
       "id": "design-systems",
       "name": "Design Systems and Tokens",
-      "skills": 23,
+      "skills": 25,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
         "agiwhitelist/auteur/auteur",
-        "thedesignproject/agent-skills/agentic-design-systems",
-        "avelikiy/great-cto/anydesign"
+        "samber/cc-skills/frontend-design-deslop",
+        "thedesignproject/agent-skills/agentic-design-systems"
       ]
     },
     {
@@ -1652,7 +1652,7 @@
     {
       "id": "icons-illustrations",
       "name": "Icons and Illustrations",
-      "skills": 8,
+      "skills": 9,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
@@ -1760,7 +1760,7 @@
     {
       "id": "legal",
       "name": "Legal",
-      "skills": 5,
+      "skills": 6,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
@@ -1855,13 +1855,13 @@
     {
       "id": "newsletters",
       "name": "Newsletters",
-      "skills": 6,
+      "skills": 8,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
-        "sergebulaev/linkedin-skills/linkedin-repurposer",
-        "gooseworks-ai/goose-skills/newsletter-monitor",
-        "gooseworks-ai/goose-skills/sponsored-newsletter-finder"
+        "samber/cc-skills/copywriting-cta",
+        "samber/cc-skills/copywriting-hooks",
+        "sergebulaev/linkedin-skills/linkedin-repurposer"
       ]
     },
     {
@@ -1891,13 +1891,13 @@
     {
       "id": "paraphrasing",
       "name": "Rewriting and Paraphrasing",
-      "skills": 8,
+      "skills": 9,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
+        "samber/cc-skills/humanizer-en-asd-ste100",
         "conorbronsdon/avoid-ai-writing/avoid-ai-writing",
-        "mblode/agent-skills/ghostwriter",
-        "infrasity-labs/dev-gtm-claude-skills/blog-rewrite"
+        "mblode/agent-skills/ghostwriter"
       ]
     },
     {
@@ -1963,13 +1963,13 @@
     {
       "id": "press-releases",
       "name": "Press Releases and PR",
-      "skills": 3,
+      "skills": 4,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
+        "samber/cc-skills/press-release-writer",
         "coreyhaines31/marketingskills/public-relations",
-        "realjaymes/marketingagentskills/press-release",
-        "deanpeters/product-manager-skills/press-release"
+        "realjaymes/marketingagentskills/press-release"
       ]
     },
     {
@@ -3317,21 +3317,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/agricidaniel/claude-seo/seo-content-brief/"
     },
-    "agricidaniel/claude-seo/seo-dataforseo": {
-      "id": "agricidaniel/claude-seo/seo-dataforseo",
-      "name": "seo-dataforseo",
-      "repo": "AgriciDaniel/claude-seo",
-      "description": "Live SEO data via DataForSEO MCP server: SERP analysis, keyword research (volume, difficulty, intent, trends), backlink profiles, on-page analysis, competitor and content analysis, business listings, AI visibility (LLM m",
-      "score": 95,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [
-        "seo"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/agricidaniel/claude-seo/seo-dataforseo/"
-    },
     "agricidaniel/claude-seo/seo-hreflang": {
       "id": "agricidaniel/claude-seo/seo-hreflang",
       "name": "seo-hreflang",
@@ -4291,21 +4276,63 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/browserbase/skills/#search"
     },
-    "cherry-nft/shuffle-social-calendar/shuffle-social-calendar": {
-      "id": "cherry-nft/shuffle-social-calendar/shuffle-social-calendar",
-      "name": "shuffle-social-calendar",
-      "repo": "cherry-nft/shuffle-social-calendar",
-      "description": "Find gaps in a business’s Shuffle posting calendar across connected social profiles. Use when an owner asks what is scheduled, which days are empty, or which channels need attention next week. Read-only.",
-      "score": 91,
-      "grade": "A",
-      "category": "productivity-knowledge",
+    "buildermethods/bm-skills/bm-design-system": {
+      "id": "buildermethods/bm-skills/bm-design-system",
+      "name": "bm-design-system",
+      "repo": "buildermethods/bm-skills",
+      "description": "Guides you through creating and implementing a design system for your application.",
+      "score": 85,
+      "grade": "B",
+      "category": "frontend-design",
       "topics": [
-        "scheduling",
-        "social-media"
+        "design-systems"
       ],
       "license": "MIT",
       "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/cherry-nft/shuffle-social-calendar/#shuffle-social-calendar"
+      "listing": "https://suedeai.directory/buildermethods/bm-skills/#bm-design-system"
+    },
+    "buildermethods/bm-skills/bm-favicon-creator": {
+      "id": "buildermethods/bm-skills/bm-favicon-creator",
+      "name": "bm-favicon-creator",
+      "repo": "buildermethods/bm-skills",
+      "description": "Generate a complete favicon set (SVG, PNGs, multi-resolution .ico, Apple touch icon) from a Lucide icon (default) or another source SVG, then wire the favicon meta tags into the codebase. Use when the user wants to set u",
+      "score": 91,
+      "grade": "A",
+      "category": "frontend-design",
+      "topics": [
+        "icons-illustrations"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/buildermethods/bm-skills/bm-favicon-creator/"
+    },
+    "buildermethods/bm-skills/bm-prd-creator": {
+      "id": "buildermethods/bm-skills/bm-prd-creator",
+      "name": "bm-prd-creator",
+      "repo": "buildermethods/bm-skills",
+      "description": "Use when the user wants to create a Product Requirements Document (PRD) for a new app, feature, or project. Guides the user through a structured interview and produces a complete PRD (as a visual single-file HTML page, a",
+      "score": 91,
+      "grade": "A",
+      "category": "product-management",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/buildermethods/bm-skills/bm-prd-creator/"
+    },
+    "buildermethods/bm-skills/bm-skill-builder": {
+      "id": "buildermethods/bm-skills/bm-skill-builder",
+      "name": "bm-skill-builder",
+      "repo": "buildermethods/bm-skills",
+      "description": "Build a new agent skill (or restructure an existing one) following Builder Methods conventions. Use when the user wants to create a skill, turn a repeatable process into a skill, or restructure a skill that has outgrown ",
+      "score": 94,
+      "grade": "A",
+      "category": "ai-agents-llm",
+      "topics": [
+        "skill-authoring"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/buildermethods/bm-skills/bm-skill-builder/"
     },
     "cloudflare/security-audit-skill/security-audit": {
       "id": "cloudflare/security-audit-skill/security-audit",
@@ -5627,21 +5654,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/danjdewhurst/story-skills/worldbuilding/"
     },
-    "deanpeters/product-manager-skills/press-release": {
-      "id": "deanpeters/product-manager-skills/press-release",
-      "name": "press-release",
-      "repo": "deanpeters/Product-Manager-Skills",
-      "description": "Write an Amazon-style press release that defines customer value before building. Use when aligning stakeholders on a new product, feature, or strategic bet.",
-      "score": 91,
-      "grade": "A",
-      "category": "product-management",
-      "topics": [
-        "press-releases"
-      ],
-      "license": "CC-BY-NC-SA-4.0",
-      "cost_lane": "noncommercial",
-      "listing": "https://suedeai.directory/deanpeters/product-manager-skills/#press-release"
-    },
     "designdetails-io/design-details-skill/design-details": {
       "id": "designdetails-io/design-details-skill/design-details",
       "name": "design-details",
@@ -6176,22 +6188,6 @@
       "license": "BSD-3-Clause",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/flutter/skills/dart-use-path-package/"
-    },
-    "getsentry/skills/blog-writing-guide": {
-      "id": "getsentry/skills/blog-writing-guide",
-      "name": "blog-writing-guide",
-      "repo": "getsentry/skills",
-      "description": "Write, review, and improve blog posts for the Sentry engineering blog following Sentry's specific writing standards, voice, and quality bar. Use this skill whenever someone asks to write a blog post, draft a technical ar",
-      "score": 93,
-      "grade": "A",
-      "category": "writing-content",
-      "topics": [
-        "general-writing",
-        "blog-writing"
-      ],
-      "license": "Apache-2.0",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/getsentry/skills/blog-writing-guide/"
     },
     "getsentry/skills/django-access-review": {
       "id": "getsentry/skills/django-access-review",
@@ -7348,22 +7344,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/gooseworks-ai/goose-skills/#meeting-brief"
     },
-    "gooseworks-ai/goose-skills/newsletter-monitor": {
-      "id": "gooseworks-ai/goose-skills/newsletter-monitor",
-      "name": "newsletter-monitor",
-      "repo": "gooseworks-ai/goose-skills",
-      "description": "Scan an AgentMail inbox for newsletter signals using configurable keyword campaigns. Extracts matched keywords, context snippets, and company mentions from incoming emails. Use for monitoring accounting industry newslett",
-      "score": 92,
-      "grade": "A",
-      "category": "business-finance",
-      "topics": [
-        "email",
-        "newsletters"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/gooseworks-ai/goose-skills/#newsletter-monitor"
-    },
     "gooseworks-ai/goose-skills/render-3d-product-showcase": {
       "id": "gooseworks-ai/goose-skills/render-3d-product-showcase",
       "name": "render-3d-product-showcase",
@@ -7394,22 +7374,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/gooseworks-ai/goose-skills/#render-airdrop-carousel"
-    },
-    "gooseworks-ai/goose-skills/render-brand-identity-reveal": {
-      "id": "gooseworks-ai/goose-skills/render-brand-identity-reveal",
-      "name": "render-brand-identity-reveal",
-      "repo": "gooseworks-ai/goose-skills",
-      "description": "Render a 'brand identity reveal' video from a config — a single poster frame in a real, softly-lit space (real wall, soft-focus plant in the corner, dappled leaf shadow, illuminated poster) whose artwork HARD-CUTS throug",
-      "score": 94,
-      "grade": "A",
-      "category": "media-creative",
-      "topics": [
-        "branding",
-        "video-ads"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/gooseworks-ai/goose-skills/#render-brand-identity-reveal"
     },
     "gooseworks-ai/goose-skills/render-cosmic-mythology-voiceover": {
       "id": "gooseworks-ai/goose-skills/render-cosmic-mythology-voiceover",
@@ -7542,21 +7506,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/gooseworks-ai/goose-skills/#send-sms-textbelt"
-    },
-    "gooseworks-ai/goose-skills/sponsored-newsletter-finder": {
-      "id": "gooseworks-ai/goose-skills/sponsored-newsletter-finder",
-      "name": "sponsored-newsletter-finder",
-      "repo": "gooseworks-ai/goose-skills",
-      "description": "Discover newsletters in a target niche relevant to your ICP, evaluate audience fit, estimate reach and CPM, and output a ranked shortlist of sponsorship opportunities. Uses web search to find newsletters, then scores eac",
-      "score": 91,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [
-        "newsletters"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/gooseworks-ai/goose-skills/#sponsored-newsletter-finder"
     },
     "gooseworks-ai/goose-skills/terminal-gif-recordings": {
       "id": "gooseworks-ai/goose-skills/terminal-gif-recordings",
@@ -8133,21 +8082,6 @@
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/infrasity-labs/dev-gtm-claude-skills/blog-image/"
     },
-    "infrasity-labs/dev-gtm-claude-skills/blog-outline": {
-      "id": "infrasity-labs/dev-gtm-claude-skills/blog-outline",
-      "name": "blog-outline",
-      "repo": "infrasity-labs/dev-gtm-claude-skills",
-      "description": "SERP-informed outline generation with H2/H3 heading hierarchy, competitive content gap analysis, section-by-section word count targets, chart and image placement markers, FAQ question planning, and internal linking zones",
-      "score": 94,
-      "grade": "A",
-      "category": "writing-content",
-      "topics": [
-        "blog-writing"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/infrasity-labs/dev-gtm-claude-skills/#blog-outline"
-    },
     "infrasity-labs/dev-gtm-claude-skills/blog-repurpose": {
       "id": "infrasity-labs/dev-gtm-claude-skills/blog-repurpose",
       "name": "blog-repurpose",
@@ -8165,24 +8099,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/infrasity-labs/dev-gtm-claude-skills/#blog-repurpose"
-    },
-    "infrasity-labs/dev-gtm-claude-skills/blog-rewrite": {
-      "id": "infrasity-labs/dev-gtm-claude-skills/blog-rewrite",
-      "name": "blog-rewrite",
-      "repo": "infrasity-labs/dev-gtm-claude-skills",
-      "description": "Rewrite and optimize existing blog posts for Google rankings (December 2025 Core Update, E-E-A-T) and AI citations (GEO/AEO). Full rewrite for both Google rankings AND AI citations. For AI-citation-only audit (no Google ",
-      "score": 94,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [
-        "seo",
-        "ai-search-visibility",
-        "paraphrasing",
-        "blog-writing"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/infrasity-labs/dev-gtm-claude-skills/#blog-rewrite"
     },
     "infrasity-labs/dev-gtm-claude-skills/capture": {
       "id": "infrasity-labs/dev-gtm-claude-skills/capture",
@@ -9169,19 +9085,6 @@
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/mailtrap/mailtrap-skills/managing-contacts/"
     },
-    "mary4beauty/mary4beauty-skills/mary4beauty": {
-      "id": "mary4beauty/mary4beauty-skills/mary4beauty",
-      "name": "mary4beauty",
-      "repo": "Mary4Beauty/mary4beauty-skills",
-      "description": "Help customers of Mary4Beauty in Fellbach find current treatments, prices, first-visit information, directions, skincare articles and official booking links. Use for questions about the studio or its services.",
-      "score": 91,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/mary4beauty/mary4beauty-skills/#mary4beauty"
-    },
     "mattpocock/skills/ask-matt": {
       "id": "mattpocock/skills/ask-matt",
       "name": "ask-matt",
@@ -9785,21 +9688,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/mblode/agent-skills/seo/"
-    },
-    "mblode/agent-skills/typography-audit": {
-      "id": "mblode/agent-skills/typography-audit",
-      "name": "typography-audit",
-      "repo": "mblode/agent-skills",
-      "description": "Audits font loading, type scales, measure, spacing, OpenType, and rendered punctuation with 78 scoped rules. Use when asked to \"audit typography\", \"fix the fonts\", or \"review my type system\". For a new visual direction u",
-      "score": 93,
-      "grade": "A",
-      "category": "frontend-design",
-      "topics": [
-        "color-typography"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/mblode/agent-skills/#typography-audit"
     },
     "mblode/agent-skills/ui-design": {
       "id": "mblode/agent-skills/ui-design",
@@ -10458,21 +10346,6 @@
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/minimax-ai/skills/gif-sticker-maker/"
     },
-    "minimax-ai/skills/minimax-docx": {
-      "id": "minimax-ai/skills/minimax-docx",
-      "name": "minimax-docx",
-      "repo": "MiniMax-AI/skills",
-      "description": "Professional DOCX document creation, editing, and formatting using OpenXML SDK (.NET). Three pipelines: (A) create new documents from scratch, (B) fill/edit content in existing documents, (C) apply template formatting wi",
-      "score": 93,
-      "grade": "A",
-      "category": "documents-office",
-      "topics": [
-        "documents"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/minimax-ai/skills/minimax-docx/"
-    },
     "minimax-ai/skills/minimax-music-gen": {
       "id": "minimax-ai/skills/minimax-music-gen",
       "name": "minimax-music-gen",
@@ -10534,20 +10407,18 @@
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/minimax-ai/skills/vision-analysis/"
     },
-    "mohamedabdallah-14/unslop/unslop": {
-      "id": "mohamedabdallah-14/unslop/unslop",
-      "name": "unslop",
-      "repo": "MohamedAbdallah-14/unslop",
-      "description": "Humanize LLM output so it reads like a careful human wrote it. Subtracts AI-isms (sycophancy, tricolons, em-dash overuse, \"delve\"/\"tapestry\"/\"testament\", hedging stacks, tidy five-paragraph shapes), engineers burstiness ",
-      "score": 93,
+    "naorsabag/openhop/openhop": {
+      "id": "naorsabag/openhop/openhop",
+      "name": "openhop",
+      "repo": "naorsabag/openhop",
+      "description": "Render an interactive step-by-step diagram of a specific system, feature, codebase, workflow, pipeline, user journey, architecture, idea, or proposed solution using OpenHop. Use this skill whenever the user wants to unde",
+      "score": 94,
       "grade": "A",
-      "category": "writing-content",
-      "topics": [
-        "ai-humanizer"
-      ],
+      "category": "documents-office",
+      "topics": [],
       "license": "MIT",
       "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/mohamedabdallah-14/unslop/unslop/"
+      "listing": "https://suedeai.directory/naorsabag/openhop/openhop/"
     },
     "neondatabase/agent-skills/neon": {
       "id": "neondatabase/agent-skills/neon",
@@ -10617,23 +10488,6 @@
       "listing": "https://suedeai.directory/neondatabase/agent-skills/neon-postgres/",
       "weekly_installs": 5420,
       "change_pct": -11
-    },
-    "nextlevelbuilder/ui-ux-pro-max-skill/design": {
-      "id": "nextlevelbuilder/ui-ux-pro-max-skill/design",
-      "name": "design",
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, or MuAPI AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.j",
-      "score": 86,
-      "grade": "B",
-      "category": "frontend-design",
-      "topics": [
-        "logo-generation",
-        "icons-illustrations",
-        "design-systems"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/nextlevelbuilder/ui-ux-pro-max-skill/design/"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max": {
       "id": "nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
@@ -11413,6 +11267,167 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/phuryn/pm-skills/review-resume/"
     },
+    "popiliadam/platinum-seo-engine/brand-onboarding": {
+      "id": "popiliadam/platinum-seo-engine/brand-onboarding",
+      "name": "brand-onboarding",
+      "repo": "popiliadam/platinum-seo-engine",
+      "description": "Use when: kullanıcı \"yeni proje\", \"brand onboarding\", \"proje bootstrap\", \"wizard çalıştır\", \"yeni site ekle\", \"project-config oluştur\" der ya da /pseo-brand-onboarding çağırır; brand_identity 20 + content_settings 14 + p",
+      "score": 96,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "seo",
+        "branding",
+        "logo-generation"
+      ],
+      "license": "AGPL-3.0",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/popiliadam/platinum-seo-engine/brand-onboarding/"
+    },
+    "popiliadam/platinum-seo-engine/cannibalization": {
+      "id": "popiliadam/platinum-seo-engine/cannibalization",
+      "name": "cannibalization",
+      "repo": "popiliadam/platinum-seo-engine",
+      "description": "Use when: kullanıcı \"cannibalization\", \"kannibalizasyon\", \"keyword conflict\", \"aynı keyword'e iki sayfa\", \"URL çakışması\", \"anahtar kelime çakışması\", \"iki sayfam aynı sorguya çıkıyor\", \"intent split\" der ya da /pseo-can",
+      "score": 96,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "seo"
+      ],
+      "license": "AGPL-3.0",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/popiliadam/platinum-seo-engine/cannibalization/"
+    },
+    "popiliadam/platinum-seo-engine/content-decay": {
+      "id": "popiliadam/platinum-seo-engine/content-decay",
+      "name": "content-decay",
+      "repo": "popiliadam/platinum-seo-engine",
+      "description": "Use when: kullanıcı \"içerik decay\", \"content decay\", \"tıklama düşen sayfalar\", \"ctr düştü\", \"90 gün öncesine göre azalma\", \"trafik kaybeden sayfalar\", \"decay analizi\", \"content_decay sheet yenile\" der ya da /pseo-content",
+      "score": 96,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "seo"
+      ],
+      "license": "AGPL-3.0",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/popiliadam/platinum-seo-engine/content-decay/"
+    },
+    "popiliadam/platinum-seo-engine/geo-analysis": {
+      "id": "popiliadam/platinum-seo-engine/geo-analysis",
+      "name": "geo-analysis",
+      "repo": "popiliadam/platinum-seo-engine",
+      "description": "Use when: kullanıcı \"geo analysis\", \"GEO\", \"AEO\", \"answer engine optimization\", \"generative engine optimization\", \"LLM mentions\", \"ChatGPT'de görünüyor muyum\", \"AI Overviews\", \"Perplexity citation\", \"AI search visibility",
+      "score": 96,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "ai-search-visibility"
+      ],
+      "license": "AGPL-3.0",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/popiliadam/platinum-seo-engine/geo-analysis/"
+    },
+    "popiliadam/platinum-seo-engine/gsc-pull": {
+      "id": "popiliadam/platinum-seo-engine/gsc-pull",
+      "name": "gsc-pull",
+      "repo": "popiliadam/platinum-seo-engine",
+      "description": "Use when: kullanıcı \"gsc çek\", \"search console verisi al\", \"gsc performance güncelle\", \"tıklanma gösterim delta\", \"son 28 gün GSC\", \"period delta\", \"gsc_performance sheet yenile\" der ya da /pseo-gsc-pull çağırır. Also us",
+      "score": 96,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "seo"
+      ],
+      "license": "AGPL-3.0",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/popiliadam/platinum-seo-engine/gsc-pull/"
+    },
+    "popiliadam/platinum-seo-engine/init-project": {
+      "id": "popiliadam/platinum-seo-engine/init-project",
+      "name": "init-project",
+      "repo": "popiliadam/platinum-seo-engine",
+      "description": "Use when: kullanıcı \"yeni proje\", \"init project\", \"bootstrap project\", \"{slug} kur\", \"{slug} ekle\", \"workspace bootstrap\", \"yeni proje aç\" der ya da /pseo-init çağırır. Also use when: pilot project workspace iskelet eksi",
+      "score": 96,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "AGPL-3.0",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/popiliadam/platinum-seo-engine/init-project/"
+    },
+    "popiliadam/platinum-seo-engine/portfolio-weekly-brief": {
+      "id": "popiliadam/platinum-seo-engine/portfolio-weekly-brief",
+      "name": "portfolio-weekly-brief",
+      "repo": "popiliadam/platinum-seo-engine",
+      "description": "Use when: kullanıcı \"haftalık portföy\", \"portfolio weekly\", \"tüm projeler haftalık\", \"haftalık brief\", \"weekly brief\", \"portföy haftalık raporu\", \"active_projects haftalık özet\" der ya da cadence.weekly_brief.day cron te",
+      "score": 96,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "AGPL-3.0",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/popiliadam/platinum-seo-engine/portfolio-weekly-brief/"
+    },
+    "popiliadam/platinum-seo-engine/quick-wins": {
+      "id": "popiliadam/platinum-seo-engine/quick-wins",
+      "name": "quick-wins",
+      "repo": "popiliadam/platinum-seo-engine",
+      "description": "Use when: kullanıcı \"quick win\", \"hızlı kazanım\", \"kolay yükselebilecek sayfalar\", \"low-hanging fruit\", \"pozisyon 11-20\", \"CTR düşük yüksek impression\" der ya da /pseo-quickwin çağırır. Also use when: aktif projenin GSC ",
+      "score": 96,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "seo"
+      ],
+      "license": "AGPL-3.0",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/popiliadam/platinum-seo-engine/quick-wins/"
+    },
+    "popiliadam/platinum-seo-engine/sf-import": {
+      "id": "popiliadam/platinum-seo-engine/sf-import",
+      "name": "sf-import",
+      "repo": "popiliadam/platinum-seo-engine",
+      "description": "Use when: kullanıcı \"screaming frog import\", \"SF csv yükle\", \"sf-export al\", \"site crawl ingest\", \"yeni SF batch geldi\" der ya da bir projenin sf-exports/{date}/raw/ dizinine yeni CSV'ler düştüğünde manager bu skill'i te",
+      "score": 96,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "seo"
+      ],
+      "license": "AGPL-3.0",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/popiliadam/platinum-seo-engine/sf-import/"
+    },
+    "popiliadam/platinum-seo-engine/weekly-summary": {
+      "id": "popiliadam/platinum-seo-engine/weekly-summary",
+      "name": "weekly-summary",
+      "repo": "popiliadam/platinum-seo-engine",
+      "description": "Use when: kullanıcı \"haftalık özet\", \"weekly summary\", \"geçen hafta\", \"bu haftaki delta\", \"haftalık rapor\", \"haftalık SEO özeti\", \"bu haftaki ne yapıldı\", \"haftalık task özeti\", \"weekly progress\", \"last week recap\" der y",
+      "score": 96,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [],
+      "license": "AGPL-3.0",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/popiliadam/platinum-seo-engine/weekly-summary/"
+    },
+    "popiliadam/platinum-seo-engine/whats-next": {
+      "id": "popiliadam/platinum-seo-engine/whats-next",
+      "name": "whats-next",
+      "repo": "popiliadam/platinum-seo-engine",
+      "description": "Use when: kullanıcı \"ne yapayım\", \"şimdi ne\", \"next step\", \"öncelikli işler\", \"what to work on\", \"where do I start\" der ya da UserPromptSubmit drift-router hook önerir. Also use when: yeni session açıldı, pending approva",
+      "score": 96,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "seo"
+      ],
+      "license": "AGPL-3.0",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/popiliadam/platinum-seo-engine/whats-next/"
+    },
     "praneybehl/llm-wiki-plugin/llm-wiki": {
       "id": "praneybehl/llm-wiki-plugin/llm-wiki",
       "name": "llm-wiki",
@@ -11475,22 +11490,6 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/qdrant/skills/#qdrant-performance-optimization"
-    },
-    "realjaymes/marketingagentskills/ad-creative": {
-      "id": "realjaymes/marketingagentskills/ad-creative",
-      "name": "ad-creative",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advertising platform. Also use when the user mentions 'ad copy variations,' 'ad",
-      "score": 87,
-      "grade": "B",
-      "category": "marketing-seo",
-      "topics": [
-        "ads",
-        "copywriting"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#ad-creative"
     },
     "realjaymes/marketingagentskills/agent-skill-builder": {
       "id": "realjaymes/marketingagentskills/agent-skill-builder",
@@ -11587,32 +11586,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#competitive-intelligence"
     },
-    "realjaymes/marketingagentskills/copy-anatomy": {
-      "id": "realjaymes/marketingagentskills/copy-anatomy",
-      "name": "copy-anatomy",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Reverse-engineers copy into reusable templates. Use when the user wants to 'analyze this copy,' 'create a template from this,' 'templatize this copy,' 'break down this copy,' or 'extract the framework from this.'",
-      "score": 93,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#copy-anatomy"
-    },
-    "realjaymes/marketingagentskills/customer-segments": {
-      "id": "realjaymes/marketingagentskills/customer-segments",
-      "name": "customer-segments",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Creates customer and user segment documents. Use when the user wants to 'segment customers,' 'customer segments,' 'user segments,' 'lifecycle segments,' or 'audience segmentation.'",
-      "score": 93,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#customer-segments"
-    },
     "realjaymes/marketingagentskills/domain-health": {
       "id": "realjaymes/marketingagentskills/domain-health",
       "name": "domain-health",
@@ -11642,73 +11615,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#experimentation"
-    },
-    "realjaymes/marketingagentskills/icp-persona": {
-      "id": "realjaymes/marketingagentskills/icp-persona",
-      "name": "icp-persona",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Generates ICP and persona documents. Use when the user wants to 'create an ICP,' 'build a persona,' 'buyer persona,' 'user persona,' 'ideal customer profile,' or 'customer segmentation.'",
-      "score": 94,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#icp-persona"
-    },
-    "realjaymes/marketingagentskills/landing-page": {
-      "id": "realjaymes/marketingagentskills/landing-page",
-      "name": "landing-page",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Creates landing page copy using modular section templates. Use when the user wants to 'write a homepage,' 'create landing page copy,' 'landing page sections,' or 'homepage template.'",
-      "score": 94,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [
-        "landing-pages"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#landing-page"
-    },
-    "realjaymes/marketingagentskills/lifecycle-marketing-campaigns": {
-      "id": "realjaymes/marketingagentskills/lifecycle-marketing-campaigns",
-      "name": "lifecycle-marketing-campaigns",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Creates lifecycle marketing campaign flows for SaaS, digital products, and service businesses. Use when the user wants to create 'email sequences,' 'drip campaigns,' 'onboarding flows,' 'upgrade campaigns,' 'retention ca",
-      "score": 94,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#lifecycle-marketing-campaigns"
-    },
-    "realjaymes/marketingagentskills/marketing-advantages": {
-      "id": "realjaymes/marketingagentskills/marketing-advantages",
-      "name": "marketing-advantages",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Identifies a product's marketing advantages and develops strategies to leverage them for growth. Use when the user wants to identify marketing advantages, asks 'what are my marketing advantages,' mentions PLG, virality, ",
-      "score": 93,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#marketing-advantages"
-    },
-    "realjaymes/marketingagentskills/marketing-product-ideas": {
-      "id": "realjaymes/marketingagentskills/marketing-product-ideas",
-      "name": "marketing-product-ideas",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "When the user needs marketing or product ideas grounded in behavioral principles and proven experiments. Use when the user mentions 'marketing ideas,' 'product ideas,' 'awareness experiments,' 'conversion experiments,' '",
-      "score": 94,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#marketing-product-ideas"
     },
     "realjaymes/marketingagentskills/n8n-automation": {
       "id": "realjaymes/marketingagentskills/n8n-automation",
@@ -11741,36 +11647,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#outbound-engine"
     },
-    "realjaymes/marketingagentskills/performance-marketing": {
-      "id": "realjaymes/marketingagentskills/performance-marketing",
-      "name": "performance-marketing",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Plans, reviews, and optimizes paid advertising campaigns across Google, Meta, LinkedIn, TikTok, YouTube, Reddit, X, Snapchat, and ChatGPT / AI answer engines. Use when the user mentions \"paid ads,\" \"performance marketing",
-      "score": 94,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [
-        "social-media",
-        "ads",
-        "youtube"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#performance-marketing"
-    },
-    "realjaymes/marketingagentskills/portfolio-positioning": {
-      "id": "realjaymes/marketingagentskills/portfolio-positioning",
-      "name": "portfolio-positioning",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Creates positioning, messaging, and brand architecture frameworks for multi-product companies. Use when the user wants to 'position a product suite,' 'multi-product positioning,' 'portfolio positioning,' 'brand architect",
-      "score": 94,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#portfolio-positioning"
-    },
     "realjaymes/marketingagentskills/press-release": {
       "id": "realjaymes/marketingagentskills/press-release",
       "name": "press-release",
@@ -11785,136 +11661,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#press-release"
-    },
-    "realjaymes/marketingagentskills/product-launch-gtm": {
-      "id": "realjaymes/marketingagentskills/product-launch-gtm",
-      "name": "product-launch-gtm",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Guides end-to-end product and feature launches with launch sizing, GTM channel selection, cross-team alignment, and post-launch review. Use when the user mentions 'product launch,' 'GTM plan,' 'launch sizing,' 'launch pr",
-      "score": 94,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [
-        "e2e-browser-testing"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#product-launch-gtm"
-    },
-    "realjaymes/marketingagentskills/product-marketing-metrics": {
-      "id": "realjaymes/marketingagentskills/product-marketing-metrics",
-      "name": "product-marketing-metrics",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Creates complete product marketing measurement frameworks. Use when the user wants to 'measure product marketing,' 'PMM metrics,' 'measurement framework,' 'north star metric,' 'marketing KPIs,' 'measurement plan,' or 'ho",
-      "score": 94,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [
-        "marketing-strategy"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#product-marketing-metrics"
-    },
-    "realjaymes/marketingagentskills/product-messaging": {
-      "id": "realjaymes/marketingagentskills/product-messaging",
-      "name": "product-messaging",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Creates complete messaging frameworks for products. Use when the user wants to 'create messaging,' 'messaging framework,' 'value proposition,' 'taglines,' 'elevator pitch,' or 'product messaging.'",
-      "score": 94,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#product-messaging"
-    },
-    "realjaymes/marketingagentskills/product-onboarding-activation": {
-      "id": "realjaymes/marketingagentskills/product-onboarding-activation",
-      "name": "product-onboarding-activation",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Designs complete onboarding, activation, retention, and expansion lifecycles for SaaS products. Use when the user mentions 'onboarding lifecycle,' 'activation strategy,' 'user onboarding,' 'time to value,' 'aha moment,' ",
-      "score": 93,
-      "grade": "A",
-      "category": "frontend-design",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#product-onboarding-activation"
-    },
-    "realjaymes/marketingagentskills/product-positioning": {
-      "id": "realjaymes/marketingagentskills/product-positioning",
-      "name": "product-positioning",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Creates complete positioning frameworks for products. Use when the user wants to 'position my product,' 'create positioning,' 'positioning framework,' 'competitive positioning,' 'how to differentiate,' or 'positioning st",
-      "score": 94,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#product-positioning"
-    },
-    "realjaymes/marketingagentskills/remotion": {
-      "id": "realjaymes/marketingagentskills/remotion",
-      "name": "remotion",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Remotion video creation in React - dynamic concept catalog for video briefs, cold audience optimization, and technical best practices",
-      "score": 85,
-      "grade": "B",
-      "category": "media-creative",
-      "topics": [
-        "animation-motion"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#remotion"
-    },
-    "realjaymes/marketingagentskills/saas-landing-pages": {
-      "id": "realjaymes/marketingagentskills/saas-landing-pages",
-      "name": "saas-landing-pages",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Creates complete SaaS landing page drafts using 7 framework templates. Use when the user wants to create a \"homepage,\" \"product page,\" \"pricing page,\" \"comparison page,\" \"integration page,\" \"use case page,\" or \"solution ",
-      "score": 94,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [
-        "landing-pages"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#saas-landing-pages"
-    },
-    "realjaymes/marketingagentskills/seo-audit": {
-      "id": "realjaymes/marketingagentskills/seo-audit",
-      "name": "seo-audit",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions \"SEO audit,\" \"technical SEO,\" \"why am I not ranking,\" \"SEO issues,\" \"on-page SEO,\" \"meta tags review,\" \"SEO heal",
-      "score": 87,
-      "grade": "B",
-      "category": "marketing-seo",
-      "topics": [
-        "seo"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#seo-audit"
-    },
-    "realjaymes/marketingagentskills/skill-to-prompt": {
-      "id": "realjaymes/marketingagentskills/skill-to-prompt",
-      "name": "skill-to-prompt",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Converts Claude skills into ChatGPT Project format (prompt instructions + 1 knowledge file as .docx). Use when user mentions \"convert to ChatGPT,\" \"ChatGPT project,\" \"export skill,\" \"GPT instructions,\" \"skill to prompt,\"",
-      "score": 94,
-      "grade": "A",
-      "category": "ai-agents-llm",
-      "topics": [
-        "prompt-generators",
-        "prompt-engineering"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#skill-to-prompt"
     },
     "realjaymes/marketingagentskills/storytelling-framework": {
       "id": "realjaymes/marketingagentskills/storytelling-framework",
@@ -11931,19 +11677,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#storytelling-framework"
-    },
-    "realjaymes/marketingagentskills/vibe-coding": {
-      "id": "realjaymes/marketingagentskills/vibe-coding",
-      "name": "vibe-coding",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Guides beginner-to-intermediate developers through web development, Claude Code skills creation, and AI-assisted coding workflows. Use when the user asks about \"vibe coding,\" \"learning to code,\" \"web development basics,\"",
-      "score": 94,
-      "grade": "A",
-      "category": "frontend-design",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#vibe-coding"
     },
     "remtion/agent-universe-mcp/agent-universe": {
       "id": "remtion/agent-universe-mcp/agent-universe",
@@ -12006,6 +11739,333 @@
       "license": "MIT",
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/resend/resend-skills/resend/"
+    },
+    "samber/cc-skills/chrome-extension": {
+      "id": "samber/cc-skills/chrome-extension",
+      "name": "chrome-extension",
+      "repo": "samber/cc-skills",
+      "description": "Build Chrome extensions with Manifest V3. Use this skill whenever the user mentions Chrome extension, browser extension, manifest.json, content script, service worker (in extension context), popup, side panel, chrome.run",
+      "score": 97,
+      "grade": "A",
+      "category": "developer-tools",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/chrome-extension/"
+    },
+    "samber/cc-skills/conventional-git": {
+      "id": "samber/cc-skills/conventional-git",
+      "name": "conventional-git",
+      "repo": "samber/cc-skills",
+      "description": "Conventional Commits v1.0.0 branch naming, worktree naming, and commit message standards for GitHub and GitLab projects. Use when creating branches, naming worktrees, writing commits, generating commit messages, reviewin",
+      "score": 93,
+      "grade": "A",
+      "category": "developer-tools",
+      "topics": [
+        "git-version-control",
+        "pull-requests"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/#conventional-git"
+    },
+    "samber/cc-skills/copywriting-cta": {
+      "id": "samber/cc-skills/copywriting-cta",
+      "name": "copywriting-cta",
+      "repo": "samber/cc-skills",
+      "description": "Designs end-of-article CTAs — copy, layout, placement, A/B test plan, accessibility — for blog posts, newsletters, and essays. Use whenever the user asks to write, review, or improve a CTA at the bottom of an article; me",
+      "score": 99,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "email",
+        "marketing-analytics",
+        "copywriting",
+        "blog-writing",
+        "newsletters"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/copywriting-cta/"
+    },
+    "samber/cc-skills/copywriting-hooks": {
+      "id": "samber/cc-skills/copywriting-hooks",
+      "name": "copywriting-hooks",
+      "repo": "samber/cc-skills",
+      "description": "Writes opening hooks and post titles for long-form articles in EN or FR — blog posts, Substack/Medium/dev.to, LinkedIn long-form, newsletters, essays. Trigger whenever the user asks for a hook, opening, lede, intro, firs",
+      "score": 97,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "email",
+        "social-media",
+        "copywriting",
+        "blog-writing",
+        "newsletters"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/copywriting-hooks/"
+    },
+    "samber/cc-skills/copywriting-prose-creator": {
+      "id": "samber/cc-skills/copywriting-prose-creator",
+      "name": "copywriting-prose-creator",
+      "repo": "samber/cc-skills",
+      "description": "Codifies how a person or brand writes — lexicon, syntax, rhythm, structure, signature moves — into a PROSE.md guide, independent of emotional tone. Builds from SOUL.md and TONE.md, ports a guide to another channel, or re",
+      "score": 97,
+      "grade": "A",
+      "category": "writing-content",
+      "topics": [
+        "copywriting",
+        "general-writing"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/copywriting-prose-creator/"
+    },
+    "samber/cc-skills/copywriting-tone-of-voice-creator": {
+      "id": "samber/cc-skills/copywriting-tone-of-voice-creator",
+      "name": "copywriting-tone-of-voice-creator",
+      "repo": "samber/cc-skills",
+      "description": "Builds a brand tone of voice guide (TONE.md) — voice attributes with do's/don'ts, NN/g positioning, tone modulation matrix, lexicon, channel rules — for downstream content skills to consume. Also ports an existing TONE.m",
+      "score": 97,
+      "grade": "A",
+      "category": "writing-content",
+      "topics": [
+        "branding",
+        "copywriting"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/copywriting-tone-of-voice-creator/"
+    },
+    "samber/cc-skills/crxjs": {
+      "id": "samber/cc-skills/crxjs",
+      "name": "crxjs",
+      "repo": "samber/cc-skills",
+      "description": "CRXJS Chrome extension development — true HMR for popup, options, content scripts, side panels, manifest-driven builds, dynamic content script imports (`?script`, `?script&module`), and `defineManifest` for type-safe man",
+      "score": 95,
+      "grade": "A",
+      "category": "developer-tools",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/#crxjs"
+    },
+    "samber/cc-skills/deep-research": {
+      "id": "samber/cc-skills/deep-research",
+      "name": "deep-research",
+      "repo": "samber/cc-skills",
+      "description": "Deep research on any topic — broad parallel web searches, multi-source validation, confidence tracking, and a cited Markdown report. Use whenever the deliverable is a thorough sourced report rather than a quick answer: '",
+      "score": 90,
+      "grade": "A",
+      "category": "science-research",
+      "topics": [
+        "research"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/#deep-research"
+    },
+    "samber/cc-skills/frontend-design-deslop": {
+      "id": "samber/cc-skills/frontend-design-deslop",
+      "name": "frontend-design-deslop",
+      "repo": "samber/cc-skills",
+      "description": "Designs distinctive, non-generic UI — typography, OKLCH color, design tokens (DESIGN.md), layout, components, motion, dark mode, accessibility — for landing pages, SaaS apps, dashboards, ecommerce, decks, docs, portfolio",
+      "score": 99,
+      "grade": "A",
+      "category": "frontend-design",
+      "topics": [
+        "design-systems",
+        "color-typography"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/frontend-design-deslop/"
+    },
+    "samber/cc-skills/humaniseur-fr": {
+      "id": "samber/cc-skills/humaniseur-fr",
+      "name": "humaniseur-fr",
+      "repo": "samber/cc-skills",
+      "description": "Remove AI-writing patterns from French text and inject voice and personality. Use when editing, reviewing, or rewriting French content that reads like ChatGPT or Claude output. Detects and fixes 38 patterns: AI vocabular",
+      "score": 89,
+      "grade": "B",
+      "category": "writing-content",
+      "topics": [
+        "ai-humanizer"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/#humaniseur-fr"
+    },
+    "samber/cc-skills/humanizer-en-asd-ste100": {
+      "id": "samber/cc-skills/humanizer-en-asd-ste100",
+      "name": "humanizer-en-asd-ste100",
+      "repo": "samber/cc-skills",
+      "description": "Write or rewrite English into ASD-STE100 Simplified Technical English and strip AI artifacts (decorative emojis, Markdown residue) from technical documentation — maintenance manuals, procedures, medical device instructio",
+      "score": 96,
+      "grade": "A",
+      "category": "writing-content",
+      "topics": [
+        "paraphrasing",
+        "ai-humanizer"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/humanizer-en-asd-ste100/"
+    },
+    "samber/cc-skills/influence-and-negotiation": {
+      "id": "samber/cc-skills/influence-and-negotiation",
+      "name": "influence-and-negotiation",
+      "repo": "samber/cc-skills",
+      "description": "Influence and negotiation toolkit for any interaction needing another person's agreement, even when the user never says 'negotiation'. Covers B2B sales, salary reviews and raise asks, collective bargaining and unions, ha",
+      "score": 96,
+      "grade": "A",
+      "category": "business-finance",
+      "topics": [
+        "sales"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/influence-and-negotiation/"
+    },
+    "samber/cc-skills/linkedin-ghostwriting": {
+      "id": "samber/cc-skills/linkedin-ghostwriting",
+      "name": "linkedin-ghostwriting",
+      "repo": "samber/cc-skills",
+      "description": "B2B LinkedIn ghostwriting — hooks, post structures, and copywriting frameworks for conversion-focused posts. Use when the user wants to write LinkedIn content, create ghostwritten posts, ghostwrite for a founder or execu",
+      "score": 97,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "social-media"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/linkedin-ghostwriting/"
+    },
+    "samber/cc-skills/press-release-writer": {
+      "id": "samber/cc-skills/press-release-writer",
+      "name": "press-release-writer",
+      "repo": "samber/cc-skills",
+      "description": "Write professional press releases for any occasion, media type, and region. Use when the user wants to write, draft, or improve a press release, communiqué de presse, media announcement, or news release — including produ",
+      "score": 99,
+      "grade": "A",
+      "category": "marketing-seo",
+      "topics": [
+        "press-releases"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/press-release-writer/"
+    },
+    "samber/cc-skills/promql-cli": {
+      "id": "samber/cc-skills/promql-cli",
+      "name": "promql-cli",
+      "repo": "samber/cc-skills",
+      "description": "CLI for querying Prometheus and PromQL-compatible engines (Thanos, Cortex, VictoriaMetrics, Grafana Mimir, Grafana Tempo...) — instant queries, range queries, metric discovery (metrics/labels/meta subcommands), output fo",
+      "score": 87,
+      "grade": "B",
+      "category": "devops-cloud",
+      "topics": [
+        "observability"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/#promql-cli"
+    },
+    "samber/cc-skills/site-launch-checklist": {
+      "id": "samber/cc-skills/site-launch-checklist",
+      "name": "site-launch-checklist",
+      "repo": "samber/cc-skills",
+      "description": "Pre-launch checklist for shipping a new website or web app. Scope: analytics (GA4, PostHog, Google Search Console, Ahrefs), DNS, TLS and backups, legal and CNIL/GDPR compliance, security headers, SEO and GEO (robots.txt,",
+      "score": 89,
+      "grade": "B",
+      "category": "marketing-seo",
+      "topics": [
+        "marketing-strategy"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/#site-launch-checklist"
+    },
+    "samber/cc-skills/skill-progressive-disclosure-design": {
+      "id": "samber/cc-skills/skill-progressive-disclosure-design",
+      "name": "skill-progressive-disclosure-design",
+      "repo": "samber/cc-skills",
+      "description": "Decide how to split skill content between SKILL.md and reference files for context efficiency and reliable triggering. Use this whenever creating a new Claude skill, refactoring an existing one, or when a SKILL.md is gro",
+      "score": 95,
+      "grade": "A",
+      "category": "ai-agents-llm",
+      "topics": [
+        "skill-authoring"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/#skill-progressive-disclosure-design"
+    },
+    "samber/cc-skills/snyk-agent-scan-compliance": {
+      "id": "samber/cc-skills/snyk-agent-scan-compliance",
+      "name": "snyk-agent-scan-compliance",
+      "repo": "samber/cc-skills",
+      "description": "Compliance expert for snyk-agent-scan — the agent skill file scanner — NOT for other Snyk CLI tools (snyk test, snyk code SAST, snyk iac, snyk container). Fixes alerts through content restructuring, never by suppressing ",
+      "score": 90,
+      "grade": "A",
+      "category": "security",
+      "topics": [
+        "legal",
+        "infrastructure-as-code",
+        "security-auditing",
+        "vulnerability-scanning"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/#snyk-agent-scan-compliance"
+    },
+    "samber/cc-skills/substack-ghostwriting": {
+      "id": "samber/cc-skills/substack-ghostwriting",
+      "name": "substack-ghostwriting",
+      "repo": "samber/cc-skills",
+      "description": "Write, optimize, and grow Substack content — newsletter issues (email-first) and web posts (web-first essays). Covers voice matching, Substack algorithm and Notes strategy, email formatting, SEO, growth tactics, and paid",
+      "score": 99,
+      "grade": "A",
+      "category": "writing-content",
+      "topics": [
+        "seo"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/substack-ghostwriting/"
+    },
+    "samber/cc-skills/technical-article-writer": {
+      "id": "samber/cc-skills/technical-article-writer",
+      "name": "technical-article-writer",
+      "repo": "samber/cc-skills",
+      "description": "Write technical articles and blog posts for developer audiences — tutorials, explainers, benchmarks, bug hunts, postmortems, and 'we rewrote it in X' posts — with title variants and developer-grade article structure. Use",
+      "score": 99,
+      "grade": "A",
+      "category": "writing-content",
+      "topics": [
+        "blog-writing"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/technical-article-writer/"
+    },
+    "samber/cc-skills/training-report": {
+      "id": "samber/cc-skills/training-report",
+      "name": "training-report",
+      "repo": "samber/cc-skills",
+      "description": "Produce a professional training/workshop report as a .docx file. Use this skill whenever the user mentions \"training report\", \"workshop report\", \"compte rendu\", \"compte rendu de formation\", \"formation report\", \"debriefin",
+      "score": 96,
+      "grade": "A",
+      "category": "documents-office",
+      "topics": [
+        "documents"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/samber/cc-skills/#training-report"
     },
     "sanity-io/agent-toolkit/sanity-best-practices": {
       "id": "sanity-io/agent-toolkit/sanity-best-practices",
@@ -12130,21 +12190,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/sergebulaev/linkedin-skills/linkedin-employee-advocacy/"
-    },
-    "sergebulaev/linkedin-skills/linkedin-post-writer": {
-      "id": "sergebulaev/linkedin-skills/linkedin-post-writer",
-      "name": "linkedin-post-writer",
-      "repo": "sergebulaev/linkedin-skills",
-      "description": "Draft a new LinkedIn post from scratch using one of 20 2026 hook formulas (anaphora, R.I.P., time-anchor, curiosity-gap, contrarian, controlled A/B, false-binary, and more) plus a founders-edition angle library, picked b",
-      "score": 95,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [
-        "social-media"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/sergebulaev/linkedin-skills/linkedin-post-writer/"
     },
     "sergebulaev/linkedin-skills/linkedin-profile-optimizer": {
       "id": "sergebulaev/linkedin-skills/linkedin-profile-optimizer",
@@ -12294,151 +12339,6 @@
       "listing": "https://suedeai.directory/supabase/agent-skills/supabase-postgres-best-practices/",
       "weekly_installs": 8401,
       "change_pct": -1
-    },
-    "taskade/skills/taskade-build-agent": {
-      "id": "taskade/skills/taskade-build-agent",
-      "name": "taskade-build-agent",
-      "repo": "taskade/skills",
-      "description": "Create, tune, test, share or delete a custom AI agent in Taskade. Load it before an agent goes public. Use when the user says \"make me an agent\", \"train an agent on my docs\", \"my agent gives wrong answers\" or \"embed my a",
-      "score": 96,
-      "grade": "A",
-      "category": "ai-agents-llm",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-build-agent"
-    },
-    "taskade/skills/taskade-build-app": {
-      "id": "taskade/skills/taskade-build-app",
-      "name": "taskade-build-app",
-      "repo": "taskade/skills",
-      "description": "Plan a new Taskade Genesis app, write its build request for Taskade EVE and check the build. Use when the user says \"build me an app\", \"a client portal\", \"a CRM\", \"a booking system\", \"a dashboard\" or \"make this prototype",
-      "score": 97,
-      "grade": "A",
-      "category": "data-databases",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-build-app"
-    },
-    "taskade/skills/taskade-check-app": {
-      "id": "taskade/skills/taskade-check-app",
-      "name": "taskade-check-app",
-      "repo": "taskade/skills",
-      "description": "Check the health of Taskade Genesis apps and get one table of pages, lists and automations, with the most urgent fix first. It only reads. Use when the user says \"is my app OK\", \"check my apps\", \"audit my app\" or \"is my ",
-      "score": 96,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-check-app"
-    },
-    "taskade/skills/taskade-clone-kit": {
-      "id": "taskade/skills/taskade-clone-kit",
-      "name": "taskade-clone-kit",
-      "repo": "taskade/skills",
-      "description": "Copy a Taskade app kit into the user's workspace and make it theirs (name and look, data, automations on), and check each step. Use when the user says \"clone this kit\", \"use this template\", \"make this app mine\" or \"I fou",
-      "score": 97,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-clone-kit"
-    },
-    "taskade/skills/taskade-fix-first-screen": {
-      "id": "taskade/skills/taskade-fix-first-screen",
-      "name": "taskade-fix-first-screen",
-      "repo": "taskade/skills",
-      "description": "Make the first screen of a Taskade Genesis app show its result on a phone, and prove it with screenshots. Use when the user says \"my app looks generic\", \"it looks AI-made\", \"it looks bad on my phone\", \"nobody clicks\" or ",
-      "score": 97,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-fix-first-screen"
-    },
-    "taskade/skills/taskade-fix-flows": {
-      "id": "taskade/skills/taskade-fix-flows",
-      "name": "taskade-fix-flows",
-      "repo": "taskade/skills",
-      "description": "Fix, change, turn on or turn off Taskade automations, each with a preview and the owner's yes. Load it before any change to an automation. Use when the user says \"my automation failed\", \"the email never arrived\" or \"paus",
-      "score": 96,
-      "grade": "A",
-      "category": "productivity-knowledge",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-fix-flows"
-    },
-    "taskade/skills/taskade-know-my-business": {
-      "id": "taskade/skills/taskade-know-my-business",
-      "name": "taskade-know-my-business",
-      "repo": "taskade/skills",
-      "description": "Write the user's business profile once as a Taskade project (offers, prices, customers, voice) from approved facts, so that later jobs and agents read it. Use when the user says \"know my business\", \"learn my business\" or",
-      "score": 96,
-      "grade": "A",
-      "category": "ai-agents-llm",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-know-my-business"
-    },
-    "taskade/skills/taskade-launch-app": {
-      "id": "taskade/skills/taskade-launch-app",
-      "name": "taskade-launch-app",
-      "repo": "taskade/skills",
-      "description": "Launch a Taskade Genesis app from one sentence and give its live link in one go. Copies a fitting kit, else Taskade EVE builds it. Use when the user says \"build me X and give me the link\", \"launch an app for my business\"",
-      "score": 96,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-launch-app"
-    },
-    "taskade/skills/taskade-markdown": {
-      "id": "taskade/skills/taskade-markdown",
-      "name": "taskade-markdown",
-      "repo": "taskade/skills",
-      "description": "Write a Markdown or CSV file that Taskade reads as a clean project. It needs no account. Use when the user asks for a checklist or outline \"for Taskade\", wants to move notes from another app into Taskade, or asks which M",
-      "score": 97,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-markdown"
-    },
-    "taskade/skills/taskade-publish-app": {
-      "id": "taskade/skills/taskade-publish-app",
-      "name": "taskade-publish-app",
-      "repo": "taskade/skills",
-      "description": "Release a Taskade Genesis app or a new kit version safely, with a backup first and a named way back. Use when the user says \"publish my app\", \"release a new version of my kit\", \"back up my app\", \"export my app\" or \"undo ",
-      "score": 96,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-publish-app"
-    },
-    "taskade/skills/taskade-repo-to-project": {
-      "id": "taskade/skills/taskade-repo-to-project",
-      "name": "taskade-repo-to-project",
-      "repo": "taskade/skills",
-      "description": "Turn the plan of a repo (PRD, roadmap, TODO comments, GitHub issues) into a Taskade project, and update it with no duplicates. Use when a developer says \"put this roadmap in Taskade\", \"turn the TODOs into tasks\" or \"sync",
-      "score": 96,
-      "grade": "A",
-      "category": "product-management",
-      "topics": [
-        "project-management"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/taskade/skills/#taskade-repo-to-project"
     },
     "taskade/skills/taskade-spreadsheet-to-app": {
       "id": "taskade/skills/taskade-spreadsheet-to-app",
@@ -13136,21 +13036,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/wondelai/skills/#lean-startup"
-    },
-    "wondelai/skills/obviously-awesome": {
-      "id": "wondelai/skills/obviously-awesome",
-      "name": "obviously-awesome",
-      "repo": "wondelai/skills",
-      "description": "Define product positioning by mapping competitive alternatives, unique attributes, and best-fit customers to the right market category. Use when the user mentions \"positioning\", \"competitive alternatives\", \"how to positi",
-      "score": 94,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [
-        "branding"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/wondelai/skills/#obviously-awesome"
     },
     "wondelai/skills/refactoring-patterns": {
       "id": "wondelai/skills/refactoring-patterns",

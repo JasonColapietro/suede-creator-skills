@@ -1,0 +1,1181 @@
+{
+  "schema_version": 1,
+  "repository": "popiliadam/platinum-seo-engine",
+  "listing_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d4aaf48f82f049748cf415b52a327f89",
+    "dataset_sha256": "75c3effce9e0ee5da09398e4d2ebd61167f957548f1e1b36495b5b22cf559124"
+  },
+  "listed_skill_count": 11,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "popiliadam/platinum-seo-engine/brand-onboarding",
+      "name": "brand-onboarding",
+      "description": "Use when: kullanıcı \"yeni proje\", \"brand onboarding\", \"proje bootstrap\", \"wizard çalıştır\", \"yeni site ekle\", \"project-config oluştur\" der ya da /pseo-brand-onboarding çağırır; brand_identity 20 + content_settings 14 + profile enum 5-value Süleyman input'u alarak project-config.schema 1.5 conformant staging output üretir. Also use when: workspace henüz yok (Phase 14 öncesi staging-only mode); domain DNS doğrulanması gerekiyor; profile heuristic suggest fallback istendi; init-project çalıştırılmadan önce config wizardı isteniyor. Do not use when: mevcut proje config update için (separate edit-config skill — gelecek phase); workspace var ve direkt project.config.json yazılacak (Phase 14+ behavior; init-project devreye giriyor); başka projenin config'i kopyalanacak (template-clone — gelecek phase).",
+      "category": "marketing-seo",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-10-19",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/skills/meta/brand-onboarding/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/brand-onboarding/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/brand-onboarding/",
+      "source_folder_url": "https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/meta/brand-onboarding",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/meta/brand-onboarding",
+        "publisher_setup_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/meta/brand-onboarding/SKILL.md"
+      }
+    },
+    {
+      "id": "popiliadam/platinum-seo-engine/cannibalization",
+      "name": "cannibalization",
+      "description": "Use when: kullanıcı \"cannibalization\", \"kannibalizasyon\", \"keyword conflict\", \"aynı keyword'e iki sayfa\", \"URL çakışması\", \"anahtar kelime çakışması\", \"iki sayfam aynı sorguya çıkıyor\", \"intent split\" der ya da /pseo-cannibalization çağırır. Also use when: aktif projenin GSC verisi mevcut; aynı sorguda ≥2 URL ranking ediyor; quick-win / content-decay ile birlikte triage; F-08 invariant kontrolünden sonra cannibalization sheet doldurulacak. Do not use when: tek sayfanın decay analizi (content-decay), pozisyon 11-20 fırsat taraması (quick-wins), tech audit (tech-audit), yeni içerik planı (new-content-plan) — ayrı discovery skill'leri. Master.xlsx yokken çağırma; init-project önce çalışmalı (DURUR #6).",
+      "category": "marketing-seo",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-10-19",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/skills/discovery/cannibalization/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/cannibalization/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/cannibalization/",
+      "source_folder_url": "https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/discovery/cannibalization",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/discovery/cannibalization",
+        "publisher_setup_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/discovery/cannibalization/SKILL.md"
+      }
+    },
+    {
+      "id": "popiliadam/platinum-seo-engine/content-decay",
+      "name": "content-decay",
+      "description": "Use when: kullanıcı \"içerik decay\", \"content decay\", \"tıklama düşen sayfalar\", \"ctr düştü\", \"90 gün öncesine göre azalma\", \"trafik kaybeden sayfalar\", \"decay analizi\", \"content_decay sheet yenile\" der ya da /pseo-content-decay çağırır. Also use when: aktif projenin GSC verisi master.xlsx'te mevcut (gsc-pull önce çalışmış); 90-günlük recent + previous pencere karşılaştırması yapılacak; pillar bazlı içerik decay haritası lazım; downstream content-improve / new-content-plan skill'leri bu listeyi tüketecek. Do not use when: quick-win opportunity scoring (quick-wins skill), GSC delta ingestion (gsc-pull skill), tek-URL audit (tech-audit skill), cannibalization analizi — ayrı discovery skill'leri. Master.xlsx yokken çağırma; init-project + gsc-pull önce çalışmalı (DURUR #6).",
+      "category": "marketing-seo",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-10-19",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/skills/discovery/content-decay/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/content-decay/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/content-decay/",
+      "source_folder_url": "https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/discovery/content-decay",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/discovery/content-decay",
+        "publisher_setup_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/discovery/content-decay/SKILL.md"
+      }
+    },
+    {
+      "id": "popiliadam/platinum-seo-engine/geo-analysis",
+      "name": "geo-analysis",
+      "description": "Use when: kullanıcı \"geo analysis\", \"GEO\", \"AEO\", \"answer engine optimization\", \"generative engine optimization\", \"LLM mentions\", \"ChatGPT'de görünüyor muyum\", \"AI Overviews\", \"Perplexity citation\", \"AI search visibility\", \"LLM'lerde markam geçiyor mu\" der ya da /pseo-geo-analysis çağırır. Also use when: aktif projenin keyword listesi config'te tanımlı; budget pre-flight PASS; project.config display_name (project_name) set; cross-source D-03 normalize hem cited_url hem serp_url üstünde uygulanır; LLM visibility (mentions across models) + SERP organic baseline cross-ref'lenip AEO_NEEDED/SERP_GAP/AEO_HEALTHY/ABSENT etiketi üretilir. Do not use when: tek-URL on-page audit (on-page-audit), keyword volume çekme (dfs-pull), GSC quick-wins (quick-wins), cannibalization analizi (cannibalization), competitor crawl (scrapling-ops) — ayrı skill'ler. project.config display_name yokken çağırma (DURUR #10); budget aşılmışsa fallback YASAK (DURUR #2).",
+      "category": "marketing-seo",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-10-19",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/skills/discovery/geo-analysis/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/geo-analysis/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/geo-analysis/",
+      "source_folder_url": "https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/discovery/geo-analysis",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/discovery/geo-analysis",
+        "publisher_setup_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/discovery/geo-analysis/SKILL.md"
+      }
+    },
+    {
+      "id": "popiliadam/platinum-seo-engine/gsc-pull",
+      "name": "gsc-pull",
+      "description": "Use when: kullanıcı \"gsc çek\", \"search console verisi al\", \"gsc performance güncelle\", \"tıklanma gösterim delta\", \"son 28 gün GSC\", \"period delta\", \"gsc_performance sheet yenile\" der ya da /pseo-gsc-pull çağırır. Also use when: aktif projenin master.xlsx'i mevcut; gsc_performance sheet'i güncellenmesi gerekiyor (recent vs previous window delta); F-08 invariant (quick_wins.url ⊆ (crawl_sitemap.url ∪ gsc_performance.url)) tetiklenmeden önce gsc_performance dolu olmalı; quick-wins / content-decay downstream skill'leri bu veriye bağımlı. Do not use when: quick-win opportunity scoring (quick-wins skill), content decay 90d analiz (content-decay skill), index inspection tek-URL audit (tech-audit skill) — ayrı ingestion / discovery skill'leri. Master.xlsx yokken çağırma; init-project önce çalışmalı (DURUR #6).",
+      "category": "marketing-seo",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-10-19",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/skills/ingestion/gsc-pull/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/gsc-pull/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/gsc-pull/",
+      "source_folder_url": "https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/ingestion/gsc-pull",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/ingestion/gsc-pull",
+        "publisher_setup_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/ingestion/gsc-pull/SKILL.md"
+      }
+    },
+    {
+      "id": "popiliadam/platinum-seo-engine/init-project",
+      "name": "init-project",
+      "description": "Use when: kullanıcı \"yeni proje\", \"init project\", \"bootstrap project\", \"{slug} kur\", \"{slug} ekle\", \"workspace bootstrap\", \"yeni proje aç\" der ya da /pseo-init çağırır. Also use when: pilot project workspace iskelet eksik (projects/{slug}/ yok ya da master.xlsx ve project.config.json mevcut değil); workspace- staging'de yeni bir slug ilk kez kuruluyor; idempotent re-bootstrap isteniyor (var olan master.xlsx KORUNUR, sadece config refresh). Do not use when: project zaten kurulmuş ve sadece veri ingest edilecek — sf-import, quick-wins veya başka discovery/ingestion skill kullan; mevcut master.xlsx'i schema-uyumsuz şekilde yeniden yaratmak gerekiyor — bu yıkıcı, init-project ASLA mevcut master.xlsx'e dokunmaz (F1 workbook policy + idempotency invariant).",
+      "category": "marketing-seo",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-10-19",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/skills/meta/init-project/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/init-project/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/init-project/",
+      "source_folder_url": "https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/meta/init-project",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/meta/init-project",
+        "publisher_setup_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/meta/init-project/SKILL.md"
+      }
+    },
+    {
+      "id": "popiliadam/platinum-seo-engine/portfolio-weekly-brief",
+      "name": "portfolio-weekly-brief",
+      "description": "Use when: kullanıcı \"haftalık portföy\", \"portfolio weekly\", \"tüm projeler haftalık\", \"haftalık brief\", \"weekly brief\", \"portföy haftalık raporu\", \"active_projects haftalık özet\" der ya da cadence.weekly_brief.day cron tetiklenir. Also use when: portfolio.config.json v1.1 mevcut + active_projects doldurulmuş; her proje için master.xlsx + _state/events.jsonl ulaşılabilir; haftalık 7 günlük delta + last_sync_at freshness rapor olarak istenir; tek bir slug değil PORTFÖY ÇAPINDA özet beklenir; READ-ONLY agregasyon yeterli (yazma kapsamı YOK). Do not use when: portfolio.config.json yokken (init-portfolio önce çalışmalı, DURUR PortfolioConfigSchemaError); tek proje weekly istenirse (weekly-summary skill'ine yönlendir, bu skill PORTFÖY scope); aylık dökümle karıştırma (monthly-report skill'i ayrı); master.xlsx writer çağrısı isteniyorsa (FORBIDDEN — bu skill 100% READ-ONLY, hiçbir master_task hücresine yazmaz).",
+      "category": "marketing-seo",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-10-19",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/skills/reporting/portfolio-weekly-brief/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/portfolio-weekly-brief/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/portfolio-weekly-brief/",
+      "source_folder_url": "https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/reporting/portfolio-weekly-brief",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/reporting/portfolio-weekly-brief",
+        "publisher_setup_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/reporting/portfolio-weekly-brief/SKILL.md"
+      }
+    },
+    {
+      "id": "popiliadam/platinum-seo-engine/quick-wins",
+      "name": "quick-wins",
+      "description": "Use when: kullanıcı \"quick win\", \"hızlı kazanım\", \"kolay yükselebilecek sayfalar\", \"low-hanging fruit\", \"pozisyon 11-20\", \"CTR düşük yüksek impression\" der ya da /pseo-quickwin çağırır. Also use when: aktif projenin GSC verisi master.xlsx'te mevcut; opportunity scoring yapılacak; kullanıcı sıralamada yükselebilecek fırsatlar arıyor. Do not use when: yeni içerik planı (new-content-plan), içerik decay (content-decay), tech audit (tech-audit), cannibalization analizi gerekiyor — ayrı discovery skill'leri.",
+      "category": "marketing-seo",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-10-19",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/skills/discovery/quick-wins/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/quick-wins/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/quick-wins/",
+      "source_folder_url": "https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/discovery/quick-wins",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/discovery/quick-wins",
+        "publisher_setup_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/discovery/quick-wins/SKILL.md"
+      }
+    },
+    {
+      "id": "popiliadam/platinum-seo-engine/sf-import",
+      "name": "sf-import",
+      "description": "Use when: kullanıcı \"screaming frog import\", \"SF csv yükle\", \"sf-export al\", \"site crawl ingest\", \"yeni SF batch geldi\" der ya da bir projenin sf-exports/{date}/raw/ dizinine yeni CSV'ler düştüğünde manager bu skill'i tetikler. Master.xlsx'in 6 SF-türevi sheet'ine (crawl_sitemap, redirect_404, schema, on_page_audit, tech_seo, robots_txt) atomic write yapar; raw CSV'leri inbox/sf/ altına envelope-li JSON olarak persist eder. Also use when: pilot project sf-exports/{export_date}/raw/ dizini hazır; Tier 1 14/14 zorunlu rapor mevcut; Tier 2 search_console_all eksik AMBER warning üretilmesi gerek; sf_imported provenance event yazılacak. (Opsiyonel mcp__gsc__list_sitemaps sitemap cross-check Phase-X'e ertelendi — core ingest GSC'siz, sadece disk CSV'leriyle çalışır.) Do not use when: GSC (gsc-pull), DataForSEO (dfs-pull), Scrapling (scrapling-ops) verisi geliyor — ayrı ingestion skill'leri. Master.xlsx yokken çağırma; init-project önce çalışmalı (DURUR #6). Tier 1 < 14 ise FAIL et, fallback YASAK (DURUR #2).",
+      "category": "marketing-seo",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-10-19",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/skills/ingestion/sf-import/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/sf-import/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/sf-import/",
+      "source_folder_url": "https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/ingestion/sf-import",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/ingestion/sf-import",
+        "publisher_setup_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/ingestion/sf-import/SKILL.md"
+      }
+    },
+    {
+      "id": "popiliadam/platinum-seo-engine/weekly-summary",
+      "name": "weekly-summary",
+      "description": "Use when: kullanıcı \"haftalık özet\", \"weekly summary\", \"geçen hafta\", \"bu haftaki delta\", \"haftalık rapor\", \"haftalık SEO özeti\", \"bu haftaki ne yapıldı\", \"haftalık task özeti\", \"weekly progress\", \"last week recap\" der ya da haftalık rapor ister. Also use when: Phase 7+8 master writer skill'leri haftalık şekilde çalışmış; master_task SSoT son 7 günde güncellenmiş; cron tetiği her Pazartesi sabah haftalık özet rapor üretmek isterse; portföy brief'i veya monthly-report'a girdi olacak haftalık snapshot lazım. Do not use when: master.xlsx yokken (init-project önce çalışmalı — WorkbookMissingError); master_task hiç yazılmamış (önce master-task-sync veya bir Phase 7/8 master writer); aylık dilim rapor isteniyor (monthly-report kullan); portföy seviyesinde multi-project özet isteniyor (portfolio-overview / portfolio-weekly-brief kullan); ham GSC delta gerekiyor (monthly-report scope; weekly-summary LOCAL aggregation).",
+      "category": "marketing-seo",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-10-19",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/skills/reporting/weekly-summary/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/weekly-summary/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/weekly-summary/",
+      "source_folder_url": "https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/reporting/weekly-summary",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/reporting/weekly-summary",
+        "publisher_setup_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/reporting/weekly-summary/SKILL.md"
+      }
+    },
+    {
+      "id": "popiliadam/platinum-seo-engine/whats-next",
+      "name": "whats-next",
+      "description": "Use when: kullanıcı \"ne yapayım\", \"şimdi ne\", \"next step\", \"öncelikli işler\", \"what to work on\", \"where do I start\" der ya da UserPromptSubmit drift-router hook önerir. Also use when: yeni session açıldı, pending approval check gerek, decay/quick-wins prioritization istendi, tüm projeleri tarayıp en acil iş seçilecek. Do not use when: spesifik skill direkt çağrıldı (init-project, sf-import, quick-wins, drift-check) — whats-next router skill'dir, başka skill'leri SUGGEST eder, çağırmaz; advisory-only.",
+      "category": "marketing-seo",
+      "license": "AGPL-3.0",
+      "license_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-10-19",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/skills/meta/whats-next/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/whats-next/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/whats-next/",
+      "source_folder_url": "https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/meta/whats-next",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/popiliadam/platinum-seo-engine/tree/main/skills/meta/whats-next",
+        "publisher_setup_url": "https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/meta/whats-next/SKILL.md"
+      }
+    }
+  ]
+}

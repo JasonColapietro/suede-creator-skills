@@ -4,7 +4,7 @@ By [Jason Colapietro](https://suedeai.ai/founder), Founder and CEO of Suede.
 
 Reviewed from the directory snapshot of October 22, 2026.
 
-**Short answer:** the highest-graded Claude skill in the directory is `go-api-design` from eduardo-sl/go-agent-skills, at a score of 99 on the 0 to 99 scale. The top 25 below are ranked by Suede Skill Check score, 0 to 99, across 3,971 third-party skills from 186 repositories. Claude Code, Codex and Cursor read the same Agent Skills format, so each pick installs from its source repository with one command.
+**Short answer:** the highest-graded Claude skill in the directory is `go-api-design` from eduardo-sl/go-agent-skills, at a score of 99 on the 0 to 99 scale. The top 25 below are ranked by Suede Skill Check score, 0 to 99, across 4,008 third-party skills from 190 repositories. Claude Code, Codex and Cursor read the same Agent Skills format, so each pick installs from its source repository with one command.
 
 ## What are the best Claude skills right now?
 
@@ -52,6 +52,7 @@ The highest-scoring skill in each of the directory's 16 categories, so you can s
 | [go-api-design](https://skills.suedeai.ai/directory/eduardo-sl/go-agent-skills/go-api-design/) | Developer Tools and Frameworks | eduardo-sl/go-agent-skills | 99 · A |
 | [go-build-release](https://skills.suedeai.ai/directory/eduardo-sl/go-agent-skills/go-build-release/) | DevOps and Cloud | eduardo-sl/go-agent-skills | 99 · A |
 | [auteur](https://skills.suedeai.ai/directory/agiwhitelist/auteur/auteur/) | Frontend and Design | agiwhitelist/auteur | 99 · A |
+| [copywriting-cta](https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-cta/) | Marketing and SEO | samber/cc-skills | 99 · A |
 | [go-test-quality](https://skills.suedeai.ai/directory/eduardo-sl/go-agent-skills/go-test-quality/) | Testing and QA | eduardo-sl/go-agent-skills | 99 · A |
 | [go-documentation](https://skills.suedeai.ai/directory/eduardo-sl/go-agent-skills/go-documentation/) | Writing and Editing | eduardo-sl/go-agent-skills | 99 · A |
 | [iso-standards-readiness](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/iso-standards-readiness/) | Business, Sales and Finance | K-Dense-AI/claude-scientific-skills | 98 · A |
@@ -61,11 +62,10 @@ The highest-scoring skill in each of the directory's 16 categories, so you can s
 | [hypogenic](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/hypogenic/) | Science and Research | K-Dense-AI/claude-scientific-skills | 98 · A |
 | [assuredworkloads-environment-assessor](https://skills.suedeai.ai/directory/google/skills/assuredworkloads-environment-assessor/) | Security | google/skills | 98 · A |
 | [generate-image](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/generate-image/) | Video, Image, Audio and Creative | K-Dense-AI/claude-scientific-skills | 98 · A |
-| [site-architecture](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/site-architecture/) | Marketing and SEO | coreyhaines31/marketingskills | 97 · A |
 
 ## How are the best Claude skills ranked?
 
-Every listed skill gets a [Suede Skill Check score](https://skills.suedeai.ai/directory/methodology/) from 0 to 99. The score adds points for passing the structural checks, a clear trigger description, a stated boundary, instruction depth, bundled references and scripts, recent commits, citations from curated lists, and declared tool permissions. A is 90 to 99, B is 80 to 89, C is 70 to 79 and D is below 70. In this snapshot 2,410 of 3,971 third-party skills earn an A.
+Every listed skill gets a [Suede Skill Check score](https://skills.suedeai.ai/directory/methodology/) from 0 to 99. The score adds points for passing the structural checks, a clear trigger description, a stated boundary, instruction depth, bundled references and scripts, recent commits, citations from curated lists, and declared tool permissions. A is 90 to 99, B is 80 to 89, C is 70 to 79 and D is below 70. In this snapshot 2,443 of 4,008 third-party skills earn an A.
 
 The score measures the evidence in the skill's published files. It does not measure how a skill performs in your project, so read each SKILL.md and check which outside services it calls before you install it.
 
@@ -103,7 +103,7 @@ The directory re-reads its sources on each refresh and recomputes scores from th
 
 ## Quotable facts
 
-- The directory lists 3,971 third-party skills from 186 repositories (snapshot of October 22, 2026).
-- Grades across those skills: 2,410 A, 1,520 B, 41 C and 0 D.
+- The directory lists 4,008 third-party skills from 190 repositories (snapshot of October 22, 2026).
+- Grades across those skills: 2,443 A, 1,524 B, 41 C and 0 D.
 - The highest-scoring skill is `go-api-design` with a score of 99 on the 0 to 99 scale.
 - 25 of the top 25 skills list an open license.
