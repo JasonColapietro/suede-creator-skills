@@ -235,3 +235,11 @@ test('search results show a shield only for scores of 80–99 and sort by score 
 
 // Growth surfaces extend the directory discovery contract.
 import './test_directory_growth.mjs';
+
+test("plugin demo buttons use the listing's own label", () => {
+  const html = fs.readFileSync(new URL("../docs/directory/plugins/index.html", import.meta.url), "utf8");
+  const entry = (id) => html.split(`<article class="kind-entry" id="${id}">`)[1]?.split("</article>")[0] ?? "";
+  assert.match(entry("open-web-foundations"), />Run the demo<\/a>/);
+  assert.match(entry("open-web-foundations"), /npx skills add JasonColapietro\/open-geo --skill open-web-foundations/);
+  assert.match(entry("open-geo"), />Open the audit quickstart<\/a>/);
+});
