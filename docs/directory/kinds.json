@@ -150,6 +150,17 @@
      "license": "MIT"
     },
     {
+     "id": "open-web-foundations",
+     "name": "The Open Web Foundation",
+     "repo": "JasonColapietro/open-geo",
+     "url": "https://github.com/JasonColapietro/open-geo/tree/main/skills/open-web-foundations",
+     "publisher": "Suede",
+     "official": false,
+     "summary": "Vibe code anything. Ship it properly. Suede’s open-source skill scans a site for the foundations AI builders skip, from indexing and structured data to security headers and tests. Your coding agent then repairs the gaps with recipes for your framework and scores the site before and after.",
+     "install": "npx skills add JasonColapietro/open-geo --skill open-web-foundations",
+     "license": "MIT"
+    },
+    {
      "id": "mattpocock-skills",
      "name": "mattpocock/skills",
      "repo": "mattpocock/skills",

@@ -4807,7 +4807,7 @@ function renderKind(k) {
             <div><h3><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.name)}</a></h3><p class="kind-meta">${esc(e.repo || new URL(e.url).hostname)}${e.license ? ` &middot; ${esc(e.license)}` : ""}</p><p>${esc(e.summary)}</p></div>
             <div class="kind-side"><span class="status-chip${e.official ? " is-official" : ""}">${e.official ? "Official publisher" : "Community"}</span><span>Listed, not graded</span>${e.repo ? `<a href="https://github.com/${esc(e.repo)}" target="_blank" rel="noopener">GitHub</a>` : ""}</div>${e.demo ? `
             <figure class="kind-demo"><img src="${esc(rel(here, e.demo.image))}" alt="${esc(e.demo.alt)}" width="880" height="880" loading="lazy" decoding="async"><figcaption>${esc(e.demo.caption)}</figcaption></figure>
-            <div class="kind-links"><a class="button" href="${esc(e.demo.quickstart)}">Open the audit quickstart</a></div>` : ""}
+            <div class="kind-links"><a class="button" href="${esc(e.demo.quickstart)}">${esc(e.demo.button || "Open the audit quickstart")}</a></div>` : ""}
 ${e.install ? `            <pre><code>${esc(e.install)}</code></pre>` : ""}
           </article>`;
   const mcpFeatured = k.id === "mcp-servers" ? [...EDITORIAL.projects, ...MEMBERS].filter((x) => /mcp/i.test(`${x.kind || ""} ${x.repo}`)) : [];

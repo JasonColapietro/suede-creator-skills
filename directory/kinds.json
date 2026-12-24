@@ -252,6 +252,29 @@
               ]
             },
             {
+              "id": "open-web-foundations",
+              "name": "The Open Web Foundation",
+              "repo": "JasonColapietro/open-geo",
+              "url": "https://github.com/JasonColapietro/open-geo/tree/main/skills/open-web-foundations",
+              "publisher": "Suede",
+              "official": false,
+              "license": "MIT",
+              "summary": "Vibe code anything. Ship it properly. Suede’s open-source skill scans a site for the foundations AI builders skip, from indexing and structured data to security headers and tests. Your coding agent then repairs the gaps with recipes for your framework and scores the site before and after.",
+              "install": "npx skills add JasonColapietro/open-geo --skill open-web-foundations",
+              "demo": {
+                "quickstart": "https://github.com/JasonColapietro/open-geo#vibe-code-anything-ship-it-properly",
+                "button": "Run the demo",
+                "image": "assets/featured-artwork/open-web-foundations.webp",
+                "alt": "The Open Web Foundation report for a demo guitar repair site. The score rose from 28 to 100 after twelve fixes.",
+                "caption": "A demo guitar repair site started at 28 out of 100, hidden from Google by a leftover noindex tag. Twelve fixes later, it scored 100 on the same 15 checks."
+              },
+              "tags": [
+                "seo",
+                "geo",
+                "website"
+              ]
+            },
+            {
               "id": "mattpocock-skills",
               "name": "mattpocock/skills",
               "repo": "mattpocock/skills",
