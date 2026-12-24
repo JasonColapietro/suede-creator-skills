@@ -6,7 +6,7 @@
 
 Skills that help an agent build, steer and evaluate other AI systems: prompt and context engineering, MCP servers, evals, subagent workflows, and model training and inference. Each one ships as a SKILL.md folder your agent loads only when the task calls for it.
 
-**617 accepted skills · 76 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**619 accepted skills · 78 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=ai-agents-llm&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -27,6 +27,7 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - [avelikiy/great\_cto](#avelikiy--great-cto)
 - [aws/agent-toolkit-for-aws](#aws--agent-toolkit-for-aws)
 - [browserbase/skills](#browserbase--skills)
+- [buildermethods/bm-skills](#buildermethods--bm-skills)
 - [cloudflare/skills](#cloudflare--skills)
 - [composiohq/skills](#composiohq--skills)
 - [Continuum-AI-Corp/OrcaReplay](#continuum-ai-corp--orcareplay)
@@ -76,6 +77,7 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - [remtion/agent-universe-mcp](#remtion--agent-universe-mcp)
 - [replicate/skills](#replicate--skills)
 - [resend/resend-skills](#resend--resend-skills)
+- [samber/cc-skills](#samber--cc-skills)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
 - [serpapi/skills](#serpapi--skills)
 - [skillsforbots/grok-bot-skills](#skillsforbots--grok-bot-skills)
@@ -209,6 +211,14 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 - **92/100 · A** · [optimize-agent-prompt](https://github.com/browserbase/skills/blob/main/skills/optimize-agent-prompt/SKILL.md): Builds and improves Browserbase Agent API demos by running a fixed task, collecting logs, scoring results, revising one system-prompt heuristic, and confirming convergence. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/optimize-agent-prompt/)
 - **92/100 · A** · [webmcp-gen](https://github.com/browserbase/skills/blob/main/skills/webmcp-gen/SKILL.md): Create, compile, and validate site-specific WebMCP init scripts from a target URL and desired tool capability. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/#webmcp-gen)
 - **91/100 · A** · [safe-browser](https://github.com/browserbase/skills/blob/main/skills/safe-browser/SKILL.md): Builds constrained-browser agents whose safe\_browser tool enforces a domain allowlist, so an agent can browse without raw browser, shell, or CDP access. [Suede](https://skills.suedeai.ai/directory/browserbase/skills/safe-browser/)
+
+<a id="buildermethods--bm-skills"></a>
+
+## buildermethods/bm-skills
+
+[Repository](https://github.com/buildermethods/bm-skills) · Publisher: [buildermethods](https://github.com/buildermethods) · [Suede listing](https://skills.suedeai.ai/directory/buildermethods/bm-skills/)
+
+- **94/100 · A** · [bm-skill-builder](https://github.com/buildermethods/bm-skills/blob/main/skills/bm-skill-builder/SKILL.md): Interviews you about a repeatable process, builds it into an agent skill against a conventions checklist, then checks it with a real run. [Suede](https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-skill-builder/)
 
 <a id="cloudflare--skills"></a>
 
@@ -1083,6 +1093,14 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 [Repository](https://github.com/resend/resend-skills) · Publisher: [resend](https://github.com/resend) · [Suede listing](https://skills.suedeai.ai/directory/resend/resend-skills/)
 
 - **94/100 · A** · [agent-email-inbox](https://github.com/resend/resend-skills/blob/main/skills/agent-email-inbox/SKILL.md): Guides building email-triggered systems like AI agent inboxes, using sender allowlists, content filtering, and sandboxed processing to keep untrusted email from controlling the system. [Suede](https://skills.suedeai.ai/directory/resend/resend-skills/agent-email-inbox/)
+
+<a id="samber--cc-skills"></a>
+
+## samber/cc-skills
+
+[Repository](https://github.com/samber/cc-skills) · Publisher: [samber](https://github.com/samber) · [Suede listing](https://skills.suedeai.ai/directory/samber/cc-skills/)
+
+- **95/100 · A** · [skill-progressive-disclosure-design](https://github.com/samber/cc-skills/blob/main/skills/skill-progressive-disclosure-design/SKILL.md): Decide how to split skill content between SKILL.md and reference files for context efficiency and reliable triggering. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#skill-progressive-disclosure-design)
 
 <a id="sanjay3290--ai-skills"></a>
 

@@ -6,7 +6,266 @@
     <atom:link href="https://suedeai.directory/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New agent skill listings and guides from the Suede Skills Directory, a graded index of public Agent Skills for Claude Code, Codex and Cursor.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>New listing: bm-design-system from buildermethods/bm-skills</title>
+      <link>https://suedeai.directory/buildermethods/bm-skills/#bm-design-system</link>
+      <guid isPermaLink="true">https://suedeai.directory/buildermethods/bm-skills/#bm-design-system</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Guides you through creating and implementing a design system for your application. Suede Skill Check: 85/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: bm-favicon-creator from buildermethods/bm-skills</title>
+      <link>https://suedeai.directory/buildermethods/bm-skills/bm-favicon-creator/</link>
+      <guid isPermaLink="true">https://suedeai.directory/buildermethods/bm-skills/bm-favicon-creator/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Generates a complete favicon set from a Lucide icon or your own SVG in your chosen colors, then adds the favicon tags to your layout. Suede Skill Check: 91/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: bm-prd-creator from buildermethods/bm-skills</title>
+      <link>https://suedeai.directory/buildermethods/bm-skills/bm-prd-creator/</link>
+      <guid isPermaLink="true">https://suedeai.directory/buildermethods/bm-skills/bm-prd-creator/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Interviews you about an app idea and writes a product requirements document plus a milestone prompt for each stage a coding agent will build. Suede Skill Check: 91/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: bm-skill-builder from buildermethods/bm-skills</title>
+      <link>https://suedeai.directory/buildermethods/bm-skills/bm-skill-builder/</link>
+      <guid isPermaLink="true">https://suedeai.directory/buildermethods/bm-skills/bm-skill-builder/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Interviews you about a repeatable process, builds it into an agent skill against a conventions checklist, then checks it with a real run. Suede Skill Check: 94/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: brand-onboarding from popiliadam/platinum-seo-engine</title>
+      <link>https://suedeai.directory/popiliadam/platinum-seo-engine/brand-onboarding/</link>
+      <guid isPermaLink="true">https://suedeai.directory/popiliadam/platinum-seo-engine/brand-onboarding/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Walks through brand identity, content settings and site profile for a new SEO project, then writes a schema-checked configuration file for approval. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: cannibalization from popiliadam/platinum-seo-engine</title>
+      <link>https://suedeai.directory/popiliadam/platinum-seo-engine/cannibalization/</link>
+      <guid isPermaLink="true">https://suedeai.directory/popiliadam/platinum-seo-engine/cannibalization/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Finds search queries where two or more pages of the same site compete, using Search Console data, and records each conflict for triage. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: chrome-extension from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/chrome-extension/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/chrome-extension/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Builds Chrome extensions on Manifest V3, from choosing the right context for each job to messaging, storage, permissions and Web Store publishing. Suede Skill Check: 97/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: content-decay from popiliadam/platinum-seo-engine</title>
+      <link>https://suedeai.directory/popiliadam/platinum-seo-engine/content-decay/</link>
+      <guid isPermaLink="true">https://suedeai.directory/popiliadam/platinum-seo-engine/content-decay/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Compares two 90-day Search Console windows to find pages losing clicks, so an editor can choose what to refresh first. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: conventional-git from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/#conventional-git</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/#conventional-git</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Conventional Commits v1.0.0 branch naming, worktree naming, and commit message standards for GitHub and GitLab projects. Use when creating branches, naming worktrees, writing commits, generating… Suede Skill Check: 93/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: copywriting-cta from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/copywriting-cta/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/copywriting-cta/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Designs the call to action at the end of an article or newsletter: copy, layout, placement, accessibility and an A/B test plan. Suede Skill Check: 99/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: copywriting-hooks from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/copywriting-hooks/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/copywriting-hooks/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Writes opening hooks and titles for articles, newsletters and long LinkedIn posts in English or French from a catalog of 18 hook types. Suede Skill Check: 97/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: copywriting-prose-creator from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/copywriting-prose-creator/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/copywriting-prose-creator/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Turns the way a person or brand writes into a PROSE.md guide covering vocabulary, syntax, rhythm, structure and signature moves. Suede Skill Check: 97/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: copywriting-tone-of-voice-creator from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/copywriting-tone-of-voice-creator/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/copywriting-tone-of-voice-creator/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Builds a TONE.md brand voice guide with attributes, dos and don&apos;ts, a tone matrix and channel rules that other content skills can read. Suede Skill Check: 97/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: crxjs from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/#crxjs</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/#crxjs</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CRXJS Chrome extension development, true HMR for popup, options, content scripts, side panels, manifest-driven builds, dynamic content script imports (`?script`, `?script&amp;module`), and… Suede Skill Check: 95/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: deep-research from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/#deep-research</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/#deep-research</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Deep research on any topic, broad parallel web searches, multi-source validation, confidence tracking, and a cited Markdown report. Use whenever the deliverable is a thorough sourced report rather… Suede Skill Check: 90/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: frontend-design-deslop from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/frontend-design-deslop/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/frontend-design-deslop/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Gives a web interface its own look by setting strategy, typography, color and design tokens before any code, then auditing the result. Suede Skill Check: 99/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: geo-analysis from popiliadam/platinum-seo-engine</title>
+      <link>https://suedeai.directory/popiliadam/platinum-seo-engine/geo-analysis/</link>
+      <guid isPermaLink="true">https://suedeai.directory/popiliadam/platinum-seo-engine/geo-analysis/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Checks how often AI models mention or cite a brand for its keywords, compares that with organic rankings, and labels each gap with a next action. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: gsc-pull from popiliadam/platinum-seo-engine</title>
+      <link>https://suedeai.directory/popiliadam/platinum-seo-engine/gsc-pull/</link>
+      <guid isPermaLink="true">https://suedeai.directory/popiliadam/platinum-seo-engine/gsc-pull/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Pulls Search Console performance into the project workbook with recent and previous period deltas for clicks, impressions and position. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: humaniseur-fr from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/#humaniseur-fr</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/#humaniseur-fr</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Remove AI-writing patterns from French text and inject voice and personality. Use when editing, reviewing, or rewriting French content that reads like ChatGPT or Claude output. Detects and fixes 38… Suede Skill Check: 89/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: humanizer-en-asd-ste100 from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/humanizer-en-asd-ste100/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/humanizer-en-asd-ste100/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rewrites technical English into ASD-STE100 Simplified Technical English and strips leftover AI formatting from manuals and procedures. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: influence-and-negotiation from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/influence-and-negotiation/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/influence-and-negotiation/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Prepares negotiations and difficult messages, from sales and salary talks to pushback on scope, with a clear line between influence and manipulation. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: init-project from popiliadam/platinum-seo-engine</title>
+      <link>https://suedeai.directory/popiliadam/platinum-seo-engine/init-project/</link>
+      <guid isPermaLink="true">https://suedeai.directory/popiliadam/platinum-seo-engine/init-project/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Creates the workspace for a new site: project configuration, master workbook, event log and portfolio entry. An existing workbook stays untouched. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: linkedin-ghostwriting from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/linkedin-ghostwriting/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/linkedin-ghostwriting/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Turns a story, result or insight into a B2B LinkedIn post with a hook, a structure and a finished draft for the person to publish. Suede Skill Check: 97/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: openhop from naorsabag/openhop</title>
+      <link>https://suedeai.directory/naorsabag/openhop/openhop/</link>
+      <guid isPermaLink="true">https://suedeai.directory/naorsabag/openhop/openhop/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Turns a question about how a system works into an interactive diagram you step through hop by hop, drawn from compact YAML on your own machine. Suede Skill Check: 94/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: portfolio-weekly-brief from popiliadam/platinum-seo-engine</title>
+      <link>https://suedeai.directory/popiliadam/platinum-seo-engine/portfolio-weekly-brief/</link>
+      <guid isPermaLink="true">https://suedeai.directory/popiliadam/platinum-seo-engine/portfolio-weekly-brief/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rolls the last seven days of every active site into one read-only portfolio brief, with a freshness flag for each data source. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: press-release-writer from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/press-release-writer/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/press-release-writer/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Drafts press releases for launches, funding, hires, events and crises, adapted to the media target and regional conventions. Suede Skill Check: 99/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: promql-cli from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/#promql-cli</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/#promql-cli</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CLI for querying Prometheus and PromQL-compatible engines (Thanos, Cortex, VictoriaMetrics, Grafana Mimir, Grafana Tempo...), instant queries, range queries, metric discovery (metrics/labels/meta… Suede Skill Check: 87/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: quick-wins from popiliadam/platinum-seo-engine</title>
+      <link>https://suedeai.directory/popiliadam/platinum-seo-engine/quick-wins/</link>
+      <guid isPermaLink="true">https://suedeai.directory/popiliadam/platinum-seo-engine/quick-wins/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ranks pages at positions 11 to 20 by expected click uplift from Search Console data, so the closest ranking gains come first. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: sf-import from popiliadam/platinum-seo-engine</title>
+      <link>https://suedeai.directory/popiliadam/platinum-seo-engine/sf-import/</link>
+      <guid isPermaLink="true">https://suedeai.directory/popiliadam/platinum-seo-engine/sf-import/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Imports a Screaming Frog export into the project workbook: crawl, redirects, structured data, on-page, technical and robots findings. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: site-launch-checklist from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/#site-launch-checklist</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/#site-launch-checklist</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Pre-launch checklist for shipping a new website or web app. Scope: analytics (GA4, PostHog, Google Search Console, Ahrefs), DNS, TLS and backups, legal and CNIL/GDPR compliance, security headers… Suede Skill Check: 89/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: skill-progressive-disclosure-design from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/#skill-progressive-disclosure-design</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/#skill-progressive-disclosure-design</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Decide how to split skill content between SKILL.md and reference files for context efficiency and reliable triggering. Use this whenever creating a new Claude skill, refactoring an existing one, or… Suede Skill Check: 95/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: snyk-agent-scan-compliance from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/#snyk-agent-scan-compliance</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/#snyk-agent-scan-compliance</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Compliance expert for snyk-agent-scan, the agent skill file scanner, NOT for other Snyk CLI tools (snyk test, snyk code SAST, snyk iac, snyk container). Fixes alerts through content restructuring… Suede Skill Check: 90/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: substack-ghostwriting from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/substack-ghostwriting/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/substack-ghostwriting/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Writes and edits Substack issues and web posts in the author&apos;s voice, with formatting, Notes, SEO and growth guidance. Suede Skill Check: 99/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: technical-article-writer from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/technical-article-writer/</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/technical-article-writer/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Writes developer articles such as tutorials, benchmarks, bug hunts and postmortems, with title variants and a structure for each type. Suede Skill Check: 99/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: training-report from samber/cc-skills</title>
+      <link>https://suedeai.directory/samber/cc-skills/#training-report</link>
+      <guid isPermaLink="true">https://suedeai.directory/samber/cc-skills/#training-report</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Produce a professional training/workshop report as a .docx file. Use this skill whenever the user mentions &quot;training report&quot;, &quot;workshop report&quot;, &quot;compte rendu&quot;, &quot;compte rendu de formation&quot;… Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: weekly-summary from popiliadam/platinum-seo-engine</title>
+      <link>https://suedeai.directory/popiliadam/platinum-seo-engine/weekly-summary/</link>
+      <guid isPermaLink="true">https://suedeai.directory/popiliadam/platinum-seo-engine/weekly-summary/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Writes a weekly report for one site from its workbook: tasks finished, tasks added, search activity and the opportunities still open. Suede Skill Check: 96/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: whats-next from popiliadam/platinum-seo-engine</title>
+      <link>https://suedeai.directory/popiliadam/platinum-seo-engine/whats-next/</link>
+      <guid isPermaLink="true">https://suedeai.directory/popiliadam/platinum-seo-engine/whats-next/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reads the state of every active SEO project and suggests the next few actions in priority order. It recommends and leaves the choice to you. Suede Skill Check: 96/100, grade A.</description>
+    </item>
     <item>
       <title>New listing: account-cleanup from jeffreymooiweer/account-cleanup-skill</title>
       <link>https://suedeai.directory/jeffreymooiweer/account-cleanup-skill/#account-cleanup</link>
@@ -132,265 +391,6 @@
       <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#lifecycle-marketing-campaigns</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description>Creates lifecycle marketing campaign flows for SaaS, digital products, and service businesses. Use when the user wants to create &apos;email sequences,&apos; &apos;drip campaigns,&apos; &apos;onboarding flows,&apos; &apos;upgrade… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: marketing-advantages from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#marketing-advantages</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#marketing-advantages</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Identifies a product&apos;s marketing advantages and develops strategies to leverage them for growth. Use when the user wants to identify marketing advantages, asks &apos;what are my marketing advantages,&apos;… Suede Skill Check: 93/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: marketing-product-ideas from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#marketing-product-ideas</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#marketing-product-ideas</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>When the user needs marketing or product ideas grounded in behavioral principles and proven experiments. Use when the user mentions &apos;marketing ideas,&apos; &apos;product ideas,&apos; &apos;awareness experiments,&apos;… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: mary4beauty from Mary4Beauty/mary4beauty-skills</title>
-      <link>https://suedeai.directory/mary4beauty/mary4beauty-skills/#mary4beauty</link>
-      <guid isPermaLink="true">https://suedeai.directory/mary4beauty/mary4beauty-skills/#mary4beauty</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Help customers of Mary4Beauty in Fellbach find current treatments, prices, first-visit information, directions, skincare articles and official booking links. Use for questions about the studio or… Suede Skill Check: 91/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: n8n-automation from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#n8n-automation</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#n8n-automation</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Designs, builds, debugs, and documents n8n workflows and AI agent automations. Use when the user mentions &quot;n8n,&quot; &quot;workflow automation,&quot; &quot;n8n nodes,&quot; &quot;automation flow,&quot; &quot;AI agent workflow,&quot; &quot;n8n… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: outbound-engine from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#outbound-engine</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#outbound-engine</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>The campaign half of cold outbound. Turns an enriched, scored prospect list (from prospect-scraper) into a personalized, deliverability-safe, reply-first email campaign, reviewed in a self-built… Suede Skill Check: 95/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: performance-marketing from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#performance-marketing</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#performance-marketing</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Plans, reviews, and optimizes paid advertising campaigns across Google, Meta, LinkedIn, TikTok, YouTube, Reddit, X, Snapchat, and ChatGPT / AI answer engines. Use when the user mentions &quot;paid ads,&quot;… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: portfolio-positioning from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#portfolio-positioning</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#portfolio-positioning</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Creates positioning, messaging, and brand architecture frameworks for multi-product companies. Use when the user wants to &apos;position a product suite,&apos; &apos;multi-product positioning,&apos; &apos;portfolio… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: press-release from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#press-release</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#press-release</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Creates complete press release packages with newsworthiness evaluation. Use when the user wants to write a &apos;press release,&apos; &apos;announcement,&apos; &apos;media release,&apos; &apos;PR,&apos; or &apos;news announcement.&apos;. Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: product-launch-gtm from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#product-launch-gtm</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#product-launch-gtm</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Guides end-to-end product and feature launches with launch sizing, GTM channel selection, cross-team alignment, and post-launch review. Use when the user mentions &apos;product launch,&apos; &apos;GTM plan,&apos;… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: product-marketing-metrics from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#product-marketing-metrics</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#product-marketing-metrics</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Creates complete product marketing measurement frameworks. Use when the user wants to &apos;measure product marketing,&apos; &apos;PMM metrics,&apos; &apos;measurement framework,&apos; &apos;north star metric,&apos; &apos;marketing KPIs,&apos;… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: product-messaging from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#product-messaging</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#product-messaging</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Creates complete messaging frameworks for products. Use when the user wants to &apos;create messaging,&apos; &apos;messaging framework,&apos; &apos;value proposition,&apos; &apos;taglines,&apos; &apos;elevator pitch,&apos; or &apos;product messaging.&apos;. Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: product-onboarding-activation from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#product-onboarding-activation</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#product-onboarding-activation</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Designs complete onboarding, activation, retention, and expansion lifecycles for SaaS products. Use when the user mentions &apos;onboarding lifecycle,&apos; &apos;activation strategy,&apos; &apos;user onboarding,&apos; &apos;time to… Suede Skill Check: 93/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: product-positioning from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#product-positioning</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#product-positioning</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Creates complete positioning frameworks for products. Use when the user wants to &apos;position my product,&apos; &apos;create positioning,&apos; &apos;positioning framework,&apos; &apos;competitive positioning,&apos; &apos;how to… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: remotion from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#remotion</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#remotion</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Remotion video creation in React - dynamic concept catalog for video briefs, cold audience optimization, and technical best practices. Suede Skill Check: 85/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: saas-landing-pages from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#saas-landing-pages</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#saas-landing-pages</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Creates complete SaaS landing page drafts using 7 framework templates. Use when the user wants to create a &quot;homepage,&quot; &quot;product page,&quot; &quot;pricing page,&quot; &quot;comparison page,&quot; &quot;integration page,&quot; &quot;use… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: seo-audit from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#seo-audit</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#seo-audit</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions &quot;SEO audit,&quot; &quot;technical SEO,&quot; &quot;why am I not ranking,&quot; &quot;SEO issues,&quot; &quot;on-page SEO,&quot; &quot;meta… Suede Skill Check: 87/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: shuffle-social-calendar from cherry-nft/shuffle-social-calendar</title>
-      <link>https://suedeai.directory/cherry-nft/shuffle-social-calendar/#shuffle-social-calendar</link>
-      <guid isPermaLink="true">https://suedeai.directory/cherry-nft/shuffle-social-calendar/#shuffle-social-calendar</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Find gaps in a business’s Shuffle posting calendar across connected social profiles. Use when an owner asks what is scheduled, which days are empty, or which channels need attention next week… Suede Skill Check: 91/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: skill-to-prompt from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#skill-to-prompt</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#skill-to-prompt</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Converts Claude skills into ChatGPT Project format (prompt instructions + 1 knowledge file as .docx). Use when user mentions &quot;convert to ChatGPT,&quot; &quot;ChatGPT project,&quot; &quot;export skill,&quot; &quot;GPT… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: storytelling-framework from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#storytelling-framework</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#storytelling-framework</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Builds a complete product or brand storytelling framework, adaptable to B2B, B2C, and hybrid businesses. Use when the user wants a &apos;storytelling framework,&apos; &apos;brand story,&apos; &apos;product story,&apos; &apos;customer… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: vibe-coding from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#vibe-coding</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#vibe-coding</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Guides beginner-to-intermediate developers through web development, Claude Code skills creation, and AI-assisted coding workflows. Use when the user asks about &quot;vibe coding,&quot; &quot;learning to code,&quot;… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: accessibility from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#accessibility</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#accessibility</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Audit and improve web accessibility following WCAG 2.2 guidelines. Use when asked to &quot;improve accessibility&quot;, &quot;a11y audit&quot;, &quot;WCAG compliance&quot;, &quot;screen reader support&quot;, &quot;keyboard navigation&quot;, or… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: agentic-design-systems from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#agentic-design-systems</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#agentic-design-systems</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Use when designing, scaffolding, extending, or auditing a component library whose primary consumer is an AI agent, i.e. the design system needs machine-readable metadata (props, variants… Suede Skill Check: 96/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: ai-component-metadata from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#ai-component-metadata</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#ai-component-metadata</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Generate AI-ready metadata for design system components to enable intelligent UI generation. Analyzes component structure and generates structured metadata that helps AI understand when and how to… Suede Skill Check: 86/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: build-my-designer-brain from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#build-my-designer-brain</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#build-my-designer-brain</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Use when a designer wants to create, resume, use, or evolve a personal design brain containing critique methods, AI collaboration preferences, optional references and visual taste, and reusable… Suede Skill Check: 95/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: business-kickoff-workshop from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#business-kickoff-workshop</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#business-kickoff-workshop</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Use this skill when a designer needs to prepare for a business kickoff workshop with a new customer, or needs to fill a Business Model Canvas after the call. Triggers when someone mentions a kickoff… Suede Skill Check: 91/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: checksum-verified-pii-redactor-for-logs-and-transcripts from oleenwang/docsmith-skills</title>
-      <link>https://suedeai.directory/oleenwang/docsmith-skills/#checksum-verified-pii-redactor-for-logs-and-transcripts</link>
-      <guid isPermaLink="true">https://suedeai.directory/oleenwang/docsmith-skills/#checksum-verified-pii-redactor-for-logs-and-transcripts</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Take the personal data out of a log, a support transcript or a document before you send it to anybody. One standard-library Python file redacts email addresses, phone numbers, card numbers, IP… Suede Skill Check: 86/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: create-prd from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#create-prd</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#create-prd</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Generate a PRD from a feature request transcript or description. Suede Skill Check: 85/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: csv-column-type-checker from oleenwang/docsmith-skills</title>
-      <link>https://suedeai.directory/oleenwang/docsmith-skills/#csv-column-type-checker</link>
-      <guid isPermaLink="true">https://suedeai.directory/oleenwang/docsmith-skills/#csv-column-type-checker</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Check what a delimited file&apos;s columns actually hold before you compute with them. Sniffs the delimiter, cleans header names, drops all-empty columns, and classifies every column as numeric… Suede Skill Check: 86/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: dataset-reconciler from oleenwang/docsmith-skills</title>
-      <link>https://suedeai.directory/oleenwang/docsmith-skills/#dataset-reconciler</link>
-      <guid isPermaLink="true">https://suedeai.directory/oleenwang/docsmith-skills/#dataset-reconciler</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Find what really changed between two versions of the same table. Loads two delimited files, picks a key column, and reports the rows only in the old file, the rows only in the new file, and the rows… Suede Skill Check: 86/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: extract-design-system from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#extract-design-system</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#extract-design-system</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Extract design primitives from a public website and generate starter token files for your project. Suede Skill Check: 85/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: local-document-reader-and-invoice-field-extractor from oleenwang/docsmith-skills</title>
-      <link>https://suedeai.directory/oleenwang/docsmith-skills/#local-document-reader-and-invoice-field-extractor</link>
-      <guid isPermaLink="true">https://suedeai.directory/oleenwang/docsmith-skills/#local-document-reader-and-invoice-field-extractor</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Read DOCX, PDF, TXT, JSON and CSV files locally and pull invoice fields (vendor, invoice number, date, currency, total, tax, tax rate, line items) with a per-field confidence score and the exact… Suede Skill Check: 86/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: performance-review-360-peer from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#performance-review-360-peer</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#performance-review-360-peer</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Help someone give peer feedback for a colleague using the Non-Violent Communication framework. Suede Skill Check: 84/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: performance-review-manager from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#performance-review-manager</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#performance-review-manager</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Walk a manager through a full quarterly performance review for a direct report, including peer feedback synthesis, performance/potential ratings, leadership principles assessment, and development… Suede Skill Check: 84/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: performance-review-self-assessment from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#performance-review-self-assessment</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#performance-review-self-assessment</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Help an employee write their own self-assessment for a quarterly performance review, accomplishments, challenges, leadership-principles self-rating, and development-plan progress. Suede Skill Check: 84/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: pr-branch-naming from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#pr-branch-naming</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#pr-branch-naming</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Generate a conventionally-named branch and PR title from a feature description. Use when the user is starting a new branch, opening a PR, or asks how to name a branch or PR. Triggers on phrases like… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: presentation from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#presentation</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#presentation</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Creates polished single-file HTML/CSS/JS slide deck presentations with animations, keyboard/click/swipe navigation, and progressive bullet reveal. Use when the user wants to create a presentation… Suede Skill Check: 91/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: product-context-builder from thedesignproject/agent-skills</title>
-      <link>https://suedeai.directory/thedesignproject/agent-skills/#product-context-builder</link>
-      <guid isPermaLink="true">https://suedeai.directory/thedesignproject/agent-skills/#product-context-builder</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Create or improve a repo&apos;s AGENTS.md, CLAUDE.md, PRODUCT.md, DESIGN.md, and project skills so AI agents can use the product and design system accurately. Suede Skill Check: 85/100, grade B.</description>
     </item>
     <item>
       <title>Best Claude skills: the highest-graded agent skills</title>

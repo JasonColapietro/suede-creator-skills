@@ -6,9 +6,9 @@
 
 Skills for search, ads, launches and growth: SEO audits, keyword and content briefs, ad creative, social posts and conversion work. They turn a marketing request into a repeatable procedure your agent runs the same way every time.
 
-**402 accepted skills · 30 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**418 accepted skills · 32 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
-**Compare on the 0–99 quality scale:** this category’s verified scores span **82–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=marketing-seo&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
+**Compare on the 0–99 quality scale:** this category’s verified scores span **82–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=marketing-seo&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
 [Read the score and license key](../README.md#read-a-listing). Descriptions are saved summaries or excerpts; full details and setup are on each Suede listing.
 
@@ -41,9 +41,11 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 - [nowork-studio/NotFair](#nowork-studio--notfair)
 - [ohad6k/emulo](#ohad6k--emulo)
 - [phuryn/pm-skills](#phuryn--pm-skills)
+- [popiliadam/platinum-seo-engine](#popiliadam--platinum-seo-engine)
 - [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [realkimbarrett/advertising-skills](#realkimbarrett--advertising-skills)
 - [rnthking/redya-skills](#rnthking--redya-skills)
+- [samber/cc-skills](#samber--cc-skills)
 - [sanity-io/agent-toolkit](#sanity-io--agent-toolkit)
 - [sergebulaev/linkedin-skills](#sergebulaev--linkedin-skills)
 - [wondelai/skills](#wondelai--skills)
@@ -575,6 +577,24 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 - **91/100 · A** · [product-name](https://github.com/phuryn/pm-skills/blob/main/pm-marketing-growth/skills/product-name/SKILL.md): Brainstorm 5 unique, memorable product names with rationale aligned to brand values and target audience. [Suede](https://skills.suedeai.ai/directory/phuryn/pm-skills/#product-name)
 - **91/100 · A** · [value-prop-statements](https://github.com/phuryn/pm-skills/blob/main/pm-marketing-growth/skills/value-prop-statements/SKILL.md): Generate value proposition statements for marketing, sales, and onboarding from existing value propositions. [Suede](https://skills.suedeai.ai/directory/phuryn/pm-skills/#value-prop-statements)
 
+<a id="popiliadam--platinum-seo-engine"></a>
+
+## popiliadam/platinum-seo-engine
+
+[Repository](https://github.com/popiliadam/platinum-seo-engine) · Publisher: [Suleyman Capar](https://github.com/popiliadam) · [Suede listing](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/)
+
+- **96/100 · A** · [brand-onboarding](https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/meta/brand-onboarding/SKILL.md): Walks through brand identity, content settings and site profile for a new SEO project, then writes a schema-checked configuration file for approval. [Suede](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/brand-onboarding/)
+- **96/100 · A** · [cannibalization](https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/discovery/cannibalization/SKILL.md): Finds search queries where two or more pages of the same site compete, using Search Console data, and records each conflict for triage. [Suede](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/cannibalization/)
+- **96/100 · A** · [content-decay](https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/discovery/content-decay/SKILL.md): Compares two 90-day Search Console windows to find pages losing clicks, so an editor can choose what to refresh first. [Suede](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/content-decay/)
+- **96/100 · A** · [geo-analysis](https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/discovery/geo-analysis/SKILL.md): Checks how often AI models mention or cite a brand for its keywords, compares that with organic rankings, and labels each gap with a next action. [Suede](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/geo-analysis/)
+- **96/100 · A** · [gsc-pull](https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/ingestion/gsc-pull/SKILL.md): Pulls Search Console performance into the project workbook with recent and previous period deltas for clicks, impressions and position. [Suede](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/gsc-pull/)
+- **96/100 · A** · [init-project](https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/meta/init-project/SKILL.md): Creates the workspace for a new site: project configuration, master workbook, event log and portfolio entry. [Suede](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/init-project/)
+- **96/100 · A** · [portfolio-weekly-brief](https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/reporting/portfolio-weekly-brief/SKILL.md): Rolls the last seven days of every active site into one read-only portfolio brief, with a freshness flag for each data source. [Suede](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/portfolio-weekly-brief/)
+- **96/100 · A** · [quick-wins](https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/discovery/quick-wins/SKILL.md): Ranks pages at positions 11 to 20 by expected click uplift from Search Console data, so the closest ranking gains come first. [Suede](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/quick-wins/)
+- **96/100 · A** · [sf-import](https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/ingestion/sf-import/SKILL.md): Imports a Screaming Frog export into the project workbook: crawl, redirects, structured data, on-page, technical and robots findings. [Suede](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/sf-import/)
+- **96/100 · A** · [weekly-summary](https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/reporting/weekly-summary/SKILL.md): Writes a weekly report for one site from its workbook: tasks finished, tasks added, search activity and the opportunities still open. [Suede](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/weekly-summary/)
+- **96/100 · A** · [whats-next](https://github.com/popiliadam/platinum-seo-engine/blob/main/skills/meta/whats-next/SKILL.md): Reads the state of every active SEO project and suggests the next few actions in priority order. [Suede](https://skills.suedeai.ai/directory/popiliadam/platinum-seo-engine/whats-next/)
+
 <a id="realjaymes--marketingagentskills"></a>
 
 ## realjaymes/marketingagentskills
@@ -616,6 +636,18 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 [Repository](https://github.com/rnthking/redya-skills) · Publisher: [rnthking](https://github.com/rnthking) · [Suede listing](https://skills.suedeai.ai/directory/rnthking/redya-skills/)
 
 - **82/100 · B** · [redya-xiaohongshu](https://github.com/rnthking/redya-skills/blob/main/skill/redya-xiaohongshu/SKILL.md): 使用红鸦 API 创作小红书图文、制作 Live 实况图片，或检测和修改文案敏感词；支持商品档案及个人词库。 [Suede](https://skills.suedeai.ai/directory/rnthking/redya-skills/#redya-xiaohongshu)
+
+<a id="samber--cc-skills"></a>
+
+## samber/cc-skills
+
+[Repository](https://github.com/samber/cc-skills) · Publisher: [samber](https://github.com/samber) · [Suede listing](https://skills.suedeai.ai/directory/samber/cc-skills/)
+
+- **99/100 · A** · [copywriting-cta](https://github.com/samber/cc-skills/blob/main/skills/copywriting-cta/SKILL.md): Designs the call to action at the end of an article or newsletter: copy, layout, placement, accessibility and an A/B test plan. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-cta/)
+- **99/100 · A** · [press-release-writer](https://github.com/samber/cc-skills/blob/main/skills/press-release-writer/SKILL.md): Drafts press releases for launches, funding, hires, events and crises, adapted to the media target and regional conventions. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/press-release-writer/)
+- **97/100 · A** · [copywriting-hooks](https://github.com/samber/cc-skills/blob/main/skills/copywriting-hooks/SKILL.md): Writes opening hooks and titles for articles, newsletters and long LinkedIn posts in English or French from a catalog of 18 hook types. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-hooks/)
+- **97/100 · A** · [linkedin-ghostwriting](https://github.com/samber/cc-skills/blob/main/skills/linkedin-ghostwriting/SKILL.md): Turns a story, result or insight into a B2B LinkedIn post with a hook, a structure and a finished draft for the person to publish. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/linkedin-ghostwriting/)
+- **89/100 · B** · [site-launch-checklist](https://github.com/samber/cc-skills/blob/main/skills/site-launch-checklist/SKILL.md): Pre-launch checklist for shipping a new website or web app. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#site-launch-checklist)
 
 <a id="sanity-io--agent-toolkit"></a>
 

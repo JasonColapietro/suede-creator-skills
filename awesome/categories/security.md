@@ -6,7 +6,7 @@
 
 Skills for security review, vulnerability hunting, threat detection, authentication hardening and secure configuration. They give an agent a methodical checklist for the parts of a codebase or system where mistakes cost the most.
 
-**115 accepted skills · 22 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**116 accepted skills · 23 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=security&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -34,6 +34,7 @@ Skills for security review, vulnerability hunting, threat detection, authenticat
 - [openai/skills](#openai--skills)
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
 - [redis/agent-skills](#redis--agent-skills)
+- [samber/cc-skills](#samber--cc-skills)
 - [Tencent/AI-Infra-Guard](#tencent--ai-infra-guard)
 - [trailofbits/skills](#trailofbits--skills)
 - [wrsmith108/varlock-claude-skill](#wrsmith108--varlock-claude-skill)
@@ -242,6 +243,14 @@ Skills for security review, vulnerability hunting, threat detection, authenticat
 [Repository](https://github.com/redis/agent-skills) · Publisher: [redis](https://github.com/redis) · [Suede listing](https://skills.suedeai.ai/directory/redis/agent-skills/)
 
 - **92/100 · A** · [redis-security](https://github.com/redis/agent-skills/blob/main/skills/redis-security/SKILL.md): Guides Redis security, covering authentication with requirepass and ACL users, TLS, least-privilege access control, network exposure limits, and disabling dangerous commands. [Suede](https://skills.suedeai.ai/directory/redis/agent-skills/redis-security/)
+
+<a id="samber--cc-skills"></a>
+
+## samber/cc-skills
+
+[Repository](https://github.com/samber/cc-skills) · Publisher: [samber](https://github.com/samber) · [Suede listing](https://skills.suedeai.ai/directory/samber/cc-skills/)
+
+- **90/100 · A** · [snyk-agent-scan-compliance](https://github.com/samber/cc-skills/blob/main/skills/snyk-agent-scan-compliance/SKILL.md): Compliance expert for snyk-agent-scan — the agent skill file scanner — NOT for other Snyk CLI tools (snyk test, snyk code SAST, snyk iac, snyk container). [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#snyk-agent-scan-compliance)
 
 <a id="tencent--ai-infra-guard"></a>
 

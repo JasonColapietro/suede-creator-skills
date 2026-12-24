@@ -6,7 +6,7 @@
 
 Skills for deploying, operating and observing software: cloud platforms, infrastructure as code, CI/CD, monitoring and incident response. Many come from the platform vendors themselves, so the agent works from the provider's own guidance.
 
-**362 accepted skills · 39 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**363 accepted skills · 40 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=devops-cloud&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -49,6 +49,7 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 - [qdrant/skills](#qdrant--skills)
 - [redis/agent-skills](#redis--agent-skills)
 - [replicate/skills](#replicate--skills)
+- [samber/cc-skills](#samber--cc-skills)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
 - [vercel-labs/agent-skills](#vercel-labs--agent-skills)
 - [wondelai/skills](#wondelai--skills)
@@ -646,6 +647,14 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 [Repository](https://github.com/replicate/skills) · Publisher: [replicate](https://github.com/replicate) · [Suede listing](https://skills.suedeai.ai/directory/replicate/skills/)
 
 - **91/100 · A** · [publish-models](https://github.com/replicate/skills/blob/main/skills/publish-models/SKILL.md): Pushes and publishes custom AI models to Replicate and sets up CI/CD for releasing new model versions safely, including cog-safe-push validation. [Suede](https://skills.suedeai.ai/directory/replicate/skills/publish-models/)
+
+<a id="samber--cc-skills"></a>
+
+## samber/cc-skills
+
+[Repository](https://github.com/samber/cc-skills) · Publisher: [samber](https://github.com/samber) · [Suede listing](https://skills.suedeai.ai/directory/samber/cc-skills/)
+
+- **87/100 · B** · [promql-cli](https://github.com/samber/cc-skills/blob/main/skills/promql-cli/SKILL.md): CLI for querying Prometheus and PromQL-compatible engines (Thanos, Cortex, VictoriaMetrics, Grafana Mimir, Grafana Tempo...) — instant queries, range queries, metric discovery (metrics/labels/meta subcommands), output formats… [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#promql-cli)
 
 <a id="sanjay3290--ai-skills"></a>
 

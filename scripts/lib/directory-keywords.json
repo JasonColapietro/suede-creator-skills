@@ -1198,6 +1198,41 @@
   "AI agent agent skills",
   "SKILL.md"
  ],
+ "directory/buildermethods/bm-skills/bm-favicon-creator/index.html": [
+  "bm-favicon-creator skill by buildermethods",
+  "bm-favicon-creator skill",
+  "bm-favicon-creator agent skill",
+  "bm-favicon-creator claude skill",
+  "buildermethods skills",
+  "frontend and design agent skills",
+  "SKILL.md"
+ ],
+ "directory/buildermethods/bm-skills/bm-prd-creator/index.html": [
+  "bm-prd-creator skill by buildermethods",
+  "bm-prd-creator skill",
+  "bm-prd-creator agent skill",
+  "bm-prd-creator claude skill",
+  "buildermethods skills",
+  "product management agent skills",
+  "SKILL.md"
+ ],
+ "directory/buildermethods/bm-skills/bm-skill-builder/index.html": [
+  "bm-skill-builder skill by buildermethods",
+  "bm-skill-builder skill",
+  "bm-skill-builder agent skill",
+  "bm-skill-builder claude skill",
+  "buildermethods skills",
+  "AI agent agent skills",
+  "SKILL.md"
+ ],
+ "directory/buildermethods/bm-skills/index.html": [
+  "buildermethods/bm-skills skills",
+  "bm-skills skills",
+  "buildermethods agent skills",
+  "bm-skills claude skills",
+  "frontend and design agent skills",
+  "agent skills directory"
+ ],
  "directory/buildshipgrowrepeat/nextjs-sanity-blog-skill/building-blog/alternatives/index.html": [
   "building-blog alternatives",
   "building-blog skill alternatives",
@@ -3221,14 +3256,14 @@
  "directory/featured/index.html": [
   "featured agent projects",
   "Kling AI Global agent workflows",
+  "Platinum SEO Engine agent workflows",
+  "cc-skills agent workflows",
+  "OpenHop agent workflows",
+  "Builder Methods Skills agent workflows",
   "Vidmoat agent workflows",
   "AI Wrapped agent workflows",
   "InStockFetch agent workflows",
-  "Akii agent workflows",
-  "Lead Scorer agent workflows",
-  "AlphaSift agent workflows",
-  "ZeroAi agent workflows",
-  "Scrape Atlas agent workflows"
+  "Akii agent workflows"
  ],
  "directory/features/allowed-tools/index.html": [
   "declares tool permissions agent skills",
@@ -8488,6 +8523,15 @@
   "video image and audio agent skills",
   "SKILL.md"
  ],
+ "directory/naorsabag/openhop/openhop/index.html": [
+  "openhop skill by naorsabag",
+  "openhop skill",
+  "openhop agent skill",
+  "openhop claude skill",
+  "naorsabag skills",
+  "document and office file agent skills",
+  "SKILL.md"
+ ],
  "directory/necmttn/ax/ax-extract-workflow/index.html": [
   "ax-extract-workflow skill by Necmttn",
   "ax-extract-workflow skill",
@@ -9993,6 +10037,125 @@
   "claude code hooks and mods",
   "agent skills directory"
  ],
+ "directory/popiliadam/platinum-seo-engine/brand-onboarding/alternatives/index.html": [
+  "brand-onboarding alternatives",
+  "brand-onboarding skill alternatives",
+  "skills like brand-onboarding",
+  "SEO skills for claude code"
+ ],
+ "directory/popiliadam/platinum-seo-engine/brand-onboarding/index.html": [
+  "brand-onboarding skill by popiliadam",
+  "brand-onboarding skill",
+  "brand-onboarding agent skill",
+  "brand-onboarding claude skill",
+  "popiliadam skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/popiliadam/platinum-seo-engine/cannibalization/index.html": [
+  "cannibalization skill by popiliadam",
+  "cannibalization skill",
+  "cannibalization agent skill",
+  "cannibalization claude skill",
+  "popiliadam skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/popiliadam/platinum-seo-engine/content-decay/index.html": [
+  "content-decay skill by popiliadam",
+  "content-decay skill",
+  "content-decay agent skill",
+  "content-decay claude skill",
+  "popiliadam skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/popiliadam/platinum-seo-engine/geo-analysis/index.html": [
+  "geo-analysis skill by popiliadam",
+  "geo-analysis skill",
+  "geo-analysis agent skill",
+  "geo-analysis claude skill",
+  "popiliadam skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/popiliadam/platinum-seo-engine/gsc-pull/index.html": [
+  "gsc-pull skill by popiliadam",
+  "gsc-pull skill",
+  "gsc-pull agent skill",
+  "gsc-pull claude skill",
+  "popiliadam skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/popiliadam/platinum-seo-engine/index.html": [
+  "popiliadam/platinum-seo-engine skills",
+  "platinum-seo-engine skills",
+  "popiliadam agent skills",
+  "platinum-seo-engine claude skills",
+  "marketing and SEO agent skills",
+  "agent skills directory"
+ ],
+ "directory/popiliadam/platinum-seo-engine/init-project/index.html": [
+  "init-project skill by popiliadam",
+  "init-project skill",
+  "init-project agent skill",
+  "init-project claude skill",
+  "popiliadam skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/popiliadam/platinum-seo-engine/portfolio-weekly-brief/index.html": [
+  "portfolio-weekly-brief skill by popiliadam",
+  "portfolio-weekly-brief skill",
+  "portfolio-weekly-brief agent skill",
+  "portfolio-weekly-brief claude skill",
+  "popiliadam skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/popiliadam/platinum-seo-engine/quick-wins/index.html": [
+  "quick-wins skill by popiliadam",
+  "quick-wins skill",
+  "quick-wins agent skill",
+  "quick-wins claude skill",
+  "popiliadam skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/popiliadam/platinum-seo-engine/sf-import/index.html": [
+  "sf-import skill by popiliadam",
+  "sf-import skill",
+  "sf-import agent skill",
+  "sf-import claude skill",
+  "popiliadam skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/popiliadam/platinum-seo-engine/weekly-summary/index.html": [
+  "weekly-summary skill by popiliadam",
+  "weekly-summary skill",
+  "weekly-summary agent skill",
+  "weekly-summary claude skill",
+  "popiliadam skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/popiliadam/platinum-seo-engine/whats-next/alternatives/index.html": [
+  "whats-next alternatives",
+  "whats-next skill alternatives",
+  "skills like whats-next",
+  "SEO skills for claude code"
+ ],
+ "directory/popiliadam/platinum-seo-engine/whats-next/index.html": [
+  "whats-next skill by popiliadam",
+  "whats-next skill",
+  "whats-next agent skill",
+  "whats-next claude skill",
+  "popiliadam skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
  "directory/praneybehl/llm-wiki-plugin/llm-wiki/index.html": [
   "llm-wiki skill by praneybehl",
   "llm-wiki skill",
@@ -10288,6 +10451,13 @@
   "Browserbase agent skills",
   "browserbase skills",
   "Browserbase claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/buildermethods/index.html": [
+  "buildermethods agent skills by score",
+  "buildermethods agent skills",
+  "buildermethods skills",
+  "buildermethods claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/cloudflare/index.html": [
@@ -10781,6 +10951,13 @@
   "phuryn claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/popiliadam/index.html": [
+  "popiliadam agent skills by score",
+  "popiliadam agent skills",
+  "popiliadam skills",
+  "popiliadam claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/product-on-purpose/index.html": [
   "product-on-purpose agent skills by score",
   "product-on-purpose agent skills",
@@ -10835,6 +11012,13 @@
   "Resend agent skills",
   "resend skills",
   "Resend claude code skills",
+  "agent skill publishers"
+ ],
+ "directory/publishers/samber/index.html": [
+  "samber agent skills by score",
+  "samber agent skills",
+  "samber skills",
+  "samber claude code skills",
   "agent skill publishers"
  ],
  "directory/publishers/sanity-io/index.html": [
@@ -11588,6 +11772,128 @@
   "agents.md examples",
   "claude.md examples",
   "prompt libraries"
+ ],
+ "directory/samber/cc-skills/chrome-extension/index.html": [
+  "chrome-extension skill by samber",
+  "chrome-extension skill",
+  "chrome-extension agent skill",
+  "chrome-extension claude skill",
+  "samber skills",
+  "developer tools agent skills",
+  "SKILL.md"
+ ],
+ "directory/samber/cc-skills/copywriting-cta/index.html": [
+  "copywriting-cta skill by samber",
+  "copywriting-cta skill",
+  "copywriting-cta agent skill",
+  "copywriting-cta claude skill",
+  "samber skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/samber/cc-skills/copywriting-hooks/index.html": [
+  "copywriting-hooks skill by samber",
+  "copywriting-hooks skill",
+  "copywriting-hooks agent skill",
+  "copywriting-hooks claude skill",
+  "samber skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/samber/cc-skills/copywriting-prose-creator/index.html": [
+  "copywriting-prose-creator skill by samber",
+  "copywriting-prose-creator skill",
+  "copywriting-prose-creator agent skill",
+  "copywriting-prose-creator claude skill",
+  "samber skills",
+  "writing and editing agent skills",
+  "SKILL.md"
+ ],
+ "directory/samber/cc-skills/copywriting-tone-of-voice-creator/index.html": [
+  "copywriting-tone-of-voice-creator skill by samber",
+  "copywriting-tone-of-voice-creator skill",
+  "copywriting-tone-of-voice-creator agent skill",
+  "copywriting-tone-of-voice-creator claude skill",
+  "samber skills",
+  "writing and editing agent skills",
+  "SKILL.md"
+ ],
+ "directory/samber/cc-skills/frontend-design-deslop/alternatives/index.html": [
+  "frontend-design-deslop alternatives",
+  "frontend-design-deslop skill alternatives",
+  "skills like frontend-design-deslop",
+  "UI design skills for claude code"
+ ],
+ "directory/samber/cc-skills/frontend-design-deslop/index.html": [
+  "frontend-design-deslop skill by samber",
+  "frontend-design-deslop skill",
+  "frontend-design-deslop agent skill",
+  "frontend-design-deslop claude skill",
+  "samber skills",
+  "frontend and design agent skills",
+  "SKILL.md"
+ ],
+ "directory/samber/cc-skills/humanizer-en-asd-ste100/index.html": [
+  "humanizer-en-asd-ste100 skill by samber",
+  "humanizer-en-asd-ste100 skill",
+  "humanizer-en-asd-ste100 agent skill",
+  "humanizer-en-asd-ste100 claude skill",
+  "samber skills",
+  "writing and editing agent skills",
+  "SKILL.md"
+ ],
+ "directory/samber/cc-skills/index.html": [
+  "samber/cc-skills skills",
+  "cc-skills skills",
+  "samber agent skills",
+  "cc-skills claude skills",
+  "writing and editing agent skills",
+  "agent skills directory"
+ ],
+ "directory/samber/cc-skills/influence-and-negotiation/index.html": [
+  "influence-and-negotiation skill by samber",
+  "influence-and-negotiation skill",
+  "influence-and-negotiation agent skill",
+  "influence-and-negotiation claude skill",
+  "samber skills",
+  "business and finance agent skills",
+  "SKILL.md"
+ ],
+ "directory/samber/cc-skills/linkedin-ghostwriting/index.html": [
+  "linkedin-ghostwriting skill by samber",
+  "linkedin-ghostwriting skill",
+  "linkedin-ghostwriting agent skill",
+  "linkedin-ghostwriting claude skill",
+  "samber skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/samber/cc-skills/press-release-writer/index.html": [
+  "press-release-writer skill by samber",
+  "press-release-writer skill",
+  "press-release-writer agent skill",
+  "press-release-writer claude skill",
+  "samber skills",
+  "marketing and SEO agent skills",
+  "SKILL.md"
+ ],
+ "directory/samber/cc-skills/substack-ghostwriting/index.html": [
+  "substack-ghostwriting skill by samber",
+  "substack-ghostwriting skill",
+  "substack-ghostwriting agent skill",
+  "substack-ghostwriting claude skill",
+  "samber skills",
+  "writing and editing agent skills",
+  "SKILL.md"
+ ],
+ "directory/samber/cc-skills/technical-article-writer/index.html": [
+  "technical-article-writer skill by samber",
+  "technical-article-writer skill",
+  "technical-article-writer agent skill",
+  "technical-article-writer claude skill",
+  "samber skills",
+  "writing and editing agent skills",
+  "SKILL.md"
  ],
  "directory/sanity-io/agent-toolkit/index.html": [
   "sanity-io/agent-toolkit skills",

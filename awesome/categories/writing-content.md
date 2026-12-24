@@ -6,7 +6,7 @@
 
 Skills for drafting and editing prose: fiction, line editing, technical documentation and removing machine-sounding patterns. They give an agent a defined editorial standard to write to and check against.
 
-**121 accepted skills · 43 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**127 accepted skills · 44 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=writing-content&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -53,6 +53,7 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [realkimbarrett/advertising-skills](#realkimbarrett--advertising-skills)
+- [samber/cc-skills](#samber--cc-skills)
 - [sergebulaev/linkedin-skills](#sergebulaev--linkedin-skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [vercel-labs/agent-skills](#vercel-labs--agent-skills)
@@ -440,6 +441,19 @@ Skills for drafting and editing prose: fiction, line editing, technical document
 [Repository](https://github.com/realkimbarrett/advertising-skills) · Publisher: [realkimbarrett](https://github.com/realkimbarrett) · [Suede listing](https://skills.suedeai.ai/directory/realkimbarrett/advertising-skills/)
 
 - **87/100 · B** · [generic-language-killer](https://github.com/realkimbarrett/advertising-skills/blob/main/skills/qa/generic-language-killer/SKILL.md): Removes vague, corporate, or AI-sounding language and replaces it with clear, specific, human wording when copy sounds generic or too fluffy. [Suede](https://skills.suedeai.ai/directory/realkimbarrett/advertising-skills/generic-language-killer/)
+
+<a id="samber--cc-skills"></a>
+
+## samber/cc-skills
+
+[Repository](https://github.com/samber/cc-skills) · Publisher: [samber](https://github.com/samber) · [Suede listing](https://skills.suedeai.ai/directory/samber/cc-skills/)
+
+- **99/100 · A** · [substack-ghostwriting](https://github.com/samber/cc-skills/blob/main/skills/substack-ghostwriting/SKILL.md): Writes and edits Substack issues and web posts in the author's voice, with formatting, Notes, SEO and growth guidance. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/substack-ghostwriting/)
+- **99/100 · A** · [technical-article-writer](https://github.com/samber/cc-skills/blob/main/skills/technical-article-writer/SKILL.md): Writes developer articles such as tutorials, benchmarks, bug hunts and postmortems, with title variants and a structure for each type. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/technical-article-writer/)
+- **97/100 · A** · [copywriting-prose-creator](https://github.com/samber/cc-skills/blob/main/skills/copywriting-prose-creator/SKILL.md): Turns the way a person or brand writes into a PROSE.md guide covering vocabulary, syntax, rhythm, structure and signature moves. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-prose-creator/)
+- **97/100 · A** · [copywriting-tone-of-voice-creator](https://github.com/samber/cc-skills/blob/main/skills/copywriting-tone-of-voice-creator/SKILL.md): Builds a TONE.md brand voice guide with attributes, dos and don'ts, a tone matrix and channel rules that other content skills can read. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-tone-of-voice-creator/)
+- **96/100 · A** · [humanizer-en-asd-ste100](https://github.com/samber/cc-skills/blob/main/skills/humanizer-en-asd-ste100/SKILL.md): Rewrites technical English into ASD-STE100 Simplified Technical English and strips leftover AI formatting from manuals and procedures. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/humanizer-en-asd-ste100/)
+- **89/100 · B** · [humaniseur-fr](https://github.com/samber/cc-skills/blob/main/skills/humaniseur-fr/SKILL.md): Remove AI-writing patterns from French text and inject voice and personality. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#humaniseur-fr)
 
 <a id="sergebulaev--linkedin-skills"></a>
 

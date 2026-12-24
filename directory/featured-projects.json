@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-24",
   "page": {
     "about": "Copy for /directory/featured/ and the awesome/featured.md view, rendered by scripts/build-directory.mjs and scripts/build-awesome-directory.mjs. Project entries below are the publishers\u2019 own work: keep their names, repositories, setup facts and review links exactly as reviewed.",
     "title": "Featured Agent Skill Projects | Suede",
@@ -1268,6 +1268,152 @@
         }
       ],
       "site": "https://zeroai.si"
+    },
+    {
+      "id": "platinum-seo-engine",
+      "published_at": "2026-12-24T06:00:00Z",
+      "tie_order": 1,
+      "name": "Platinum SEO Engine",
+      "repo": "popiliadam/platinum-seo-engine",
+      "kind": "Claude Code plugin \u00b7 SEO operations",
+      "license": "AGPL-3.0",
+      "headline": "Run the same SEO analysis months later and compare like for like.",
+      "summary": "Platinum SEO Engine turns search work into repeatable workflows. Every input and output is checked against a schema, and every change is added to an append-only log, so an agency can trace a number back to the run that produced it.",
+      "review": "directory/reviews/2026-12-24-platinum-seo-engine.md",
+      "commit": "eee630198a0c92a85a26a49f6775a8fe7e2e7b37",
+      "skills": [
+        {
+          "id": "quick-wins",
+          "title": "Find the closest ranking gains",
+          "description": "Rank pages at positions 11 to 20 by the clicks they could gain."
+        },
+        {
+          "id": "content-decay",
+          "title": "Catch pages losing clicks",
+          "description": "Compare two 90-day Search Console windows and see what to refresh."
+        },
+        {
+          "id": "cannibalization",
+          "title": "Resolve competing pages",
+          "description": "Find queries where two of your own pages compete for the same search."
+        },
+        {
+          "id": "geo-analysis",
+          "title": "Measure AI search visibility",
+          "description": "Compare brand mentions in AI answers with organic rankings, query by query."
+        },
+        {
+          "id": "portfolio-weekly-brief",
+          "title": "Report across every site",
+          "description": "Roll seven days of activity from all active projects into one brief."
+        }
+      ],
+      "setup": "Install the plugin in Claude Code with Python 3.11+ and Node.js 18+. Connect a Google service account for Search Console and choose a workspace folder for project data. geo-analysis and the AI Overview check in quick-wins use a paid DataForSEO account, and Screaming Frog exports feed the crawl workflows. The skills are written in Turkish with English trigger phrases. The plugin adds hooks that run at session start, on prompts and around tool use."
+    },
+    {
+      "id": "cc-skills",
+      "published_at": "2026-12-24T06:00:00Z",
+      "tie_order": 2,
+      "name": "cc-skills",
+      "repo": "samber/cc-skills",
+      "kind": "Twenty-one skills \u00b7 Marketing and engineering",
+      "license": "MIT",
+      "headline": "Marketing and engineering skills, tested and edited by hand.",
+      "summary": "Samuel Berthe's collection covers the writing around a product and the engineering behind it: brand voice, hooks, articles, press releases and launch checks beside Chrome extensions, commit conventions and Prometheus queries.",
+      "review": "directory/reviews/2026-12-24-cc-skills.md",
+      "commit": "e5d716ee487337a59875121469094e8fa0e84fbe",
+      "skills": [
+        {
+          "id": "copywriting-tone-of-voice-creator",
+          "title": "Define a brand voice",
+          "description": "Build a TONE.md guide that the other content skills can read."
+        },
+        {
+          "id": "technical-article-writer",
+          "title": "Write for developers",
+          "description": "Draft tutorials, benchmarks, bug hunts and postmortems with title variants."
+        },
+        {
+          "id": "frontend-design-deslop",
+          "title": "Design a distinctive interface",
+          "description": "Set type, color and tokens first, then build and audit the page."
+        },
+        {
+          "id": "site-launch-checklist",
+          "title": "Check a site before launch",
+          "description": "Work through analytics, security, SEO, accessibility and launch steps."
+        },
+        {
+          "id": "chrome-extension",
+          "title": "Build a Chrome extension",
+          "description": "Choose the right Manifest V3 context, messaging and permissions for the job."
+        }
+      ],
+      "setup": "Install the whole collection or one skill at a time with the skills CLI. The writing and design skills run inside your agent with bundled references. promql-cli needs the promql tool and your own Prometheus-compatible server, and deep-research uses web search. Each skill declares the tools it may use."
+    },
+    {
+      "id": "openhop",
+      "published_at": "2026-12-24T06:00:00Z",
+      "tie_order": 3,
+      "name": "OpenHop",
+      "repo": "naorsabag/openhop",
+      "kind": "Agent skill and local app \u00b7 Interactive diagrams",
+      "license": "MIT",
+      "headline": "Step through how a system works, one hop at a time.",
+      "summary": "Ask your agent how a login, checkout or pipeline works and OpenHop answers with a diagram you can play, pause and scrub. The agent writes compact YAML at about 100 tokens a step, and the diagram opens from your own computer.",
+      "review": "directory/reviews/2026-12-24-openhop.md",
+      "commit": "927015aebbeeb2559e6296946b57b2594c9a1d37",
+      "skills": [
+        {
+          "id": "openhop",
+          "title": "Turn an explanation into a diagram",
+          "description": "Map the parts, the steps between them and the data that crosses each one."
+        }
+      ],
+      "setup": "Run npx openhop init and restart your agent. It needs Node.js 20.19 or later. The skill starts a server bound to your own computer and stores flows there. Sharing a flow puts it inside the link itself, so anyone with the link can read it.",
+      "links": [
+        {
+          "label": "Live demo",
+          "url": "https://naorsabag.github.io/openhop/"
+        }
+      ]
+    },
+    {
+      "id": "bm-skills",
+      "published_at": "2026-12-24T06:00:00Z",
+      "tie_order": 4,
+      "name": "Builder Methods Skills",
+      "repo": "buildermethods/bm-skills",
+      "kind": "Four skills \u00b7 Planning and building apps",
+      "license": "MIT",
+      "headline": "Take an app from idea to plan to a consistent interface.",
+      "summary": "Brian Casel's skills for people building with agents: write the requirements, set up a design system future agents will follow, make the favicon, and turn your own process into a skill.",
+      "review": "directory/reviews/2026-12-24-bm-skills.md",
+      "commit": "8e044d23db3d7d06e327141fa152f391dd6dfdbc",
+      "skills": [
+        {
+          "id": "bm-prd-creator",
+          "title": "Write the requirements",
+          "description": "Turn a raw idea into a PRD and a prompt for each build milestone."
+        },
+        {
+          "id": "bm-design-system",
+          "title": "Set up a design system",
+          "description": "Add documented components and rules to a React and Tailwind v4 app."
+        },
+        {
+          "id": "bm-favicon-creator",
+          "title": "Make the favicon",
+          "description": "Generate the full icon set and add the tags to your layout."
+        },
+        {
+          "id": "bm-skill-builder",
+          "title": "Build your own skill",
+          "description": "Turn a process you repeat into an agent skill, checked with a real run."
+        }
+      ],
+      "setup": "Copy the skills into your agent's skills folder or install the bm-skills plugin. bm-design-system needs React and Tailwind CSS v4, and bm-favicon-creator needs rsvg-convert and ImageMagick. The skills write files into your project and send nothing to Builder Methods.",
+      "site": "https://buildermethods.com"
     }
   ],
   "members": [

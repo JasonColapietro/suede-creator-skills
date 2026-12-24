@@ -1,0 +1,2241 @@
+{
+  "schema_version": 1,
+  "repository": "samber/cc-skills",
+  "listing_url": "https://skills.suedeai.ai/directory/samber/cc-skills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "d4aaf48f82f049748cf415b52a327f89",
+    "dataset_sha256": "75c3effce9e0ee5da09398e4d2ebd61167f957548f1e1b36495b5b22cf559124"
+  },
+  "listed_skill_count": 21,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "samber/cc-skills/chrome-extension",
+      "name": "chrome-extension",
+      "description": "Build Chrome extensions with Manifest V3. Use this skill whenever the user mentions Chrome extension, browser extension, manifest.json, content script, service worker (in extension context), popup, side panel, chrome.runtime, chrome.tabs, chrome.storage, chrome.scripting, or any Chrome extension API. Also trigger when the user wants to inject scripts into web pages, communicate between page and background, bypass CSP from a content script, build an RPC layer over chrome messaging, or publish to the Chrome Web Store. Covers both new extension projects and adding features to existing ones. Do NOT use for CRXJS/Vite-based builds with HMR — use samber/cc-skills@crxjs instead.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/chrome-extension/SKILL.md"
+      },
+      "quality": {
+        "score": 97,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/chrome-extension/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/chrome-extension/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/chrome-extension",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/chrome-extension",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/chrome-extension/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/copywriting-cta",
+      "name": "copywriting-cta",
+      "description": "Designs end-of-article CTAs — copy, layout, placement, A/B test plan, accessibility — for blog posts, newsletters, and essays. Use whenever the user asks to write, review, or improve a CTA at the bottom of an article; mentions \"end-of-post CTA\", \"call-to-action\", \"signup box\", \"newsletter CTA\", \"subscribe block\", or \"what should I put at the bottom\"; or asks how to turn readers into subscribers, leads, customers, or paying supporters. Covers personal blogs, paid newsletters (Substack, beehiiv, Ghost), and brand content-marketing blogs. Do NOT use for opening hooks, ledes, or post titles — use samber/cc-skills@copywriting-hooks instead. Not for landing-page, ad, or email copy.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/copywriting-cta/SKILL.md"
+      },
+      "quality": {
+        "score": 99,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-cta/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-cta/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/copywriting-cta",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/copywriting-cta",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/copywriting-cta/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/copywriting-hooks",
+      "name": "copywriting-hooks",
+      "description": "Writes opening hooks and post titles for long-form articles in EN or FR — blog posts, Substack/Medium/dev.to, LinkedIn long-form, newsletters, essays. Trigger whenever the user asks for a hook, opening, lede, intro, first sentence/paragraph, opener, accroche, attaque, phrase d'accroche, or première phrase — including punching up a flat intro or draft opening — or for a post title, titre d'article, or headline. Do NOT trigger for social posts (LinkedIn feed, Twitter/X, TikTok, Bluesky), READMEs, taglines, email subjects, ad copy, landing-page headlines, press releases, SEO meta, or body rewrites. Do NOT use for end-of-article CTAs — use samber/cc-skills@copywriting-cta instead.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/copywriting-hooks/SKILL.md"
+      },
+      "quality": {
+        "score": 97,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-hooks/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-hooks/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/copywriting-hooks",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/copywriting-hooks",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/copywriting-hooks/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/copywriting-prose-creator",
+      "name": "copywriting-prose-creator",
+      "description": "Codifies how a person or brand writes — lexicon, syntax, rhythm, structure, signature moves — into a PROSE.md guide, independent of emotional tone. Builds from SOUL.md and TONE.md, ports a guide to another channel, or reverse-engineers prose patterns from a corpus. Trigger on PROSE.md, writing style guide, prose guide, house style, ghostwriter style, writing playbook, banned words, sentence-length targets, or multi-writer consistency in a content factory. Do NOT use for writing actual content — use samber/cc-skills@linkedin-ghostwriting or samber/cc-skills@technical-article-writer instead. Not for tone decisions (samber/cc-skills@copywriting-tone-of-voice-creator), hooks, or CTAs.",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/copywriting-prose-creator/SKILL.md"
+      },
+      "quality": {
+        "score": 97,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-prose-creator/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-prose-creator/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/copywriting-prose-creator",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/copywriting-prose-creator",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/copywriting-prose-creator/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/copywriting-tone-of-voice-creator",
+      "name": "copywriting-tone-of-voice-creator",
+      "description": "Builds a brand tone of voice guide (TONE.md) — voice attributes with do's/don'ts, NN/g positioning, tone modulation matrix, lexicon, channel rules — for downstream content skills to consume. Also ports an existing TONE.md to a new channel (blog → LinkedIn, web → Twitter/X, in-product UI). Covers B2B SaaS, B2C/D2C, NGO, public sector, consulting, industrial, product-led, personal, and volunteering brands. Apply when the user wants to define or refresh a brand voice, port it to a new channel, or set up a content factory. Not for writing individual posts, articles, emails, or UI strings — use the dedicated writing skills. Not for SOUL.md, PROSE.md (samber/cc-skills@copywriting-prose-creator), or DESIGN.md.",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/copywriting-tone-of-voice-creator/SKILL.md"
+      },
+      "quality": {
+        "score": 97,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-tone-of-voice-creator/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/copywriting-tone-of-voice-creator/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/copywriting-tone-of-voice-creator",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/copywriting-tone-of-voice-creator",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/copywriting-tone-of-voice-creator/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/frontend-design-deslop",
+      "name": "frontend-design-deslop",
+      "description": "Designs distinctive, non-generic UI — typography, OKLCH color, design tokens (DESIGN.md), layout, components, motion, dark mode, accessibility — for landing pages, SaaS apps, dashboards, ecommerce, decks, docs, portfolios, avoiding the AI-slop / Claude-esque default look. Use whenever building or styling any web frontend, app, dashboard, landing page, deck, or artifact, or when the user says \"make it not look like AI\", \"de-slopify\", \"deslop\", \"less generic\", \"give it character\", \"design a UI for X\", \"design an app\", \"update DESIGN.md\", or complains the output looks like every other AI site. Trigger even on a bare \"build a UI for X\" with no aesthetic named. Not for writing marketing copy.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/frontend-design-deslop/SKILL.md"
+      },
+      "quality": {
+        "score": 99,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/frontend-design-deslop/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/frontend-design-deslop/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/frontend-design-deslop",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/frontend-design-deslop",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/frontend-design-deslop/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/humanizer-en-asd-ste100",
+      "name": "humanizer-en-asd-ste100",
+      "description": "Write or rewrite English into ASD-STE100 Simplified Technical English and strip AI artifacts (decorative emojis, Markdown residue) from technical documentation — maintenance manuals, procedures, medical device instructions, and API docs read by non-native speakers or machine translation. Enforces approved word meanings, technical noun and verb categories, the 20/25-word sentence limits, banned verb tenses, and passive-voice restrictions. Trigger on simplified technical english, STE, ASD-STE100, controlled language, translation-ready docs, de-slop this manual. Do NOT use for marketing copy, brand voice, or narrative writing; for French text use samber/cc-skills@humaniseur-fr instead.",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/humanizer-en-asd-ste100/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/humanizer-en-asd-ste100/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/humanizer-en-asd-ste100/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/humanizer-en-asd-ste100",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/humanizer-en-asd-ste100",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/humanizer-en-asd-ste100/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/influence-and-negotiation",
+      "name": "influence-and-negotiation",
+      "description": "Influence and negotiation toolkit for any interaction needing another person's agreement, even when the user never says 'negotiation'. Covers B2B sales, salary reviews and raise asks, collective bargaining and unions, hard 1:1s, recruitment closes, cross-cultural deals, mediation, and diplomatic messages — declining, pushing back on scope, justifying a delay, raising a concern, getting alignment. Use when the user says 'they just said X, what do I say' or 'draft a reply', or mentions a buyer, champion, procurement, RFP, sponsor, HR, union, or candidate, or a pushback, refusal, ghosting, no-decision, escalation, fixed budget, counter-offer, comp band, strike, BATNA, anchor, or concession.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/influence-and-negotiation/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/influence-and-negotiation/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/influence-and-negotiation/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/influence-and-negotiation",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/influence-and-negotiation",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/influence-and-negotiation/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/linkedin-ghostwriting",
+      "name": "linkedin-ghostwriting",
+      "description": "B2B LinkedIn ghostwriting — hooks, post structures, and copywriting frameworks for conversion-focused posts. Use when the user wants to write LinkedIn content, create ghostwritten posts, ghostwrite for a founder or executive, or develop a B2B social strategy. Apply when the user shares a story, result, or insight and wants it turned into a post. Do NOT use for newsletter or Substack issues — use samber/cc-skills@substack-ghostwriting instead.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/linkedin-ghostwriting/SKILL.md"
+      },
+      "quality": {
+        "score": 97,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/linkedin-ghostwriting/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/linkedin-ghostwriting/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/linkedin-ghostwriting",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/linkedin-ghostwriting",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/linkedin-ghostwriting/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/press-release-writer",
+      "name": "press-release-writer",
+      "description": "Write professional press releases for any occasion, media type, and region. Use when the user wants to write, draft, or improve a press release, communiqué de presse, media announcement, or news release — including product launches, funding rounds, partnerships, crisis communications, executive hires, events, M&A, and open source milestones. Covers media targets (print, digital/wire, broadcast, social/SMPR, trade press) and region-specific conventions worldwide. Also trigger on 'I need to announce something' or 'how do I tell the press about X'. Do NOT use for blog posts or technical articles — use samber/cc-skills@technical-article-writer instead; for newsletter issues, use samber/cc-skills@substack-ghostwriting.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/press-release-writer/SKILL.md"
+      },
+      "quality": {
+        "score": 99,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/press-release-writer/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/press-release-writer/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/press-release-writer",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/press-release-writer",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/press-release-writer/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/substack-ghostwriting",
+      "name": "substack-ghostwriting",
+      "description": "Write, optimize, and grow Substack content — newsletter issues (email-first) and web posts (web-first essays). Covers voice matching, Substack algorithm and Notes strategy, email formatting, SEO, growth tactics, and paid-subscriber monetization. Use when the user mentions Substack, a newsletter issue, a Substack post or article, evergreen content, newsletter growth, Notes, paid subscribers, 'ghostwrite for', or 'write in the style of' — and for newsletter or essay writing even when Substack is not named, or when adapting a blog post, talk, or thread into newsletter format. Do NOT use for generic blog post writing without a newsletter context — use samber/cc-skills@technical-article-writer instead.",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/substack-ghostwriting/SKILL.md"
+      },
+      "quality": {
+        "score": 99,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/substack-ghostwriting/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/substack-ghostwriting/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/substack-ghostwriting",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/substack-ghostwriting",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/substack-ghostwriting/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/technical-article-writer",
+      "name": "technical-article-writer",
+      "description": "Write technical articles and blog posts for developer audiences — tutorials, explainers, benchmarks, bug hunts, postmortems, and 'we rewrote it in X' posts — with title variants and developer-grade article structure. Use whenever the user asks to write a blog post, technical article, dev.to or Medium post, or any long-form technical content, including 'write about [technical topic]', 'turn this into a blog post', or 'I want to publish something about X', even without naming a format. Do NOT use for newsletter or Substack issues — use samber/cc-skills@substack-ghostwriting instead. Do NOT use for codifying an author's voice — use samber/cc-skills@copywriting-prose-creator instead.",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/technical-article-writer/SKILL.md"
+      },
+      "quality": {
+        "score": 99,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/technical-article-writer/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/samber/cc-skills/technical-article-writer/",
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/technical-article-writer",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/technical-article-writer",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/technical-article-writer/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/conventional-git",
+      "name": "conventional-git",
+      "description": "Conventional Commits v1.0.0 branch naming, worktree naming, and commit message standards for GitHub and GitLab projects. Use when creating branches, naming worktrees, writing commits, generating commit messages, reviewing branch conventions, or setting up changelog automation. Apply when your project needs consistent git history, SemVer-driven releases, parseable changelog generation, or automatic issue closing. Trigger when the user asks how to name a worktree, create a git worktree, or organize worktrees alongside branches.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/conventional-git/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/conventional-git/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/conventional-git",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/conventional-git",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/conventional-git/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/crxjs",
+      "name": "crxjs",
+      "description": "CRXJS Chrome extension development — true HMR for popup, options, content scripts, side panels, manifest-driven builds, dynamic content script imports (`?script`, `?script&module`), and `defineManifest` for type-safe manifests. Uses Vite as its build tool. Use when the user mentions CRXJS, crxjs, @crxjs/vite-plugin, 'extension with hot reload', 'HMR for chrome extension', or wants to set up a CRXJS-based Chrome extension project with any framework (React, Vue, Svelte, Solid, Vanilla). Also trigger when the user has an existing CRXJS project and wants to add features, fix HMR issues, or configure content scripts with CRXJS. For general Chrome extension architecture (messaging, CSP, storage, permissions) -> See `samber/cc-skills@chrome-extension` skill.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/crxjs/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/crxjs/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/crxjs",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/crxjs",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/crxjs/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/deep-research",
+      "name": "deep-research",
+      "description": "Deep research on any topic — broad parallel web searches, multi-source validation, confidence tracking, and a cited Markdown report. Use whenever the deliverable is a thorough sourced report rather than a quick answer: 'research <topic>', 'deep dive on X', 'analyze the landscape', 'competitive analysis', 'compare these options', 'who are the players in Z', 'literature review', 'background on Y', 'what papers exist on X', 'product teardown', 'regulatory overview', 'funding landscape', 'what trends are emerging in X', 'patent landscape', 'community health', or any request requiring scanning many sources and producing a cited written analysis. Covers 11 research types: market (TAM/SAM, segments, pricing, trends), domain (industry structure, ecosystem, regulatory overview), technical (architecture, tooling, benchmarks, technology evaluation), competitive (competitor teardown, positioning, win/loss), product (feature analysis, reviews, teardowns, roadmap signals), academic (literature survey, citation networks, key authors), person/org (due diligence on a company or public figure), financial (funding landscape, valuation multiples, revenue signals), legal (IP, patent landscape, litigation, compliance), trend (emerging signals, foresight, scenario mapping), community (ecosystem health, key voices, governance, fragmentation). Trigger even when phrased casually: 'look into X', 'what's the deal with Y', 'dig into Z', 'I need to understand the space', 'catch me up on X'. Do NOT use for single-fact lookups or one-off web questions.",
+      "category": "science-research",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/deep-research/SKILL.md"
+      },
+      "quality": {
+        "score": 90,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 3
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": false,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/deep-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/deep-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/deep-research",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/deep-research/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/humaniseur-fr",
+      "name": "humaniseur-fr",
+      "description": "Remove AI-writing patterns from French text and inject voice and personality. Use when editing, reviewing, or rewriting French content that reads like ChatGPT or Claude output. Detects and fixes 38 patterns: AI vocabulary (crucial, essentiel, notamment, dans le paysage), anglicisms from English-first models (faire du sens, adresser un problème), formulaic openings (À l'ère de, Dans un monde où), participle clauses in -ant, em dash overuse, decorative emojis, mixed guillemets and apostrophes, uniform sentence length. Trigger on humaniser, déslopifier, nettoyer le texte IA, enlever le slop, make it sound human. Do NOT use for English text — use samber/cc-skills@humanizer-en-asd-ste100 instead.",
+      "category": "writing-content",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/humaniseur-fr/SKILL.md"
+      },
+      "quality": {
+        "score": 89,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": false,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/humaniseur-fr/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/humaniseur-fr",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/humaniseur-fr",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/humaniseur-fr/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/promql-cli",
+      "name": "promql-cli",
+      "description": "CLI for querying Prometheus and PromQL-compatible engines (Thanos, Cortex, VictoriaMetrics, Grafana Mimir, Grafana Tempo...) — instant queries, range queries, metric discovery (metrics/labels/meta subcommands), output formats (table/csv/json/graph). Apply when executing PromQL queries, troubleshooting performance issues on a software having observability, investigating latency/error rates/saturation, or analyzing time series data.",
+      "category": "devops-cloud",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/promql-cli/SKILL.md"
+      },
+      "quality": {
+        "score": 87,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/promql-cli/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/promql-cli",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/promql-cli",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/promql-cli/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/site-launch-checklist",
+      "name": "site-launch-checklist",
+      "description": "Pre-launch checklist for shipping a new website or web app. Scope: analytics (GA4, PostHog, Google Search Console, Ahrefs), DNS, TLS and backups, legal and CNIL/GDPR compliance, security headers, SEO and GEO (robots.txt, sitemaps, llms.txt, hreflang, schema markup, keyword research), copywriting voice via TONE.md and a humanizer pass, OpenGraph and social previews, favicons and web manifest, Lighthouse, Core Web Vitals and WCAG quality gates, directory submissions, Product Hunt, G2/Capterra reviews, post-launch monitoring. Use when the user says 'checklist for the site', 'ready to ship', 'before I go live', 'ready for prod', 'audit before launch', or asks for a site review, pre-launch audit, or help launching a site or app, deploying a domain to production, or shipping a marketing, docs, SaaS, or lead-magnet site.",
+      "category": "marketing-seo",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/site-launch-checklist/SKILL.md"
+      },
+      "quality": {
+        "score": 89,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": false,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/site-launch-checklist/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/site-launch-checklist",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/site-launch-checklist",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/site-launch-checklist/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/skill-progressive-disclosure-design",
+      "name": "skill-progressive-disclosure-design",
+      "description": "Decide how to split skill content between SKILL.md and reference files for context efficiency and reliable triggering. Use this whenever creating a new Claude skill, refactoring an existing one, or when a SKILL.md is growing past 300-400 lines. Also trigger when the user mentions \"progressive disclosure\", \"reference files\", \"splitting skills\", \"skill bundling\", \"context window for skills\", \"SKILL.md too long\", \"what goes in references/\", \"skill structure\", or expresses any uncertainty about where to put content within a skill. Use this even if the user phrases the question as a triggering problem (\"how do I make my skill trigger better\"), because that question is often confused with the splitting question and needs to be disentangled first.",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/skill-progressive-disclosure-design/SKILL.md"
+      },
+      "quality": {
+        "score": 95,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/skill-progressive-disclosure-design/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/skill-progressive-disclosure-design",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/skill-progressive-disclosure-design",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/skill-progressive-disclosure-design/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/snyk-agent-scan-compliance",
+      "name": "snyk-agent-scan-compliance",
+      "description": "Compliance expert for snyk-agent-scan — the agent skill file scanner — NOT for other Snyk CLI tools (snyk test, snyk code SAST, snyk iac, snyk container). Fixes alerts through content restructuring, never by suppressing or deleting information. Covers every file in a skill directory: SKILL.md, references/, assets/, and any secondary markdown. Apply when authoring a new skill, editing an existing one, triaging a failed snyk-agent-scan run locally or in CI, or unblocking a PR held by agent scanner failures. Not applicable to dependency vulnerabilities, code security findings, or infrastructure misconfigurations — those are out of scope.",
+      "category": "security",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/snyk-agent-scan-compliance/SKILL.md"
+      },
+      "quality": {
+        "score": 90,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/snyk-agent-scan-compliance/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/snyk-agent-scan-compliance",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/snyk-agent-scan-compliance",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/snyk-agent-scan-compliance/SKILL.md"
+      }
+    },
+    {
+      "id": "samber/cc-skills/training-report",
+      "name": "training-report",
+      "description": "Produce a professional training/workshop report as a .docx file. Use this skill whenever the user mentions \"training report\", \"workshop report\", \"compte rendu\", \"compte rendu de formation\", \"formation report\", \"debriefing a workshop\", \"write up a training session\", \"résumé de formation\", or any request to document a training session, workshop, or onboarding event with individual participant feedback and recommendations. Also trigger when the user says things like \"I just ran a workshop and need to write it up\", \"help me summarize what happened in my training session\", or \"I need to report back to management about a session I ran\". Always use this skill — for short or long sessions, across any discipline (technical, soft skills, creative, compliance, onboarding, etc.) — whenever a structured written deliverable about a training event is needed.",
+      "category": "documents-office",
+      "license": "MIT",
+      "license_url": "https://github.com/samber/cc-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "e5d716ee487337a59875121469094e8fa0e84fbe",
+        "revision_status": "recorded",
+        "repository_commit_date": "2026-12-01",
+        "assessment_date": "2026-12-24",
+        "skill_md_url": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/training-report/SKILL.md"
+      },
+      "quality": {
+        "score": 96,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 1
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/samber/cc-skills/training-report/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/samber/cc-skills/tree/main/skills/training-report",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/samber/cc-skills/tree/main/skills/training-report",
+        "publisher_setup_url": "https://github.com/samber/cc-skills/blob/main/skills/training-report/SKILL.md"
+      }
+    }
+  ]
+}

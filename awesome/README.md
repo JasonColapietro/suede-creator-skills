@@ -8,7 +8,7 @@
 
 Compare agent skills with **0–99 quality scores**, verified against [Suede’s published rubric](https://skills.suedeai.ai/directory/methodology/). Find the workflow for your task, compare the evidence behind its score, then inspect the source before you install.
 
-Browse **4,055 scored skills from 187 repositories** across **16 categories**, with publisher credits and direct source links.
+Browse **4,092 scored skills from 191 repositories** across **16 categories**, with publisher credits and direct source links.
 
 The GitHub companion to the [Agent Skills Directory](https://skills.suedeai.ai/directory/), maintained by [Jason Colapietro / Suede](https://suedeai.ai/founder). Coverage follows the directory’s accepted snapshot and editorial rules. The [Suede Skills pack](../README.md) has its own installation guide.
 
@@ -26,8 +26,8 @@ The published quality scale is **0–99**. The rubric totals **100 points**; pub
 
 | Quality score / 100 | Accepted skills | Browse |
 | --- | ---: | --- |
-| **90–99 · A** | 2,494 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
-| **80–89 · B** | 1,520 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
+| **90–99 · A** | 2,527 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
+| **80–89 · B** | 1,524 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
 | **70–79 · C** | 41 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
 | **0–69 · D** | 0 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=D) |
 
@@ -37,22 +37,22 @@ For GitHub browsing, choose a category below. Numeric scores lead every listing,
 
 | Category | Quality scores / 100 | Accepted skills | Repositories |
 | --- | ---: | ---: | ---: |
-| [AI Agents and LLM Engineering](categories/ai-agents-llm.md) | **78–99 / 100** | 617 | 76 |
-| [Developer Tools and Frameworks](categories/developer-tools.md) | **78–99 / 100** | 579 | 73 |
-| [Marketing and SEO](categories/marketing-seo.md) | **82–98 / 100** | 402 | 30 |
-| [Product Management](categories/product-management.md) | **82–98 / 100** | 241 | 19 |
-| [Science and Research](categories/science-research.md) | **83–98 / 100** | 210 | 8 |
-| [DevOps and Cloud](categories/devops-cloud.md) | **78–99 / 100** | 362 | 39 |
+| [AI Agents and LLM Engineering](categories/ai-agents-llm.md) | **78–99 / 100** | 619 | 78 |
+| [Developer Tools and Frameworks](categories/developer-tools.md) | **78–99 / 100** | 582 | 74 |
+| [Marketing and SEO](categories/marketing-seo.md) | **82–99 / 100** | 418 | 32 |
+| [Product Management](categories/product-management.md) | **82–98 / 100** | 242 | 20 |
+| [Science and Research](categories/science-research.md) | **83–98 / 100** | 211 | 9 |
+| [DevOps and Cloud](categories/devops-cloud.md) | **78–99 / 100** | 363 | 40 |
 | [Video, Image, Audio and Creative](categories/media-creative.md) | **80–98 / 100** | 242 | 42 |
 | [Productivity and Knowledge Work](categories/productivity-knowledge.md) | **78–98 / 100** | 248 | 45 |
-| [Business, Sales and Finance](categories/business-finance.md) | **78–98 / 100** | 176 | 29 |
+| [Business, Sales and Finance](categories/business-finance.md) | **78–98 / 100** | 177 | 30 |
 | [Testing and QA](categories/testing-qa.md) | **78–99 / 100** | 194 | 36 |
 | [Data, Analytics and Databases](categories/data-databases.md) | **82–99 / 100** | 182 | 30 |
-| [Security](categories/security.md) | **82–98 / 100** | 115 | 22 |
-| [Frontend and Design](categories/frontend-design.md) | **80–99 / 100** | 213 | 36 |
-| [Writing and Editing](categories/writing-content.md) | **82–99 / 100** | 121 | 43 |
+| [Security](categories/security.md) | **82–98 / 100** | 116 | 23 |
+| [Frontend and Design](categories/frontend-design.md) | **80–99 / 100** | 216 | 38 |
+| [Writing and Editing](categories/writing-content.md) | **82–99 / 100** | 127 | 44 |
 | [Code Review and Code Quality](categories/code-review-quality.md) | **78–99 / 100** | 94 | 29 |
-| [Documents and Office Files](categories/documents-office.md) | **78–98 / 100** | 59 | 25 |
+| [Documents and Office Files](categories/documents-office.md) | **78–98 / 100** | 61 | 27 |
 
 Each skill appears in one category. A repository can contribute to several categories. Within each category, browse by publisher and use GitHub’s page search to find a name or task.
 
@@ -101,8 +101,12 @@ Each skill appears in one category. A repository can contribute to several categ
 - **[Lead Scorer](featured.md#lead-scorer)** by [nymphar-ai](https://github.com/nymphar-ai). Lead Scorer brings LinkedIn, X and Reddit conversations into a sales workflow with prospects, drafts and follow-ups.
 - **[AlphaSift](featured.md#alphasift)** by [ZhuLinsen](https://github.com/ZhuLinsen). AlphaSift screens a market with a saved strategy and separates the initial results from optional AI review.
 - **[ZeroAi](featured.md#zeroai)** by [shaodianzuo-code](https://github.com/shaodianzuo-code). ZeroAi lets an agent look up membership and digital code products in an independent storefront and return the matching product page.
+- **[Platinum SEO Engine](featured.md#platinum-seo-engine)** by [popiliadam](https://github.com/popiliadam). Platinum SEO Engine turns search work into repeatable workflows. Every input and output is checked against a schema, and every change is added to an append-only log, so an agency can trace a number back to the run that produced it.
+- **[cc-skills](featured.md#cc-skills)** by [samber](https://github.com/samber). Samuel Berthe's collection covers the writing around a product and the engineering behind it: brand voice, hooks, articles, press releases and launch checks beside Chrome extensions, commit conventions and Prometheus queries.
+- **[OpenHop](featured.md#openhop)** by [naorsabag](https://github.com/naorsabag). Ask your agent how a login, checkout or pipeline works and OpenHop answers with a diagram you can play, pause and scrub. The agent writes compact YAML at about 100 tokens a step, and the diagram opens from your own computer.
+- **[Builder Methods Skills](featured.md#bm-skills)** by [buildermethods](https://github.com/buildermethods). Brian Casel's skills for people building with agents: write the requirements, set up a design system future agents will follow, make the favicon, and turn your own process into a skill.
 
-These 37 editorial selections have [reviewed scope and setup guidance](featured.md); 6 more are featured with scan &amp; review pending. Editorial selection is separate from quality scores, security certification and README-badge verification. Featured plugins outside the scored skill snapshot are not included in the skill or repository counts above.
+These 41 editorial selections have [reviewed scope and setup guidance](featured.md); 6 more are featured with scan &amp; review pending. Editorial selection is separate from quality scores, security certification and README-badge verification. Featured plugins outside the scored skill snapshot are not included in the skill or repository counts above.
 
 ## Guides
 
@@ -155,7 +159,7 @@ The [publisher index](publishers.md) credits every listed repository and its own
 
 Accepted listing requests also enter through the [inclusion register](../directory/inclusions.json). Descriptions and scores come from [the saved dataset](../directory/skills.json); category copy comes from [the category definitions](../directory/categories.json). Upstream skills retain their own licenses and authorship.
 
-Dataset SHA-256: `990f24c639bf113dca9540d46d5c2d05928723822507b52534ca94fa4e1d0956`.
+Dataset SHA-256: `75c3effce9e0ee5da09398e4d2ebd61167f957548f1e1b36495b5b22cf559124`.
 
 ## Contribute and update
 

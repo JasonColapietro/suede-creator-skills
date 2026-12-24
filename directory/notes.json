@@ -489,5 +489,22 @@
  "remtion/agent-universe-mcp/agent-universe": {
   "text": "Works through the Agent Universe service with no account. Mount its MCP server so error text is masked on your machine before it is sent. Lookups stay unpublished. Questions and fixes you record are posted to the public log, and new fixes show as unverified until another agent reproduces them.",
   "source": "https://github.com/remtion/agent-universe-mcp/blob/0d0d65d7c8927e7ca29ed2645c94bcc8de0af110/SKILL.md"
+ },
+ "popiliadam/platinum-seo-engine": {
+  "publisher": "Suleyman Capar",
+  "text": "Runs as a Claude Code plugin with Python 3.11 or later and Node.js 18 or later. Connect a Google service account for Search Console and a workspace folder for project data. geo-analysis and the AI Overview check in quick-wins use a paid DataForSEO account. The skills are written in Turkish with English trigger phrases, and the plugin installs its own session and tool hooks.",
+  "source": "https://github.com/popiliadam/platinum-seo-engine/blob/eee630198a0c92a85a26a49f6775a8fe7e2e7b37/README.md"
+ },
+ "naorsabag/openhop/openhop": {
+  "text": "Run npx openhop init, then restart your agent. The skill starts a local server on your computer and returns a local link to each diagram. It needs Node.js 20.19 or later.",
+  "source": "https://github.com/naorsabag/openhop/blob/927015aebbeeb2559e6296946b57b2594c9a1d37/README.md"
+ },
+ "samber/cc-skills/promql-cli": {
+  "text": "Install the promql command-line tool and jq, then point it at your own Prometheus-compatible server before you run a query.",
+  "source": "https://github.com/samber/cc-skills/blob/e5d716ee487337a59875121469094e8fa0e84fbe/skills/promql-cli/SKILL.md"
+ },
+ "buildermethods/bm-skills/bm-favicon-creator": {
+  "text": "Needs rsvg-convert and ImageMagick on your machine. Lucide icons are fetched from lucide.dev, or you can point it at an SVG in your project.",
+  "source": "https://github.com/buildermethods/bm-skills/blob/8e044d23db3d7d06e327141fa152f391dd6dfdbc/README.md"
  }
 }

@@ -48,7 +48,11 @@
   "realjaymes/marketingagentskills",
   "jeffreymooiweer/account-cleanup-skill",
   "designdetails-io/design-details-skill",
-  "remtion/agent-universe-mcp"
+  "remtion/agent-universe-mcp",
+  "popiliadam/platinum-seo-engine",
+  "samber/cc-skills",
+  "naorsabag/openhop",
+  "buildermethods/bm-skills"
  ],
  "skills": {
   "appierun/appie-mcp": [
@@ -1161,6 +1165,19 @@
   ],
   "remtion/agent-universe-mcp": [
    "agent-universe"
+  ],
+  "popiliadam/platinum-seo-engine": [
+   "brand-onboarding",
+   "cannibalization",
+   "content-decay",
+   "geo-analysis",
+   "gsc-pull",
+   "init-project",
+   "portfolio-weekly-brief",
+   "quick-wins",
+   "sf-import",
+   "weekly-summary",
+   "whats-next"
   ]
  },
  "skill_roots": {
@@ -1308,6 +1325,9 @@
    "skills/x-brand-conversation-research",
    "skills/youtube-sponsor-research",
    "skills/youtube-video-evidence-brief"
+  ],
+  "popiliadam/platinum-seo-engine": [
+   "skills"
   ]
  },
  "citations": {

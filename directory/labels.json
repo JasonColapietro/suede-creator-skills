@@ -10291,5 +10291,143 @@
  },
  "jeffreymooiweer/account-cleanup-skill/account-cleanup": {
   "category": "productivity-knowledge"
+ },
+ "popiliadam/platinum-seo-engine/brand-onboarding": {
+  "category": "marketing-seo",
+  "summary": "Walks through brand identity, content settings and site profile for a new SEO project, then writes a schema-checked configuration file for approval."
+ },
+ "popiliadam/platinum-seo-engine/cannibalization": {
+  "category": "marketing-seo",
+  "summary": "Finds search queries where two or more pages of the same site compete, using Search Console data, and records each conflict for triage."
+ },
+ "popiliadam/platinum-seo-engine/content-decay": {
+  "category": "marketing-seo",
+  "summary": "Compares two 90-day Search Console windows to find pages losing clicks, so an editor can choose what to refresh first."
+ },
+ "popiliadam/platinum-seo-engine/geo-analysis": {
+  "category": "marketing-seo",
+  "summary": "Checks how often AI models mention or cite a brand for its keywords, compares that with organic rankings, and labels each gap with a next action."
+ },
+ "popiliadam/platinum-seo-engine/gsc-pull": {
+  "category": "marketing-seo",
+  "summary": "Pulls Search Console performance into the project workbook with recent and previous period deltas for clicks, impressions and position."
+ },
+ "popiliadam/platinum-seo-engine/init-project": {
+  "category": "marketing-seo",
+  "summary": "Creates the workspace for a new site: project configuration, master workbook, event log and portfolio entry. An existing workbook stays untouched."
+ },
+ "popiliadam/platinum-seo-engine/portfolio-weekly-brief": {
+  "category": "marketing-seo",
+  "summary": "Rolls the last seven days of every active site into one read-only portfolio brief, with a freshness flag for each data source."
+ },
+ "popiliadam/platinum-seo-engine/quick-wins": {
+  "category": "marketing-seo",
+  "summary": "Ranks pages at positions 11 to 20 by expected click uplift from Search Console data, so the closest ranking gains come first."
+ },
+ "popiliadam/platinum-seo-engine/sf-import": {
+  "category": "marketing-seo",
+  "summary": "Imports a Screaming Frog export into the project workbook: crawl, redirects, structured data, on-page, technical and robots findings."
+ },
+ "popiliadam/platinum-seo-engine/weekly-summary": {
+  "category": "marketing-seo",
+  "summary": "Writes a weekly report for one site from its workbook: tasks finished, tasks added, search activity and the opportunities still open."
+ },
+ "popiliadam/platinum-seo-engine/whats-next": {
+  "category": "marketing-seo",
+  "summary": "Reads the state of every active SEO project and suggests the next few actions in priority order. It recommends and leaves the choice to you."
+ },
+ "samber/cc-skills/chrome-extension": {
+  "category": "developer-tools",
+  "summary": "Builds Chrome extensions on Manifest V3, from choosing the right context for each job to messaging, storage, permissions and Web Store publishing."
+ },
+ "samber/cc-skills/conventional-git": {
+  "category": "developer-tools"
+ },
+ "samber/cc-skills/copywriting-cta": {
+  "category": "marketing-seo",
+  "summary": "Designs the call to action at the end of an article or newsletter: copy, layout, placement, accessibility and an A/B test plan."
+ },
+ "samber/cc-skills/copywriting-hooks": {
+  "category": "marketing-seo",
+  "summary": "Writes opening hooks and titles for articles, newsletters and long LinkedIn posts in English or French from a catalog of 18 hook types."
+ },
+ "samber/cc-skills/copywriting-prose-creator": {
+  "category": "writing-content",
+  "summary": "Turns the way a person or brand writes into a PROSE.md guide covering vocabulary, syntax, rhythm, structure and signature moves."
+ },
+ "samber/cc-skills/copywriting-tone-of-voice-creator": {
+  "category": "writing-content",
+  "summary": "Builds a TONE.md brand voice guide with attributes, dos and don'ts, a tone matrix and channel rules that other content skills can read."
+ },
+ "samber/cc-skills/crxjs": {
+  "category": "developer-tools"
+ },
+ "samber/cc-skills/deep-research": {
+  "category": "science-research"
+ },
+ "samber/cc-skills/frontend-design-deslop": {
+  "category": "frontend-design",
+  "summary": "Gives a web interface its own look by setting strategy, typography, color and design tokens before any code, then auditing the result."
+ },
+ "samber/cc-skills/humaniseur-fr": {
+  "category": "writing-content"
+ },
+ "samber/cc-skills/humanizer-en-asd-ste100": {
+  "category": "writing-content",
+  "summary": "Rewrites technical English into ASD-STE100 Simplified Technical English and strips leftover AI formatting from manuals and procedures."
+ },
+ "samber/cc-skills/influence-and-negotiation": {
+  "category": "business-finance",
+  "summary": "Prepares negotiations and difficult messages, from sales and salary talks to pushback on scope, with a clear line between influence and manipulation."
+ },
+ "samber/cc-skills/linkedin-ghostwriting": {
+  "category": "marketing-seo",
+  "summary": "Turns a story, result or insight into a B2B LinkedIn post with a hook, a structure and a finished draft for the person to publish."
+ },
+ "samber/cc-skills/press-release-writer": {
+  "category": "marketing-seo",
+  "summary": "Drafts press releases for launches, funding, hires, events and crises, adapted to the media target and regional conventions."
+ },
+ "samber/cc-skills/promql-cli": {
+  "category": "devops-cloud"
+ },
+ "samber/cc-skills/site-launch-checklist": {
+  "category": "marketing-seo"
+ },
+ "samber/cc-skills/skill-progressive-disclosure-design": {
+  "category": "ai-agents-llm"
+ },
+ "samber/cc-skills/snyk-agent-scan-compliance": {
+  "category": "security"
+ },
+ "samber/cc-skills/substack-ghostwriting": {
+  "category": "writing-content",
+  "summary": "Writes and edits Substack issues and web posts in the author's voice, with formatting, Notes, SEO and growth guidance."
+ },
+ "samber/cc-skills/technical-article-writer": {
+  "category": "writing-content",
+  "summary": "Writes developer articles such as tutorials, benchmarks, bug hunts and postmortems, with title variants and a structure for each type."
+ },
+ "samber/cc-skills/training-report": {
+  "category": "documents-office"
+ },
+ "naorsabag/openhop/openhop": {
+  "category": "documents-office",
+  "summary": "Turns a question about how a system works into an interactive diagram you step through hop by hop, drawn from compact YAML on your own machine."
+ },
+ "buildermethods/bm-skills/bm-design-system": {
+  "category": "frontend-design"
+ },
+ "buildermethods/bm-skills/bm-favicon-creator": {
+  "category": "frontend-design",
+  "summary": "Generates a complete favicon set from a Lucide icon or your own SVG in your chosen colors, then adds the favicon tags to your layout."
+ },
+ "buildermethods/bm-skills/bm-prd-creator": {
+  "category": "product-management",
+  "summary": "Interviews you about an app idea and writes a product requirements document plus a milestone prompt for each stage a coding agent will build."
+ },
+ "buildermethods/bm-skills/bm-skill-builder": {
+  "category": "ai-agents-llm",
+  "summary": "Interviews you about a repeatable process, builds it into an agent skill against a conventions checklist, then checks it with a real run."
  }
 }

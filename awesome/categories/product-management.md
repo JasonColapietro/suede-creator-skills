@@ -6,7 +6,7 @@
 
 Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Product managers use them to get structured drafts and reviews from an agent that already knows the framework, the template and the questions to ask.
 
-**241 accepted skills · 19 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**242 accepted skills · 20 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=product-management&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -16,6 +16,7 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 <summary>Browse publishers in this category</summary>
 
 - [avelikiy/great\_cto](#avelikiy--great-cto)
+- [buildermethods/bm-skills](#buildermethods--bm-skills)
 - [coreyhaines31/marketingskills](#coreyhaines31--marketingskills)
 - [deanpeters/Product-Manager-Skills](#deanpeters--product-manager-skills)
 - [Digidai/product-manager-skills](#digidai--product-manager-skills)
@@ -51,6 +52,14 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 - **85/100 · B** · [brainstorming](https://github.com/avelikiy/great_cto/blob/main/skills/brainstorming/SKILL.md): Structured idea generation + multi-LLM debate for the product-owner stage. [Suede](https://skills.suedeai.ai/directory/avelikiy/great-cto/#brainstorming)
 - **85/100 · B** · [discovery](https://github.com/avelikiy/great_cto/blob/main/skills/discovery/SKILL.md): Structured pre-design questioning to surface hidden constraints before any architecture decision is locked in. [Suede](https://skills.suedeai.ai/directory/avelikiy/great-cto/#discovery)
 - **85/100 · B** · [verticals](https://github.com/avelikiy/great_cto/blob/main/skills/verticals/SKILL.md): Domain knowledge for SMB industry products — the vocabulary, the entities a spec must model, the incumbent to route around, and what a naive build gets wrong — one file per industry, plus local SEO and money-on-a-phone. [Suede](https://skills.suedeai.ai/directory/avelikiy/great-cto/#verticals)
+
+<a id="buildermethods--bm-skills"></a>
+
+## buildermethods/bm-skills
+
+[Repository](https://github.com/buildermethods/bm-skills) · Publisher: [buildermethods](https://github.com/buildermethods) · [Suede listing](https://skills.suedeai.ai/directory/buildermethods/bm-skills/)
+
+- **91/100 · A** · [bm-prd-creator](https://github.com/buildermethods/bm-skills/blob/main/skills/bm-prd-creator/SKILL.md): Interviews you about an app idea and writes a product requirements document plus a milestone prompt for each stage a coding agent will build. [Suede](https://skills.suedeai.ai/directory/buildermethods/bm-skills/bm-prd-creator/)
 
 <a id="coreyhaines31--marketingskills"></a>
 

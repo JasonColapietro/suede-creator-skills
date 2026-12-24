@@ -6,7 +6,7 @@
 
 Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an agent the libraries and procedures to read, create and edit office documents that open cleanly in the apps people use.
 
-**59 accepted skills · 25 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**61 accepted skills · 27 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=documents-office&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -28,12 +28,14 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 - [mattpocock/skills](#mattpocock--skills)
 - [mblode/agent-skills](#mblode--agent-skills)
 - [MiniMax-AI/skills](#minimax-ai--skills)
+- [naorsabag/openhop](#naorsabag--openhop)
 - [nextlevelbuilder/ui-ux-pro-max-skill](#nextlevelbuilder--ui-ux-pro-max-skill)
 - [oleenwang/docsmith-skills](#oleenwang--docsmith-skills)
 - [openai/skills](#openai--skills)
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [PSPDFKit-labs/nutrient-agent-skill](#pspdfkit-labs--nutrient-agent-skill)
+- [samber/cc-skills](#samber--cc-skills)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
 - [taskade/skills](#taskade--skills)
@@ -178,6 +180,14 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 - **83/100 · B** · [pptx-generator](https://github.com/MiniMax-AI/skills/blob/main/skills/pptx-generator/SKILL.md): Generate, edit, and read PowerPoint presentations. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#pptx-generator)
 - **82/100 · B** · [ppt-orchestra-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/ppt-orchestra-skill/SKILL.md): Plan and orchestrate multi-slide PowerPoint creation from scratch. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#ppt-orchestra-skill) · License: Proprietary (review terms)
 
+<a id="naorsabag--openhop"></a>
+
+## naorsabag/openhop
+
+[Repository](https://github.com/naorsabag/openhop) · Publisher: [naorsabag](https://github.com/naorsabag) · [Suede listing](https://skills.suedeai.ai/directory/naorsabag/openhop/openhop/)
+
+- **94/100 · A** · [openhop](https://github.com/naorsabag/openhop/blob/master/skills/openhop/SKILL.md): Turns a question about how a system works into an interactive diagram you step through hop by hop, drawn from compact YAML on your own machine. [Suede](https://skills.suedeai.ai/directory/naorsabag/openhop/openhop/)
+
 <a id="nextlevelbuilder--ui-ux-pro-max-skill"></a>
 
 ## nextlevelbuilder/ui-ux-pro-max-skill
@@ -225,6 +235,14 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 [Repository](https://github.com/PSPDFKit-labs/nutrient-agent-skill) · Publisher: [PSPDFKit-labs](https://github.com/PSPDFKit-labs) · [Suede listing](https://skills.suedeai.ai/directory/pspdfkit-labs/nutrient-agent-skill/nutrient-document-processing/)
 
 - **93/100 · A** · [nutrient-document-processing](https://github.com/PSPDFKit-labs/nutrient-agent-skill/blob/main/nutrient-document-processing/SKILL.md): Processes documents with Nutrient DWS Processor for PDF generation and conversion, OCR, redaction, watermarking, signing, password protection, optimization, and PDF/A or PDF/UA output. [Suede](https://skills.suedeai.ai/directory/pspdfkit-labs/nutrient-agent-skill/nutrient-document-processing/)
+
+<a id="samber--cc-skills"></a>
+
+## samber/cc-skills
+
+[Repository](https://github.com/samber/cc-skills) · Publisher: [samber](https://github.com/samber) · [Suede listing](https://skills.suedeai.ai/directory/samber/cc-skills/)
+
+- **96/100 · A** · [training-report](https://github.com/samber/cc-skills/blob/main/skills/training-report/SKILL.md): Produce a professional training/workshop report as a .docx file. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#training-report)
 
 <a id="sanjay3290--ai-skills"></a>
 
