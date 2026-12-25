@@ -43,7 +43,8 @@
         "suede-copy",
         "suede-design",
         "suede-deslop",
-        "suede-interface-explain"
+        "suede-interface-explain",
+        "suede-unslop-ui"
       ]
     },
     {

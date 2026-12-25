@@ -457,6 +457,14 @@ export const SEO_KEYWORDS = {
     "read-only interface analysis",
     "Suede Skills",
   ],
+  "skills/suede-unslop-ui.html": [
+    "unslop UI",
+    "AI-generated UI",
+    "vibe-coded interface cleanup",
+    "UI declutter",
+    "interface design rules",
+    "Suede Skills",
+  ],
   "skills/suede-copy.html": [
     "copy",
     "conversion copy",
