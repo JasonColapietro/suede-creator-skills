@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "JasonColapietro/suede-creator-skills",
-  "source_revision": "e47bec1f4f19de20a614f228148d0d8410dea46b",
+  "source_revision": "160fcf183a275bd5ccf8bdb7cd0d1b8ba0a117a3",
   "source_branch": "main",
   "source_status": "proposed_draft_revision",
   "assessment_date": "2026-12-25",
@@ -101,11 +101,11 @@
     ".gitignore": "5054b52cdd422672cd3f88bb240b9020d9be918826049c9ab12f101774e9d38b",
     ".mcp.json": "b8a6c2fa583218c2a6981c3ad56010908994d7a990d6ebfeba9682825f57e43d",
     ".plugin-scanner.toml": "f875c40603c056f2a786e0375fc3dfdfb04b8f99a236b1646d863b0391a9fdf5",
-    "AGENTS.md": "4f19b777e4deb038376b7fadcc8857298e3000a45377009ac9b56be5ae9626c3",
+    "AGENTS.md": "6ba7808cdac93b8272a91ec12a0b4dd6039b809cdf3ce4f5c26c1de65ad5aab2",
     "CITATION.cff": "249be43f1736bb07869b7cd331fca67275366425009fe7dcc6e058115bf3a7c4",
-    "CLAUDE.md": "ea03f4d9f3545934014126cc0f604b63534f2590706257366ee7dae05e22a2bc",
+    "CLAUDE.md": "8827f5168db76b5bed3c5fe2ef9e194770f6d8a92fa1f3addba022ff1b4a372b",
     "COPY.md": "314d8ead9aa8d32a5e80f82155f49386fae3b77a8392f7de41eb280758da4b3c",
-    "DESIGN.md": "93506c36751c8a2e52943749efb4709721a0cd1c3b99927c48f546a35558c1fb",
+    "DESIGN.md": "8e7caf6772f04e99a63d3f2c2ce7f7e48cfff2131091609682c44d29377950c3",
     "DISTRIBUTION.md": "b3791d399adb6fc306001b55af4d29674fe6b5698baf3e70cbb1344910461667",
     "Dockerfile": "8ba1b482815ab6fb87674f7e8692ddba03949ebc15a90e0f4b960a0917d4280d",
     "LICENSE": "390c500d0f8982eb7da3e40aa2c69568c633e0bf248ba2e3f00d093afd0706a1",
@@ -1009,5 +1009,5 @@
   "external_after_sha256": "788970d2ce76c9529ba5318274b7a2a7cde3f63aaccb2257c48736075a1219f8",
   "security_scan_status": "not_scanned",
   "dataset_before_sha256": "ffa4ce4ec004e7724e9b4a968197d8c634a269c2381fef234af29ef9e30737c8",
-  "dataset_after_sha256": "8069272a6648cbc237db9af4722bd7b4a3e3e8ae8ccf608bcc16f6af3b956d4b"
+  "dataset_after_sha256": "83cab3a3bf18af1ddb04a5c148ba5fad483d7d8cf41dfd6a03e60e985d24b6a9"
 }
