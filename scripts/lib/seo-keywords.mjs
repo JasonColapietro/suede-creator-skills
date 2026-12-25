@@ -458,7 +458,7 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-design-guides.html": [
-    "design guide skill",
+    "design guides",
     "spacing scale",
     "layout grid",
     "responsive breakpoints",
