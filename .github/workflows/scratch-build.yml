@@ -1,0 +1,20 @@
+name: Scratch build (animation tools renders)
+on:
+  push:
+    branches: [claude/animation-tools-scratch-build]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: bash .scratch/run.sh
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs/book out
+          git commit -m "Scratch renders"
+          git push

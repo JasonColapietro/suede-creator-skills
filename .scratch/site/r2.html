@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>r2</title><style>body{font:16px/1.5 Inter,sans-serif;margin:40px;max-width:640px}button{min-height:44px;padding:0 16px}:root {
+  --motion-time: 200ms;
+  --motion-ease: ease-out;
+}
+li{padding:12px;border:1px solid #ccc;margin:8px 0;list-style:none}</style><body><h1 id="h" tabindex="-1">Orders</h1><ul data-list><li data-id="1">Order 1 <button>Done</button> <a href="#">Open</a></li><li data-id="2">Order 2 <button>Done</button> <a href="#">Open</a></li><li data-id="3">Order 3 <button>Done</button> <a href="#">Open</a></li><li data-id="4">Order 4 <button>Done</button> <a href="#">Open</a></li></ul><article id="detail" hidden style="padding:40px;border:1px solid"><h2 tabindex="-1">Detail</h2></article><script type="module">function changeView(update) {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!document.startViewTransition || reduce) {
+    update();
+    return;
+  }
+  document.startViewTransition(update);
+}
+
+function openDetail(card, detail) {
+  card.style.viewTransitionName = "selected-card";
+  changeView(() => {
+    card.style.viewTransitionName = "";
+    card.closest("[data-list]").hidden = true;
+    detail.style.viewTransitionName = "selected-card";
+    detail.hidden = false;
+    detail.querySelector("h2").focus();
+  });
+}
+
+function nameRows(list) {
+  for (const row of list.children) {
+    row.style.viewTransitionName = `row-${row.dataset.id}`;
+  }
+}
+
+function removeRow(row, heading) {
+  const next = row.nextElementSibling ?? row.previousElementSibling;
+  changeView(() => {
+    row.remove();
+    (next?.querySelector("button") ?? heading).focus();
+  });
+}
+;const l=document.querySelector("ul");nameRows(l);l.addEventListener("click",e=>{const li=e.target.closest("li");if(e.target.matches("button"))removeRow(li,document.querySelector("#h"));if(e.target.matches("a")){e.preventDefault();nameRows(l);[...l.children].forEach(x=>x.style.viewTransitionName="");openDetail(li,document.querySelector("#detail"))}})</script></body></html>
