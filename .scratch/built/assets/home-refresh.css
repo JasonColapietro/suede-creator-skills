@@ -1,0 +1,262 @@
+/* Homepage visual refresh (loaded last on docs/index.html).
+   1. One content column: every section's text starts on the same left edge
+      (1100px column, 40px gutter; 24px under 640px), instead of the five
+      edges the page had drifted into (hero 1180, landing 1180, most 1100,
+      training 900, founder/FAQ 820).
+   2. The six specialties become cards with a proportional lane bar.
+   Long-form text keeps its reading measure via max-width on the text itself,
+   not on the column. */
+
+:root { --home-col: 1100px; --home-gutter: 40px; }
+@media (max-width: 640px) { :root { --home-gutter: 24px; } }
+
+/* ---------- 1. shared column ---------- */
+.skills-home #hero-inner,
+.skills-home .landing-inner,
+.skills-home .faq-inner,
+.skills-home #creator-training > div {
+  max-width: var(--home-col) !important;
+  padding-left: var(--home-gutter) !important;
+  padding-right: var(--home-gutter) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box;
+}
+.skills-home #creator-training { padding-left: 0 !important; padding-right: 0 !important; }
+.skills-home #creator-training p,
+.skills-home .faq-inner > p { max-width: 72ch; }
+.skills-home .faq-inner .faq-item { max-width: 860px; }
+.skills-home #founder-record .faq-inner > div,
+.skills-home #founder-record .faq-inner > article { max-width: 860px; }
+
+/* ---------- 2. specialty cards ---------- */
+.skills-home .lanes-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  border-top: 0;
+  margin-top: 8px;
+}
+.skills-home .lane-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "name count"
+    "desc desc"
+    "bar  bar";
+  align-items: center;
+  gap: 10px 16px;
+  min-height: 188px;
+  padding: 26px 24px 24px;
+  border: 1px solid #241d30;
+  border-radius: 6px;
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(182, 255, 77, 0.06), transparent 60%),
+    #0e0a14;
+  text-decoration: none;
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+}
+.skills-home .lane-row::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 24px;
+  width: 44px; height: 2px;
+  background: #b6ff4d;
+  transition: width 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.skills-home .lane-row:hover,
+.skills-home .lane-row:focus-visible {
+  border-color: #3e5a3a;
+  background-color: #110d18;
+  transform: translateY(-2px);
+}
+.skills-home .lane-row:hover::before,
+.skills-home .lane-row:focus-visible::before { width: calc(100% - 48px); }
+.skills-home .lane-row:focus-visible { outline: 2px solid #b6ff4d; outline-offset: 3px; }
+
+.skills-home .lane-row .lane-name {
+  grid-area: name;
+  font-size: clamp(22px, 2vw, 26px);
+  line-height: 1.15;
+  color: #eceaef;
+}
+.skills-home .lane-row .lane-count {
+  grid-area: count;
+  font: 600 12px/1 var(--font-mono, ui-monospace, monospace);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #b6ff4d;
+  white-space: nowrap;
+  padding: 6px 8px;
+  border: 1px solid #2c4a25;
+  border-radius: 3px;
+  background: rgba(182, 255, 77, 0.06);
+}
+.skills-home .lane-row .lane-desc {
+  grid-area: desc;
+  align-self: start;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: #a39bb1;
+}
+.skills-home .lane-bar {
+  grid-area: bar;
+  align-self: end;
+  display: flex;
+  gap: 4px;
+  height: 6px;
+  margin-top: 6px;
+}
+.skills-home .lane-bar i {
+  flex: var(--n) 1 0;
+  border-radius: 1px;
+  background: #b6ff4d;
+  transform-origin: left;
+}
+.skills-home .lane-bar i:nth-child(2) { background: #6fae3a; }
+.skills-home .lane-bar i:nth-child(3) { background: #3f6b2a; }
+/* Bars fill from the axis when the list scrolls into view; without JS, or
+   before the observer runs, they render full. */
+.skills-home .lane-bar i { transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
+.js-on .skills-home .lanes-list.reveal:not(.in-view) .lane-bar i { transform: scaleX(0); }
+.js-on .skills-home .lanes-list .lane-row:nth-child(2) .lane-bar i { transition-delay: 0.06s; }
+.js-on .skills-home .lanes-list .lane-row:nth-child(3) .lane-bar i { transition-delay: 0.12s; }
+.js-on .skills-home .lanes-list .lane-row:nth-child(4) .lane-bar i { transition-delay: 0.18s; }
+.js-on .skills-home .lanes-list .lane-row:nth-child(5) .lane-bar i { transition-delay: 0.24s; }
+.js-on .skills-home .lanes-list .lane-row:nth-child(6) .lane-bar i { transition-delay: 0.30s; }
+
+@media (max-width: 980px) {
+  .skills-home .lanes-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .skills-home .lanes-list { grid-template-columns: 1fr; gap: 12px; }
+  .skills-home .lane-row { min-height: 0; padding: 22px 20px 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skills-home .lane-row, .skills-home .lane-row::before { transition: none; }
+  .skills-home .lane-row:hover { transform: none; }
+  .skills-home .lane-bar i { transition: none !important; transform: none !important; }
+}
+
+/* The hero now shares the 1100px column; give the headline side more of it
+   so the headline keeps its three-line shape. */
+@media (min-width: 981px) {
+  .skills-home #hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) !important; gap: 48px !important; }
+}
+
+/* The AI Instructions link sits in a bare <p> after the footer columns; give
+   it the footer's link treatment instead of browser defaults at x=0. */
+.skills-home footer > p:last-child {
+  max-width: var(--home-col);
+  margin: 4px auto 28px;
+  padding: 0 var(--home-gutter);
+  box-sizing: border-box;
+  text-align: center;
+  font-size: 13px;
+}
+.skills-home footer > p:last-child a { color: #a39bb1; text-decoration: none; transition: color 0.15s; }
+.skills-home footer > p:last-child a:hover { color: #b6ff4d; }
+.skills-home footer > p:last-child a:focus-visible { outline: 2px solid #b6ff4d; outline-offset: 3px; }
+
+/* ---------- 3. cyberpunk pass ----------
+   Flat near-black, three hard neons with fixed jobs, no ambient effects.
+   Lime = action (primary CTA, counts). Magenta = emphasis (headline hit,
+   card and section rules). Cyan = links, labels and data. No glows, blur
+   washes, grain, vignettes, soft shadows or 3D renders. */
+.skills-home {
+  --cp-magenta: #ff2a6d;
+  --cp-cyan: #00f0ff;
+}
+
+/* Ambient hero effects and the rendered knot: removed. */
+.skills-home :is(#hero-bg-ring, #hero-bg-glow, #hero-grain, #hero-vignette) { display: none !important; }
+.skills-home .example-art { display: none; }
+.skills-home #hero { background: var(--cp-bg) !important; border-bottom: 1px solid var(--cp-border); }
+.skills-home .hero-status { background: var(--cp-bg); }
+
+/* Headline hit: a hard magenta block, not italic glow text. */
+.skills-home #hero-headline .hh-risk {
+  font-style: normal;
+  color: var(--cp-bg);
+  background: var(--cp-magenta);
+  padding: 0 .08em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.skills-home #hero-eyebrow { color: var(--cp-cyan); }
+.skills-home #hero-eyebrow::before { background: var(--cp-magenta); }
+
+/* Square, flat panels and buttons. */
+.skills-home #hero-ctas a,
+.skills-home #hero-example,
+.skills-home .install-terminal,
+.skills-home .lane-row,
+.skills-home .lane-row .lane-count { border-radius: 0; box-shadow: none; }
+.skills-home #hero-example { border-color: var(--cp-border); border-top: 2px solid var(--cp-cyan); background: var(--cp-panel); }
+.skills-home #hero-example .install-terminal-bar { background: var(--cp-bg); border-color: var(--cp-border); }
+.skills-home #example-title { color: var(--cp-cyan); }
+.skills-home .example-request { background: var(--cp-bg); }
+.skills-home #hero-cta-star:hover { background: var(--cp-text); border-color: var(--cp-text); }
+.skills-home #hero-cta-secondary:hover { border-color: var(--cp-cyan); color: var(--cp-cyan); }
+.skills-home #hero-ctas #hero-cta-scope { text-decoration-color: var(--cp-cyan); }
+
+/* Specialty cards: no gradient wash, no lift; magenta rule. */
+.skills-home .lane-row { background: var(--cp-panel); border-color: var(--cp-border); }
+.skills-home .lane-row::before { background: var(--cp-magenta); left: 0; width: 56px; }
+.skills-home .lane-row:hover,
+.skills-home .lane-row:focus-visible { transform: none; background-color: var(--cp-panel); border-color: var(--cp-magenta); }
+.skills-home .lane-row:hover::before,
+.skills-home .lane-row:focus-visible::before { width: 100%; }
+.skills-home .lane-row .lane-count { background: transparent; }
+
+/* Section labels and task rows. */
+.skills-home .lanes-eyebrow { color: var(--cp-magenta) !important; }
+.skills-home .task-target { color: var(--cp-cyan); }
+.skills-home .task-row:hover h3,
+.skills-home .task-row:focus-visible h3 { color: var(--cp-accent); }
+.skills-home .landing-links a,
+.skills-home .landing-detail a,
+.skills-home .example-result a { color: var(--cp-cyan); }
+
+/* The SEO + GEO section leads the page: give it a hard magenta edge. */
+.skills-home #seo-geo { border-top: 2px solid var(--cp-magenta); }
+.skills-home #seo-geo .task-row { border-bottom-color: var(--cp-border); }
+
+/* Marquee reads as a data feed. */
+.skills-home .marquee { background: var(--cp-bg); border-block: 1px solid var(--cp-border); }
+.skills-home .marquee-item { color: var(--cp-cyan); }
+.skills-home .marquee-item:nth-child(3n+2) { color: var(--cp-magenta); }
+
+/* ---------- 4. Open GEO launch card (hero, right column) ---------- */
+.skills-home #hero-announce {
+  display: inline-flex; align-items: center; gap: 10px; width: fit-content;
+  margin: 0 0 18px; padding: 6px 12px 6px 6px;
+  border: 1px solid var(--cp-magenta); color: var(--cp-text);
+  font: 600 13px/1.4 system-ui, sans-serif; text-decoration: none;
+}
+.skills-home #hero-announce b { background: var(--cp-magenta); color: var(--cp-bg); padding: 2px 6px; font: 700 11px/1.4 ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; }
+.skills-home #hero-announce:is(:hover, :focus-visible) { color: var(--cp-magenta); }
+.skills-home #hero-copy { display: flex; flex-direction: column; }
+
+.skills-home #open-geo {
+  border: 1px solid var(--cp-border); border-top: 3px solid var(--cp-magenta);
+  background: var(--cp-panel); padding: 24px;
+}
+.skills-home #open-geo .og-kicker { margin: 0 0 12px; color: var(--cp-cyan); font: 600 12px/1.5 ui-monospace, monospace; letter-spacing: .06em; text-transform: uppercase; }
+.skills-home #open-geo .og-new { background: var(--cp-accent); color: var(--cp-bg); padding: 1px 6px; margin-right: 6px; }
+.skills-home #open-geo h2 { margin: 0 0 12px; font-family: var(--font-display); font-size: clamp(24px, 2.3vw, 31px); line-height: 1.12; letter-spacing: -.02em; color: var(--cp-text); }
+.skills-home #open-geo .og-lede { margin: 0 0 16px; color: var(--cp-muted); font-size: 14.5px; line-height: 1.6; }
+.skills-home #open-geo .og-label { margin: 14px 0 6px; color: var(--cp-muted); font: 600 11px/1.4 ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; }
+.skills-home #open-geo .og-cmd { margin: 0; padding: 12px 14px; background: var(--cp-bg); border: 1px solid var(--cp-border); overflow-x: auto; }
+.skills-home #open-geo .og-cmd code { color: var(--cp-accent); font: 13px/1.6 ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.skills-home #open-geo .og-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 20px; }
+.skills-home #open-geo .og-links a { color: var(--cp-cyan); font-size: 14px; text-underline-offset: 4px; }
+.skills-home #open-geo .og-links .og-primary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; background: var(--cp-accent); color: var(--cp-bg); font-weight: 700; text-decoration: none; }
+.skills-home #open-geo .og-links .og-primary:is(:hover, :focus-visible) { background: var(--cp-text); }
+
+/* The worked example now sits under the SEO + GEO task list. */
+.skills-home #seo-geo-example { margin-top: 40px; max-width: 640px; }
+.skills-home #seo-geo-example-note { margin: 8px 2px 0; font-size: 12px; color: var(--cp-muted); }
+@media (max-width: 640px) { .skills-home #open-geo { padding: 20px 16px; } .skills-home #open-geo .og-cmd code { font-size: 12px; } }

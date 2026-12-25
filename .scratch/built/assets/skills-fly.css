@@ -1,0 +1,221 @@
+/* Fly theme for the skills catalog (docs/skills/index.html only).
+   Light canvas, deep-indigo ink (#281950), violet action color (#7c3aed),
+   serif display over Bricolage Grotesque body, 4px spacing, pill controls.
+   Loaded after skills-premium.css; every rule is scoped to .skills-fly so the
+   homepage, which shares the premium sheet, keeps its dark register. */
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("fonts/bricolage-grotesque-400-latin.woff2") format("woff2");
+  font-weight: 400 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("fonts/bricolage-grotesque-700-latin.woff2") format("woff2");
+  font-weight: 600 800; font-style: normal; font-display: swap;
+}
+
+html:has(body.skills-fly) { color-scheme: light; scrollbar-color: #cfc3ee #ffffff; background: #ffffff; }
+
+body.skills-fly {
+  color-scheme: light;
+  --fly-ink: #281950;
+  --fly-violet: #7c3aed;
+  --fly-violet-deep: #5b21b6;
+  --fly-tint: #f6f2fe;
+  --fly-line: #e3daf6;
+  --fly-display: "Mackinac", "P22 Mackinac Pro", "Fraunces", Georgia, "Times New Roman", serif;
+  --fly-body: "Bricolage Grotesque", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --fly-shadow: 0 1px 2px rgba(40, 25, 80, 0.06), 0 8px 24px rgba(40, 25, 80, 0.08);
+
+  --bg: #ffffff;
+  --surface: var(--fly-tint);
+  --card: #ffffff;
+  --border: var(--fly-line);
+  --hairline: #efe9fa;
+  --gold: var(--fly-violet);
+  --red: var(--fly-violet);
+  /* Rose for text on the light canvas: 6.0:1 on #ffffff (the estate's dark-theme
+     red text value lands under 4.5:1 here). */
+  --fly-rose: #be185d;
+  --fly-rose-on-indigo: #f0abfc;
+  --red-text: var(--fly-rose);
+  --cream: var(--fly-ink);
+  --muted: #5d5478;
+  --cp-accent: var(--fly-violet);
+  --cp-border: var(--fly-line);
+  --cp-muted: #5d5478;
+  --cp-panel: #ffffff;
+  --cp-bg: #ffffff;
+  --cp-text: var(--fly-ink);
+
+  font-family: var(--fly-body);
+  color: var(--fly-ink);
+  background:
+    radial-gradient(900px 420px at 12% -80px, rgba(249, 168, 212, 0.34), transparent 70%),
+    radial-gradient(900px 460px at 88% -60px, rgba(147, 197, 253, 0.36), transparent 70%),
+    radial-gradient(1100px 520px at 50% -120px, rgba(196, 181, 253, 0.55), transparent 72%),
+    #ffffff;
+  background-repeat: no-repeat;
+}
+.skills-fly ::selection { background: var(--fly-violet); color: #ffffff; }
+.skills-fly .skip-link { background: var(--fly-violet); color: #ffffff; border-radius: 999px; }
+
+/* Display: serif at a book weight, the way Fly sets its headlines. */
+.skills-fly :is(h1, h2), .skills-fly .spec-head h3, .skills-fly .ship-strip-head {
+  font-family: var(--fly-display); font-optical-sizing: auto;
+  font-weight: 420; letter-spacing: -0.02em; color: var(--fly-ink);
+}
+.skills-fly .page-head h1 { line-height: 1.04; }
+.skills-fly .hero-risk { font-weight: 400; color: var(--fly-ink); padding-bottom: 0.08em; }
+.skills-fly .hero-risk::after {
+  left: 0; right: 0; bottom: -0.06em; height: 0.2em; border-radius: 0; background-color: transparent;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8.5C40 2.5 78 2 112 5.5s58 4 86-1' fill='none' stroke='%237c3aed' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-size: 100% 100%;
+}
+.skills-fly .eyebrow { color: var(--fly-violet); font-weight: 700; letter-spacing: 0.14em; }
+.skills-fly .lead { color: var(--muted); font-size: 17px; }
+
+/* Nav: clear bar, links gathered in a floating white pill, violet action. */
+.skills-fly .nav {
+  background: rgba(255, 255, 255, 0.72); border-bottom: 1px solid transparent;
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+}
+.skills-fly .nav.is-scrolled { border-bottom-color: var(--fly-line); }
+.skills-fly .nav-logo-wordmark { letter-spacing: 0; text-transform: none; font-size: 18px; font-weight: 700; color: var(--fly-ink); }
+.skills-fly .nav-logo-wordmark span { color: var(--fly-violet); }
+.skills-fly .nav-logo img { background: var(--fly-ink); border-radius: 8px; padding: 3px; }
+.skills-fly .nav-links a { color: var(--fly-ink); font-weight: 500; }
+.skills-fly .nav-links a:hover { color: var(--fly-violet); }
+.skills-fly .nav-links a[aria-current="page"] { color: var(--fly-violet); }
+.skills-fly .nav-links a.nav-cta {
+  background: var(--fly-violet); border-color: var(--fly-violet); color: #ffffff !important;
+  border-radius: 999px; padding: 8px 18px !important; font-weight: 600;
+  box-shadow: 0 1px 2px rgba(40, 25, 80, 0.2);
+}
+.skills-fly .nav-links a.nav-cta:hover { background: var(--fly-violet-deep); border-color: var(--fly-violet-deep); }
+.skills-fly .nav-links a.nav-cracked {
+  font-family: var(--fly-body); color: var(--fly-ink); background: #ffffff;
+  border: 1px solid var(--fly-line); border-radius: 999px; padding: 8px 16px; animation: none; box-shadow: none;
+}
+.skills-fly .nav-links a.nav-cracked:hover { color: var(--fly-violet); border-color: var(--fly-violet); }
+.skills-fly a.nav-star { border-radius: 999px; }
+.skills-fly a.nav-star:hover { background: var(--fly-tint); }
+@media (min-width: 769px) {
+  .skills-fly .nav-links {
+    background: rgba(255, 255, 255, 0.9); border: 1px solid var(--fly-line); border-radius: 999px;
+    padding: 4px 4px 4px 20px; box-shadow: var(--fly-shadow);
+  }
+}
+@media (max-width: 768px) {
+  .skills-fly .nav { background: rgba(255, 255, 255, 0.94); }
+  .skills-fly .nav-disclosure > summary.nav-hamburger { border-radius: 12px; background: #ffffff; }
+  .skills-fly .nav-disclosure[open] > .nav-links { background: #ffffff; box-shadow: 0 16px 32px rgba(40, 25, 80, 0.12); padding-bottom: 16px; }
+  .skills-fly .nav-disclosure[open] > .nav-links > a.nav-cta { justify-content: center; margin-top: 8px; border-top: 0; }
+  .skills-fly .nav-disclosure[open] > .nav-links > a.nav-cracked { border: 0; border-top: 1px solid var(--hairline); border-radius: 0; padding: 0; }
+}
+
+/* Install terminal: the one dark surface, in brand indigo. */
+.skills-fly .term {
+  --surface: #281950; --card: rgba(255, 255, 255, 0.1); --border: rgba(255, 255, 255, 0.16);
+  --gold: #d8ccff; --muted: #b9addd; --cream: #ffffff; --red-text: var(--fly-rose-on-indigo);
+  background: #281950; border-color: #281950; border-radius: 16px; color: #ffffff;
+  box-shadow: 0 24px 56px rgba(40, 25, 80, 0.22);
+}
+.skills-fly .term-dots span, .skills-fly .term-dots span:first-child, .skills-fly .term-dots span:last-child { background: rgba(255, 255, 255, 0.28); }
+.skills-fly .term-copy { border-radius: 999px; color: #ffffff; }
+.skills-fly .term-copy:hover { background: #ffffff; color: #281950; border-color: #ffffff; }
+.skills-fly .term-note a, .skills-fly .clog-more, .skills-fly .filter-empty-clear { border-bottom-color: rgba(124, 58, 237, 0.35); }
+.skills-fly .premium-install { border-top-color: var(--fly-line); }
+.skills-fly :is(.premium-install, .premium-catalog-notes) > summary { font-weight: 600; }
+
+/* Specialty map */
+.skills-fly .lanemap { border-bottom-color: var(--fly-line); }
+.skills-fly .lanemap-title { color: var(--fly-violet); }
+.skills-fly .lanemap-svg [fill="#c8a96e"] { fill: var(--fly-violet); }
+.skills-fly .lanemap-svg [fill="#f0ece4"] { fill: var(--fly-ink); }
+.skills-fly .lanemap-svg [stroke="#222222"] { stroke: var(--fly-line); }
+.skills-fly .lanemap-row:hover .lanemap-bar { fill: var(--fly-ink); }
+.skills-fly .lanemap-row:hover .lanemap-label { fill: var(--fly-violet); }
+.skills-fly .lanemap-jump a { background: #ffffff; font-family: var(--fly-body); }
+.skills-fly .lanemap-jump a:hover { background: var(--fly-tint); }
+
+/* Filter toolbar: a floating white card with pill controls. */
+.skills-fly .catalog-bar {
+  background: rgba(255, 255, 255, 0.94); border: 1px solid var(--fly-line); border-radius: 20px;
+  padding: 12px; box-shadow: var(--fly-shadow);
+}
+.skills-fly .catalog-bar.is-stuck { border-color: #d5c8f2; box-shadow: 0 2px 4px rgba(40, 25, 80, 0.06), 0 16px 40px rgba(40, 25, 80, 0.14); }
+.skills-fly .filter-input { background: var(--fly-tint); border-color: transparent; border-radius: 999px; font-family: var(--fly-body); font-size: 15px; color: var(--fly-ink); }
+.skills-fly .filter-input:focus { background: #ffffff; border-color: var(--fly-violet); outline-color: rgba(124, 58, 237, 0.35); }
+.skills-fly .filter-kbd { border-radius: 6px; background: #ffffff; right: 12px; }
+.skills-fly .filter-clear { border-radius: 999px; }
+.skills-fly .filter-count { font-family: var(--fly-body); font-size: 13px; letter-spacing: 0; font-weight: 500; }
+.skills-fly .catalog-chips a { background: #ffffff; border-color: var(--fly-line); font-family: var(--fly-body); font-size: 13px; font-weight: 500; color: var(--fly-ink); }
+.skills-fly .catalog-chips a:hover { border-color: var(--fly-violet); color: var(--fly-violet); }
+.skills-fly .catalog-chips a[aria-current] { background: var(--fly-violet); border-color: var(--fly-violet); color: #ffffff; }
+.skills-fly .filter-empty { border-radius: 16px; background: var(--fly-tint); }
+.skills-fly mark.hl { background: rgba(124, 58, 237, 0.16); color: var(--fly-ink); border-radius: 4px; }
+.skills-fly .row b mark.hl { color: var(--fly-violet-deep); }
+
+/* Catalog ledger */
+.skills-fly .spec-head { border-bottom: 2px solid var(--fly-ink); }
+.skills-fly .spec-head h3 { font-size: 32px; }
+.skills-fly .spec-count, .skills-fly .lane-head .lane-count {
+  font-family: var(--fly-body); font-size: 12px; font-weight: 600; letter-spacing: 0;
+  color: var(--fly-violet-deep); background: var(--fly-tint); border-radius: 999px; padding: 4px 12px;
+}
+.skills-fly .lane-head { align-items: center; border-bottom-color: var(--fly-line); }
+.skills-fly .lane-head h4 { font-size: 16px; font-weight: 700; }
+.skills-fly .row-wrap { border-bottom: 1px solid var(--hairline); }
+.skills-fly a.row { border-radius: 12px; border-bottom: 0; }
+.skills-fly a.row:hover, .skills-fly a.row:focus-visible { background: var(--fly-tint); }
+.skills-fly .row b { font-family: var(--fly-body); font-size: 15px; font-weight: 700; color: var(--fly-ink); }
+.skills-fly .row span { color: var(--muted); font-size: 15px; }
+.skills-fly .row-src { border-radius: 999px; }
+.skills-fly .row-wrap:hover .row-src { background: #ffffff; border-color: var(--fly-line); }
+
+/* Router cells, field notes, buttons */
+.skills-fly .grid-2 { gap: 16px; background: none; border: 0; border-radius: 0; overflow: visible; }
+.skills-fly .cell, .skills-fly .cell--red { background: #ffffff; border: 1px solid var(--fly-line); border-radius: 16px; box-shadow: var(--fly-shadow); }
+.skills-fly .cell::after { border-radius: 16px; }
+.skills-fly .cell:hover { background: #ffffff; }
+.skills-fly .cell:hover::after, .skills-fly .cell--red:hover::after { border-color: var(--fly-violet); }
+.skills-fly .cell h3 { font-weight: 700; }
+.skills-fly .cell--red .cell-label { color: var(--fly-violet); }
+.skills-fly .btn, .skills-fly .cell .btn { border-radius: 999px; border-color: var(--fly-line); color: var(--fly-ink); font-weight: 600; background: #ffffff; }
+.skills-fly .btn:hover, .skills-fly .cell .btn:hover { color: var(--fly-violet); border-color: var(--fly-violet); }
+.skills-fly :is(.btn--gold, .btn--red), .skills-fly .cell :is(.btn--gold, .btn--red) { background: var(--fly-violet); border-color: var(--fly-violet); color: #ffffff; }
+.skills-fly :is(.btn--gold, .btn--red):hover, .skills-fly .cell :is(.btn--gold, .btn--red):hover { background: var(--fly-violet-deep); border-color: var(--fly-violet-deep); color: #ffffff; }
+.skills-fly .notes { border-radius: 16px; box-shadow: var(--fly-shadow); }
+.skills-fly .note-row:hover { background: var(--fly-tint); }
+.skills-fly #hero-shiplog:hover { background: var(--fly-tint); }
+
+/* Changelog */
+.skills-fly .clog h3 { font-weight: 700; }
+.skills-fly .clog-fresh { background: var(--fly-tint); border-color: transparent; font-family: var(--fly-body); font-weight: 600; color: var(--fly-violet-deep); }
+.skills-fly .clog-tag { border-radius: 999px; padding: 2px 10px; border-color: rgba(124, 58, 237, 0.4); }
+.skills-fly .clog-tag--fix { border-color: rgba(190, 24, 93, 0.4); }
+.skills-fly .clog-tag--guard { border-color: var(--fly-line); }
+.skills-fly .clog li:first-child::before { box-shadow: 0 0 0 3px #ffffff, 0 0 0 6px rgba(124, 58, 237, 0.25); }
+.skills-fly .clog li:has(.clog-tag--guard)::before { background: #cfc3ee; box-shadow: 0 0 0 3px #ffffff; }
+
+/* Install strip: brand indigo band, violet command, white links. */
+.skills-fly .ship-strip { background: var(--fly-ink); color: #ffffff; }
+.skills-fly .ship-strip::before { display: none; }
+.skills-fly .ship-strip-head { color: #ffffff; }
+.skills-fly .ship-strip-sub { color: rgba(255, 255, 255, 0.78); }
+.skills-fly .ship-strip-row code { background: rgba(255, 255, 255, 0.1); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 12px; }
+.skills-fly .ship-strip-row code .prompt { color: #c4b5fd; }
+.skills-fly .ship-strip-row a { color: #ffffff; border-bottom-color: rgba(255, 255, 255, 0.45); }
+.skills-fly .ship-strip-row a:hover { border-bottom-color: #ffffff; }
+
+/* Footer and floating control */
+.skills-fly footer { border-top-color: var(--fly-line); }
+.skills-fly .footer-brand img { background: var(--fly-ink); border-radius: 6px; padding: 2px; }
+.skills-fly .to-top { background: rgba(255, 255, 255, 0.94); font-family: var(--fly-body); box-shadow: var(--fly-shadow); color: var(--fly-ink); }
+
+@media (max-width: 720px) {
+  .skills-fly .spec-head h3 { font-size: 26px; }
+  .skills-fly .catalog-bar { border-radius: 16px; }
+}
