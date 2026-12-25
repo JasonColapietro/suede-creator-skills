@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
-import {benchPool, renderPage, TIERS, GRADES, tierFor, badgeSvg, anchorFor, skillHref} from '../scripts/build-bench.mjs';
+import {benchPool, renderPage, TIERS, GRADES, tierFor, badgeSvg, anchorFor, skillHref, FEATURED_SUEDE} from '../scripts/build-bench.mjs';
 
 const read = p => fs.readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 const catalog = JSON.parse(read('directory/skills.json'));
@@ -79,4 +79,16 @@ test('skills without a directory page link to the graded commit, not a moving br
     assert.equal(ref, catalog.repos[repo]?.commit_sha, `${url} should be pinned to the commit the bench graded`);
   }
   assert.equal(skillHref({repo: 'example/missing', slug: 'x', dir: 'skills/x'}, {}), 'https://github.com/example/missing/tree/HEAD/skills/x');
+});
+
+test('the top Suede skills are featured above the leaderboard, outside the ranking', () => {
+  const html = renderPage();
+  const block = html.match(/<section id="suede-top"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(block, 'featured section is present');
+  assert.ok(html.indexOf('id="suede-top"') < html.indexOf('id="leaderboard"'));
+  const featured = [...block.matchAll(/<li><a href="#([^"]+)">/g)].map((m) => m[1]);
+  assert.equal(featured.length, FEATURED_SUEDE);
+  const suedeTable = html.slice(html.indexOf('<section id="suede" '));
+  const rows = [...suedeTable.matchAll(/<tr id="([^"]+)">/g)].map((m) => m[1]);
+  assert.deepEqual(featured, rows.slice(0, FEATURED_SUEDE), 'the picks are the top of the scored Suede table');
 });
