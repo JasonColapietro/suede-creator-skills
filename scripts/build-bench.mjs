@@ -7,8 +7,9 @@
 //
 // The bench ranks every listed skill in the directory's SEO and AI-search
 // category whose name or description names an SEO, AEO or AI-search job.
-// Suede's own skills appear in their own table and are never ranked, the same
-// rule the directory's Top 100 and task pages follow.
+// Suede's own skills are never ranked, the same rule the directory's Top 100
+// and task pages follow. The highest-scoring few are featured above the
+// leaderboard, labeled as Suede's, and all of them appear in their own table.
 //
 //   node scripts/build-bench.mjs          # write the page
 //   node scripts/build-bench.mjs --check  # exit 1 if the page would change
@@ -66,6 +67,9 @@ const order = (a, b) =>
 const pool = benchPool(catalog.skills);
 const ranked = pool.filter((r) => !isSuede(r)).sort(order);
 const suede = pool.filter(isSuede).sort(order);
+// Featured by the bench's own sort order, so the picks follow the scores on every refresh.
+export const FEATURED_SUEDE = 5;
+const featured = suede.slice(0, FEATURED_SUEDE);
 const top = ranked;
 const publishers = new Set(ranked.map((r) => r.repo.toLowerCase())).size;
 
@@ -116,6 +120,10 @@ function row(r, rank) {
     "          </tr>",
   ].join("\n");
 }
+
+// Links to the skill's row in the Suede table, which owns the row id and the badge button.
+const featuredItem = (r) =>
+  `          <li><a href="#${anchorFor(r)}">${esc(r.name)}</a> <strong>${r.score}</strong><span class="bench-desc">${esc((r.description || "").slice(0, 110))}${(r.description || "").length > 110 ? "&hellip;" : ""}</span></li>`;
 
 const head = (withRank) =>
   [
@@ -195,6 +203,10 @@ ${jsonLdText}
       .bench-badge { white-space: nowrap; }
       .bench-badge img { display: block; margin-bottom: 0.3rem; }
       .bench-copy { font: inherit; font-size: 0.8rem; padding: 0.2rem 0.55rem; border-radius: 4px; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; }
+      .bench-featured { list-style: none; padding: 0; margin: 1rem 0 1.5rem; }
+      .bench-featured li { padding: 0.6rem 0; border-bottom: 1px solid rgba(127,127,127,0.25); }
+      .bench-featured li::before { content: none; display: none; }
+      .bench-featured strong { float: right; font-variant-numeric: tabular-nums; }
       .bench-tiers { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; list-style: none; padding: 0; margin: 1rem 0 1.5rem; }
       .bench-tiers li { display: flex; align-items: center; gap: 0.5rem; padding-left: 0; }
       .bench-tiers li::before { content: none; display: none; }
@@ -235,6 +247,14 @@ ${jsonLdText}
       <p class="post-meta">${ranked.length} SEO, AEO and AI search skills from ${publishers} publishers, ranked.</p>
 
       <p class="lead">SEO Skill Bench is the open leaderboard of published SEO agent skills for Claude Code, Codex and every agent that reads SKILL.md. Each skill is scored on the same published 0&ndash;99 rubric as the <a href="${DIRECTORY}">Suede Directory</a>, so you can pick an SEO skill on evidence and check every number yourself.</p>
+
+      <section id="suede-top" aria-labelledby="suede-top-heading">
+        <h2 id="suede-top-heading">Top Suede SEO Skills</h2>
+        <p>From Suede, publisher of the bench: its top ${featured.length} SEO skills by score on the same 0&ndash;99 rubric, then by installs. Install any of them with <code>npx skills add JasonColapietro/suede-creator-skills</code>, or see <a href="#suede">all ${suede.length} Suede SEO skills</a>.</p>
+        <ul class="bench-featured">
+${featured.map(featuredItem).join("\n")}
+        </ul>
+      </section>
 
       <section id="leaderboard" aria-labelledby="leaderboard-heading">
         <h2 id="leaderboard-heading">Leaderboard</h2>
