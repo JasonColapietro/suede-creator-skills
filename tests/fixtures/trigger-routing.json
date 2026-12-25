@@ -126,7 +126,7 @@
     },
     {
       "id": "design-visibility",
-      "skills": ["suede-design", "suede-component-lab", "suede-interface-explain", "suede-unslop-ui", "suede-visibility-grader"],
+      "skills": ["suede-design", "suede-component-lab", "suede-interface-explain", "suede-design-guides", "suede-unslop-ui", "suede-visibility-grader"],
       "fallback": "suede-design",
       "routes": [
         {
@@ -146,6 +146,12 @@
           "positive": ["explain this interface", "mechanism explanation", "trace the mechanism", "how this interface works", "source-backed explanation", "explain this interaction"],
           "negative": ["component workbench", "stress fixtures", "live variants", "build this interface", "selected design", "whole-flow review", "UI diff"],
           "metadataMustContain": ["explain this interface", "mechanism", "source"]
+        },
+        {
+          "skill": "suede-design-guides",
+          "positive": ["design guide", "Material 3", "Carbon", "Fluent 2", "spacing scale", "layout grid", "breakpoints", "cramped", "misaligned"],
+          "negative": ["whole-flow review", "UI diff", "unslop", "component workbench", "stress fixtures", "explain this interface", "typography"],
+          "metadataMustContain": ["design guide", "spacing scale", "breakpoints", "misaligned"]
         },
         {
           "skill": "suede-unslop-ui",
@@ -243,6 +249,26 @@
           "prompt": "Review this interface for task success and conversion with a whole-flow review. Do not rebuild it.",
           "expected": "suede-design",
           "forbidden": ["suede-interface-explain", "suede-component-lab"]
+        },
+        {
+          "id": "design-guides-positive",
+          "mode": "positive",
+          "prompt": "This dashboard is cramped and misaligned. Pick a design guide and give us a spacing scale and breakpoints.",
+          "expected": "suede-design-guides"
+        },
+        {
+          "id": "design-guides-negative-design",
+          "mode": "negative",
+          "prompt": "Apply the Material 3 layout grid to our settings screen.",
+          "expected": "suede-design-guides",
+          "forbidden": ["suede-design", "suede-unslop-ui", "suede-component-lab"]
+        },
+        {
+          "id": "design-review-negative-guides",
+          "mode": "negative",
+          "prompt": "Do a whole-flow review of checkout, including the breakpoints. Keep it read-only.",
+          "expected": "suede-design",
+          "forbidden": ["suede-design-guides"]
         },
         {
           "id": "unslop-ui-positive",

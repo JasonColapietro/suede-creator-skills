@@ -457,6 +457,15 @@ export const SEO_KEYWORDS = {
     "read-only interface analysis",
     "Suede Skills",
   ],
+  "skills/suede-design-guides.html": [
+    "design guide skill",
+    "spacing scale",
+    "layout grid",
+    "responsive breakpoints",
+    "Material 3 spacing",
+    "Carbon grid",
+    "Suede Skills",
+  ],
   "skills/suede-unslop-ui.html": [
     "unslop UI",
     "AI-generated UI",

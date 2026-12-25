@@ -1,11 +1,11 @@
 # Layout systems: one lead guide, real numbers
 
-Read this for an authorized new surface or system pass when the project has no
-layout rules of its own, or when a build comes out cramped, uneven or
-misaligned and nothing local says what the spacing should be. It turns six
-official design guides into a short set of numbers and rules to build from.
+Read this when a project has no layout rules of its own and a surface is being
+built, or when a layout is cramped, uneven or misaligned and nothing local says
+what the spacing should be. It turns six official design guides into a short set
+of numbers and rules to build from.
 
-These numbers are starting points for new work. They are not review criteria:
+These numbers are starting points for a build or a fix. They are not review criteria:
 in an audit, a value that differs from a guide is a finding only when it breaks
 a project convention or visibly harms the task.
 
@@ -54,6 +54,8 @@ general spacing scale or web grid, so it cannot lead a web build alone.
 - **Map, do not import.** Express the values in the project's existing token
   names. A guide's colors, type, corner radii and components stay out unless
   the project already uses that library.
+- **Label your own numbers.** When the guide gives no value for something, choose
+  one from its steps and say it is your choice, not the guide's.
 - **Touch size beats density.** When a dense guide's control is smaller than
   the platform's target, keep the visual size and enlarge the hit area.
 
@@ -70,6 +72,10 @@ the web, treat each as a CSS px.
 | Atlassian | 8 | 0, 2, 4, 6, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80 [T1] | 2, 6, then 12 columns; gutter 12, or 16 from 1024 [T2] | 16, or 32 from 1024 [T2] |
 | Ant Design | 8 for layout, 4 inside components | 8, 16, 24 between levels, then add 8s [D1]; components use 4, 8, 16, 24, 32 [D2] | 24 columns; gutter 16 plus multiples of 8 [D3] | Set a minimum side margin, then let the content area scale [D4] |
 
+Carbon text starts at the margin plus the 16 padding, so its inset is 16 small,
+32 medium to x-large and 40 at max [C2]. A 0 margin never means text touching the
+screen edge.
+
 | Guide | Breakpoints |
 |---|---|
 | Apple | None by width. Lay out by compact or regular size class, not by device or orientation [A1] |
@@ -77,7 +83,7 @@ the web, treat each as a CSS px.
 | Fluent 2 | 320, 480, 640, 1024, 1366, 1920 [F1] |
 | Carbon | 320, 672, 1056, 1312, 1584 [C2] |
 | Atlassian | 320, 480, 768, 1024, 1440, 1768, measured on the viewport [T2] |
-| Ant Design | Under 576, then 576, 768, 992, 1200, 1600, 1920 [D3] |
+| Ant Design | Under 576, then 576, 768, 992, 1200, 1600; version 6.3 adds 1920 [D3] |
 
 | Control target | Value |
 |---|---|
@@ -85,12 +91,15 @@ the web, treat each as a CSS px.
 | Apple, space around a control | About 12 with a visible bezel, about 24 without one [A2] |
 | Material 3 | 48 × 48, even when the icon is smaller [M5] |
 | Fluent 2 | 44 × 44 on iOS and web, 48 × 48 on Android [F1] |
-| Ant Design | Default button, input and select are 32 high [D2], so enlarge the hit area on touch |
+| Ant Design | Default button, input and select are 32 high [D2], so on touch enlarge the hit area to the platform's row |
+| Carbon, Atlassian | None on the pages cited here. Use the platform's row, or the web minimum below |
 
-These are guide recommendations. The web conformance check stays the target-size
-row in [accessibility](interface-accessibility.md).
+These are guide recommendations. The web conformance check is separate: WCAG 2.2
+target size (2.5.8, AA) asks for 24 × 24 CSS px or one of its exceptions [W1].
 
 ## Rules worth borrowing from any of them
+
+These apply under every lead and do not count as a second guide.
 
 1. **Closer means related.** The gap inside a group is smaller than the gap
    between groups, at every level. Carbon, Material and Ant Design all build
@@ -109,13 +118,17 @@ row in [accessibility](interface-accessibility.md).
    navigation [T2].
 6. **Most important first.** Place it near the top and the leading side, and
    give it more surrounding space than its neighbors [A1] [C1].
-7. **Number columns:** right-aligned, with the same number of decimals [D5].
+7. **Number columns:** right-aligned, with the same number of decimals [D5]. On
+   a phone, stack each row or let the table scroll inside its own container.
+   Keep the header and cell relationships for screen readers either way.
 8. **Density follows the task.** Tighten tables, lists and long forms that
    people scan or compare. Keep menus, dialogs and alerts at normal spacing, and
    leave the page as a whole somewhere for the eye to rest [M5] [C1].
 9. **Cap the width of reading.** Aim for 40 to 60 characters a line [M4].
    Atlassian caps long-form pages at 864 and dashboards or directories at 1296,
-   and lets only boards and similar surfaces fill the window [T2].
+   and lets only boards and similar surfaces fill the window [T2]. If the lead
+   gives no working width, choose one that fits the content, no wider than its
+   largest breakpoint, and record it as your own choice.
 10. **Change the layout, not only the scale.** At each breakpoint decide what to
     reveal, divide, resize, move or swap. One pane suits narrow and medium
     widths, two suit expanded, three only the widest [M4].
@@ -123,8 +136,9 @@ row in [accessibility](interface-accessibility.md).
 ## Write it down
 
 Before building, record the decision in `DESIGN.md` when the scope covers
-creating or changing that file, and otherwise in the delivery contract. Later
-passes then follow it instead of choosing again.
+creating or changing that file. Otherwise put it in the task's plan or reply,
+with a one-line comment beside the tokens. Later passes then follow it instead
+of choosing again.
 
 ```text
 Layout lead: <guide> (why it fits this surface)
@@ -148,19 +162,21 @@ the browser's inspector), not the class names.
 - **Steps:** gaps come from the chosen scale or appear under Exceptions. Optical
   corrections are allowed; name them.
 - **Breakpoints:** render just below and at each breakpoint the layout uses, and
-  at the narrowest supported width. No horizontal scroll, no orphaned column.
+  at the narrowest supported width. The page never scrolls sideways, and no
+  column is orphaned.
 - **Lines and targets:** measure a long paragraph and the smallest control on a
   touch width.
 
 Fix the shared token or container, render the same viewport and state again, and
-stop when these hold. Then continue with [layout](interface-layout.md) for real
-content, long strings and states.
+stop when these hold. Then check real content, long strings, and the loading,
+empty and error states.
 
 ## Sources
 
 Restated in our own words from the official pages, read 2026-12-25. Guides
 change, so open the page before relying on a number for a platform release. No
-guide text, code or assets are included, and no endorsement is implied.
+guide text, code or assets are included. The guides and product names belong to
+their owners, who did not make, review or endorse this file.
 
 - **[A1]** Apple, Layout: <https://developer.apple.com/design/human-interface-guidelines/layout>
 - **[A2]** Apple, Accessibility, control sizes: <https://developer.apple.com/design/human-interface-guidelines/accessibility>
@@ -180,3 +196,4 @@ guide text, code or assets are included, and no endorsement is implied.
 - **[D3]** Ant Design, Grid: <https://ant.design/components/grid/>
 - **[D4]** Ant Design, Layout: <https://ant.design/docs/spec/layout/>
 - **[D5]** Ant Design, Alignment: <https://ant.design/docs/spec/alignment/>
+- **[W1]** W3C, Understanding target size (minimum): <https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html>
