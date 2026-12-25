@@ -145,6 +145,7 @@ test('all active first-party sources, catalog entries, and public titles share t
     const fm = load(source.match(/^---\n([\s\S]*?)\n---/)[1]);
     assert.equal(fm.name, skill.name);
     if (skill.name === 'suede-graph-flo-xr') assert.equal(fm.metadata['display-name'], 'Suede Graph Flo XR');
+    else if (skill.name === 'open-web-foundation') assert.equal(fm.metadata['display-name'], 'The Open Web Foundation by Suede');
     else assert.match(fm.metadata['display-name'], /^Suede(?! AI\b| Labs\b)(?: .+)? Skills$/);
     assert.equal(skill.displayName, fm.metadata['display-name']);
     assert.equal(skill.description, fm.description);

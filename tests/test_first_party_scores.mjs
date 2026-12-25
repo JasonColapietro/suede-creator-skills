@@ -54,6 +54,8 @@ test('every maintained first-party package has an actual directory score above 9
     assert.equal(skill.checks, '11111111', skill.name);
     if (skill.slug === 'suede-graph-flo-xr') {
       assert.equal(skill.display_name, 'Suede Graph Flo XR');
+    } else if (skill.slug === 'open-web-foundation') {
+      assert.equal(skill.display_name, 'The Open Web Foundation by Suede');
     } else {
       assert.match(skill.display_name, /^Suede(?! AI\b| Labs\b)(?: .+)? Skills$/);
     }

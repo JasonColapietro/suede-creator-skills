@@ -9,6 +9,16 @@
 
 Suede publishes open-source skills for Claude Code, Codex, and other agents. Search by task, inspect a skill’s instructions on GitHub, or install a focused pack.
 
+## New: The Open Web Foundation
+
+**Vibe code anything. Ship it properly.** [The Open Web Foundation](skills/open-web-foundation) scans your site for the foundations AI builders skip, from indexing and structured data to security headers and tests. Your coding agent then repairs the gaps in the framework you already use and scores the site before and after. The demo site goes from 28 to 100 on the 15 checks measured in both runs.
+
+```bash
+npx skills add JasonColapietro/suede-creator-skills --skill open-web-foundation
+```
+
+[Read the skill](skills/open-web-foundation/SKILL.md) · [See every check](skills/open-web-foundation/references/checks.md) · [Browse framework recipes](skills/open-web-foundation/references/recipes)
+
 ## Browse by pack
 
 | Pack | Use it to | Skills |
@@ -72,12 +82,13 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 <a name="spec-found"></a>
 
-### Get found · 25
+### Get found · 26
 
 *Be discoverable by search, by AI answers, and by an audience.*
 
 | Skill | Lane | Try asking |
 |---|---|---|
+| [`open-web-foundation`](skills/open-web-foundation) | Search & AI visibility | “harden this vibe-coded site” |
 | [`suede-ai-seo`](skills/suede-ai-seo) | Search & AI visibility | “improve our AI citations” |
 | [`suede-aso`](skills/suede-aso) | Search & AI visibility | “improve our App Store listing” |
 | [`suede-directory-submissions`](skills/suede-directory-submissions) | Search & AI visibility | “plan our directory submissions” |
@@ -175,7 +186,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 /plugin install suede-skills@suede
 ```
 
-`suede-skills` installs every skill. Want less? Three focused subsets: `/plugin install suede-marketing@suede` (56 marketing and growth skills), `/plugin install suede-agent-workflows@suede` (Suede Thought Graph shipping, orchestration, workflows, evals), and `/plugin install suede-code@suede` (review, grade, ship-gate).
+`suede-skills` installs every skill. Want less? Three focused subsets: `/plugin install suede-marketing@suede` (57 marketing and growth skills), `/plugin install suede-agent-workflows@suede` (Suede Thought Graph shipping, orchestration, workflows, evals), and `/plugin install suede-code@suede` (review, grade, ship-gate).
 
 **Codex** — add the Codex-native marketplace, install the complete plugin:
 
@@ -318,7 +329,7 @@ Suede Skills gives founders, marketers, and small teams reusable workflows for S
 
 These are **public, broadly reusable, open-source skill folders**, installable from one path. Every `skills/<name>/SKILL.md` is readable on GitHub. The pack also covers campaign planning, code review, app delivery, and music release prep. Original work is MIT licensed; adapted components keep their upstream licenses, listed in [NOTICE.md](NOTICE.md). No binaries, no telemetry, no accounts.
 
-<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 81 skills in six specialties. Ship 15, Craft 11, Get found 25, Demand channels 9, Revenue and retention 12, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
+<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 85 skills in six specialties. Ship 15, Craft 11, Get found 26, Demand channels 9, Revenue and retention 12, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
 
 ## Suede Awesome Everything
 
@@ -340,7 +351,7 @@ The SEO skill is [listed on seoskills.sh](https://seoskills.sh/jasoncolapietro/s
 <details>
 <summary>Project badges and listings</summary>
 
-[![Skills: 84](https://img.shields.io/badge/skills-84-c8a96e?labelColor=080808)](#the-skills)
+[![Skills: 85](https://img.shields.io/badge/skills-85-c8a96e?labelColor=080808)](#the-skills)
 [![Licenses: MIT + BSD](https://img.shields.io/badge/licenses-MIT_%2B_BSD-c8a96e?labelColor=080808)](NOTICE.md)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
 [![Codex](https://img.shields.io/badge/Codex-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
