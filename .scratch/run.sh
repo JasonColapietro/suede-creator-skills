@@ -7,7 +7,11 @@ cat > ~/.config/fontconfig/fonts.conf <<'X'
 </fontconfig>
 X
 fc-cache -f
+python3 -m venv /tmp/v && /tmp/v/bin/pip -q install fonttools brotli && PATH=/tmp/v/bin:$PATH node scripts/build-readme-art.mjs
+node scripts/build-book-pdf.mjs
+SUEDE_SITE=skills node scripts/build-vercel.mjs
 mkdir -p /tmp/pw && cp .scratch/built.mjs /tmp/pw/ && (cd /tmp/pw && npm init -y >/dev/null && npm install --ignore-scripts playwright@1.57.0 && npx playwright install --with-deps chromium)
-(cd .scratch/built && python3 -m http.server 8125 >/dev/null 2>&1 &) ; sleep 2
+(cd dist/out && python3 -m http.server 8125 >/dev/null 2>&1 &) ; sleep 2
 ln -sfn "$PWD/out" /tmp/pw/out
 (cd /tmp/pw && timeout 200 node built.mjs)
+date > out/stamp.txt

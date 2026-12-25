@@ -131,12 +131,12 @@ test('loaded quality gates preserve deliberate styles and the interface evidence
 });
 
 test('layout systems reference names one lead, traces every number and stays behind project rules', () => {
-  const file = 'skills/suede-design/references/layout-systems.md';
+  const file = 'skills/suede-design-guides/references/layout-systems.md';
   const text = read(file);
   const [body, sources] = text.split('\n## Sources\n');
   const domains = {
     A: 'developer.apple.com', M: 'm3.material.io', F: 'fluent2.microsoft.design',
-    C: 'carbondesignsystem.com', T: 'atlassian.design', D: 'ant.design',
+    C: 'carbondesignsystem.com', T: 'atlassian.design', D: 'ant.design', W: 'w3.org',
   };
   const listed = new Map([...sources.matchAll(/^- \*\*\[([A-Z]\d)\]\*\* (.+)$/gm)].map(m => [m[1], m[2]]));
   const cited = new Set([...body.matchAll(/\[([A-Z]\d)\]/g)].map(m => m[1]));
@@ -158,4 +158,21 @@ test('layout systems reference names one lead, traces every number and stays beh
   for (const name of ['design-laws', 'interface-layout', 'build-delivery']) {
     assert.match(read(`skills/suede-design/references/${name}.md`), /\(layout-systems\.md\)/, name);
   }
+});
+
+test('design guides skill works from its folder alone and claims no endorsement', () => {
+  const dir = path.join(root, 'skills', 'suede-design-guides');
+  for (const file of walk(dir)) assert.ok(/\.(md|yaml)$/.test(file), `unexpected executable/asset: ${file}`);
+  for (const file of ['SKILL.md', 'references/layout-systems.md']) {
+    const text = fs.readFileSync(path.join(dir, file), 'utf8');
+    for (const [, link] of text.matchAll(/\]\(([^)]+)\)/g)) {
+      if (/^https:/.test(link)) continue;
+      const target = path.resolve(dir, path.dirname(file), link.split('#')[0]);
+      assert.ok(target.startsWith(dir + path.sep) && fs.existsSync(target), `${file}: ${link} travels with the folder`);
+    }
+    assert.match(text.replace(/\s+/g, ' '), /did not make, review or endorse|none of them made, reviewed or endorsed/);
+  }
+  const text = read('skills/suede-design-guides/SKILL.md');
+  assert.match(text, /Project rules win/);
+  assert.match(text, /Reading the code alone is not a measurement/);
 });

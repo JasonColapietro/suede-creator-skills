@@ -57,8 +57,8 @@
       <text class="f-sans" x="655" y="424" fill="#d0d6e0" font-size="16">Creative assets</text>
       <text class="f-sans" x="1128" y="424" fill="#8a8f98" font-size="16" text-anchor="end">6</text>
       <path d="M638 447.5H1128" stroke="#23252a"/>
-      <text class="f-sans" x="638" y="472" fill="#8a8f98" font-size="14.5">ad-creative · animation-tools · clip-to-guide · component-lab · copy</text>
-      <text class="f-sans" x="638" y="495" fill="#8a8f98" font-size="14.5">design · deslop · image · interface-explain · media-transcript</text>
+      <text class="f-sans" x="638" y="472" fill="#8a8f98" font-size="14.5">ad-creative · clip-to-guide · component-lab · copy · design</text>
+      <text class="f-sans" x="638" y="495" fill="#8a8f98" font-size="14.5">design-guides · deslop · image · interface-explain · media-transcript</text>
       <text class="f-sans" x="638" y="518" fill="#8a8f98" font-size="14.5">release-to-marketing · unslop-ui · video</text>
     </g>
     <g>

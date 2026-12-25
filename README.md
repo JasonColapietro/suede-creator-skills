@@ -68,10 +68,10 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 | Skill | Lane | Try asking |
 |---|---|---|
-| [`suede-animation-tools`](skills/suede-animation-tools) | Design & copy | “which animation library should I use” |
 | [`suede-component-lab`](skills/suede-component-lab) | Design & copy | “stress test this component” |
 | [`suede-copy`](skills/suede-copy) | Design & copy | “rewrite this landing page” |
 | [`suede-design`](skills/suede-design) | Design & copy | “review this UI diff” |
+| [`suede-design-guides`](skills/suede-design-guides) | Design & copy | “which design guide should this follow” |
 | [`suede-deslop`](skills/suede-deslop) | Design & copy | “deslop this draft” |
 | [`suede-interface-explain`](skills/suede-interface-explain) | Design & copy | “explain this interface” |
 | [`suede-unslop-ui`](skills/suede-unslop-ui) | Design & copy | “unslop this UI” |
@@ -331,7 +331,7 @@ Suede Skills gives founders, marketers, and small teams reusable workflows for S
 
 These are **public, broadly reusable, open-source skill folders**, installable from one path. Every `skills/<name>/SKILL.md` is readable on GitHub. The pack also covers campaign planning, code review, app delivery, and music release prep. Original work is MIT licensed; adapted components keep their upstream licenses, listed in [NOTICE.md](NOTICE.md). No binaries, no telemetry, no accounts.
 
-<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 86 skills in six specialties. Ship 15, Craft 12, Get found 26, Demand channels 9, Revenue and retention 12, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
+<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 87 skills in six specialties. Ship 15, Craft 13, Get found 26, Demand channels 9, Revenue and retention 12, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
 
 ## Suede Awesome Everything
 
@@ -353,7 +353,7 @@ The SEO skill is [listed on seoskills.sh](https://seoskills.sh/jasoncolapietro/s
 <details>
 <summary>Project badges and listings</summary>
 
-[![Skills: 87](https://img.shields.io/badge/skills-87-c8a96e?labelColor=080808)](#the-skills)
+[![Skills: 88](https://img.shields.io/badge/skills-88-c8a96e?labelColor=080808)](#the-skills)
 [![Licenses: MIT + BSD](https://img.shields.io/badge/licenses-MIT_%2B_BSD-c8a96e?labelColor=080808)](NOTICE.md)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
 [![Codex](https://img.shields.io/badge/Codex-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
