@@ -1,4 +1,0 @@
-MEASURE{"w":390,"scrollW":390,"edges":[["skill-masthead",20,
-MEASURE{"w":320,"scrollW":320,"edges":[["skill-masthead",20,
-MEASURE{"w":390,"scrollW":390,"edges":[["skill-masthead",20,
-MEASURE{"w":320,"scrollW":320,"edges":[["skill-masthead",20,
