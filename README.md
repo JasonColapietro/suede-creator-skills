@@ -62,12 +62,13 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 <a name="spec-craft"></a>
 
-### Craft · 13
+### Craft · 14
 
 *Make the thing look and read like someone built it on purpose.*
 
 | Skill | Lane | Try asking |
 |---|---|---|
+| [`suede-animation-tools`](skills/suede-animation-tools) | Design & copy | “which animation library should I use” |
 | [`suede-component-lab`](skills/suede-component-lab) | Design & copy | “stress test this component” |
 | [`suede-copy`](skills/suede-copy) | Design & copy | “rewrite this landing page” |
 | [`suede-design`](skills/suede-design) | Design & copy | “review this UI diff” |
