@@ -66,7 +66,7 @@ class ListAndShowTests(unittest.TestCase):
             with self.subTest(specialty=value):
                 code, out, _ = run("list", "--specialty", value)
                 self.assertEqual(code, 0)
-                listed = [line.split()[0] for line in out.splitlines() if line.startswith(("suede-", "johnny-"))]
+                listed = [line.split()[0] for line in out.splitlines() if line.split(" ")[0] in SKILL_NAMES]
                 self.assertEqual(listed, expected)
 
     def test_list_exits_quietly_when_the_reader_closes_the_pipe(self):

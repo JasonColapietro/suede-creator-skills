@@ -129,6 +129,7 @@
         "suede-patient-reviews",
         "suede-rea-healthcare",
         "suede-rea-practice",
+        "open-web-foundation",
         "suede-reddit-serp",
         "suede-referrals",
         "suede-release-to-marketing",
@@ -190,11 +191,11 @@
       "key": "found",
       "label": "Get found",
       "summary": "Be discoverable by search, by AI answers, and by an audience.",
-      "count": 25,
+      "count": 26,
       "lanes": [
         {
           "label": "Search & AI visibility",
-          "count": 16
+          "count": 17
         },
         {
           "label": "Content & audience",
@@ -1037,6 +1038,15 @@
       "description": "Use when asked \"how do local practices get patients\", \"what are dentists near me doing online\", \"reverse engineer practices in my county\", or \"where are local clinics weak\". Lists practices in an area from open map data, reads each public homepage once, counts channels and booking tools by practice type, and ranks the user's gaps. NOT FOR: tearing down one named company (use suede-reverse-engineer-anyone), collecting contacts, or outreach lists.",
       "useWhen": "See how local practices get found and booked, then rank the gaps on your own site.",
       "displayName": "Suede REA Practice Skills"
+    },
+    {
+      "name": "open-web-foundation",
+      "area": "marketing",
+      "specialty": "found",
+      "lane": "Search & AI visibility",
+      "description": "Scan and repair the production foundations AI-built websites usually miss: indexing, structured data, server-rendered content, accessibility, security headers, tests and CI. Use when asked to \"harden this vibe-coded site\" or \"make this site production ready\". Works with the existing framework, preserves design and behavior, and proves repairs with a before-and-after score. NOT FOR: a scored content and search audit (use suede-seo-audit), a one-page grade (use suede-visibility-grader), or code diff review (use suede-code).",
+      "useWhen": "Scan a site for the production foundations AI builders skip, then repair them and score the result.",
+      "displayName": "The Open Web Foundation by Suede"
     }
   ],
   "mcp": {

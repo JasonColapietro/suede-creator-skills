@@ -87,6 +87,7 @@ cap.
 | Healthcare page ideas from public patient reviews | `suede-patient-reviews` |
 | How a healthcare site earns search traffic and AI citations | `suede-rea-healthcare` |
 | How local medical and dental practices get found and booked in one area | `suede-rea-practice` |
+| Production foundations an AI-built site is missing, repaired and scored before and after | `open-web-foundation` |
 | A-F grade of one public page: findability, first screen, CTA, citation readiness | `suede-visibility-grader` |
 | Directory and listing submissions | `suede-directory-submissions` |
 | Topic plan and editorial calendar | `suede-content-strategy` |

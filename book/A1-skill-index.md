@@ -75,6 +75,7 @@ match, and the page must list exactly these three.
 | `suede-patient-reviews` | You want public app reviews in a healthcare specialty sorted into patient concerns, with a cited page brief for each |
 | `suede-rea-healthcare` | You want to know how a healthcare site earns search and AI visibility, with a count behind every move in the playbook |
 | `suede-rea-practice` | You want to compare how dental, chiropractic, medspa, physical therapy or dermatology practices in one area get found and booked |
+| `open-web-foundation` | You want an AI-built site scanned for missing production foundations, repaired in its own framework and scored before and after |
 | `suede-internal-linking` | Find orphaned pages and add useful contextual links without turning navigation into clutter. |
 | `suede-domain-migration` | Plan a domain move with a verified redirect map and rollback triggers. |
 | `suede-free-tools` | You want engineering-as-marketing: calculators, graders, generators, scored and scoped |

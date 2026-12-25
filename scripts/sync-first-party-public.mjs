@@ -60,6 +60,8 @@ export function syncFirstPartyPublic(root = ROOT, { check = false } = {}) {
     if (fm.name !== skill.name) throw new Error(`Source/catalog identity mismatch: ${skill.name}`);
     const validDisplayName = skill.name === 'suede-graph-flo-xr'
       ? displayName === 'Suede Graph Flo XR'
+      : skill.name === 'open-web-foundation'
+      ? displayName === 'The Open Web Foundation by Suede'
       : typeof displayName === 'string' && /^Suede(?! AI\b| Labs\b)(?: .+)? Skills$/.test(displayName);
     if (!validDisplayName) throw new Error(`Invalid first-party display name: ${skill.name}`);
     if (typeof fm.description !== 'string' || !fm.description.trim()) throw new Error(`Missing description: ${skill.name}`);

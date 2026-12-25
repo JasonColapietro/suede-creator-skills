@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/supabase/agent-skills/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "d4aaf48f82f049748cf415b52a327f89",
-    "dataset_sha256": "75c3effce9e0ee5da09398e4d2ebd61167f957548f1e1b36495b5b22cf559124"
+    "id": "5ba372260e704bd7863fd33b6e45cb25",
+    "dataset_sha256": "d8fa029e0b7b2a0f3692eab4d0f181672a37032d67b202cc3651b28423d134f1"
   },
   "listed_skill_count": 2,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
