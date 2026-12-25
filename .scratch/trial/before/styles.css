@@ -1,0 +1,16 @@
+:root{--ink:#1d2433;--line:#d5dae3;--brand:#0b6e4f}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 system-ui,sans-serif;color:var(--ink)}
+.top{display:flex;justify-content:space-between;padding:11px 17px;background:var(--brand);color:#fff}
+.top nav a{color:#fff;margin-left:9px;font-size:13px}
+main{padding:13px 21px}
+h1{margin:0 0 3px 4px;font-size:26px}
+.intro{margin:0 0 7px}
+.stats{display:flex;gap:5px;margin-left:-3px}
+.stat{border:1px solid var(--line);padding:6px 15px;width:230px}
+.stat b{display:block;font-size:22px}
+.filters{margin:6px 0 5px 7px}
+.filters label{margin-right:19px}
+.filters button{height:22px;padding:0 6px;margin-right:3px}
+table{border-collapse:collapse;width:980px}
+th,td{text-align:left;padding:3px 9px;border-bottom:1px solid var(--line)}

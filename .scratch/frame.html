@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;background:#fff}iframe{border:0;display:block}#o{display:none}</style><iframe id=f></iframe><pre id=o></pre>
+<script>
+const q=new URLSearchParams(location.search),f=document.getElementById('f');f.width=q.get('w');f.height=q.get('h')||900;
+f.onload=()=>setTimeout(()=>{const d=f.contentDocument,W=f.contentWindow;
+ const r=e=>e.getBoundingClientRect(),n=x=>Math.round(x*10)/10;
+ const blocks=[...d.querySelectorAll('.top strong,h1,.intro,.stats,.filters,table,main>*')].filter((e,i,a)=>a.indexOf(e)==i&&r(e).width);
+ const main=[...d.querySelectorAll('main>*')].map(r);
+ const c=[...d.querySelectorAll('.top nav a,select,button')].map(e=>({t:e.tagName+' '+(e.textContent||'').trim().slice(0,10),w:n(r(e).width),h:n(r(e).height)}));
+ document.getElementById('o').textContent='MEASURE'+JSON.stringify({w:W.innerWidth,scrollW:d.documentElement.scrollWidth,edges:blocks.map(e=>[e.className||e.tagName,n(r(e).left),n(r(e).right)]),gaps:main.slice(1).map((b,i)=>n(b.top-main[i].bottom)),controls:c,intro:d.querySelector('.intro')?n(r(d.querySelector('.intro')).width):null})+'END';
+ if(q.get('y'))W.scrollTo(0,+q.get('y')); const id=q.get('id'); if(id){d.getElementById(id)?.scrollIntoView();}
+},400);
+f.src=q.get('src');
+</script>
