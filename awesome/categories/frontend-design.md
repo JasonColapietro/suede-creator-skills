@@ -6,7 +6,7 @@
 
 Skills for interface design and frontend engineering: UI systems, CSS, components, motion and accessibility. They help an agent produce interfaces with deliberate visual decisions instead of default templates.
 
-**217 accepted skills · 38 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**218 accepted skills · 38 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **80–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=frontend-design&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -341,6 +341,7 @@ Skills for interface design and frontend engineering: UI systems, CSS, component
 
 [Repository](https://github.com/JasonColapietro/suede-creator-skills) · Publisher: [JasonColapietro](https://github.com/JasonColapietro) · [Suede listing](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/)
 
+- **97/100 · A** · [Suede Animation Tools Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-animation-tools/SKILL.md): Use when asked "which animation library should I use", "make this UI move", or to choose between Motion, Framer Motion, Anime.js, GSAP, Lottie, Remotion, Konva or plain CSS; to add an enter, exit, reorder, scroll or page transition; or… [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-animation-tools)
 - **97/100 · A** · [Suede Component Lab Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-component-lab/SKILL.md): Build a local component lab to compare real components across synthetic states and stress fixtures without production data or production routes. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-component-lab/)
 - **97/100 · A** · [Suede Design Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-design/SKILL.md): Use when asked "review this UI diff" or "audit this flow"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; or verify a visual build. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-design)
 - **97/100 · A** · [Suede Interface Explain Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-interface-explain/SKILL.md): Understand how an existing interface works through a read-only mechanism explanation tied to source locations and any available rendered observations. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-interface-explain/)

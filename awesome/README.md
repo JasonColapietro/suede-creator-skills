@@ -8,7 +8,7 @@
 
 Compare agent skills with **0–99 quality scores**, verified against [Suede’s published rubric](https://skills.suedeai.ai/directory/methodology/). Find the workflow for your task, compare the evidence behind its score, then inspect the source before you install.
 
-Browse **4,094 scored skills from 191 repositories** across **16 categories**, with publisher credits and direct source links.
+Browse **4,095 scored skills from 191 repositories** across **16 categories**, with publisher credits and direct source links.
 
 The GitHub companion to the [Agent Skills Directory](https://skills.suedeai.ai/directory/), maintained by [Jason Colapietro / Suede](https://suedeai.ai/founder). Coverage follows the directory’s accepted snapshot and editorial rules. The [Suede Skills pack](../README.md) has its own installation guide.
 
@@ -26,7 +26,7 @@ The published quality scale is **0–99**. The rubric totals **100 points**; pub
 
 | Quality score / 100 | Accepted skills | Browse |
 | --- | ---: | --- |
-| **90–99 · A** | 2,529 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
+| **90–99 · A** | 2,530 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
 | **80–89 · B** | 1,524 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
 | **70–79 · C** | 41 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
 | **0–69 · D** | 0 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=D) |
@@ -49,7 +49,7 @@ For GitHub browsing, choose a category below. Numeric scores lead every listing,
 | [Testing and QA](categories/testing-qa.md) | **78–99 / 100** | 194 | 36 |
 | [Data, Analytics and Databases](categories/data-databases.md) | **82–99 / 100** | 182 | 30 |
 | [Security](categories/security.md) | **82–98 / 100** | 116 | 23 |
-| [Frontend and Design](categories/frontend-design.md) | **80–99 / 100** | 217 | 38 |
+| [Frontend and Design](categories/frontend-design.md) | **80–99 / 100** | 218 | 38 |
 | [Writing and Editing](categories/writing-content.md) | **82–99 / 100** | 127 | 44 |
 | [Code Review and Code Quality](categories/code-review-quality.md) | **78–99 / 100** | 94 | 29 |
 | [Documents and Office Files](categories/documents-office.md) | **78–98 / 100** | 61 | 27 |
@@ -159,7 +159,7 @@ The [publisher index](publishers.md) credits every listed repository and its own
 
 Accepted listing requests also enter through the [inclusion register](../directory/inclusions.json). Descriptions and scores come from [the saved dataset](../directory/skills.json); category copy comes from [the category definitions](../directory/categories.json). Upstream skills retain their own licenses and authorship.
 
-Dataset SHA-256: `ffa4ce4ec004e7724e9b4a968197d8c634a269c2381fef234af29ef9e30737c8`.
+Dataset SHA-256: `ccc3248ce608bd18410e697bed4128d7b40843bc37521ac4e7b15167f379c2b4`.
 
 ## Contribute and update
 
