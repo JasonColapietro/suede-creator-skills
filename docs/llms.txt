@@ -218,7 +218,7 @@ Suede is an AI engineering and digital marketing company. It builds AI agents, c
   - [Image Editing skills](https://skills.suedeai.ai/directory/topics/image-editing/): 12 listed skills.
   - [Background Removal skills](https://skills.suedeai.ai/directory/topics/background-removal/): 5 listed skills.
   - [Logos and Brand Identity skills](https://skills.suedeai.ai/directory/topics/logo-generation/): 6 listed skills.
-  - [Characters, Avatars and Portraits skills](https://skills.suedeai.ai/directory/topics/characters-avatars/): 6 listed skills.
+  - [Characters, Avatars and Portraits skills](https://skills.suedeai.ai/directory/topics/characters-avatars/): 5 listed skills.
   - [Product Photography skills](https://skills.suedeai.ai/directory/topics/product-photography/): 5 listed skills.
   - [Social and Marketing Images skills](https://skills.suedeai.ai/directory/topics/social-media-graphics/): 8 listed skills.
   - [Graphic Design and Posters skills](https://skills.suedeai.ai/directory/topics/graphic-design/): 8 listed skills.
@@ -236,7 +236,7 @@ Suede is an AI engineering and digital marketing company. It builds AI agents, c
   - [Video Enhancement skills](https://skills.suedeai.ai/directory/topics/video-enhancement/): 3 listed skills.
   - [Video Avatars and AI Presenters skills](https://skills.suedeai.ai/directory/topics/video-avatars/): 12 listed skills.
   - [Subtitles and Captions skills](https://skills.suedeai.ai/directory/topics/subtitles-captions/): 6 listed skills.
-  - [Animation and Motion Graphics skills](https://skills.suedeai.ai/directory/topics/animation-motion/): 26 listed skills.
+  - [Animation and Motion Graphics skills](https://skills.suedeai.ai/directory/topics/animation-motion/): 25 listed skills.
   - [YouTube Tools skills](https://skills.suedeai.ai/directory/topics/youtube/): 25 listed skills.
   - [Short-Form Clips and Reels skills](https://skills.suedeai.ai/directory/topics/short-form-clips/): 8 listed skills.
   - [Screen Recording and Product Demos skills](https://skills.suedeai.ai/directory/topics/screen-recording/): 8 listed skills.
@@ -327,6 +327,7 @@ Suede is an AI engineering and digital marketing company. It builds AI agents, c
 - [Suede Design Skills](https://skills.suedeai.ai/skills/suede-design.html): Read-only whole-flow and UI diff reviews, plus authorized builds with existing brand, tokens, hierarchy, accessibility, reference restyling and rendered visual QA.
 - [Suede Component Lab Skills](https://skills.suedeai.ai/skills/suede-component-lab.html): Dev-only workbenches importing real components with synthetic states, stress fixtures and live variants, isolated from production data and routes.
 - [Suede Interface Explain Skills](https://skills.suedeai.ai/skills/suede-interface-explain.html): Read-only explanations of interface mechanisms, with source locations, state transitions and rendered observations distinguished from inference.
+- [Suede Design Guides Skills](https://skills.suedeai.ai/skills/suede-design-guides.html): Pick one of six official design guides for a layout with no rules, map its spacing, grid and breakpoints to your tokens, and measure the render.
 - [Suede Unslop UI Skills](https://skills.suedeai.ai/skills/suede-unslop-ui.html): Find and fix ten tells of an AI-generated interface, from colored left borders to multi-stage loading.
 - [Suede Animation Tools Skills](https://skills.suedeai.ai/skills/suede-animation-tools.html): Pick the smallest tool for each interface animation, from plain CSS to Motion, Anime.js and Lottie, with license, size and reduced-motion checks.
 - [Suede Copy Skills](https://skills.suedeai.ai/skills/suede-copy.html): Conversion and SEO copy in one writing lane: headline formulas, persuasion frameworks, brand voice, answer-first copy for AI search, and an anti-slop gate.

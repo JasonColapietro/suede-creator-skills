@@ -73,7 +73,7 @@ not reusable across a hundred tasks.
 Mechanically, a skill is boring, which is the best thing about it.
 
 It is a folder with a `SKILL.md` file inside. In this repo they live at
-`skills/<name>/SKILL.md`, 87 of them, under documented open-source licenses. The file opens with YAML
+`skills/<name>/SKILL.md`, 88 of them, under documented open-source licenses. The file opens with YAML
 frontmatter carrying a `name` and a `description`. Everything after the closing
 `---` is the body: the procedure the agent reads when the skill fires.
 
@@ -98,22 +98,22 @@ phrases with replacements, ten formulaic structures with their fixes, and a
 is clever. All of it is written down, which means it runs the same way on a
 Tuesday afternoon as it does at midnight.
 
-## Progressive disclosure, or why 87 skills fit
+## Progressive disclosure, or why 88 skills fit
 
-Here is the objection that arrives immediately. The 87 `SKILL.md` files in this
-repo total 1,074,122 bytes. Loading all of them into every conversation would
+Here is the objection that arrives immediately. The 88 `SKILL.md` files in this
+repo total 1,081,032 bytes. Loading all of them into every conversation would
 crowd out the thing you actually came to do.
 
 They are not all loaded. Only the frontmatter descriptions stay resident, and
-all 87 descriptions together come to 37,630 bytes. That is roughly a
-twenty-ninth of the corpus. The agent holds a catalog of what exists and reads
+all 88 descriptions together come to 38,296 bytes. That is roughly a
+twenty-eighth of the corpus. The agent holds a catalog of what exists and reads
 a body only when a description matches the task in front of it.
 
 This is progressive disclosure, and it changes what a description is for. The
 description is not marketing copy for the skill. It is the router. It carries
 the entire burden of deciding whether 400 lines of procedure load or stay on
 disk. Chapter 2 takes that apart in detail, including the `NOT FOR:` convention
-that 87 of the 87 descriptions in this repo use to push work toward a better
+that 88 of the 88 descriptions in this repo use to push work toward a better
 match.
 
 The consequence for you is direct: a skill you install and never trigger costs

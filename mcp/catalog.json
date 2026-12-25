@@ -52,6 +52,7 @@
         "suede-component-lab",
         "suede-copy",
         "suede-design",
+        "suede-design-guides",
         "suede-deslop",
         "suede-graph-flo-xr",
         "suede-interface-explain",
@@ -177,11 +178,11 @@
       "key": "craft",
       "label": "Craft",
       "summary": "Make the thing look and read like someone built it on purpose.",
-      "count": 13,
+      "count": 14,
       "lanes": [
         {
           "label": "Design & copy",
-          "count": 7
+          "count": 8
         },
         {
           "label": "Creative assets",
@@ -524,7 +525,7 @@
       "area": "workflow",
       "specialty": "craft",
       "lane": "Design & copy",
-      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; or verify a visual build. NOT FOR: component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
+      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; or verify a visual build. NOT FOR: only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
       "useWhen": "Review an existing flow or UI diff without editing, or implement an authorized design while preserving scope, existing brand and tokens; distinguish source findings from rendered proof.",
       "displayName": "Suede Design Skills"
     },
@@ -1058,6 +1059,15 @@
       "description": "Use when asked to \"unslop this UI\", when a screen \"looks AI-generated\", generic, cluttered or vibe-coded, or to declutter a list, form, modal, checkout or loading state. Finds and fixes ten tells: colored left borders, filler text, nested modals, cute copy, padded screens, a badge on every row, layout shift, tiny View links, unfamiliar layouts and multi-stage loading. NOT FOR: whole-flow review, UI diff review, tokens or restyles (use suede-design), component state workbenches (use suede-component-lab), AI patterns in prose (use suede-deslop), or landing page copy (use suede-copy).",
       "useWhen": "A screen looks generated: decorated, over-explained and badged. Cut what does no work and fix the behavior that remains.",
       "displayName": "Suede Unslop UI Skills"
+    },
+    {
+      "name": "suede-design-guides",
+      "area": "workflow",
+      "specialty": "craft",
+      "lane": "Design & copy",
+      "description": "Use when asked \"which design guide should this follow\", to apply Material 3, Apple HIG, Carbon, Fluent 2, Atlassian or Ant Design spacing, to choose a spacing scale, layout grid or breakpoints, or when a layout looks cramped, uneven or misaligned and the project has no layout rules. Picks one lead guide, maps its numbers to your tokens, builds, then measures the render. NOT FOR: whole-flow or UI diff review, color, type, design systems or restyles (use suede-design), AI-looking clutter (use suede-unslop-ui), or component state workbenches (use suede-component-lab).",
+      "useWhen": "A layout looks cramped or misaligned and the project has no spacing, grid or breakpoint rules. Pick one lead guide, build to its numbers and measure the result.",
+      "displayName": "Suede Design Guides Skills"
     },
     {
       "name": "suede-animation-tools",

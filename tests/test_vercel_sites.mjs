@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { buildSkills, toDirectoryHost, skillsText, enrichStructuredData, sitemapLastmods } from "../scripts/build-vercel.mjs";
+import { buildSkills, packSkills, toDirectoryHost, skillsText, enrichStructuredData, sitemapLastmods } from "../scripts/build-vercel.mjs";
 import { build as buildDirectory } from "../scripts/build-directory-site.mjs";
 
 const OLD = "https://skills.suedeai.ai";
@@ -215,6 +215,47 @@ test("public Skills pages share the directory theme and each skill highlights it
       assert.deepEqual(tiles.flatMap((m, i) => m[1] ? [i] : []), [index], file);
     }
   } finally { fs.rmSync(out, { recursive: true, force: true }); }
+});
+
+test("the skills build stops when any skill would publish without the live page design", () => {
+  const repo = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "skills-guard-"));
+  const root = path.join(tmp, "repo"), out = path.join(tmp, "out");
+  const at = (...p) => path.join(root, ...p);
+  const page = at("docs/skills/suede-design-guides.html");
+  const swap = (file, from, to) => {
+    const text = fs.readFileSync(file, "utf8");
+    assert.ok(text.includes(from), `${path.basename(file)} no longer contains ${from}`);
+    fs.writeFileSync(file, text.replace(from, to));
+  };
+  const reset = () => {
+    fs.rmSync(root, { recursive: true, force: true });
+    fs.cpSync(path.join(repo, "docs/skills"), at("docs/skills"), { recursive: true });
+    fs.mkdirSync(at("docs/assets"));
+    for (const css of ["site", "skill", "pack-masthead", "skills-theme"]) fs.copyFileSync(path.join(repo, `docs/assets/${css}.css`), at(`docs/assets/${css}.css`));
+    fs.copyFileSync(path.join(repo, "docs/sitemap.xml"), at("docs/sitemap.xml"));
+    for (const name of packSkills(repo)) {
+      fs.mkdirSync(at("skills", name), { recursive: true });
+      fs.writeFileSync(at("skills", name, "SKILL.md"), "");
+    }
+  };
+  const breaks = {
+    "a skill folder with no page": [() => { fs.mkdirSync(at("skills/suede-new")); fs.writeFileSync(at("skills/suede-new/SKILL.md"), ""); }, /suede-new\.html: page is missing/],
+    "a deleted page": [() => fs.rmSync(page), /suede-design-guides\.html: page is missing/],
+    "a page the catalog does not list": [() => swap(at("docs/skills/index.html"), 'class="row" href="./suede-design-guides.html"', 'class="row" href="./"'), /suede-design-guides\.html: listed 0 times/],
+    "a page without a title": [() => fs.writeFileSync(page, fs.readFileSync(page, "utf8").replace(/<h1>[\s\S]*?<\/h1>/, "")), /suede-design-guides\.html: needs \/assets\/skills-theme\.css exactly once/],
+    "a hand-made hero": [() => swap(page, '<div class="eyebrow">', '<div class="tag">'), /suede-design-guides\.html: masthead is missing/],
+    "an emptied theme": [() => fs.writeFileSync(at("docs/assets/skills-theme.css"), ""), /skills-theme\.css: missing \.skill-masthead/],
+  };
+  try {
+    reset();
+    assert.doesNotThrow(() => buildSkills(out, root), "the current pages must build");
+    for (const [name, [damage, message]] of Object.entries(breaks)) {
+      reset();
+      damage();
+      assert.throws(() => buildSkills(out, root), message, name);
+    }
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 });
 
 test("every retired skill stub on the skills host is backed by a real 301 to its own meta-refresh target", () => {

@@ -110,6 +110,20 @@ refuses it names the sentence: reword the prose and update the regex together.
 are historical statements at stable URLs and they carry SEO weight in `<title>`,
 `meta description`, `og:` tags and JSON-LD. Do not "correct" them.
 
+## Skill pages keep the live design
+
+The look of a live skill page (black canvas, Geist, lime accents, the masthead and
+the colored skill grid) is added when the site is built. Files under `docs/skills/`
+do not show it.
+
+- Preview, screenshot or judge a page only from the built site, never from `docs/`:
+  `SUEDE_SITE=skills node scripts/build-vercel.mjs`, then serve `dist/out/`.
+- Start a new page from a current one in `docs/skills/` and list it once in
+  `docs/skills/index.html`.
+- The build checks every folder in `skills/` and stops when a page would publish
+  without that look. `npm test` runs the same check. Fix the page; do not loosen
+  the check.
+
 ## Agent skills
 
 ### Issue tracker
