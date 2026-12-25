@@ -125,6 +125,7 @@ cap.
 | Dev-only component workbench importing real components, synthetic states, stress fixtures and live variants | `suede-component-lab` |
 | Read-only explanation of an interface mechanism, with source locations, state transitions and observed behavior | `suede-interface-explain` |
 | Clean up a screen that looks AI-generated: ten tells found and fixed | `suede-unslop-ui` |
+| Choose an animation library, or add enter, exit, scroll, reorder or Lottie motion to an interface | `suede-animation-tools` |
 | Image and graphic specs | `suede-image` |
 | Video scripts and edits | `suede-video` |
 

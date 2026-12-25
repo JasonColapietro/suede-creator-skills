@@ -44,7 +44,8 @@
         "suede-design",
         "suede-deslop",
         "suede-interface-explain",
-        "suede-unslop-ui"
+        "suede-unslop-ui",
+        "suede-animation-tools"
       ]
     },
     {

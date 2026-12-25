@@ -126,7 +126,7 @@
     },
     {
       "id": "design-visibility",
-      "skills": ["suede-design", "suede-component-lab", "suede-interface-explain", "suede-unslop-ui", "suede-visibility-grader"],
+      "skills": ["suede-design", "suede-component-lab", "suede-interface-explain", "suede-unslop-ui", "suede-animation-tools", "suede-visibility-grader"],
       "fallback": "suede-design",
       "routes": [
         {
@@ -152,6 +152,12 @@
           "positive": ["unslop", "looks AI-generated", "vibe-coded", "declutter", "left borders", "nested modals"],
           "negative": ["whole-flow review", "UI diff", "component workbench", "stress fixtures", "explain this interface", "design tokens"],
           "metadataMustContain": ["unslop this UI", "looks AI-generated", "nested modals"]
+        },
+        {
+          "skill": "suede-animation-tools",
+          "positive": ["animation library", "make this UI move", "Anime.js", "Framer Motion", "Lottie file", "page transition", "exit transition"],
+          "negative": ["whole-flow review", "UI diff", "component workbench", "stress fixtures", "explain this interface", "design tokens", "storyboard"],
+          "metadataMustContain": ["which animation library", "Lottie", "reduced motion"]
         },
         {
           "skill": "suede-visibility-grader",
@@ -255,6 +261,19 @@
           "mode": "negative",
           "prompt": "Declutter this vibe-coded settings screen without changing our brand.",
           "expected": "suede-unslop-ui",
+          "forbidden": ["suede-design", "suede-component-lab", "suede-interface-explain"]
+        },
+        {
+          "id": "animation-tools-positive",
+          "mode": "positive",
+          "prompt": "Which animation library should I use to slide cards out of this React list and play a Lottie file?",
+          "expected": "suede-animation-tools"
+        },
+        {
+          "id": "animation-tools-negative-design",
+          "mode": "negative",
+          "prompt": "Add a page transition and an exit transition for the toast without changing our design tokens.",
+          "expected": "suede-animation-tools",
           "forbidden": ["suede-design", "suede-component-lab", "suede-interface-explain"]
         },
         {

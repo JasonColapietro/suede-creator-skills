@@ -20,7 +20,7 @@
     <text class="f-sans" x="0" y="0" fill="#b1b5bd" font-size="17.5">Open-source skills for Claude Code and Codex.</text>
   </g>
   <g class="hero-graph" transform="translate(22 279)">
-    <text class="f-sans" id="catalog-total" x="0" y="0" fill="#f7f8f8" font-size="38" font-weight="540" letter-spacing="-2.2">86</text>
+    <text class="f-sans" id="catalog-total" x="0" y="0" fill="#f7f8f8" font-size="38" font-weight="540" letter-spacing="-2.2">87</text>
     <text class="f-sans" x="51" y="-2" fill="#b1b5bd" font-size="19">skills by specialty</text>
     <g transform="translate(0 24)">
       <g fill="#00ca52"><title>Ship: 15</title><rect x="0" y="0" width="22" height="22"/><rect x="25" y="0" width="22" height="22"/><rect x="50" y="0" width="22" height="22"/><rect x="75" y="0" width="22" height="22"/><rect x="100" y="0" width="22" height="22"/><rect x="125" y="0" width="22" height="22"/><rect x="150" y="0" width="22" height="22"/><rect x="175" y="0" width="22" height="22"/><rect x="200" y="0" width="22" height="22"/><rect x="225" y="0" width="22" height="22"/><rect x="250" y="0" width="22" height="22"/><rect x="275" y="0" width="22" height="22"/><rect x="300" y="0" width="22" height="22"/><rect x="325" y="0" width="22" height="22"/><rect x="350" y="0" width="22" height="22"/></g>
