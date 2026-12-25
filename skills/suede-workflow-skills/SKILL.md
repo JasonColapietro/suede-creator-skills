@@ -124,6 +124,7 @@ cap.
 | Read-only whole-flow review or UI diff review; tokens, hierarchy, accessibility, authorized surface builds, restyles and visual QA | `suede-design` |
 | Dev-only component workbench importing real components, synthetic states, stress fixtures and live variants | `suede-component-lab` |
 | Read-only explanation of an interface mechanism, with source locations, state transitions and observed behavior | `suede-interface-explain` |
+| Clean up a screen that looks AI-generated: ten tells found and fixed | `suede-unslop-ui` |
 | Image and graphic specs | `suede-image` |
 | Video scripts and edits | `suede-video` |
 

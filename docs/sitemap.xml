@@ -559,6 +559,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://skills.suedeai.ai/skills/suede-unslop-ui.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://skills.suedeai.ai/skills/suede-v2-simplifier.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>

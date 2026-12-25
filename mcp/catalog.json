@@ -65,6 +65,7 @@
         "suede-ship-copy",
         "suede-site-alchemy",
         "suede-sync-packaging",
+        "suede-unslop-ui",
         "suede-v2-simplifier",
         "suede-visibility-grader",
         "suede-workflow-skills"
@@ -175,11 +176,11 @@
       "key": "craft",
       "label": "Craft",
       "summary": "Make the thing look and read like someone built it on purpose.",
-      "count": 11,
+      "count": 12,
       "lanes": [
         {
           "label": "Design & copy",
-          "count": 5
+          "count": 6
         },
         {
           "label": "Creative assets",
@@ -1047,6 +1048,15 @@
       "description": "Scan and repair the production foundations AI-built websites usually miss: indexing, structured data, server-rendered content, accessibility, security headers, tests and CI. Use when asked to \"harden this vibe-coded site\" or \"make this site production ready\". Works with the existing framework, preserves design and behavior, and proves repairs with a before-and-after score. NOT FOR: a scored content and search audit (use suede-seo-audit), a one-page grade (use suede-visibility-grader), or code diff review (use suede-code).",
       "useWhen": "Scan a site for the production foundations AI builders skip, then repair them and score the result.",
       "displayName": "The Open Web Foundation by Suede"
+    },
+    {
+      "name": "suede-unslop-ui",
+      "area": "workflow",
+      "specialty": "craft",
+      "lane": "Design & copy",
+      "description": "Use when asked to \"unslop this UI\", when a screen \"looks AI-generated\", generic, cluttered or vibe-coded, or to declutter a list, form, modal, checkout or loading state. Finds and fixes ten tells: colored left borders, filler text, nested modals, cute copy, padded screens, a badge on every row, layout shift, tiny View links, unfamiliar layouts and multi-stage loading. NOT FOR: whole-flow review, UI diff review, tokens or restyles (use suede-design), component state workbenches (use suede-component-lab), AI patterns in prose (use suede-deslop), or landing page copy (use suede-copy).",
+      "useWhen": "A screen looks generated: decorated, over-explained and badged. Cut what does no work and fix the behavior that remains.",
+      "displayName": "Suede Unslop UI Skills"
     }
   ],
   "mcp": {

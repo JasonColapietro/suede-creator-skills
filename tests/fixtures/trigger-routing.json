@@ -126,7 +126,7 @@
     },
     {
       "id": "design-visibility",
-      "skills": ["suede-design", "suede-component-lab", "suede-interface-explain", "suede-visibility-grader"],
+      "skills": ["suede-design", "suede-component-lab", "suede-interface-explain", "suede-unslop-ui", "suede-visibility-grader"],
       "fallback": "suede-design",
       "routes": [
         {
@@ -146,6 +146,12 @@
           "positive": ["explain this interface", "mechanism explanation", "trace the mechanism", "how this interface works", "source-backed explanation", "explain this interaction"],
           "negative": ["component workbench", "stress fixtures", "live variants", "build this interface", "selected design", "whole-flow review", "UI diff"],
           "metadataMustContain": ["explain this interface", "mechanism", "source"]
+        },
+        {
+          "skill": "suede-unslop-ui",
+          "positive": ["unslop", "looks AI-generated", "vibe-coded", "declutter", "left borders", "nested modals"],
+          "negative": ["whole-flow review", "UI diff", "component workbench", "stress fixtures", "explain this interface", "design tokens"],
+          "metadataMustContain": ["unslop this UI", "looks AI-generated", "nested modals"]
         },
         {
           "skill": "suede-visibility-grader",
@@ -237,6 +243,19 @@
           "prompt": "Review this interface for task success and conversion with a whole-flow review. Do not rebuild it.",
           "expected": "suede-design",
           "forbidden": ["suede-interface-explain", "suede-component-lab"]
+        },
+        {
+          "id": "unslop-ui-positive",
+          "mode": "positive",
+          "prompt": "This shipments page looks AI-generated. Unslop it: every card has colored left borders and there are nested modals.",
+          "expected": "suede-unslop-ui"
+        },
+        {
+          "id": "unslop-ui-negative-design",
+          "mode": "negative",
+          "prompt": "Declutter this vibe-coded settings screen without changing our brand.",
+          "expected": "suede-unslop-ui",
+          "forbidden": ["suede-design", "suede-component-lab", "suede-interface-explain"]
         },
         {
           "id": "design-component-ambiguous-fallback",
