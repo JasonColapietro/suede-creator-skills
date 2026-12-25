@@ -206,7 +206,7 @@ Tuesday afternoon as it does at midnight.
 ## Progressive disclosure, or why 86 skills fit
 
 Here is the objection that arrives immediately. The 86 `SKILL.md` files in this
-repo total 1,063,851 bytes. Loading all of them into every conversation would
+repo total 1,064,237 bytes. Loading all of them into every conversation would
 crowd out the thing you actually came to do.
 
 They are not all loaded. Only the frontmatter descriptions stay resident, and
@@ -342,7 +342,7 @@ you.
 ## The description carries the routing burden
 
 The description is the only part of a skill that stays in the agent's context
-when the skill is not running. In this repo the 86 files total 1,063,851 bytes;
+when the skill is not running. In this repo the 86 files total 1,064,237 bytes;
 the 86 descriptions together are 36,911. The agent holds the small number and
 reaches for the large one only when a description matches.
 
