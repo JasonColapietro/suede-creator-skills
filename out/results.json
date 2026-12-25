@@ -1,0 +1,597 @@
+{
+ "r1 popover": {
+  "n": 2,
+  "mid": [
+   "block",
+   "0.684643",
+   "0px -2.52285px"
+  ],
+  "end": [
+   "block",
+   "1",
+   "0px"
+  ],
+  "n2": 4,
+  "outmid": [
+   "block",
+   "0.315357",
+   "0px -5.47715px"
+  ],
+  "closed": [
+   "none",
+   "0",
+   "0px -8px"
+  ]
+ },
+ "r2 remove row": {
+  "anims": 21,
+  "after": [
+   "1,3,4",
+   "3",
+   1
+  ],
+  "afterDoubleClick": "3,4",
+  "detail": [
+   false,
+   "H2"
+  ]
+ },
+ "r3 scroll": {
+  "top": [
+   "matrix(0, 0, 0, 1, 0, 0)",
+   "0"
+  ],
+  "mid": [
+   "matrix(0.153061, 0, 0, 1, 0, 0)",
+   "0.5"
+  ],
+  "end": [
+   "matrix(1, 0, 0, 1, 0, 0)",
+   "1"
+  ]
+ },
+ "r4 script": {
+  "nudge": 1,
+  "offscreen": [
+   "0",
+   "0",
+   "0"
+  ],
+  "mid": [
+   "0.622915",
+   "0.2764",
+   "0"
+  ],
+  "end": [
+   "1",
+   "1",
+   "1"
+  ]
+ },
+ "r5 motion react": {
+  "start": [
+   [
+    "Task 1",
+    "1",
+    "none",
+    40
+   ],
+   [
+    "Task 2",
+    "1",
+    "none",
+    118
+   ],
+   [
+    "Task 3",
+    "1",
+    "none",
+    196
+   ],
+   [
+    "Task 4",
+    "1",
+    "none",
+    274
+   ]
+  ],
+  "mid": [
+   [
+    "Task 1",
+    "1",
+    "none",
+    40
+   ],
+   [
+    "Task 2",
+    "0.37",
+    "matrix(1, 0, 0, 1, 14.9118, 0)",
+    118
+   ],
+   [
+    "Task 3",
+    "1",
+    "matrix(1, 0, 0, 1, 0, 29.3578)",
+    147
+   ],
+   [
+    "Task 4",
+    "1",
+    "matrix(1, 0, 0, 1, 0, 29.3578)",
+    225
+   ]
+  ],
+  "end": [
+   [
+    "Task 1",
+    "1",
+    "none",
+    40
+   ],
+   [
+    "Task 3",
+    "1",
+    "none",
+    118
+   ],
+   [
+    "Task 4",
+    "1",
+    "none",
+    196
+   ]
+  ],
+  "reorderMid": [
+   [
+    "Task 4",
+    "1",
+    "matrix(1, 0, 0, 1, 0, 67.8803)",
+    108
+   ],
+   [
+    "Task 3",
+    "1",
+    "none",
+    118
+   ],
+   [
+    "Task 1",
+    "1",
+    "matrix(1, 0, 0, 1, 0, -67.8803)",
+    128
+   ]
+  ],
+  "reorderEnd": [
+   "Task 4",
+   "Task 3",
+   "Task 1"
+  ]
+ },
+ "r6 anime": {
+  "a": [
+   [
+    [
+     "0",
+     "matrix(0.9, 0, 0, 0.9, 0, 0)"
+    ],
+    [
+     "0",
+     "matrix(0.9, 0, 0, 0.9, 0, 0)"
+    ],
+    [
+     "0",
+     "matrix(0.9, 0, 0, 0.9, 0, 0)"
+    ]
+   ],
+   [
+    "655.1px, 354.9px",
+    "655.1px, 354.9px"
+   ]
+  ],
+  "b": [
+   [
+    [
+     "0.74",
+     "matrix(0.9746, 0, 0, 0.9746, 0, 0)"
+    ],
+    [
+     "0.57",
+     "matrix(0.9572, 0, 0, 0.9572, 0, 0)"
+    ],
+    [
+     "0.35",
+     "matrix(0.9354, 0, 0, 0.9354, 0, 0)"
+    ]
+   ],
+   [
+    "1000px, 0px",
+    "1000px, 0px"
+   ]
+  ],
+  "end": [
+   [
+    [
+     "1",
+     "matrix(1, 0, 0, 1, 0, 0)"
+    ],
+    [
+     "1",
+     "matrix(1, 0, 0, 1, 0, 0)"
+    ],
+    [
+     "1",
+     "matrix(1, 0, 0, 1, 0, 0)"
+    ]
+   ],
+   [
+    "1000px, 0px",
+    "1000px, 0px"
+   ]
+  ]
+ },
+ "r7 lottie": {
+  "a": [
+   2,
+   "matrix(0.9987746477127075,0,0,0.9987746477127075,48,48)",
+   5091
+  ],
+  "b": [
+   2,
+   "matrix(1,0,0,1,48,48)",
+   5128
+  ]
+ },
+ "r8 motion vanilla": {
+  "mid": [
+   "matrix(1, 0, 0, 1, 78.7504, 0)",
+   "matrix(1, 0, 0, 1, 76.659, 0)"
+  ],
+  "end": [
+   "matrix(1, 0, 0, 1, 200, 0)",
+   "matrix(1, 0, 0, 1, 200, 0)"
+  ]
+ },
+ "trial after": {
+  "menuMid": [
+   7,
+   [
+    "block",
+    "0.684643",
+    "0px -2.52285px"
+   ]
+  ],
+  "menuCloseMid": [
+   "block",
+   "0.554814",
+   "0px -3.56149px"
+  ],
+  "menuReversedEnd": [
+   "block",
+   "1",
+   "none"
+  ],
+  "menuClosed": [
+   "none",
+   "0",
+   "0px -8px"
+  ],
+  "rowAnims": 5,
+  "rowsEnd": [
+   3,
+   "1044"
+  ],
+  "diagramHidden": [
+   "1",
+   "1",
+   "1"
+  ],
+  "payMid": [
+   1,
+   "Payment received"
+  ],
+  "diagramMid": [
+   "1",
+   "0.78",
+   "0"
+  ]
+ },
+ "r1 popover reduced": {
+  "n": 1,
+  "mid": [
+   "block",
+   "0.684643",
+   "none"
+  ],
+  "end": [
+   "block",
+   "1",
+   "none"
+  ],
+  "n2": 3,
+  "outmid": [
+   "block",
+   "0.315357",
+   "none"
+  ],
+  "closed": [
+   "none",
+   "0",
+   "none"
+  ]
+ },
+ "r2 remove row reduced": {
+  "anims": 0,
+  "after": [
+   "1,3,4",
+   "3",
+   0
+  ],
+  "afterDoubleClick": "4",
+  "detail": [
+   false,
+   "H2"
+  ]
+ },
+ "r3 scroll reduced": {
+  "top": [
+   "none",
+   "1"
+  ],
+  "mid": [
+   "none",
+   "1"
+  ],
+  "end": [
+   "none",
+   "1"
+  ]
+ },
+ "r4 script reduced": {
+  "nudge": 0,
+  "offscreen": [
+   "1",
+   "1",
+   "1"
+  ],
+  "mid": [
+   "1",
+   "1",
+   "1"
+  ],
+  "end": [
+   "1",
+   "1",
+   "1"
+  ]
+ },
+ "r5 motion react reduced": {
+  "start": [
+   [
+    "Task 1",
+    "1",
+    "none",
+    40
+   ],
+   [
+    "Task 2",
+    "1",
+    "none",
+    118
+   ],
+   [
+    "Task 3",
+    "1",
+    "none",
+    196
+   ],
+   [
+    "Task 4",
+    "1",
+    "none",
+    274
+   ]
+  ],
+  "mid": [
+   [
+    "Task 1",
+    "1",
+    "none",
+    40
+   ],
+   [
+    "Task 2",
+    "0.37",
+    "matrix(1, 0, 0, 1, 24, 0)",
+    118
+   ],
+   [
+    "Task 3",
+    "1",
+    "none",
+    118
+   ],
+   [
+    "Task 4",
+    "1",
+    "none",
+    196
+   ]
+  ],
+  "end": [
+   [
+    "Task 1",
+    "1",
+    "none",
+    40
+   ],
+   [
+    "Task 3",
+    "1",
+    "none",
+    118
+   ],
+   [
+    "Task 4",
+    "1",
+    "none",
+    196
+   ]
+  ],
+  "reorderMid": [
+   [
+    "Task 4",
+    "1",
+    "none",
+    40
+   ],
+   [
+    "Task 3",
+    "1",
+    "none",
+    118
+   ],
+   [
+    "Task 1",
+    "1",
+    "none",
+    196
+   ]
+  ],
+  "reorderEnd": [
+   "Task 4",
+   "Task 3",
+   "Task 1"
+  ]
+ },
+ "r6 anime reduced": {
+  "a": [
+   [
+    [
+     "1",
+     "none"
+    ],
+    [
+     "1",
+     "none"
+    ],
+    [
+     "1",
+     "none"
+    ]
+   ],
+   [
+    "none",
+    "none"
+   ]
+  ],
+  "b": [
+   [
+    [
+     "1",
+     "none"
+    ],
+    [
+     "1",
+     "none"
+    ],
+    [
+     "1",
+     "none"
+    ]
+   ],
+   [
+    "none",
+    "none"
+   ]
+  ],
+  "end": [
+   [
+    [
+     "1",
+     "none"
+    ],
+    [
+     "1",
+     "none"
+    ],
+    [
+     "1",
+     "none"
+    ]
+   ],
+   [
+    "none",
+    "none"
+   ]
+  ]
+ },
+ "r7 lottie reduced": {
+  "a": [
+   2,
+   "matrix(1,0,0,1,48,48)",
+   5128
+  ],
+  "b": [
+   2,
+   "matrix(1,0,0,1,48,48)",
+   5128
+  ]
+ },
+ "r8 motion vanilla reduced": {
+  "mid": [
+   "matrix(1, 0, 0, 1, 78.9304, 0)",
+   "matrix(1, 0, 0, 1, 76.6674, 0)"
+  ],
+  "end": [
+   "matrix(1, 0, 0, 1, 200, 0)",
+   "matrix(1, 0, 0, 1, 200, 0)"
+  ]
+ },
+ "trial after reduced": {
+  "menuMid": [
+   0,
+   [
+    "block",
+    "1",
+    "none"
+   ]
+  ],
+  "menuCloseMid": [
+   "none",
+   "1",
+   "none"
+  ],
+  "menuReversedEnd": [
+   "block",
+   "1",
+   "none"
+  ],
+  "menuClosed": [
+   "none",
+   "1",
+   "none"
+  ],
+  "rowAnims": 0,
+  "rowsEnd": [
+   3,
+   "1044"
+  ],
+  "diagramHidden": [
+   "1",
+   "1",
+   "1"
+  ],
+  "payMid": [
+   1,
+   "Payment received"
+  ],
+  "diagramMid": [
+   "1",
+   "1",
+   "1"
+  ]
+ },
+ "phoneOverflow": 390,
+ "chromium": "143.0.7499.4",
+ "errors": []
+}
