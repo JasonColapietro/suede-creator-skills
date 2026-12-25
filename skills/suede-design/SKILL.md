@@ -146,6 +146,12 @@ buttons can be intentional and usable. Do not replace them with a preferred
 palette, font pairing or motion recipe. Fix the shared token/component cause
 before adding many leaf overrides; verify representative consumers afterward.
 
+**No layout rules in the project:** for an authorized new surface or system
+pass, read `references/layout-systems.md`. It picks one lead from six official
+guides (Apple, Material 3, Fluent 2, Carbon, Atlassian, Ant Design), gives its
+spacing steps, grid and breakpoints, and lists what to measure after each
+render. Project tokens and an installed component library always come first.
+
 **Components the local system lacks:** consult
 `references/ui-component-sources.md` only for an authorized import. Existing
 components win. Verify the selected version and license; past source notes are

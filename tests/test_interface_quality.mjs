@@ -129,3 +129,33 @@ test('loaded quality gates preserve deliberate styles and the interface evidence
   assert.match(loop, /(?:other|non.interface) workflows[\s\S]{0,300}three/i);
   assert.match(text, /source.only[\s\S]{0,100}(?:rendered|visual) pass/i);
 });
+
+test('layout systems reference names one lead, traces every number and stays behind project rules', () => {
+  const file = 'skills/suede-design/references/layout-systems.md';
+  const text = read(file);
+  const [body, sources] = text.split('\n## Sources\n');
+  const domains = {
+    A: 'developer.apple.com', M: 'm3.material.io', F: 'fluent2.microsoft.design',
+    C: 'carbondesignsystem.com', T: 'atlassian.design', D: 'ant.design',
+  };
+  const listed = new Map([...sources.matchAll(/^- \*\*\[([A-Z]\d)\]\*\* (.+)$/gm)].map(m => [m[1], m[2]]));
+  const cited = new Set([...body.matchAll(/\[([A-Z]\d)\]/g)].map(m => m[1]));
+  assert.deepEqual([...cited].sort(), [...listed.keys()].sort(), 'every citation has a source and every source is used');
+  assert.deepEqual([...new Set([...listed.keys()].map(k => k[0]))].sort(), Object.keys(domains).sort());
+  for (const [key, line] of listed) {
+    const urls = [...line.matchAll(/<(https:[^>]+)>/g)].map(m => new URL(m[1]));
+    assert.ok(urls.length, `${key}: source page`);
+    for (const url of urls) assert.equal(url.hostname.replace(/^www\./, ''), domains[key[0]], key);
+  }
+  for (const line of body.split('\n').filter(l => /^\| (?:Material 3|Fluent 2|Carbon|Atlassian|Ant Design|Apple)\b.*\d/.test(l))) {
+    assert.match(line, /\[[A-Z]\d\]/, `uncited numbers: ${line}`);
+  }
+  assert.match(body, /One lead, at most one second/);
+  assert.match(body, /Never average or merge scales/);
+  assert.match(body, /not review criteria/);
+  assert.ok(body.indexOf("The project's own `DESIGN.md`") < body.indexOf('A lead guide chosen'), 'project rules outrank a guide');
+  assert.match(read('skills/suede-design/SKILL.md'), /references\/layout-systems\.md/);
+  for (const name of ['design-laws', 'interface-layout', 'build-delivery']) {
+    assert.match(read(`skills/suede-design/references/${name}.md`), /\(layout-systems\.md\)/, name);
+  }
+});
