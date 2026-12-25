@@ -46,10 +46,10 @@ Read `package.json`, the lockfile and the theme or token file. Search for
 `motion`, `framer-motion`, `animejs`, `gsap`, `lottie`, `transition` and
 `@keyframes`.
 
-An installed library wins, unless it can't do the job. `framer-motion` is the
-old name for Motion, so don't add `motion` beside it. Keep one animation
-library per app. A Lottie player or a canvas library does a different job and
-can sit next to it.
+If an effect needs a library, use the installed one unless it can't do the job.
+`framer-motion` is the old name for Motion, so don't add `motion` beside it.
+Keep one animation library per app. A Lottie player or a canvas library does a
+different job and can sit next to it.
 
 ### 3. Pick the first row that fits
 
@@ -137,8 +137,8 @@ Don't assume a library does this. Several do nothing until you ask.
 | Everything else | Check `matchMedia("(prefers-reduced-motion: reduce)")` and go straight to the final state |
 
 Reduced motion keeps the information. Show the end frame of a Lottie file, not
-an empty box. Anything that loops or moves on its own
-for more than five seconds needs a visible way to pause it.
+an empty box. Anything that loops or moves on its own for more than five seconds
+needs a visible way to pause it.
 
 ### 7. Test the result
 

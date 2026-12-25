@@ -458,8 +458,8 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-animation-tools.html": [
+    "animation tools",
     "UI animation library",
-    "animation tools for AI agents",
     "Motion vs Anime.js",
     "Lottie player",
     "reduced motion",

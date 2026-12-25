@@ -272,7 +272,7 @@
         {
           "id": "animation-tools-negative-design",
           "mode": "negative",
-          "prompt": "Add a page transition and an exit transition for the toast without changing our design tokens.",
+          "prompt": "Add a page transition and an exit transition for the toast. Keep our colors and type as they are.",
           "expected": "suede-animation-tools",
           "forbidden": ["suede-design", "suede-component-lab", "suede-interface-explain"]
         },
