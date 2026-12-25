@@ -44,6 +44,7 @@
         "site-to-ios-app",
         "suede-agent-teams",
         "suede-ai-eval",
+        "suede-animation-tools",
         "suede-app-rea",
         "suede-campaign-in-a-box",
         "suede-ci-gate",
@@ -176,11 +177,11 @@
       "key": "craft",
       "label": "Craft",
       "summary": "Make the thing look and read like someone built it on purpose.",
-      "count": 12,
+      "count": 13,
       "lanes": [
         {
           "label": "Design & copy",
-          "count": 6
+          "count": 7
         },
         {
           "label": "Creative assets",
@@ -1057,6 +1058,15 @@
       "description": "Use when asked to \"unslop this UI\", when a screen \"looks AI-generated\", generic, cluttered or vibe-coded, or to declutter a list, form, modal, checkout or loading state. Finds and fixes ten tells: colored left borders, filler text, nested modals, cute copy, padded screens, a badge on every row, layout shift, tiny View links, unfamiliar layouts and multi-stage loading. NOT FOR: whole-flow review, UI diff review, tokens or restyles (use suede-design), component state workbenches (use suede-component-lab), AI patterns in prose (use suede-deslop), or landing page copy (use suede-copy).",
       "useWhen": "A screen looks generated: decorated, over-explained and badged. Cut what does no work and fix the behavior that remains.",
       "displayName": "Suede Unslop UI Skills"
+    },
+    {
+      "name": "suede-animation-tools",
+      "area": "workflow",
+      "specialty": "craft",
+      "lane": "Design & copy",
+      "description": "Use when asked \"which animation library should I use\", \"make this UI move\", or to choose between Motion, Framer Motion, Anime.js, GSAP, Lottie, Remotion, Konva or plain CSS; to add an enter, exit, reorder, scroll or page transition; or to play a Lottie file. Picks the smallest tool for each effect, starting with what the browser and the project already have, then checks license, download size and reduced motion and tests the rendered result. NOT FOR: deciding a page's overall look or motion style (use suede-design), planning or rendering a marketing video (use suede-video), component state workbenches (use suede-component-lab), or explaining an existing effect (use suede-interface-explain).",
+      "useWhen": "An interface needs motion and nobody has picked the tool. Match each effect to the smallest one, then check license, size and reduced motion.",
+      "displayName": "Suede Animation Tools Skills"
     }
   ],
   "mcp": {
