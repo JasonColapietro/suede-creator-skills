@@ -6,7 +6,7 @@
 
 Skills for search, ads, launches and growth: SEO audits, keyword and content briefs, ad creative, social posts and conversion work. They turn a marketing request into a repeatable procedure your agent runs the same way every time.
 
-**418 accepted skills · 32 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**419 accepted skills · 32 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **82–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=marketing-seo&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -420,6 +420,7 @@ Skills for search, ads, launches and growth: SEO audits, keyword and content bri
 
 [Repository](https://github.com/JasonColapietro/suede-creator-skills) · Publisher: [JasonColapietro](https://github.com/JasonColapietro) · [Suede listing](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/)
 
+- **98/100 · A** · [The Open Web Foundation by Suede](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/open-web-foundation/SKILL.md): Scan and repair the production foundations AI-built websites usually miss: indexing, structured data, server-rendered content, accessibility, security headers, tests and CI. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#open-web-foundation)
 - **98/100 · A** · [Suede App Store Optimization Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-aso/SKILL.md): Suede App Store Optimization Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-aso)
 - **98/100 · A** · [Suede Competitor Profiling Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-competitor-profiling/SKILL.md): Use when asked "research these competitors" or to refresh named competitor profiles. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-competitor-profiling)
 - **98/100 · A** · [Suede Reverse Engineer Anyone Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-reverse-engineer-anyone/SKILL.md): Use when asked "how did X grow", "reverse engineer their marketing", "what made this artist blow up", or "map their funnel". [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-reverse-engineer-anyone)
