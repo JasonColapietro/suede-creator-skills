@@ -268,7 +268,7 @@
       -webkit-mask-image: linear-gradient(to right, black calc(100% - 24px), transparent 100%);
     }
     /* The flag that installs everything must never sit past the fade. */
-    #any-agent .terminal-body pre { white-space: pre-wrap; overflow-wrap: anywhere; mask-image: none; -webkit-mask-image: none; }
+    #any-agent .terminal-body :is(pre, code) { white-space: pre-wrap; overflow-wrap: anywhere; mask-image: none; -webkit-mask-image: none; }
     .terminal-body code, .terminal-body pre {
       font-family: var(--mono); font-size: 15px; line-height: 1.9;
       color: var(--gold); background: none; padding: 0; white-space: pre;
