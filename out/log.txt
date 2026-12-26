@@ -1,10 +1,10 @@
 desktop catalog overflow 0 rows 88
 desktop home overflow 0
 desktop plugins overflow 0
-desktop card [["SUEDE-AGENT-VIEW",0,0,0,0]] overflow 0 install box {"x":130,"y":89.96875,"width":1180,"height":453.734375}
+desktop card [["SUEDE-AGENT-VIEW",0,0,0,0],["DIV",1044,687,380,297]] overflow 0 install box {"x":130,"y":89.96875,"width":1180,"height":453.734375}
 desktop errors []
 phone catalog overflow 0 rows 88
 phone home overflow 0
 phone plugins overflow 0
-phone card [["SUEDE-AGENT-VIEW",0,0,0,0]] overflow 0 install box {"x":0,"y":90,"width":390,"height":785.875}
+phone card [["SUEDE-AGENT-VIEW",0,0,0,0],["DIV",0,521,390,324]] overflow 0 install box {"x":0,"y":90,"width":390,"height":785.875}
 phone errors []
