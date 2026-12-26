@@ -32,6 +32,7 @@ import { completeCard } from "./social-card.mjs";
 import { renderListing } from "./directory/listing-pages.mjs";
 import { loadMakerProfiles } from "./directory/maker-profiles.mjs";
 import { renderFeaturedMakerProfiles, skillMakerRenderer } from "./directory/maker-projection-v2.mjs";
+import { addCard, copySignupScript, directoryForm, withEmailCapture } from "./email-capture.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const OLD = "https://skills.suedeai.ai";
@@ -342,6 +343,10 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
   const reports = [];
   copyTree(dirSrc, out, (text, ext, file) => {
     const rel = path.relative(dirSrc, file).split(path.sep).join("/");
+    const page = transformPage(text, ext, file, rel);
+    return ext === ".html" ? withEmailCapture(page, "suedeai.directory", directoryForm(rel, page)) : page;
+  });
+  function transformPage(text, ext, file, rel) {
     const original = rewriteText(text, ext, `${OLD}/directory/${rel}`, { agentView: !rel.startsWith("maker/") });
     const rewritten = ext === ".html" ? injectAnalytics(compactNavigation(original)) : original;
     if (rel === "index.html") return addCrackedDevs(rewritten);
@@ -358,7 +363,7 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
     const report_version = createHash("sha256").update(JSON.stringify(evidence)).digest("hex");
     reports.push({ rel, previousVersion, report_version });
     return JSON.stringify({ ...evidence, report_version }, null, 2) + "\n";
-  });
+  }
   skillMaker.verify();
   for (const { rel, previousVersion, report_version } of reports) {
     const listing = path.join(out, path.dirname(rel), "index.html");
@@ -374,14 +379,15 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
   fs.copyFileSync(path.join(icons, "favicon.ico"), path.join(out, "favicon.ico"));
   copyTree(path.join(docs, "assets"), path.join(out, "assets"), null);
   fs.copyFileSync(path.join(ROOT, "directory", "assets", "cracked-devs.css"), path.join(out, "assets", "cracked-devs.css"));
+  copySignupScript(out);
   fs.mkdirSync(path.join(out, "assets", "favicon"), { recursive: true });
   for (const f of fs.readdirSync(icons)) fs.copyFileSync(path.join(icons, f), path.join(out, "assets", "favicon", f));
 
   const notFound = path.join(docs, "404.html");
   // The shared 404 says which host the visitor missed; on this host, say this one.
-  if (fs.existsSync(notFound)) fs.writeFileSync(path.join(out, "404.html"), rewriteText(fs.readFileSync(notFound, "utf8"), ".html", `${OLD}/404.html`)
+  if (fs.existsSync(notFound)) fs.writeFileSync(path.join(out, "404.html"), addCard(rewriteText(fs.readFileSync(notFound, "utf8"), ".html", `${OLD}/404.html`)
     .replaceAll("This page is not on skills.suedeai.ai.", "This page is not on suedeai.directory.")
-    .replace(SHARED_ICON, DIRECTORY_ICONS));
+    .replace(SHARED_ICON, DIRECTORY_ICONS), "suedeai.directory"));
 
   const sitemap = fs.readFileSync(path.join(docs, "directory-sitemap.xml"), "utf8");
   const urls = [...sitemap.matchAll(/  <url>[\s\S]*?<\/url>\n/g)].map((m) => m[0]).filter((u) => u.includes(`<loc>${OLD}/directory/`));
