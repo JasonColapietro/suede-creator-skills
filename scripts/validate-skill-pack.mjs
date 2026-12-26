@@ -682,7 +682,6 @@ const requiredDocsPages = new Set([
   "suede-design",
   "suede-copy",
   "suede-release-linter",
-  "suede-agent-teams",
   "suede-code",
   "suede-rights-passport",
   "suede-visibility-grader",
@@ -2259,9 +2258,6 @@ if (clogItems.length === 0) {
 // failure-reason-aware. Three is a ceiling for distinct fixes, not permission to
 // repeat the same failed strategy three times.
 const correctionPolicyChecks = [
-  { file: "skills/suede-agent-teams/SKILL.md", label: "Agent Teams spec" },
-  { file: "skills/suede-agent-teams/agents/openai.yaml", label: "Agent Teams picker prompt" },
-  { file: "docs/skills/suede-agent-teams.html", label: "Agent Teams public docs and example" },
   { file: "skills/suede-workflow-skills/SKILL.md", label: "umbrella agent-team workflow" },
   { file: "skills/suede-workflow-skills/references/no-missed-quality-gates.md", label: "agent-team quality gate" },
   { file: "docs/skills/suede-workflow-skills.html", label: "umbrella public docs and example" },

@@ -12,7 +12,6 @@ describing the work in the words its description was written to catch.
 | Skill | Use it when |
 |---|---|
 | `suede-graph-flo-xr` | A multi-file repo change needs competing plans searched, scored, pruned, refuted, improved, and aggregated before only one selected plan mutates; light/standard/deep stop at 55/110/200 calls and production stays read-only |
-| `suede-agent-teams` | Complex work needs coordinated lanes with file ownership, collision checks, rollback plans, and an evidence-backed handoff |
 | `suede-workflow-skills` | You want the umbrella that loads the pack, or you are stalled and want one scored next move with a runnable prompt, not a menu |
 
 These three are also indexed together in the catalog as the Agentic Adderall
@@ -88,8 +87,6 @@ match, and the page must list exactly these three.
 
 | Skill | Use it when |
 |---|---|
-| `suede-launch-packaging` | Finished work needs a README, docs, install commands, proof links, QA, and release copy |
-| `site-to-ios-app` | A website, PWA, dashboard, or marketplace should become an App Store app, past the 4.2 wrapper gate |
 | `android-app-factory` | You want a native Kotlin and Compose app taken from idea to a signed staged Play rollout |
 | `suede-play-release` | You are uploading or promoting an Android build and want proof of what production is actually serving |
 | `suede-aso` | You need store keyword fields, titles, subtitles, descriptions, screenshots, and competitor listings |
@@ -107,7 +104,7 @@ Acquisition and outbound: `suede-ads`, `suede-ad-creative`, `suede-cold-email`,
 `suede-referrals`, `suede-influencer-outreach`.
 
 Monetization: `suede-pricing`, `suede-offers` (persuasion mechanics included),
-`suede-paywalls`, `suede-onboarding` (signup included), `suede-churn-prevention`,
+`suede-paywalls`, `suede-onboarding` (signup included),
 `suede-emails`.
 
 Measurement and operations: `suede-analytics`, `suede-attribution`,
@@ -116,7 +113,7 @@ Measurement and operations: `suede-analytics`, `suede-attribution`,
 `suede-marketing-council`, `suede-product-marketing`, `suede-customer-research`,
 `suede-competitor-profiling`, `suede-reverse-engineer-anyone`.
 
-Thirty-eight skills in the pack, most of them listed here, are adapted from MIT-licensed
+Thirty-seven skills in the pack, most of them listed here, are adapted from MIT-licensed
 source material, and `suede-influencer-outreach` adapts an MIT-licensed skill from
 partnerships-skills. The copyright and license notices are in `NOTICE.md`.
 

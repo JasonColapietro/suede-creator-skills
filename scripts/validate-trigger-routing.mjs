@@ -61,10 +61,8 @@ export function validateContract(contract = loadContract(), catalog = loadCatalo
   const errors = [];
   const expectedGroups = new Set([
     "code-review-grader",
-    "teams-workflow",
     "design-visibility",
     "rights-audit-passport",
-    "android-ios",
     "clip-social-video",
     "social-instagram",
     "competitor-intel",
@@ -74,7 +72,6 @@ export function validateContract(contract = loadContract(), catalog = loadCatalo
     "marketing-planning",
     "seo-surfaces",
     "writing-surfaces",
-    "activation",
     "ship-release",
     "growth-loops",
     "healthcare-seo",

@@ -16,7 +16,7 @@ Four things, and they are boring, which is why they keep happening.
 
 **Two agents editing the same file.** The second write wins, or the merge
 produces a file that satisfies neither intent. The tell in a plan is the phrase
-"the lanes probably won't touch the same files." `suede-agent-teams` lists that
+"the lanes probably won't touch the same files." The lane checklist flags that
 sentence in its Red Flags section, with the correct response: probably is not a
 lane map.
 
@@ -29,7 +29,7 @@ it saw nothing wrong.
 **Someone's uncommitted WIP, destroyed.** A shared checkout usually has dirty
 files in it. An agent that runs a checkout, a stash, a reset, or a formatter
 across a dirty tree can remove work that exists nowhere else. This is the one
-irreversible item on the list. `suede-agent-teams` puts collision detection
+irreversible item on the list. The lane plan puts collision detection
 before any lane opens: run `git -C <repo> diff --name-only HEAD` for dirty
 files, `git -C <repo> status --short` for untracked ones, then flag a collision
 if any path appears in two lane scopes, or in the dirty list plus any lane
@@ -50,7 +50,7 @@ by making the collision impossible to express.
 
 File ownership is the primitive. Every lane gets an explicit list of files it may
 touch, written before any builder starts, and no builder opens a file outside its
-list. When two lanes want the same file, `suede-agent-teams` gives you three
+list. When two lanes want the same file, the lane plan gives you three
 resolutions and no fourth: independent changes get sequenced, with the second
 lane rebasing on the first lane's commit; overlapping changes get merged into one
 lane with one owner; a dirty file in a lane scope goes to the orchestrator, who
@@ -69,12 +69,12 @@ worktree, and its own documentation says the fix is a re-plan, not a retry. An
 orchestrator that retries a collision is just rolling the dice again.
 
 The third mechanism matters when the work is a queue rather than a plan. In the
-public contribution program that ships with `suede-agent-teams`, tasks come from
+public contribution example, tasks come from
 repository issues, and the duplicate-work gate is an atomic lease taken before
 any worktree exists:
 
 ```bash
-node skills/suede-agent-teams/scripts/contribution-ledger.mjs claim \
+node scripts/contribution-ledger.mjs claim \
   --ledger <control-dir>/contributions.json \
   --id <task-id> --worker <lane-id> --lease-minutes 45
 ```
@@ -156,7 +156,7 @@ taste is not a fleet job, it is one writer with context.
 Do not fan out one complex change across coupled files. If the files move
 together, they cannot be disjoint lanes, and forcing a split produces exactly the
 collision the lane map was supposed to prevent. That is the boundary between the
-two skills: `suede-agent-teams` coordinates multiple lanes on one complex change
+two approaches. A coordinator manages one complex change
 with gates and handoffs; the fleet exists for genuinely independent units.
 Anything with a shared manifest, a generated index, or a lockfile keeps one owner
 regardless of how many workers are running.
@@ -195,8 +195,7 @@ fleet and a very expensive way to generate material nobody will check.
 
 ## The stack, formally
 
-Three of the skills this chapter and the last keep circling, `suede-graph-flo-xr`,
-`suede-agent-teams`, and `suede-workflow-skills`, ship as a named group: the
+Two skills, `suede-graph-flo-xr` and `suede-workflow-skills`, form the
 Agentic Adderall Stack, sold with a straight face at `/cracked.html` on the docs site. The label
 is a joke. The contract underneath is not, and it is worth stating precisely
 because it demonstrates the pack's own discipline applied to itself.

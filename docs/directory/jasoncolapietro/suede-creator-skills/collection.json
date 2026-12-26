@@ -5,9 +5,9 @@
   "snapshot": {
     "date": "2026-10-22",
     "id": "55e97a40dabd4a2ba7f810dee722d2e4",
-    "dataset_sha256": "202d4c1f5e0f7dc5638816470e61dfe8f7390d331833463643bccc8f7d05860c"
+    "dataset_sha256": "04631a16eb8aa2d10792596149cc9dec83dcfe473f043c9911a86558c8f1afe6"
   },
-  "listed_skill_count": 88,
+  "listed_skill_count": 84,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
   "security_scan_status": "not_scanned",
   "skills": [
@@ -226,7 +226,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/android-app-factory",
       "name": "Suede Android App Factory Skills",
-      "description": "Suede Android App Factory Skills. Use when asked to \"build an Android app\" or modernize a Kotlin/Compose product: architecture, policy, privacy, billing, tests and a Play-ready release evidence package. NOT FOR: Play uploads or rollout (suede-play-release), website-to-iOS conversion (site-to-ios-app), review-only work (suede-code), or store listing strategy (suede-aso).",
+      "description": "Suede Android App Factory Skills. Use when asked to \"build an Android app\" or modernize a Kotlin/Compose product: architecture, policy, privacy, billing, tests and a Play-ready release evidence package. NOT FOR: Play uploads or rollout (suede-play-release), website-to-iOS conversion (iOS development), review-only work (suede-code), or store listing strategy (suede-aso).",
       "category": "developer-tools",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -433,112 +433,6 @@
       "install": {
         "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/open-web-foundation",
         "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/open-web-foundation/SKILL.md"
-      }
-    },
-    {
-      "id": "jasoncolapietro/suede-creator-skills/site-to-ios-app",
-      "name": "Suede Site to iOS App Skills",
-      "description": "Suede Site to iOS App Skills. Use when asked to \"turn this site into an iOS app\" or convert a PWA: inspect the URL, choose shell or native strategy, then deliver an audit, build plan and release evidence. NOT FOR: Android builds (android-app-factory), Play rollout (suede-play-release), store listing strategy (suede-aso), or a native iOS app with no website.",
-      "category": "developer-tools",
-      "license": "MIT",
-      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
-      "license_kind": "open",
-      "source": {
-        "branch": "main",
-        "revision": "9fcab1befb5a3ff86e1d873ab65df14c1caac81f",
-        "revision_status": "recorded",
-        "repository_commit_date": "2026-12-25",
-        "assessment_date": "2026-12-25",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9fcab1befb5a3ff86e1d873ab65df14c1caac81f/skills/site-to-ios-app/SKILL.md"
-      },
-      "quality": {
-        "score": 97,
-        "grade": "A",
-        "components": [
-          {
-            "id": "structure",
-            "label": "Structural checks",
-            "max": 67,
-            "points": 67
-          },
-          {
-            "id": "description_length",
-            "label": "Description length",
-            "max": 5,
-            "points": 5
-          },
-          {
-            "id": "boundary",
-            "label": "Boundary clause",
-            "max": 3,
-            "points": 3
-          },
-          {
-            "id": "example",
-            "label": "Example request",
-            "max": 2,
-            "points": 2
-          },
-          {
-            "id": "depth",
-            "label": "Instruction depth",
-            "max": 7,
-            "points": 7
-          },
-          {
-            "id": "references",
-            "label": "Reference files",
-            "max": 1,
-            "points": 1
-          },
-          {
-            "id": "scripts",
-            "label": "Bundled scripts",
-            "max": 1,
-            "points": 0
-          },
-          {
-            "id": "recency",
-            "label": "Recent maintenance",
-            "max": 8,
-            "points": 8
-          },
-          {
-            "id": "adoption",
-            "label": "Curated-list citations",
-            "max": 4,
-            "points": 4
-          },
-          {
-            "id": "allowed_tools",
-            "label": "Tool permissions declared",
-            "max": 1,
-            "points": 0
-          },
-          {
-            "id": "compatibility",
-            "label": "Compatibility declared",
-            "max": 1,
-            "points": 0
-          }
-        ],
-        "checks": {
-          "frontmatter": true,
-          "name_format": true,
-          "name_matches_folder": true,
-          "description_length": true,
-          "description_trigger": true,
-          "concise_body": true,
-          "license": true,
-          "maintained": true
-        }
-      },
-      "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/site-to-ios-app/report.json",
-      "review_url": null,
-      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/site-to-ios-app",
-      "install": {
-        "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/site-to-ios-app",
-        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/site-to-ios-app/SKILL.md"
       }
     },
     {
@@ -860,115 +754,9 @@
       }
     },
     {
-      "id": "jasoncolapietro/suede-creator-skills/suede-agent-teams",
-      "name": "Suede Agent Teams Skills",
-      "description": "Suede Agent Teams Skills. Use when asked to \"split this work across agents\" or run coordinated shared changes in lanes with exclusive file ownership, collision checks, worktrees, rollback plans and evidence handoffs; also supports bounded contribution programs. NOT FOR: one bundled code DAG (suede-graph-flo-xr), diff review (suede-code), CI wiring (suede-ci-gate), or choosing one skill (suede-workflow-skills).",
-      "category": "ai-agents-llm",
-      "license": "MIT",
-      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
-      "license_kind": "open",
-      "source": {
-        "branch": "main",
-        "revision": "9fcab1befb5a3ff86e1d873ab65df14c1caac81f",
-        "revision_status": "recorded",
-        "repository_commit_date": "2026-12-25",
-        "assessment_date": "2026-12-25",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9fcab1befb5a3ff86e1d873ab65df14c1caac81f/skills/suede-agent-teams/SKILL.md"
-      },
-      "quality": {
-        "score": 98,
-        "grade": "A",
-        "components": [
-          {
-            "id": "structure",
-            "label": "Structural checks",
-            "max": 67,
-            "points": 67
-          },
-          {
-            "id": "description_length",
-            "label": "Description length",
-            "max": 5,
-            "points": 5
-          },
-          {
-            "id": "boundary",
-            "label": "Boundary clause",
-            "max": 3,
-            "points": 3
-          },
-          {
-            "id": "example",
-            "label": "Example request",
-            "max": 2,
-            "points": 2
-          },
-          {
-            "id": "depth",
-            "label": "Instruction depth",
-            "max": 7,
-            "points": 7
-          },
-          {
-            "id": "references",
-            "label": "Reference files",
-            "max": 1,
-            "points": 1
-          },
-          {
-            "id": "scripts",
-            "label": "Bundled scripts",
-            "max": 1,
-            "points": 1
-          },
-          {
-            "id": "recency",
-            "label": "Recent maintenance",
-            "max": 8,
-            "points": 8
-          },
-          {
-            "id": "adoption",
-            "label": "Curated-list citations",
-            "max": 4,
-            "points": 4
-          },
-          {
-            "id": "allowed_tools",
-            "label": "Tool permissions declared",
-            "max": 1,
-            "points": 0
-          },
-          {
-            "id": "compatibility",
-            "label": "Compatibility declared",
-            "max": 1,
-            "points": 0
-          }
-        ],
-        "checks": {
-          "frontmatter": true,
-          "name_format": true,
-          "name_matches_folder": true,
-          "description_length": true,
-          "description_trigger": true,
-          "concise_body": true,
-          "license": true,
-          "maintained": true
-        }
-      },
-      "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-agent-teams/report.json",
-      "review_url": null,
-      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-agent-teams",
-      "install": {
-        "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-agent-teams",
-        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-agent-teams/SKILL.md"
-      }
-    },
-    {
       "id": "jasoncolapietro/suede-creator-skills/suede-ai-eval",
       "name": "Suede Eval Skills",
-      "description": "Suede Eval Skills. Use when asked to \"write evals for this AI feature\" or assess LLM, RAG, agent, classifier or generated-media behavior: AI-SPEC, failure rubric, executable cases, coverage and acceptance evidence. NOT FOR: implementation review (suede-code), wiring existing evals into CI (suede-ci-gate), or coordinating builder lanes (suede-agent-teams).",
+      "description": "Suede Eval Skills. Use when asked to \"write evals for this AI feature\" or assess LLM, RAG, agent, classifier or generated-media behavior: AI-SPEC, failure rubric, executable cases, coverage and acceptance evidence. NOT FOR: implementation review (suede-code), wiring existing evals into CI (suede-ci-gate), or coordinating builder lanes (multi-agent coordination).",
       "category": "testing-qa",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -1498,7 +1286,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-aso",
       "name": "Suede App Store Optimization Skills",
-      "description": "Suede App Store Optimization Skills. Use when asked to \"improve our App Store listing\" or prepare prelaunch keyword, title, subtitle, description and screenshot fields from app and console evidence. NOT FOR: app builds (android-app-factory or site-to-ios-app), release rollout (suede-play-release), paid assets (suede-ad-creative), or install instrumentation (suede-analytics).",
+      "description": "Suede App Store Optimization Skills. Use when asked to \"improve our App Store listing\" or prepare prelaunch keyword, title, subtitle, description and screenshot fields from app and console evidence. NOT FOR: app builds (android-app-factory or iOS development), release rollout (suede-play-release), paid assets (suede-ad-creative), or install instrumentation (suede-analytics).",
       "category": "marketing-seo",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -1710,7 +1498,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-campaign-in-a-box",
       "name": "Suede Campaign in a Box Skills",
-      "description": "Suede Campaign in a Box Skills. Use when asked to \"plan a release campaign\" for a song, era, show or catalog: select a lane and build announce, tease, launch and follow-up assets with rights gaps and fan actions. NOT FOR: isolated copy (suede-copy), sync packages (suede-sync-packaging), rights resolution (suede-rights-passport), or software releases (suede-launch-packaging).",
+      "description": "Suede Campaign in a Box Skills. Use when asked to \"plan a release campaign\" for a song, era, show or catalog: select a lane and build announce, tease, launch and follow-up assets with rights gaps and fan actions. NOT FOR: isolated copy (suede-copy), sync packages (suede-sync-packaging), rights resolution (suede-rights-passport), or software releases (release preparation).",
       "category": "marketing-seo",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -1814,115 +1602,9 @@
       }
     },
     {
-      "id": "jasoncolapietro/suede-creator-skills/suede-churn-prevention",
-      "name": "Suede Churn Prevention Skills",
-      "description": "Suede Churn Prevention Skills. Use when asked to \"reduce subscription churn\" or design cancel flows, reason-matched save offers, failed-payment recovery and win-back measurement. NOT FOR: lifecycle email copy (suede-emails), pricing architecture (suede-pricing), paywalls (suede-paywalls), or tracking implementation (suede-analytics).",
-      "category": "marketing-seo",
-      "license": "MIT",
-      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
-      "license_kind": "open",
-      "source": {
-        "branch": "main",
-        "revision": "9fcab1befb5a3ff86e1d873ab65df14c1caac81f",
-        "revision_status": "recorded",
-        "repository_commit_date": "2026-12-25",
-        "assessment_date": "2026-12-25",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9fcab1befb5a3ff86e1d873ab65df14c1caac81f/skills/suede-churn-prevention/SKILL.md"
-      },
-      "quality": {
-        "score": 97,
-        "grade": "A",
-        "components": [
-          {
-            "id": "structure",
-            "label": "Structural checks",
-            "max": 67,
-            "points": 67
-          },
-          {
-            "id": "description_length",
-            "label": "Description length",
-            "max": 5,
-            "points": 5
-          },
-          {
-            "id": "boundary",
-            "label": "Boundary clause",
-            "max": 3,
-            "points": 3
-          },
-          {
-            "id": "example",
-            "label": "Example request",
-            "max": 2,
-            "points": 2
-          },
-          {
-            "id": "depth",
-            "label": "Instruction depth",
-            "max": 7,
-            "points": 7
-          },
-          {
-            "id": "references",
-            "label": "Reference files",
-            "max": 1,
-            "points": 1
-          },
-          {
-            "id": "scripts",
-            "label": "Bundled scripts",
-            "max": 1,
-            "points": 0
-          },
-          {
-            "id": "recency",
-            "label": "Recent maintenance",
-            "max": 8,
-            "points": 8
-          },
-          {
-            "id": "adoption",
-            "label": "Curated-list citations",
-            "max": 4,
-            "points": 4
-          },
-          {
-            "id": "allowed_tools",
-            "label": "Tool permissions declared",
-            "max": 1,
-            "points": 0
-          },
-          {
-            "id": "compatibility",
-            "label": "Compatibility declared",
-            "max": 1,
-            "points": 0
-          }
-        ],
-        "checks": {
-          "frontmatter": true,
-          "name_format": true,
-          "name_matches_folder": true,
-          "description_length": true,
-          "description_trigger": true,
-          "concise_body": true,
-          "license": true,
-          "maintained": true
-        }
-      },
-      "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-churn-prevention/report.json",
-      "review_url": null,
-      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-churn-prevention",
-      "install": {
-        "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-churn-prevention",
-        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-churn-prevention/SKILL.md"
-      }
-    },
-    {
       "id": "jasoncolapietro/suede-creator-skills/suede-ci-gate",
       "name": "Suede CI Gate Skills",
-      "description": "Suede CI Gate Skills. Use when asked to \"fix a required check stuck pending\" or set up branch protection and path-aware CI, runtime/lockfile pinning and one aggregator gate from the real repository. Returns workflows and settings. NOT FOR: reviewing implementation (suede-code), designing AI evals (suede-ai-eval), or release packaging (suede-launch-packaging).",
+      "description": "Suede CI Gate Skills. Use when asked to \"fix a required check stuck pending\" or set up branch protection and path-aware CI, runtime/lockfile pinning and one aggregator gate from the real repository. Returns workflows and settings. NOT FOR: reviewing implementation (suede-code), designing AI evals (suede-ai-eval), or release packaging (release preparation).",
       "category": "devops-cloud",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -2134,7 +1816,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-co-marketing",
       "name": "Suede Co-Marketing Skills",
-      "description": "Suede Co-Marketing Skills. Use when asked to \"find co-marketing partners\" or plan a joint campaign: evidence-backed fit, reciprocal value, format, roles, consent, shared KPIs and content. NOT FOR: affiliate/referral programs (suede-referrals), software release packaging (suede-launch-packaging), or partner-facing sales collateral (suede-sales-enablement).",
+      "description": "Suede Co-Marketing Skills. Use when asked to \"find co-marketing partners\" or plan a joint campaign: evidence-backed fit, reciprocal value, format, roles, consent, shared KPIs and content. NOT FOR: affiliate/referral programs (suede-referrals), software release packaging (release preparation), or partner-facing sales collateral (suede-sales-enablement).",
       "category": "marketing-seo",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -2240,7 +1922,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-code",
       "name": "Suede Code Skills",
-      "description": "Use when explicitly asked \"review this PR\" or to grade a diff, branch, or commit range. Suede returns evidence-backed P0-P3 findings, fix paths and an A-F ship grade; supports findings-only, grade-only and fix modes, seven review lanes, security checks, deploy safety and commit dirt. NOT FOR: automatic CI enforcement (use suede-ci-gate), agent evaluations (use suede-ai-eval), implementation-plan search (use suede-graph-flo-xr), or parallel fix coordination (use suede-agent-teams).",
+      "description": "Use when explicitly asked \"review this PR\" or to grade a diff, branch, or commit range. Suede returns evidence-backed P0-P3 findings, fix paths and an A-F ship grade; supports findings-only, grade-only and fix modes, seven review lanes, security checks, deploy safety and commit dirt. NOT FOR: automatic CI enforcement (use suede-ci-gate), agent evaluations (use suede-ai-eval), implementation-plan search (use suede-graph-flo-xr), or parallel fix coordination (use multi-agent coordination).",
       "category": "code-review-quality",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -3406,7 +3088,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-directory-submissions",
       "name": "Suede Directory Submissions Skills",
-      "description": "Use when asked \"plan our directory submissions\" or to select and sequence startup, SaaS, AI, MCP, marketplace or review listings. Suede adapts truthful positioning, maintains entity consistency and tracks submission evidence and verified backlinks. NOT FOR: release packaging (use suede-launch-packaging), scaled destination pages (use suede-programmatic-seo), or AI visibility audits (use suede-ai-seo).",
+      "description": "Use when asked \"plan our directory submissions\" or to select and sequence startup, SaaS, AI, MCP, marketplace or review listings. Suede adapts truthful positioning, maintains entity consistency and tracks submission evidence and verified backlinks. NOT FOR: release packaging (use release preparation), scaled destination pages (use suede-programmatic-seo), or AI visibility audits (use suede-ai-seo).",
       "category": "marketing-seo",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -4252,112 +3934,6 @@
       }
     },
     {
-      "id": "jasoncolapietro/suede-creator-skills/suede-launch-packaging",
-      "name": "Suede Launch Packaging Skills",
-      "description": "Suede Launch Packaging Skills: software release packaging, handoff notes, and clean-install verification. Use when asked \"fix this install command\" or to prepare README, release notes, docs, proof links, and handoff copy for software, skills, or MCP servers. NOT FOR: campaign strategy (suede-marketing-plan), new copy (suede-copy), code review (suede-code), or conversion design (suede-site-alchemy).",
-      "category": "marketing-seo",
-      "license": "MIT",
-      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
-      "license_kind": "open",
-      "source": {
-        "branch": "main",
-        "revision": "9fcab1befb5a3ff86e1d873ab65df14c1caac81f",
-        "revision_status": "recorded",
-        "repository_commit_date": "2026-12-25",
-        "assessment_date": "2026-12-25",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9fcab1befb5a3ff86e1d873ab65df14c1caac81f/skills/suede-launch-packaging/SKILL.md"
-      },
-      "quality": {
-        "score": 97,
-        "grade": "A",
-        "components": [
-          {
-            "id": "structure",
-            "label": "Structural checks",
-            "max": 67,
-            "points": 67
-          },
-          {
-            "id": "description_length",
-            "label": "Description length",
-            "max": 5,
-            "points": 5
-          },
-          {
-            "id": "boundary",
-            "label": "Boundary clause",
-            "max": 3,
-            "points": 3
-          },
-          {
-            "id": "example",
-            "label": "Example request",
-            "max": 2,
-            "points": 2
-          },
-          {
-            "id": "depth",
-            "label": "Instruction depth",
-            "max": 7,
-            "points": 7
-          },
-          {
-            "id": "references",
-            "label": "Reference files",
-            "max": 1,
-            "points": 1
-          },
-          {
-            "id": "scripts",
-            "label": "Bundled scripts",
-            "max": 1,
-            "points": 0
-          },
-          {
-            "id": "recency",
-            "label": "Recent maintenance",
-            "max": 8,
-            "points": 8
-          },
-          {
-            "id": "adoption",
-            "label": "Curated-list citations",
-            "max": 4,
-            "points": 4
-          },
-          {
-            "id": "allowed_tools",
-            "label": "Tool permissions declared",
-            "max": 1,
-            "points": 0
-          },
-          {
-            "id": "compatibility",
-            "label": "Compatibility declared",
-            "max": 1,
-            "points": 0
-          }
-        ],
-        "checks": {
-          "frontmatter": true,
-          "name_format": true,
-          "name_matches_folder": true,
-          "description_length": true,
-          "description_trigger": true,
-          "concise_body": true,
-          "license": true,
-          "maintained": true
-        }
-      },
-      "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-launch-packaging/report.json",
-      "review_url": null,
-      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-launch-packaging",
-      "install": {
-        "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-launch-packaging",
-        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-launch-packaging/SKILL.md"
-      }
-    },
-    {
       "id": "jasoncolapietro/suede-creator-skills/suede-lead-magnets",
       "name": "Suede Lead Magnet Skills",
       "description": "Suede Lead Magnet Skills. lead-magnet strategy for useful downloads, gated resources, delivery, and qualified capture. Use when asked \"design a lead magnet\" or to choose formats, gating, an indexable companion page, and a measurement plan. NOT FOR: interactive tools (suede-free-tools), nurture flows (suede-emails), or production copy (suede-copy).",
@@ -4996,7 +4572,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-newsroom",
       "name": "Suede Newsroom Skills",
-      "description": "Suede Newsroom Skills. editorial pipeline with six role contracts, an inspectable campaign record, distinct distribution arguments, and performance feedback. Use when asked \"build an AI content team\" or to repair duplicated, generic, or unsourced agent content. NOT FOR: topics (suede-content-strategy), channel calendars (suede-social), scheduling (suede-marketing-loops), code lanes (suede-agent-teams), or flagship writing (suede-ship-copy).",
+      "description": "Suede Newsroom Skills. editorial pipeline with six role contracts, an inspectable campaign record, distinct distribution arguments, and performance feedback. Use when asked \"build an AI content team\" or to repair duplicated, generic, or unsourced agent content. NOT FOR: topics (suede-content-strategy), channel calendars (suede-social), scheduling (suede-marketing-loops), code lanes (multi-agent coordination), or flagship writing (suede-ship-copy).",
       "category": "writing-content",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -5208,7 +4784,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-onboarding",
       "name": "Suede Onboarding Skills",
-      "description": "Suede Onboarding Skills: time to value, ranked friction audits, first-value flows, empty states, checklists, and measurement. Use when asked \"users sign up but never activate\" or to improve registration and first-run setup. NOT FOR: non-account forms (suede-site-alchemy), lifecycle email copy (suede-emails), paywalls (suede-paywalls), cancellation (suede-churn-prevention), or unreviewed auth deployment.",
+      "description": "Suede Onboarding Skills: time to value, ranked friction audits, first-value flows, empty states, checklists, and measurement. Use when asked \"users sign up but never activate\" or to improve registration and first-run setup. NOT FOR: non-account forms (suede-site-alchemy), lifecycle email copy (suede-emails), paywalls (suede-paywalls), cancellation (retention planning), or unreviewed auth deployment.",
       "category": "product-management",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -5844,7 +5420,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-paywalls",
       "name": "Suede Paywall Skills",
-      "description": "Suede Paywall Skills: paywalls, entitlement gates, usage limits, trial expiry, screen copy, trigger rules, experiment plans, and mobile subscription-app paywalls. Use when asked \"improve this upgrade prompt\" after users experience value, or \"design our App Store subscription paywall.\" NOT FOR: public pricing-page or tier architecture (suede-pricing), cancellation and save flows (suede-churn-prevention), or unapproved billing changes.",
+      "description": "Suede Paywall Skills: paywalls, entitlement gates, usage limits, trial expiry, screen copy, trigger rules, experiment plans, and mobile subscription-app paywalls. Use when asked \"improve this upgrade prompt\" after users experience value, or \"design our App Store subscription paywall.\" NOT FOR: public pricing-page or tier architecture (suede-pricing), cancellation and save flows (retention planning), or unapproved billing changes.",
       "category": "marketing-seo",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -6480,7 +6056,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-public-relations",
       "name": "Suede Public Relations Skills",
-      "description": "Build earned-media angles, sourced media lists, journalist and podcast pitches, reporter replies, and press kits with consistent entity facts. Use when asked to \"draft a journalist pitch\", assess newsjacking, or prepare third-party coverage for search and AI citations. Returns review-ready drafts and measurement steps. NOT FOR: directory submissions (use suede-directory-submissions), release packaging (use suede-launch-packaging), social posts (use suede-social), or sending without approval.",
+      "description": "Build earned-media angles, sourced media lists, journalist and podcast pitches, reporter replies, and press kits with consistent entity facts. Use when asked to \"draft a journalist pitch\", assess newsjacking, or prepare third-party coverage for search and AI citations. Returns review-ready drafts and measurement steps. NOT FOR: directory submissions (use suede-directory-submissions), release packaging (use release preparation), social posts (use suede-social), or sending without approval.",
       "category": "marketing-seo",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -6904,7 +6480,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-referrals",
       "name": "Suede Referral Skills",
-      "description": "Design a referral and affiliate program with incentives, commission and payout rules, fraud controls, disclosure, attribution, and cohort measurement. Use when asked to \"design our referral program\" or repair customer, ambassador, or partner incentives. Returns a program spec, economics, tooling options, and launch checklist. NOT FOR: payouts or billing changes, brand partnerships (use suede-co-marketing), launch packaging (use suede-launch-packaging), or lifecycle messages (use suede-emails).",
+      "description": "Design a referral and affiliate program with incentives, commission and payout rules, fraud controls, disclosure, attribution, and cohort measurement. Use when asked to \"design our referral program\" or repair customer, ambassador, or partner incentives. Returns a program spec, economics, tooling options, and launch checklist. NOT FOR: payouts or billing changes, brand partnerships (use suede-co-marketing), launch packaging (use release preparation), or lifecycle messages (use suede-emails).",
       "category": "marketing-seo",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -7116,7 +6692,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-release-to-marketing",
       "name": "Suede Release to Marketing Skills",
-      "description": "Turn Git changes and verified deployments into accurate release notes and channel-specific drafts. Use when asked \"What actually shipped this week?\" Separate merged, deployed, rolled out and directly verified changes. NOT FOR: deployment (use suede-launch-packaging), editorial team production (use suede-newsroom), or posting announcements.",
+      "description": "Turn Git changes and verified deployments into accurate release notes and channel-specific drafts. Use when asked \"What actually shipped this week?\" Separate merged, deployed, rolled out and directly verified changes. NOT FOR: deployment (use release preparation), editorial team production (use suede-newsroom), or posting announcements.",
       "category": "devops-cloud",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
@@ -9236,7 +8812,7 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-workflow-skills",
       "name": "Suede Workflow Skills",
-      "description": "Route requests across the full public Suede pack to the narrowest specialist and preserve the request verbatim. Use when asked \"which Suede skill should I use?\", when work crosses lanes, or when only the umbrella is installed. For next-action help: what’s next, recommend the next move, give me the prompt, expand prompt, or make it granular. NOT FOR: one clear lane (use its specialist), one multi-file implementation graph (use suede-graph-flo-xr), or parallel file ownership (use suede-agent-teams).",
+      "description": "Route requests across the full public Suede pack to the narrowest specialist and preserve the request verbatim. Use when asked \"which Suede skill should I use?\", when work crosses lanes, or when only the umbrella is installed. For next-action help: what’s next, recommend the next move, give me the prompt, expand prompt, or make it granular. NOT FOR: one clear lane (use its specialist), one multi-file implementation graph (use suede-graph-flo-xr), or parallel file ownership (use multi-agent coordination).",
       "category": "ai-agents-llm",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",

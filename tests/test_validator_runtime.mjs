@@ -584,12 +584,12 @@ test("packaged validation rejects an OpenAI skill default prompt over 1024 chara
   const manifestPath = path.join(
     packagedRoot,
     "skills",
-    "suede-launch-packaging",
+    "suede-newsroom",
     "agents",
     "openai.yaml"
   );
   const manifest = fs.readFileSync(manifestPath, "utf8");
-  const oversizedPrompt = `Use $suede-launch-packaging ${"x".repeat(1024)}`;
+  const oversizedPrompt = `Use $suede-newsroom ${"x".repeat(1024)}`;
   const poisoned = manifest.replace(
     /  default_prompt: \|[\s\S]*?(?=^policy:)/m,
     `  default_prompt: ${JSON.stringify(oversizedPrompt)}\n`
@@ -662,7 +662,7 @@ test(
       ["suede_skills_mcp"]
     );
     const launchPackaging = plugin.skills.find(
-      ({ name }) => name === "suede-skills:suede-launch-packaging"
+      ({ name }) => name === "suede-skills:suede-newsroom"
     );
     assert.equal(typeof launchPackaging?.interface?.defaultPrompt, "string");
     assert.ok(launchPackaging.interface.defaultPrompt.length <= 1024);
