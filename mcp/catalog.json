@@ -44,6 +44,7 @@
         "site-to-ios-app",
         "suede-agent-teams",
         "suede-ai-eval",
+        "suede-animation-tools",
         "suede-app-rea",
         "suede-campaign-in-a-box",
         "suede-ci-gate",
@@ -177,11 +178,11 @@
       "key": "craft",
       "label": "Craft",
       "summary": "Make the thing look and read like someone built it on purpose.",
-      "count": 13,
+      "count": 14,
       "lanes": [
         {
           "label": "Design & copy",
-          "count": 7
+          "count": 8
         },
         {
           "label": "Creative assets",
@@ -1067,6 +1068,15 @@
       "description": "Use when asked \"which design guide should this follow\", to apply Material 3, Apple HIG, Carbon, Fluent 2, Atlassian or Ant Design spacing, to choose a spacing scale, layout grid or breakpoints, or when a layout looks cramped, uneven or misaligned and the project has no layout rules. Picks one lead guide, maps its numbers to your tokens, builds, then measures the render. NOT FOR: whole-flow or UI diff review, color, type, design systems or restyles (use suede-design), AI-looking clutter (use suede-unslop-ui), or component state workbenches (use suede-component-lab).",
       "useWhen": "A layout looks cramped or misaligned and the project has no spacing, grid or breakpoint rules. Pick one lead guide, build to its numbers and measure the result.",
       "displayName": "Suede Design Guides Skills"
+    },
+    {
+      "name": "suede-animation-tools",
+      "area": "workflow",
+      "specialty": "craft",
+      "lane": "Design & copy",
+      "description": "Use when asked \"which animation library should I use\", \"make this UI move\", or to choose between Motion, Framer Motion, Anime.js, GSAP, Lottie, Remotion, Konva or plain CSS; to add an enter, exit, reorder, scroll or page transition; or to play a Lottie file. Picks the smallest tool for each effect, starting with what the browser and the project already have, then checks license, download size and reduced motion and tests the rendered result. NOT FOR: deciding a page's overall look or motion style (use suede-design), planning or rendering a marketing video (use suede-video), component state workbenches (use suede-component-lab), or explaining an existing effect (use suede-interface-explain).",
+      "useWhen": "An interface needs motion and nobody has picked the tool. Match each effect to the smallest one, then check license, size and reduced motion.",
+      "displayName": "Suede Animation Tools Skills"
     }
   ],
   "mcp": {

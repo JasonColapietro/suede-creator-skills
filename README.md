@@ -62,12 +62,13 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 <a name="spec-craft"></a>
 
-### Craft · 13
+### Craft · 14
 
 *Make the thing look and read like someone built it on purpose.*
 
 | Skill | Lane | Try asking |
 |---|---|---|
+| [`suede-animation-tools`](skills/suede-animation-tools) | Design & copy | “which animation library should I use” |
 | [`suede-component-lab`](skills/suede-component-lab) | Design & copy | “stress test this component” |
 | [`suede-copy`](skills/suede-copy) | Design & copy | “rewrite this landing page” |
 | [`suede-design`](skills/suede-design) | Design & copy | “review this UI diff” |
@@ -353,7 +354,7 @@ The SEO skill is [listed on seoskills.sh](https://seoskills.sh/jasoncolapietro/s
 <details>
 <summary>Project badges and listings</summary>
 
-[![Skills: 87](https://img.shields.io/badge/skills-87-c8a96e?labelColor=080808)](#the-skills)
+[![Skills: 88](https://img.shields.io/badge/skills-88-c8a96e?labelColor=080808)](#the-skills)
 [![Licenses: MIT + BSD](https://img.shields.io/badge/licenses-MIT_%2B_BSD-c8a96e?labelColor=080808)](NOTICE.md)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
 [![Codex](https://img.shields.io/badge/Codex-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)

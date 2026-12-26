@@ -466,6 +466,15 @@ export const SEO_KEYWORDS = {
     "Carbon grid",
     "Suede Skills",
   ],
+  "skills/suede-animation-tools.html": [
+    "animation tools",
+    "UI animation library",
+    "Motion vs Anime.js",
+    "Lottie player",
+    "reduced motion",
+    "CSS animation",
+    "Suede Skills",
+  ],
   "skills/suede-unslop-ui.html": [
     "unslop UI",
     "AI-generated UI",
