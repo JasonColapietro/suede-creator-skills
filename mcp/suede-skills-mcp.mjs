@@ -770,10 +770,11 @@ const skillOutputSchema = {
     area: { type: "string" },
     specialty: { type: "string" },
     lane: { type: "string" },
+    line: { type: "string" },
     description: { type: "string" },
     useWhen: { type: "string" }
   },
-  required: ["name", "area", "specialty", "lane", "description", "useWhen"],
+  required: ["name", "area", "specialty", "lane", "line", "description", "useWhen"],
   additionalProperties: false
 };
 

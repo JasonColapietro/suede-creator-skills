@@ -6,8 +6,7 @@
 //   how-it-works.svg  request -> NOT FOR routing -> one specialist -> evidence
 //   ship-grade.svg    the suede-code A-F grade card (illustrative run)
 //
-// It also writes the README skill catalog between the skills:start and
-// skills:end markers.
+// The README skill list is text, not art: scripts/build-skill-lines.mjs writes it.
 //
 // Every number drawn here is read from the catalog, so the art cannot drift
 // from the pack the way the old hand-drawn pack map did (it summed to 63).
@@ -22,7 +21,7 @@
 // Subsetting needs fontTools: `python3 -m pip install fonttools brotli`.
 //
 // Usage:
-//   node scripts/build-readme-art.mjs           # write the SVGs and README catalog
+//   node scripts/build-readme-art.mjs           # write the SVGs
 //   node scripts/build-readme-art.mjs --check   # exit 1 if any output would change
 import fs from "node:fs";
 import os from "node:os";
@@ -510,52 +509,7 @@ const outputs = {
   "ship-grade.svg": shipGrade(),
 };
 
-// ------------------------------------------------- README skill catalog
-// The README's skill list lives between <!-- skills:start --> and
-// <!-- skills:end --> and is written from the catalog: one table per
-// specialty, every skill with its lane and the example request quoted in its
-// own description.
-const SKILLS_START = "<!-- skills:start -->";
-const SKILLS_END = "<!-- skills:end -->";
-const mdCell = (s) => String(s).replace(/\|/g, "\\|");
-function exampleAsk(skill) {
-  const m = skill.description.match(/["“]([^"”]{6,80})["”]/);
-  if (!m) throw new Error(`${skill.name}: description has no quoted example request`);
-  return m[1].replace(/[.]$/, "");
-}
-function readmeCatalog() {
-  const jumps = specialties.map((s) => `[${s.label}](#spec-${s.key})`);
-  const out = [SKILLS_START, "", jumps.join(" · "), ""];
-  for (const s of specialties) {
-    const rows = skills.filter((k) => k.specialty === s.key);
-    const laneOrder = s.lanes.map((l) => l.label);
-    rows.sort((a, b) => laneOrder.indexOf(a.lane) - laneOrder.indexOf(b.lane) || a.name.localeCompare(b.name));
-    out.push(`<a name="spec-${s.key}"></a>`, "");
-    out.push(`### ${s.label} · ${s.count}`, "", `*${s.summary}*`, "");
-    out.push("| Skill | Lane | Try asking |", "|---|---|---|");
-    for (const k of rows) {
-      out.push(`| [\`${k.name}\`](skills/${k.name}) | ${mdCell(k.lane)} | “${mdCell(exampleAsk(k))}” |`);
-    }
-    out.push("");
-  }
-  out.push(SKILLS_END);
-  return out.join("\n");
-}
-const readmePath = path.join(repoRoot, "README.md");
-const readme = fs.readFileSync(readmePath, "utf8");
-const a = readme.indexOf(SKILLS_START);
-const b = readme.indexOf(SKILLS_END);
-if (a < 0 || b < a) throw new Error("README.md is missing the skills:start / skills:end markers");
-const nextReadme = readme.slice(0, a) + readmeCatalog() + readme.slice(b + SKILLS_END.length);
-
 let stale = 0;
-if (checkOnly && nextReadme !== readme) {
-  console.error("stale: README.md skill catalog (run node scripts/build-readme-art.mjs)");
-  stale++;
-} else if (!checkOnly) {
-  fs.writeFileSync(readmePath, nextReadme);
-  console.log("wrote README.md skill catalog");
-}
 for (const [name, svg] of Object.entries(outputs)) {
   const file = path.join(outDir, name);
   const current = fs.existsSync(file) ? fs.readFileSync(file, "utf8") : null;
