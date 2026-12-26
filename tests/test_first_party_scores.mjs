@@ -179,8 +179,13 @@ test('the December 15 intake absorbs the Simplifier reassessment it retires', ()
   const [review] = JSON.parse(archive);
   assert.deepEqual(review.scope, ['suede-v2-simplifier']);
   assert.equal(review.previous_source_revision, JSON.parse(simplifierReceipt).source_revision);
-  // Every reviewed byte is in the new inventory, so the catalog row is unchanged.
-  for (const [relative, digest] of Object.entries(review.source_files)) assert.equal(receipt.source_files[relative], digest, relative);
+  // The December 15 intake holds every reviewed byte, so the catalog row is unchanged.
+  // Later releases restamp the generated CARD.md; the current receipt pins that on its own.
+  const absorbed = JSON.parse(edgeReceipt).source_files;
+  for (const [relative, digest] of Object.entries(review.source_files)) {
+    assert.equal(absorbed[relative], digest, relative);
+    if (!relative.endsWith('/CARD.md')) assert.equal(receipt.source_files[relative], digest, relative);
+  }
   assert.deepEqual(own.find(s => s.slug === review.listing.slug), review.listing);
 });
 
