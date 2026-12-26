@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
-import { createHash } from "node:crypto";
+import { hash } from "node:crypto";
 import { spawnSync } from "node:child_process";
 import { measureBookFacts, measureSkillFile } from "./lib/book-facts.mjs";
 import { PDF_PROVENANCE_RELATIVE, bookPdfDigest, bookPdfInputDigest } from "./lib/book-pdf-provenance.mjs";
@@ -182,11 +182,10 @@ function normalizedTokens(value) {
 }
 
 function digestText(value) {
-  return createHash("sha256").update(value).digest("hex");
+  return hash("sha256", value, "hex");
 }
 
-function containsReservedSequence(value) {
-  const tokens = normalizedTokens(value);
+function containsReservedSequence(tokens) {
   for (const [length, digests] of RESERVED_SEQUENCE_DIGESTS) {
     for (let index = 0; index <= tokens.length - length; index += 1) {
       const candidate = tokens.slice(index, index + length).join(" ");
@@ -197,9 +196,9 @@ function containsReservedSequence(value) {
   return false;
 }
 
-function containsReservedBodySignature(value) {
+function containsReservedBodySignature(value, allTokens) {
   const body = value.replace(/^---\r?\n[\s\S]*?\r?\n---(?:\r?\n|$)/, "");
-  const tokens = normalizedTokens(body);
+  const tokens = body === value ? allTokens : normalizedTokens(body);
   if (RESERVED_BODY_DIGESTS.has(digestText(tokens.join(" ")))) return true;
 
   const matches = new Set();
@@ -225,7 +224,7 @@ function runReservedSequencePreflight(files) {
   const findings = [];
   for (const file of files) {
     const relative = path.relative(repoRoot, file);
-    if (containsReservedSequence(relative)) {
+    if (containsReservedSequence(normalizedTokens(relative))) {
       findings.push(digestText(relative).slice(0, 12));
       continue;
     }
@@ -238,7 +237,9 @@ function runReservedSequencePreflight(files) {
       if (error?.code === "ENOENT") continue;
       throw error;
     }
-    if (containsReservedSequence(text) || containsReservedBodySignature(text)) {
+    // Most files have no frontmatter. Normalize their text only once.
+    const tokens = normalizedTokens(text);
+    if (containsReservedSequence(tokens) || containsReservedBodySignature(text, tokens)) {
       findings.push(digestText(relative).slice(0, 12));
     }
   }
