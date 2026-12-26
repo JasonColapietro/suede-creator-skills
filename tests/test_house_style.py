@@ -80,8 +80,12 @@ class HouseStyleTests(unittest.TestCase):
         agents = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
         claude = (ROOT / "CLAUDE.md").read_text(encoding="utf-8")
         self.assertIn(heading, agents)
-        self.assertEqual(claude.splitlines()[0], "@AGENTS.md")
-        self.assertNotIn(heading, claude, "Keep the standard in one file")
+        self.assertIn(heading, claude)
+        self.assertEqual(
+            agents[agents.index(heading):].strip(),
+            claude[claude.index(heading):].strip(),
+            "CLAUDE.md and AGENTS.md disagree on the sales-copy standard",
+        )
 
 
 if __name__ == "__main__":
