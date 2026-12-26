@@ -8,6 +8,8 @@ Install for Claude Code: `/plugin marketplace add JasonColapietro/suede-creator-
 
 Install the full pack for Codex: `codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main` then `codex plugin add suede-skills@suede-codex`. The plugin registers 1 read-only MCP server with 12 tools. For one skill only, use the built-in skill installer with `--repo JasonColapietro/suede-creator-skills --path skills/<name>`.
 
+Install the full pack for Cursor, Copilot, Windsurf and other agents: `npx skills add JasonColapietro/suede-creator-skills --all`, run from the project folder. Without `--all` the skills CLI asks which skills to install.
+
 Install from PyPI: https://pypi.org/project/suede-creator-skills/. With pipx installed, run `pipx install suede-creator-skills` then `suede-skills install` for Claude Code, or `suede-skills install --target codex` for Codex. The Python CLI requires Python 3.9 or newer and has no runtime dependencies. Existing skill folders are preserved unless `--force` is used. Python installation and upgrade instructions: https://skills.suedeai.ai/plugins.html.
 
 Install on Hermes Agent (Nous Research): the repository is a skills tap. `hermes skills tap add JasonColapietro/suede-creator-skills` subscribes to all of it; `hermes skills install JasonColapietro/suede-creator-skills/skills/<name>` takes one skill without subscribing. Hermes downloads the whole skill folder, scans it, and exposes it as a `/skill-name` command. On Hermes the skill contracts install in full; the MCP server and the executable Suede Thought Graph workflow run in Claude Code and Codex.

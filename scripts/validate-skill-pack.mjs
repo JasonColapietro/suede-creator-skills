@@ -1050,6 +1050,13 @@ const countChecks = [
   { file: "docs/index.html", label: "JSON-LD numberOfItems", re: /"numberOfItems":\s*(\d+)/, expected: totalSkillCount },
   { file: "docs/index.html", label: "stat counter data-count", re: /<span class="count" data-count="(\d+)">/, expected: totalSkillCount },
   { file: "docs/index.html", label: "stat counter no-JS text", re: /<span class="count" data-count="\d+">(\d+)<\/span>/, expected: totalSkillCount },
+  // "Install all N skills" is the promise each install surface opens with.
+  { file: "README.md", label: "install-all count", re: /Install all (\d+) skills/, expected: totalSkillCount, every: true },
+  { file: "README.md", label: "install-all anchor", re: /#install-all-(\d+)-skills/, expected: totalSkillCount },
+  { file: "README.md", label: "pack map alt text", re: /The pack at a glance: (\d+) skills/, expected: totalSkillCount },
+  { file: "docs/index.html", label: "install-all count", re: /Install all (\d+) skills/, expected: totalSkillCount, every: true },
+  { file: "docs/skills/index.html", label: "install-all count", re: /Install all (\d+) skills/, expected: totalSkillCount, every: true },
+  { file: "docs/plugins.html", label: "install-all count", re: /[Ii]nstalls? all (\d+) (?:Suede )?skills/, expected: totalSkillCount, every: true },
   { file: "docs/plugins.html", label: "install pack-table skill count", re: /<strong class="pack-total">(\d+)<\/strong>/, expected: totalSkillCount },
   // The shields.io badge is the first thing a visitor sees on the GitHub
   // landing page, and its URL value once drifted to 29 while every other
@@ -1595,6 +1602,7 @@ for (const check of countChecks) {
   const laneSets = [
     { file: "docs/index.html", label: "lanes overview", re: /class="lane-count">(\d+) skills/g, text: docsRootText },
     { file: "docs/index.html", label: "catalog lane heads", re: /class="catalog-lane-count">(\d+) skills/g, text: docsRootText },
+    { file: "docs/plugins.html", label: "lane cards", re: /class="lane-count">(\d+) skills/g, text: readText(path.join(repoRoot, "docs", "plugins.html")) },
     // The catalog page's lane badges are bare numbers, not "N skills".
     { file: "docs/skills/index.html", label: "lane heads", re: /<span class="lane-count">(\d+)<\/span>/g, text: catalogPageText },
   ];

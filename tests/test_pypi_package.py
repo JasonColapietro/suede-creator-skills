@@ -7,6 +7,7 @@ no build step and see exactly what a release would ship.
 
 import contextlib
 import io
+import json
 import os
 import re
 import shutil
@@ -58,6 +59,12 @@ class ListAndShowTests(unittest.TestCase):
         for row in rows:
             self.assertGreater(len(row.split(None, 1)), 1, f"no summary on: {row}")
         self.assertIn(f"{len(SKILL_NAMES)} skills.", out)
+
+    def test_list_prints_the_catalog_line_for_each_skill(self):
+        _, out, _ = run("list")
+        shown = dict(row.split(None, 1) for row in out.splitlines() if row.split(" ")[0] in SKILL_NAMES)
+        catalog = json.loads((ROOT / "mcp" / "catalog.json").read_text(encoding="utf-8"))
+        self.assertEqual(shown, {skill["name"]: skill["line"] for skill in catalog["skills"]})
 
     def test_list_filters_by_specialty_key_or_label(self):
         catalog = repo_bundle().catalog()

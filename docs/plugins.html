@@ -267,6 +267,8 @@
       mask-image: linear-gradient(to right, black calc(100% - 24px), transparent 100%);
       -webkit-mask-image: linear-gradient(to right, black calc(100% - 24px), transparent 100%);
     }
+    /* The flag that installs everything must never sit past the fade. */
+    #any-agent .terminal-body :is(pre, code) { white-space: pre-wrap; overflow-wrap: anywhere; mask-image: none; -webkit-mask-image: none; }
     .terminal-body code, .terminal-body pre {
       font-family: var(--mono); font-size: 15px; line-height: 1.9;
       color: var(--gold); background: none; padding: 0; white-space: pre;
@@ -606,7 +608,7 @@
 <main id="main" tabindex="-1">
   <div class="shell page-head">
     <p class="eyebrow">Claude Code, Codex, and any skills-CLI agent</p>
-    <h1>Install Suede Skills in under a minute.</h1>
+    <h1>Install all 88 Suede skills in under a minute.</h1>
     <p class="lead">Pick your agent, copy two lines, then run one test prompt to see it work. Every skill is a plain Markdown file on your machine. An installed skill costs its name and description; the body loads only when a request matches.</p>
 
     <div class="picker" id="install">
@@ -680,11 +682,11 @@ codex plugin add suede-skills@suede-codex</code></pre>
           <div class="terminal">
             <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">any agent</span></div>
             <div class="terminal-body">
-              <pre><code>npx skills add JasonColapietro/suede-creator-skills</code></pre>
-              <button class="copy-btn" data-copy="npx skills add JasonColapietro/suede-creator-skills">Copy</button>
+              <pre><code>npx skills add JasonColapietro/suede-creator-skills --all</code></pre>
+              <button class="copy-btn" data-copy="npx skills add JasonColapietro/suede-creator-skills --all">Copy</button>
             </div>
           </div>
-          <p class="route-note">The open <a href="https://github.com/vercel-labs/skills" target="_blank" rel="noopener">skills CLI</a> installs the whole pack into every agent it supports, Claude Code and Codex included. It installs the skill contracts; the Suede Graph Flo XR runner stays a Claude Code feature.</p>
+          <p class="route-note">The open <a href="https://github.com/vercel-labs/skills" target="_blank" rel="noopener">skills CLI</a> installs all 88 skills into the project folder you run it from, for Claude Code, Codex and every other agent it supports. Leave off <code>--all</code> to pick skills from a list. It installs the skill contracts; the Suede Graph Flo XR runner stays a Claude Code feature.</p>
         </div>
         <div class="route-check">
           <span class="cell-label">Check it worked</span>
@@ -819,7 +821,7 @@ node suede-creator-skills/mcp/suede-skills-mcp.mjs --profile all</code></pre>
     </div>
     <div class="lane-grid">
       <article class="lane-card">
-        <div class="lane-card-top"><h3>Get found</h3><span class="lane-count">22 skills</span></div>
+        <div class="lane-card-top"><h3>Get found</h3><span class="lane-count">26 skills</span></div>
         <p>Be discoverable by search, by AI answers, and by an audience.</p>
         <ul class="lane-skills"><li><a href="./skills/suede-seo-audit.html">suede-seo-audit</a></li><li><a href="./skills/suede-ai-seo.html">suede-ai-seo</a></li><li><a href="./skills/suede-visibility-grader.html">suede-visibility-grader</a></li></ul>
         <p class="lane-try">Try: <q>Grade my landing page before I launch it.</q></p>
@@ -831,7 +833,7 @@ node suede-creator-skills/mcp/suede-skills-mcp.mjs --profile all</code></pre>
         <p class="lane-try">Try: <q>Review this change before I merge it.</q></p>
       </article>
       <article class="lane-card">
-        <div class="lane-card-top"><h3>Craft</h3><span class="lane-count">11 skills</span></div>
+        <div class="lane-card-top"><h3>Craft</h3><span class="lane-count">14 skills</span></div>
         <p>Make the thing look and read like someone built it on purpose.</p>
         <ul class="lane-skills"><li><a href="./skills/suede-copy.html">suede-copy</a></li><li><a href="./skills/suede-design.html">suede-design</a></li><li><a href="./skills/suede-deslop.html">suede-deslop</a></li></ul>
         <p class="lane-try">Try: <q>Rewrite this hero so it says what we do.</q></p>
@@ -903,9 +905,9 @@ node suede-creator-skills/mcp/suede-skills-mcp.mjs --profile all</code></pre>
     <div class="fact-grid">
       <div class="fact">
         <span class="cell-label">Update</span>
-        <p>Claude Code: update the marketplace, then reinstall.</p>
-        <pre>/plugin marketplace update suede
-/plugin install suede-skills@suede</pre>
+        <p>Claude Code: run this in a terminal, then restart.</p>
+        <pre>claude plugin marketplace update suede
+claude plugin update suede-skills@suede</pre>
         <p>Python: <code>pipx upgrade suede-creator-skills</code>, then <code>suede-skills install --force</code>. Skill copies: re-run the install command.</p>
       </div>
       <div class="fact">

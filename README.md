@@ -5,9 +5,33 @@
   </picture>
 </a>
 
-**[Search the catalog](https://skills.suedeai.ai/skills/#catalog)** · **[Browse by pack](#browse-by-pack)** · **[Browse skill source](#the-skills)** · **[Install Suede Skills](#install-in-30-seconds)**
+**[Search the catalog](https://skills.suedeai.ai/skills/#catalog)** · **[Browse by pack](#browse-by-pack)** · **[Browse skill source](#the-skills)** · **[Install all 88 skills](#install-all-88-skills)**
 
 Suede publishes open-source skills for Claude Code, Codex, and other agents. Search by task, inspect a skill’s instructions on GitHub, or install a focused pack.
+
+## Install all 88 skills
+
+One line gets you the whole pack. Paste the one for your agent into a terminal, then restart the agent.
+
+**Claude Code**
+
+```bash
+claude plugin marketplace add JasonColapietro/suede-creator-skills && claude plugin install suede-skills@suede
+```
+
+**Codex**
+
+```bash
+codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main && codex plugin add suede-skills@suede-codex
+```
+
+**Cursor, Copilot, Windsurf and other agents** (installs into the folder you run it from)
+
+```bash
+npx skills add JasonColapietro/suede-creator-skills --all
+```
+
+Already installed? Run `claude plugin marketplace update suede && claude plugin update suede-skills@suede` to pick up the newest skills. More routes, smaller packs and Python are under [Install in 30 seconds](#install-in-30-seconds).
 
 ## New: The Open Web Foundation
 
@@ -42,23 +66,23 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 *Get the change built, reviewed, and merged.*
 
-| Skill | Lane | Try asking |
+| Skill | What it does for you | Try asking |
 |---|---|---|
-| [`suede-agent-teams`](skills/suede-agent-teams) | Orchestration & routing | “split this work across agents” |
-| [`suede-graph-flo-xr`](skills/suede-graph-flo-xr) | Orchestration & routing | “Pressure-test two fixes for duplicate bookings” |
-| [`suede-ops-architecture`](skills/suede-ops-architecture) | Orchestration & routing | “turn this ops assessment into a plan” |
-| [`suede-ops-assessment`](skills/suede-ops-assessment) | Orchestration & routing | “where is our team losing time” |
-| [`suede-ship-copy`](skills/suede-ship-copy) | Orchestration & routing | “research and draft this launch page” |
-| [`suede-workflow-skills`](skills/suede-workflow-skills) | Orchestration & routing | “which Suede skill should I use?” |
-| [`suede-ai-eval`](skills/suede-ai-eval) | Code review & CI | “write evals for this AI feature” |
-| [`suede-ci-gate`](skills/suede-ci-gate) | Code review & CI | “fix a required check stuck pending” |
-| [`suede-code`](skills/suede-code) | Code review & CI | “review this PR” |
-| [`suede-parity-contract`](skills/suede-parity-contract) | Code review & CI | “these app and web thresholds disagree” |
-| [`suede-v2-simplifier`](skills/suede-v2-simplifier) | Code review & CI | “simplify this code without breaking behavior” |
-| [`android-app-factory`](skills/android-app-factory) | Apps: iOS & Android | “build an Android app” |
-| [`site-to-ios-app`](skills/site-to-ios-app) | Apps: iOS & Android | “turn this site into an iOS app” |
-| [`suede-app-rea`](skills/suede-app-rea) | Apps: iOS & Android | “Which Android split implements this screen?” |
-| [`suede-play-release`](skills/suede-play-release) | Apps: iOS & Android | “promote this Android build” |
+| [`suede-agent-teams`](skills/suede-agent-teams) | Split a big change across several agents without two of them editing the same file. | “split this work across agents” |
+| [`suede-graph-flo-xr`](skills/suede-graph-flo-xr) | Make competing fixes fight it out, build only the winner, and see the tests that proved it. | “Pressure-test two fixes for duplicate bookings” |
+| [`suede-ops-architecture`](skills/suede-ops-architecture) | Settle what gets automated and who owns each step before anyone builds the system. | “turn this ops assessment into a plan” |
+| [`suede-ops-assessment`](skills/suede-ops-assessment) | See where your team loses hours, and what those hours cost, before you automate anything. | “where is our team losing time” |
+| [`suede-ship-copy`](skills/suede-ship-copy) | Run your most important page past research agents, a fact check, and a tough editor. | “research and draft this launch page” |
+| [`suede-workflow-skills`](skills/suede-workflow-skills) | Not sure which skill you need? Describe the job and this one picks for you. | “which Suede skill should I use?” |
+| [`suede-ai-eval`](skills/suede-ai-eval) | Write the tests that tell you when your AI feature gets an answer wrong. | “write evals for this AI feature” |
+| [`suede-ci-gate`](skills/suede-ci-gate) | Stop broken code from merging, and unstick the checks that hang on pending. | “fix a required check stuck pending” |
+| [`suede-code`](skills/suede-code) | Get a pull request reviewed and graded A to F, with the file and line behind each finding. | “review this PR” |
+| [`suede-parity-contract`](skills/suede-parity-contract) | Keep one rule identical on your site, app, and docs, with a test that fails when they drift. | “these app and web thresholds disagree” |
+| [`suede-v2-simplifier`](skills/suede-v2-simplifier) | Cut duplicate code, then run the same cases on old and new to see what's worth keeping. | “simplify this code without breaking behavior” |
+| [`android-app-factory`](skills/android-app-factory) | Take an Android app from an idea to a signed build and a Google Play listing. | “build an Android app” |
+| [`site-to-ios-app`](skills/site-to-ios-app) | Turn your website into an iPhone app, and find out early if Apple would reject it. | “turn this site into an iOS app” |
+| [`suede-app-rea`](skills/suede-app-rea) | Open an Android or iPhone app file and trace a feature to the code that runs it. | “Which Android split implements this screen?” |
+| [`suede-play-release`](skills/suede-play-release) | Promote your tested Android build on Google Play, then confirm which version is live. | “promote this Android build” |
 
 <a name="spec-craft"></a>
 
@@ -66,22 +90,22 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 *Make the thing look and read like someone built it on purpose.*
 
-| Skill | Lane | Try asking |
+| Skill | What it does for you | Try asking |
 |---|---|---|
-| [`suede-animation-tools`](skills/suede-animation-tools) | Design & copy | “which animation library should I use” |
-| [`suede-component-lab`](skills/suede-component-lab) | Design & copy | “stress test this component” |
-| [`suede-copy`](skills/suede-copy) | Design & copy | “rewrite this landing page” |
-| [`suede-design`](skills/suede-design) | Design & copy | “review this UI diff” |
-| [`suede-design-guides`](skills/suede-design-guides) | Design & copy | “which design guide should this follow” |
-| [`suede-deslop`](skills/suede-deslop) | Design & copy | “deslop this draft” |
-| [`suede-interface-explain`](skills/suede-interface-explain) | Design & copy | “explain this interface” |
-| [`suede-unslop-ui`](skills/suede-unslop-ui) | Design & copy | “unslop this UI” |
-| [`suede-ad-creative`](skills/suede-ad-creative) | Creative assets | “write Google ad variants” |
-| [`suede-clip-to-guide`](skills/suede-clip-to-guide) | Creative assets | “turn this clip into a guide funnel” |
-| [`suede-image`](skills/suede-image) | Creative assets | “create an Open Graph image” |
-| [`suede-media-transcript`](skills/suede-media-transcript) | Creative assets | “Transcribe this webinar and send me VTT” |
-| [`suede-release-to-marketing`](skills/suede-release-to-marketing) | Creative assets | “What actually shipped this week?” |
-| [`suede-video`](skills/suede-video) | Creative assets | “turn this demo into a short video” |
+| [`suede-animation-tools`](skills/suede-animation-tools) | Animate your interface with the lightest tool that works, often plain CSS alone. | “which animation library should I use” |
+| [`suede-component-lab`](skills/suede-component-lab) | See a component loading, empty, broken, and disabled before your users do. | “stress test this component” |
+| [`suede-copy`](skills/suede-copy) | Write a page that sells, with three headlines to choose from and a score out of 70. | “rewrite this landing page” |
+| [`suede-design`](skills/suede-design) | Have a screen reviewed or rebuilt in your own colors and type, on desktop and phone. | “review this UI diff” |
+| [`suede-design-guides`](skills/suede-design-guides) | Fix a cramped layout with the actual spacing rules from Apple, Google, IBM, or Microsoft. | “which design guide should this follow” |
+| [`suede-deslop`](skills/suede-deslop) | Take the AI sound out of your writing and keep your voice and facts intact. | “deslop this draft” |
+| [`suede-interface-explain`](skills/suede-interface-explain) | Point at an effect on a website and learn how it was built, layer by layer. | “explain this interface” |
+| [`suede-unslop-ui`](skills/suede-unslop-ui) | Clear out ten giveaways of an AI-made screen, from nested popups to badges on every row. | “unslop this UI” |
+| [`suede-ad-creative`](skills/suede-ad-creative) | Fill your ad account with fresh headlines that already fit each platform's limits. | “write Google ad variants” |
+| [`suede-clip-to-guide`](skills/suede-clip-to-guide) | Pull the strongest moment from a video and use it to send people to your full guide. | “turn this clip into a guide funnel” |
+| [`suede-image`](skills/suede-image) | Make share images and banners at the right size for the place they'll run. | “create an Open Graph image” |
+| [`suede-media-transcript`](skills/suede-media-transcript) | Turn a recording into a timed transcript and captions you can publish. | “Transcribe this webinar and send me VTT” |
+| [`suede-release-to-marketing`](skills/suede-release-to-marketing) | Announce what went live this week, and only that, written up for each channel. | “What actually shipped this week?” |
+| [`suede-video`](skills/suede-video) | Go from a rough idea to a script and storyboard for your next marketing video. | “turn this demo into a short video” |
 
 <a name="spec-found"></a>
 
@@ -89,34 +113,34 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 *Be discoverable by search, by AI answers, and by an audience.*
 
-| Skill | Lane | Try asking |
+| Skill | What it does for you | Try asking |
 |---|---|---|
-| [`open-web-foundation`](skills/open-web-foundation) | Search & AI visibility | “harden this vibe-coded site” |
-| [`suede-ai-seo`](skills/suede-ai-seo) | Search & AI visibility | “improve our AI citations” |
-| [`suede-aso`](skills/suede-aso) | Search & AI visibility | “improve our App Store listing” |
-| [`suede-directory-submissions`](skills/suede-directory-submissions) | Search & AI visibility | “plan our directory submissions” |
-| [`suede-domain-migration`](skills/suede-domain-migration) | Search & AI visibility | “move this site without breaking search” |
-| [`suede-internal-linking`](skills/suede-internal-linking) | Search & AI visibility | “find our orphan pages” |
-| [`suede-organic-gap-research`](skills/suede-organic-gap-research) | Search & AI visibility | “find competitor keyword or backlink gaps” |
-| [`suede-patient-reviews`](skills/suede-patient-reviews) | Search & AI visibility | “mine patient reviews” |
-| [`suede-programmatic-seo`](skills/suede-programmatic-seo) | Search & AI visibility | “build location pages at scale” |
-| [`suede-rea-healthcare`](skills/suede-rea-healthcare) | Search & AI visibility | “how does this health brand rank” |
-| [`suede-rea-practice`](skills/suede-rea-practice) | Search & AI visibility | “how do local practices get patients” |
-| [`suede-search-titles`](skills/suede-search-titles) | Search & AI visibility | “rewrite these SEO titles” |
-| [`suede-seo-audit`](skills/suede-seo-audit) | Search & AI visibility | “audit this site for SEO” |
-| [`suede-seo-proof-kb`](skills/suede-seo-proof-kb) | Search & AI visibility | “prove the claims on this page” |
-| [`suede-seo-sprint`](skills/suede-seo-sprint) | Search & AI visibility | “run an SEO sprint on this page” |
-| [`suede-serp-research`](skills/suede-serp-research) | Search & AI visibility | “cluster keywords by live SERP overlap” |
-| [`suede-visibility-grader`](skills/suede-visibility-grader) | Search & AI visibility | “grade this page before promotion” |
-| [`suede-co-marketing`](skills/suede-co-marketing) | Content & audience | “find co-marketing partners” |
-| [`suede-community-marketing`](skills/suede-community-marketing) | Content & audience | “plan our community launch” |
-| [`suede-content-strategy`](skills/suede-content-strategy) | Content & audience | “plan our content strategy” |
-| [`suede-link-outreach`](skills/suede-link-outreach) | Content & audience | “Which resource pages should link to our guide?” |
-| [`suede-newsroom`](skills/suede-newsroom) | Content & audience | “build an AI content team” |
-| [`suede-public-relations`](skills/suede-public-relations) | Content & audience | “draft a journalist pitch” |
-| [`suede-reddit-serp`](skills/suede-reddit-serp) | Content & audience | “Can we contribute to threads buyers actually read?” |
-| [`suede-social`](skills/suede-social) | Content & audience | “audit our Instagram growth” |
-| [`suede-syndication`](skills/suede-syndication) | Content & audience | “Adapt our benchmark for three publications” |
+| [`open-web-foundation`](skills/open-web-foundation) | Fix what AI site builders skip, and see your site's score before and after. | “harden this vibe-coded site” |
+| [`suede-ai-seo`](skills/suede-ai-seo) | Give ChatGPT and Perplexity a reason to cite your pages, then measure how often they do. | “improve our AI citations” |
+| [`suede-aso`](skills/suede-aso) | Write the title, keywords, and screenshots that help people find your app in the store. | “improve our App Store listing” |
+| [`suede-directory-submissions`](skills/suede-directory-submissions) | Choose the directories worth your time and track which of your links go live. | “plan our directory submissions” |
+| [`suede-domain-migration`](skills/suede-domain-migration) | Move to a new domain with your old URLs mapped and a way back if something breaks. | “move this site without breaking search” |
+| [`suede-internal-linking`](skills/suede-internal-linking) | Track down pages nothing links to and connect them to the ones that sell. | “find our orphan pages” |
+| [`suede-organic-gap-research`](skills/suede-organic-gap-research) | Spot the searches and links your competitors win and you don't. | “find competitor keyword or backlink gaps” |
+| [`suede-patient-reviews`](skills/suede-patient-reviews) | Learn what patients complain about, then draft a page on each worry for a clinician to approve. | “mine patient reviews” |
+| [`suede-programmatic-seo`](skills/suede-programmatic-seo) | Build location and comparison pages at scale, each with something worth reading. | “build location pages at scale” |
+| [`suede-rea-healthcare`](skills/suede-rea-healthcare) | Take apart a health brand's article library and leave with a search plan of your own. | “how does this health brand rank” |
+| [`suede-rea-practice`](skills/suede-rea-practice) | Compare how local clinics get found and booked, and see where your site falls behind. | “how do local practices get patients” |
+| [`suede-search-titles`](skills/suede-search-titles) | Rewrite the page titles searchers skip, using your own Search Console data. | “rewrite these SEO titles” |
+| [`suede-seo-audit`](skills/suede-seo-audit) | Audit your site for search and get a letter grade in each area, with exact fixes. | “audit this site for SEO” |
+| [`suede-seo-proof-kb`](skills/suede-seo-proof-kb) | Keep the source behind every claim on your site, and know which pages to fix when one changes. | “prove the claims on this page” |
+| [`suede-seo-sprint`](skills/suede-seo-sprint) | Spend one month on one page that matters, and measure what changed. | “run an SEO sprint on this page” |
+| [`suede-serp-research`](skills/suede-serp-research) | Learn whether two keywords need one page or two by comparing real search results. | “cluster keywords by live SERP overlap” |
+| [`suede-visibility-grader`](skills/suede-visibility-grader) | Grade a page A to F before you promote it, with up to five fixes in order of impact. | “grade this page before promotion” |
+| [`suede-co-marketing`](skills/suede-co-marketing) | Team up with a brand that reaches your buyers, on a campaign that pays off for both. | “find co-marketing partners” |
+| [`suede-community-marketing`](skills/suede-community-marketing) | Launch a community knowing who joins first and why they'll come back. | “plan our community launch” |
+| [`suede-content-strategy`](skills/suede-content-strategy) | Decide what to publish next, and which old posts to refresh or drop. | “plan our content strategy” |
+| [`suede-link-outreach`](skills/suede-link-outreach) | Pick the pages that should link to your guide and write each editor a personal note. | “Which resource pages should link to our guide?” |
+| [`suede-newsroom`](skills/suede-newsroom) | Run each idea through six editorial roles, so your AI content stops repeating itself. | “build an AI content team” |
+| [`suede-public-relations`](skills/suede-public-relations) | Pitch the right journalist an angle they can use, with a press kit behind it. | “draft a journalist pitch” |
+| [`suede-reddit-serp`](skills/suede-reddit-serp) | Read the Reddit threads your buyers land on, and know when to stay out of them. | “Can we contribute to threads buyers actually read?” |
+| [`suede-social`](skills/suede-social) | Learn what worked in your last 30 posts, then plan the next month around it. | “audit our Instagram growth” |
+| [`suede-syndication`](skills/suede-syndication) | Adapt one report or launch for several publications, with the rights and links sorted out. | “Adapt our benchmark for three publications” |
 
 <a name="spec-demand"></a>
 
@@ -124,17 +148,17 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 *Reach people who have not heard of you yet.*
 
-| Skill | Lane | Try asking |
+| Skill | What it does for you | Try asking |
 |---|---|---|
-| [`suede-ads`](skills/suede-ads) | Paid & outbound | “audit our paid campaigns” |
-| [`suede-cold-email`](skills/suede-cold-email) | Paid & outbound | “write a cold email” |
-| [`suede-influencer-outreach`](skills/suede-influencer-outreach) | Paid & outbound | “pitch this creator” |
-| [`suede-prospecting`](skills/suede-prospecting) | Paid & outbound | “find our first design partners” |
-| [`suede-emails`](skills/suede-emails) | Lifecycle messaging | “build a welcome email sequence” |
-| [`suede-sms`](skills/suede-sms) | Lifecycle messaging | “draft our SMS welcome flow” |
-| [`suede-free-tools`](skills/suede-free-tools) | Acquisition assets | “scope a free calculator” |
-| [`suede-lead-magnets`](skills/suede-lead-magnets) | Acquisition assets | “design a lead magnet” |
-| [`suede-referrals`](skills/suede-referrals) | Acquisition assets | “design our referral program” |
+| [`suede-ads`](skills/suede-ads) | Know where to spend on ads, and when to cut a campaign or scale it. | “audit our paid campaigns” |
+| [`suede-cold-email`](skills/suede-cold-email) | Send cold emails under 75 words that give a stranger a real reason to reply. | “write a cold email” |
+| [`suede-influencer-outreach`](skills/suede-influencer-outreach) | Pitch a creator with one specific message that says what you'll pay. | “pitch this creator” |
+| [`suede-prospecting`](skills/suede-prospecting) | Build a scored list of people to sell to, with a dated source for every name. | “find our first design partners” |
+| [`suede-emails`](skills/suede-emails) | Write the welcome, follow-up, and win-back emails that send themselves. | “build a welcome email sequence” |
+| [`suede-sms`](skills/suede-sms) | Text customers who said yes, with the wording, timing, and opt-outs worked out. | “draft our SMS welcome flow” |
+| [`suede-free-tools`](skills/suede-free-tools) | Pick a free calculator or grader worth building, one that leads to your paid product. | “scope a free calculator” |
+| [`suede-lead-magnets`](skills/suede-lead-magnets) | Offer a free download your best buyers want, and plan what happens after they get it. | “design a lead magnet” |
+| [`suede-referrals`](skills/suede-referrals) | Reward customers for bringing in customers, with payouts you can afford and fraud checks. | “design our referral program” |
 
 <a name="spec-revenue"></a>
 
@@ -142,20 +166,20 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 *Convert the attention, then keep what it earned.*
 
-| Skill | Lane | Try asking |
+| Skill | What it does for you | Try asking |
 |---|---|---|
-| [`suede-churn-prevention`](skills/suede-churn-prevention) | Money & funnel | “reduce subscription churn” |
-| [`suede-launch-packaging`](skills/suede-launch-packaging) | Money & funnel | “fix this install command” |
-| [`suede-offers`](skills/suede-offers) | Money & funnel | “improve this service offer” |
-| [`suede-onboarding`](skills/suede-onboarding) | Money & funnel | “users sign up but never activate” |
-| [`suede-paywalls`](skills/suede-paywalls) | Money & funnel | “improve this upgrade prompt” |
-| [`suede-pricing`](skills/suede-pricing) | Money & funnel | “restructure our pricing tiers” |
-| [`suede-site-alchemy`](skills/suede-site-alchemy) | Money & funnel | “fix this page that gets no signups” |
-| [`suede-ab-testing`](skills/suede-ab-testing) | Measure & operate | “design an A/B test” |
-| [`suede-analytics`](skills/suede-analytics) | Measure & operate | “fix our analytics events” |
-| [`suede-attribution`](skills/suede-attribution) | Measure & operate | “explain why dashboards disagree” |
-| [`suede-revops`](skills/suede-revops) | Measure & operate | “fix our lead routing” |
-| [`suede-sales-enablement`](skills/suede-sales-enablement) | Measure & operate | “build a competitive battle card” |
+| [`suede-churn-prevention`](skills/suede-churn-prevention) | Win people back at the cancel button, and recover the payments that failed. | “reduce subscription churn” |
+| [`suede-launch-packaging`](skills/suede-launch-packaging) | Make sure a stranger can install what you built, then write the README and release notes. | “fix this install command” |
+| [`suede-offers`](skills/suede-offers) | Rebuild your offer so the scope, proof, and guarantee answer the buyer's doubts. | “improve this service offer” |
+| [`suede-onboarding`](skills/suede-onboarding) | Get new users to their first win sooner by cutting the steps that lose them. | “users sign up but never activate” |
+| [`suede-paywalls`](skills/suede-paywalls) | Ask for the upgrade right after people see the value, with the screen copy written. | “improve this upgrade prompt” |
+| [`suede-pricing`](skills/suede-pricing) | Set prices and tiers around what buyers value and what each customer costs you. | “restructure our pricing tiers” |
+| [`suede-site-alchemy`](skills/suede-site-alchemy) | Work out why visitors leave without signing up, then fix the page. | “fix this page that gets no signups” |
+| [`suede-ab-testing`](skills/suede-ab-testing) | Know how long to run a test, and what counts as a win, before you start it. | “design an A/B test” |
+| [`suede-analytics`](skills/suede-analytics) | Repair broken tracking in Google Analytics and confirm every event arrives. | “fix our analytics events” |
+| [`suede-attribution`](skills/suede-attribution) | Figure out which marketing brought in the money when your dashboards disagree. | “explain why dashboards disagree” |
+| [`suede-revops`](skills/suede-revops) | Get every lead to the right rep on time, with clear rules for scoring and handoff. | “fix our lead routing” |
+| [`suede-sales-enablement`](skills/suede-sales-enablement) | Hand your reps the battle cards, demo scripts, and objection answers they keep asking for. | “build a competitive battle card” |
 
 <a name="spec-position"></a>
 
@@ -163,20 +187,20 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 *Know the market you are in and own what you make.*
 
-| Skill | Lane | Try asking |
+| Skill | What it does for you | Try asking |
 |---|---|---|
-| [`suede-competitor-profiling`](skills/suede-competitor-profiling) | Strategy & research | “research these competitors” |
-| [`suede-competitors`](skills/suede-competitors) | Strategy & research | “write a comparison page” |
-| [`suede-customer-research`](skills/suede-customer-research) | Strategy & research | “synthesize these interviews” |
-| [`suede-marketing-council`](skills/suede-marketing-council) | Strategy & research | “pressure-test this channel bet” |
-| [`suede-marketing-loops`](skills/suede-marketing-loops) | Strategy & research | “create a weekly ranking watch” |
-| [`suede-marketing-plan`](skills/suede-marketing-plan) | Strategy & research | “what should we try next” |
-| [`suede-product-marketing`](skills/suede-product-marketing) | Strategy & research | “create our product marketing context” |
-| [`suede-reverse-engineer-anyone`](skills/suede-reverse-engineer-anyone) | Strategy & research | “how did X grow” |
-| [`suede-campaign-in-a-box`](skills/suede-campaign-in-a-box) | Creator toolkit | “plan a release campaign” |
-| [`suede-release-linter`](skills/suede-release-linter) | Creator toolkit | “check this release folder” |
-| [`suede-rights-passport`](skills/suede-rights-passport) | Creator toolkit | “prepare a rights handoff” |
-| [`suede-sync-packaging`](skills/suede-sync-packaging) | Creator toolkit | “make a sync one-sheet” |
+| [`suede-competitor-profiling`](skills/suede-competitor-profiling) | Keep a sourced file on what each rival charges, ships, and gets praised for. | “research these competitors” |
+| [`suede-competitors`](skills/suede-competitors) | Write a fair comparison page that helps buyers choose you and switch. | “write a comparison page” |
+| [`suede-customer-research`](skills/suede-customer-research) | Turn interviews, tickets, and reviews into customer quotes you can trace and use. | “synthesize these interviews” |
+| [`suede-marketing-council`](skills/suede-marketing-council) | Put one hard marketing call to a panel of simulated advisors and hear where they split. | “pressure-test this channel bet” |
+| [`suede-marketing-loops`](skills/suede-marketing-loops) | Hand a weekly marketing chore to an agent, with rules for when to act and when to stop. | “create a weekly ranking watch” |
+| [`suede-marketing-plan`](skills/suede-marketing-plan) | Plan your next 90 days of marketing around the budget and people you have. | “what should we try next” |
+| [`suede-product-marketing`](skills/suede-product-marketing) | Write down who you sell to and why they buy, so every other marketing skill starts there. | “create our product marketing context” |
+| [`suede-reverse-engineer-anyone`](skills/suede-reverse-engineer-anyone) | Trace how a company or creator grew, move by move, and choose which moves to copy. | “how did X grow” |
+| [`suede-campaign-in-a-box`](skills/suede-campaign-in-a-box) | Roll out a song, show, or catalog from first tease to follow-up, with the posts drafted. | “plan a release campaign” |
+| [`suede-release-linter`](skills/suede-release-linter) | Catch missing files, bad artwork, and split gaps before you send a release out. | “check this release folder” |
+| [`suede-rights-passport`](skills/suede-rights-passport) | Gather who owns what on a track, from splits to samples, in one package you can hand over. | “prepare a rights handoff” |
+| [`suede-sync-packaging`](skills/suede-sync-packaging) | Get a song ready to pitch for film, TV, and games, with open clearances listed up front. | “make a sync one-sheet” |
 
 <!-- skills:end -->
 
@@ -213,8 +237,10 @@ Hermes installs the whole skill folder — `references/`, `agents/`, `evals/` �
 **Any agent** (Cursor, Copilot, Windsurf, Claude Code, Codex) via the [skills CLI](https://github.com/vercel-labs/skills):
 
 ```bash
-npx skills add JasonColapietro/suede-creator-skills
+npx skills add JasonColapietro/suede-creator-skills --all
 ```
+
+Drop `--all` to choose skills from a list.
 
 **Python ([PyPI](https://pypi.org/project/suede-creator-skills/)):** install the package, then load the pack into your agent. `--target codex` installs into Codex, and existing folders are kept unless you pass `--force`:
 
@@ -332,7 +358,7 @@ Suede Skills gives founders, marketers, and small teams reusable workflows for S
 
 These are **public, broadly reusable, open-source skill folders**, installable from one path. Every `skills/<name>/SKILL.md` is readable on GitHub. The pack also covers campaign planning, code review, app delivery, and music release prep. Original work is MIT licensed; adapted components keep their upstream licenses, listed in [NOTICE.md](NOTICE.md). No binaries, no telemetry, no accounts.
 
-<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 87 skills in six specialties. Ship 15, Craft 13, Get found 26, Demand channels 9, Revenue and retention 12, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
+<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 88 skills in six specialties. Ship 15, Craft 14, Get found 26, Demand channels 9, Revenue and retention 12, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
 
 ## Suede Awesome Everything
 
@@ -439,7 +465,7 @@ For SEO and AI search, start with `suede-seo-audit` for A–F lanes with exact f
 
 ### How do I install Claude skills from GitHub?
 
-In Claude Code, run `/plugin marketplace add JasonColapietro/suede-creator-skills`, then `/plugin install suede-skills@suede`. For any agent, run `npx skills add JasonColapietro/suede-creator-skills`. To install one skill by hand, copy its folder into `~/.claude/skills/`. [Install in 30 seconds](#install-in-30-seconds) lists every route.
+In Claude Code, run `/plugin marketplace add JasonColapietro/suede-creator-skills`, then `/plugin install suede-skills@suede`. For any agent, run `npx skills add JasonColapietro/suede-creator-skills --all`. To install one skill by hand, copy its folder into `~/.claude/skills/`. [Install in 30 seconds](#install-in-30-seconds) lists every route.
 
 ### What is the difference between Claude skills and an MCP server?
 

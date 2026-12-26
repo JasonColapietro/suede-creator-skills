@@ -31,6 +31,7 @@ class Skill:
     path: Path
     description: str
     specialty: str = ""
+    line: str = ""
 
 
 @dataclass(frozen=True)
@@ -86,12 +87,14 @@ class Bundle:
             if not isinstance(description, str) or not description.strip():
                 description = frontmatter_description(skill_md.read_text(encoding="utf-8"))
             specialty = entry.get("specialty")
+            line = entry.get("line")
             found.append(
                 Skill(
                     name=folder.name,
                     path=folder,
                     description=description,
                     specialty=specialty if isinstance(specialty, str) else "",
+                    line=line if isinstance(line, str) else "",
                 )
             )
         return found
@@ -248,7 +251,7 @@ def cmd_list(bundle: Bundle, specialty: Optional[str], out: TextIO) -> int:
         skills = [skill for skill in skills if skill.specialty.lower() == key]
     width = max((len(skill.name) for skill in skills), default=0)
     for skill in skills:
-        print(f"{skill.name.ljust(width)}  {summarize(skill.description)}", file=out)
+        print(f"{skill.name.ljust(width)}  {skill.line or summarize(skill.description)}", file=out)
     noun = "skill" if len(skills) == 1 else "skills"
     print(f"\n{len(skills)} {noun}. `suede-skills show <name>` prints one in full.", file=out)
     return 0
