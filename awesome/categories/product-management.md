@@ -231,8 +231,8 @@ Skills for PRDs, discovery, roadmaps, OKRs, user research and prioritization. Pr
 
 [Repository](https://github.com/JasonColapietro/suede-creator-skills) · Publisher: [JasonColapietro](https://github.com/JasonColapietro) · [Suede listing](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/)
 
-- **98/100 · A** · [Suede Customer Research Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-customer-research/SKILL.md): Use when asked "synthesize these interviews" or to discover what a defined customer segment says, needs and resists. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-customer-research)
-- **97/100 · A** · [Suede Onboarding Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-onboarding/SKILL.md): Suede Onboarding Skills: time to value, ranked friction audits, first-value flows, empty states, checklists, and measurement. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-onboarding)
+- **98/100 · A** · [Suede Customer Research Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/retire-four-public-skills/skills/suede-customer-research/SKILL.md): Use when asked "synthesize these interviews" or to discover what a defined customer segment says, needs and resists. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-customer-research)
+- **97/100 · A** · [Suede Onboarding Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/retire-four-public-skills/skills/suede-onboarding/SKILL.md): Suede Onboarding Skills: time to value, ranked friction audits, first-value flows, empty states, checklists, and measurement. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-onboarding)
 
 <a id="jeffallan--claude-skills"></a>
 

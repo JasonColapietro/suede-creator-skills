@@ -31,7 +31,7 @@ const foundationReceipt = read('directory/intake/2026-12-25-suede-skills.json');
 const unslopReceipt = read('directory/intake/2026-12-25-unslop-suede-skills.json');
 const layoutReceipt = read('directory/intake/2026-12-25-layout-suede-skills.json');
 const guidesReceipt = read('directory/intake/2026-12-25-guides-suede-skills.json');
-const receiptText = read('directory/intake/2026-12-25-animation-suede-skills.json');
+const receiptText = read('directory/intake/2026-12-26-retired-suede-skills.json');
 const receipt = JSON.parse(receiptText);
 const updatePath = 'directory/intake/first-party-listing-updates.json';
 const updates = fs.existsSync(path.join(root, updatePath)) ? JSON.parse(read(updatePath)) : [];
@@ -88,6 +88,7 @@ test('first-party reports and retained source inventories describe the exact rev
   assert.equal(sha256(guidesReceipt), '782af705a350e6375af68223f58aafa493421656d5bde4c3c5db89a06bced71c');
   assert.equal(sha256(decemberIntegration), '135ec8bcb98bf103d01f5961e7bcc64079a5a1b1a6078971ca8f5cf92f2575d8');
   assert.equal(sha256(simplifierReceipt), 'a0fa67eaf0592ae971c36e688affd1589bf065c4ed907ad88b2d926a6722e99b');
+  assert.equal(sha256(read('directory/intake/2026-12-25-animation-suede-skills.json')), '57db0df74102e3d06ee582529063d7f656bc7642c508b154818c7764dd242894');
   assert.equal(receipt.external_before_sha256, receipt.external_after_sha256);
   assert.deepEqual(receipt.scope, active);
   assert.equal(git(['rev-parse', '--verify', receipt.source_revision + '^{commit}']).toString().trim(), receipt.source_revision);
@@ -158,7 +159,9 @@ test('the integrated intake preserves the reviewed SEO audit package and score',
   const { score: _score, grade: _grade, ...reviewed } = review.listing;
   const current = own.find(s => s.slug === review.listing.slug);
   const { score, grade, ...listed } = current;
-  assert.deepEqual(listed, reviewed);
+  // Retiring the launch handoff replaced a single skill ID with two words.
+  const [lines, words, files] = reviewed.size;
+  assert.deepEqual(listed, { ...reviewed, size: [lines, words + 1, files] });
   assert.equal(review.listing.score, 96);
   assert.equal(score, qualityScore(current, data.repos[repo], data.generated));
   assert.equal(grade, 'A');
