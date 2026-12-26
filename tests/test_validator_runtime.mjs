@@ -591,7 +591,7 @@ test("packaged validation rejects an OpenAI skill default prompt over 1024 chara
   const manifest = fs.readFileSync(manifestPath, "utf8");
   const oversizedPrompt = `Use $suede-newsroom ${"x".repeat(1024)}`;
   const poisoned = manifest.replace(
-    /  default_prompt: \|[\s\S]*?(?=^policy:)/m,
+    /  default_prompt: [\s\S]*?(?=^policy:)/m,
     `  default_prompt: ${JSON.stringify(oversizedPrompt)}\n`
   );
   assert.notEqual(poisoned, manifest, "test fixture must replace the default prompt");
@@ -661,11 +661,11 @@ test(
       [...plugin.mcpServers].sort(),
       ["suede_skills_mcp"]
     );
-    const launchPackaging = plugin.skills.find(
+    const newsroom = plugin.skills.find(
       ({ name }) => name === "suede-skills:suede-newsroom"
     );
-    assert.equal(typeof launchPackaging?.interface?.defaultPrompt, "string");
-    assert.ok(launchPackaging.interface.defaultPrompt.length <= 1024);
+    assert.equal(typeof newsroom?.interface?.defaultPrompt, "string");
+    assert.ok(newsroom.interface.defaultPrompt.length <= 1024);
   }
 );
 
