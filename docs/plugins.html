@@ -267,6 +267,8 @@
       mask-image: linear-gradient(to right, black calc(100% - 24px), transparent 100%);
       -webkit-mask-image: linear-gradient(to right, black calc(100% - 24px), transparent 100%);
     }
+    /* The flag that installs everything must never sit past the fade. */
+    #any-agent .terminal-body pre { white-space: pre-wrap; overflow-wrap: anywhere; mask-image: none; -webkit-mask-image: none; }
     .terminal-body code, .terminal-body pre {
       font-family: var(--mono); font-size: 15px; line-height: 1.9;
       color: var(--gold); background: none; padding: 0; white-space: pre;
@@ -903,9 +905,9 @@ node suede-creator-skills/mcp/suede-skills-mcp.mjs --profile all</code></pre>
     <div class="fact-grid">
       <div class="fact">
         <span class="cell-label">Update</span>
-        <p>Claude Code: update the marketplace, then reinstall.</p>
-        <pre>/plugin marketplace update suede
-/plugin install suede-skills@suede</pre>
+        <p>Claude Code: run this in a terminal, then restart.</p>
+        <pre>claude plugin marketplace update suede
+claude plugin update suede-skills@suede</pre>
         <p>Python: <code>pipx upgrade suede-creator-skills</code>, then <code>suede-skills install --force</code>. Skill copies: re-run the install command.</p>
       </div>
       <div class="fact">
