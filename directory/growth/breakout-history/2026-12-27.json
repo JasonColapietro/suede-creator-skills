@@ -6,20 +6,11 @@
     {
       "repo": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "stars": 6253,
+      "stars": 6254,
       "created": "2026-12-24",
       "language": "Go",
       "license": "MIT",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
-    },
-    {
-      "repo": "vunokfertoas/codex-jailbreak",
-      "url": "https://github.com/vunokfertoas/codex-jailbreak",
-      "stars": 1598,
-      "created": "2026-12-21",
-      "language": "Python",
-      "license": "NOASSERTION",
-      "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
     },
     {
       "repo": "pingdotgg/t3os",
@@ -58,58 +49,67 @@
       "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
     },
     {
-      "repo": "cscsearching/ai-api-price-calculator",
-      "url": "https://github.com/cscsearching/ai-api-price-calculator",
-      "stars": 451,
-      "created": "2026-12-22",
+      "repo": "aimrdy/dotta-experiments",
+      "url": "https://github.com/aimrdy/dotta-experiments",
+      "stars": 369,
+      "created": "2026-12-24",
       "language": "JavaScript",
-      "license": null,
-      "description": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。"
+      "license": "MIT",
+      "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js."
     },
     {
-      "repo": "Querycomm1tdeploy/weave-wandb",
-      "url": "https://github.com/Querycomm1tdeploy/weave-wandb",
-      "stars": 429,
-      "created": "2026-12-22",
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "description": "For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard."
+      "repo": "Ajian-Motion/ajian-motion",
+      "url": "https://github.com/Ajian-Motion/ajian-motion",
+      "stars": 342,
+      "created": "2026-12-24",
+      "language": "HTML",
+      "license": "MIT",
+      "description": "Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill."
     },
     {
-      "repo": "GreenCoreFast/gpt-researcher",
-      "url": "https://github.com/GreenCoreFast/gpt-researcher",
-      "stars": 427,
-      "created": "2026-12-22",
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "description": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report."
+      "repo": "Hajimi0721owo/HachiMic",
+      "url": "https://github.com/Hajimi0721owo/HachiMic",
+      "stars": 341,
+      "created": "2026-12-20",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice"
     },
     {
-      "repo": "liromanov2002/agent-e",
-      "url": "https://github.com/liromanov2002/agent-e",
-      "stars": 427,
-      "created": "2026-12-22",
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "description": "Agent E is a desktop automation agent for Windows. Includes task scheduling, scripted workflows, and app control."
+      "repo": "Motionsites-AI/walk-in-skill",
+      "url": "https://github.com/Motionsites-AI/walk-in-skill",
+      "stars": 312,
+      "created": "2026-12-21",
+      "language": null,
+      "license": "MIT",
+      "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus seven open-source walk-in sites with their build prompts. By MotionSites."
     },
     {
-      "repo": "putramartins6/opencode-ai",
-      "url": "https://github.com/putramartins6/opencode-ai",
-      "stars": 427,
-      "created": "2026-12-22",
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "description": "Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo-aware edits and scripted task automation. Developers and DevOps teams."
+      "repo": "Motionsites-AI/cinematic-scroll",
+      "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+      "stars": 304,
+      "created": "2026-12-25",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites."
     },
     {
-      "repo": "emre-liang/mentat-ai",
-      "url": "https://github.com/emre-liang/mentat-ai",
-      "stars": 426,
-      "created": "2026-12-22",
-      "language": "Rust",
+      "repo": "atharvamhaske/viral-hook-launch",
+      "url": "https://github.com/atharvamhaske/viral-hook-launch",
+      "stars": 282,
+      "created": "2026-12-23",
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion."
+    },
+    {
+      "repo": "hawerjamon/ai-character",
+      "url": "https://github.com/hawerjamon/ai-character",
+      "stars": 274,
+      "created": "2026-12-20",
+      "language": "Python",
       "license": "NOASSERTION",
-      "description": "Mentat AI is an AI assistant app that runs on Windows desktops. Includes multi-model chat, local file context and reusable prompt templates."
+      "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export."
     }
   ]
 }
