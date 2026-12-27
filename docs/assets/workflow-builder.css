@@ -202,3 +202,40 @@
   .workflow-ai-handoff > span { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .workflow-builder * { scroll-behavior: auto; } }
+
+/* Clarify mobile skill browsing and stack narrow actions. */
+@media (max-width: 560px) {
+  .directory .home-masthead {
+    padding-block: 16px;
+    margin-top: 0;
+    gap: 16px;
+  }
+  .directory .home-masthead .home-headline {
+    margin-block: 16px;
+  }
+  .directory .home-masthead .home-headline span {
+    display: block;
+    font-size: 1.25rem;
+    line-height: 1.28;
+    letter-spacing: -0.02em;
+    margin-top: 12px;
+    color: #b8babf;
+  }
+  .directory .home-masthead .lead {
+    margin-top: 0;
+    text-wrap: pretty;
+  }
+}
+@media (max-width: 365px) {
+  .directory .home-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .directory .home-actions a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 44px;
+  }
+}
