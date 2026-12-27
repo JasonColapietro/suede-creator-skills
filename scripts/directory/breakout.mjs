@@ -15,7 +15,7 @@ export const QUERIES = ['claude skills', 'agent skills', 'claude code', 'mcp ser
 
 // Lures that impersonate tools to spread malware share a look: game cheats,
 // trainers, cracks and keygens, or a description that names no real function.
-const LURE = /\b(trainer|cheats?|crack(ed)?|keygen|activator|loader|injector|executor|spoofer|aimbot|unlocker|free[- ]download|mod menu)\b/i;
+const LURE = /\b(trainer|cheats?|crack(ed)?|keygen|activator|loader|injector|executor|spoofer|aimbot|unlocker|free[- ]download|mod menu|jailbreak)\b|破甲|破限|中转站/i;
 // Pirated-software installers name a paid product next to setup wording.
 const PAID_APP = /\b(adobe|acrobat|photoshop|illustrator|premiere|after effects|lightroom|autocad|sketchup|fl studio|ableton|microsoft office|office 365|filmora|capcut pro|coreldraw|cursor pro)\b/i;
 const INSTALLER = /\b(setup|installer|desktop app|full version|license key|portable|20\d\d desktop|x64|x86|64-bit|\.exe)\b/i;
@@ -43,6 +43,9 @@ export function isLikelyLure(repo) {
   // The Blender add-on campaign rotates repo names but posts from throwaway
   // accounts named word + birth year (okimesem1983, liebridunin1973).
   if (/blender/i.test(text) && /^[a-z]+(19[4-9]\d|200\d)$/i.test(repo.full_name.split('/')[0])) return true;
+  // Bought stars arrive without forks: a real project with hundreds of stars
+  // in its first week always picks up some.
+  if (repo.stargazers_count >= 200 && repo.forks_count === 0) return true;
   if (NO_CODE.has(repo.language) && (NATIVE_CLAIM.test(text) || BLANK_NAME.test(description))) return true;
   return LURE.test(text) || TRIAL_RESET.test(text) || (PAID_APP.test(text) && INSTALLER.test(text)) || stuffed(description) || !description;
 }

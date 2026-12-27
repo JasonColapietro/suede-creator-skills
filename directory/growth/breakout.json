@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-20",
-  "since": "2026-12-13",
+  "date": "2026-12-27",
+  "since": "2026-12-20",
   "source": "https://api.github.com/search/repositories",
   "repos": [
     {
-      "repo": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "stars": 6218,
-      "created": "2026-12-14",
+      "repo": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "stars": 6254,
+      "created": "2026-12-24",
+      "language": "Go",
+      "license": "MIT",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+    },
+    {
+      "repo": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "stars": 1392,
+      "created": "2026-12-21",
+      "language": "Python",
+      "license": "MIT",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."
+    },
+    {
+      "repo": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "stars": 1221,
+      "created": "2026-12-24",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+    },
+    {
+      "repo": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "stars": 1098,
+      "created": "2026-12-20",
+      "language": "Python",
+      "license": "MIT",
+      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a l"
+    },
+    {
+      "repo": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "stars": 884,
+      "created": "2026-12-25",
+      "language": "Swift",
+      "license": null,
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
+    },
+    {
+      "repo": "aimrdy/dotta-experiments",
+      "url": "https://github.com/aimrdy/dotta-experiments",
+      "stars": 369,
+      "created": "2026-12-24",
       "language": "JavaScript",
       "license": "MIT",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
+      "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js."
     },
     {
-      "repo": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "stars": 4039,
-      "created": "2026-12-15",
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
-    },
-    {
-      "repo": "nexu-io/opentv",
-      "url": "https://github.com/nexu-io/opentv",
-      "stars": 1630,
-      "created": "2026-12-14",
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost mo"
-    },
-    {
-      "repo": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "stars": 1289,
-      "created": "2026-12-18",
-      "language": "Python",
+      "repo": "Ajian-Motion/ajian-motion",
+      "url": "https://github.com/Ajian-Motion/ajian-motion",
+      "stars": 342,
+      "created": "2026-12-24",
+      "language": "HTML",
       "license": "MIT",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies."
+      "description": "Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill."
     },
     {
-      "repo": "cayden970207/nb3-pixel-character-craft",
-      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "stars": 1254,
-      "created": "2026-12-13",
+      "repo": "Hajimi0721owo/HachiMic",
+      "url": "https://github.com/Hajimi0721owo/HachiMic",
+      "stars": 341,
+      "created": "2026-12-20",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice"
+    },
+    {
+      "repo": "Motionsites-AI/walk-in-skill",
+      "url": "https://github.com/Motionsites-AI/walk-in-skill",
+      "stars": 312,
+      "created": "2026-12-21",
+      "language": null,
+      "license": "MIT",
+      "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus seven open-source walk-in sites with their build prompts. By MotionSites."
+    },
+    {
+      "repo": "Motionsites-AI/cinematic-scroll",
+      "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+      "stars": 304,
+      "created": "2026-12-25",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites."
+    },
+    {
+      "repo": "atharvamhaske/viral-hook-launch",
+      "url": "https://github.com/atharvamhaske/viral-hook-launch",
+      "stars": 282,
+      "created": "2026-12-23",
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion."
+    },
+    {
+      "repo": "hawerjamon/ai-character",
+      "url": "https://github.com/hawerjamon/ai-character",
+      "stars": 274,
+      "created": "2026-12-20",
       "language": "Python",
       "license": "NOASSERTION",
-      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet asse"
-    },
-    {
-      "repo": "TiElixir/blender-anything",
-      "url": "https://github.com/TiElixir/blender-anything",
-      "stars": 1053,
-      "created": "2026-12-16",
-      "language": "Python",
-      "license": "MIT",
-      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
-    },
-    {
-      "repo": "xzx34/PaperDraw",
-      "url": "https://github.com/xzx34/PaperDraw",
-      "stars": 955,
-      "created": "2026-12-16",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"
-    },
-    {
-      "repo": "huizhi-ai/AI-IAM",
-      "url": "https://github.com/huizhi-ai/AI-IAM",
-      "stars": 831,
-      "created": "2026-12-16",
-      "language": "Java",
-      "license": "MIT",
-      "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"
-    },
-    {
-      "repo": "xuliang2024/lowb",
-      "url": "https://github.com/xuliang2024/lowb",
-      "stars": 728,
-      "created": "2026-12-16",
-      "language": "TypeScript",
-      "license": "NOASSERTION",
-      "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker."
-    },
-    {
-      "repo": "rustyardorg/rustyard",
-      "url": "https://github.com/rustyardorg/rustyard",
-      "stars": 676,
-      "created": "2026-12-14",
-      "language": "Rust",
-      "license": "MIT",
-      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry."
-    },
-    {
-      "repo": "A7s-AI/a7s-builder",
-      "url": "https://github.com/A7s-AI/a7s-builder",
-      "stars": 665,
-      "created": "2026-12-14",
-      "language": "TypeScript",
-      "license": "MIT",
-      "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)"
-    },
-    {
-      "repo": "jd-opensource/AnyDive",
-      "url": "https://github.com/jd-opensource/AnyDive",
-      "stars": 655,
-      "created": "2026-12-17",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots."
+      "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export."
     }
   ]
 }

@@ -232,6 +232,10 @@ test('breakout picks drop forks, old repos, duplicates and malware-style lures',
   assert.equal(isLikelyLure({ full_name: 'okimesem1983/blender-ai-mcp-addon', description: 'AI assistant and MCP server for Blender' }), true);
   assert.equal(isLikelyLure({ full_name: 'wrong-nebula/forma', description: 'A pure-Rust rewrite of headless Blender built for AI agents' }), false);
   assert.equal(isLikelyLure({ full_name: 'liebridunin1973/meshmuse', description: 'AI assistant and MCP bridge for Blender: chat with a local or cloud model' }), true);
+  assert.equal(isLikelyLure({ full_name: 'vunokfertoas/codex-jailbreak', description: 'Codex 破甲（codex jailbreak）prompts', stargazers_count: 1598, forks_count: 24 }), true);
+  assert.equal(isLikelyLure({ full_name: 'cscsearching/ai-api-price-calculator', description: '中转站推荐与测评｜AI 中转站排行榜', stargazers_count: 451, forks_count: 51 }), true);
+  assert.equal(isLikelyLure({ full_name: 'Querycomm1tdeploy/weave-wandb', description: 'Logs metrics, traces and artifacts in one dashboard', stargazers_count: 429, forks_count: 0 }), true);
+  assert.equal(isLikelyLure({ full_name: 'adaptyteam/paywall-expert', description: 'Claude Code skill for paywall and pricing decisions', stargazers_count: 1221, forks_count: 60 }), false);
   assert.equal(isLikelyLure({ full_name: 'maker2024/blender-mcp', description: 'MCP server for Blender' }), false);
 });
 

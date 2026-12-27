@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-27",
   "applications": [
     {
       "issue": 587,
@@ -117,7 +117,7 @@
       "kind": "skill",
       "scope": "all",
       "applied_at": "2026-12-12T14:21:54Z",
-      "issue_state": "open"
+      "issue_state": "closed"
     },
     {
       "issue": 537,
