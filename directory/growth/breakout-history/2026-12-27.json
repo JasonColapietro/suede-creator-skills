@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-27",
+  "since": "2026-12-20",
+  "source": "https://api.github.com/search/repositories",
+  "repos": [
+    {
+      "repo": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "stars": 6253,
+      "created": "2026-12-24",
+      "language": "Go",
+      "license": "MIT",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+    },
+    {
+      "repo": "vunokfertoas/codex-jailbreak",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "stars": 1598,
+      "created": "2026-12-21",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
+    },
+    {
+      "repo": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "stars": 1392,
+      "created": "2026-12-21",
+      "language": "Python",
+      "license": "MIT",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."
+    },
+    {
+      "repo": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "stars": 1221,
+      "created": "2026-12-24",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+    },
+    {
+      "repo": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "stars": 1098,
+      "created": "2026-12-20",
+      "language": "Python",
+      "license": "MIT",
+      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a l"
+    },
+    {
+      "repo": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "stars": 884,
+      "created": "2026-12-25",
+      "language": "Swift",
+      "license": null,
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
+    },
+    {
+      "repo": "cscsearching/ai-api-price-calculator",
+      "url": "https://github.com/cscsearching/ai-api-price-calculator",
+      "stars": 451,
+      "created": "2026-12-22",
+      "language": "JavaScript",
+      "license": null,
+      "description": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。"
+    },
+    {
+      "repo": "Querycomm1tdeploy/weave-wandb",
+      "url": "https://github.com/Querycomm1tdeploy/weave-wandb",
+      "stars": 429,
+      "created": "2026-12-22",
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "description": "For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard."
+    },
+    {
+      "repo": "GreenCoreFast/gpt-researcher",
+      "url": "https://github.com/GreenCoreFast/gpt-researcher",
+      "stars": 427,
+      "created": "2026-12-22",
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "description": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report."
+    },
+    {
+      "repo": "liromanov2002/agent-e",
+      "url": "https://github.com/liromanov2002/agent-e",
+      "stars": 427,
+      "created": "2026-12-22",
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "description": "Agent E is a desktop automation agent for Windows. Includes task scheduling, scripted workflows, and app control."
+    },
+    {
+      "repo": "putramartins6/opencode-ai",
+      "url": "https://github.com/putramartins6/opencode-ai",
+      "stars": 427,
+      "created": "2026-12-22",
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "description": "Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo-aware edits and scripted task automation. Developers and DevOps teams."
+    },
+    {
+      "repo": "emre-liang/mentat-ai",
+      "url": "https://github.com/emre-liang/mentat-ai",
+      "stars": 426,
+      "created": "2026-12-22",
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "description": "Mentat AI is an AI assistant app that runs on Windows desktops. Includes multi-model chat, local file context and reusable prompt templates."
+    }
+  ]
+}
