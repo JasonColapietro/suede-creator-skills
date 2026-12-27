@@ -52,15 +52,12 @@ python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-githu
   skills/suede-v2-simplifier \
   skills/suede-code \
   skills/suede-ci-gate \
-  skills/suede-agent-teams \
   skills/suede-graph-flo-xr \
   skills/suede-ai-eval \
   skills/suede-parity-contract \
   skills/suede-seo-audit \
   skills/suede-visibility-grader \
   skills/suede-site-alchemy \
-  skills/suede-launch-packaging \
-  skills/site-to-ios-app \
   skills/android-app-factory
 ```
 

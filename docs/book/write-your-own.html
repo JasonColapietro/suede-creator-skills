@@ -34,9 +34,9 @@
   "keywords": "how to write a claude code skill, authoring agent skills, SKILL.md references, skill linting, S-Tier builder's book",
   "url": "https://skills.suedeai.ai/book/write-your-own.html",
   "position": 14,
-  "wordCount": 1920,
+  "wordCount": 1915,
   "datePublished": "2026-08-10",
-  "dateModified": "2026-12-25",
+  "dateModified": "2026-12-26",
   "inLanguage": "en",
   "isPartOf": {
     "@type": "Book",
@@ -117,7 +117,7 @@
       <p class="eyebrow">Part IV &middot; Chapter 13</p>
       <h1>Write Your Own</h1>
       <p class="post-meta">Authoring skills: when to write one, what goes in the body versus references, the competent-stranger test, and how to lint an estate before a dead route bites.</p>
-      <div class="book-meta"><span>1,920 words</span><span>8 min read</span><span><a href="./">S-Tier: contents</a></span></div>
+      <div class="book-meta"><span>1,915 words</span><span>8 min read</span><span><a href="./">S-Tier: contents</a></span></div>
 
       <p>The third time you paste the same release checklist into a chat window, stop typing and open a file instead.</p>
       <p>That is the whole trigger. Not a strategy, not an assessment of whether your process is "mature enough to systematize." You have explained a procedure to an agent three times, or you keep a checklist in your head that you half-remember and half-improvise, and the parts you forget are always the same parts. Those are the two signals. Everything in <code>skills/</code> in this repo started as one of them.</p>
@@ -139,7 +139,7 @@ description: "Context-aware anti-slop pass for finished prose: find or remove ge
       <p>One more, and it applies to any skill that says something "blocks": say what happens at the block. Stop, name the blocker in one line, list two to four resolution options, wait. A skill that says "this blocks release" and then keeps working has written a comment, not a gate.</p>
       <h2 id="bundled-files-and-when-to-split">Bundled files, and when to split</h2>
       <p>A skill folder is a directory, and the markdown file is only one thing in it. Deterministic procedures go in <code>scripts/</code>, heavy reference material in <code>references/</code>, reusable inputs in <code>assets/</code>, <code>templates/</code>, or <code>fixtures/</code>.</p>
-      <p>The split rule is about loading cost, not tidiness. The body gets pulled into context every time the skill fires. Anything that is long, rarely consulted in full, or purely enumerative should live in <code>references/</code> and get named from the body. <code>suede-deslop</code> keeps a 226-line kill list in <code>skills/suede-deslop/references/kill-list.md</code> rather than inline, because the agent needs the method every run and the exhaustive phrase list only when it is actually scanning. <code>suede-agent-teams</code> does the same with <code>references/public-contribution-program.md</code> and keeps <code>scripts/contribution-ledger.mjs</code> as executable rather than as prose describing what the script would do.</p>
+      <p>The split rule is about loading cost, not tidiness. The body gets pulled into context every time the skill fires. Anything that is long, rarely consulted in full, or purely enumerative should live in <code>references/</code> and get named from the body. <code>suede-deslop</code> keeps a 226-line kill list in <code>skills/suede-deslop/references/kill-list.md</code> rather than inline, because the agent needs the method every run and the exhaustive phrase list only when it is actually scanning. The repository keeps <code>scripts/contribution-ledger.mjs</code> as executable rather than as prose describing what the script would do.</p>
       <p>The counter-rule matters just as much: keep it inline when splitting would hide the rule. A four-line threshold table belongs in the body. Move it to <code>references/</code> and the agent now has to decide to go look, which it often will not.</p>
       <h2 id="the-test-for-a-good-skill">The test for a good skill</h2>
       <p>A competent stranger runs it on your work and produces the same artifact you would have produced.</p>
@@ -181,7 +181,7 @@ cp -R skills/suede-release-notes .claude/skills/</code></pre>
     </section>
     <footer>
       <div class="footer-shell">
-        <p class="footer-note">Suede Skills is a 88-skill, open-source pack for Claude Code and OpenAI Codex: outcome-bound orchestration, code review with an A-F ship grade, AI evals, design and copy, SEO/AEO/AI EO, iOS and Android app shipping, and a creator toolkit for music rights and release prep. Original work is MIT licensed; adapted components retain their upstream notices.</p>
+        <p class="footer-note">Suede Skills is a 84-skill, open-source pack for Claude Code and OpenAI Codex: outcome-bound orchestration, code review with an A-F ship grade, AI evals, design and copy, SEO/AEO/AI EO, iOS and Android app shipping, and a creator toolkit for music rights and release prep. Original work is MIT licensed; adapted components retain their upstream notices.</p>
         <div class="footer-inner">
           <div class="footer-brand">
             <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" width="24" height="24" onerror="this.style.display='none'">

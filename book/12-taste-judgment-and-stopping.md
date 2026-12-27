@@ -92,7 +92,7 @@ and a meaningful fraction of those should never have been done. The urge to
 clean up a file is strongest while you are inside it and weakest when you are
 looking at your priorities. The second view is the more accurate one.
 
-`suede-agent-teams` builds this into its lane map: every lane declares the files
+A coordinator builds this into its lane map: every lane declares the files
 it owns, and no builder opens a file outside its assignment. That is scope
 discipline made structural, so it stops depending on anyone's restraint in the
 moment. When a lane genuinely needs a file it does not own, that surfaces as a
@@ -229,7 +229,7 @@ new situation. "We stopped using that pattern because it hides the error path
 and we shipped two silent failures" is a rule that generalizes to things that
 are not that pattern.
 
-Two habits make this concrete. The RFC format in `suede-agent-teams` requires an
+Two habits make this concrete. The RFC format in multi-agent coordination requires an
 Alternatives Considered section: two or three options with the reason each was
 not chosen. That requirement exists because the alternatives are the durable
 part of the document. Six months later nobody rereads the proposed solution, it

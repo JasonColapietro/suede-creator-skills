@@ -15,8 +15,7 @@ thing you shipped was a bookmark with an icon.
 
 ## The wrapper gate
 
-`site-to-ios-app` puts that failure at the front instead of the end. Its
-principle is stated before any command: turn a site into an iOS app only when
+Check native value before starting the build. The principle is simple. turn a site into an iOS app only when
 the app has native value, stable iOS behavior, and a release surface that is
 truthful. A raw web page in a frame is not enough for an App Store-quality
 product.
@@ -110,7 +109,7 @@ sentence that stops a release checklist from becoming a formality.
 
 ## Packaging is an artifact
 
-`suede-launch-packaging` handles the surface between finished work and a
+Release preparation handles the surface between finished work and a
 stranger. Its core principle: a release nobody can install is not a launch.
 Nothing is live until you fetched it yourself, and no install path ships until
 the exact command ran from a clean temporary directory.

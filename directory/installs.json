@@ -8,7 +8,7 @@
  "fetched": "2026-12-20",
  "all_time_total": 1800564,
  "leaderboard_skills": 9910,
- "listed_matches": 4234,
+ "listed_matches": 4230,
  "skills": {
   "1nickpappas/move-code-quality-skill/move-code-quality": {
    "installs": 69
@@ -7461,9 +7461,6 @@
   "jasoncolapietro/suede-creator-skills/johnny-suede-write": {
    "installs": 20
   },
-  "jasoncolapietro/suede-creator-skills/site-to-ios-app": {
-   "installs": 34
-  },
   "jasoncolapietro/suede-creator-skills/subscription-recovery": {
    "installs": 20
   },
@@ -7475,9 +7472,6 @@
   },
   "jasoncolapietro/suede-creator-skills/suede-ads": {
    "installs": 32
-  },
-  "jasoncolapietro/suede-creator-skills/suede-agent-teams": {
-   "installs": 40
   },
   "jasoncolapietro/suede-creator-skills/suede-ai-eval": {
    "installs": 38
@@ -7499,9 +7493,6 @@
   },
   "jasoncolapietro/suede-creator-skills/suede-campaign-in-a-box": {
    "installs": 34
-  },
-  "jasoncolapietro/suede-creator-skills/suede-churn-prevention": {
-   "installs": 32
   },
   "jasoncolapietro/suede-creator-skills/suede-ci-gate": {
    "installs": 32
@@ -7586,9 +7577,6 @@
   },
   "jasoncolapietro/suede-creator-skills/suede-internal-linking": {
    "installs": 4
-  },
-  "jasoncolapietro/suede-creator-skills/suede-launch-packaging": {
-   "installs": 33
   },
   "jasoncolapietro/suede-creator-skills/suede-lead-magnets": {
    "installs": 32

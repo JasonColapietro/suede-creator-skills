@@ -11,7 +11,6 @@ The canonical Suede contract and worked examples take precedence over upstream e
 | analytics | [workflow](../skills/suede-analytics/references/worked-contract.md) | 3 |
 | aso | [workflow](../skills/suede-aso/references/worked-contract.md) | 3 |
 | attribution | [workflow](../skills/suede-attribution/references/worked-contract.md) | 3 |
-| churn-prevention | [workflow](../skills/suede-churn-prevention/references/worked-contract.md) | 2 |
 | co-marketing | [workflow](../skills/suede-co-marketing/references/worked-contract.md) | 2 |
 | cold-email | [workflow](../skills/suede-cold-email/references/usage-contract.md) | 5 |
 | community-marketing | [workflow](../skills/suede-community-marketing/references/usage-contract.md) | 2 |
@@ -29,7 +28,6 @@ The canonical Suede contract and worked examples take precedence over upstream e
 | free-tools | [workflow](../skills/suede-free-tools/references/usage-contract.md) | 3 |
 | image | [workflow](../skills/suede-image/references/usage-contract.md) | 2 |
 | influencer-marketing | [workflow](../skills/suede-influencer-outreach/references/usage-contract.md) | 5 |
-| launch | [workflow](../skills/suede-launch-packaging/references/worked-contract.md) | 1 |
 | lead-magnets | [workflow](../skills/suede-lead-magnets/references/worked-contract.md) | 3 |
 | link-building | [workflow](../skills/suede-link-outreach/references/prospect-worksheet.md) | 5 |
 | marketing-council | [workflow](../skills/suede-marketing-council/references/worked-contract.md) | 1 |

@@ -20,6 +20,6 @@ This copy does not update itself. When `skills/suede-design` changes, update it
 here before the next submission. Delete it once the submission closes without a
 merge or the directory switches to linking the pack.
 
-Copies of `site-to-ios-app` and `suede-deslop` (`voice-preserving-line-edit`)
+Copies of iOS development and `suede-deslop` (`voice-preserving-line-edit`)
 were removed on 2026-10-23: no submission linked them, and they had drifted
 from their sources. Recover them from git history if a directory needs one.

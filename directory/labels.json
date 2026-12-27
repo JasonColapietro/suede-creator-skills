@@ -4431,9 +4431,6 @@
  "jasoncolapietro/suede-creator-skills/android-app-factory": {
   "category": "developer-tools"
  },
- "jasoncolapietro/suede-creator-skills/site-to-ios-app": {
-  "category": "developer-tools"
- },
  "jasoncolapietro/suede-creator-skills/suede-ab-testing": {
   "category": "testing-qa"
  },
@@ -4442,9 +4439,6 @@
  },
  "jasoncolapietro/suede-creator-skills/suede-ads": {
   "category": "marketing-seo"
- },
- "jasoncolapietro/suede-creator-skills/suede-agent-teams": {
-  "category": "ai-agents-llm"
  },
  "jasoncolapietro/suede-creator-skills/suede-ai-eval": {
   "category": "testing-qa"
@@ -4465,9 +4459,6 @@
   "category": "marketing-seo"
  },
  "jasoncolapietro/suede-creator-skills/suede-campaign-in-a-box": {
-  "category": "marketing-seo"
- },
- "jasoncolapietro/suede-creator-skills/suede-churn-prevention": {
   "category": "marketing-seo"
  },
  "jasoncolapietro/suede-creator-skills/suede-ci-gate": {
@@ -4534,9 +4525,6 @@
  "jasoncolapietro/suede-creator-skills/suede-interface-explain": {
   "category": "frontend-design",
   "summary": "Understand how an existing interface works through a read-only mechanism explanation tied to source locations and any available rendered observations."
- },
- "jasoncolapietro/suede-creator-skills/suede-launch-packaging": {
-  "category": "marketing-seo"
  },
  "jasoncolapietro/suede-creator-skills/suede-lead-magnets": {
   "category": "marketing-seo"

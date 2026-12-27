@@ -440,7 +440,6 @@ python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-githu
   skills/suede-visibility-grader \
   skills/suede-deslop \
   skills/suede-site-alchemy \
-  skills/suede-launch-packaging \
   skills/android-app-factory
 ```
 

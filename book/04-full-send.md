@@ -105,7 +105,7 @@ success was.
 ## One controller, and lanes that actually differ
 
 The skill selects exactly one controller. Broad work with multiple judgment,
-implementation, or verification lanes goes to `suede-agent-teams`. High-volume
+implementation, or verification lanes goes to multi-agent coordination. High-volume
 independent units that need worker briefs and review go to `suede-codex-fleet`.
 One contained outcome with no useful split goes to the smallest relevant
 specialist. If a batch is one lane inside a bigger release job, agent-teams stays
