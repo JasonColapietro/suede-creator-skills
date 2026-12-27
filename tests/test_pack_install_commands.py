@@ -14,7 +14,7 @@ suede-seo-audit suede-ai-seo suede-visibility-grader suede-programmatic-seo
 suede-content-strategy suede-directory-submissions suede-analytics suede-competitors
 suede-competitor-profiling suede-copy suede-site-alchemy suede-free-tools
 suede-public-relations suede-aso suede-image suede-marketing-loops suede-video
-suede-social suede-launch-packaging suede-newsroom suede-lead-magnets
+suede-social suede-newsroom suede-lead-magnets
 suede-product-marketing suede-ship-copy
 """.split()
 

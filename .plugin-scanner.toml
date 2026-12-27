@@ -3,7 +3,6 @@
 # list free of globs so new files remain visible. Findings on a listed path are
 # hidden by the scanner and require renewed manual review whenever that path changes.
 ignore_paths = [
-  "skills/suede-agent-teams/scripts/contribution-ledger.mjs",
   "skills/suede-graph-flo-xr/workflows/helpers/apply-patch.cjs",
   "skills/suede-graph-flo-xr/workflows/helpers/diff-digest.cjs",
   "skills/suede-release-linter",

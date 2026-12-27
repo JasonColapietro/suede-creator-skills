@@ -6,7 +6,6 @@
       "title": "Orchestration & routing",
       "description": "Ship: Get the change built, reviewed, and merged.",
       "skills": [
-        "suede-agent-teams",
         "suede-graph-flo-xr",
         "suede-ops-architecture",
         "suede-ops-assessment",
@@ -30,7 +29,6 @@
       "description": "Ship: Get the change built, reviewed, and merged.",
       "skills": [
         "android-app-factory",
-        "site-to-ios-app",
         "suede-app-rea",
         "suede-play-release"
       ]
@@ -130,8 +128,6 @@
       "title": "Money & funnel",
       "description": "Revenue & retention: Convert the attention, then keep what it earned.",
       "skills": [
-        "suede-churn-prevention",
-        "suede-launch-packaging",
         "suede-offers",
         "suede-onboarding",
         "suede-paywalls",

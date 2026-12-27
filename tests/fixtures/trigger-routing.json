@@ -3,26 +3,75 @@
   "groups": [
     {
       "id": "code-review-grader",
-      "skills": ["suede-code", "suede-ci-gate", "suede-ai-eval"],
+      "skills": [
+        "suede-code",
+        "suede-ci-gate",
+        "suede-ai-eval"
+      ],
       "fallback": "suede-code",
       "routes": [
         {
           "skill": "suede-code",
-          "positive": ["review and grade", "findings and grade", "one pass", "deep review", "concrete bugs", "findings only", "no grade", "grade only", "ship verdict", "a f", "line by line"],
-          "negative": ["branch protection", "required checks", "merge gates", "eval cases", "failure mode rubric"],
-          "metadataMustContain": ["review", "grade"]
+          "positive": [
+            "review and grade",
+            "findings and grade",
+            "one pass",
+            "deep review",
+            "concrete bugs",
+            "findings only",
+            "no grade",
+            "grade only",
+            "ship verdict",
+            "a f",
+            "line by line"
+          ],
+          "negative": [
+            "branch protection",
+            "required checks",
+            "merge gates",
+            "eval cases",
+            "failure mode rubric"
+          ],
+          "metadataMustContain": [
+            "review",
+            "grade"
+          ]
         },
         {
           "skill": "suede-ci-gate",
-          "positive": ["branch protection", "required checks", "merge gates", "enforce", "every merge"],
-          "negative": ["findings only", "grade only", "eval cases"],
-          "metadataMustContain": ["branch protection"]
+          "positive": [
+            "branch protection",
+            "required checks",
+            "merge gates",
+            "enforce",
+            "every merge"
+          ],
+          "negative": [
+            "findings only",
+            "grade only",
+            "eval cases"
+          ],
+          "metadataMustContain": [
+            "branch protection"
+          ]
         },
         {
           "skill": "suede-ai-eval",
-          "positive": ["eval cases", "failure mode rubric", "rag", "llm", "eval coverage"],
-          "negative": ["branch protection", "findings only", "grade only"],
-          "metadataMustContain": ["eval"]
+          "positive": [
+            "eval cases",
+            "failure mode rubric",
+            "rag",
+            "llm",
+            "eval coverage"
+          ],
+          "negative": [
+            "branch protection",
+            "findings only",
+            "grade only"
+          ],
+          "metadataMustContain": [
+            "eval"
+          ]
         }
       ],
       "cases": [
@@ -49,14 +98,18 @@
           "mode": "negative",
           "prompt": "Make CI enforce the grade on every merge with branch protection and required checks.",
           "expected": "suede-ci-gate",
-          "forbidden": ["suede-code"]
+          "forbidden": [
+            "suede-code"
+          ]
         },
         {
           "id": "code-ai-eval-negative",
           "mode": "negative",
           "prompt": "Write eval cases and a failure mode rubric for the RAG answer path.",
           "expected": "suede-ai-eval",
-          "forbidden": ["suede-code"]
+          "forbidden": [
+            "suede-code"
+          ]
         },
         {
           "id": "code-ambiguous-fallback",
@@ -67,109 +120,198 @@
       ]
     },
     {
-      "id": "teams-workflow",
-      "skills": ["suede-agent-teams", "suede-workflow-skills"],
-      "fallback": "suede-agent-teams",
-      "routes": [
-        {
-          "skill": "suede-agent-teams",
-          "positive": ["coordinated agent lanes", "agent lanes", "shared change", "collision checks", "wip checks", "quality gates", "public repo contributions", "public repository contribution program", "issue leases", "contribution packet"],
-          "negative": ["codex cli", "independent batches", "full public skill pack", "full send", "max effort", "max agents", "never end your allocation above zero"],
-          "metadataMustContain": ["coordinated", "lanes"]
-        },
-        {
-          "skill": "suede-workflow-skills",
-          "positive": ["full public skill pack", "umbrella workflow", "load the full", "install workflow skills", "next move", "give me the prompt", "expand prompt", "which suede skill"],
-          "negative": ["shared change", "independent batches", "full send", "max effort", "max agents", "never end your allocation above zero"],
-          "metadataMustContain": ["full public", "skill"]
-        }
-      ],
-      "cases": [
-        {
-          "id": "teams-positive",
-          "mode": "positive",
-          "prompt": "Coordinate agent lanes for one shared change with collision checks, quality gates, and WIP checks.",
-          "expected": "suede-agent-teams"
-        },
-        {
-          "id": "teams-contribution-program-positive",
-          "mode": "positive",
-          "prompt": "Run a public repository contribution program with issue leases and a contribution packet.",
-          "expected": "suede-agent-teams"
-        },
-        {
-          "id": "workflow-pack-positive",
-          "mode": "positive",
-          "prompt": "Load the full public skill pack as an umbrella workflow.",
-          "expected": "suede-workflow-skills"
-        },
-        {
-          "id": "workflow-next-move-positive",
-          "mode": "positive",
-          "prompt": "What should I do next? Recommend the next move and give me the prompt.",
-          "expected": "suede-workflow-skills"
-        },
-        {
-          "id": "workflow-negative-teams",
-          "mode": "negative",
-          "prompt": "Install the umbrella workflow that loads the full public skill pack.",
-          "expected": "suede-workflow-skills",
-          "forbidden": ["suede-agent-teams"]
-        },
-        {
-          "id": "teams-ambiguous-fallback",
-          "mode": "ambiguous",
-          "prompt": "Use multiple agents to handle this complex change safely.",
-          "expected": "suede-agent-teams"
-        }
-      ]
-    },
-    {
       "id": "design-visibility",
-      "skills": ["suede-design", "suede-component-lab", "suede-interface-explain", "suede-design-guides", "suede-unslop-ui", "suede-animation-tools", "suede-visibility-grader"],
+      "skills": [
+        "suede-design",
+        "suede-component-lab",
+        "suede-interface-explain",
+        "suede-design-guides",
+        "suede-unslop-ui",
+        "suede-animation-tools",
+        "suede-visibility-grader"
+      ],
       "fallback": "suede-design",
       "routes": [
         {
           "skill": "suede-design",
-          "positive": ["design tokens", "color system", "typography", "component hierarchy", "visual hierarchy", "dark mode", "whole-flow review", "review this flow", "UI diff", "review this interface", "build this interface", "selected design", "supplied screenshot"],
-          "negative": ["grade this public page", "findability", "a f visibility", "component workbench", "stress fixtures", "live variants", "explain this interface", "mechanism explanation", "trace the mechanism"],
-          "metadataMustContain": ["tokens", "hierarchy", "whole-flow review", "UI diff"]
+          "positive": [
+            "design tokens",
+            "color system",
+            "typography",
+            "component hierarchy",
+            "visual hierarchy",
+            "dark mode",
+            "whole-flow review",
+            "review this flow",
+            "UI diff",
+            "review this interface",
+            "build this interface",
+            "selected design",
+            "supplied screenshot"
+          ],
+          "negative": [
+            "grade this public page",
+            "findability",
+            "a f visibility",
+            "component workbench",
+            "stress fixtures",
+            "live variants",
+            "explain this interface",
+            "mechanism explanation",
+            "trace the mechanism"
+          ],
+          "metadataMustContain": [
+            "tokens",
+            "hierarchy",
+            "whole-flow review",
+            "UI diff"
+          ]
         },
         {
           "skill": "suede-component-lab",
-          "positive": ["component workbench", "component lab", "stress fixtures", "live variants", "synthetic states", "component preview"],
-          "negative": ["whole-flow review", "UI diff", "explain this interface", "mechanism explanation", "trace the mechanism"],
-          "metadataMustContain": ["component workbench", "stress fixtures", "live variants"]
+          "positive": [
+            "component workbench",
+            "component lab",
+            "stress fixtures",
+            "live variants",
+            "synthetic states",
+            "component preview"
+          ],
+          "negative": [
+            "whole-flow review",
+            "UI diff",
+            "explain this interface",
+            "mechanism explanation",
+            "trace the mechanism"
+          ],
+          "metadataMustContain": [
+            "component workbench",
+            "stress fixtures",
+            "live variants"
+          ]
         },
         {
           "skill": "suede-interface-explain",
-          "positive": ["explain this interface", "mechanism explanation", "trace the mechanism", "how this interface works", "source-backed explanation", "explain this interaction"],
-          "negative": ["component workbench", "stress fixtures", "live variants", "build this interface", "selected design", "whole-flow review", "UI diff"],
-          "metadataMustContain": ["explain this interface", "mechanism", "source"]
+          "positive": [
+            "explain this interface",
+            "mechanism explanation",
+            "trace the mechanism",
+            "how this interface works",
+            "source-backed explanation",
+            "explain this interaction"
+          ],
+          "negative": [
+            "component workbench",
+            "stress fixtures",
+            "live variants",
+            "build this interface",
+            "selected design",
+            "whole-flow review",
+            "UI diff"
+          ],
+          "metadataMustContain": [
+            "explain this interface",
+            "mechanism",
+            "source"
+          ]
         },
         {
           "skill": "suede-design-guides",
-          "positive": ["design guide", "Material 3", "Carbon", "Fluent 2", "spacing scale", "layout grid", "breakpoints", "cramped", "misaligned"],
-          "negative": ["whole-flow review", "UI diff", "unslop", "component workbench", "stress fixtures", "explain this interface", "typography"],
-          "metadataMustContain": ["design guide", "spacing scale", "breakpoints", "misaligned"]
+          "positive": [
+            "design guide",
+            "Material 3",
+            "Carbon",
+            "Fluent 2",
+            "spacing scale",
+            "layout grid",
+            "breakpoints",
+            "cramped",
+            "misaligned"
+          ],
+          "negative": [
+            "whole-flow review",
+            "UI diff",
+            "unslop",
+            "component workbench",
+            "stress fixtures",
+            "explain this interface",
+            "typography"
+          ],
+          "metadataMustContain": [
+            "design guide",
+            "spacing scale",
+            "breakpoints",
+            "misaligned"
+          ]
         },
         {
           "skill": "suede-unslop-ui",
-          "positive": ["unslop", "looks AI-generated", "vibe-coded", "declutter", "left borders", "nested modals"],
-          "negative": ["whole-flow review", "UI diff", "component workbench", "stress fixtures", "explain this interface", "design tokens"],
-          "metadataMustContain": ["unslop this UI", "looks AI-generated", "nested modals"]
+          "positive": [
+            "unslop",
+            "looks AI-generated",
+            "vibe-coded",
+            "declutter",
+            "left borders",
+            "nested modals"
+          ],
+          "negative": [
+            "whole-flow review",
+            "UI diff",
+            "component workbench",
+            "stress fixtures",
+            "explain this interface",
+            "design tokens"
+          ],
+          "metadataMustContain": [
+            "unslop this UI",
+            "looks AI-generated",
+            "nested modals"
+          ]
         },
         {
           "skill": "suede-animation-tools",
-          "positive": ["animation library", "make this UI move", "Anime.js", "Framer Motion", "Lottie file", "page transition", "exit transition"],
-          "negative": ["whole-flow review", "UI diff", "component workbench", "stress fixtures", "explain this interface", "design tokens", "storyboard"],
-          "metadataMustContain": ["which animation library", "Lottie", "reduced motion"]
+          "positive": [
+            "animation library",
+            "make this UI move",
+            "Anime.js",
+            "Framer Motion",
+            "Lottie file",
+            "page transition",
+            "exit transition"
+          ],
+          "negative": [
+            "whole-flow review",
+            "UI diff",
+            "component workbench",
+            "stress fixtures",
+            "explain this interface",
+            "design tokens",
+            "storyboard"
+          ],
+          "metadataMustContain": [
+            "which animation library",
+            "Lottie",
+            "reduced motion"
+          ]
         },
         {
           "skill": "suede-visibility-grader",
-          "positive": ["grade this public page", "first screen", "findability", "cta", "citation readiness", "a f visibility"],
-          "negative": ["design tokens", "color system"],
-          "metadataMustContain": ["public page", "findability"]
+          "positive": [
+            "grade this public page",
+            "first screen",
+            "findability",
+            "cta",
+            "citation readiness",
+            "a f visibility"
+          ],
+          "negative": [
+            "design tokens",
+            "color system"
+          ],
+          "metadataMustContain": [
+            "public page",
+            "findability"
+          ]
         }
       ],
       "cases": [
@@ -184,7 +326,9 @@
           "mode": "negative",
           "prompt": "Grade this public page for findability, first-screen clarity, CTA strength, and A-F visibility.",
           "expected": "suede-visibility-grader",
-          "forbidden": ["suede-design"]
+          "forbidden": [
+            "suede-design"
+          ]
         },
         {
           "id": "design-ambiguous-fallback",
@@ -209,7 +353,10 @@
           "mode": "negative",
           "prompt": "Build this interface from the selected design and supplied screenshot using our existing tokens.",
           "expected": "suede-design",
-          "forbidden": ["suede-component-lab", "suede-interface-explain"]
+          "forbidden": [
+            "suede-component-lab",
+            "suede-interface-explain"
+          ]
         },
         {
           "id": "component-workbench-positive",
@@ -222,7 +369,10 @@
           "mode": "negative",
           "prompt": "I need a component lab with stress fixtures for a reusable button family. Keep production behavior untouched.",
           "expected": "suede-component-lab",
-          "forbidden": ["suede-design", "suede-interface-explain"]
+          "forbidden": [
+            "suede-design",
+            "suede-interface-explain"
+          ]
         },
         {
           "id": "component-preview-ambiguous",
@@ -241,7 +391,10 @@
           "mode": "negative",
           "prompt": "I want a source-backed explanation of how this interface works. Leave every application file unchanged.",
           "expected": "suede-interface-explain",
-          "forbidden": ["suede-design", "suede-component-lab"]
+          "forbidden": [
+            "suede-design",
+            "suede-component-lab"
+          ]
         },
         {
           "id": "interaction-explain-ambiguous",
@@ -254,7 +407,10 @@
           "mode": "negative",
           "prompt": "Review this interface for task success and conversion with a whole-flow review. Do not rebuild it.",
           "expected": "suede-design",
-          "forbidden": ["suede-interface-explain", "suede-component-lab"]
+          "forbidden": [
+            "suede-interface-explain",
+            "suede-component-lab"
+          ]
         },
         {
           "id": "design-guides-positive",
@@ -267,14 +423,20 @@
           "mode": "negative",
           "prompt": "Apply the Material 3 layout grid to our settings screen.",
           "expected": "suede-design-guides",
-          "forbidden": ["suede-design", "suede-unslop-ui", "suede-component-lab"]
+          "forbidden": [
+            "suede-design",
+            "suede-unslop-ui",
+            "suede-component-lab"
+          ]
         },
         {
           "id": "design-review-negative-guides",
           "mode": "negative",
           "prompt": "Do a whole-flow review of checkout, including the breakpoints. Keep it read-only.",
           "expected": "suede-design",
-          "forbidden": ["suede-design-guides"]
+          "forbidden": [
+            "suede-design-guides"
+          ]
         },
         {
           "id": "unslop-ui-positive",
@@ -287,7 +449,11 @@
           "mode": "negative",
           "prompt": "Declutter this vibe-coded settings screen without changing our brand.",
           "expected": "suede-unslop-ui",
-          "forbidden": ["suede-design", "suede-component-lab", "suede-interface-explain"]
+          "forbidden": [
+            "suede-design",
+            "suede-component-lab",
+            "suede-interface-explain"
+          ]
         },
         {
           "id": "animation-tools-positive",
@@ -300,7 +466,11 @@
           "mode": "negative",
           "prompt": "Add a page transition and an exit transition for the toast. Keep our colors and type as they are.",
           "expected": "suede-animation-tools",
-          "forbidden": ["suede-design", "suede-component-lab", "suede-interface-explain"]
+          "forbidden": [
+            "suede-design",
+            "suede-component-lab",
+            "suede-interface-explain"
+          ]
         },
         {
           "id": "design-component-ambiguous-fallback",
@@ -312,20 +482,58 @@
     },
     {
       "id": "rights-audit-passport",
-      "skills": ["suede-release-linter", "suede-rights-passport"],
+      "skills": [
+        "suede-release-linter",
+        "suede-rights-passport"
+      ],
       "fallback": "suede-rights-passport",
       "routes": [
         {
           "skill": "suede-release-linter",
-          "positive": ["lint", "release folder", "release readiness", "readiness score", "delivery rejection", "missing files"],
-          "negative": ["rights gaps", "ownership gaps", "package the project", "transfer handoff", "rights passport"],
-          "metadataMustContain": ["release folder", "metadata"]
+          "positive": [
+            "lint",
+            "release folder",
+            "release readiness",
+            "readiness score",
+            "delivery rejection",
+            "missing files"
+          ],
+          "negative": [
+            "rights gaps",
+            "ownership gaps",
+            "package the project",
+            "transfer handoff",
+            "rights passport"
+          ],
+          "metadataMustContain": [
+            "release folder",
+            "metadata"
+          ]
         },
         {
           "skill": "suede-rights-passport",
-          "positive": ["audit", "find rights gaps", "ownership gaps", "split readiness", "samples", "before licensing", "package the project", "transfer handoff", "rights passport", "bundle the files"],
-          "negative": ["lint", "release folder", "readiness score"],
-          "metadataMustContain": ["rights gaps", "package", "handoff"]
+          "positive": [
+            "audit",
+            "find rights gaps",
+            "ownership gaps",
+            "split readiness",
+            "samples",
+            "before licensing",
+            "package the project",
+            "transfer handoff",
+            "rights passport",
+            "bundle the files"
+          ],
+          "negative": [
+            "lint",
+            "release folder",
+            "readiness score"
+          ],
+          "metadataMustContain": [
+            "rights gaps",
+            "package",
+            "handoff"
+          ]
         }
       ],
       "cases": [
@@ -346,7 +554,9 @@
           "mode": "negative",
           "prompt": "Lint this release folder and give me a readiness score before distribution.",
           "expected": "suede-release-linter",
-          "forbidden": ["suede-rights-passport"]
+          "forbidden": [
+            "suede-rights-passport"
+          ]
         },
         {
           "id": "rights-ambiguous-audit-first",
@@ -357,67 +567,72 @@
       ]
     },
     {
-      "id": "android-ios",
-      "skills": ["android-app-factory", "site-to-ios-app"],
-      "fallback": "clarify",
-      "routes": [
-        {
-          "skill": "android-app-factory",
-          "positive": ["android", "kotlin", "jetpack compose", "play store", "google play"],
-          "negative": ["ios", "app store", "iphone", "ipad"],
-          "metadataMustContain": ["android", "kotlin"]
-        },
-        {
-          "skill": "site-to-ios-app",
-          "positive": ["ios", "app store", "iphone", "ipad", "website into an ios app"],
-          "negative": ["android", "kotlin", "play store", "google play"],
-          "metadataMustContain": ["website", "ios"]
-        }
-      ],
-      "cases": [
-        {
-          "id": "android-positive",
-          "mode": "positive",
-          "prompt": "Build a native Android app in Kotlin with Jetpack Compose and prepare its Play Store release.",
-          "expected": "android-app-factory"
-        },
-        {
-          "id": "ios-negative-android",
-          "mode": "negative",
-          "prompt": "Convert this existing website into an iOS app and prepare it for App Store review.",
-          "expected": "site-to-ios-app",
-          "forbidden": ["android-app-factory"]
-        },
-        {
-          "id": "mobile-platform-ambiguous",
-          "mode": "ambiguous",
-          "prompt": "Turn this product into a native mobile app.",
-          "expected": "clarify"
-        }
-      ]
-    },
-    {
       "id": "clip-social-video",
-      "skills": ["suede-clip-to-guide", "suede-social", "suede-video"],
+      "skills": [
+        "suede-clip-to-guide",
+        "suede-social",
+        "suede-video"
+      ],
       "fallback": "suede-social",
       "routes": [
         {
           "skill": "suede-clip-to-guide",
-          "positive": ["clip to guide", "video plus guide", "short to long", "x article", "article bridge"],
-          "negative": ["social calendar", "content calendar", "edit footage", "color grade", "export video"],
-          "metadataMustContain": ["short to long", "guide"]
+          "positive": [
+            "clip to guide",
+            "video plus guide",
+            "short to long",
+            "x article",
+            "article bridge"
+          ],
+          "negative": [
+            "social calendar",
+            "content calendar",
+            "edit footage",
+            "color grade",
+            "export video"
+          ],
+          "metadataMustContain": [
+            "short to long",
+            "guide"
+          ]
         },
         {
           "skill": "suede-social",
-          "positive": ["social calendar", "content calendar", "platform mix", "social strategy", "listening"],
-          "negative": ["clip to guide", "video plus guide", "edit footage"],
-          "metadataMustContain": ["social", "calendars"]
+          "positive": [
+            "social calendar",
+            "content calendar",
+            "platform mix",
+            "social strategy",
+            "listening"
+          ],
+          "negative": [
+            "clip to guide",
+            "video plus guide",
+            "edit footage"
+          ],
+          "metadataMustContain": [
+            "social",
+            "calendars"
+          ]
         },
         {
           "skill": "suede-video",
-          "positive": ["edit footage", "color grade", "animated captions", "export video", "full video production"],
-          "negative": ["social calendar", "clip to guide", "video plus guide"],
-          "metadataMustContain": ["video", "production"]
+          "positive": [
+            "edit footage",
+            "color grade",
+            "animated captions",
+            "export video",
+            "full video production"
+          ],
+          "negative": [
+            "social calendar",
+            "clip to guide",
+            "video plus guide"
+          ],
+          "metadataMustContain": [
+            "video",
+            "production"
+          ]
         }
       ],
       "cases": [
@@ -432,14 +647,19 @@
           "mode": "negative",
           "prompt": "Plan a 30-day social calendar and platform mix for our founder account.",
           "expected": "suede-social",
-          "forbidden": ["suede-clip-to-guide"]
+          "forbidden": [
+            "suede-clip-to-guide"
+          ]
         },
         {
           "id": "video-production-negative-clip",
           "mode": "negative",
           "prompt": "Edit footage, color grade it, add animated captions, and export video for Reels.",
           "expected": "suede-video",
-          "forbidden": ["suede-clip-to-guide", "suede-social"]
+          "forbidden": [
+            "suede-clip-to-guide",
+            "suede-social"
+          ]
         },
         {
           "id": "social-video-ambiguous-fallback",
@@ -451,20 +671,57 @@
     },
     {
       "id": "social-instagram",
-      "skills": ["suede-social", "suede-newsroom"],
+      "skills": [
+        "suede-social",
+        "suede-newsroom"
+      ],
       "fallback": "suede-social",
       "routes": [
         {
           "skill": "suede-social",
-          "positive": ["social media", "multi platform", "cross platform", "linkedin", "twitter", "organic social", "instagram", "reels", "last 30 posts", "views to sales", "daily instagram"],
-          "negative": ["editorial pipeline", "content team"],
-          "metadataMustContain": ["platform", "social"]
+          "positive": [
+            "social media",
+            "multi platform",
+            "cross platform",
+            "linkedin",
+            "twitter",
+            "organic social",
+            "instagram",
+            "reels",
+            "last 30 posts",
+            "views to sales",
+            "daily instagram"
+          ],
+          "negative": [
+            "editorial pipeline",
+            "content team"
+          ],
+          "metadataMustContain": [
+            "platform",
+            "social"
+          ]
         },
         {
           "skill": "suede-newsroom",
-          "positive": ["editorial pipeline", "content team", "media company", "sound like the same", "week of distribution", "different argument"],
-          "negative": ["calendar", "cadence", "reels", "listening", "posting schedule"],
-          "metadataMustContain": ["editorial pipeline", "content team"]
+          "positive": [
+            "editorial pipeline",
+            "content team",
+            "media company",
+            "sound like the same",
+            "week of distribution",
+            "different argument"
+          ],
+          "negative": [
+            "calendar",
+            "cadence",
+            "reels",
+            "listening",
+            "posting schedule"
+          ],
+          "metadataMustContain": [
+            "editorial pipeline",
+            "content team"
+          ]
         }
       ],
       "cases": [
@@ -473,14 +730,18 @@
           "mode": "positive",
           "prompt": "Analyze the last 30 posts and Reels on our Instagram account, then map views to sales.",
           "expected": "suede-social",
-          "forbidden": ["suede-newsroom"]
+          "forbidden": [
+            "suede-newsroom"
+          ]
         },
         {
           "id": "social-negative-instagram",
           "mode": "negative",
           "prompt": "Plan one cross-platform calendar for LinkedIn, Twitter, and Instagram.",
           "expected": "suede-social",
-          "forbidden": ["suede-newsroom"]
+          "forbidden": [
+            "suede-newsroom"
+          ]
         },
         {
           "id": "social-ambiguous-fallback",
@@ -499,7 +760,9 @@
           "mode": "negative",
           "prompt": "Build our cross platform posting calendar for LinkedIn and Twitter.",
           "expected": "suede-social",
-          "forbidden": ["suede-newsroom"]
+          "forbidden": [
+            "suede-newsroom"
+          ]
         }
       ]
     },
@@ -1062,26 +1325,73 @@
     },
     {
       "id": "writing-surfaces",
-      "skills": ["suede-copy", "suede-deslop", "suede-ship-copy"],
+      "skills": [
+        "suede-copy",
+        "suede-deslop",
+        "suede-ship-copy"
+      ],
       "fallback": "clarify",
       "routes": [
         {
           "skill": "suede-copy",
-          "positive": ["conversion copy", "landing sections", "microcopy", "public explainers", "product listings", "sharper", "agents md"],
-          "negative": ["publish readiness", "adversarial refutation", "research lenses", "ai tells", "findings only slop"],
-          "metadataMustContain": ["conversion copy"]
+          "positive": [
+            "conversion copy",
+            "landing sections",
+            "microcopy",
+            "public explainers",
+            "product listings",
+            "sharper",
+            "agents md"
+          ],
+          "negative": [
+            "publish readiness",
+            "adversarial refutation",
+            "research lenses",
+            "ai tells",
+            "findings only slop"
+          ],
+          "metadataMustContain": [
+            "conversion copy"
+          ]
         },
         {
           "skill": "suede-deslop",
-          "positive": ["ai tells", "deslop", "slop audit", "findings only slop", "anti slop", "finished prose"],
-          "negative": ["conversion copy", "publish readiness", "research lenses", "public explainers"],
-          "metadataMustContain": ["finished prose"]
+          "positive": [
+            "ai tells",
+            "deslop",
+            "slop audit",
+            "findings only slop",
+            "anti slop",
+            "finished prose"
+          ],
+          "negative": [
+            "conversion copy",
+            "publish readiness",
+            "research lenses",
+            "public explainers"
+          ],
+          "metadataMustContain": [
+            "finished prose"
+          ]
         },
         {
           "skill": "suede-ship-copy",
-          "positive": ["publish readiness", "adversarial refutation", "research lenses", "high stakes"],
-          "negative": ["conversion copy", "microcopy", "public explainers", "product listings", "ai tells"],
-          "metadataMustContain": ["publish readiness"]
+          "positive": [
+            "publish readiness",
+            "adversarial refutation",
+            "research lenses",
+            "high stakes"
+          ],
+          "negative": [
+            "conversion copy",
+            "microcopy",
+            "public explainers",
+            "product listings",
+            "ai tells"
+          ],
+          "metadataMustContain": [
+            "publish readiness"
+          ]
         }
       ],
       "cases": [
@@ -1102,14 +1412,19 @@
           "mode": "negative",
           "prompt": "Run the research lenses and adversarial refutation to a publish readiness gate for this high stakes page.",
           "expected": "suede-ship-copy",
-          "forbidden": ["suede-copy"]
+          "forbidden": [
+            "suede-copy"
+          ]
         },
         {
           "id": "deslop-negative",
           "mode": "negative",
           "prompt": "Strip the AI tells from this finished prose and give me a findings only slop audit.",
           "expected": "suede-deslop",
-          "forbidden": ["suede-copy", "suede-ship-copy"]
+          "forbidden": [
+            "suede-copy",
+            "suede-ship-copy"
+          ]
         },
         {
           "id": "writing-ambiguous-fallback",
@@ -1120,95 +1435,11 @@
       ]
     },
     {
-      "id": "activation",
-      "skills": [
-        "suede-onboarding",
-        "suede-churn-prevention"
-      ],
-      "fallback": "clarify",
-      "routes": [
-        {
-          "skill": "suede-onboarding",
-          "positive": [
-            "account creation",
-            "registration",
-            "field friction",
-            "progressive profiling",
-            "trial start",
-            "first value",
-            "empty states",
-            "setup checklists",
-            "activation milestones",
-            "time to value"
-          ],
-          "negative": [
-            "cancel flows",
-            "win back"
-          ],
-          "metadataMustContain": [
-            "time to value"
-          ]
-        },
-        {
-          "skill": "suede-churn-prevention",
-          "positive": [
-            "cancel flows",
-            "win back",
-            "save offers",
-            "failed payment",
-            "pause paths"
-          ],
-          "negative": [
-            "account creation",
-            "registration",
-            "first value",
-            "empty states"
-          ],
-          "metadataMustContain": [
-            "failed payment recovery"
-          ]
-        }
-      ],
-      "cases": [
-        {
-          "id": "onboarding-signup-positive",
-          "mode": "positive",
-          "prompt": "Audit account creation and registration for field friction and progressive profiling.",
-          "expected": "suede-onboarding"
-        },
-        {
-          "id": "onboarding-negative",
-          "mode": "negative",
-          "prompt": "Users never reach first value — design empty states, setup checklists, and time to value.",
-          "expected": "suede-onboarding",
-          "forbidden": [
-            "suede-churn-prevention"
-          ]
-        },
-        {
-          "id": "churn-negative",
-          "mode": "negative",
-          "prompt": "Design cancel flows, pause paths, save offers, and failed payment recovery.",
-          "expected": "suede-churn-prevention",
-          "forbidden": [
-            "suede-onboarding"
-          ]
-        },
-        {
-          "id": "activation-ambiguous-fallback",
-          "mode": "ambiguous",
-          "prompt": "Improve activation.",
-          "expected": "clarify"
-        }
-      ]
-    },
-    {
       "id": "ship-release",
       "skills": [
         "suede-graph-flo-xr",
         "suede-code",
         "suede-ci-gate",
-        "suede-launch-packaging",
         "suede-release-linter"
       ],
       "fallback": "clarify",
@@ -1273,25 +1504,6 @@
           ],
           "metadataMustContain": [
             "branch protection"
-          ]
-        },
-        {
-          "skill": "suede-launch-packaging",
-          "positive": [
-            "install commands",
-            "handoff notes",
-            "proof links",
-            "release copy"
-          ],
-          "negative": [
-            "shipping dag",
-            "branch protection",
-            "release folders",
-            "stems",
-            "lyrics"
-          ],
-          "metadataMustContain": [
-            "handoff notes"
           ]
         },
         {
@@ -1369,18 +1581,7 @@
           "prompt": "Audit the release folders: stems, artwork, lyrics, and rights blockers.",
           "expected": "suede-release-linter",
           "forbidden": [
-            "suede-launch-packaging",
             "suede-graph-flo-xr"
-          ]
-        },
-        {
-          "id": "launch-packaging-negative",
-          "mode": "negative",
-          "prompt": "Write install commands, proof links, release copy, and handoff notes.",
-          "expected": "suede-launch-packaging",
-          "forbidden": [
-            "suede-release-linter",
-            "suede-ci-gate"
           ]
         },
         {
@@ -1389,8 +1590,7 @@
           "prompt": "Run the shipping dag with a lane plan, integration gate, and release verification.",
           "expected": "suede-graph-flo-xr",
           "forbidden": [
-            "suede-ci-gate",
-            "suede-launch-packaging"
+            "suede-ci-gate"
           ]
         },
         {

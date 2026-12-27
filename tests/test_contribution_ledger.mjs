@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import test from "node:test";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const SCRIPT = path.join(ROOT, "skills", "suede-agent-teams", "scripts", "contribution-ledger.mjs");
+const SCRIPT = path.join(ROOT, "scripts", "contribution-ledger.mjs");
 
 function workspace(t) {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), "suede-contributions-"));

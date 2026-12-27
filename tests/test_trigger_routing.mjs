@@ -55,6 +55,11 @@ test("retired orchestration skills stay out of the routing contract and plugin s
     "suede-signup",
     "amazon-returns-recovery",
     "subscription-recovery",
+    "site-to-ios-app",
+    "suede-agent-teams",
+    "suede-churn-prevention",
+    "suede-launch-packaging",
+
   ];
   const contract = loadContract();
   for (const group of contract.groups) {
@@ -63,11 +68,6 @@ test("retired orchestration skills stay out of the routing contract and plugin s
       assert.ok(!group.routes.some(({ skill }) => skill === name), `${group.id} still routes ${name}`);
     }
   }
-
-  const orchestration = contract.groups.find(({ id }) => id === "teams-workflow");
-  assert.ok(orchestration);
-  assert.ok(orchestration.skills.includes("suede-agent-teams"));
-  assert.ok(orchestration.skills.includes("suede-workflow-skills"));
 
   const marketplace = JSON.parse(
     fs.readFileSync(path.join(ROOT, ".claude-plugin", "marketplace.json"), "utf8")

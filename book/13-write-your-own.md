@@ -100,8 +100,7 @@ full, or purely enumerative should live in `references/` and get named from the
 body. `suede-deslop` keeps a 226-line kill list in
 `skills/suede-deslop/references/kill-list.md` rather than inline, because the
 agent needs the method every run and the exhaustive phrase list only when it is
-actually scanning. `suede-agent-teams` does the same with
-`references/public-contribution-program.md` and keeps
+actually scanning. The repository keeps
 `scripts/contribution-ledger.mjs` as executable rather than as prose describing
 what the script would do.
 

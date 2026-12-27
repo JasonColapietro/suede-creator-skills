@@ -233,8 +233,8 @@ Skills for SQL, databases, vector stores, analytics and data pipelines. Several 
 
 [Repository](https://github.com/JasonColapietro/suede-creator-skills) · Publisher: [JasonColapietro](https://github.com/JasonColapietro) · [Suede listing](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/)
 
-- **97/100 · A** · [Suede Analytics Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-analytics/SKILL.md): Suede Analytics Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-analytics)
-- **97/100 · A** · [Suede Revenue Operations Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-revops/SKILL.md): Define lifecycle stages, fit and engagement scores, MQL/SQL handoffs, routing SLAs, pipeline hygiene, CRM automation, deal-desk tiers, and dashboard metrics. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-revops)
+- **97/100 · A** · [Suede Analytics Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/retire-four-public-skills/skills/suede-analytics/SKILL.md): Suede Analytics Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-analytics)
+- **97/100 · A** · [Suede Revenue Operations Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/retire-four-public-skills/skills/suede-revops/SKILL.md): Define lifecycle stages, fit and engagement scores, MQL/SQL handoffs, routing SLAs, pipeline hygiene, CRM automation, deal-desk tiers, and dashboard metrics. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-revops)
 
 <a id="jeffallan--claude-skills"></a>
 
