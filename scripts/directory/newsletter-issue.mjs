@@ -80,7 +80,8 @@ export function buildIssue({ index, feed, breakout, playbook, date, firstIssue =
   const hero = breakout.repos[0];
 
   const job = (j) => {
-    const hits = third.filter((s) => (s.topics || []).some((t) => j.topics.includes(t)));
+    const name = j.match ? new RegExp(j.match, 'i') : null;
+    const hits = third.filter((s) => (s.topics || []).some((t) => j.topics.includes(t)) && (!name || name.test(s.name)));
     const best = j.no_skill ? null : (j.pin && byId.get(j.pin)) || hits.filter((s) => installs(s) >= 500).sort((a, b) => b.score - a.score || installs(b) - installs(a))[0];
     const popular = j.no_skill ? null : [...hits].sort((a, b) => installs(b) - installs(a))[0];
     const warn = (s) => (s && /restricted/.test(s.lane) ? ' ⚠️' : '');

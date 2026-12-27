@@ -452,3 +452,9 @@ test('the newsletter links Agent Studio at suedeai.app, never agents.suedeai.ai'
   assert.equal(readJson('directory/growth/newsletter-playbook.json').studio, 'https://suedeai.app');
   assert.doesNotMatch(read('directory/growth/issues/2026-12-13.md'), /agents\.suedeai\.ai/);
 });
+
+test('the SEO row of the stack table picks a skill named for search, not a writing skill tagged SEO', () => {
+  const row = issue.split('\n').find((l) => l.startsWith('- **SEO and AI search:**'));
+  assert.match(row.split(', most used')[0], /\[(seo|aeo|geo|serp|schema|search|sitemap|keyword|rank)[\w-]*\]|\[[\w-]*-(seo|aeo|geo|serp|schema|search|sitemap|keyword|rank)[\w-]*\]/);
+  assert.doesNotMatch(row, /ghostwriting/);
+});
