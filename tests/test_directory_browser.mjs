@@ -166,8 +166,8 @@ try {
   await fallback.locator('.nav-disclosure > summary').click();
   assert.ok(await fallback.getByRole('navigation', { name: 'Jump to a catalog specialty' }).isVisible());
   assert.ok(await fallback.getByRole('searchbox', { name: 'Filter', exact: true }).isHidden());
-  await fallback.locator('.premium-install > summary').click();
-  assert.ok(await fallback.locator('.premium-install').getByText('codex plugin add suede-skills@suede-codex', { exact: true }).isVisible());
+  // Installing everything needs no disclosure and no script.
+  assert.ok(await fallback.locator('#install-all code').filter({ hasText: 'codex plugin add suede-skills@suede-codex' }).isVisible());
   await noJs.close();
   await page.route('**/search-index.json', (route) => route.abort());
   await page.goto(base + '/directory/');
@@ -216,10 +216,20 @@ try {
   await page.getByRole('searchbox', { name: 'Filter', exact: true }).fill('zzno-skill-matches-zz');
   await page.locator('.filter-empty').waitFor({ state: 'visible' });
   await page.getByRole('searchbox', { name: 'Filter', exact: true }).fill('');
-  await page.locator('.premium-install > summary').click();
-  const installCopy = page.getByRole('button', { name: 'Copy install commands', exact: true });
-  assert.ok(await installCopy.isVisible());
-  assert.ok((await page.locator('.premium-install').textContent()).includes('codex plugin add suede-skills@suede-codex'));
+  await page.evaluate(() => {
+    globalThis.catalogCopiedText = '';
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: {
+      writeText: async text => { globalThis.catalogCopiedText = text; }
+    } });
+  });
+  for (const [agent, command] of [
+    ['Claude Code', 'claude plugin marketplace add JasonColapietro/suede-creator-skills && claude plugin install suede-skills@suede'],
+    ['Codex', 'codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main && codex plugin add suede-skills@suede-codex'],
+    ['skills CLI', 'npx skills add JasonColapietro/suede-creator-skills --all'],
+  ]) {
+    await page.getByRole('button', { name: `Copy the ${agent} install command`, exact: true }).click();
+    assert.equal(await page.evaluate(() => globalThis.catalogCopiedText), command);
+  }
   await page.screenshot({ path: path.join(output, '06-skills-catalog-mobile.png') });
   await noOverflow();
 
