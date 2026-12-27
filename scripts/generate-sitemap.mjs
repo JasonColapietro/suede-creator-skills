@@ -76,7 +76,6 @@ const FLAGSHIP_SKILLS = [
   "suede-design",
   "suede-visibility-grader",
   "suede-ai-eval",
-  "suede-agent-teams",
   "suede-rights-passport",
   "suede-release-linter",
   "suede-code",

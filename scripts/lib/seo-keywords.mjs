@@ -260,15 +260,6 @@ export const SEO_KEYWORDS = {
     "android app development with ai",
     "Suede Skills",
   ],
-  "skills/site-to-ios-app.html": [
-    "site to ios app",
-    "convert a website to an ios app",
-    "convert website to ios app",
-    "app store guideline 4.2",
-    "capacitor ios app",
-    "swiftui",
-    "Suede Skills",
-  ],
   "skills/suede-ab-testing.html": [
     "a/b testing",
     "a/b test sample size",
@@ -290,13 +281,6 @@ export const SEO_KEYWORDS = {
     "negative keywords",
     "ad budget pacing",
     "break-even roas",
-    "Suede Skills",
-  ],
-  "skills/suede-agent-teams.html": [
-    "agent teams",
-    "agent quality gates",
-    "rollback plan",
-    "feature flags",
     "Suede Skills",
   ],
   "skills/suede-ai-eval.html": [
@@ -355,14 +339,6 @@ export const SEO_KEYWORDS = {
     "artist rollout plan",
     "release rollout calendar",
     "fan engagement",
-    "Suede Skills",
-  ],
-  "skills/suede-churn-prevention.html": [
-    "churn prevention",
-    "dunning emails",
-    "failed payment recovery",
-    "cancel flow",
-    "subscription retention",
     "Suede Skills",
   ],
   "skills/suede-ci-gate.html": [
@@ -569,14 +545,6 @@ export const SEO_KEYWORDS = {
     "influencer pitch",
     "creator partnerships",
     "collab proposal",
-    "Suede Skills",
-  ],
-  "skills/suede-launch-packaging.html": [
-    "launch packaging",
-    "install verification",
-    "README launch",
-    "MCP setup",
-    "public release QA",
     "Suede Skills",
   ],
   "skills/suede-lead-magnets.html": [

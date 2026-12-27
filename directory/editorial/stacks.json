@@ -265,8 +265,8 @@
       ],
       "task": "building agents and MCP servers",
       "suede": {
-        "skill": "suede-agent-teams",
-        "pitch": "Splits work across agents in lanes with exclusive file ownership, collision checks, worktrees, rollback plans and evidence handoffs."
+        "skill": "suede-ai-eval",
+        "pitch": "Test an agent with realistic inputs, expected behavior and repeatable checks before rollout."
       },
       "date_published": "2026-11-02",
       "date_modified": "2026-11-02",

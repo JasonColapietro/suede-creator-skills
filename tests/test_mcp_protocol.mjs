@@ -330,7 +330,7 @@ test("search ranks skills by task intent and refuses to guess", async () => {
     const matches = churn.result.structuredContent.matches;
     assert.ok(matches.length <= 3);
     assert.ok(
-      matches.some((match) => match.name === "suede-churn-prevention"),
+      matches.every((match) => match.name !== "suede-churn-prevention"),
       `churn query routed to ${matches.map((match) => match.name).join(", ")}`
     );
     assert.ok(matches.every((match) => typeof match.score === "number" && match.score > 0));
@@ -362,7 +362,6 @@ test("search ranks skills by task intent and refuses to guess", async () => {
 // collapse is not.
 const ROUTING_EVAL = [
   ["my landing page is not converting", "suede-site-alchemy"],
-  ["reduce churn when subscribers cancel", "suede-churn-prevention"],
   ["review a pull request diff for security bugs", "suede-code"],
   ["write a cold outbound email sequence", "suede-cold-email"],
   ["my app store listing needs better keywords", "suede-aso"],
@@ -372,7 +371,6 @@ const ROUTING_EVAL = [
   ["plan an A/B test on the signup flow", "suede-ab-testing"],
   ["audit my site for search visibility", "suede-seo-audit"],
   ["package a song for sync licensing pitches", "suede-sync-packaging"],
-  ["build an iOS app from my website", "site-to-ios-app"],
   ["find the rights gaps before I hand off a release", "suede-rights-passport"],
   ["design evals that catch model regressions", "suede-ai-eval"],
   ["grow my instagram account", "suede-social"],
@@ -836,7 +834,7 @@ test("workflow planner orders matching skills by phase", async () => {
 
     const ios = await session.request("tools/call", { name: "plan_suede_workflow", arguments: { goal: "launch my iOS app and get downloads" } });
     const iosNames = ios.result.structuredContent.steps.map((step) => step.name);
-    assert.ok(iosNames.includes("site-to-ios-app") && iosNames.includes("suede-aso"), iosNames.join(", "));
+    assert.ok(!iosNames.includes("site-to-ios-app") && iosNames.includes("suede-aso"), iosNames.join(", "));
     assert.ok(!iosNames.includes("android-app-factory"), `iOS plan pulled in Android: ${iosNames.join(", ")}`);
 
     const nothing = await session.request("tools/call", { name: "plan_suede_workflow", arguments: { goal: "zzzqqq" } });

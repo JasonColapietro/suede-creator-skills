@@ -5,7 +5,7 @@
 By Jason Colapietro, Suede
 
 Companion to [suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills),
-an 88-skill open-source pack for Claude Code and OpenAI Codex.
+an 84-skill open-source pack for Claude Code and OpenAI Codex.
 
 The `suede-graph-flo-xr` workflow discussed in this book adapts BSD-licensed
 code. Its copyright and license notice is in `NOTICE.md`.
@@ -22,7 +22,7 @@ writing the procedure down once, in a form an agent could run, and never
 re-explaining it.
 
 That is what a skill is. A folder, a markdown file, a procedure with a defined
-output. Eighty-eight public skills, readable before you install them and editable
+output. Eighty-four public skills, readable before you install them and editable
 after.
 
 This book is the reasoning underneath. Half of it is how the machinery works:
@@ -63,7 +63,7 @@ the operating rules the book keeps returning to, collected in one page.
 
 **Progressive disclosure.** An agent reads every skill's description and almost
 none of their bodies. The description is the router. The body is the payload,
-loaded only on a match. This is why a pack can grow to eighty-eight skills
+loaded only on a match. This is why a pack can grow to eighty-four skills
 without drowning the context window, and why a badly written description is a
 broken feature rather than a cosmetic one.
 
@@ -94,7 +94,7 @@ else, the file to check is
 
 ## License and credit
 
-Original work in the pack is MIT licensed. Thirty-eight of the pack's skills, most of
+Original work in the pack is MIT licensed. Thirty-seven of the pack's skills, most of
 them in marketing and growth, are adapted from MIT-licensed source material,
 `suede-influencer-outreach` adapts an MIT-licensed skill from partnerships-skills,
 and the `suede-graph-flo-xr` workflow adapts BSD-licensed code that ships with
@@ -178,7 +178,7 @@ not reusable across a hundred tasks.
 Mechanically, a skill is boring, which is the best thing about it.
 
 It is a folder with a `SKILL.md` file inside. In this repo they live at
-`skills/<name>/SKILL.md`, 88 of them, under documented open-source licenses. The file opens with YAML
+`skills/<name>/SKILL.md`, 84 of them, under documented open-source licenses. The file opens with YAML
 frontmatter carrying a `name` and a `description`. Everything after the closing
 `---` is the body: the procedure the agent reads when the skill fires.
 
@@ -203,14 +203,14 @@ phrases with replacements, ten formulaic structures with their fixes, and a
 is clever. All of it is written down, which means it runs the same way on a
 Tuesday afternoon as it does at midnight.
 
-## Progressive disclosure, or why 88 skills fit
+## Progressive disclosure, or why 84 skills fit
 
-Here is the objection that arrives immediately. The 88 `SKILL.md` files in this
-repo total 1,081,032 bytes. Loading all of them into every conversation would
+Here is the objection that arrives immediately. The 84 `SKILL.md` files in this
+repo total 1,026,835 bytes. Loading all of them into every conversation would
 crowd out the thing you actually came to do.
 
 They are not all loaded. Only the frontmatter descriptions stay resident, and
-all 88 descriptions together come to 38,296 bytes. That is roughly a
+all 84 descriptions together come to 36,715 bytes. That is roughly a
 twenty-eighth of the corpus. The agent holds a catalog of what exists and reads
 a body only when a description matches the task in front of it.
 
@@ -218,7 +218,7 @@ This is progressive disclosure, and it changes what a description is for. The
 description is not marketing copy for the skill. It is the router. It carries
 the entire burden of deciding whether 400 lines of procedure load or stay on
 disk. Chapter 2 takes that apart in detail, including the `NOT FOR:` convention
-that 88 of the 88 descriptions in this repo use to push work toward a better
+that 84 of the 84 descriptions in this repo use to push work toward a better
 match.
 
 The consequence for you is direct: a skill you install and never trigger costs
@@ -323,12 +323,12 @@ Every `SKILL.md` in this repo opens the same way:
 ```yaml
 ---
 name: suede-code
-description: "Suede code review and A-F ship grade for a diff, PR, branch, or commit range: findings ranked P0-P3 with file:line evidence and a fix path, an A-F grade across seven lanes with Instant-F security triggers and surface grade caps, OWASP 2025 checks, a deploy-safety gate, a commit-dirt scan, and fix briefs. Three modes: full review and grade in one pass (default), findings only with no grade, and grade only with no findings list. Use when asked to review this, grade this, find the bugs before merge, security-check this, is this safe to ship, give it a letter, or should this merge. Runs only when explicitly invoked; never auto-fires on a diff, save, or commit. NOT FOR: making CI enforce the verdict on every merge (use suede-ci-gate); LLM, RAG, or agent behavior coverage (use suede-ai-eval); searching competing plans and building a multi-file change (use suede-graph-flo-xr); fixes that need coordinated parallel lanes (use suede-agent-teams)."
+description: "Suede code review and A-F ship grade for a diff, PR, branch, or commit range: findings ranked P0-P3 with file:line evidence and a fix path, an A-F grade across seven lanes with Instant-F security triggers and surface grade caps, OWASP 2025 checks, a deploy-safety gate, a commit-dirt scan, and fix briefs. Three modes: full review and grade in one pass (default), findings only with no grade, and grade only with no findings list. Use when asked to review this, grade this, find the bugs before merge, security-check this, is this safe to ship, give it a letter, or should this merge. Runs only when explicitly invoked; never auto-fires on a diff, save, or commit. NOT FOR: making CI enforce the verdict on every merge (use suede-ci-gate); LLM, RAG, or agent behavior coverage (use suede-ai-eval); searching competing plans and building a multi-file change (use suede-graph-flo-xr); fixes that need coordinated parallel lanes (use multi-agent coordination)."
 ---
 ```
 
-Across all 88 skills, the frontmatter carries `name` 88 times and `description`
-88 times. Eighty-eight of them add a `metadata` block with a version string, a
+Across all 84 skills, the frontmatter carries `name` 84 times and `description`
+84 times. Eighty-four of them add a `metadata` block with a version string, a
 convention the marketing and growth skills brought with them. Nothing else appears. The schema is small on
 purpose, because everything the frontmatter does happens before the body is
 read.
@@ -342,15 +342,15 @@ you.
 ## The description carries the routing burden
 
 The description is the only part of a skill that stays in the agent's context
-when the skill is not running. In this repo the 88 files total 1,081,032 bytes;
-the 88 descriptions together are 38,296. The agent holds the small number and
+when the skill is not running. In this repo the 84 files total 1,026,835 bytes;
+the 84 descriptions together are 36,715. The agent holds the small number and
 reaches for the large one only when a description matches.
 
 That makes the description a router, not a summary. It has to answer two
 questions well enough that an agent mid-task can decide in one pass: what does
 this produce, and when should it fire.
 
-Look at what `suede-code` does with 487 characters. "Suede code review and
+Look at what `suede-code` does with 494 characters. "Suede code review and
 A-F ship grade for a diff, PR, branch, or commit range" states the artifact. The
 next clauses name what comes back and the three modes, so a caller who only
 wants the letter knows it can ask for one. The trigger list catches the request
@@ -382,7 +382,7 @@ actually types ("strip AI tells", "deslop"), and then the boundary.
 
 ## The `NOT FOR:` convention
 
-Eighty-eight of the 88 descriptions in this repo end with a `NOT FOR:` clause,
+Eighty-four of the 84 descriptions in this repo end with a `NOT FOR:` clause,
 and it is the highest-leverage sentence in the file. That count is measured,
 not asserted: the validator checks this sentence against the files on every run.
 
@@ -506,15 +506,14 @@ cost nothing on an ordinary run.
 ## What lives beside the SKILL.md
 
 A skill folder can carry more than one file, and three subfolder conventions
-appear in this repo. `suede-agent-teams` uses all three.
+appear in this repo.
 
 `references/` holds material too long to keep in the body. `suede-deslop` keeps
 its 25-row table in `SKILL.md` and pushes the full sweep, forty-plus more
 phrases, to `references/kill-list.md`, loaded only when the text is going to
-press. `suede-agent-teams` keeps its 327-line public-contribution program the
-same way. This is progressive disclosure applied one level down.
+press. This is progressive disclosure applied one level down.
 
-`scripts/` holds executable work. `suede-agent-teams/scripts/contribution-ledger.mjs`
+`scripts/` holds executable work. The repository’s `scripts/contribution-ledger.mjs`
 is 1,286 lines of real code, because atomic issue leases are a thing a program
 should do deterministically rather than a thing an agent should be trusted to
 simulate.
@@ -629,7 +628,7 @@ regrettable answer to an unclear question.
 
 ## NOT FOR is the other half of the contract
 
-Forty-eight of the 88 public skills carry a `NOT FOR:` clause in their
+Forty-eight of the 84 public skills carry a `NOT FOR:` clause in their
 description. It always has the same shape: the condition under which a sibling
 wins, then the sibling's exact name in parentheses.
 
@@ -740,7 +739,7 @@ demonstrates itself by finding a real bug in the pack's release gate.
 
 ## A pack is a namespace
 
-Ten skills have forty-five possible pairwise collisions. Eighty-eight have more
+Ten skills have forty-five possible pairwise collisions. Eighty-four have more
 than two thousand six hundred. You cannot write your way out of that with better
 positive descriptions, because none of the descriptions are inaccurate. They are
 all true. Truth about what a skill does says nothing about whether it should
@@ -867,7 +866,7 @@ success was.
 ## One controller, and lanes that actually differ
 
 The skill selects exactly one controller. Broad work with multiple judgment,
-implementation, or verification lanes goes to `suede-agent-teams`. High-volume
+implementation, or verification lanes goes to multi-agent coordination. High-volume
 independent units that need worker briefs and review go to `suede-codex-fleet`.
 One contained outcome with no useful split goes to the smallest relevant
 specialist. If a batch is one lane inside a bigger release job, agent-teams stays
@@ -973,7 +972,7 @@ Four things, and they are boring, which is why they keep happening.
 
 **Two agents editing the same file.** The second write wins, or the merge
 produces a file that satisfies neither intent. The tell in a plan is the phrase
-"the lanes probably won't touch the same files." `suede-agent-teams` lists that
+"the lanes probably won't touch the same files." The lane checklist flags that
 sentence in its Red Flags section, with the correct response: probably is not a
 lane map.
 
@@ -986,7 +985,7 @@ it saw nothing wrong.
 **Someone's uncommitted WIP, destroyed.** A shared checkout usually has dirty
 files in it. An agent that runs a checkout, a stash, a reset, or a formatter
 across a dirty tree can remove work that exists nowhere else. This is the one
-irreversible item on the list. `suede-agent-teams` puts collision detection
+irreversible item on the list. The lane plan puts collision detection
 before any lane opens: run `git -C <repo> diff --name-only HEAD` for dirty
 files, `git -C <repo> status --short` for untracked ones, then flag a collision
 if any path appears in two lane scopes, or in the dirty list plus any lane
@@ -1007,7 +1006,7 @@ by making the collision impossible to express.
 
 File ownership is the primitive. Every lane gets an explicit list of files it may
 touch, written before any builder starts, and no builder opens a file outside its
-list. When two lanes want the same file, `suede-agent-teams` gives you three
+list. When two lanes want the same file, the lane plan gives you three
 resolutions and no fourth: independent changes get sequenced, with the second
 lane rebasing on the first lane's commit; overlapping changes get merged into one
 lane with one owner; a dirty file in a lane scope goes to the orchestrator, who
@@ -1026,12 +1025,12 @@ worktree, and its own documentation says the fix is a re-plan, not a retry. An
 orchestrator that retries a collision is just rolling the dice again.
 
 The third mechanism matters when the work is a queue rather than a plan. In the
-public contribution program that ships with `suede-agent-teams`, tasks come from
+public contribution example, tasks come from
 repository issues, and the duplicate-work gate is an atomic lease taken before
 any worktree exists:
 
 ```bash
-node skills/suede-agent-teams/scripts/contribution-ledger.mjs claim \
+node scripts/contribution-ledger.mjs claim \
   --ledger <control-dir>/contributions.json \
   --id <task-id> --worker <lane-id> --lease-minutes 45
 ```
@@ -1113,7 +1112,7 @@ taste is not a fleet job, it is one writer with context.
 Do not fan out one complex change across coupled files. If the files move
 together, they cannot be disjoint lanes, and forcing a split produces exactly the
 collision the lane map was supposed to prevent. That is the boundary between the
-two skills: `suede-agent-teams` coordinates multiple lanes on one complex change
+two approaches. A coordinator manages one complex change
 with gates and handoffs; the fleet exists for genuinely independent units.
 Anything with a shared manifest, a generated index, or a lockfile keeps one owner
 regardless of how many workers are running.
@@ -1152,8 +1151,7 @@ fleet and a very expensive way to generate material nobody will check.
 
 ## The stack, formally
 
-Three of the skills this chapter and the last keep circling, `suede-graph-flo-xr`,
-`suede-agent-teams`, and `suede-workflow-skills`, ship as a named group: the
+Two skills, `suede-graph-flo-xr` and `suede-workflow-skills`, form the
 Agentic Adderall Stack, sold with a straight face at `/cracked.html` on the docs site. The label
 is a joke. The contract underneath is not, and it is worth stating precisely
 because it demonstrates the pack's own discipline applied to itself.
@@ -1225,7 +1223,7 @@ support is a description of an action rather than an observation of a state.
 "The build should pass now." Should is not a verb that belongs in a status
 report.
 
-`suede-agent-teams` handles this with a status vocabulary that has no shortcuts:
+A coordinator handles this with a status vocabulary that has no shortcuts:
 `scoped`, `planned`, `executing`, `changed locally`, `verified locally`,
 `reviewed`, `committed`, `pushed`, `deployed`, `verified live`, `released`. The
 two adjacent pairs are where every optimistic report dies. Changed locally is not
@@ -1267,7 +1265,7 @@ Does not count:
 - A worker's self-assessment. `suede-codex-fleet` puts this precisely: worker
   self-checks are evidence, not verdicts. The reviewer still reads the file.
 
-The handoff checklist in `suede-agent-teams` encodes the same line. Verification
+The handoff checklist in multi-agent coordination encodes the same line. Verification
 means a screenshot URL, test output, curl response, or build log. It explicitly
 does not mean "it works." Commands are recorded with actual output or exit code,
 in order. A handoff missing a field is status `held`, not done, and the writer
@@ -1810,7 +1808,7 @@ Four things change in the artifact when you optimize for the second one.
 
 Claims carry sources. A page that says "faster than the alternatives" gives a
 model nothing to quote, because quoting it would be quoting an opinion with a
-confident font. A page that says "the pack ships 88 skill folders, MIT
+confident font. A page that says "the pack ships 84 skill folders, MIT
 licensed" and links the repo gives the model a fact with a provenance trail
 attached.
 
@@ -2005,8 +2003,7 @@ thing you shipped was a bookmark with an icon.
 
 ## The wrapper gate
 
-`site-to-ios-app` puts that failure at the front instead of the end. Its
-principle is stated before any command: turn a site into an iOS app only when
+Check native value before starting the build. The principle is simple. turn a site into an iOS app only when
 the app has native value, stable iOS behavior, and a release surface that is
 truthful. A raw web page in a frame is not enough for an App Store-quality
 product.
@@ -2100,7 +2097,7 @@ sentence that stops a release checklist from becoming a formality.
 
 ## Packaging is an artifact
 
-`suede-launch-packaging` handles the surface between finished work and a
+Release preparation handles the surface between finished work and a
 stranger. Its core principle: a release nobody can install is not a launch.
 Nothing is live until you fetched it yourself, and no install path ships until
 the exact command ran from a clean temporary directory.
@@ -2534,7 +2531,7 @@ and a meaningful fraction of those should never have been done. The urge to
 clean up a file is strongest while you are inside it and weakest when you are
 looking at your priorities. The second view is the more accurate one.
 
-`suede-agent-teams` builds this into its lane map: every lane declares the files
+A coordinator builds this into its lane map: every lane declares the files
 it owns, and no builder opens a file outside its assignment. That is scope
 discipline made structural, so it stops depending on anyone's restraint in the
 moment. When a lane genuinely needs a file it does not own, that surfaces as a
@@ -2671,7 +2668,7 @@ new situation. "We stopped using that pattern because it hides the error path
 and we shipped two silent failures" is a rule that generalizes to things that
 are not that pattern.
 
-Two habits make this concrete. The RFC format in `suede-agent-teams` requires an
+Two habits make this concrete. The RFC format in multi-agent coordination requires an
 Alternatives Considered section: two or three options with the reason each was
 not chosen. That requirement exists because the alternatives are the durable
 part of the document. Six months later nobody rereads the proposed solution, it
@@ -2818,8 +2815,7 @@ full, or purely enumerative should live in `references/` and get named from the
 body. `suede-deslop` keeps a 226-line kill list in
 `skills/suede-deslop/references/kill-list.md` rather than inline, because the
 agent needs the method every run and the exhaustive phrase list only when it is
-actually scanning. `suede-agent-teams` does the same with
-`references/public-contribution-program.md` and keeps
+actually scanning. The repository keeps
 `scripts/contribution-ledger.mjs` as executable rather than as prose describing
 what the script would do.
 
@@ -3056,7 +3052,7 @@ before this is rehearsal with a friendly judge.
 Things not to do in ninety days, each of which will eat the whole quarter if you
 let it.
 
-1. **Do not read all 88 skills.** You will use eight. Find those eight by
+1. **Do not read all 84 skills.** You will use eight. Find those eight by
    working, not by studying the catalog.
 2. **Do not build a personal framework in month one.** You have not earned the
    opinions yet. Frameworks written before the practice encode your current
@@ -3155,7 +3151,6 @@ describing the work in the words its description was written to catch.
 | Skill | Use it when |
 |---|---|
 | `suede-graph-flo-xr` | A multi-file repo change needs competing plans searched, scored, pruned, refuted, improved, and aggregated before only one selected plan mutates; light/standard/deep stop at 55/110/200 calls and production stays read-only |
-| `suede-agent-teams` | Complex work needs coordinated lanes with file ownership, collision checks, rollback plans, and an evidence-backed handoff |
 | `suede-workflow-skills` | You want the umbrella that loads the pack, or you are stalled and want one scored next move with a runnable prompt, not a menu |
 
 These three are also indexed together in the catalog as the Agentic Adderall
@@ -3231,8 +3226,6 @@ match, and the page must list exactly these three.
 
 | Skill | Use it when |
 |---|---|
-| `suede-launch-packaging` | Finished work needs a README, docs, install commands, proof links, QA, and release copy |
-| `site-to-ios-app` | A website, PWA, dashboard, or marketplace should become an App Store app, past the 4.2 wrapper gate |
 | `android-app-factory` | You want a native Kotlin and Compose app taken from idea to a signed staged Play rollout |
 | `suede-play-release` | You are uploading or promoting an Android build and want proof of what production is actually serving |
 | `suede-aso` | You need store keyword fields, titles, subtitles, descriptions, screenshots, and competitor listings |
@@ -3250,7 +3243,7 @@ Acquisition and outbound: `suede-ads`, `suede-ad-creative`, `suede-cold-email`,
 `suede-referrals`, `suede-influencer-outreach`.
 
 Monetization: `suede-pricing`, `suede-offers` (persuasion mechanics included),
-`suede-paywalls`, `suede-onboarding` (signup included), `suede-churn-prevention`,
+`suede-paywalls`, `suede-onboarding` (signup included),
 `suede-emails`.
 
 Measurement and operations: `suede-analytics`, `suede-attribution`,
@@ -3259,7 +3252,7 @@ Measurement and operations: `suede-analytics`, `suede-attribution`,
 `suede-marketing-council`, `suede-product-marketing`, `suede-customer-research`,
 `suede-competitor-profiling`, `suede-reverse-engineer-anyone`.
 
-Thirty-eight skills in the pack, most of them listed here, are adapted from MIT-licensed
+Thirty-seven skills in the pack, most of them listed here, are adapted from MIT-licensed
 source material, and `suede-influencer-outreach` adapts an MIT-licensed skill from
 partnerships-skills. The copyright and license notices are in `NOTICE.md`.
 

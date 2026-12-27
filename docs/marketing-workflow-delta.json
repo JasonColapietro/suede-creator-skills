@@ -219,16 +219,6 @@
       "skills/suede-attribution/references/worked-contract.md"
     ],
     [
-      "churn-prevention/SKILL.md",
-      "Updated Suede source; see scoped diff",
-      "skills/suede-churn-prevention/references/worked-contract.md"
-    ],
-    [
-      "churn-prevention/references/dunning-playbook.md",
-      "Updated Suede source; see scoped diff",
-      "skills/suede-churn-prevention/references/worked-contract.md"
-    ],
-    [
       "co-marketing/SKILL.md",
       "Compared; Suede adaptation / retained local workflow, not verbatim",
       "skills/suede-co-marketing/references/worked-contract.md"
@@ -812,11 +802,6 @@
       "influencer-marketing/references/telegram-channels.md",
       "Compared; Suede adaptation / retained local workflow, not verbatim",
       "skills/suede-influencer-outreach/references/usage-contract.md"
-    ],
-    [
-      "launch/SKILL.md",
-      "Compared; Suede adaptation / retained local workflow, not verbatim",
-      "skills/suede-launch-packaging/references/worked-contract.md"
     ],
     [
       "lead-magnets/SKILL.md",

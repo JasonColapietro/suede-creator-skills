@@ -6,7 +6,7 @@
 
 Skills that help an agent build, steer and evaluate other AI systems: prompt and context engineering, MCP servers, evals, subagent workflows, and model training and inference. Each one ships as a SKILL.md folder your agent loads only when the task calls for it.
 
-**619 accepted skills · 78 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**618 accepted skills · 78 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=ai-agents-llm&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -479,12 +479,11 @@ Skills that help an agent build, steer and evaluate other AI systems: prompt and
 
 [Repository](https://github.com/JasonColapietro/suede-creator-skills) · Publisher: [JasonColapietro](https://github.com/JasonColapietro) · [Suede listing](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/)
 
-- **98/100 · A** · [Suede Agent Teams Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-agent-teams/SKILL.md): Suede Agent Teams Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-agent-teams)
-- **97/100 · A** · [Suede Answer Engine Optimization Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-ai-seo/SKILL.md): Suede Answer Engine Optimization Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-ai-seo)
-- **97/100 · A** · [Suede Graph Flo XR](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-graph-flo-xr/SKILL.md): Use when a consequential multi-file task needs serious compute and independent testing. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-graph-flo-xr)
-- **97/100 · A** · [Suede Operations Architecture Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-ops-architecture/SKILL.md): Suede Operations Architecture Skills: simplify workflows, choose bounded automation, define ownership, rollout, and verification. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-ops-architecture)
-- **97/100 · A** · [Suede SERP Research Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-serp-research/SKILL.md): Use when asked "cluster keywords by live SERP overlap" or to research query intent, result composition, and citations from comparable returned results. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-serp-research)
-- **97/100 · A** · [Suede Workflow Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-workflow-skills/SKILL.md): Route requests across the full public Suede pack to the narrowest specialist and preserve the request verbatim. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-workflow-skills)
+- **97/100 · A** · [Suede Answer Engine Optimization Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/retire-four-public-skills/skills/suede-ai-seo/SKILL.md): Suede Answer Engine Optimization Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-ai-seo)
+- **97/100 · A** · [Suede Graph Flo XR](https://github.com/JasonColapietro/suede-creator-skills/blob/retire-four-public-skills/skills/suede-graph-flo-xr/SKILL.md): Use when a consequential multi-file task needs serious compute and independent testing. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-graph-flo-xr)
+- **97/100 · A** · [Suede Operations Architecture Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/retire-four-public-skills/skills/suede-ops-architecture/SKILL.md): Suede Operations Architecture Skills: simplify workflows, choose bounded automation, define ownership, rollout, and verification. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-ops-architecture)
+- **97/100 · A** · [Suede SERP Research Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/retire-four-public-skills/skills/suede-serp-research/SKILL.md): Use when asked "cluster keywords by live SERP overlap" or to research query intent, result composition, and citations from comparable returned results. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-serp-research)
+- **97/100 · A** · [Suede Workflow Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/retire-four-public-skills/skills/suede-workflow-skills/SKILL.md): Route requests across the full public Suede pack to the narrowest specialist and preserve the request verbatim. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-workflow-skills)
 
 <a id="jeffallan--claude-skills"></a>
 

@@ -15,12 +15,12 @@ Every `SKILL.md` in this repo opens the same way:
 ```yaml
 ---
 name: suede-code
-description: "Suede code review and A-F ship grade for a diff, PR, branch, or commit range: findings ranked P0-P3 with file:line evidence and a fix path, an A-F grade across seven lanes with Instant-F security triggers and surface grade caps, OWASP 2025 checks, a deploy-safety gate, a commit-dirt scan, and fix briefs. Three modes: full review and grade in one pass (default), findings only with no grade, and grade only with no findings list. Use when asked to review this, grade this, find the bugs before merge, security-check this, is this safe to ship, give it a letter, or should this merge. Runs only when explicitly invoked; never auto-fires on a diff, save, or commit. NOT FOR: making CI enforce the verdict on every merge (use suede-ci-gate); LLM, RAG, or agent behavior coverage (use suede-ai-eval); searching competing plans and building a multi-file change (use suede-graph-flo-xr); fixes that need coordinated parallel lanes (use suede-agent-teams)."
+description: "Suede code review and A-F ship grade for a diff, PR, branch, or commit range: findings ranked P0-P3 with file:line evidence and a fix path, an A-F grade across seven lanes with Instant-F security triggers and surface grade caps, OWASP 2025 checks, a deploy-safety gate, a commit-dirt scan, and fix briefs. Three modes: full review and grade in one pass (default), findings only with no grade, and grade only with no findings list. Use when asked to review this, grade this, find the bugs before merge, security-check this, is this safe to ship, give it a letter, or should this merge. Runs only when explicitly invoked; never auto-fires on a diff, save, or commit. NOT FOR: making CI enforce the verdict on every merge (use suede-ci-gate); LLM, RAG, or agent behavior coverage (use suede-ai-eval); searching competing plans and building a multi-file change (use suede-graph-flo-xr); fixes that need coordinated parallel lanes (use multi-agent coordination)."
 ---
 ```
 
-Across all 88 skills, the frontmatter carries `name` 88 times and `description`
-88 times. Eighty-eight of them add a `metadata` block with a version string, a
+Across all 84 skills, the frontmatter carries `name` 84 times and `description`
+84 times. Eighty-four of them add a `metadata` block with a version string, a
 convention the marketing and growth skills brought with them. Nothing else appears. The schema is small on
 purpose, because everything the frontmatter does happens before the body is
 read.
@@ -34,15 +34,15 @@ you.
 ## The description carries the routing burden
 
 The description is the only part of a skill that stays in the agent's context
-when the skill is not running. In this repo the 88 files total 1,081,032 bytes;
-the 88 descriptions together are 38,296. The agent holds the small number and
+when the skill is not running. In this repo the 84 files total 1,026,835 bytes;
+the 84 descriptions together are 36,715. The agent holds the small number and
 reaches for the large one only when a description matches.
 
 That makes the description a router, not a summary. It has to answer two
 questions well enough that an agent mid-task can decide in one pass: what does
 this produce, and when should it fire.
 
-Look at what `suede-code` does with 487 characters. "Suede code review and
+Look at what `suede-code` does with 494 characters. "Suede code review and
 A-F ship grade for a diff, PR, branch, or commit range" states the artifact. The
 next clauses name what comes back and the three modes, so a caller who only
 wants the letter knows it can ask for one. The trigger list catches the request
@@ -74,7 +74,7 @@ actually types ("strip AI tells", "deslop"), and then the boundary.
 
 ## The `NOT FOR:` convention
 
-Eighty-eight of the 88 descriptions in this repo end with a `NOT FOR:` clause,
+Eighty-four of the 84 descriptions in this repo end with a `NOT FOR:` clause,
 and it is the highest-leverage sentence in the file. That count is measured,
 not asserted: the validator checks this sentence against the files on every run.
 
@@ -198,15 +198,14 @@ cost nothing on an ordinary run.
 ## What lives beside the SKILL.md
 
 A skill folder can carry more than one file, and three subfolder conventions
-appear in this repo. `suede-agent-teams` uses all three.
+appear in this repo.
 
 `references/` holds material too long to keep in the body. `suede-deslop` keeps
 its 25-row table in `SKILL.md` and pushes the full sweep, forty-plus more
 phrases, to `references/kill-list.md`, loaded only when the text is going to
-press. `suede-agent-teams` keeps its 327-line public-contribution program the
-same way. This is progressive disclosure applied one level down.
+press. This is progressive disclosure applied one level down.
 
-`scripts/` holds executable work. `suede-agent-teams/scripts/contribution-ledger.mjs`
+`scripts/` holds executable work. The repository’s `scripts/contribution-ledger.mjs`
 is 1,286 lines of real code, because atomic issue leases are a thing a program
 should do deterministically rather than a thing an agent should be trusted to
 simulate.

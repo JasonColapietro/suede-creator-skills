@@ -363,7 +363,7 @@ replace findings with praise or narrate internal routing steps.
 - The design change touches shared components, routing, auth, payments, or
   analytics → suede-code before the ship gate
 - Copy, layout, assets, and QA must run as coordinated parallel lanes →
-  suede-agent-teams
+  multi-agent coordination
 - Stress fixtures, state workbenches and live component variants →
   suede-component-lab
 - Read-only source-backed explanation of an effect or interaction mechanism →
@@ -371,7 +371,7 @@ replace findings with praise or narrate internal routing steps.
 - Build from a screenshot/design → this skill for local implementation and
   visual QA; use product-design:image-to-code only if actually available.
   Without it, inspect supplied pixels and implement in the existing stack.
-- The finished surface is ready to publish → suede-launch-packaging, only when
+- The finished surface is ready to publish → release preparation, only when
   destination-specific publication is authorized
 
 Routes name owners, not installed dependencies. Check runtime availability; if
