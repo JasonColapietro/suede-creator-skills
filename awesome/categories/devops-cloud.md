@@ -409,8 +409,8 @@ Skills for deploying, operating and observing software: cloud platforms, infrast
 
 [Repository](https://github.com/JasonColapietro/suede-creator-skills) · Publisher: [JasonColapietro](https://github.com/JasonColapietro) · [Suede listing](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/)
 
-- **97/100 · A** · [Suede CI Gate Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/retire-four-public-skills/skills/suede-ci-gate/SKILL.md): Suede CI Gate Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-ci-gate)
-- **97/100 · A** · [Suede Release to Marketing Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/retire-four-public-skills/skills/suede-release-to-marketing/SKILL.md): Turn Git changes and verified deployments into accurate release notes and channel-specific drafts. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-release-to-marketing)
+- **97/100 · A** · [Suede CI Gate Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-ci-gate/SKILL.md): Suede CI Gate Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-ci-gate)
+- **97/100 · A** · [Suede Release to Marketing Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-release-to-marketing/SKILL.md): Turn Git changes and verified deployments into accurate release notes and channel-specific drafts. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-release-to-marketing)
 
 <a id="jeffallan--claude-skills"></a>
 
