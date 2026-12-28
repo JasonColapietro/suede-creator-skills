@@ -165,7 +165,12 @@ test('the integrated intake preserves the reviewed SEO audit package and score',
   const { score, grade, ...listed } = current;
   // Retiring the launch handoff replaced a single skill ID with two words.
   const [lines, words, files] = reviewed.size;
-  assert.deepEqual(listed, { ...reviewed, size: [lines, words + 1, files] });
+  const additions = ['references/discovery.md', 'scripts/fixtures/maps.json',
+    'scripts/fixtures/sitemap.json', 'scripts/lib/discovery.mjs', 'scripts/tests/discovery.test.mjs'];
+  const added = Object.keys(receipt.source_files)
+    .filter(key => key.startsWith(current.dir + '/') && !Object.hasOwn(review.source_files, key));
+  assert.deepEqual(added.sort(), additions.map(file => current.dir + '/' + file));
+  assert.deepEqual(listed, { ...reviewed, size: [lines, words + 1, files + additions.length] });
   assert.equal(review.listing.score, 96);
   assert.equal(score, qualityScore(current, data.repos[repo], data.generated));
   assert.equal(grade, 'A');
