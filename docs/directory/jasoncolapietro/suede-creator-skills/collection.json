@@ -7331,15 +7331,17 @@
       "description": "Audit technical access, intent, metadata, links, schema, generative search, copy, E-E-A-T, and topic architecture with A-F lanes and exact fixes. Use when asked to \"audit this site for SEO\", investigate traffic or indexation problems, or produce a scored report. Includes offline source-review tools. NOT FOR: a quick promotion grade (use suede-visibility-grader), AI crawler and citation measurement (use suede-ai-seo), or conversion-path changes (use suede-site-alchemy).",
       "category": "marketing-seo",
       "license": "MIT",
-      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/521dc57864cca6879c7c7b383258976fd58c9e11/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "4884a6c0463a9b1a8dcbff6cbd8451aba6cad456",
+        "revision": "521dc57864cca6879c7c7b383258976fd58c9e11",
         "revision_status": "recorded",
-        "repository_commit_date": "2026-12-27",
-        "assessment_date": "2026-12-26",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/4884a6c0463a9b1a8dcbff6cbd8451aba6cad456/skills/suede-seo-audit/SKILL.md"
+        "repository_commit_date": "2026-12-28",
+        "assessment_date": "2026-12-28",
+        "previous_revision": "4884a6c0463a9b1a8dcbff6cbd8451aba6cad456",
+        "listing_update_sha256": "6193dc9be209671f1cd090e8a3394b81ce79233f7d7542d5d8a3fa7c8ddd8f7f",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/521dc57864cca6879c7c7b383258976fd58c9e11/skills/suede-seo-audit/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -7425,10 +7427,10 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-seo-audit/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-seo-audit",
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/521dc57864cca6879c7c7b383258976fd58c9e11/skills/suede-seo-audit",
       "install": {
         "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-seo-audit",
-        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-seo-audit/SKILL.md"
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/521dc57864cca6879c7c7b383258976fd58c9e11/skills/suede-seo-audit/SKILL.md"
       }
     },
     {
