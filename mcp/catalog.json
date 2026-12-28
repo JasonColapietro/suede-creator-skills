@@ -1,7 +1,7 @@
 {
   "name": "Suede Skills",
-  "version": "0.20.0",
-  "updated": "2026-12-26",
+  "version": "0.20.1",
+  "updated": "2026-12-28",
   "homepage": "https://skills.suedeai.ai/",
   "repository": "https://github.com/JasonColapietro/suede-creator-skills",
   "summary": "Local MCP access to the open-source Suede skill pack: SEO, AEO, and GEO audits, visibility grading, conversion copy and design, one-pass code review and A-F grade, any-repo CI ship gate, workflow planning, AI eval design, artist campaigns, and creator rights tools.",

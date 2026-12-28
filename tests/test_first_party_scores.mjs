@@ -32,7 +32,8 @@ const unslopReceipt = read('directory/intake/2026-12-25-unslop-suede-skills.json
 const layoutReceipt = read('directory/intake/2026-12-25-layout-suede-skills.json');
 const guidesReceipt = read('directory/intake/2026-12-25-guides-suede-skills.json');
 const retiredReceipt = read('directory/intake/2026-12-26-retired-suede-skills.json');
-const receiptText = read('directory/intake/2026-12-26-install-suede-skills.json');
+const installReceipt = read('directory/intake/2026-12-26-install-suede-skills.json');
+const receiptText = read('directory/intake/2026-12-28-seo-suede-skills.json');
 const receipt = JSON.parse(receiptText);
 const updatePath = 'directory/intake/first-party-listing-updates.json';
 const updates = fs.existsSync(path.join(root, updatePath)) ? JSON.parse(read(updatePath)) : [];
@@ -91,6 +92,7 @@ test('first-party reports and retained source inventories describe the exact rev
   assert.equal(sha256(simplifierReceipt), 'a0fa67eaf0592ae971c36e688affd1589bf065c4ed907ad88b2d926a6722e99b');
   assert.equal(sha256(read('directory/intake/2026-12-25-animation-suede-skills.json')), '57db0df74102e3d06ee582529063d7f656bc7642c508b154818c7764dd242894');
   assert.equal(sha256(retiredReceipt), '6ec1b437feb05bcaa220510cffe8da35933baaee8ffd342924c9736f1841900d');
+  assert.equal(sha256(installReceipt), 'df0571f20b1d3389e35f979317139bb47ca31ead881dedd65f040c6fd39b15c8');
   assert.equal(receipt.external_before_sha256, receipt.external_after_sha256);
   assert.deepEqual(receipt.scope, active);
   assert.equal(git(['rev-parse', '--verify', receipt.source_revision + '^{commit}']).toString().trim(), receipt.source_revision);
@@ -163,7 +165,12 @@ test('the integrated intake preserves the reviewed SEO audit package and score',
   const { score, grade, ...listed } = current;
   // Retiring the launch handoff replaced a single skill ID with two words.
   const [lines, words, files] = reviewed.size;
-  assert.deepEqual(listed, { ...reviewed, size: [lines, words + 1, files] });
+  const additions = ['references/discovery.md', 'scripts/fixtures/maps.json',
+    'scripts/fixtures/sitemap.json', 'scripts/lib/discovery.mjs', 'scripts/tests/discovery.test.mjs'];
+  const added = Object.keys(receipt.source_files)
+    .filter(key => key.startsWith(current.dir + '/') && !Object.hasOwn(review.source_files, key));
+  assert.deepEqual(added.sort(), additions.map(file => current.dir + '/' + file));
+  assert.deepEqual(listed, { ...reviewed, size: [lines, words + 1, files + additions.length] });
   assert.equal(review.listing.score, 96);
   assert.equal(score, qualityScore(current, data.repos[repo], data.generated));
   assert.equal(grade, 'A');
