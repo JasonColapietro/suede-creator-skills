@@ -145,7 +145,7 @@ explanation the artist will act on (a full campaign package, a pitch), lead
 with a **Simple explanation (plain, for a 10-year-old)**: one plain paragraph
 covering what this campaign is, what the fan is asked to do, and what happens
 next; no jargon, no hype, no industry words. Then give the normal breakdown:
-the lane Output blocks, the build-next CTA, and any flagged rights/safety gaps.
+the lane Output blocks, the artist's action, and any flagged rights/safety gaps.
 
 ## Routing
 

@@ -4,9 +4,11 @@
 practices.py list --bbox W,S,E,N --release 2026-12-16.0 --out listings.json
 practices.py scan --in listings.json --out scan.json
 """
-import argparse, collections, http.client, ipaddress, json, re, socket, ssl, sys, tempfile, time, urllib.request, urllib.robotparser
-from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
-from urllib.parse import urljoin, urlparse, urlsplit
+import argparse, asyncio, collections, ipaddress, json, re, sys, tempfile, time, urllib.request, urllib.robotparser
+import aiohttp
+from yarl import URL
+from concurrent.futures import ProcessPoolExecutor
+from urllib.parse import urlparse
 
 AGENT = "practice-scan"  # the name robots.txt rules are matched against
 BUCKET = "https://overturemaps-us-west-2.s3.amazonaws.com/"
@@ -51,76 +53,84 @@ def listing(a):
         sys.exit(f"no place files for release {a.release}. Current releases: https://docs.overturemaps.org/release/latest/")
     con = duckdb.connect()
     con.execute("install httpfs; load httpfs; set enable_progress_bar=false; set threads=16")
-    rows = con.execute(
-        """select cast(taxonomy as varchar), websites from read_parquet(?)
-           where bbox.xmin between ? and ? and bbox.ymin between ? and ? and len(websites) > 0
-           and regexp_matches(cast(taxonomy as varchar), ?)""",
-        [files, w, e, s, n, "|".join(TYPES.values())],
-    ).fetchall()
+    rows = practice_rows(con, files, w, s, e, n)
     out = {}
     for tax, sites in rows:
         host = urlparse(sites[0]).netloc.lower()
         kind = next(k for k, v in TYPES.items() if re.search(v, tax))
         if host and not SHARED.search(host):
             out.setdefault(host.removeprefix("www."), {"site": sites[0], "type": kind})
-    json.dump(list(out.values()), open(a.out, "w"), indent=1)
+    with open(a.out, "w") as output:
+        json.dump(list(out.values()), output, indent=1)
     print(f"{len(rows)} listings with a website, {len(out)} separate sites:", dict(collections.Counter(v["type"] for v in out.values())))
 
 
-def public_address(host, port):
-    addresses = [ipaddress.ip_address(item[4][0])
-                 for item in socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)]
-    if not addresses or any(not ip.is_global or ip.is_multicast or ip.is_reserved
-                            or getattr(ip, "ipv4_mapped", None) for ip in addresses):
+def practice_rows(con, files, west, south, east, north):
+    from duckdb import ColumnExpression as col, ConstantExpression as literal, FunctionExpression as fn
+
+    places = con.read_parquet(files).project(
+        "bbox.xmin as lon, bbox.ymin as lat, cast(taxonomy as varchar) as category, websites")
+    area = ((col("lon") >= west) & (col("lon") <= east)
+            & (col("lat") >= south) & (col("lat") <= north))
+    matches = fn("regexp_matches", col("category"), literal("|".join(TYPES.values())))
+    return (places.filter(area & matches).filter("len(websites) > 0")
+            .project("category, websites").fetchall())
+
+
+def require_public(address):
+    ip = ipaddress.ip_address(address)
+    if (not ip.is_global or ip.is_multicast or ip.is_reserved
+            or getattr(ip, "ipv4_mapped", None) or "%" in address):
         raise ValueError("expected a public web address")
-    return str(addresses[0])
 
 
-def download(url, path):
-    """Connect to a checked address, retaining the hostname for TLS and HTTP."""
+class PublicResolver(aiohttp.ThreadedResolver):
+    async def resolve(self, *args, **kwargs):
+        # The connector consumes these exact records, without a second DNS lookup.
+        answers = await super().resolve(*args, **kwargs)
+        for answer in answers:
+            require_public(answer["host"])
+        return answers
+
+
+def check_target(target):
+    if target.scheme not in ("http", "https") or not target.host or target.user is not None:
+        raise ValueError("expected an HTTP(S) website without credentials")
+    # aiohttp can connect to IP literals without asking its resolver.
+    if ":" in target.host or re.fullmatch(r"[0-9.]+", target.host):
+        require_public(target.host)
+
+
+async def download(session, url, path):
     try:
+        target = URL(url)
         for _ in range(6):
-            target = urlsplit(url)
-            if target.scheme not in ("http", "https") or not target.hostname or target.username is not None:
-                return "blocked"
-            secure = target.scheme == "https"
-            host = target.hostname.encode("idna").decode("ascii")
-            port = target.port or (443 if secure else 80)
-            address = public_address(host, port)
-            connection = http.client.HTTPConnection(host, port, timeout=15)
-            try:
-                connection.sock = socket.create_connection((address, port), timeout=15)
-                if secure:
-                    connection.sock = ssl.create_default_context().wrap_socket(connection.sock, server_hostname=host)
-                resource = target.path or "/"
-                if target.query:
-                    resource += "?" + target.query
-                connection.request("GET", resource, headers={"User-Agent": f"Mozilla/5.0 (compatible; {AGENT}/0.1)"})
-                with connection.getresponse() as response:
-                    if response.status in (301, 302, 303, 307, 308) and response.getheader("Location"):
-                        url = urljoin(url, response.getheader("Location"))
-                        continue
-                    if response.status == 200:
-                        body = response.read(4_000_001)
-                        if len(body) > 4_000_000:
-                            return "oversize"
-                        with open(path, "wb") as output:
-                            output.write(body)
-                    return str(response.status)
-            finally:
-                connection.close()
-    except (OSError, ValueError, http.client.HTTPException):
+            check_target(target)
+            async with session.get(target, allow_redirects=False) as response:
+                if response.status in (301, 302, 303, 307, 308) and response.headers.get("Location"):
+                    target = target.join(URL(response.headers["Location"]))
+                    continue
+                if response.status == 200:
+                    size = 0
+                    with open(path, "wb") as output:
+                        async for chunk in response.content.iter_chunked(65536):
+                            size += len(chunk)
+                            if size > 4_000_000:
+                                return "oversize"
+                            output.write(chunk)
+                return str(response.status)
+    except (aiohttp.ClientError, OSError, ValueError, asyncio.TimeoutError):
         return "unavailable"
     return "redirect-limit"
 
 
-def fetch(job):
-    row, path = job
+async def fetch(session, row, path):
     try:
-        rules = urljoin(row["site"], "/robots.txt")
-    except ValueError:
+        target = URL(row["site"])
+        check_target(target)
+    except (TypeError, ValueError):
         return row["type"], "blocked", path
-    status = download(rules, path + ".robots")
+    status = await download(session, target.origin() / "robots.txt", path + ".robots")
     if status == "200":
         robots = urllib.robotparser.RobotFileParser()
         with open(path + ".robots", errors="ignore") as source:
@@ -129,7 +139,23 @@ def fetch(job):
             return row["type"], "robots", path
     elif status not in ("404", "410"):
         return row["type"], "robots", path
-    return row["type"], download(row["site"], path), path
+    return row["type"], await download(session, target, path), path
+
+
+async def fetch_sites(rows, folder, workers):
+    if workers < 1:
+        raise ValueError("workers must be positive")
+    connector = aiohttp.TCPConnector(resolver=PublicResolver(), limit=workers, limit_per_host=1)
+    async with aiohttp.ClientSession(connector=connector, timeout=aiohttp.ClientTimeout(total=15),
+                                     cookie_jar=aiohttp.DummyCookieJar(), trust_env=False,
+                                     headers={"User-Agent": f"Mozilla/5.0 (compatible; {AGENT}/0.1)"}) as session:
+        limit = asyncio.Semaphore(workers)
+
+        async def one(i, row):
+            async with limit:
+                return await fetch(session, row, f"{folder}/{i}.html")
+
+        return await asyncio.gather(*(one(i, row) for i, row in enumerate(rows)))
 
 
 def read(job):
@@ -138,7 +164,8 @@ def read(job):
     if code != "200":
         return out
     try:
-        html = open(path, errors="ignore").read(1_500_000).lower()
+        with open(path, errors="ignore") as source:
+            html = source.read(1_500_000).lower()
     except OSError:
         return out
     if len(html) < 4000 or re.search(r"domain (is )?for sale|parked free|just a moment", html[:5000]):
@@ -153,8 +180,7 @@ def scan(a):
     rows = json.load(open(a.infile))
     t = time.time()
     with tempfile.TemporaryDirectory() as d:
-        with ThreadPoolExecutor(a.workers) as p:  # one request per site, so each site sees one visitor
-            got = list(p.map(fetch, [(r, f"{d}/{i}.html") for i, r in enumerate(rows)]))
+        got = asyncio.run(fetch_sites(rows, d, a.workers))
         with ProcessPoolExecutor() as p:
             res = list(p.map(read, got, chunksize=20))
     json.dump(res, open(a.out, "w"), indent=1)

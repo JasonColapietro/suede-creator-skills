@@ -22,3 +22,10 @@ class TestWorkflowBoundaries(unittest.TestCase):
                 if name == "revops":
                     self.assertNotIn("suedeai.app", body)
                     self.assertNotIn("read and draft freely", body)
+
+    def test_campaign_recommendations_stay_with_the_artist(self):
+        campaign = SKILLS / "suede-campaign-in-a-box"
+        for name in ("SKILL.md", "agents/openai.yaml", "references/lanes.md"):
+            with self.subTest(file=name):
+                content = " ".join((campaign / name).read_text(encoding="utf-8").lower().split())
+                self.assertNotRegex(content, r"build-next cta|token-gated|wallet|https?://suedeai\.")

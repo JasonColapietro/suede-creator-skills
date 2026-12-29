@@ -4,7 +4,7 @@ import http.server
 import importlib.util
 import io
 import json
-import types
+import asyncio
 import sys
 import tempfile
 import threading
@@ -132,49 +132,62 @@ class HealthcareLibrary(unittest.TestCase):
 
 
 class LocalPractices(unittest.TestCase):
-    def test_listing_binds_data_separately(self):
-        engine = mock.MagicMock()
-        engine.connect.return_value.execute.return_value.fetchall.return_value = []
-        args = types.SimpleNamespace(bbox="-80,25,-79,26", release="2026-12-16.0")
-        with tempfile.TemporaryDirectory() as d, mock.patch.dict(sys.modules, duckdb=engine), \
-                mock.patch.object(practices.urllib.request, "urlopen") as response:
-            args.out = str(Path(d) / "result.json")
-            response.return_value.read.return_value = b"<Key>part-01.parquet</Key>"
-            practices.listing(args)
-            query, values = engine.connect.return_value.execute.call_args.args
-            self.assertEqual(query.count("?"), len(values))
-            self.assertNotIn("part-01.parquet", query)
-            self.assertEqual(values[0], [practices.BUCKET + "part-01.parquet"])
-            self.assertEqual(values[1:5], [-80, -79, 25, 26])
+    @unittest.skipUnless(importlib.util.find_spec("duckdb"), "listing requires duckdb")
+    def test_listing_reads_parquet_with_bound_values(self):
+        import duckdb
+        with tempfile.TemporaryDirectory() as d, duckdb.connect() as con:
+            file = str(Path(d) / "artist's sample.parquet")
+            con.sql("""
+                SELECT {'xmin': x, 'ymin': y} AS bbox, name AS taxonomy, ['https://example.org'] AS websites
+                FROM (VALUES (-80, 26, 'dental'), (-81, 26, 'dental'), (-80, 25, 'hotel')) t(x,y,name)
+            """).write_parquet(file)
+            self.assertEqual(practices.practice_rows(con, [file], -80, 25, -79, 26),
+                             [("dental", ["https://example.org"])])
 
     def test_nonpublic_addresses_are_rejected_before_connect(self):
         for host in ("127.0.0.1", "::1", "10.0.0.5", "169.254.0.1", "::ffff:127.0.0.1"):
             with self.subTest(host=host), self.assertRaises(ValueError):
-                practices.public_address(host, 443)
+                practices.require_public(host)
 
-    @mock.patch.object(practices, "public_address", return_value="127.0.0.1")
-    def test_refused_robots_stops_fetch(self, address):
+    def test_resolver_checks_every_answer(self):
+        async def run():
+            with mock.patch.object(practices.aiohttp.ThreadedResolver, "resolve",
+                                   return_value=[{"host": "8.8.8.8"}, {"host": "127.0.0.1"}]):
+                await practices.PublicResolver().resolve("example.org")
+        with self.assertRaises(ValueError):
+            asyncio.run(run())
+
+    def local_fetch(self, site, path):
+        # Allow only our loopback test server. Keep redirect checks in place.
+        check = practices.require_public
+        with mock.patch.object(practices, "require_public",
+                               side_effect=lambda host: None if host == "127.0.0.1" else check(host)):
+            return asyncio.run(practices.fetch_sites([{"site": site.url + "/", "type": "pt"}], path, 1))[0][1]
+
+    def test_refused_robots_stops_fetch(self):
         with tempfile.TemporaryDirectory() as d, Site({"/robots.txt": (403, "")}) as site:
-            self.assertEqual(practices.fetch(({"site": site.url, "type": "pt"}, f"{d}/0"))[1], "robots")
+            self.assertEqual(self.local_fetch(site, d), "robots")
             self.assertEqual(site.hits, ["/robots.txt"])
 
-    @mock.patch.object(practices, "public_address", return_value="127.0.0.1")
-    def test_robots_disallow_skips_the_homepage(self, address):
+    def test_robots_disallow_skips_the_homepage(self):
         with tempfile.TemporaryDirectory() as d, Site({"/robots.txt": (200, "User-agent: *\nDisallow: /\n"), "/": (200, "home")}) as site:
-            self.assertEqual(practices.fetch(({"site": site.url + "/", "type": "dental"}, f"{d}/0.html"))[1], "robots")
+            self.assertEqual(self.local_fetch(site, d), "robots")
         self.assertEqual(site.hits, ["/robots.txt"])
 
-    @mock.patch.object(practices, "public_address", return_value="127.0.0.1")
-    def test_file_urls_are_not_read_directly_or_by_redirect(self, address):
+    def test_download_with_no_robots(self):
+        with tempfile.TemporaryDirectory() as d, Site({"/": (200, "homepage")}) as site:
+            self.assertEqual(self.local_fetch(site, d), "200")
+            self.assertEqual(Path(d, "0.html").read_text(), "homepage")
+
+    def test_file_urls_are_not_read_directly_or_by_redirect(self):
         with tempfile.TemporaryDirectory() as d, Site({}) as site:
             secret = Path(d) / "secret"
             secret.write_text("secret")
             site.pages["/"] = (302, secret.as_uri())
-            for url in (secret.as_uri(), site.url + "/"):
-                out = Path(d) / "out"
-                out.unlink(missing_ok=True)
-                practices.download(url, str(out))
-                self.assertNotIn("secret", out.read_text() if out.exists() else "")
+            self.assertEqual(self.local_fetch(site, d), "unavailable")
+            with self.assertRaises(ValueError):
+                practices.check_target(practices.URL(secret.as_uri()))
+            self.assertFalse(Path(d, "0.html").exists())
 
     def test_signals_are_read_from_the_homepage(self):
         with tempfile.TemporaryDirectory() as d:
