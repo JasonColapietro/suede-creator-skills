@@ -1140,7 +1140,7 @@
       "lane": "Orchestration & routing",
       "line": "Ship a Suede skill with updated docs, a verified directory listing and a preview of the live theme.",
       "description": "Use when asked to \"ship a Suede skill\", add a skill to Suede Skills or refresh a first-party listing after a pack change. Check registration, rebuild cards and docs, pin the reviewed files, verify the current theme and flag changelog drift. NOT FOR: shipping an app, general code review (suede-code) or a registry release.",
-      "useWhen": "Prepare and verify a first-party skill change in the Suede Skills repository.",
+      "useWhen": "Add or update a skill in Suede Skills and check the pack directory inventory, changelog and production preview.",
       "displayName": "Suede Pack Ship Skills"
     }
   ],
