@@ -67,14 +67,16 @@ def listing(a):
 
 def practice_rows(con, files, west, south, east, north):
     from duckdb import ColumnExpression as col, ConstantExpression as literal, FunctionExpression as fn
+    from duckdb.sqltypes import VARCHAR
 
-    places = con.read_parquet(files).project(
-        "bbox.xmin as lon, bbox.ymin as lat, cast(taxonomy as varchar) as category, websites")
-    area = ((col("lon") >= west) & (col("lon") <= east)
-            & (col("lat") >= south) & (col("lat") <= north))
-    matches = fn("regexp_matches", col("category"), literal("|".join(TYPES.values())))
-    return (places.filter(area & matches).filter("len(websites) > 0")
-            .project("category, websites").fetchall())
+    places = con.read_parquet(files)
+    lon = fn("struct_extract", col("bbox"), literal("xmin"))
+    lat = fn("struct_extract", col("bbox"), literal("ymin"))
+    area = (lon >= west) & (lon <= east) & (lat >= south) & (lat <= north)
+    category = col("taxonomy").cast(VARCHAR)
+    matches = fn("regexp_matches", category, literal("|".join(TYPES.values())))
+    has_site = fn("len", col("websites")) > 0
+    return places.filter(area & matches & has_site).select(category, col("websites")).fetchall()
 
 
 def require_public(address):
