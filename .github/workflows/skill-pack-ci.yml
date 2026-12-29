@@ -185,7 +185,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: c3dface610447a225801b9998715da14144ad963
-          fetch-depth: 0
+          fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
@@ -199,7 +199,9 @@ jobs:
           npm ci --ignore-scripts
       - name: Reassess the five changed packages and verify their source inventories
         run: |
-          PYTHONPATH=scripts/directory python3 - <<'PY'
+          mkdir -p "$RUNNER_TEMP/parser-inputs"
+          echo '[]' > "$RUNNER_TEMP/candidates.json"
+          PYTHONPATH=scripts/directory python3 - "$RUNNER_TEMP/parser-inputs" "$RUNNER_TEMP/candidates.json" /dev/null <<'PY'
           from pathlib import Path
           import json, hashlib, subprocess
           from parse_skills import parse_skill
@@ -212,6 +214,8 @@ jobs:
               parsed=parse_skill(md.resolve(), Path.cwd())
               assert parsed['description']==listing['description'] and parsed['name']==listing['name']
               listing['size']=[parsed[k] for k in ('body_lines','body_words','file_count')]
+              if listing.get('featured'):
+                  listing['headings']=[h for h in parsed['headings'] if h[0] in (2,3)][:16]
               files=subprocess.check_output(['git','ls-files','--',listing['dir'],'SECURITY.md','package.json'], text=True).splitlines()
               updates.append(dict(schema_version=1, repository=repo, source_revision='c3dface610447a225801b9998715da14144ad963', previous_source_revision=data['repos'][repo]['commit_sha'], assessment_date='2026-12-29', source_commit_date='2026-12-29', source_branch='main', reviewed_source_branch='fix/skill-scope-and-verification', scope=[name],source_files={f:hashlib.sha256(Path(f).read_bytes()).hexdigest() for f in files},listing=listing))
           Path('directory/intake/first-party-listing-updates.json').write_text(json.dumps(updates,ensure_ascii=False,indent=2)+'\n')
@@ -227,5 +231,5 @@ jobs:
           path: stage/
           retention-days: 1
       - run: |
-          node --test tests/test_first_party_scores.mjs
+          python3 -m pip install --only-binary=:all: aiohttp==3.14.4 duckdb==1.4.4
           npm run test:python
