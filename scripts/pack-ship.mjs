@@ -122,7 +122,7 @@ function directory(citations, date) {
   build('build:directory');
   run('node','scripts/build-bench.mjs');
   run('node','scripts/generate-sitemap.mjs');
-  run('node','--test','tests/test_first_party_scores.mjs');
+  run('node','--test','tests/test_first_party_scores.mjs','tests/test_govisit_directory.mjs');
   check();
 }
 
