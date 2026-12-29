@@ -9,7 +9,13 @@ import { spawnSync } from 'node:child_process';
 export function proxyRetryEnv(error, env = process.env) {
   const proxy = env.HTTPS_PROXY || env.https_proxy || env.HTTP_PROXY || env.http_proxy;
   if (!proxy || env.NODE_USE_ENV_PROXY === '1' || !/fetch failed/i.test(String(error?.message))) return null;
-  return { ...env, NODE_USE_ENV_PROXY: '1', NODE_NO_WARNINGS: '1' };
+  // A retry runs the same CLI with an absolute Node path. Keep its environment small.
+  const retry = { NODE_USE_ENV_PROXY: '1' };
+  for (const key of ['HTTPS_PROXY', 'https_proxy', 'HTTP_PROXY', 'http_proxy', 'NO_PROXY', 'no_proxy',
+    'NODE_EXTRA_CA_CERTS', 'SSL_CERT_FILE', 'SSL_CERT_DIR', 'HOME', 'USERPROFILE', 'XDG_CONFIG_HOME', 'SystemRoot']) {
+    if (env[key] !== undefined) retry[key] = env[key];
+  }
+  return retry;
 }
 
 export const INDEX_URL = 'https://suedeai.directory/search-index.json';

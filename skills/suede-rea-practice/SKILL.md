@@ -12,7 +12,7 @@ Show how practices in one area are set up to be found and booked, in aggregate, 
 
 ## Compatibility
 
-Python 3.9 or later, `curl`, and `pip install duckdb` for the listing step. Listings come from Overture Maps, an open dataset. No key is needed.
+Use Python 3.9 or later and `pip install duckdb` for the listing step only. Listings come from Overture Maps, an open dataset. No key is needed.
 
 ## Intake
 

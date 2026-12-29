@@ -4,9 +4,9 @@
 practices.py list --bbox W,S,E,N --release 2026-12-16.0 --out listings.json
 practices.py scan --in listings.json --out scan.json
 """
-import argparse, collections, json, re, subprocess, sys, tempfile, time, urllib.request, urllib.robotparser
+import argparse, collections, http.client, ipaddress, json, re, socket, ssl, sys, tempfile, time, urllib.request, urllib.robotparser
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, urlsplit
 
 AGENT = "practice-scan"  # the name robots.txt rules are matched against
 BUCKET = "https://overturemaps-us-west-2.s3.amazonaws.com/"
@@ -41,6 +41,8 @@ def listing(a):
     except ImportError:
         sys.exit("list needs duckdb: pip install duckdb")
     w, s, e, n = map(float, a.bbox.split(","))
+    if not (-180 <= w < e <= 180 and -90 <= s < n <= 90):
+        sys.exit("expected a valid west,south,east,north bounding box")
     if not re.fullmatch(r"[\d.-]+", a.release):
         sys.exit("release looks like 2026-12-16.0")
     xml = urllib.request.urlopen(f"{BUCKET}?list-type=2&prefix=release/{a.release}/theme=places/type=place/", timeout=60).read().decode()
@@ -49,9 +51,12 @@ def listing(a):
         sys.exit(f"no place files for release {a.release}. Current releases: https://docs.overturemaps.org/release/latest/")
     con = duckdb.connect()
     con.execute("install httpfs; load httpfs; set enable_progress_bar=false; set threads=16")
-    rows = con.execute(f"""select cast(taxonomy as varchar), websites from read_parquet({files!r})
-        where bbox.xmin between {w} and {e} and bbox.ymin between {s} and {n} and len(websites) > 0
-        and regexp_matches(cast(taxonomy as varchar), '{"|".join(TYPES.values())}')""").fetchall()
+    rows = con.execute(
+        """select cast(taxonomy as varchar), websites from read_parquet(?)
+           where bbox.xmin between ? and ? and bbox.ymin between ? and ? and len(websites) > 0
+           and regexp_matches(cast(taxonomy as varchar), ?)""",
+        [files, w, e, s, n, "|".join(TYPES.values())],
+    ).fetchall()
     out = {}
     for tax, sites in rows:
         host = urlparse(sites[0]).netloc.lower()
@@ -62,22 +67,69 @@ def listing(a):
     print(f"{len(rows)} listings with a website, {len(out)} separate sites:", dict(collections.Counter(v["type"] for v in out.values())))
 
 
-def curl(url, path):
-    # listing urls are untrusted: http(s) only, on redirects too
-    r = subprocess.run(["curl", "-sSL", "--proto", "=http,https", "--proto-redir", "=http,https", "--compressed", "-m", "15",
-                        "--max-filesize", "4000000", "-A", f"Mozilla/5.0 (compatible; {AGENT}/0.1)",
-                        "-o", path, "-w", "%{http_code}", "--", url], capture_output=True, text=True)
-    return r.stdout[-3:]
+def public_address(host, port):
+    addresses = [ipaddress.ip_address(item[4][0])
+                 for item in socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)]
+    if not addresses or any(not ip.is_global or ip.is_multicast or ip.is_reserved
+                            or getattr(ip, "ipv4_mapped", None) for ip in addresses):
+        raise ValueError("expected a public web address")
+    return str(addresses[0])
+
+
+def download(url, path):
+    """Connect to a checked address, retaining the hostname for TLS and HTTP."""
+    try:
+        for _ in range(6):
+            target = urlsplit(url)
+            if target.scheme not in ("http", "https") or not target.hostname or target.username is not None:
+                return "blocked"
+            secure = target.scheme == "https"
+            host = target.hostname.encode("idna").decode("ascii")
+            port = target.port or (443 if secure else 80)
+            address = public_address(host, port)
+            connection = http.client.HTTPConnection(host, port, timeout=15)
+            try:
+                connection.sock = socket.create_connection((address, port), timeout=15)
+                if secure:
+                    connection.sock = ssl.create_default_context().wrap_socket(connection.sock, server_hostname=host)
+                resource = target.path or "/"
+                if target.query:
+                    resource += "?" + target.query
+                connection.request("GET", resource, headers={"User-Agent": f"Mozilla/5.0 (compatible; {AGENT}/0.1)"})
+                with connection.getresponse() as response:
+                    if response.status in (301, 302, 303, 307, 308) and response.getheader("Location"):
+                        url = urljoin(url, response.getheader("Location"))
+                        continue
+                    if response.status == 200:
+                        body = response.read(4_000_001)
+                        if len(body) > 4_000_000:
+                            return "oversize"
+                        with open(path, "wb") as output:
+                            output.write(body)
+                    return str(response.status)
+            finally:
+                connection.close()
+    except (OSError, ValueError, http.client.HTTPException):
+        return "unavailable"
+    return "redirect-limit"
 
 
 def fetch(job):
     row, path = job
-    if curl(urljoin(row["site"], "/robots.txt"), path + ".robots") == "200":
+    try:
+        rules = urljoin(row["site"], "/robots.txt")
+    except ValueError:
+        return row["type"], "blocked", path
+    status = download(rules, path + ".robots")
+    if status == "200":
         robots = urllib.robotparser.RobotFileParser()
-        robots.parse(open(path + ".robots", errors="ignore").read(500_000).splitlines())
+        with open(path + ".robots", errors="ignore") as source:
+            robots.parse(source.read(500_000).splitlines())
         if not robots.can_fetch(AGENT, row["site"]):
             return row["type"], "robots", path
-    return row["type"], curl(row["site"], path), path
+    elif status not in ("404", "410"):
+        return row["type"], "robots", path
+    return row["type"], download(row["site"], path), path
 
 
 def read(job):
