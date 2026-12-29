@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 
 export const repo = 'JasonColapietro/suede-creator-skills';
@@ -55,6 +56,50 @@ export function inventoryIssues(receipt, updates, current) {
     else if (expected[file] !== current.get(file)) issues.push('changed ' + file);
   }
   return issues;
+}
+
+// A normal main..HEAD diff is empty after merge, even if a plugin update
+// still serves the old skill set. Compare with the tree that cut this version.
+export function versionReport(root = '.') {
+  const git = (...args) => execFileSync('git', args, { cwd:root, encoding:'utf8', maxBuffer:16*1024*1024 });
+  const read = file => fs.readFileSync(path.join(root, file), 'utf8').trim();
+  const base = git('log', '--first-parent', '-1', '--format=%H', 'origin/main', '--', 'VERSION').trim();
+  if (!base) throw new Error('Cannot locate the last VERSION change on origin/main');
+  const released = git('show', base + ':VERSION').trim();
+  const version = read('VERSION');
+  const claude = JSON.parse(read('.claude-plugin/plugin.json')).version;
+  const codex = JSON.parse(read('.codex-plugin/plugin.json')).version;
+  if (version !== claude || version !== codex) {
+    return { warn:true, message:`Version mismatch: VERSION ${version}, Claude Code ${claude}, Codex ${codex}. Synchronize both plugin manifests.` };
+  }
+  const baseline = released + ' at ' + base.slice(0, 10);
+  if (version !== released) {
+    const order = version.localeCompare(released, 'en', {numeric:true});
+    if (order <= 0) return { warn:true, message:`Version ${version} does not advance ${baseline}.` };
+    return { warn:false, message:`Plugin version ${version} advances ${baseline}.` };
+  }
+
+  const before = new Set(git('ls-tree', '-r', '--name-only', '-z', base, '--', 'skills').split('\0'));
+  const files = [
+    ...git('diff', '--no-renames', '--name-only', '-z', base, '--', 'skills').split('\0'),
+    ...git('ls-files', '--others', '--exclude-standard', '-z', '--', 'skills').split('\0')
+  ];
+  const touched = new Set();
+  for (const file of files) {
+    const match = file.match(/^skills\/([a-z0-9-]+)\/(.+)$/);
+    if (match && match[2] !== 'CARD.md') touched.add(match[1]);
+  }
+  const changes = {added:[], updated:[], removed:[]};
+  for (const name of [...touched].sort()) {
+    const file = 'skills/' + name + '/SKILL.md';
+    const exists = fs.existsSync(path.join(root, file));
+    if (!before.has(file) && !exists) continue;
+    changes[!exists ? 'removed' : before.has(file) ? 'updated' : 'added'].push(name);
+  }
+  const summary = Object.entries(changes).filter(([, names]) => names.length)
+    .map(([kind, names]) => `${names.length} ${kind} (${names.join(', ')})`).join('; ');
+  if (!summary) return { warn:false, message:`Skill files match plugin ${baseline}.` };
+  return { warn:true, message:`Version drift since ${baseline}: ${summary}. Bump the pack and plugin versions so existing installs can update.` };
 }
 
 // Keep the strict validator's inclusive 40-commit allowance. Also check the
