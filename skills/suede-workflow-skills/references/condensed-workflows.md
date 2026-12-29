@@ -16,6 +16,7 @@ Each section is the minimum viable version of one specialist's workflow.
 | [Suedify Workflow](#suedify-workflow) | `suede-design` (Restyle mode) |
 | [Design Workflow](#design-workflow) | `suede-design` |
 | [Upskill Workflow](#upskill-workflow) | `suede-upskill` |
+| [Pack Ship Workflow](#pack-ship-workflow) | `suede-pack-ship` |
 | [Component Lab Workflow](#component-lab-workflow) | `suede-component-lab` |
 | [Interface Explanation Workflow](#interface-explanation-workflow) | `suede-interface-explain` |
 | [Copy And SEO Workflow](#copy-and-seo-workflow) | `suede-copy`, `suede-seo-audit` |
@@ -73,6 +74,15 @@ Exclude mixed records, secrets and raw text. Merge retries into one incident.
 Rank recurring causes by user corrections, failed runs and fix-up commits.
 Check existing tooling and contrary evidence first. Offer the smallest change
 with a failing and passing test. Only implement selected or requested remedies.
+
+## Pack Ship Workflow
+
+For a Suede Skills change, run `node scripts/pack-ship.mjs check` from the
+repository root. Register the skill in the catalog, router, book index, public
+pages and directory scope. Run the `prepare` phase. If the source inventory
+changed, pin the clean commit with `directory` using verified citation inputs.
+Review changelog drift at 30 commits. Run `preview` with the affected slugs
+over HTTP, inspect both widths and run `npm test` before reporting results.
 
 ## Design Workflow
 

@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { currentReceipt } from '../scripts/lib/pack-ship.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -35,8 +36,7 @@ const retiredReceipt = read('directory/intake/2026-12-26-retired-suede-skills.js
 const installReceipt = read('directory/intake/2026-12-26-install-suede-skills.json');
 const seoReceipt = read('directory/intake/2026-12-28-seo-suede-skills.json');
 const upskillReceipt = read('directory/intake/2026-12-29-upskill-suede-skills.json');
-const receiptText = upskillReceipt;
-const receipt = JSON.parse(receiptText);
+const receipt = currentReceipt(root, data);
 const updatePath = 'directory/intake/first-party-listing-updates.json';
 const updates = fs.existsSync(path.join(root, updatePath)) ? JSON.parse(read(updatePath)) : [];
 const updated = new Map(updates.map(update => [update.listing.slug, update]));
@@ -96,6 +96,7 @@ test('first-party reports and retained source inventories describe the exact rev
   assert.equal(sha256(retiredReceipt), '6ec1b437feb05bcaa220510cffe8da35933baaee8ffd342924c9736f1841900d');
   assert.equal(sha256(installReceipt), 'df0571f20b1d3389e35f979317139bb47ca31ead881dedd65f040c6fd39b15c8');
   assert.equal(sha256(seoReceipt), 'ada05e6611d75b99436723db4898ed000b3b8e5c5e7ee79eab88caa0a75e7398');
+  assert.equal(sha256(upskillReceipt), '5179837ecdb7bcbf70a0a66ba4e1d17f8ba5f841dcfb7998a435f1060ff0cd07');
   assert.equal(receipt.external_before_sha256, receipt.external_after_sha256);
   assert.deepEqual(receipt.scope, active);
   assert.equal(git(['rev-parse', '--verify', receipt.source_revision + '^{commit}']).toString().trim(), receipt.source_revision);

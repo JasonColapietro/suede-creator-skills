@@ -1274,6 +1274,12 @@ for (const spec of specialtyIndex) {
       expected: spec.count
     },
     {
+      file: "docs/plugins.html",
+      label: `install page lane: ${spec.key}`,
+      re: new RegExp(`<h3>${escapeRegExp(label)}</h3>\\s*<span class="lane-count">(\\d+) skills</span>`),
+      expected: spec.count
+    },
+    {
       file: "docs/index.html",
       label: `homepage lane index: ${spec.key}`,
       re: new RegExp(`<span class="lane-name">${escapeRegExp(label)}</span>\\s*<span class="lane-desc">[^<]*</span>\\s*<span class="lane-count">(\\d+) skills</span>`),

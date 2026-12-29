@@ -56,6 +56,7 @@
         "suede-interface-explain",
         "suede-ops-architecture",
         "suede-ops-assessment",
+        "suede-pack-ship",
         "suede-parity-contract",
         "suede-play-release",
         "suede-release-linter",
@@ -155,11 +156,11 @@
       "key": "ship",
       "label": "Ship",
       "summary": "Get the change built, reviewed, and merged.",
-      "count": 14,
+      "count": 15,
       "lanes": [
         {
           "label": "Orchestration & routing",
-          "count": 6
+          "count": 7
         },
         {
           "label": "Code review & CI",
@@ -1131,6 +1132,16 @@
       "description": "Use when explicitly asked to \"find recurring agent rework\" or rank which skills, hooks or automations would prevent repeated corrections in one project. Compare authorized session evidence, fix-up commits and CI failures with existing tools. NOT FOR: grading a model (suede-ai-eval), reviewing a patch (suede-code), or choosing the next product task (suede-workflow-skills).",
       "useWhen": "Rank repeated agent corrections in one project by recovery effort and identify gaps in existing tools.",
       "displayName": "Suede Upskill Skills"
+    },
+    {
+      "name": "suede-pack-ship",
+      "area": "workflow",
+      "specialty": "ship",
+      "lane": "Orchestration & routing",
+      "line": "Ship a Suede skill with updated docs, a verified directory listing and a preview of the live theme.",
+      "description": "Use when asked to \"ship a Suede skill\", add a skill to Suede Skills or refresh a first-party listing after a pack change. Check registration, rebuild cards and docs, pin the reviewed files, verify the current theme and flag changelog drift. NOT FOR: shipping an app, general code review (suede-code) or a registry release.",
+      "useWhen": "Add or update a skill in Suede Skills and check the pack directory inventory, changelog and production preview.",
+      "displayName": "Suede Pack Ship Skills"
     }
   ],
   "mcp": {

@@ -382,6 +382,23 @@ const ROUTING_EVAL = [
   ["write copy for my homepage hero", "suede-copy"]
 ];
 
+test("pack maintenance routes to Pack Ship and preserves external directory submissions", async () => {
+  await withSession(async (session) => {
+    await session.initialize();
+    for (const [query, expected] of [
+      ["ship a Suede skill", "suede-pack-ship"],
+      ["add a skill to Suede Skills", "suede-pack-ship"],
+      ["check the Suede pack directory inventory and changelog", "suede-pack-ship"],
+      ["submit to directories", "suede-directory-submissions"]
+    ]) {
+      const response = await session.request("tools/call", {
+        name: "search_suede_skills", arguments: { query, limit: 1 }
+      });
+      assert.equal(response.result.structuredContent.matches[0]?.name, expected, query);
+    }
+  });
+});
+
 test("search routes real task phrasings to the owning skill", async () => {
   await withSession(async (session) => {
     await session.initialize();
