@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { currentReceipt, drift, inventoryIssues, repo } from './lib/pack-ship.mjs';
+import { currentReceipt, drift, homepageLinkIssues, inventoryIssues, repo } from './lib/pack-ship.mjs';
 
 const read = file => fs.readFileSync(file, 'utf8');
 const json = file => JSON.parse(read(file));
@@ -51,6 +51,7 @@ function registration() {
     for (const name of names) if (!active.includes(name)) issues.push('retired ' + label + ' entry ' + name);
   }
   const home = read('docs/index.html'), index = read('docs/skills/index.html').replaceAll('href="./', 'href="');
+  issues.push(...homepageLinkIssues(home, active));
   for (const name of active) {
     if (!fs.existsSync('docs/skills/' + name + '.html')) issues.push('missing page ' + name);
     if (!home.includes('https://skills.suedeai.ai/skills/' + name + '.html"')) issues.push('missing homepage schema entry ' + name);
@@ -85,10 +86,10 @@ function check() {
   const issues = inventoryIssues(receipt, updates(), files);
   const own = data.skills.filter(s => s.repo === repo).map(s => s.name);
   const { active, issues: missing } = registration();
-  issues.push(...missing);
   for (const name of active) if (!own.includes(name)) issues.push('missing directory listing ' + name);
   for (const name of own) if (!active.includes(name)) issues.push('retired directory listing ' + name);
-  if (issues.length) throw new Error(issues.join('\n') + '\nReview source changes, commit them and run the directory phase.');
+  if (issues.length) issues.push('Review source changes, commit them and run the directory phase.');
+  if (missing.length || issues.length) throw new Error([...missing, ...issues].join('\n'));
   console.log(active.length + ' skills registered, ' + files.size + ' source files match the reviewed inventory.');
   if (level === 'late') process.exitCode = 1;
 }

@@ -14,6 +14,38 @@ export function currentReceipt(root, data) {
     .map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))), data.repos[repo].commit_sha);
 }
 
+// The homepage also names every skill in JSON-LD. Only anchors inside the
+// catalog count here. The browser pass checks the expanded, rendered links.
+export function homepageLinkIssues(html, active) {
+  const markup = html.replace(/<!--[\s\S]*?-->|<(script|style|template)\b[^>]*>[\s\S]*?<\/\1>/gi, '');
+  const section = markup.match(/<section\b[^>]*\sid=["']catalog["'][^>]*>([\s\S]*?)<\/section>/i)?.[1];
+  if (!section) return ['missing homepage catalog section'];
+  const hrefs = [];
+  for (const [tag] of section.matchAll(/<a\s[^>]*>/gi)) {
+    if (/\s(?:hidden|inert)(?=[\s=>])|\saria-disabled=["']true["']/i.test(tag)) continue;
+    const href = tag.match(/\shref\s*=\s*["']([^"']+)["']/i)?.[1];
+    if (href) hrefs.push(href);
+  }
+  return catalogHrefIssues(hrefs, active);
+}
+
+export function catalogHrefIssues(hrefs, active) {
+  const counts = new Map();
+  const origin = 'https://skills.suedeai.ai';
+  for (const href of hrefs) {
+    if (!URL.canParse(href, origin)) continue;
+    const url = new URL(href, origin);
+    const name = url.pathname.match(/^\/skills\/([a-z0-9-]+)\.html$/)?.[1];
+    if (name && url.origin === origin) counts.set(name, (counts.get(name) || 0) + 1);
+  }
+  const issues = [];
+  for (const name of active) {
+    if (!counts.has(name)) issues.push('missing homepage catalog link ' + name);
+    else if (counts.get(name) > 1) issues.push('duplicate homepage catalog link ' + name);
+  }
+  return issues;
+}
+
 export function inventoryIssues(receipt, updates, current) {
   const expected = Object.assign({}, receipt.source_files, ...updates.map(u => u.source_files));
   const issues = [];
