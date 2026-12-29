@@ -4562,6 +4562,9 @@
  "jasoncolapietro/suede-creator-skills/suede-animation-tools": {
   "category": "frontend-design"
  },
+ "jasoncolapietro/suede-creator-skills/suede-upskill": {
+  "category": "ai-agents-llm"
+ },
  "jasoncolapietro/suede-creator-skills/suede-v2-simplifier": {
   "category": "developer-tools"
  },

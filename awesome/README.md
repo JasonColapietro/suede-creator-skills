@@ -8,7 +8,7 @@
 
 Compare agent skills with **0–99 quality scores**, verified against [Suede’s published rubric](https://skills.suedeai.ai/directory/methodology/). Find the workflow for your task, compare the evidence behind its score, then inspect the source before you install.
 
-Browse **4,092 scored skills from 191 repositories** across **16 categories**, with publisher credits and direct source links.
+Browse **4,093 scored skills from 191 repositories** across **16 categories**, with publisher credits and direct source links.
 
 The GitHub companion to the [Agent Skills Directory](https://skills.suedeai.ai/directory/), maintained by [Jason Colapietro / Suede](https://suedeai.ai/founder). Coverage follows the directory’s accepted snapshot and editorial rules. The [Suede Skills pack](../README.md) has its own installation guide.
 
@@ -26,7 +26,7 @@ The published quality scale is **0–99**. The rubric totals **100 points**; pub
 
 | Quality score / 100 | Accepted skills | Browse |
 | --- | ---: | --- |
-| **90–99 · A** | 2,527 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
+| **90–99 · A** | 2,528 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=A) |
 | **80–89 · B** | 1,524 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=B) |
 | **70–79 · C** | 41 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=C) |
 | **0–69 · D** | 0 | [View scored skills on Suede](https://skills.suedeai.ai/directory/?sort=score&grade=D) |
@@ -37,7 +37,7 @@ For GitHub browsing, choose a category below. Numeric scores lead every listing,
 
 | Category | Quality scores / 100 | Accepted skills | Repositories |
 | --- | ---: | ---: | ---: |
-| [AI Agents and LLM Engineering](categories/ai-agents-llm.md) | **78–99 / 100** | 618 | 78 |
+| [AI Agents and LLM Engineering](categories/ai-agents-llm.md) | **78–99 / 100** | 619 | 78 |
 | [Developer Tools and Frameworks](categories/developer-tools.md) | **78–99 / 100** | 581 | 74 |
 | [Marketing and SEO](categories/marketing-seo.md) | **82–99 / 100** | 417 | 32 |
 | [Product Management](categories/product-management.md) | **82–98 / 100** | 242 | 20 |
@@ -159,7 +159,7 @@ The [publisher index](publishers.md) credits every listed repository and its own
 
 Accepted listing requests also enter through the [inclusion register](../directory/inclusions.json). Descriptions and scores come from [the saved dataset](../directory/skills.json); category copy comes from [the category definitions](../directory/categories.json). Upstream skills retain their own licenses and authorship.
 
-Dataset SHA-256: `ffb4907ae1cc8996d7b2f2ffa8f9a10f3889ef183a56bde66f549d6bcdaf8df1`.
+Dataset SHA-256: `c9246e4ae723652a57d5917c598bc3eafbc0547e44371de99617c418f4ac7302`.
 
 ## Contribute and update
 

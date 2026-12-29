@@ -53,6 +53,7 @@ python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-githu
   skills/suede-code \
   skills/suede-ci-gate \
   skills/suede-graph-flo-xr \
+  skills/suede-upskill \
   skills/suede-ai-eval \
   skills/suede-parity-contract \
   skills/suede-seo-audit \

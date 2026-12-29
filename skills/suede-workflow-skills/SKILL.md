@@ -101,6 +101,7 @@ cap.
 | Map how work happens today before designing a system | `suede-ops-assessment` |
 | Design the system: entities, write paths, agent vs. human routing | `suede-ops-architecture` |
 | Search competing plans, then build and gate one multi-file change | `suede-graph-flo-xr` |
+| Explicit project review of recurring agent rework and automation opportunities. Session history requires opt-in | `suede-upskill` |
 | Eval cases and acceptance gates for LLM, RAG, or agent behavior | `suede-ai-eval` |
 | Simplify existing code or a user flow and verify behavior before and after | `suede-v2-simplifier` |
 | Keep one canonical value identical across web, app, docs, services | `suede-parity-contract` |
@@ -119,7 +120,7 @@ cap.
 | Any copy surface, docs, explainers, agent docs, answer-first SEO pass | `suede-copy` |
 | Strip AI patterns from finished text, or a findings-only slop audit | `suede-deslop` |
 | One high-stakes public piece with research and an adversarial fact audit | `suede-ship-copy` |
-| Read-only whole-flow review or UI diff review; tokens, hierarchy, accessibility, authorized surface builds, restyles and visual QA | `suede-design` |
+| Read-only whole-flow review or UI diff review; tokens, hierarchy, accessibility, authorized surface builds, restyles, viewport audits and motion QA | `suede-design` |
 | Dev-only component workbench importing real components, synthetic states, stress fixtures and live variants | `suede-component-lab` |
 | Read-only explanation of an interface mechanism, with source locations, state transitions and observed behavior | `suede-interface-explain` |
 | Pick one official design guide for spacing, grid and breakpoints when a layout is cramped or has no rules | `suede-design-guides` |

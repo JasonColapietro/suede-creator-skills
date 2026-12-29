@@ -33,7 +33,9 @@ const layoutReceipt = read('directory/intake/2026-12-25-layout-suede-skills.json
 const guidesReceipt = read('directory/intake/2026-12-25-guides-suede-skills.json');
 const retiredReceipt = read('directory/intake/2026-12-26-retired-suede-skills.json');
 const installReceipt = read('directory/intake/2026-12-26-install-suede-skills.json');
-const receiptText = read('directory/intake/2026-12-28-seo-suede-skills.json');
+const seoReceipt = read('directory/intake/2026-12-28-seo-suede-skills.json');
+const upskillReceipt = read('directory/intake/2026-12-29-upskill-suede-skills.json');
+const receiptText = upskillReceipt;
 const receipt = JSON.parse(receiptText);
 const updatePath = 'directory/intake/first-party-listing-updates.json';
 const updates = fs.existsSync(path.join(root, updatePath)) ? JSON.parse(read(updatePath)) : [];
@@ -93,6 +95,7 @@ test('first-party reports and retained source inventories describe the exact rev
   assert.equal(sha256(read('directory/intake/2026-12-25-animation-suede-skills.json')), '57db0df74102e3d06ee582529063d7f656bc7642c508b154818c7764dd242894');
   assert.equal(sha256(retiredReceipt), '6ec1b437feb05bcaa220510cffe8da35933baaee8ffd342924c9736f1841900d');
   assert.equal(sha256(installReceipt), 'df0571f20b1d3389e35f979317139bb47ca31ead881dedd65f040c6fd39b15c8');
+  assert.equal(sha256(seoReceipt), 'ada05e6611d75b99436723db4898ed000b3b8e5c5e7ee79eab88caa0a75e7398');
   assert.equal(receipt.external_before_sha256, receipt.external_after_sha256);
   assert.deepEqual(receipt.scope, active);
   assert.equal(git(['rev-parse', '--verify', receipt.source_revision + '^{commit}']).toString().trim(), receipt.source_revision);
@@ -147,6 +150,17 @@ test('first-party reports and retained source inventories describe the exact rev
     assert.equal(report.snapshot.id, data.snapshot_id);
     assert.equal(report.quality.score, skill.score);
     assert.ok(report.source.skill_md_url.includes(`/blob/${revision}/skills/${skill.name}/SKILL.md`));
+  }
+});
+
+test('the Upskill intake retains the five reviewed listings it absorbs', () => {
+  const archive = read('directory/intake/2026-12-29-reconciled-listing-updates.json');
+  assert.equal(archive, git(['show', JSON.parse(upskillReceipt).source_revision + ':' + updatePath]).toString());
+  const reviews = JSON.parse(archive);
+  assert.equal(reviews.length, 5);
+  for (const review of reviews) {
+    assert.equal(review.previous_source_revision, JSON.parse(seoReceipt).source_revision);
+    assert.deepEqual(own.find(s => s.slug === review.listing.slug), review.listing);
   }
 });
 

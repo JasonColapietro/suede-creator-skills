@@ -5,11 +5,11 @@
   </picture>
 </a>
 
-**[Search the catalog](https://skills.suedeai.ai/skills/#catalog)** · **[Browse by pack](#browse-by-pack)** · **[Browse skill source](#the-skills)** · **[Install all 84 skills](#install-all-84-skills)**
+**[Search the catalog](https://skills.suedeai.ai/skills/#catalog)** · **[Browse by pack](#browse-by-pack)** · **[Browse skill source](#the-skills)** · **[Install all 85 skills](#install-all-85-skills)**
 
 Suede publishes open-source skills for Claude Code, Codex, and other agents. Search by task, inspect a skill’s instructions on GitHub, or install a focused pack.
 
-## Install all 84 skills
+## Install all 85 skills
 
 One line gets you the whole pack. Paste the one for your agent into a terminal, then restart the agent.
 
@@ -62,7 +62,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 <a name="spec-ship"></a>
 
-### Ship · 13
+### Ship · 14
 
 *Get the change built, reviewed, and merged.*
 
@@ -72,6 +72,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 | [`suede-ops-architecture`](skills/suede-ops-architecture) | Settle what gets automated and who owns each step before anyone builds the system. | “turn this ops assessment into a plan” |
 | [`suede-ops-assessment`](skills/suede-ops-assessment) | See where your team loses hours, and what those hours cost, before you automate anything. | “where is our team losing time” |
 | [`suede-ship-copy`](skills/suede-ship-copy) | Run your most important page past research agents, a fact check, and a tough editor. | “research and draft this launch page” |
+| [`suede-upskill`](skills/suede-upskill) | Find the corrections you keep making and choose a test, hook or skill to prevent them. | “find recurring agent rework” |
 | [`suede-workflow-skills`](skills/suede-workflow-skills) | Not sure which skill you need? Describe the job and this one picks for you. | “which Suede skill should I use?” |
 | [`suede-ai-eval`](skills/suede-ai-eval) | Write the tests that tell you when your AI feature gets an answer wrong. | “write evals for this AI feature” |
 | [`suede-ci-gate`](skills/suede-ci-gate) | Stop broken code from merging, and unstick the checks that hang on pending. | “fix a required check stuck pending” |
@@ -353,7 +354,7 @@ Suede Skills gives founders, marketers, and small teams reusable workflows for S
 
 These are **public, broadly reusable, open-source skill folders**, installable from one path. Every `skills/<name>/SKILL.md` is readable on GitHub. The pack also covers campaign planning, code review, app delivery, and music release prep. Original work is MIT licensed; adapted components keep their upstream licenses, listed in [NOTICE.md](NOTICE.md). No binaries, no telemetry, no accounts.
 
-<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 84 skills in six specialties. Ship 13, Craft 14, Get found 26, Demand channels 9, Revenue and retention 10, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
+<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 85 skills in six specialties. Ship 13, Craft 14, Get found 26, Demand channels 9, Revenue and retention 10, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
 
 ## Suede Awesome Everything
 
@@ -375,7 +376,7 @@ The SEO skill is [listed on seoskills.sh](https://seoskills.sh/jasoncolapietro/s
 <details>
 <summary>Project badges and listings</summary>
 
-[![Skills: 84](https://img.shields.io/badge/skills-84-c8a96e?labelColor=080808)](#the-skills)
+[![Skills: 85](https://img.shields.io/badge/skills-85-c8a96e?labelColor=080808)](#the-skills)
 [![Licenses: MIT + BSD](https://img.shields.io/badge/licenses-MIT_%2B_BSD-c8a96e?labelColor=080808)](NOTICE.md)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
 [![Codex](https://img.shields.io/badge/Codex-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
