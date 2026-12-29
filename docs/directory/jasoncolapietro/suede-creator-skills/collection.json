@@ -1501,15 +1501,17 @@
       "description": "Suede Campaign in a Box Skills. Use when asked to \"plan a release campaign\" for a song, era, show or catalog: select a lane and build announce, tease, launch and follow-up assets with rights gaps and fan actions. NOT FOR: isolated copy (suede-copy), sync packages (suede-sync-packaging), rights resolution (suede-rights-passport), or software releases (release preparation).",
       "category": "marketing-seo",
       "license": "MIT",
-      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231",
+        "revision": "c3dface610447a225801b9998715da14144ad963",
         "revision_status": "recorded",
-        "repository_commit_date": "2026-12-28",
-        "assessment_date": "2026-12-28",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231/skills/suede-campaign-in-a-box/SKILL.md"
+        "repository_commit_date": "2026-12-29",
+        "assessment_date": "2026-12-29",
+        "previous_revision": "2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231",
+        "listing_update_sha256": "dac5e1fc8faa01c8865cbb6d233c440b4bc8627c3d3b43c7718e082e37429fd8",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/skills/suede-campaign-in-a-box/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -1595,10 +1597,10 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-campaign-in-a-box/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-campaign-in-a-box",
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/c3dface610447a225801b9998715da14144ad963/skills/suede-campaign-in-a-box",
       "install": {
         "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-campaign-in-a-box",
-        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-campaign-in-a-box/SKILL.md"
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/skills/suede-campaign-in-a-box/SKILL.md"
       }
     },
     {
@@ -6271,15 +6273,17 @@
       "description": "Use when asked \"how do local practices get patients\", \"what are dentists near me doing online\", \"reverse engineer practices in my county\", or \"where are local clinics weak\". Lists practices in an area from open map data, reads each public homepage once, counts channels and booking tools by practice type, and ranks the user's gaps. NOT FOR: tearing down one named company (use suede-reverse-engineer-anyone), collecting contacts, or outreach lists.",
       "category": "marketing-seo",
       "license": "MIT",
-      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231",
+        "revision": "c3dface610447a225801b9998715da14144ad963",
         "revision_status": "recorded",
-        "repository_commit_date": "2026-12-28",
-        "assessment_date": "2026-12-28",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231/skills/suede-rea-practice/SKILL.md"
+        "repository_commit_date": "2026-12-29",
+        "assessment_date": "2026-12-29",
+        "previous_revision": "2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231",
+        "listing_update_sha256": "6ce6b569ba57e3d8d0a1142493689642fef0db4eecc30a2736a9975ecad6d82d",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/skills/suede-rea-practice/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -6365,10 +6369,10 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-rea-practice/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-rea-practice",
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/c3dface610447a225801b9998715da14144ad963/skills/suede-rea-practice",
       "install": {
         "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-rea-practice",
-        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-rea-practice/SKILL.md"
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/skills/suede-rea-practice/SKILL.md"
       }
     },
     {
@@ -6907,15 +6911,17 @@
       "description": "Define lifecycle stages, fit and engagement scores, MQL/SQL handoffs, routing SLAs, pipeline hygiene, CRM automation, deal-desk tiers, and dashboard metrics. Use when asked to \"fix our lead routing\" or specify revenue operations. Returns implementation-ready rules with owners and measurement. NOT FOR: prospect lists (use suede-prospecting), outbound copy (use suede-cold-email), lifecycle campaigns (use suede-emails), pricing strategy (use suede-pricing), or unapproved production CRM changes.",
       "category": "data-databases",
       "license": "MIT",
-      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231",
+        "revision": "c3dface610447a225801b9998715da14144ad963",
         "revision_status": "recorded",
-        "repository_commit_date": "2026-12-28",
-        "assessment_date": "2026-12-28",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231/skills/suede-revops/SKILL.md"
+        "repository_commit_date": "2026-12-29",
+        "assessment_date": "2026-12-29",
+        "previous_revision": "2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231",
+        "listing_update_sha256": "137c01a05b0ce5bd7e2f3113f3de8af66870976da6cfd404fb0080c6e7d4e363",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/skills/suede-revops/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -7001,10 +7007,10 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-revops/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-revops",
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/c3dface610447a225801b9998715da14144ad963/skills/suede-revops",
       "install": {
         "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-revops",
-        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-revops/SKILL.md"
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/skills/suede-revops/SKILL.md"
       }
     },
     {
@@ -7861,15 +7867,17 @@
       "description": "Turn landing, launch, campaign, and product pages into measured conversion paths: funnel stage, friction, hero, proof, CTAs, pricing, mobile QA, and pre-registered experiments. Use when asked to \"fix this page that gets no signups\" or improve demos and sales from existing traffic. Implements and verifies changes within scope. NOT FOR: SEO scores (use suede-seo-audit), AI citations (use suede-ai-seo), promotion grades (use suede-visibility-grader), or copy alone (use suede-copy).",
       "category": "marketing-seo",
       "license": "MIT",
-      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231",
+        "revision": "c3dface610447a225801b9998715da14144ad963",
         "revision_status": "recorded",
-        "repository_commit_date": "2026-12-28",
-        "assessment_date": "2026-12-28",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231/skills/suede-site-alchemy/SKILL.md"
+        "repository_commit_date": "2026-12-29",
+        "assessment_date": "2026-12-29",
+        "previous_revision": "2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231",
+        "listing_update_sha256": "6f7130fe38e1c295093f42a754a3b5be7d55727f6fce4477aa6ce81d53566bd8",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/skills/suede-site-alchemy/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -7955,10 +7963,10 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-site-alchemy/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-site-alchemy",
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/c3dface610447a225801b9998715da14144ad963/skills/suede-site-alchemy",
       "install": {
         "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-site-alchemy",
-        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-site-alchemy/SKILL.md"
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/skills/suede-site-alchemy/SKILL.md"
       }
     },
     {
@@ -8709,15 +8717,17 @@
       "description": "Grade one public page A-F across findability, first-screen clarity, CTA pull, proof and trust, AI citation readiness, and design signal, with up to five ranked fixes. Use when asked to \"grade this page before promotion\" or give a quick readiness check of a landing page, README, docs, or campaign. NOT FOR: deep SEO and schema audits (use suede-seo-audit), AI crawler/citation measurement (use suede-ai-seo), or implementing conversion changes (use suede-site-alchemy).",
       "category": "marketing-seo",
       "license": "MIT",
-      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231",
+        "revision": "c3dface610447a225801b9998715da14144ad963",
         "revision_status": "recorded",
-        "repository_commit_date": "2026-12-28",
-        "assessment_date": "2026-12-28",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231/skills/suede-visibility-grader/SKILL.md"
+        "repository_commit_date": "2026-12-29",
+        "assessment_date": "2026-12-29",
+        "previous_revision": "2c1ad37bb3e9c78e2dfd3c43dd0ce5f563a8e231",
+        "listing_update_sha256": "e14cba1f581211e8521c3bdacf41a12018ab4a1ecc02218b2cc3e3dbd97da9c0",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/skills/suede-visibility-grader/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -8803,10 +8813,10 @@
       },
       "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-visibility-grader/report.json",
       "review_url": null,
-      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-visibility-grader",
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/c3dface610447a225801b9998715da14144ad963/skills/suede-visibility-grader",
       "install": {
         "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-visibility-grader",
-        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-visibility-grader/SKILL.md"
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/c3dface610447a225801b9998715da14144ad963/skills/suede-visibility-grader/SKILL.md"
       }
     },
     {
