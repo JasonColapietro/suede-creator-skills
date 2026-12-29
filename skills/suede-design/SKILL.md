@@ -1,6 +1,6 @@
 ---
 name: suede-design
-description: "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; or verify a visual build. NOT FOR: only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code)."
+description: "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; audit responsive viewports, debug UI motion or verify a visual build. NOT FOR: only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code)."
 metadata:
   display-name: "Suede Design Skills"
 ---
@@ -59,6 +59,8 @@ exactly as the brand system defines them; never invent new ones.
 |---|---|
 | Audit a screen or complete flow | **Review:** read-only; read `references/interface-review.md`, then inspect the relevant domains. |
 | Review a branch, PR, commit range or working changes | **UI diff:** read-only; resolve exact base/head/scope, compare both sides and affected consumers. |
+| Viewport audit or breakpoint regression | **Responsive QA:** follow [viewport audit](references/viewport-audit.md) to sweep scoped routes and capture annotated evidence. |
+| A transition jumps, clips or misbehaves when interrupted | **Motion QA:** use [motion debugging](references/motion-qa.md) for slow replay, drag and reduced motion. |
 | A clear, small visual fix | **Fix:** reproduce, make the named edit, render, inspect again. |
 | New surface or ambiguous redesign | **Design:** use the brief and existing authorization; resolve material missing choices, then build within scope. |
 | Large redesign or launch surface with words | **Surface build:** delivery contract first, then layout and words together, then QA. |
@@ -383,6 +385,9 @@ capability. Do not invent tools or silently install another skill.
 [Worked contract](references/usage-contract.md) gives a bounded input, expected output and failure check for this workflow.
 
 ## Provenance
+
+Viewport and motion guidance also adapts Jakub Krehel’s documentation at
+`0c1a63218beb7600046ab5e8b5bd6b6518468a36` under the same MIT notice.
 
 Review and domain guidance selectively adapts documentation from
 [jakubkrehel/skills at 592aedc](https://github.com/jakubkrehel/skills/tree/592aedc44d7d5b3e29740984252902f3e5402a1c),

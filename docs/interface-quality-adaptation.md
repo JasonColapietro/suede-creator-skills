@@ -39,6 +39,19 @@ were imported. No unrelated third-party reference artwork is redistributed.
 | `build-design` | Reuse existing | `suede-design` and existing implementation/visual-QA workflows. Use image-to-code only when available in the current runtime; otherwise inspect supplied images and implement through the project's existing tools. |
 | `teardown` | Omit | The entire executable drawing subsystem is excluded: separate JavaScript VM, SVG insertion, network and dependency trust risks are unnecessary for this documentation layer. |
 
+## Follow-up review
+
+Compared with [0c1a632](https://github.com/jakubkrehel/skills/tree/0c1a63218beb7600046ab5e8b5bd6b6518468a36).
+The MIT notice also travels with `suede-upskill`. The two local helpers were
+written for Suede. No upstream code or dependencies were copied.
+
+| Additional skill | Decision | Owner and scope |
+|---|---|---|
+| `viewport-audit` | Adapt | `suede-design` uses the caller’s isolated browser page for sampled widths, breakpoint checks and annotated evidence. Audits stay read-only. |
+| `better-motion` | Adapt | `suede-design` and `suede-component-lab` share slow replay, reversal, drag and reduced motion checks. Project timing remains authoritative. |
+| `upskill` | Adapt | `suede-upskill` counts anonymous recovery events in one project. History requires explicit opt-in. |
+| `afk` | Omit | Unattended product changes fall outside a review of recurring work. |
+
 ## Ownership and runtime
 
 `suede-site-alchemy` retains funnel/conversion architecture; `suede-copy` retains

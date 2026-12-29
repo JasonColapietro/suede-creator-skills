@@ -65,6 +65,7 @@
         "suede-site-alchemy",
         "suede-sync-packaging",
         "suede-unslop-ui",
+        "suede-upskill",
         "suede-v2-simplifier",
         "suede-visibility-grader",
         "suede-workflow-skills"
@@ -154,11 +155,11 @@
       "key": "ship",
       "label": "Ship",
       "summary": "Get the change built, reviewed, and merged.",
-      "count": 13,
+      "count": 14,
       "lanes": [
         {
           "label": "Orchestration & routing",
-          "count": 5
+          "count": 6
         },
         {
           "label": "Code review & CI",
@@ -477,7 +478,7 @@
       "specialty": "craft",
       "lane": "Design & copy",
       "line": "See a component loading, empty, broken, and disabled before your users do.",
-      "description": "Use when asked \"stress test this component\", for a component workbench with reachable product states, or for stress fixtures and live variants of an existing UI component. Covers loading, empty, error, success, focus, disabled and permission scenarios. NOT FOR: whole-flow or UI diff review (use suede-design), mechanism explanations (use suede-interface-explain), funnel architecture (use suede-site-alchemy), or general correctness and payment review (use suede-code).",
+      "description": "Use when asked \"stress test this component\", to debug component motion in isolation, for a component workbench with reachable product states, or for stress fixtures and live variants of an existing UI component. Covers loading, empty, error, success, focus, disabled and permission scenarios. NOT FOR: whole-flow or UI diff review (use suede-design), mechanism explanations (use suede-interface-explain), funnel architecture (use suede-site-alchemy), or general correctness and payment review (use suede-code).",
       "useWhen": "Build a local component lab to compare real components across synthetic states and stress fixtures without production data or production routes.",
       "displayName": "Suede Component Lab Skills"
     },
@@ -517,7 +518,7 @@
       "specialty": "craft",
       "lane": "Design & copy",
       "line": "Have a screen reviewed or rebuilt in your own colors and type, on desktop and phone.",
-      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; or verify a visual build. NOT FOR: only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
+      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; audit responsive viewports, debug UI motion or verify a visual build. NOT FOR: only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
       "useWhen": "Review an existing flow or UI diff without editing, or implement an authorized design while preserving scope, existing brand and tokens; distinguish source findings from rendered proof.",
       "displayName": "Suede Design Skills"
     },
@@ -1120,6 +1121,16 @@
       "description": "Use when asked \"which animation library should I use\", \"make this UI move\", or to choose between Motion, Framer Motion, Anime.js, GSAP, Lottie, Remotion, Konva or plain CSS; to add an enter, exit, reorder, scroll or page transition; or to play a Lottie file. Picks the smallest tool for each effect, starting with what the browser and the project already have, then checks license, download size and reduced motion and tests the rendered result. NOT FOR: deciding a page's overall look or motion style (use suede-design), planning or rendering a marketing video (use suede-video), component state workbenches (use suede-component-lab), or explaining an existing effect (use suede-interface-explain).",
       "useWhen": "An interface needs motion and nobody has picked the tool. Match each effect to the smallest one, then check license, size and reduced motion.",
       "displayName": "Suede Animation Tools Skills"
+    },
+    {
+      "name": "suede-upskill",
+      "area": "workflow",
+      "specialty": "ship",
+      "lane": "Orchestration & routing",
+      "line": "Find the corrections you keep making and choose a test, hook or skill to prevent them.",
+      "description": "Use when explicitly asked to \"find recurring agent rework\" or rank which skills, hooks or automations would prevent repeated corrections in one project. Compare authorized session evidence, fix-up commits and CI failures with existing tools. NOT FOR: grading a model (suede-ai-eval), reviewing a patch (suede-code), or choosing the next product task (suede-workflow-skills).",
+      "useWhen": "Rank repeated agent corrections in one project by recovery effort and identify gaps in existing tools.",
+      "displayName": "Suede Upskill Skills"
     }
   ],
   "mcp": {

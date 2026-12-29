@@ -15,6 +15,7 @@ Each section is the minimum viable version of one specialist's workflow.
 |---|---|
 | [Suedify Workflow](#suedify-workflow) | `suede-design` (Restyle mode) |
 | [Design Workflow](#design-workflow) | `suede-design` |
+| [Upskill Workflow](#upskill-workflow) | `suede-upskill` |
 | [Component Lab Workflow](#component-lab-workflow) | `suede-component-lab` |
 | [Interface Explanation Workflow](#interface-explanation-workflow) | `suede-interface-explain` |
 | [Copy And SEO Workflow](#copy-and-seo-workflow) | `suede-copy`, `suede-seo-audit` |
@@ -63,6 +64,15 @@ Unmatched reference signals:
 Legal/brand caveats:
 Status: ship | ship-with-caveats | hold
 ```
+
+## Upskill Workflow
+
+Only on explicit request, review one project read-only. Use local changes and
+supplied CI evidence. Session content requires separate project-specific opt-in.
+Exclude mixed records, secrets and raw text. Merge retries into one incident.
+Rank recurring causes by user corrections, failed runs and fix-up commits.
+Check existing tooling and contrary evidence first. Offer the smallest change
+with a failing and passing test. Only implement selected or requested remedies.
 
 ## Design Workflow
 
@@ -118,6 +128,11 @@ preserve the target product's brand and approved assets.
 For design-system work, capture at least the token map, component inventory,
 state matrix, screenshot contract or preview board, asset register, migration
 notes, and a scored quality audit when the scope is broad enough.
+
+For responsive audits test around active breakpoints and container crossings,
+record exact overflow and match before/after captures on authorized fixes.
+For motion issues replay at 0.1×, test reversal and cancellation, then repeat
+at normal speed and with reduced motion.
 
 ## Component Lab Workflow
 

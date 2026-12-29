@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 // Keeps every bundled copy of a shared skill file byte-identical to its
 // canonical file. Skills install one folder at a time, so each adopting skill
-// ships its own copy instead of reading from another skill. Two files are
-// shared: the public-source collector and the layout systems reference.
+// ships its own copy instead of reading from another skill. Shared files include the collector, layout systems and motion QA.
 //
 //   node scripts/sync-collectors.mjs          write the copies
 //   node scripts/sync-collectors.mjs --check  exit 1 if any copy has drifted
@@ -25,6 +24,8 @@ export const LAYOUT_CANONICAL = "skills/suede-design-guides/references/layout-sy
 export const LAYOUT_COPIES = ["skills/suede-design/references/layout-systems.md"];
 
 const SHARED = [
+  { label: "Motion QA", canonical: "skills/suede-design/references/motion-qa.md",
+    copies: ["skills/suede-component-lab/references/motion-qa.md"] },
   { label: "Collector", canonical: CANONICAL, copies: COPIES },
   { label: "Layout systems", canonical: LAYOUT_CANONICAL, copies: LAYOUT_COPIES },
 ];
