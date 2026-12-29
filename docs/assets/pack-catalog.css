@@ -282,7 +282,7 @@
   font: 13px/1.65 var(--mono);
 }
 .pack-catalog .install-all code > span { display: block; }
-.pack-catalog .install-all .nb { white-space: nowrap; }
+.pack-catalog .install-all .nb { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
 .pack-catalog .term-copy {
   min-height: 36px;
   padding: 4px 12px;
