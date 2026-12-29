@@ -6,6 +6,7 @@
 // machine (saved under $XDG_CONFIG_HOME or ~/.config/suede-directory/).
 import fs from 'node:fs/promises';
 import os from 'node:os';
+import { randomUUID } from 'node:crypto';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { spawnSync } from 'node:child_process';
@@ -16,7 +17,13 @@ import { spawnSync } from 'node:child_process';
 export function proxyRetryEnv(error, env = process.env) {
   const proxy = env.HTTPS_PROXY || env.https_proxy || env.HTTP_PROXY || env.http_proxy;
   if (!proxy || env.NODE_USE_ENV_PROXY === '1' || !/fetch failed/i.test(String(error?.message))) return null;
-  return { ...env, NODE_USE_ENV_PROXY: '1', NODE_NO_WARNINGS: '1' };
+  // A retry runs the same CLI with an absolute Node path. Keep its environment small.
+  const retry = { NODE_USE_ENV_PROXY: '1' };
+  for (const key of ['HTTPS_PROXY', 'https_proxy', 'HTTP_PROXY', 'http_proxy', 'NO_PROXY', 'no_proxy',
+    'NODE_EXTRA_CA_CERTS', 'SSL_CERT_FILE', 'SSL_CERT_DIR', 'HOME', 'USERPROFILE', 'XDG_CONFIG_HOME', 'SystemRoot']) {
+    if (env[key] !== undefined) retry[key] = env[key];
+  }
+  return retry;
 }
 
 export const FEED_URL = 'https://suedeai.directory/weekly.json';
@@ -95,7 +102,20 @@ export async function main(args, env = process.env) {
     try { interests = parseInterests(JSON.parse(await fs.readFile(file, 'utf8')).interests.join(',')); }
     catch { throw new Error('No saved interests. Run with --interests "marketing, sales" --save'); }
   }
-  if (save) { await fs.mkdir(path.dirname(file), { recursive: true }); await fs.writeFile(file, JSON.stringify({ interests }, null, 2) + '\n'); }
+  if (save) {
+    const dir = path.dirname(file);
+    await fs.mkdir(dir, { recursive: true, mode: 0o700 });
+    if (!(await fs.lstat(dir)).isDirectory()) throw new Error('Expected a local preferences directory');
+    const temp = path.join(dir, randomUUID());
+    const handle = await fs.open(temp, 'wx', 0o600);
+    try {
+      try { await handle.writeFile(JSON.stringify({ interests }, null, 2) + '\n'); }
+      finally { await handle.close(); }
+      await fs.rename(temp, file);
+    } finally {
+      await fs.rm(temp, { force: true });
+    }
+  }
   const feed = feedFile ? JSON.parse(await fs.readFile(feedFile, 'utf8')) : await fetchFeed();
   return { ...brief(feed, interests, { limit }), ...(save ? { saved_to: file } : {}) };
 }

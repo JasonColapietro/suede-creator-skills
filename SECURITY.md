@@ -31,6 +31,17 @@ Security reports may cover plugin manifests and installation paths, bundled exec
 
 These exceptions are not a security certification. Changes to an excepted path require renewed review, and reports about those paths remain in scope.
 
-## Scanner version pin
+## Scanner coverage
 
-The HOL Plugin Scanner workflow installs `plugin-scanner` by exact version and SHA256, but that wheel leaves its `cisco-ai-skill-scanner` dependency as an open `~=2.0.12` range. `.github/hol-scanner-constraints.txt` pins that dependency to `2.0.13`, the release the current tree was reviewed against, so a new scanner release cannot change the verdict on an unchanged tree. Cisco `2.0.14` (2026-09-01) added a `UNICODE_OBFUSCATED_INSTRUCTION` rule that treats three or more non-ASCII characters in a Markdown file as obfuscation; it reported HIGH findings on em dashes, arrows and multiplication signs in four prose files that contain no homoglyphs. Moving the pin forward is a deliberate change: re-run the scan against the new release, then review each new finding on its own terms before editing the constraint.
+The HOL action runs plugin-scanner 3.61.0 and enforces the score and severity gate.
+The separate skill coverage workflow uses the HOL Guard 3.64.0a42 Cisco adapter
+and the corresponding locked Cisco skill scanner 2.3.3. It compares the 0.20.1
+source at `79381c44865c` with the proposed revision, using the balanced preset
+and a ten-minute budget per tree. It scans the entire skills directory together
+and checks the folder list against the MCP catalog. It fails on incomplete
+analysis, new high or critical findings, or changes to files with those findings.
+
+The job logs rule IDs, paths, counts and available line numbers for both trees.
+A successful comparison can include unresolved matches in unchanged files.
+The external registry runs independently. Its repository-wide MCP analysis
+has a different scope from the skill scan and the npm and Python packages.
