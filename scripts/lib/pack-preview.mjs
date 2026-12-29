@@ -5,7 +5,7 @@ import os from 'node:os';
 import { once } from 'node:events';
 import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { themeIssues } from './pack-ship.mjs';
+import { catalogHrefIssues, themeIssues } from './pack-ship.mjs';
 
 const mime = { '.html':'text/html; charset=utf-8', '.css':'text/css', '.js':'text/javascript',
   '.woff2':'font/woff2', '.svg':'image/svg+xml', '.webp':'image/webp', '.png':'image/png', '.json':'application/json' };
@@ -39,12 +39,25 @@ async function renderedTheme() {
   };
 }
 
+async function renderedCatalogIssues(page, active) {
+  const disclosure = page.locator('#catalog details').first();
+  if (await disclosure.count() && !await disclosure.evaluate(el => el.open)) {
+    await disclosure.locator('summary').first().click();
+  }
+  const hrefs = await page.locator('#catalog a[href]:visible').evaluateAll(links => links
+    .filter(link => !link.closest('[inert], [aria-disabled="true"]') &&
+      getComputedStyle(link).pointerEvents !== 'none' && link.innerText.trim())
+    .map(link => link.getAttribute('href')));
+  return catalogHrefIssues(hrefs, active);
+}
+
 export async function preview(names) {
   for (const name of names) {
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(name) || !fs.existsSync('skills/' + name + '/SKILL.md')) {
       throw new Error('Unknown skill ' + name);
     }
   }
+  const active = fs.readdirSync('skills').filter(name => fs.existsSync('skills/' + name + '/SKILL.md'));
   const { chromium } = createRequire(import.meta.url)('playwright');
   execFileSync('node', ['scripts/build-vercel.mjs'], { env:{...process.env, SUEDE_SITE:'skills'}, stdio:'inherit' });
   const server = serve(fs.realpathSync('dist/out'));
@@ -64,11 +77,17 @@ export async function preview(names) {
         await page.locator('h1').first().waitFor({state:'visible'});
         const state = await page.evaluate(renderedTheme);
         const issues = themeIssues(state, route !== '/');
-        if (route.endsWith('.html') && !await page.locator('.skill-masthead .skill-position').isVisible()) {
-          issues.push('missing skill grid');
+        if (route.endsWith('.html')) {
+          // Illustrated pages keep their own hero and put the grid at the end of main.
+          const tiles = page.locator('main .skill-position .pack-matrix .pack-tile:visible');
+          const count = await tiles.count();
+          if (count !== active.length) issues.push('skill grid shows ' + count + ' of ' + active.length + ' tiles');
         }
+        // Keep the initial homepage view for screenshots, then exercise the disclosure.
+        const capture = await page.screenshot({animations:'disabled'});
+        if (route === '/') issues.push(...await renderedCatalogIssues(page, active));
         if (issues.length) throw new Error(route + ' at ' + width + 'px: ' + issues.join(', ') + '\n' + JSON.stringify(state));
-        captures.set(label + '-' + width + '.png', await page.screenshot({animations:'disabled'}));
+        captures.set(label + '-' + width + '.png', capture);
         console.log('Verified ' + route + ' at ' + width + 'px');
       }
     }

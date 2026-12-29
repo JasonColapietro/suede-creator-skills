@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { drift, inventoryIssues, themeIssues, receiptFor } from '../scripts/lib/pack-ship.mjs';
+import { homepageLinkIssues, drift, inventoryIssues, themeIssues, receiptFor } from '../scripts/lib/pack-ship.mjs';
 
 test('ship log warns ten commits early, including pending merges, with the existing inclusive limit', () => {
   for (const [distance, level] of [[29,'ok'], [30,'warn'], [40,'warn'], [41,'late']]) {
@@ -40,4 +40,21 @@ test('screenshots require a rendered current theme over HTTP and no overflow', (
     assert.ok(themeIssues({...good,...bad}, true).length);
   }
   assert.deepEqual(themeIssues({...good,styles:['/assets/skills-theme.css']}, false), []);
+});
+
+test('the homepage catalog needs one real link per skill, including rows and chips', () => {
+  const row = '<a class="catalog-row" href="skills/one.html"><span>One</span></a>';
+  const chip = '<a class="catalog-chip" href="skills/two.html">Two</a>';
+  const check = links => homepageLinkIssues(`
+    <script type="application/ld+json">{"url":"https://skills.suedeai.ai/skills/one.html"}</script>
+    <section id="catalog"><details><summary>Browse</summary>
+      <!-- ${row} -->${links}${chip}
+    </details></section>
+    <footer>${row}</footer>`, ['one', 'two']);
+  assert.deepEqual(check(row), []);
+  for (const broken of ['', row.replace('href=', 'data-href='), row.replace('<a ', '<a hidden '),
+    row.replace('skills/', 'https://example.org/skills/'), row.replace('one.html', 'two.html')]) {
+    assert.ok(check(broken).includes('missing homepage catalog link one'));
+  }
+  assert.deepEqual(check(row + row), ['duplicate homepage catalog link one']);
 });
