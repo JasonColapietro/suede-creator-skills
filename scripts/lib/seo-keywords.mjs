@@ -433,6 +433,14 @@ export const SEO_KEYWORDS = {
     "read-only interface analysis",
     "Suede Skills",
   ],
+  "skills/suede-pack-ship.html": [
+    "pack ship",
+    "skill registration",
+    "directory inventory",
+    "changelog",
+    "production preview",
+    "Suede Skills",
+  ],
   "skills/suede-upskill.html": [
     "upskill skills",
     "repeated corrections",

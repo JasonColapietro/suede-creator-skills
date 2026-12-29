@@ -64,6 +64,9 @@ jobs:
       - name: Install locked dependencies
         run: npm ci --ignore-scripts
 
+      - name: Check pack inventory and changelog headroom
+        run: node scripts/pack-ship.mjs check
+
       - name: Validate and test the public pack
         run: npm run ci
 
@@ -116,6 +119,10 @@ jobs:
         run: npm run test:directory:browser
         env:
           DIRECTORY_SCREENSHOTS: ${{ runner.temp }}/directory-screenshots
+      - name: Verify the production Skills theme over HTTP
+        run: node scripts/pack-ship.mjs preview suede-pack-ship
+        env:
+          SUEDE_PREVIEW_DIR: ${{ runner.temp }}/directory-screenshots/pack
       - name: Verify SEO toolkit artwork on desktop and mobile
         run: npm run test:seo:browser
         env:

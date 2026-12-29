@@ -1,4 +1,5 @@
 import './test_visibility_scope.mjs';
+import './test_pack_ship.mjs';
 import './test_founder_recognition.mjs';
 import './test_creator_site_schema.mjs';
 import assert from 'node:assert/strict';

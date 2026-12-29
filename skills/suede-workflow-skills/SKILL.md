@@ -102,6 +102,7 @@ cap.
 | Design the system: entities, write paths, agent vs. human routing | `suede-ops-architecture` |
 | Search competing plans, then build and gate one multi-file change | `suede-graph-flo-xr` |
 | Explicit project review of recurring agent rework and automation opportunities. Session history requires opt-in | `suede-upskill` |
+| Add or update a skill in the Suede Skills pack, rebuild docs and verify directory evidence and live styling | `suede-pack-ship` |
 | Eval cases and acceptance gates for LLM, RAG, or agent behavior | `suede-ai-eval` |
 | Simplify existing code or a user flow and verify behavior before and after | `suede-v2-simplifier` |
 | Keep one canonical value identical across web, app, docs, services | `suede-parity-contract` |

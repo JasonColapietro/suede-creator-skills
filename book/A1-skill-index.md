@@ -13,6 +13,7 @@ describing the work in the words its description was written to catch.
 |---|---|
 | `suede-graph-flo-xr` | A multi-file repo change needs competing plans searched, scored, pruned, refuted, improved, and aggregated before only one selected plan mutates; light/standard/deep stop at 55/110/200 calls and production stays read-only |
 | `suede-upskill` | Find repeated agent corrections in one project and rank skills, hooks or tests that could prevent them |
+| `suede-pack-ship` | Rebuild a Suede skill change, verify the directory inventory and check the current site design |
 | `suede-workflow-skills` | You want the umbrella that loads the pack, or you are stalled and want one scored next move with a runnable prompt, not a menu |
 
 These three are also indexed together in the catalog as the Agentic Adderall

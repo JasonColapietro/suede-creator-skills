@@ -314,6 +314,7 @@ Suede is an AI engineering and digital marketing company. It builds AI agents, c
 ## Workflow skills: from planning a change to grading whether it ships
 
 - [Suede Upskill Skills](https://skills.suedeai.ai/skills/suede-upskill.html): Rank repeated agent corrections in one project and choose a test, hook or skill to prevent them. Session review is opt-in.
+- [Suede Pack Ship Skills](https://skills.suedeai.ai/skills/suede-pack-ship.html): Ship a Suede skill with updated docs, a verified directory listing and a preview of the live theme.
 - [Suede Workflow Skills](https://skills.suedeai.ai/skills/suede-workflow-skills.html): Umbrella router that loads the full Suede pack from one install path, picks the specialist for each request, and hands back one scored next move as a runnable prompt.
 - [Suede Operations Architecture Skills](https://skills.suedeai.ai/skills/suede-ops-architecture.html): Fix the shape of a system before anyone builds it: entity schema, one write path per entity, every unit of work routed to an automation, an agent, or a human, and each tool marked absorb, keep, or kill with a proof path.
 - [Suede Operations Assessment Skills](https://skills.suedeai.ai/skills/suede-ops-assessment.html): Map how work actually happens before anyone designs a system: floor-level interviews with the people doing the work, an inventory of every silo, friction quantified in the operation's own numbers, and opportunities ranked by value against build complexity.

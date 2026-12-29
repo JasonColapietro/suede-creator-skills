@@ -73,6 +73,15 @@ appears only in the name line and `alternateName`, and the search practice is
 write "Suede" or one of the two forms, do not add an exemption. Dated blog posts keep their frozen
 counts but use the current name.
 
+## Shipping a Suede skill
+
+Use [Suede Pack Ship Skills](skills/suede-pack-ship/SKILL.md). Run
+`node scripts/pack-ship.mjs check` for registration, source inventory and the
+30-commit changelog warning. After registration run the `prepare` phase, then
+refresh the directory from a clean source commit if the inventory changed.
+Run `node scripts/pack-ship.mjs preview <slug>` to verify the built site over
+HTTP before showing screenshots. A `file://` preview drops root-relative CSS.
+
 ## Adding or removing a skill: run `npm run fix:counts`
 
 The book quotes measurements of the pack in prose — how many `SKILL.md` files
