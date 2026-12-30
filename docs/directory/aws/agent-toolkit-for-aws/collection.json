@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "ffea6937e33c4f54a2afa769b3299eb5",
-    "dataset_sha256": "092173ae78066ad3365f713d219a075f06d0c568169fa00c6ba54dc04ada0ef0"
+    "id": "dd6dd8da9f644bfeb6b947f7263b39e0",
+    "dataset_sha256": "a4f5a8dd827dcaeff5eb845072c98825b6baa005a59dd93d4349cc1fdc8bd2a8"
   },
   "listed_skill_count": 141,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
