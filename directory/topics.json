@@ -7315,7 +7315,7 @@
     "#newsletter"
    ],
    "noun": "newsletter",
-   "name_re": "newsletter",
+   "name_re": "newsletter|substack",
    "text_re": "newsletters?",
    "categories": [
     "marketing-seo",

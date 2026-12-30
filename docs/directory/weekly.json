@@ -1915,13 +1915,13 @@
     {
       "id": "newsletters",
       "name": "Newsletters",
-      "skills": 8,
+      "skills": 9,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
         "samber/cc-skills/copywriting-cta",
-        "samber/cc-skills/copywriting-hooks",
-        "sergebulaev/linkedin-skills/linkedin-repurposer"
+        "samber/cc-skills/substack-ghostwriting",
+        "samber/cc-skills/copywriting-hooks"
       ]
     },
     {
@@ -12438,7 +12438,9 @@
       "score": 99,
       "grade": "A",
       "category": "writing-content",
-      "topics": [],
+      "topics": [
+        "newsletters"
+      ],
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/samber/cc-skills/substack-ghostwriting/"
@@ -12597,23 +12599,6 @@
       "license": "MIT",
       "cost_lane": "free-with-service",
       "listing": "https://suedeai.directory/sergebulaev/linkedin-skills/linkedin-profile-optimizer/"
-    },
-    "sergebulaev/linkedin-skills/linkedin-repurposer": {
-      "id": "sergebulaev/linkedin-skills/linkedin-repurposer",
-      "name": "linkedin-repurposer",
-      "repo": "sergebulaev/linkedin-skills",
-      "description": "Repurpose existing content into a native LinkedIn post. Take a tweet, thread, YouTube video, blog, or newsletter and rebuild it for LinkedIn: re-hook before the fold, expand to the 900 to 1300 char sweet spot, add whites",
-      "score": 94,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [
-        "social-media",
-        "youtube",
-        "newsletters"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/sergebulaev/linkedin-skills/linkedin-repurposer/"
     },
     "serpapi/skills/serpapi-web-search": {
       "id": "serpapi/skills/serpapi-web-search",

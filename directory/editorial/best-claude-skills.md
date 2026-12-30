@@ -2,9 +2,9 @@
 
 By [Jason Colapietro](https://suedeai.ai/founder), Founder and CEO of Suede.
 
-Reviewed from the directory snapshot of October 22, 2026.
+Scores come from source assessments dated October 22 to December 24, 2026.
 
-**Short answer:** 35 skills share the top score of 99 on the 0 to 99 scale, and `frontend-design-deslop` from samber/cc-skills has the most recorded installs of them. The most installed is `find-skills` from vercel-labs/skills, with 4,924,489 installs recorded by the Vercel Skills CLI and a grade of A. The top 25 below take the best skill from each repository, ranked by Suede Skill Check score across 4,008 third-party skills from 190 repositories. Claude Code, Codex and Cursor read the same Agent Skills format, so each pick installs from its source repository with one command.
+**Short answer:** 35 skills share the top score of 99 on the 0 to 99 scale, and `frontend-design-deslop` from samber/cc-skills has the most recorded installs of them. The most installed is `find-skills` from vercel-labs/skills, with 4,924,489 installs recorded by the Vercel Skills CLI and a grade of A. The top 25 below take the best skill from each repository, ranked by Suede Skill Check score across 4,008 third-party skills from 190 repositories. Claude Code, Codex and Cursor read the same Agent Skills format, and each listing shows how to install the skill from its publisher.
 
 ## What are the best Claude skills right now?
 
@@ -29,20 +29,20 @@ These are the 25 highest-scoring third-party skills in the directory, one from e
 | 15 | [linkedin-profile-optimizer](https://skills.suedeai.ai/directory/sergebulaev/linkedin-skills/linkedin-profile-optimizer/) | sergebulaev/linkedin-skills | 97 · A | Audits and rewrites a LinkedIn profile end-to-end, covering headline, About section, Featured, banner, photo,... |
 | 16 | [agent-skill-builder](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#agent-skill-builder) | realjaymes/marketingagentskills | 97 · A | Quickly creates new Claude Code skills or translates ChatGPT projects into Claude Code skills |
 | 17 | [taskade-build-app](https://skills.suedeai.ai/directory/taskade/skills/#taskade-build-app) | taskade/skills | 97 · A | Plan a new Taskade Genesis app, write its build request for Taskade EVE and check the build |
-| 18 | [python-appservice-deploy](https://skills.suedeai.ai/directory/microsoft/azure-skills/python-appservice-deploy/) | microsoft/azure-skills | 96 · A | Deploy Python Flask/Django/FastAPI code to Azure App Service Linux |
-| 19 | [archify](https://skills.suedeai.ai/directory/tt-a1i/archify/archify/) | tt-a1i/archify | 96 · A | Creates validated architecture, workflow, sequence, data-flow, state, and class diagrams as standalone HTML with... |
-| 20 | [java-mcp-server-generator](https://skills.suedeai.ai/directory/github/awesome-copilot/java-mcp-server-generator/) | github/awesome-copilot | 96 · A | Use this skill when the user wants to create a Model Context Protocol MCP server in Java or in a Spring Boot app |
-| 21 | [skill-scanner](https://skills.suedeai.ai/directory/getsentry/skills/skill-scanner/) | getsentry/skills | 96 · A | Scans agent skills for prompt injection, malicious scripts, excessive permissions, secret exposure, and supply chain... |
-| 22 | [youtube-full](https://skills.suedeai.ai/directory/zeropointrepo/youtube-skills/youtube-full/) | ZeroPointRepo/youtube-skills | 96 · A | Provides YouTube access for transcripts, video and channel search, channel browsing, playlists, and within-channel... |
-| 23 | [agents-deploy](https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/agents-deploy/) | aws/agent-toolkit-for-aws | 96 · A | Use when deploying your agent to AWS, or when a deploy has failed |
-| 24 | [brainstorm](https://skills.suedeai.ai/directory/neolabhq/context-engineering-kit/brainstorm/) | NeoLabHQ/context-engineering-kit | 96 · A | Refines rough ideas into fully formed designs through collaborative questioning, alternative exploration, and... |
-| 25 | [agent-skills-creator](https://skills.suedeai.ai/directory/mblode/agent-skills/agent-skills-creator/) | mblode/agent-skills | 96 · A | Creates and improves portable Agent Skills using a validator and routing scenarios, with evidence-based decisions to... |
+| 18 | [archify](https://skills.suedeai.ai/directory/tt-a1i/archify/archify/) | tt-a1i/archify | 96 · A | Creates validated architecture, workflow, sequence, data-flow, state, and class diagrams as standalone HTML with... |
+| 19 | [java-mcp-server-generator](https://skills.suedeai.ai/directory/github/awesome-copilot/java-mcp-server-generator/) | github/awesome-copilot | 96 · A | Use this skill when the user wants to create a Model Context Protocol MCP server in Java or in a Spring Boot app |
+| 20 | [skill-scanner](https://skills.suedeai.ai/directory/getsentry/skills/skill-scanner/) | getsentry/skills | 96 · A | Scans agent skills for prompt injection, malicious scripts, excessive permissions, secret exposure, and supply chain... |
+| 21 | [youtube-full](https://skills.suedeai.ai/directory/zeropointrepo/youtube-skills/youtube-full/) | ZeroPointRepo/youtube-skills | 96 · A | Provides YouTube access for transcripts, video and channel search, channel browsing, playlists, and within-channel... |
+| 22 | [agents-deploy](https://skills.suedeai.ai/directory/aws/agent-toolkit-for-aws/agents-deploy/) | aws/agent-toolkit-for-aws | 96 · A | Use when deploying your agent to AWS, or when a deploy has failed |
+| 23 | [brainstorm](https://skills.suedeai.ai/directory/neolabhq/context-engineering-kit/brainstorm/) | NeoLabHQ/context-engineering-kit | 96 · A | Refines rough ideas into fully formed designs through collaborative questioning, alternative exploration, and... |
+| 24 | [agent-skills-creator](https://skills.suedeai.ai/directory/mblode/agent-skills/agent-skills-creator/) | mblode/agent-skills | 96 · A | Creates and improves portable Agent Skills using a validator and routing scenarios, with evidence-based decisions to... |
+| 25 | [aws-sst-development](https://skills.suedeai.ai/directory/zxkane/aws-skills/aws-sst-development/) | zxkane/aws-skills | 96 · A | Guides managing AWS resources as code with SST v4 and Pulumi, including sst.config.ts, infra modules, resource links,... |
 
 Want more than 25? Open the [top 100 skills by score](https://skills.suedeai.ai/directory/top/) or [sort every listing by score](https://skills.suedeai.ai/directory/?sort=score).
 
 ## Which Claude skills are installed the most?
 
-The most installed listed skill from each of 15 repositories, by installs the [Vercel Skills CLI](https://github.com/vercel-labs/skills) recorded as of December 27, 2026. Installs show what other people chose; the score beside each one shows how complete its published files are.
+The most installed listed skill from each of 15 repositories, by installs the [Vercel Skills CLI](https://github.com/vercel-labs/skills) recorded as of December 27, 2026. Installs show what other people chose; the score beside each one shows how complete its published files are. Skills that have left the repository we assessed are not ranked here.
 
 | # | Skill | Repository | Installs | Score | What it does |
 | ---: | --- | --- | ---: | ---: | --- |
@@ -89,13 +89,13 @@ The highest-scoring skill in each of the directory's 16 categories, so you can s
 
 ## How are the best Claude skills ranked?
 
-Every listed skill gets a [Suede Skill Check score](https://skills.suedeai.ai/directory/methodology/) from 0 to 99. The score adds points for passing the structural checks, a clear trigger description, a stated boundary, instruction depth, bundled references and scripts, recent commits, citations from curated lists, and declared tool permissions. A is 90 to 99, B is 80 to 89, C is 70 to 79 and D is below 70. In this snapshot 2,443 of 4,008 third-party skills earn an A.
+Every listed skill gets a [Suede Skill Check score](https://skills.suedeai.ai/directory/methodology/) from 0 to 99. The score adds points for passing the structural checks, a clear trigger description, a stated boundary, instruction depth, bundled references and scripts, recent commits, citations from curated lists, and declared tool permissions. A is 90 to 99, B is 80 to 89, C is 70 to 79 and D is below 70. Across the listed third-party skills, 2,443 of 4,008 third-party skills earn an A.
 
 The score measures the evidence in the skill's published files. It does not measure how a skill performs in your project, so read each SKILL.md and check which outside services it calls before you install it.
 
 ## How do you install one of the best Claude skills?
 
-Every listing has copy-ready commands. The fastest route for most agents is the skills CLI, run against the skill's source folder on GitHub:
+Each listing shows the route its publisher supports. For most skills the fastest is the skills CLI, run against the skill's source folder on GitHub:
 
 ```sh
 npx skills add https://github.com/<owner>/<repo>/tree/main/<path-to-skill>
@@ -111,7 +111,7 @@ A Claude skill is a folder with a SKILL.md file that teaches Claude Code or anot
 
 ### Which Claude skill scores highest?
 
-35 skills share the highest score, 99 on the 0 to 99 scale, in the October 22, 2026 snapshot. `frontend-design-deslop` from samber/cc-skills ranks first among them.
+35 skills share the highest score, 99 on the 0 to 99 scale. `frontend-design-deslop` from samber/cc-skills, assessed December 24, 2026, ranks first among them.
 
 ### What is the most popular Claude skill?
 
@@ -127,11 +127,11 @@ Yes. Claude Code, Codex and Cursor all read skills in the Agent Skills format, a
 
 ### How often is the ranking updated?
 
-The directory re-reads its sources on each refresh and recomputes scores from the saved evidence. This page is rebuilt from that data, and the snapshot date above says which read it reflects.
+The directory re-reads its sources on each refresh and recomputes scores from the saved evidence. This page is rebuilt from that data. The dates at the top say when the sources were assessed and when the installs were read.
 
 ## Quotable facts
 
-- The directory lists 4,008 third-party skills from 190 repositories (snapshot of October 22, 2026).
+- The directory lists 4,008 third-party skills from 190 repositories (sources assessed October 22 to December 24, 2026).
 - Grades across those skills: 2,443 A, 1,524 B, 41 C and 0 D.
 - 35 skills share the highest score, 99 on the 0 to 99 scale.
 - The most installed listed skill is `find-skills` from vercel-labs/skills, with 4,924,489 installs recorded by the Vercel Skills CLI as of December 27, 2026.

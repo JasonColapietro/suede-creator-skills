@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { search, fetchIndex, main } from '../directory/suede-directory/scripts/search.mjs';
 import { comparisonPairs, badgeHubStats } from '../scripts/directory/growth.mjs';
+import { bestClaudeSkillsMarkdown } from '../scripts/directory/best-claude-skills.mjs';
+import { sameOwnContent } from '../scripts/directory/metadata.mjs';
 
 const read = p => fs.readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
 const index = JSON.parse(read('docs/directory/search-index.json'));
@@ -455,6 +457,63 @@ test('the best Claude skills guide ranks third-party skills by the directory sco
   const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = `${d}/${e.name}`; if (e.isDirectory()) walk(p); else if (e.name === 'index.html') { const t = fs.readFileSync(p, 'utf8').match(/<title>([^<]*)<\/title>/)?.[1] || ''; if (/best claude skills/i.test(t) && !p.includes('/guides/best-claude-skills/')) others.push(p); } } };
   walk(new URL('../docs/directory', import.meta.url).pathname);
   assert.deepEqual(others, [], title);
+});
+
+// A skill whose folder left its publisher's repository since the assessment has
+// no install command. It keeps its listing, but the guide must not recommend it.
+test('the best Claude skills guide never ranks a skill its publisher no longer has', () => {
+  const skill = (repo, slug, score, extra = {}) => ({ repo, slug, name: slug, score, grade: 'A', category: 'testing', description: 'Tests things.', open_license: true, ...extra });
+  const gone = ['historical', 'retired', 'replacement', 'unavailable', 'legacy'].map((kind, i) => skill(`gone/${kind}`, `gone-${kind}`, 99, { route: { kind }, count: 900 - i }));
+  const moved = skill('kept/moved', 'kept-moved', 98, { route: { kind: 'moved', dir: 'skills/kept-moved' }, count: 5 });
+  const md = bestClaudeSkillsMarkdown({ ranked: [...gone, moved, skill('kept/plain', 'kept-plain', 97, { count: 9 })], categories: [{ slug: 'testing', title: 'Testing' }],
+    listing: s => `https://skills.suedeai.ai/directory/${s.repo}/${s.slug}/`, name: s => s.name, assessed: () => '2026-10-22', h1: 'Best', installs: s => s.count, installsDate: '2026-12-27' });
+  assert.doesNotMatch(md, /gone-/);
+  assert.equal(md.match(/^\|.*\[kept-moved\]/gm).length, 3, 'a skill that moved inside its repository still ranks');
+  assert.match(md, /across 7 third-party skills/, 'the totals still count every listing');
+
+  const html = read('docs/directory/guides/best-claude-skills/index.html');
+  const byLink = new Map(index.flatMap(r => {
+    const [owner, repo, slug] = r.id.split('/');
+    return [[`${owner}/${repo}/${slug}/`, r], [`${owner}/${repo}/#${slug}`, r]];
+  }));
+  const links = [...html.matchAll(/<table class="guide-table">[\s\S]*?<\/table>/g)].map(([table]) => [...table.matchAll(/<a href="\.\.\/\.\.\/([^"]+)"/g)].map(m => m[1]));
+  assert.deepEqual(links.map(l => l.length > 0), [true, true, true]);
+  for (const link of links.flat()) {
+    assert.ok(byLink.has(link), `${link} is a listed skill`);
+    assert.ok([undefined, 'moved'].includes(byLink.get(link).source_status), `${link} is ${byLink.get(link).source_status}`);
+  }
+});
+
+test('the best Claude skills guide dates its figures by their own sources', () => {
+  const html = read('docs/directory/guides/best-claude-skills/index.html');
+  const long = iso => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+  const { fetched } = readJson('directory/installs.json');
+  const dateline = html.match(/<p class="dateline muted">([\s\S]*?)<\/p>/)[1];
+  assert.ok(dateline.includes(`Install counts were read ${long(fetched)}.`), dateline);
+  const assessedOn = repo => snapshot.repos[repo].assessment_date || snapshot.generated;
+  const days = snapshot.skills.filter(s => !/^jasoncolapietro\/suede-creator-skills$|^suede-ai\//i.test(s.repo)).map(s => assessedOn(s.repo)).sort();
+  assert.ok(dateline.includes(`${long(days.at(-1))}.`), dateline);
+  const main = html.match(/<main[\s\S]*<\/main>/)[0];
+  assert.doesNotMatch(main, /directory snapshot|, \d{4} snapshot/, 'no single snapshot date covers every score');
+  const lead = main.match(/<code>([^<]+)<\/code> from (\S+), assessed ([A-Z][a-z]+ \d+, \d{4}), ranks first/);
+  assert.ok(lead, 'the FAQ dates the leading skill');
+  assert.equal(lead[3], long(assessedOn(lead[2])), lead[1]);
+  // The page changes when its figures do, so it cannot predate them. One day
+  // allows for a local clock behind the UTC date the snapshot records.
+  const modified = html.match(/"dateModified": "([\d-]+)"/)[1];
+  assert.ok(Date.parse(modified) >= Date.parse(fetched) - 864e5, `modified ${modified}, installs read ${fetched}`);
+  // The date moves with a figure and holds when only the site footer changes.
+  const count = html.match(/<td class="num">\d{1,3}(?:,\d{3})+<\/td>/)[0];
+  assert.equal(sameOwnContent(html, html.replace(count, '<td class="num">1</td>')), false);
+  assert.equal(sameOwnContent(html, html.replace('</footer>', '<a href="/new/">New</a></footer>')), true);
+  assert.match(read('scripts/build-directory.mjs'), /dateModified: g\.generator \? PAGE_DATE : g\.date_modified/);
+});
+
+test('the Substack skill sits in Newsletters, with similar skills and alternatives', () => {
+  assert.deepEqual(index.find(r => r.id === 'samber/cc-skills/substack-ghostwriting').topics, ['newsletters']);
+  const html = read('docs/directory/samber/cc-skills/substack-ghostwriting/index.html');
+  assert.match(html, /<h2[^>]*>Similar skills<\/h2>/);
+  assert.match(html, /What are alternatives to substack-ghostwriting\?/);
 });
 
 test('the newsletter links Agent Studio at suedeai.app, never agents.suedeai.ai', () => {
