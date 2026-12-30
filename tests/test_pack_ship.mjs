@@ -142,3 +142,66 @@ test('catalog release summary follows homepage entries and links to the full his
     assert.ok(syncCatalogLog(home, stale) === catalog, 'stale release must be repaired');
   }
 });
+
+test('Pack Ship catches stale README artwork even with the correct headline total', t => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'pack-readme-'));
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  const generator = 'scripts/build-readme-art.mjs';
+  const folder = 'docs/assets/readme/';
+  const graphics = ['hero.svg', 'hero-mobile.svg', 'pack-map.svg', 'how-it-works.svg', 'ship-grade.svg'];
+  const file = name => path.join(root, name);
+  for (const name of [generator, 'mcp/catalog.json', 'docs/assets/pack-masthead.css',
+    'docs/assets/fonts/geist-var-latin.woff2', 'docs/assets/favicon-64.png', 'README.md']) {
+    fs.mkdirSync(path.dirname(file(name)), {recursive: true});
+    fs.copyFileSync(name, file(name));
+  }
+  const run = (...args) => execFileSync(process.execPath, args, {cwd:root, stdio:'pipe', encoding:'utf8'});
+  const read = name => fs.readFileSync(file(name), 'utf8');
+  const snapshot = () => [...graphics.map(name => read(folder + name)), read('README.md')];
+  // Start with the committed assets. Neither a stale checkout nor a stale
+  // generator should be able to bless itself by rendering before comparison.
+  fs.mkdirSync(file(folder), {recursive:true});
+  for (const name of graphics) fs.copyFileSync(folder + name, file(folder + name));
+  run(generator, '--check');
+  const fresh = snapshot();
+  const {skills, specialties} = JSON.parse(read('mcp/catalog.json'));
+  const corrupt = (name, pattern, replacement) => {
+    const before = read(name);
+    const after = before.replace(pattern, replacement);
+    assert.ok(after !== before, name);
+    fs.writeFileSync(file(name), after);
+  };
+  const tile = /<rect [^>]*width="22" height="22"\/>/g;
+  for (const name of ['hero.svg', 'hero-mobile.svg']) {
+    const svg = read(folder + name);
+    assert.equal(svg.match(tile).length, skills.length);
+    corrupt(folder + name, new RegExp(tile.source), '');
+    assert.ok(read(folder + name).includes('>' + skills.length + '</text>'));
+  }
+  const map = read(folder + 'pack-map.svg');
+  const slugs = [...map.matchAll(/<text [^>]*font-size="14.5">([^<]+)<\/text>/g)]
+    .flatMap(match => match[1].split(' · '));
+  assert.deepEqual(slugs.sort(), skills.map(skill => skill.name.replace(/^suede-/, '')).sort());
+  for (const s of specialties) {
+    const count = skills.filter(skill => skill.specialty === s.key).length;
+    assert.ok(read('README.md').includes(s.label.replaceAll('&', 'and') + ' ' + count));
+  }
+  corrupt(folder + 'pack-map.svg', /pack-ship/, 'retired-skill');
+  corrupt(folder + 'how-it-works.svg', /\d+ descriptions/, '0 descriptions');
+  corrupt(folder + 'ship-grade.svg', /<rect [^>]*\/>/, '');
+  corrupt('README.md', /Ship \d+, Craft/, 'Ship 999, Craft');
+  const stale = snapshot();
+  assert.throws(() => run(path.resolve('scripts/pack-ship.mjs'), 'check'), error => {
+    for (const name of graphics) assert.ok(error.stderr.includes(folder + name), name);
+    assert.match(error.stderr, /README\.md.*alt/);
+    assert.match(error.stderr, /node scripts\/build-readme-art\.mjs/);
+    return true;
+  });
+  assert.deepEqual(snapshot(), stale, 'the check must be read-only');
+  run(generator);
+  assert.deepEqual(snapshot(), fresh);
+  fs.unlinkSync(file(folder + 'hero-mobile.svg'));
+  assert.throws(() => run(generator, '--check'), /hero-mobile\.svg/);
+  run(generator);
+  run(generator, '--check');
+});

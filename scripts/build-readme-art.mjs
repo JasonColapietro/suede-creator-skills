@@ -16,17 +16,14 @@
 // from docs/assets/pack-masthead.css.
 //
 // GitHub renders README images through <img>, which cannot fetch web fonts, so
-// each SVG embeds Geist (OFL, see licenses/) as base64 WOFF2, subset to exactly
-// the glyphs that SVG uses.
-// Subsetting needs fontTools: `python3 -m pip install fonttools brotli`.
+// embed the checked-in Geist Latin WOFF2 (OFL, see licenses/) directly. This
+// makes the comparison byte-stable on every machine with Node, including CI.
 //
 // Usage:
-//   node scripts/build-readme-art.mjs           # write the SVGs
+//   node scripts/build-readme-art.mjs           # write the SVGs and pack map alternative text
 //   node scripts/build-readme-art.mjs --check   # exit 1 if any output would change
 import fs from "node:fs";
-import os from "node:os";
 import path from "node:path";
-import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -69,19 +66,14 @@ const FONTS = {
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-// One drawing context per SVG: records which glyphs each face draws so the
-// embedded font can be subset to them.
 function canvas() {
-  const used = Object.fromEntries(Object.keys(FONTS).map((k) => [k, new Set()]));
   const attrs = (a) =>
     Object.entries(a)
       .filter(([, v]) => v !== undefined && v !== null && v !== false)
       .map(([k, v]) => `${k}="${esc(v)}"`)
       .join(" ");
   return {
-    used,
     text(font, a, content) {
-      for (const ch of String(content)) used[font].add(ch);
       const { ls, ...rest } = a;
       const tail = ls !== undefined ? ` letter-spacing="${ls}"` : "";
       return `<text class="f-${font}" ${attrs(rest)}${tail}>${esc(content)}</text>`;
@@ -90,7 +82,6 @@ function canvas() {
     spans(a, parts) {
       const inner = parts
         .map(([font, content, extra = {}]) => {
-          for (const ch of String(content)) used[font].add(ch);
           return `<tspan class="f-${font}" ${attrs(extra)}>${esc(content)}</tspan>`;
         })
         .join("");
@@ -100,30 +91,11 @@ function canvas() {
   };
 }
 
-let tmpDir;
-function subsetFont(fontKey, chars) {
-  if (!chars.size) return null;
-  tmpDir ??= fs.mkdtempSync(path.join(os.tmpdir(), "readme-art-"));
-  const out = path.join(tmpDir, `${fontKey}.woff2`);
-  const text = [...chars, " "].join("");
-  execFileSync("pyftsubset", [
-    path.join(fontDir, FONTS[fontKey].file),
-    `--text=${text}`,
-    "--flavor=woff2",
-    "--layout-features=kern,liga,tnum,lnum",
-    "--no-hinting",
-    "--desubroutinize",
-    `--output-file=${out}`,
-  ]);
-  return fs.readFileSync(out).toString("base64");
-}
-
-function styleBlock(cv) {
+function styleBlock() {
   const faces = [];
   const rules = [];
   for (const [key, f] of Object.entries(FONTS)) {
-    const b64 = subsetFont(key, cv.used[key]);
-    if (!b64) continue;
+    const b64 = fs.readFileSync(path.join(fontDir, f.file), "base64");
     faces.push(
       `@font-face{font-family:${f.family};src:url(data:font/woff2;base64,${b64}) format("woff2");font-weight:100 900;font-style:normal}`
     );
@@ -132,11 +104,11 @@ function styleBlock(cv) {
   return `<style>${faces.join("")}${rules.join("")}</style>`;
 }
 
-function svgDoc(w, h, title, desc, body, cv) {
+function svgDoc(w, h, title, desc, body) {
   const doc = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="t d">
   <title id="t">${esc(title)}</title>
   <desc id="d">${esc(desc)}</desc>
-  ${styleBlock(cv)}
+  ${styleBlock()}
 ${body}
 </svg>
 `;
@@ -227,7 +199,7 @@ function hero(mobile = false) {
   const breakdown = specialties.map(({ label }, i) => `${label}: ${counts[i]}`).join(", ");
   return svgDoc(width, height, "Suede Skills Catalog",
     `Find your next skill. Choose your pack. ${TOTAL} open-source skills. Each square represents one skill. ${breakdown}.`,
-    body, cv);
+    body);
 }
 
 // ------------------------------------------------------------ pack-map.svg
@@ -266,8 +238,6 @@ function packMap() {
   const cv = canvas();
   // One tile per skill in the specialty's color; lanes step down in strength.
   const laneStrength = [1, 0.58, 0.34];
-  const tileSize = 18;
-  const tilePitch = 21;
   const laneGap = 8;
 
   const cards = specialties
@@ -276,6 +246,10 @@ function packMap() {
       const cy = rowTop[Math.floor(i / cols)];
       const cardH = rowH[Math.floor(i / cols)];
       const color = tileColor(s.key);
+      // Leave both card margins intact even in the largest specialty.
+      const available = cardW - 2 * inset - laneGap * (s.lanes.length - 1);
+      const tilePitch = Math.min(21, Math.floor(available / s.count));
+      const tileSize = tilePitch - 3;
       let tx = cx + inset;
       const tiles = s.lanes
         .map((lane, li) => {
@@ -333,8 +307,7 @@ ${cards}
     `${TOTAL} skills in ${specialties.length} specialties: ` +
       specialties.map((s) => `${s.label} ${s.count} (${s.lanes.map((l) => `${l.label} ${l.count}`).join(", ")})`).join("; ") +
       ".",
-    body,
-    cv
+    body
   );
 }
 
@@ -417,8 +390,7 @@ ${nodes}
     H,
     "How a request runs",
     "You describe the job in plain words. Each skill description ends with a NOT FOR clause naming its neighbors, so exactly one specialist claims it. That skill loads its references on demand and returns evidence: for suede-seo-audit, A to F lanes and exact fixes.",
-    body,
-    cv
+    body
   );
 }
 
@@ -496,8 +468,7 @@ ${rows}
     H,
     "The A to F ship grade",
     "Seven graded lanes produce one ship verdict; the weakest lane caps the grade. Instant-F triggers such as a hardcoded secret lock the grade to F with the exact file and line.",
-    body,
-    cv
+    body
   );
 }
 
@@ -509,7 +480,23 @@ const outputs = {
   "ship-grade.svg": shipGrade(),
 };
 
+const readmePath = path.join(repoRoot, "README.md");
+const readme = fs.readFileSync(readmePath, "utf8");
+const altPattern = /(<img src="docs\/assets\/readme\/pack-map\.svg" alt=")[^"]*"/;
+if (!altPattern.test(readme)) throw new Error("Missing pack map image or alt text in README.md");
+const breakdown = specialties.map(s => `${s.label.replaceAll("&", "and")} ${s.count}`).join(", ");
+const alt = `The pack at a glance: ${TOTAL} skills in ${specialties.length} specialties. ${breakdown}, each broken into lanes with every skill listed.`;
+const updated = readme.replace(altPattern, (_, start) => start + esc(alt) + '"');
 let stale = 0;
+if (readme !== updated) {
+  if (checkOnly) {
+    console.error("stale: README.md pack map alt text (run node scripts/build-readme-art.mjs)");
+    stale++;
+  } else {
+    fs.writeFileSync(readmePath, updated);
+    console.log("updated README.md pack map alt text");
+  }
+}
 for (const [name, svg] of Object.entries(outputs)) {
   const file = path.join(outDir, name);
   const current = fs.existsSync(file) ? fs.readFileSync(file, "utf8") : null;
@@ -518,10 +505,10 @@ for (const [name, svg] of Object.entries(outputs)) {
       console.error(`stale: docs/assets/readme/${name} (run node scripts/build-readme-art.mjs)`);
       stale++;
     }
-  } else {
+  } else if (current !== svg) {
+    fs.mkdirSync(outDir, { recursive: true });
     fs.writeFileSync(file, svg);
     console.log(`wrote docs/assets/readme/${name} (${(Buffer.byteLength(svg) / 1024).toFixed(1)} KB)`);
   }
 }
-if (tmpDir) fs.rmSync(tmpDir, { recursive: true, force: true });
 if (stale) process.exit(1);

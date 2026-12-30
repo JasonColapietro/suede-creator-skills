@@ -77,6 +77,7 @@ function requireRegistration() {
 }
 
 function check() {
+  run('node', 'scripts/build-readme-art.mjs', '--check');
   checkSocialCard();
   const level = checkRelease();
   run('node', 'scripts/generate-sitemap.mjs', '--check');
@@ -113,6 +114,7 @@ function prepare() {
   checkRelease();
   for (const task of ['sync:collectors','build:lines','build:cards','build:skills-sh','build:related']) build(task);
   run('node','scripts/sync-first-party-public.mjs');
+  run('node', 'scripts/build-readme-art.mjs');
   // The fixer can flag stale generated book pages before the book is rebuilt.
   const result = spawnSync('npm', ['run','fix:counts'], {stdio:'inherit'});
   if (![0,1].includes(result.status)) throw result.error || new Error('Count fixer interrupted');
