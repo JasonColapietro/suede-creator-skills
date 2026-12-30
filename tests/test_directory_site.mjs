@@ -63,6 +63,7 @@ test("the built site has no old directory URLs and no broken internal links", ()
     build(out);
     checkListingMetadata(out);
     checkCrawlPaths(out);
+    checkFirstPartyListings(out);
     const { skills } = JSON.parse(fs.readFileSync(new URL("../directory/skills.json", import.meta.url), "utf8"));
     const repoCount = new Set(skills.map(skill => skill.repo)).size;
     const guide = fs.readFileSync(path.join(out, "llms.txt"), "utf8");
@@ -177,6 +178,24 @@ function checkCrawlPaths(out) {
     }
   }
   assert.ok(reports > 0);
+}
+
+// skills.suedeai.ai owns the names of Suede's own skills. Their listings here
+// title themselves by what the directory adds, with the current score.
+function checkFirstPartyListings(out) {
+  const rows = JSON.parse(fs.readFileSync(path.join(out, "search-index.json"), "utf8")).filter(r => r.slug && r.full);
+  assert.ok(rows.length > 0);
+  for (const row of rows) {
+    const html = fs.readFileSync(path.join(out, row.id, "index.html"), "utf8");
+    const title = html.match(/<title>([^<]*)<\/title>/)[1];
+    const description = html.match(/<meta name="description" content="([^"]*)"/)[1];
+    assert.equal(title, `${row.name} | Grade, Source and Install`);
+    assert.ok(title.length <= 60, title);
+    assert.ok(description.startsWith(`See how ${row.name} scored ${row.score}/100 (${row.grade})`), description);
+    assert.ok(description.length <= 155, description);
+    const page = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    assert.deepEqual([page.name, page.description], [title, description]);
+  }
 }
 
 test("claim and report links carry a crawl hint, and every other link is untouched", () => {

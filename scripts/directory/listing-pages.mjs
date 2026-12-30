@@ -83,7 +83,9 @@ function publisher(row) {
 }
 
 function titleFor(row, task, by) {
-  if (row.slug) return [task + ' for Claude Code and Codex', task + ' for Claude Code', task].find(t => t.length <= 60);
+  // Suede's own skills have a product page on skills.suedeai.ai that owns the
+  // skill's name. The listing's title says what the directory adds to it.
+  if (row.slug) return [task + ' | Grade, Source and Install', task + ' | Grade and Source', task].find(t => t.length <= 60);
   const label = /\bSkills?$/.test(task) ? task : task + ' Skill';
   return [label + ' for Claude Code | ' + by, label + ' for Claude Code', label + ' | ' + by, label, task]
     .find(t => t.length <= 60);
@@ -108,6 +110,7 @@ function descriptionFor(row, by, original) {
   }
   const custom = editorial.get(row.id)?.[1];
   if (custom) return custom;
+  if (row.slug) return `See how ${row.name} scored ${row.score}/100 (${row.grade}) on the Suede Skill Check, read the source and ${row.license} license, and install it in Claude Code or Codex.`;
   if (row.source_status === 'replacement') {
     const name = taskName(row);
     const replacement = row.publisher_setup_url.split('/').at(-1);
