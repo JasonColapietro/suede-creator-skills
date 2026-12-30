@@ -42,6 +42,14 @@ to refresh just the artwork and alt text. The prepare phase runs it too.
 Review both hero sizes, the pack map, the routing diagram and the grade
 illustration. Confirm each specialty’s tiles fit its panel.
 
+The check starts all 12 MCP profiles offline, including the artist and consumer
+aliases. Compare each profile's list and direct skill lookups with its bundle
+or specialty. Check specialty and lane counts against the visible skills and
+omit empty groups. Match the full Codex and Claude Code commands to the installer.
+For a narrower Codex install, include exactly the folders in that profile.
+Inspect the reported profile, tool and skill before editing the catalog or server.
+Never execute an install command during this check.
+
 Check both first-install steps on every skill page against the installer.
 The Codex copy button must register the marketplace before adding the plugin.
 The catalog version, date and three latest entries come from the homepage.

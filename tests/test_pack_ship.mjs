@@ -205,3 +205,42 @@ test('Pack Ship catches stale README artwork even with the correct headline tota
   run(generator);
   run(generator, '--check');
 });
+
+test('Pack Ship verifies the real MCP tools and resources across every profile', async () => {
+  const { auditProfiles } = await import('../scripts/lib/mcp-profiles.mjs');
+  const catalog = JSON.parse(fs.readFileSync('mcp/catalog.json', 'utf8'));
+  const marketplace = JSON.parse(fs.readFileSync('.claude-plugin/marketplace.json', 'utf8'));
+  const { profiles, issues } = auditProfiles(catalog, marketplace);
+  assert.deepEqual(profiles.sort(), [
+    'all', 'artist', 'consumer', 'craft', 'creator', 'demand', 'found',
+    'marketing', 'position', 'revenue', 'ship', 'workflow'
+  ]);
+  assert.deepEqual(issues, []);
+});
+
+test('Pack Ship rejects partial installs, inflated counts and a missing marketing skill independently', async () => {
+  const { probeProfile, checkProfile } = await import('../scripts/lib/mcp-profiles.mjs');
+  const catalog = JSON.parse(fs.readFileSync('mcp/catalog.json', 'utf8'));
+  const bundle = catalog.plugins.find(p => p.name === 'suede-marketing');
+  const expected = catalog.skills.filter(s => bundle.skills.includes(s.name));
+  const good = probeProfile('marketing', expected.map(s => s.name));
+  const clip = 'suede-clip-to-guide';
+  assert.ok(expected.some(s => s.name === clip));
+  const errors = mutate => {
+    const replies = structuredClone(good);
+    mutate(replies);
+    const issues = [];
+    checkProfile('marketing', expected, replies, issue => issues.push(issue));
+    return issues.join('\n');
+  };
+  assert.equal(errors(() => {}), '');
+  assert.match(errors(r => { r.codex.content[0].text = 'Restart Codex.'; }), /stale codex install/);
+  assert.match(errors(r => { r.plugin.content[0].text = ''; }), /stale plugin install/);
+  assert.match(errors(r => { r.codex.structuredContent.commands.profileCodex += ' skills/suede-code'; }), /stale profileCodex/);
+  assert.match(errors(r => { r.groups.structuredContent.specialties[0].count++; }), /advertises/);
+  assert.match(errors(r => { r.groups.structuredContent.specialties[0].lanes[0].count++; }), /advertises/);
+  assert.match(errors(r => {
+    r.skills.structuredContent.skills = r.skills.structuredContent.skills.filter(s => s.name !== clip);
+  }), /missing suede-clip-to-guide/);
+  assert.match(errors(r => { r['get/' + clip].isError = true; }), /get_suede_skill failed for suede-clip-to-guide/);
+});

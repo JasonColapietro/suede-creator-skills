@@ -1,5 +1,6 @@
 // Run at the checkout root. Only "prepare", "directory" and "preview" write files.
 import fs from 'node:fs';
+import { auditProfiles } from './lib/mcp-profiles.mjs';
 import { checkSocialCard } from './social-card.mjs';
 import { createHash } from 'node:crypto';
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -46,6 +47,9 @@ function checkRelease() {
 function registration() {
   const issues = [];
   const catalog = json('mcp/catalog.json');
+  const audit = auditProfiles(catalog, json('.claude-plugin/marketplace.json'));
+  issues.push(...audit.issues);
+  if (!audit.issues.length) console.log('Verified membership, counts and install commands for ' + audit.profiles.length + ' MCP profiles.');
   const active = fs.readdirSync('skills').filter(name => fs.existsSync('skills/' + name + '/SKILL.md'));
   for (const [label, names] of [
     ['MCP catalog', catalog.skills.map(s => s.name)],
