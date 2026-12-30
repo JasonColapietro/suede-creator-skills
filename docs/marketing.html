@@ -419,14 +419,14 @@
       </nav>
     </header>
     <main id="main" tabindex="-1" class="shell">
-      <div class="eyebrow">Suede Marketing Skills &middot; 56 skills</div>
+      <div class="eyebrow">Suede Marketing Skills &middot; <span data-marketing-count>56</span> skills</div>
       <h1>Claude marketing skills, from first keyword to closed deal.</h1>
-      <p class="lead">Suede Marketing Skills adds 56 skills to Claude Code: SEO and AI search, paid ads, outbound, pricing, lifecycle email, social, PR and attribution. Ask in plain words and Claude loads the one that fits. Each skill is a folder of plain Markdown you can read before you install it, free under the MIT license.</p>
+      <p class="lead">Suede Marketing Skills adds <span data-marketing-count>56</span> skills to Claude Code: SEO and AI search, paid ads, outbound, pricing, lifecycle email, social, PR and attribution. Ask in plain words and Claude loads the one that fits. You can read every skill folder on GitHub before you install it, free under the MIT license.</p>
       <p><a class="button" href="#install-block-title">Install the marketing skills</a> <a class="button secondary" href="#skills">See every skill</a></p>
 
       <section class="install-block" aria-labelledby="install-block-title">
-        <h2 id="install-block-title">Install all 56 skills</h2>
-        <p class="install-lede">Paste both lines into Claude Code for your first install. If you already added the Suede marketplace, you only need the second.</p>
+        <h2 id="install-block-title">Install all <span data-marketing-count>56</span> skills</h2>
+        <p class="install-lede">Paste both lines into your terminal for your first install. If you already added the Suede marketplace, you only need the second.</p>
         <div class="install-term">
           <div class="install-term-bar">
             <span class="install-term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -435,8 +435,8 @@
           <div class="install-row">
             <div class="install-cmd">
               <span class="install-label">Claude Code</span>
-              <pre class="install-code"><span class="install-prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills
-<span class="install-prompt">$</span> /plugin install suede-marketing@suede</pre>
+              <pre class="install-code"><span class="install-prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;
+  claude plugin install suede-marketing@suede</pre>
             </div>
             <button class="install-copy" type="button" data-install-copy aria-label="Copy the Claude Code install commands">Copy</button>
           </div>
@@ -457,7 +457,7 @@
         <h2 id="start-title">What to ask first</h2>
         <p>Type the request. You can also call a skill by name, like <code>/suede-marketing-plan</code>.</p>
         <div class="links">
-          <a class="link-row" href="skills/suede-product-marketing.html"><b>&quot;who do we sell to, and why do they buy?&quot;</b><span>Suede Product Marketing: a record of who you sell to and why they buy. The other marketing skills start from it, so run this one first.</span></a>
+          <a class="link-row" href="skills/suede-product-marketing.html"><b>&quot;create our product marketing context&quot;</b><span>Suede Product Marketing: a record of who you sell to and why they buy. The other marketing skills start from it, so run this one first.</span></a>
           <a class="link-row" href="skills/suede-marketing-plan.html"><b>&quot;what should we try next?&quot;</b><span>Suede Marketing Planning: your next 90 days of marketing, planned around the budget and people you have.</span></a>
           <a class="link-row" href="skills/suede-content-strategy.html"><b>&quot;plan our content strategy&quot;</b><span>Suede Content Strategy: what to publish next, and which old posts to refresh or drop.</span></a>
           <a class="link-row" href="skills/suede-ai-seo.html"><b>&quot;improve our AI citations&quot;</b><span>Suede Answer Engine Optimization: what stops ChatGPT and Perplexity from citing your pages, and a way to measure how often they do.</span></a>
@@ -559,9 +559,11 @@
       <section aria-labelledby="questions-title">
         <h2 id="questions-title">Questions</h2>
         <h3>Do the marketing skills include an SEO audit and copywriting?</h3>
-        <p><a href="skills/suede-seo-audit.html">Suede SEO Audit</a>, <a href="skills/suede-copy.html">Suede Copy</a>, <a href="skills/suede-site-alchemy.html">Suede Site Alchemy</a> and the <a href="skills/suede-visibility-grader.html">Suede Visibility Grader</a> come with the full pack. Run <code>/plugin install suede-skills@suede</code> instead and you get the marketing skills and those together.</p>
+        <p><a href="skills/suede-seo-audit.html">Suede SEO Audit</a>, <a href="skills/suede-copy.html">Suede Copy</a>, <a href="skills/suede-site-alchemy.html">Suede Site Alchemy</a> and the <a href="skills/suede-visibility-grader.html">Suede Visibility Grader</a> come with the full pack. Run <code>claude plugin install suede-skills@suede</code> instead and you get the marketing skills and those together.</p>
         <h3>Can I install one marketing skill?</h3>
         <p>Yes. Name it in the skills CLI, which needs Node.js: <code>npx skills add JasonColapietro/suede-creator-skills --skill suede-ads</code>.</p>
+        <h3>Who wrote these skills?</h3>
+        <p>Suede adapted 36 of the <span data-marketing-count>56</span> from <a href="https://github.com/coreyhaines31/marketingskills" target="_blank" rel="noopener">marketingskills</a> by Corey Haines, and Suede Influencer Outreach from <a href="https://github.com/mbfinotti/partnerships-skills" target="_blank" rel="noopener">partnerships-skills</a> by Maya-Beth Finotti. Both are MIT licensed, and <a href="https://github.com/JasonColapietro/suede-creator-skills/blob/main/NOTICE.md" target="_blank" rel="noopener">NOTICE.md</a> carries their notices. The rest are Suede’s own.</p>
         <h3>Where can I compare marketing skills from other publishers?</h3>
         <p>The <a href="directory/marketing-seo/">marketing and SEO category</a> in the Suede Skills Directory grades them from their own files.</p>
       </section>
@@ -569,9 +571,9 @@
     <section class="ship-strip" aria-label="Install the pack">
       <div class="shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-marketing@suede</code>
+          <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-marketing@suede</code>
           <a href="plugins.html">All install paths</a>
         </div>
       </div>

@@ -1255,9 +1255,9 @@
           <div class="install-grid">
             <article class="install" aria-labelledby="install-workflow-title">
               <h3 id="install-workflow-title">Claude Code: first install</h3>
-              <p>First install takes two commands: add the marketplace, then install the full pack. After the marketplace is present, install or update is one command. The first thing worth running: use suede-code to review my staged diff and give it an A-F ship grade.</p>
-              <pre><code>/plugin marketplace add JasonColapietro/suede-creator-skills
-/plugin install suede-skills@suede</code></pre>
+              <p>First install takes two commands in your terminal: add the marketplace, then install the full pack. After the marketplace is present, install or update is one command. The first thing worth running: use suede-code to review my staged diff and give it an A-F ship grade.</p>
+              <pre><code>claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;
+  claude plugin install suede-skills@suede</code></pre>
               <div class="btn-row">
                 <a class="btn btn--gold" href="./plugins.html">Install and MCP docs</a>
                 <a class="btn" href="https://github.com/JasonColapietro/suede-creator-skills/blob/main/PROMO.md" target="_blank" rel="noopener">Public explainer</a>
@@ -1450,9 +1450,9 @@ cp -R /tmp/suede-creator-skills/skills/suede-workflow-skills .claude/skills/</co
     <section class="ship-strip" aria-label="Install the pack">
       <div class="shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
           <a href="plugins.html">All install paths</a>
         </div>
       </div>

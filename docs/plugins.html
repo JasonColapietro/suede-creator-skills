@@ -604,7 +604,7 @@
   <div class="shell page-head">
     <p class="eyebrow">Claude Code, Codex, and any skills-CLI agent</p>
     <h1>Install all 86 Suede skills in under a minute.</h1>
-    <p class="lead">Pick your agent, copy two lines, then run one test prompt to see it work. Every skill is a plain Markdown file on your machine. An installed skill costs its name and description; the body loads only when a request matches.</p>
+    <p class="lead">Pick your agent, copy two lines into your terminal, then run one test prompt to see it work. Every skill’s instructions are a plain Markdown file on your machine. An installed skill costs its name and description; the body loads only when a request matches.</p>
 
     <div class="picker" id="install">
       <div class="picker-tabs" role="tablist" aria-label="Choose your agent" hidden>
@@ -619,13 +619,26 @@
 
       <section class="route" id="claude-code" role="tabpanel" aria-labelledby="claude-code-heading">
         <div class="route-main">
-          <div class="route-head"><h2 id="claude-code-heading">Claude Code</h2><span class="req">Two lines, no restart</span></div>
+          <div class="route-head"><h2 id="claude-code-heading">Claude Code</h2><span class="req">Two lines in your terminal</span></div>
           <div class="terminal">
-            <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">claude code</span></div>
+            <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">terminal</span></div>
             <div class="terminal-body">
-              <pre><code>/plugin marketplace add JasonColapietro/suede-creator-skills
-/plugin install suede-skills@suede</code></pre>
-              <button class="copy-btn" data-copy="/plugin marketplace add JasonColapietro/suede-creator-skills&#10;/plugin install suede-skills@suede">Copy</button>
+              <pre><code>claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;
+  claude plugin install suede-skills@suede</code></pre>
+              <button class="copy-btn" data-copy="claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;&#10;  claude plugin install suede-skills@suede">Copy</button>
+            </div>
+          </div>
+          <p class="route-note">Windows PowerShell 5 has no <code>&amp;&amp;</code>. Leave it out there and run the two commands one at a time.</p>
+          <p class="route-note">Already inside Claude Code? Enter these one at a time. Pasted together, they fail.</p>
+          <div class="terminal">
+            <div class="terminal-bar" aria-hidden="true"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="terminal-title">inside claude code</span></div>
+            <div class="terminal-body">
+              <pre><code>/plugin marketplace add JasonColapietro/suede-creator-skills</code></pre>
+              <button class="copy-btn" data-copy="/plugin marketplace add JasonColapietro/suede-creator-skills" aria-label="Copy step 1, add the marketplace">Copy</button>
+            </div>
+            <div class="terminal-body">
+              <pre><code>/plugin install suede-skills@suede</code></pre>
+              <button class="copy-btn" data-copy="/plugin install suede-skills@suede" aria-label="Copy step 2, install the pack">Copy</button>
             </div>
           </div>
           <p class="route-note">This installs the whole pack. Want a slice? See <a href="#packs">which pack to install</a>. The full plugin also registers the six agent profiles that run <a href="./skills/suede-graph-flo-xr.html">Suede Graph Flo XR</a> on macOS.</p>
@@ -796,19 +809,19 @@ node suede-creator-skills/mcp/suede-skills-mcp.mjs --profile all</code></pre>
         <tbody>
           <tr class="pack-default">
             <td>Everything <span class="pack-tag">Recommended</span><span class="pack-desc">Every specialty, plus the Suede Graph Flo XR agent profiles.</span></td>
-            <td><code>/plugin install suede-skills@suede</code> (<strong class="pack-total">86</strong> skills)</td>
+            <td><code>claude plugin install suede-skills@suede</code> (<strong class="pack-total">86</strong> skills)</td>
           </tr>
           <tr>
             <td><a href="./marketing.html" style="text-decoration:underline;text-underline-offset:4px">Marketing, SEO and growth</a><span class="pack-desc">AI search optimization, paid acquisition, outbound, pricing, offers, lifecycle, social, the content newsroom, attribution and analytics.</span></td>
-            <td><code>/plugin install suede-marketing@suede</code> (56 skills)</td>
+            <td><code>claude plugin install suede-marketing@suede</code> (56 skills)</td>
           </tr>
           <tr>
             <td>Code review and CI<span class="pack-desc">Review code, simplify repeated logic and check every merge.</span></td>
-            <td><code>/plugin install suede-code@suede</code> (3 skills)</td>
+            <td><code>claude plugin install suede-code@suede</code> (3 skills)</td>
           </tr>
           <tr>
             <td>Multi-agent workflows<span class="pack-desc">Orchestration, writing, routing and AI evals, including Suede Graph Flo XR.</span></td>
-            <td><code>/plugin install suede-agent-workflows@suede</code> (4 skills)</td>
+            <td><code>claude plugin install suede-agent-workflows@suede</code> (4 skills)</td>
           </tr>
         </tbody>
       </table>

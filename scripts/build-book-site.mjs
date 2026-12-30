@@ -25,6 +25,7 @@ import {
   repoRoot,
 } from "./lib/book.mjs";
 import { SEO_KEYWORDS } from "./lib/seo-keywords.mjs";
+import { stripCommand, stripText } from "./lib/pack-ship.mjs";
 
 const outDir = path.join(repoRoot, "docs", "book");
 
@@ -88,7 +89,7 @@ function bookKeywords(file) {
 
 // Short summaries for search and sharing. Keep the chapter introductions in the text.
 const chapterSummaries = new Map([
-  ["anatomy-of-a-skill", "A real SKILL.md taken apart: frontmatter, routing description, body, bundled references and scripts, and the advisory gates that never block you."],
+  ["anatomy-of-a-skill", "A real SKILL.md taken apart: frontmatter, routing description, body, bundled references and scripts, and an advisory-gate policy that leaves you the decision."],
   ["getting-found", "Distribution as engineering: the shift from ranking to being cited, nine audit lanes, an A-F visibility grade, and why a page must be quotable to be cited."],
   ["taste-judgment-and-stopping", "Which decisions are yours, why a bug fix that becomes a refactor is a judgment failure, and how to tell finished from merely different."],
   ["design-and-copy-are-engineering", "Use design tokens, contrast checks and copy reviews to catch problems that only appear when you read and use a finished page."],
@@ -169,9 +170,9 @@ ${body}
     <section class="ship-strip" aria-label="Install the pack">
       <div class="ship-strip-shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">${stripText}</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          ${stripCommand()}
           <a href="${up}plugins.html">All install paths</a>
         </div>
       </div>

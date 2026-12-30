@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Fills docs/marketing.html, the page for the suede-marketing plugin, from
-// mcp/catalog.json: the skill list by lane, the matching ItemList markup and
-// every "NN skills" count. The rest of the page is written by hand.
+// mcp/catalog.json: the skill list by lane, the matching ItemList markup, the
+// count in the title and descriptions, and each <span data-marketing-count>.
+// The rest of the page is written by hand.
 //
 // Usage:
 //   node scripts/build-marketing-page.mjs          # write docs/marketing.html
@@ -48,7 +49,10 @@ export function renderMarketing(html, catalog) {
     ...lane.skills.map((s) => `          <a class="link-row" href="skills/${s.name}.html"><b>${esc(s.displayName)}</b><span>${esc(s.line)}</span></a>`),
     `        </div>`,
   ].join("\n")).join("\n");
-  html = html.replace(/\b\d+(?= (?:marketing )?skills\b)/gi, String(skills.length));
+  // In the body only marked numbers change, so copy can name other counts.
+  const end = html.indexOf("</head>");
+  html = html.slice(0, end).replace(/\b\d+(?= (?:marketing )?skills\b)/gi, String(skills.length)) +
+    html.slice(end).replace(/(<span data-marketing-count>)\d+(?=<\/span>)/g, `$1${skills.length}`);
   const title = html.match(/<title>([\s\S]*?)<\/title>/)[1];
   const schema = {
     "@context": "https://schema.org",

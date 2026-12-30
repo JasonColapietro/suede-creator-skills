@@ -34,3 +34,24 @@ test("a marketing skill with no lane stops the build", () => {
   broken.skills.find((s) => s.name === "suede-ads").lane = "Unknown";
   assert.throws(() => marketingLanes(broken), /places \d+ of \d+/);
 });
+
+test("only marked counts follow the plugin, so the page can name another pack's size", () => {
+  const other = html.replace("</main>", "<p>The full pack has 999 skills.</p></main>");
+  const stale = other.replaceAll("<span data-marketing-count>56</span>", "<span data-marketing-count>12</span>").replace(/<title>[^<]*<\/title>/, (t) => t.replace(/\d+ Skills/, "12 Skills"));
+  assert.notEqual(stale, other);
+  const built = renderMarketing(stale, catalog);
+  assert.ok(built.includes("The full pack has 999 skills."));
+  assert.ok(!built.includes("<span data-marketing-count>12</span>"));
+  assert.equal(Number(built.match(/<title>[^<]*?(\d+) Skills/)[1]), names.length);
+});
+
+test("the page credits as many adapted skills as NOTICE.md does", () => {
+  const notice = read("NOTICE.md");
+  const listed = (heading, re) => {
+    const section = notice.split(/^## /m).find((s) => s.startsWith(`${heading}\n`));
+    return [...new Set([...section.matchAll(re)].map((m) => m[1]))].filter((n) => names.includes(n));
+  };
+  assert.equal(Number(html.match(/Suede adapted (\d+) of the/)[1]), listed("marketingskills", /`(suede-[a-z0-9-]+)`/g).length);
+  assert.deepEqual(listed("partnerships-skills", /`skills\/(suede-[a-z0-9-]+)\/`/g), ["suede-influencer-outreach"]);
+  assert.match(html, /Suede Influencer Outreach from <a [^>]*partnerships-skills/);
+});
