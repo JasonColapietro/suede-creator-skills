@@ -58,3 +58,32 @@ test("a shallow clone keeps committed lastmod values for unchanged pages", () =>
     fs.rmSync(tmp, { recursive: true, force: true });
   }
 });
+
+test("only Git-derived dates get merge grace when a directory date is stale", t => {
+  const cwd = fs.mkdtempSync(path.join(os.tmpdir(), "sitemap-declared-"));
+  t.after(() => fs.rmSync(cwd, { recursive:true, force:true }));
+  for (const dir of ["scripts", "docs/skills", "docs/directory"]) fs.mkdirSync(path.join(cwd, dir), {recursive:true});
+  const script = "scripts/generate-sitemap.mjs";
+  fs.copyFileSync(path.join(repoRoot, script), path.join(cwd, script));
+  const write = (file, text) => fs.writeFileSync(path.join(cwd, "docs", file), text);
+  for (const file of ["index.html", "skills/index.html", "skills/alpha.html"]) write(file, "<title>test</title>");
+  write("directory/index.html", '{"dateModified":"2026-01-05"}');
+  git(cwd, ["init", "-q", "-b", "main"]);
+  git(cwd, ["add", "."]);
+  git(cwd, ["commit", "-qm", "pages"], "2026-01-05T12:00:00Z");
+  const run = (...args) => spawnSync(process.execPath, [script, ...args], {cwd, encoding:"utf8"});
+  assert.equal(run().status, 0);
+  const xml = name => fs.readFileSync(path.join(cwd, "docs", name), "utf8");
+  write("sitemap.xml", xml("sitemap.xml").replaceAll("2026-01-05", "2026-01-04"));
+  const grace = run("--check");
+  assert.equal(grace.status, 0, grace.stderr);
+  assert.match(grace.stdout, /within grace/);
+  const good = xml("directory-sitemap.xml");
+  for (const wrong of ["2026-01-04", "2026-01-06"]) {
+    write("directory-sitemap.xml", good.replace("2026-01-05", wrong));
+    const result = run("--check");
+    assert.equal(result.status, 1);
+    for (const token of ["/directory/", "dateModified", wrong, "2026-01-05"]) assert.ok(result.stderr.includes(token), result.stderr);
+    assert.equal(xml("directory-sitemap.xml"), good.replace("2026-01-05", wrong));
+  }
+});

@@ -262,16 +262,10 @@
     .tdot:nth-child(3) { background: #2c3a2a; }
     .terminal-title { margin-left: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; }
     .terminal-body { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 20px 22px; }
-    .terminal-body pre {
-      flex: 1; overflow-x: auto;
-      mask-image: linear-gradient(to right, black calc(100% - 24px), transparent 100%);
-      -webkit-mask-image: linear-gradient(to right, black calc(100% - 24px), transparent 100%);
-    }
-    /* The flag that installs everything must never sit past the fade. */
-    #any-agent .terminal-body :is(pre, code) { white-space: pre-wrap; overflow-wrap: anywhere; mask-image: none; -webkit-mask-image: none; }
+    .terminal-body pre { flex: 1; min-width: 0; }
     .terminal-body code, .terminal-body pre {
       font-family: var(--mono); font-size: 15px; line-height: 1.9;
-      color: var(--gold); background: none; padding: 0; white-space: pre;
+      color: var(--gold); background: none; padding: 0; white-space: pre-wrap; overflow-wrap: anywhere;
     }
     .copy-btn {
       flex-shrink: 0; background: var(--card); border: 1px solid var(--border);

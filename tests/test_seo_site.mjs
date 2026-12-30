@@ -1,5 +1,6 @@
 // Follow the repository's existing isolated headless-browser QA convention.
 import assert from 'node:assert/strict';
+import { commandIssues } from '../scripts/lib/pack-preview.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
@@ -23,6 +24,13 @@ const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try {
  const base='http://127.0.0.1:'+server.address().port;
  await page.route('**/*', route => new URL(route.request().url()).origin===base ? route.continue() : route.abort());
+ // Reproduce clipped text inside a card on a page with no horizontal scroll.
+ await page.setViewportSize({width:320,height:850});
+ await page.setContent('<code style="display:block;width:160px;overflow:hidden;white-space:nowrap">JasonColapietro/suede-creator-skills</code>');
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0);
+ assert.match((await commandIssues(page,'code'))[0], /exceeds bounds/);
+ await page.addStyleTag({content:'code { white-space:normal!important; overflow-wrap:anywhere }'});
+ assert.deepEqual(await commandIssues(page,'code'),[]);
  const failures=[];
  for(const width of [320,390,1280]) {
   await page.setViewportSize({width,height:900});
