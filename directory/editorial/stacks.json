@@ -1,5 +1,5 @@
 {
-  "about": "Manifest for the recommended stacks at /stacks/. Each entry names one Suede skill that covers the task (rendered above the article) and a Markdown body in directory/editorial/stacks/ that recommends third-party skills only; scripts/build-directory.mjs refuses a body that names Suede. The H1, byline, Reviewed date, JSON-LD and footer call to action come from this manifest and the directory's author record in editorial/pages.json. Keep em dashes out of every string.",
+  "about": "Manifest for the recommended stacks at /stacks/. Each entry names one Suede skill that covers the task (rendered above the article) and a Markdown body in directory/editorial/stacks/ that recommends third-party skills only; scripts/build-directory.mjs refuses a body that names Suede. Scores in the body and the description are tokens that the build fills in (see scripts/directory/editorial.mjs). The H1, byline, Reviewed date, JSON-LD and footer call to action come from this manifest and the directory's author record in editorial/pages.json. Keep em dashes out of every string.",
   "updated": "2026-11-02",
   "hub": {
     "title": "Agent Skill Stacks by Task: Jason Colapietro's Picks",
@@ -23,7 +23,7 @@
       "source": "directory/editorial/stacks/landing-page.md",
       "title": "Best Agent Skill Stack for Landing Pages (2026)",
       "h1": "What is the best agent skill stack for shipping a landing page?",
-      "meta_description": "Six scored agent skills for shipping a landing page that converts, led by auteur at 89/100, with install commands and pre-install checks.",
+      "meta_description": "Six scored agent skills for shipping a landing page that converts, led by {{lead}}, with install commands and pre-install checks.",
       "summary": "The skills I would install to design, build, measure and test a landing page, with scores and install commands.",
       "keywords": [
         "landing page agent skills",
@@ -38,8 +38,7 @@
         "pitch": "Turns landing, launch and product pages into measured conversion paths: funnel stage, friction, hero, proof, calls to action, pricing, mobile QA and pre-registered experiments."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
-      "data_snapshot": "2026-10-22"
+      "date_modified": "2026-12-30"
     },
     {
       "id": "seo-and-ai-search",
@@ -65,7 +64,6 @@
       },
       "date_published": "2026-11-02",
       "date_modified": "2026-12-30",
-      "data_snapshot": "2026-10-22",
       "cta": {
         "footer": "directory-seo-stack:assessment"
       }
@@ -77,7 +75,7 @@
       "source": "directory/editorial/stacks/code-review.md",
       "title": "Best Agent Skill Stack for Code Review (2026)",
       "h1": "What is the best agent skill stack for code review?",
-      "meta_description": "Five agent skills for code review, led by go-coding-standards at 95/100 and tidy at 87/100, with install commands and what to check first.",
+      "meta_description": "Five agent skills for code review, led by {{lead}}, with tidy at {{score:mblode/agent-skills/tidy}}/100, install commands and what to check first.",
       "summary": "A reviewer, a security pass, a verification gate and a comment rewriter, with scores and install commands.",
       "keywords": [
         "code review agent skills",
@@ -92,8 +90,7 @@
         "pitch": "Reviews a pull request, diff or branch into evidence-backed P0 to P3 findings, fix paths and an A to F ship grade across seven review lanes."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
-      "data_snapshot": "2026-10-22"
+      "date_modified": "2026-12-30"
     },
     {
       "id": "ui-design",
@@ -117,8 +114,7 @@
         "pitch": "Reviews a UI diff or a whole flow, designs hierarchy, tokens, color, type and accessibility, and verifies the visual build before it ships."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-12-13",
-      "data_snapshot": "2026-10-22"
+      "date_modified": "2026-12-30"
     },
     {
       "id": "content-and-social",
@@ -127,7 +123,7 @@
       "source": "directory/editorial/stacks/content-and-social.md",
       "title": "Best Agent Skill Stack for Content and Social (2026)",
       "h1": "What is the best agent skill stack for content and social posts?",
-      "meta_description": "Six agent skills for marketing content and social posts, led by linkedin-profile-optimizer at 94/100 and ghostwriter at 87/100.",
+      "meta_description": "Six agent skills for marketing content and social posts, led by {{lead}}, plus ghostwriter at {{score:mblode/agent-skills/ghostwriter}}/100.",
       "summary": "Plan, angle, draft, polish, profile and distribution, covered by six scored skills with install commands.",
       "keywords": [
         "content writing agent skills",
@@ -142,8 +138,7 @@
         "pitch": "Writes and sharpens conversion copy and public explainers with voice frameworks, labeled variants, answer-first SEO and a 70-point ship score."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
-      "data_snapshot": "2026-10-22"
+      "date_modified": "2026-12-30"
     },
     {
       "id": "documents-and-data",
@@ -152,7 +147,7 @@
       "source": "directory/editorial/stacks/documents-and-data.md",
       "title": "Best Agent Skill Stack for Documents and Data (2026)",
       "h1": "Which agent skills should you stack for documents and data?",
-      "meta_description": "Six agent skills for documents and data work, led by docx at 91/100 and deep-reader at 90/100, with install commands and license notes.",
+      "meta_description": "Six agent skills for documents and data work, led by {{lead}}, plus docx at {{score:anthropics/skills/docx}}/100, with install commands and license notes.",
       "summary": "Word documents, long reading, literature reviews, read-only SQL and data slides, with scores and a plain note on licenses.",
       "keywords": [
         "document agent skills",
@@ -168,8 +163,7 @@
         "pitch": "Covers the measurement side of the job: GA4, Tag Manager, key events, consent, UTMs and search and AI channels, with readback proof."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-12-30",
-      "data_snapshot": "2026-10-22"
+      "date_modified": "2026-12-30"
     },
     {
       "id": "research",
@@ -178,7 +172,7 @@
       "source": "directory/editorial/stacks/research.md",
       "title": "Best Agent Skill Stack for Research (2026)",
       "h1": "What is the best agent skill stack for research?",
-      "meta_description": "Seven agent skills for researching a market, a company or a paper, led by chat-history at 91/100 and deep-reader at 90/100.",
+      "meta_description": "Seven agent skills for researching a market, a company or a paper, led by {{lead}}, plus chat-history at {{score:mblode/agent-skills/chat-history}}/100.",
       "summary": "Seven scored skills for company, market and paper research, from recovering past work to validating citations.",
       "keywords": [
         "research agent skills",
@@ -194,8 +188,7 @@
         "pitch": "Synthesizes interviews, surveys, tickets, reviews and forums into traceable quotes, jobs to be done, personas and buyer questions."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
-      "data_snapshot": "2026-10-22"
+      "date_modified": "2026-12-30"
     },
     {
       "id": "video-and-creative",
@@ -204,7 +197,7 @@
       "source": "directory/editorial/stacks/video-and-creative.md",
       "title": "Best Agent Skill Stack for Video and Creative (2026)",
       "h1": "What is the best agent skill stack for video, images and audio?",
-      "meta_description": "Seven agent skills for producing video, images and audio, led by the image skill at 88/100 and vox-director at 85/100, with install commands.",
+      "meta_description": "Seven agent skills for producing video, images and audio, led by {{lead}}, with install commands.",
       "summary": "Concept, stills, video, edit, narration and review, covered by seven scored skills with the services each one needs.",
       "keywords": [
         "video agent skills",
@@ -220,8 +213,7 @@
         "pitch": "Plans or produces marketing video: scripts, storyboards, shot and asset lists, consent-aware AI choices, rendering, pacing and export specs."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
-      "data_snapshot": "2026-10-22"
+      "date_modified": "2026-12-30"
     },
     {
       "id": "testing-and-ci",
@@ -230,7 +222,7 @@
       "source": "directory/editorial/stacks/testing-and-ci.md",
       "title": "Best Agent Skill Stack for Testing and CI (2026)",
       "h1": "What is the best agent skill stack for testing and faster CI?",
-      "meta_description": "Seven agent skills for testing an app and keeping CI fast, led by go-ci at 95/100 and ci-speedup at 91/100, with install commands.",
+      "meta_description": "Seven agent skills for testing an app and keeping CI fast, led by {{lead}}, plus ci-speedup at {{score:mblode/agent-skills/ci-speedup}}/100, with install commands.",
       "summary": "Measure the pipeline, generate browser tests, run manual sessions and chaos test, with scores and install commands.",
       "keywords": [
         "testing agent skills",
@@ -246,8 +238,7 @@
         "pitch": "Sets up branch protection, path-aware CI, runtime and lockfile pinning and one aggregator gate from the real repository."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
-      "data_snapshot": "2026-10-22"
+      "date_modified": "2026-12-30"
     },
     {
       "id": "agent-building",
@@ -256,7 +247,7 @@
       "source": "directory/editorial/stacks/agent-building.md",
       "title": "Best Agent Skill Stack for Building Agents (2026)",
       "h1": "Which agent skills should you stack to build agents and MCP servers?",
-      "meta_description": "Seven agent skills for building agents, MCP servers and multi-agent workflows, led by mcp-builder at 89/100, with install commands.",
+      "meta_description": "Seven agent skills for building agents, MCP servers and multi-agent workflows, led by {{lead}}, plus mcp-builder at {{score:anthropics/skills/mcp-builder}}/100.",
       "summary": "Prompts and evals, MCP servers, context budgeting, delegation and deployment, covered by seven scored skills.",
       "keywords": [
         "agent building skills",
@@ -272,8 +263,7 @@
         "pitch": "Test an agent with realistic inputs, expected behavior and repeatable checks before rollout."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-11-02",
-      "data_snapshot": "2026-10-22"
+      "date_modified": "2026-12-30"
     }
   ]
 }
