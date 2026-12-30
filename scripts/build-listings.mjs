@@ -171,6 +171,7 @@ ${jsonLdText}
     <link rel="preload" href="assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/site.css">
     <link rel="stylesheet" href="assets/prose.css">
+    <link rel="stylesheet" href="assets/recognition.css">
 </head>
   <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -206,6 +207,15 @@ ${jsonLdText}
       <p class="post-meta">${total} third-party pages carry the pack.</p>
 
       <p class="lead">Suede Skills is listed in the skill directories that grade and count installs, the official MCP Registry, npm and PyPI, the community awesome lists, and the open-source trackers. Pick the directory you already use, or install from <a href="plugins.html">GitHub</a> or <a href="plugins.html#python">PyPI</a>.</p>
+
+      <section class="hol-recognition" aria-labelledby="hol-title">
+        <img src="assets/social/hol-top-10.webp" width="720" height="900" alt="Large number 10 with the Suede S logo inside the zero, above the words HOL.org’s top 10 Codex plugins of 2026" loading="lazy" decoding="async">
+        <div>
+          <h2 id="hol-title">Suede Skills made HOL’s top 10 Codex plugins of 2026</h2>
+          <p>HOL looked at the 583 Codex plugins in its catalog and picked ten. Suede is #10, chosen for search visibility. The pack is free and open source.</p>
+          <a href="https://hol.org/blog/best-codex-plugins-2026" target="_blank" rel="noopener">Read HOL’s list <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
 
 ${sections}
 
