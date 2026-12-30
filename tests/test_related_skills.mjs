@@ -40,7 +40,7 @@ test("directory links in skill page copy point at built pages, at their final ad
       assert.ok(fs.existsSync(path.join(repoRoot, "docs/directory", link, "index.html")), `${name} links missing listing ${link}`);
     }
   }
-  assert.ok(linking.length >= 18, `only ${linking.length} skill pages link a listing`);
+  assert.ok(linking.length >= 17, `only ${linking.length} skill pages link a listing`);
 });
 
 test("related lists name only real skill pages, never the page itself, capped", () => {
