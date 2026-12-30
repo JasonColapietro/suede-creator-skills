@@ -123,7 +123,7 @@ jobs:
         env:
           DIRECTORY_SCREENSHOTS: ${{ runner.temp }}/directory-screenshots
       - name: Verify the production Skills theme over HTTP
-        run: node scripts/pack-ship.mjs preview suede-pack-ship suede-release-linter suede-rights-passport
+        run: node scripts/pack-ship.mjs preview --all
         env:
           SUEDE_PREVIEW_DIR: ${{ runner.temp }}/directory-screenshots/pack
       - name: Verify SEO toolkit artwork on desktop and mobile

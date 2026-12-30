@@ -5,7 +5,7 @@ import os from 'node:os';
 import { once } from 'node:events';
 import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { catalogHrefIssues, themeIssues } from './pack-ship.mjs';
+import { catalogHrefIssues, installCommands, themeIssues } from './pack-ship.mjs';
 
 const mime = { '.html':'text/html; charset=utf-8', '.css':'text/css', '.js':'text/javascript',
   '.woff2':'font/woff2', '.svg':'image/svg+xml', '.webp':'image/webp', '.png':'image/png', '.json':'application/json' };
@@ -42,6 +42,24 @@ export async function commandIssues(page, selector) {
     }
     return issues;
   });
+}
+
+async function detailInstallIssues(page) {
+  const issues = await commandIssues(page, 'pre.install-code');
+  for (const [label, expected] of Object.entries(installCommands)) {
+    const row = page.locator('.install-row').filter({has:page.getByText(label, {exact:true})});
+    const button = row.locator('[data-install-copy]:visible');
+    if (await button.count() !== 1 || await row.locator('pre.install-code:visible').count() !== 1) {
+      issues.push('missing ' + label + ' command or copy button');
+      continue;
+    }
+    await page.evaluate(() => { window.copiedCommand = null; });
+    await button.click({timeout:5000});
+    if (await page.evaluate(() => window.copiedCommand) !== expected) {
+      issues.push(label + ' copy button did not copy both first-install commands');
+    }
+  }
+  return issues;
 }
 
 async function installerIssues(page) {
@@ -84,12 +102,13 @@ async function renderedCatalogIssues(page, active) {
 }
 
 export async function preview(names) {
+  const active = fs.readdirSync('skills').filter(name => fs.existsSync('skills/' + name + '/SKILL.md'));
+  if (!names.length || (names.length === 1 && names[0] === '--all')) names = active;
   for (const name of names) {
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(name) || !fs.existsSync('skills/' + name + '/SKILL.md')) {
       throw new Error('Unknown skill ' + name);
     }
   }
-  const active = fs.readdirSync('skills').filter(name => fs.existsSync('skills/' + name + '/SKILL.md'));
   const { chromium } = createRequire(import.meta.url)('playwright');
   execFileSync('node', ['scripts/build-vercel.mjs'], { env:{...process.env, SUEDE_SITE:'skills'}, stdio:'inherit' });
   const server = serve(fs.realpathSync('dist/out'));
@@ -100,7 +119,14 @@ export async function preview(names) {
     browser = await chromium.launch({ channel:process.env.SUEDE_CHROME_CHANNEL });
     const page = await browser.newPage({serviceWorkers:'block', reducedMotion:'reduce'});
     await page.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
+    // Observe each site's actual click handler without touching the host clipboard.
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, 'clipboard', {value:{
+        writeText: async text => { window.copiedCommand = text; }
+      }});
+    });
     const captures = new Map();
+    let latestRelease;
     for (const [label, route] of [['home','/'], ['catalog','/skills/'], ['installer','/plugins.html'], ...names.map(n => [n,'/skills/' + n + '.html'])]) {
       for (const width of [320, 390, 1280]) {
         await page.setViewportSize({ width, height:850 });
@@ -110,7 +136,24 @@ export async function preview(names) {
         await page.evaluate(settle);
         const state = await page.evaluate(renderedTheme);
         const issues = themeIssues(state, route.startsWith('/skills/'));
-        if (route === '/skills/') issues.push(...await commandIssues(page, '.install-all code'));
+        if (route === '/') {
+          const first = page.locator('.clog-item').first();
+          const version = (await page.locator('.clog-fresh').innerText()).split(' ')[1];
+          const status = (await first.getAttribute('data-status')) || 'released';
+          latestRelease = {
+            label: 'Version ' + version + ' ' + status + ' ' + await first.locator('.clog-date').innerText(),
+            href: await first.locator('.clog-hash').getAttribute('href')
+          };
+        }
+        if (route === '/skills/') {
+          issues.push(...await commandIssues(page, '.install-all code'));
+          const label = page.locator('#changelog .clog-fresh');
+          const commit = page.locator('#changelog ol.clog li').first().locator('.clog-hash');
+          if (!await label.isVisible() || await label.innerText() !== latestRelease.label ||
+              !await commit.isVisible() || await commit.getAttribute('href') !== latestRelease.href) {
+            issues.push('catalog release label or commit differs from homepage');
+          }
+        }
         if (route.startsWith('/skills/') && route.endsWith('.html')) {
           // Illustrated pages keep their own hero and put the grid at the end of main.
           const tiles = page.locator('main .skill-position .pack-matrix .pack-tile:visible');
@@ -120,6 +163,7 @@ export async function preview(names) {
         // Capture the initial view before changing tabs or expanding the catalog.
         const capture = await page.screenshot({animations:'disabled'});
         if (route === '/plugins.html') issues.push(...await installerIssues(page));
+        if (route.startsWith('/skills/') && route.endsWith('.html')) issues.push(...await detailInstallIssues(page));
         if (route === '/') issues.push(...await renderedCatalogIssues(page, active));
         if (issues.length) throw new Error(route + ' at ' + width + 'px: ' + issues.join(', ') + '\n' + JSON.stringify(state));
         captures.set(label + '-' + width + '.png', capture);

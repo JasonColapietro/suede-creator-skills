@@ -195,8 +195,7 @@ html { scrollbar-color: #2e2c28 #0a0a0a; }
 }
 .install-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; padding: 18px 22px; }
 .install-row + .install-row { border-top: 1px solid var(--border, #222222); }
-/* min-width:0 is what lets the <pre> scroll inside the row instead of
-   stretching it; without it a long command blows out the page on mobile. */
+/* Let the command shrink beside the copy button. Wrap only the display. */
 .install-cmd { flex: 1; min-width: 0; }
 .install-label {
   display: block; margin-bottom: 8px;
@@ -204,7 +203,7 @@ html { scrollbar-color: #2e2c28 #0a0a0a; }
   font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted, #888880);
 }
 .install-code {
-  margin: 0; overflow-x: auto; white-space: pre;
+  margin: 0; white-space: pre-wrap; overflow-wrap: anywhere;
   /* Pinned, not inherited: every page carries its own generic `pre` rule
      and they disagree on background, padding, and radius, so an unpinned
      block is uniform in the markup and three different things on screen. */
@@ -231,10 +230,6 @@ html { scrollbar-color: #2e2c28 #0a0a0a; }
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
 @media (max-width: 640px) {
-  /* align-items above is flex-start, which content-sizes children in the
-     cross axis. In column mode that axis is the width, so the command box
-     must be stretched back or a long command escapes the viewport instead
-     of scrolling inside its own box. */
   .install-row { flex-direction: column; align-items: stretch; gap: 12px; padding: 16px 16px 18px; }
   .install-cmd { width: 100%; }
   .install-copy { width: 100%; }

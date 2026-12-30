@@ -130,11 +130,11 @@
       <section class="grid">
         <article class="card">
           <h2>Catch a stale listing</h2>
-          <p>Check every skill folder and root file against the reviewed inventory. Find missing listings and see where a sitemap date differs from the date declared on the page.</p>
+          <p>Check every skill folder and root file against the reviewed inventory. Find missing listings, mismatched sitemap dates and catalog updates that fell behind the homepage.</p>
         </article>
         <article class="card">
           <h2>See the production design</h2>
-          <p>Build the Skills site and serve it locally over HTTP. Check the homepage, catalog, installer and skill pages at 320, 390 and 1280 pixels. Catch clipped commands in every installer tab.</p>
+          <p>Build the Skills site and serve it locally over HTTP. Check the homepage, catalog, installer and skill pages at 320, 390 and 1280 pixels. Check every installer tab and verify that both copy buttons include marketplace setup on each skill page.</p>
         </article>
       </section>
       <section class="panel">
@@ -166,7 +166,7 @@
       <!-- related-skills:end -->
       <section class="install-block" aria-labelledby="install-block-title">
         <h2 id="install-block-title">Install this skill</h2>
-        <p class="install-lede">Claude Code takes two commands the first time and one after that; Codex installs the same pack natively.</p>
+        <p class="install-lede">Choose Claude Code or Codex. Copy both lines for your first install.</p>
         <div class="install-term">
           <div class="install-term-bar">
             <span class="install-term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -183,9 +183,10 @@
           <div class="install-row">
             <div class="install-cmd">
               <span class="install-label">Codex</span>
-              <pre class="install-code"><span class="install-prompt">$</span> codex plugin add suede-skills@suede-codex</pre>
+              <pre class="install-code"><span class="install-prompt">$</span> codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main
+<span class="install-prompt">$</span> codex plugin add suede-skills@suede-codex</pre>
             </div>
-            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Codex install command">Copy</button>
+            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Codex install commands">Copy</button>
           </div>
         </div>
         <p class="install-status" role="status" aria-live="polite" data-install-status></p>

@@ -121,3 +121,35 @@ export function themeIssues(state, masthead) {
   if (state.overflow > 0) problems.push(state.overflow + 'px horizontal overflow');
   return problems;
 }
+
+// Match what a fresh profile needs, even if two surfaces drift together.
+export const installCommands = {
+  'Claude Code': '/plugin marketplace add JasonColapietro/suede-creator-skills\n/plugin install suede-skills@suede',
+  Codex: 'codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main\ncodex plugin add suede-skills@suede-codex'
+};
+
+export function installerIssues(installer) {
+  const issues = [];
+  for (const [label, expected] of Object.entries(installCommands)) {
+    if (!installer.includes('<pre><code>' + expected + '</code></pre>') ||
+        !installer.includes('data-copy="' + expected.replace('\n', '&#10;') + '"')) {
+      issues.push(label + ' installer commands differ from the expected first install');
+    }
+  }
+  return issues;
+}
+
+export function installIssues(page) {
+  const rows = [...page.matchAll(/<div class="install-row">([\s\S]*?)<\/button>/g)];
+  const issues = [];
+  for (const [label, expected] of Object.entries(installCommands)) {
+    const matches = rows.filter(([, row]) => row.includes('<span class="install-label">' + label + '</span>'));
+    const row = matches[0]?.[1] ?? '';
+    const code = row.match(/<pre class="install-code">([\s\S]*?)<\/pre>/)?.[1];
+    const actual = code?.replace(/<[^>]*>/g, '').replace(/^\$ /gm, '').trim();
+    if (matches.length !== 1 || actual !== expected || !/<button\b[^>]*\sdata-install-copy\b/.test(row)) {
+      issues.push(label + ' copy button needs both marketplace setup and plugin install commands');
+    }
+  }
+  return issues;
+}
