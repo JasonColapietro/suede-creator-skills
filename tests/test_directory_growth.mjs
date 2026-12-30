@@ -438,9 +438,18 @@ test('the best Claude skills guide ranks third-party skills by the directory sco
   const scores = rows.map(r => +r[4]);
   assert.deepEqual(scores, [...scores].sort((a, b) => b - a), 'ranked by score');
   assert.ok(rows.every(r => !/^jasoncolapietro\/suede-creator-skills$|^suede-ai\//i.test(r[3])), 'no Suede skill ranks');
+  // Dozens of skills share the top score, so one repository could fill the table.
+  assert.equal(new Set(rows.map(r => r[3])).size, rows.length, 'one skill per repository');
+  const installs = readJson('directory/installs.json').skills;
+  const used = [...html.matchAll(/<tr><td class="num">\d+<\/td><td><a href="[^"]+">([^<]+)<\/a><\/td><td>([^<]+)<\/td><td class="num">([\d,]+)<\/td><td class="num">\d+ · [A-D]<\/td>/g)];
+  assert.equal(used.length, 15);
+  const counts = used.map(r => Number(r[3].replaceAll(',', '')));
+  assert.deepEqual(counts, [...counts].sort((a, b) => b - a), 'ranked by installs');
+  assert.equal(new Set(used.map(r => r[2])).size, used.length, 'one most-installed skill per repository');
+  for (const [i, [, name, repo]] of used.entries()) assert.equal(counts[i], (installs[`${repo}/${name}`.toLowerCase()]?.installs ?? installs[`${repo}/${name}`.toLowerCase()]), `${repo}/${name} quotes the dated snapshot`);
   assert.equal(scores[0], Math.max(...snapshot.skills.filter(s => !/^jasoncolapietro\/suede-creator-skills$|^suede-ai\//i.test(s.repo)).map(s => s.score)));
   assert.ok(!/—/.test(html.match(/<main[\s\S]*<\/main>/)?.[0] || html));
-  for (const rel of ['directory/', 'directory/guides/', 'directory/rising/']) assert.match(pageOf(rel), /guides\/best-claude-skills\//, `${rel} links the guide`);
+  for (const rel of ['directory/', 'directory/guides/', 'directory/rising/', 'directory/top/']) assert.match(pageOf(rel), /guides\/best-claude-skills\//, `${rel} links the guide`);
   // No other page uses the target phrase in its title.
   const others = [];
   const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = `${d}/${e.name}`; if (e.isDirectory()) walk(p); else if (e.name === 'index.html') { const t = fs.readFileSync(p, 'utf8').match(/<title>([^<]*)<\/title>/)?.[1] || ''; if (/best claude skills/i.test(t) && !p.includes('/guides/best-claude-skills/')) others.push(p); } } };

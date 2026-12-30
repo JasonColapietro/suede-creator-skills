@@ -446,6 +446,10 @@ const DISPLAY_NAMES = {
   angular: "Angular", "cypress-io": "Cypress", lambdatest: "LambdaTest", veniceai: "Venice", github: "GitHub",
 };
 const publisherName = (owner, official) => (official && DISPLAY_NAMES[owner.toLowerCase()]) || owner;
+// People whose publisher profile uses their name; their listing titles in
+// scripts/directory/listing-pages.mjs already do. The GitHub owner name stays
+// in the profile's eyebrow and fact table.
+const PERSON_NAMES = { mattpocock: "Matt Pocock" };
 
 // What the license lets a reader do with the files, for the install section.
 function licenseKind(s) {
@@ -4529,6 +4533,7 @@ ${rowsHtml}
         <p class="muted">Browse <a href="${rel(here, TASKS_PATH)}">ranked shortlists by task</a> for the best skill for a specific job.</p>
       </section>
 ${rising}
+${guideLinksPanel(here, pageGuides(here), "Pick one skill per publisher or category")}
 ${servicesCta("browse-hub", null, here)}`,
     items: TOP_SKILLS.map((s) => [displayName(s), listItemUrl(s)]),
     footerNote: `Top 100 on ${SITE_LABEL}: install counts from the Vercel Skills CLI where published, scores from the Suede Skill Check. Every skill belongs to its publisher.`,
@@ -5288,7 +5293,8 @@ const ORGS = (() => {
     o.skills = [...skills].sort((a, b) => b.score - a.score || a.id.localeCompare(b.id));
     o.repos.sort((a, b) => b.skills.length - a.skills.length || a.slug.localeCompare(b.slug));
     o.official = o.repos.some((r) => r.official);
-    o.name = publisherName(o.owner, o.official);
+    o.person = PERSON_NAMES[o.owner.toLowerCase()] || null;
+    o.name = o.person || publisherName(o.owner, o.official);
     const scores = o.skills.map((s) => s.score);
     o.avg = Math.round((scores.reduce((n, x) => n + x, 0) / scores.length) * 10) / 10;
     o.max = scores[0];
@@ -5438,7 +5444,7 @@ ${servicesCta("repository", o.categories[0][0], here)}`;
     body,
     jsonld: [
       { "@context": "https://schema.org", "@type": "CollectionPage", "@id": `${url(here)}#page`, name: title, description, url: url(here), dateModified: PAGE_DATE, inLanguage: "en", isPartOf: DIRECTORY_SITE, publisher: PUBLISHER_REF, breadcrumb: { "@id": `${url(here)}#breadcrumb` },
-        about: { "@type": "Organization", name: o.name, url: `https://github.com/${o.owner}` },
+        about: { "@type": o.person ? "Person" : "Organization", name: o.name, url: `https://github.com/${o.owner}` },
         mainEntity: { "@type": "ItemList", "@id": `${url(here)}#list`, name: `${o.name} agent skills by score`, numberOfItems: shown.length, itemListElement: shown.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: displayName(s), url: listItemUrl(s) })) } },
       bc.ld,
       faq.ld,
@@ -5532,7 +5538,7 @@ renderCheck();
 for (const g of GUIDES.filter((x) => x.generator)) {
   if (g.generator !== "best-claude-skills") throw new Error(`pages.json: ${g.id} names an unknown generator ${g.generator}`);
   g.data_snapshot = data.generated;
-  g.markdown = bestClaudeSkillsMarkdown({ ranked: data.skills.filter((s) => !isFirstParty(s)).sort(byScore), categories, listing: (s) => listingTarget(s), name: displayName, snapshot: data.generated, h1: g.h1 });
+  g.markdown = bestClaudeSkillsMarkdown({ ranked: data.skills.filter((s) => !isFirstParty(s)).sort(byScore), categories, listing: (s) => listingTarget(s), name: displayName, snapshot: data.generated, h1: g.h1, installs: (s) => installsFor(s)?.installs || 0, installsDate: INSTALLS?.fetched });
   const out = path.join(repoRoot, g.source);
   if (!fs.existsSync(out) || fs.readFileSync(out, "utf8") !== g.markdown) fs.writeFileSync(out, g.markdown);
 }

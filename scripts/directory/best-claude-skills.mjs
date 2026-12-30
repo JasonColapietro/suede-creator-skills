@@ -4,9 +4,12 @@
 // `"generator": "best-claude-skills"`, writes the result to that entry's
 // `source` file, and renders it like every other guide. Nothing here is
 // editorial opinion: the ranking is the directory's published score order,
-// restricted to third-party skills (Suede's own skills never rank).
+// restricted to third-party skills (Suede's own skills never rank) and to the
+// leading skill of each repository. More skills share the top scores than the
+// table has rows, so without that limit one repository can fill all of them.
 
 export const TOP_COUNT = 25;
+export const INSTALLED_COUNT = 15;
 const BASE = 'https://skills.suedeai.ai/directory';
 
 // Skill descriptions are third-party text. Keep the first sentence, flatten
@@ -22,19 +25,37 @@ const fmt = (n) => Number(n).toLocaleString('en-US');
 const cell = (text) => String(text).replace(/\|/g, '/');
 const longDate = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
+// The first skill of each repository, in list order.
+export function onePerRepository(list) {
+  const seen = new Set();
+  return list.filter((s) => !seen.has(s.repo) && seen.add(s.repo));
+}
+
 // ranked: third-party skills, best first (the directory's byScore order).
+// installs(s): installs the Vercel Skills CLI recorded for a skill, 0 when it
+// has none; installsDate: the day that snapshot was read. Without a snapshot
+// the guide leaves the installs table out. A skill whose publisher moved,
+// replaced or withdrew it since the review (s.route) stays out of that table.
 // listing(s): absolute listing URL on the directory's base host.
 // name(s): display name. categories: categories.json rows.
-export function bestClaudeSkillsMarkdown({ ranked, categories, listing, name, snapshot, h1, year }) {
+export function bestClaudeSkillsMarkdown({ ranked, categories, listing, name, snapshot, h1, installs = () => 0, installsDate = null }) {
   if (!ranked.length) throw new Error('best-claude-skills: no ranked skills');
-  const top = ranked.slice(0, TOP_COUNT);
+  const order = [...ranked].sort((a, b) => b.score - a.score || installs(b) - installs(a));
+  const top = onePerRepository(order).slice(0, TOP_COUNT);
+  const popular = installsDate ? onePerRepository([...ranked].filter((s) => installs(s) > 0 && !s.route).sort((a, b) => installs(b) - installs(a))).slice(0, INSTALLED_COUNT) : [];
   const grades = (g) => ranked.filter((s) => s.grade === g).length;
   const repos = new Set(ranked.map((s) => s.repo)).size;
   const open = top.filter((s) => s.open_license).length;
   const best = top[0];
-  const row = (s, i) => `| ${i + 1} | [${cell(name(s))}](${listing(s)}) | ${cell(s.repo)} | ${s.score} · ${s.grade} | ${cell(plainSentence(s.description))} |`;
+  const tied = ranked.filter((s) => s.score === best.score).length;
+  const leader = tied > 1
+    ? `${fmt(tied)} skills share the top score of ${best.score} on the 0 to 99 scale${popular.length ? `, and \`${best.name}\` from ${best.repo} has the most recorded installs of them` : `, led by \`${best.name}\` from ${best.repo}`}`
+    : `the highest-graded Claude skill in the directory is \`${best.name}\` from ${best.repo}, at a score of ${best.score} on the 0 to 99 scale`;
+  const used = popular[0];
+  const row = (s, i) => `| ${i + 1} | [${cell(name(s))}](${listing(s)}) | ${cell(s.repo)} | ${s.score} · ${s.grade} | ${cell(plainSentence(s.summary || s.description))} |`;
+  const usedRow = (s, i) => `| ${i + 1} | [${cell(name(s))}](${listing(s)}) | ${cell(s.repo)} | ${fmt(installs(s))} | ${s.score} · ${s.grade} | ${cell(plainSentence(s.summary || s.description))} |`;
   const catRows = categories
-    .map((c) => ({ c, s: ranked.find((x) => x.category === c.slug) }))
+    .map((c) => ({ c, s: order.find((x) => x.category === c.slug) }))
     .filter((x) => x.s)
     .sort((a, b) => b.s.score - a.s.score || a.c.title.localeCompare(b.c.title))
     .map(({ c, s }) => `| [${cell(name(s))}](${listing(s)}) | ${cell(c.title)} | ${cell(s.repo)} | ${s.score} · ${s.grade} |`);
@@ -42,11 +63,15 @@ export function bestClaudeSkillsMarkdown({ ranked, categories, listing, name, sn
   l.push(`# ${h1}`, '',
     'By [Jason Colapietro](https://suedeai.ai/founder), Founder and CEO of Suede.', '',
     `Reviewed from the directory snapshot of ${longDate(snapshot)}.`, '');
-  l.push(`**Short answer:** the highest-graded Claude skill in the directory is \`${best.name}\` from ${best.repo}, at a score of ${best.score} on the 0 to 99 scale. The top ${top.length} below are ranked by Suede Skill Check score, 0 to 99, across ${fmt(ranked.length)} third-party skills from ${fmt(repos)} repositories. Claude Code, Codex and Cursor read the same Agent Skills format, so each pick installs from its source repository with one command.`, '');
+  l.push(`**Short answer:** ${leader}.${used ? ` The most installed is \`${used.name}\` from ${used.repo}, with ${fmt(installs(used))} installs recorded by the Vercel Skills CLI and a grade of ${used.grade}.` : ''} The top ${top.length} below take the best skill from each repository, ranked by Suede Skill Check score across ${fmt(ranked.length)} third-party skills from ${fmt(repos)} repositories. Claude Code, Codex and Cursor read the same Agent Skills format, so each pick installs from its source repository with one command.`, '');
   l.push(`## What are the best Claude skills right now?`, '',
-    `These are the ${top.length} highest-scoring third-party skills in the directory, in score order. Ties break by how many curated skill lists cite the repository. Suede's own skills are listed separately and never rank here.`, '',
+    `These are the ${top.length} highest-scoring third-party skills in the directory, one from each repository, in score order. ${popular.length ? 'When scores tie, the skill with more recorded installs comes first, then the one whose repository more curated lists cite.' : 'Ties break by how many curated skill lists cite the repository.'} Suede's own skills are listed separately and never rank here.`, '',
     '| # | Skill | Repository | Score | What it does |', '| ---: | --- | --- | ---: | --- |', ...top.map(row), '',
     `Want more than ${top.length}? Open the [top 100 skills by score](${BASE}/top/) or [sort every listing by score](${BASE}/?sort=score).`, '');
+  if (popular.length) l.push(`## Which Claude skills are installed the most?`, '',
+    `The most installed listed skill from each of ${popular.length} repositories, by installs the [Vercel Skills CLI](https://github.com/vercel-labs/skills) recorded as of ${longDate(installsDate)}. Installs show what other people chose; the score beside each one shows how complete its published files are.`, '',
+    '| # | Skill | Repository | Installs | Score | What it does |', '| ---: | --- | --- | ---: | ---: | --- |', ...popular.map(usedRow), '',
+    `See the [100 most installed skills](${BASE}/top/#most-installed), including every skill from the same repository.`, '');
   l.push(`## What is the best Claude skill in each category?`, '',
     `The highest-scoring skill in each of the directory's ${catRows.length} categories, so you can start from the job you need done.`, '',
     '| Skill | Category | Repository | Score |', '| --- | --- | --- | ---: |', ...catRows, '');
@@ -61,7 +86,11 @@ export function bestClaudeSkillsMarkdown({ ranked, categories, listing, name, sn
     '### What are Claude skills?', '',
     'A Claude skill is a folder with a SKILL.md file that teaches Claude Code or another agent how to do one job, such as reviewing a pull request or auditing a page. The agent reads the skill\'s description to decide when to load it, then follows its instructions and any bundled scripts.', '',
     '### Which Claude skill scores highest?', '',
-    `\`${best.name}\` from ${best.repo}, with a score of ${best.score} on the 0 to 99 scale, in the ${longDate(snapshot)} snapshot.`, '',
+    tied > 1
+      ? `${fmt(tied)} skills share the highest score, ${best.score} on the 0 to 99 scale, in the ${longDate(snapshot)} snapshot. \`${best.name}\` from ${best.repo} ranks first among them.`
+      : `\`${best.name}\` from ${best.repo}, with a score of ${best.score} on the 0 to 99 scale, in the ${longDate(snapshot)} snapshot.`, '',
+    ...(used ? ['### What is the most popular Claude skill?', '',
+      `\`${used.name}\` from ${used.repo} has the most installs of any listed skill: ${fmt(installs(used))} recorded by the Vercel Skills CLI as of ${longDate(installsDate)}. It scores ${used.score}, grade ${used.grade}.`, ''] : []),
     '### Are the best Claude skills free?', '',
     open === top.length
       ? `Yes. All ${top.length} skills in the table list an open license, and each links to its source repository. Some call outside services that need your own account.`
@@ -73,7 +102,10 @@ export function bestClaudeSkillsMarkdown({ ranked, categories, listing, name, sn
   l.push('## Quotable facts', '',
     `- The directory lists ${fmt(ranked.length)} third-party skills from ${fmt(repos)} repositories (snapshot of ${longDate(snapshot)}).`,
     `- Grades across those skills: ${fmt(grades('A'))} A, ${fmt(grades('B'))} B, ${fmt(grades('C'))} C and ${fmt(grades('D'))} D.`,
-    `- The highest-scoring skill is \`${best.name}\` with a score of ${best.score} on the 0 to 99 scale.`,
-    `- ${open} of the top ${top.length} skills list an open license.`, '');
+    tied > 1
+      ? `- ${fmt(tied)} skills share the highest score, ${best.score} on the 0 to 99 scale.`
+      : `- The highest-scoring skill is \`${best.name}\` with a score of ${best.score} on the 0 to 99 scale.`,
+    ...(used ? [`- The most installed listed skill is \`${used.name}\` from ${used.repo}, with ${fmt(installs(used))} installs recorded by the Vercel Skills CLI as of ${longDate(installsDate)}.`] : []),
+    `- ${open} of the top ${top.length} skills, one per repository, list an open license.`, '');
   return l.join('\n');
 }
