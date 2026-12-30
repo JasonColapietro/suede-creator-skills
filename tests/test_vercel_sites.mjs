@@ -534,17 +534,18 @@ test("both hosts state who Suede is: canon company and founder facts, official s
 });
 
 // The visit counter runs in a stand-in browser. No request leaves the test.
-function runVisitCount({ hostname = "skills.suedeai.ai", nav = {}, copyFails = false } = {}) {
+function runVisitCount({ hostname = "skills.suedeai.ai", nav = {}, copyFails = false, referrer = "" } = {}) {
   const loaded = [], written = [];
+  let referrerAtLoad;
   const clipboard = { writeText: text => { written.push(text); return copyFails ? Promise.reject(new Error("denied")) : Promise.resolve(); } };
   const context = vm.createContext({
-    URL, location: { hostname }, navigator: { clipboard, ...nav },
-    document: { createElement: () => ({}), head: { appendChild: el => loaded.push(el.src) } },
+    URL, URLSearchParams, location: { hostname }, navigator: { clipboard, ...nav },
+    document: { referrer, createElement: () => ({}), head: { appendChild: el => { loaded.push(el.src); referrerAtLoad = context.document.referrer; } } },
   });
   context.window = context;
   vm.runInContext(fs.readFileSync(VISIT_SCRIPT, "utf8"), context);
   const queue = () => [...(context.vaq || [])].map(args => [...args]);
-  return { clipboard, loaded, written, events: () => queue().filter(([type]) => type === "event").map(([, data]) => JSON.parse(JSON.stringify(data))),
+  return { clipboard, loaded, written, referrerAtLoad, events: () => queue().filter(([type]) => type === "event").map(([, data]) => JSON.parse(JSON.stringify(data))),
     beforeSend: event => queue().find(([type]) => type === "beforeSend")[1](event), counting: () => "va" in context };
 }
 
@@ -558,11 +559,30 @@ test("visit counting stays off outside the live site and for visitors who opt ou
   }
 });
 
-test("a visit keeps campaign tags only, and an event keeps the path only", () => {
+test("a visit keeps plain campaign tags only, and an event keeps the path only", () => {
   const { beforeSend } = runVisitCount();
-  const url = "https://skills.suedeai.ai/plugins.html?utm_source=x&email=a%40b.c&token=1#codex";
-  assert.equal(beforeSend({ type: "pageview", url }).url, "https://skills.suedeai.ai/plugins.html?utm_source=x");
-  assert.equal(beforeSend({ type: "event", url }).url, "https://skills.suedeai.ai/plugins.html");
+  const page = "https://skills.suedeai.ai/plugins.html";
+  const tags = "?utm_source=news.letter&utm_medium=email&utm_campaign=jan-2027&utm_term=ci_gate&utm_content=v2";
+  assert.equal(beforeSend({ type: "pageview", url: `${page}${tags}&email=a%40b.c&token=1#codex` }).url, page + tags);
+  assert.equal(beforeSend({ type: "event", url: page + tags }).url, page);
+  for (const value of ["jane%40example.com", "jane@example.com", "jane%2540example.com", "Jane+Doe", "Jane%20Doe", "x".repeat(65)]) {
+    assert.equal(beforeSend({ type: "pageview", url: `${page}?utm_source=x&utm_content=${value}` }).url, `${page}?utm_source=x`, value);
+  }
+  assert.equal(beforeSend({ type: "pageview", url: `${page}?utm_email=jane&utm_id=7` }).url, page, "only the five standard tags");
+});
+
+test("a page path that holds an email address is not counted", () => {
+  const { beforeSend } = runVisitCount();
+  for (const type of ["pageview", "event"]) for (const name of ["jane@example.com", "jane%40example.com", "jane%2540example.com"]) {
+    assert.equal(beforeSend({ type, url: `https://skills.suedeai.ai/u/${name}` }), null, `${type} ${name}`);
+  }
+});
+
+test("Vercel's script finds the referring site, never the page there or its query", () => {
+  for (const [referrer, sent] of [["https://ref.example/account?email=jane@example.com#x", "https://ref.example/"],
+    ["android-app://com.example.reader/open?q=jane", "android-app://com.example.reader/"], ["", ""]]) {
+    assert.equal(runVisitCount({ referrer }).referrerAtLoad, sent, referrer);
+  }
 });
 
 test("copying an install command records the pack name and nothing else", async () => {
@@ -674,6 +694,9 @@ test("the skills build puts the card on every page and gives the S-Tier PDF to b
     return count('<script src="/visit-count.js" defer></script>') !== Number(reader) || count("<p data-visit-note") !== Number(reader);
   }), []);
   assert.match(readOut(out, "index.html"), /data-email-signup-inline data-source="home"/);
+  // The lower copy button says where its commands go.
+  const band = readOut(out, "index.html").match(/<section id="ship-band"[\s\S]*?<\/section>/)[0];
+  assert.match(band.replace(/<[^>]*>/g, " "), /\bterminal\b/);
   assert.match(readOut(out, "open-geo/index.html"), /data-email-signup-inline data-source="open-geo"/);
   assert.match(readOut(out, "skills/suede-seo-audit.html"), /data-email-signup-inline data-source="skill-page"/);
   assert.match(readOut(out, "blog/why-breadth-is-free.html"), /data-email-signup-inline data-source="article-end"/);

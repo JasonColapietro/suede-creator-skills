@@ -4,20 +4,36 @@
 //
 // - Runs on the live host only, so previews and local builds send nothing.
 // - Stays off for Do Not Track and Global Privacy Control.
-// - A visit sends the page address and any utm_ campaign tags, no other query.
+// - A visit sends the page address and the five campaign tags, no other query.
 // - A copy sends the page path and the pack's name, never the copied text.
+// - Both name the referring site, never the page there or its query.
 (function () {
   var nav = navigator;
   if (location.hostname !== "skills.suedeai.ai" || nav.globalPrivacyControl ||
       nav.doNotTrack === "1" || window.doNotTrack === "1") return;
 
+  // Vercel's script sends document.referrer as it finds it, and beforeSend cannot
+  // change that. Leave it the referring site and drop the page and query.
+  var from = "";
+  try {
+    var referrer = new URL(document.referrer);
+    if (referrer.host) from = referrer.protocol + "//" + referrer.host + "/";
+  } catch (error) { /* no referrer */ }
+  Object.defineProperty(document, "referrer", { configurable: true, get: function () { return from; } });
+
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   window.va("beforeSend", function (event) {
     var url = new URL(event.url);
-    url.hash = "";
-    Array.from(url.searchParams.keys()).forEach(function (key) {
-      if (event.type !== "pageview" || key.indexOf("utm_") !== 0) url.searchParams.delete(key);
+    // An email address typed into the path is not a page, so it is not counted.
+    if (/@|%(25)*40/i.test(url.pathname)) return null;
+    // A tag stays only while it is one plain token. An address or a sentence is dropped.
+    var kept = new URLSearchParams();
+    if (event.type === "pageview") ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"].forEach(function (tag) {
+      var value = url.searchParams.get(tag) || "";
+      if (/^[\w.-]{1,64}$/.test(value)) kept.set(tag, value);
     });
+    url.search = kept;
+    url.hash = "";
     return Object.assign({}, event, { url: url.href });
   });
 
