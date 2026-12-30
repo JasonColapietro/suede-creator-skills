@@ -22,6 +22,13 @@
       <description>How skill publishers get picked by agents, found in search and cited by AI assistants: descriptions that trigger, READMEs that answer, listings and badges.</description>
     </item>
     <item>
+      <title>How to install agent skills in Claude Code, Codex and Cursor</title>
+      <link>https://suedeai.directory/guides/install-agent-skills/</link>
+      <guid isPermaLink="true">https://suedeai.directory/guides/install-agent-skills/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Where Claude Code and Codex load skills, how to install from GitHub with one command, how plugin marketplaces work, and what to check before you install.</description>
+    </item>
+    <item>
       <title>New listing: bm-design-system from buildermethods/bm-skills</title>
       <link>https://suedeai.directory/buildermethods/bm-skills/#bm-design-system</link>
       <guid isPermaLink="true">https://suedeai.directory/buildermethods/bm-skills/#bm-design-system</guid>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://suedeai.directory/guides/skills-vs-mcp-servers/</guid>
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
       <description>A skill adds method, an MCP server adds access, a plugin packages both. When to use each, how they combine, and what each costs in context and risk.</description>
-    </item>
-    <item>
-      <title>How to install agent skills in Claude Code, Codex and Cursor</title>
-      <link>https://suedeai.directory/guides/install-agent-skills/</link>
-      <guid isPermaLink="true">https://suedeai.directory/guides/install-agent-skills/</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Where Claude Code and Codex load skills, how to install from GitHub with one command, how plugin marketplaces work, and what to check before you install.</description>
     </item>
   </channel>
 </rss>

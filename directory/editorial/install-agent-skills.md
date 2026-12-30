@@ -36,14 +36,16 @@ rm -rf "$tmp"
 
 ## How do I install a Claude Code plugin from a marketplace?
 
-Plugins bundle skills with agents, hooks and MCP servers. Installing one takes two steps: add the marketplace, then install the plugin from it.
+Plugins bundle skills with agents, hooks and MCP servers. Installing one takes two steps: add the marketplace, then install the plugin from it. In your terminal:
 
-```text
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install <plugin-name>@claude-community
+```sh
+claude plugin marketplace add anthropics/claude-plugins-community &&
+  claude plugin install plugin-name@claude-community
 ```
 
-Claude Code adds the official Anthropic marketplace, `claude-plugins-official`, automatically the first time you start it interactively. Install from it with `/plugin install <name>@claude-plugins-official`. To install from your shell without the interactive panel, use `claude plugin install <name>@<marketplace>`. Run `/plugin` and open the **Discover** tab to browse. ([Claude Code docs: discover plugins](https://code.claude.com/docs/en/discover-plugins))
+Inside Claude Code, run the same two steps one at a time: `/plugin marketplace add anthropics/claude-plugins-community`, then `/plugin install plugin-name@claude-community`.
+
+Claude Code adds the official Anthropic marketplace, `claude-plugins-official`, automatically the first time you start it interactively. Install from it with `/plugin install <name>@claude-plugins-official`, or `claude plugin install <name>@claude-plugins-official` in your terminal. Run `/plugin` and open the **Discover** tab to browse. ([Claude Code docs: discover plugins](https://code.claude.com/docs/en/discover-plugins))
 
 Anthropic's own warning is worth repeating: plugins and marketplaces can execute code on your machine with your user privileges, so install only from sources you trust.
 

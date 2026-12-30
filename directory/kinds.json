@@ -47,10 +47,10 @@
       ],
       "install": {
         "heading": "How a plugin installs",
-        "text": "Inside Claude Code, add a marketplace once, then install plugins from it. The same commands work from the shell as claude plugin marketplace add and claude plugin install. Validate a mod before installing it with claude plugin validate, which prints the hooks it registers and the calls it makes.",
+        "text": "In your terminal, add a marketplace once, then install plugins from it. Inside Claude Code, run the same two steps one at a time as /plugin marketplace add and /plugin install. Validate a mod before installing it with claude plugin validate, which prints the hooks it registers and the calls it makes.",
         "commands": [
-          "/plugin marketplace add owner/repo",
-          "/plugin install plugin-name@marketplace-name",
+          "claude plugin marketplace add owner/repo &&",
+          "  claude plugin install plugin-name@marketplace-name",
           "claude plugin validate ./some-mod"
         ]
       },

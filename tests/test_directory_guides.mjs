@@ -336,3 +336,25 @@ test("the homepage exposes the search and publishing resources outside collapsed
     assert.ok(visible.includes(`href="${href}"`), href);
   }
 });
+
+// Claude Code reads two pasted /plugin lines as one command and installs
+// nothing, so a block a reader copies whole has to be the terminal form.
+test("no copyable block on a directory page holds two /plugin commands", () => {
+  const blocks = (html) => [...html.matchAll(/<pre[^>]*>([\s\S]*?)<\/pre>|data-copy="([^"]*)"/g)].map((m) => decode((m[1] ?? m[2]).replace(/<[^>]+>/g, "").replace(/&#10;/g, "\n")));
+  const pairs = (html) => blocks(html).filter((text) => (text.match(/(^|\n|→|&&)\s*(\$ )?\/plugin (marketplace add|install) /g) || []).length > 1);
+  const add = "/plugin marketplace add a/b", install = "/plugin install c@d";
+  for (const broken of [`<pre><code>${add}\n${install}</code></pre>`, `<pre>${add} &amp;&amp; ${install}</pre>`, `<b data-copy="${add}&#10;${install}">`]) assert.equal(pairs(broken).length, 1, broken);
+  assert.deepEqual(pairs(`<pre>${add}</pre><pre>${install}</pre>`), [], "one command per block is fine");
+  const pages = fs.readdirSync(path.join(docs, "directory"), { recursive: true }).filter((f) => String(f).endsWith("index.html"));
+  assert.ok(pages.length > 1500, `read ${pages.length} pages`);
+  for (const file of pages) assert.deepEqual(pairs(fs.readFileSync(path.join(docs, "directory", file), "utf8")), [], file);
+});
+
+test("the plugin install blocks are the terminal form, joined so both lines run", () => {
+  const block = (rel, add) => [...pageHtml(rel).matchAll(/<pre[^>]*>([\s\S]*?)<\/pre>/g)].map((m) => decode(m[1].replace(/<[^>]+>/g, ""))).find((text) => text.includes(add));
+  for (const name of ["docx", "pdf", "pptx", "xlsx"]) {
+    assert.equal(block(`directory/anthropics/skills/${name}`, "marketplace add"), "claude plugin marketplace add anthropics/skills &&\n  claude plugin install document-skills@anthropic-agent-skills", name);
+  }
+  assert.equal(block("directory/guides/install-agent-skills", "marketplace add").trim(), "claude plugin marketplace add anthropics/claude-plugins-community &&\n  claude plugin install plugin-name@claude-community");
+  assert.match(block("directory/plugins", "marketplace add owner/repo"), /^claude plugin marketplace add owner\/repo &&\n  claude plugin install plugin-name@marketplace-name\n/);
+});
