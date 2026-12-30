@@ -1071,7 +1071,7 @@ const countChecks = [
     re: /<text\b[^>]*\bid="catalog-total"[^>]*>(\d+)<\/text>/,
     expected: totalSkillCount,
   })),
-  { file: "docs/assets/og-image-v2.svg", label: "social card headline number", re: /letter-spacing="-18">(\d+)<\/text>/, expected: totalSkillCount },
+  { file: "docs/assets/og-image-v2.svg", label: "social card headline number", re: /id="skill-count">(\d+)<\/text>/, expected: totalSkillCount },
 ];
 
 // The homepage title, and its og and twitter twins. The pack size used to ride

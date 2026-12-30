@@ -1,6 +1,7 @@
 // skills.suedeai.ai on Vercel: the pack site without /directory/, linking to suedeai.directory.
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -100,6 +101,22 @@ test("the built skills site has no directory pages, no old directory URLs and no
     walk(out);
     assert.deepEqual(broken.slice(0, 10), []);
   } finally { fs.rmSync(out, { recursive: true, force: true }); }
+});
+
+test("Skills share previews use the current rendered card and a content-based cache key", () => {
+  const docs = new URL("../docs/", import.meta.url);
+  const receipt = JSON.parse(fs.readFileSync(new URL("../scripts/social-card-digests.json", import.meta.url)));
+  const digest = file => createHash("sha256").update(fs.readFileSync(new URL(file, docs))).digest("hex");
+  for (const [file, hash] of Object.entries(receipt)) assert.equal(digest(file), hash, file);
+  const png = digest("assets/og-image-v2.png");
+  assert.equal(digest("assets/og-image-cypherpunk.png"), png);
+  for (const rel of ["index.html", "skills/index.html", "guide.html", "skills/suede-code.html"]) {
+    const html = skillsText(fs.readFileSync(new URL(rel, docs), "utf8"), ".html", OLD + "/" + rel);
+    const og = new URL(html.match(/property="og:image" content="([^"]+)"/)[1]);
+    assert.equal(og.searchParams.get("v"), png.slice(0, 12), rel);
+    assert.equal(html.match(/name="twitter:image" content="([^"]+)"/)[1], og.href);
+    assert.equal(digest(og.pathname.slice(1)), png);
+  }
 });
 
 test("both websites describe their social cards and use the shipped PNG dimensions", async () => {
