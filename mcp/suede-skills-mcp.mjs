@@ -363,8 +363,8 @@ function installOptions(data, surface = "all") {
     lines.push("", "Restart Codex after installing new public skills.");
   }
   if (surface === "all" || surface === "plugin" || surface === "claude") {
-    commands.plugin = "/plugin marketplace add JasonColapietro/suede-creator-skills\n/plugin install suede-skills@suede";
-    lines.push("", "## Claude Code — full pack", "```", commands.plugin, "```");
+    commands.plugin = "claude plugin marketplace add JasonColapietro/suede-creator-skills &&\n  claude plugin install suede-skills@suede";
+    lines.push("", "## Claude Code — full pack", "Run both lines in a terminal.", "```sh", commands.plugin, "```");
     const local = data.plugins.length === 1 && data.plugins[0].localPluginInstall;
     if (profile === "marketing" && local) {
       lines.push("", "For just the marketing plugin, run the marketplace step above, then `" + local + "`.");
