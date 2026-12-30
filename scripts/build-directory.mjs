@@ -3067,6 +3067,11 @@ ${featuredHtml}
           <details data-shortlist-export hidden><summary>Copy your shortlist as Markdown</summary><div class="snippet"><div class="snippet-head"><span>Task, scores and report links</span><button type="button" data-copy-target="shortlist-markdown">Copy shortlist</button></div><pre><code id="shortlist-markdown"></code></pre></div></details>
         </section>
       </section>
+      <section class="panel" aria-labelledby="visibility-title">
+        <h2 id="visibility-title">Can people find what you built?</h2>
+        <p><strong>Publishing a skill?</strong> Only 166 of 4,008 third-party skills earned points for both an example and a boundary in our December 2026 review. <a href="${rel(here, "directory/guides/skill-ai-visibility/")}">See a sample description</a> or <a href="${rel(here, CHECK_PATH)}">check your skill</a>.</p>
+        <p><strong>Working on a website?</strong> <a href="${rel(here, "directory/guides/best-seo-skills/")}">Compare 18 SEO skills by task</a> or <a href="${rel(here, "directory/stacks/seo-and-ai-search/")}">follow the SEO and AI search workflow</a> to measure citations before and after a change.</p>
+      </section>
       <details class="home-disclosure"><summary>Rankings, stacks and guides</summary>
 ${boardHtml}
 ${stacksHtml}
@@ -3666,13 +3671,7 @@ const CHECK_CLIENT = fs.readFileSync(path.join(repoRoot, "scripts", "directory",
 function renderCheck() {
   const here = CHECK_PATH;
   const bc = crumbs(here, [["directory/", "Directory"], [null, "Skill AI-visibility check"]]);
-  const plain = CTA.offers.search;
-  const listedHref = (() => {
-    const u = new URL(plain.url);
-    for (const [k, v] of Object.entries({ ...CTA.utm, utm_medium: "tool", utm_campaign: "check-result", utm_content: "listed-services" })) u.searchParams.set(k, v);
-    return u.toString();
-  })();
-  const listedCta = campaignPanel(here, { campaign: { id: "check-result" }, variant: { id: "listed-services", headline: plain.heading, body: plain.body, button: plain.cta, url: listedHref } });
+  const listedCta = campaignPanel(here, campaignVariant("directory-skill-check", here, { id: "homepage" }));
   const missingCta = campaignPanel(here, campaignVariant("check-result", here, { id: "b-not-found" }));
   const guide = GUIDES.find((g) => g.id === "skill-ai-visibility");
   const checkFaq = faqBlock(here, [
@@ -4768,7 +4767,7 @@ ${suedePick(here, st)}
       <div class="article">
 ${html}
       </div>
-${guideFooterCta(here, { cta: { footer: "guide-footer:agency" }, business_goal: "agency", id: `stack-${st.id}` })}
+${guideFooterCta(here, { cta: st.cta ?? { footer: "guide-footer:agency" }, business_goal: "agency", id: `stack-${st.id}` })}
 ${others.length ? `      <section class="panel" aria-labelledby="more-stacks-title">
         <h2 id="more-stacks-title">More stacks</h2>
         <div class="links">

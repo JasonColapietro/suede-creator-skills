@@ -46,9 +46,9 @@
       "status": "published",
       "priority": 2,
       "source": "directory/editorial/stacks/seo-and-ai-search.md",
-      "title": "Best Agent Skill Stack for SEO and AI Search (2026)",
+      "title": "SEO and AI Search Stack for Claude Code and Codex | Suede",
       "h1": "Which agent skills help you rank in Google and get cited by AI?",
-      "meta_description": "Four agent skills for ranking in Google and getting cited by AI answers, led by the seo skill at 87/100, with install commands and checks.",
+      "meta_description": "Use four agent skills to measure AI citations, check Next.js rendering and design tools for agents. Includes install commands and a baseline test.",
       "summary": "A short, measured stack for search rankings and AI citations, built around SEO, AEO and GEO measurement and first-party WebMCP tools.",
       "keywords": [
         "seo agent skills",
@@ -64,8 +64,11 @@
         "pitch": "Audits technical access, intent, metadata, links, schema, generative search, copy and topic architecture with A to F lanes and exact fixes."
       },
       "date_published": "2026-11-02",
-      "date_modified": "2026-12-13",
-      "data_snapshot": "2026-10-22"
+      "date_modified": "2026-12-30",
+      "data_snapshot": "2026-10-22",
+      "cta": {
+        "footer": "directory-seo-stack:assessment"
+      }
     },
     {
       "id": "code-review",

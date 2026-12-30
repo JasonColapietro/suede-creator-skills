@@ -67,8 +67,8 @@
       "source": "directory/editorial/best-seo-skills.md",
       "category": "marketing-seo",
       "path": "directory/guides/best-seo-skills/",
-      "title": "Best SEO, AEO and GEO Skills for Claude Code (2026)",
-      "meta_description": "The highest-scoring SEO skills for Claude Code and Codex, by job: audits, schema, AI search (AEO and GEO), keywords, local and programmatic SEO.",
+      "title": "18 SEO Skills for Claude Code and Codex | Suede",
+      "meta_description": "Compare 18 open-source SEO skills for Claude Code and Codex by task, grade and source. Choose a tool for technical audits, schema or AI search visibility.",
       "h1": "Best SEO, AEO and GEO skills for Claude Code and Codex",
       "primary_keyword": "best seo skills for claude code",
       "secondary_keywords": [
@@ -82,11 +82,11 @@
       "audience": "Marketers, founders and SEO practitioners using coding agents",
       "business_goal": "agency",
       "cta": {
-        "footer": "guide-footer:agency"
+        "footer": "directory-seo-guide:assessment"
       },
       "date_published": "2026-10-23",
-      "date_modified": "2026-10-23",
-      "data_snapshot": "2026-10-19",
+      "date_modified": "2026-12-30",
+      "data_snapshot": "2026-10-22",
       "schema_types": [
         "Article",
         "ItemList",
@@ -193,11 +193,10 @@
       "audience": "Skill and plugin publishers, devtool companies",
       "business_goal": "agency",
       "cta": {
-        "footer": "guide-footer:agency"
+        "footer": "directory-publisher-guide:assessment"
       },
       "date_published": "2026-10-23",
-      "date_modified": "2026-10-23",
-      "data_snapshot": "2026-10-19",
+      "date_modified": "2026-12-30",
       "schema_types": [
         "Article",
         "BreadcrumbList"
