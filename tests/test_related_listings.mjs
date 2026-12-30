@@ -17,6 +17,14 @@ test('a listing links to the closest matches from other publishers and never to 
   assert.deepEqual(ids(category.get(page.id)), [close.id]);
 });
 
+test('one shared topic is not enough without any shared wording', () => {
+  const page = skill('a/one', 'cost-report', { description: 'Break down a cloud invoice by team.' });
+  const topicOnly = skill('b/two', 'market-watch', { description: 'Follow token prices on several blockchains.' });
+  const close = skill('c/three', 'invoice-checks', { description: 'Compare a cloud invoice with last month.' });
+  const { category } = plan([page, topicOnly, close], { topicIds: () => ['finance'] });
+  assert.deepEqual(ids(category.get(page.id)), [close.id]);
+});
+
 test('a full page without the featured flag is linked, and a weak or withdrawn one is not', () => {
   const same = { description: 'Run Playwright browser tests.' };
   const page = skill('a/one', 'page', same);

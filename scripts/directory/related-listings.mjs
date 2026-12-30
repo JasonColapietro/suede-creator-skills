@@ -13,10 +13,13 @@ export const CLOSEST = 3;
 export const MIN_RELATED = 6;
 // Only a listing's CLOSE nearest candidates can give it one of those places.
 export const CLOSE = 24;
-// A link to another publisher has to be at least this close. A panel with
+// A link to another publisher has to be at least this close: more than the
+// bonus for one shared topic, so the wording has to agree as well. A panel with
 // fewer matches is shorter; it is never topped up with unrelated skills.
-export const MIN_SIMILARITY = 0.08;
+export const MIN_SIMILARITY = 0.12;
 export const MIN_SCORE = 80;
+// What each shared topic adds to the closeness of two skills.
+const TOPIC_BONUS = 0.1;
 
 export const hasListingPage = (s) => Boolean(s.featured || s.full_page);
 // A skill whose folder left its publisher's repository keeps its listing, but
@@ -49,7 +52,7 @@ export function similarityOf(skills, topicIds) {
     let dot = 0;
     for (const [w, n] of x.size < y.size ? x : y) dot += n * ((x.size < y.size ? y : x).get(w) || 0);
     const mine = new Set(topicIds(a));
-    return dot + 0.1 * Math.min(3, topicIds(b).filter((t) => mine.has(t)).length);
+    return dot + TOPIC_BONUS * Math.min(3, topicIds(b).filter((t) => mine.has(t)).length);
   };
 }
 
