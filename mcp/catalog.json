@@ -145,7 +145,7 @@
         "suede-video"
       ],
       "mcpServer": "suede_skills_mcp",
-      "localPluginInstall": "/plugin install suede-marketing@suede",
+      "localPluginInstall": "claude plugin install suede-marketing@suede",
       "displayName": "Suede Marketing Skills"
     }
   ],

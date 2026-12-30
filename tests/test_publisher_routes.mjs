@@ -24,6 +24,36 @@ test('related listings give readers a direct choice based on their task', () => 
   }
 });
 
+test('a skill readers know by its package name keeps that name in the title and heading', () => {
+  const title = html => html.match(/<title>([^<]*)<\/title>/)[1];
+  for (const [slug, name, heading] of [
+    ['grill-me', 'Grill Me', 'Grill Me: Plan and Design Interview'],
+    ['grilling', 'Grilling', 'Grilling: Decision Stress Test'],
+  ]) {
+    const path = 'mattpocock/skills/' + slug + '/index.html';
+    const html = renderListing(path, read('docs/directory/' + path));
+    assert.equal(title(html), name + ' Skill for Claude Code | Matt Pocock');
+    assert.ok(html.includes('<h1>' + heading + ' <span class="h1-sub">'), slug);
+    const description = html.match(/<meta name="description" content="([^"]*)"/)[1];
+    assert.ok(description.length >= 70 && description.length <= 155, slug + ' description is ' + description.length);
+    assert.equal(JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]).name, title(html));
+  }
+});
+
+test('a skill that only calls other skills names them and links to a listing that has them', () => {
+  for (const [slug, needs] of [['grill-me', ['grilling']], ['grill-with-docs', ['grilling', 'domain-modeling']]]) {
+    const id = 'mattpocock/skills/' + slug;
+    const choice = JSON.parse(read('directory/editorial/task-choices.json'))[id];
+    if (!choice.source.includes('/blob/' + snapshot.repos['mattpocock/skills'].commit_sha + '/')) continue;
+    const block = renderListing(id + '/index.html', read('docs/directory/' + id + '/index.html')).match(/<section [^>]*id="task-choice"[\s\S]*?<\/section>/)?.[0];
+    for (const need of needs) {
+      assert.ok(block?.includes(need), id + ' names ' + need);
+      assert.ok(index.find(row => row.id === 'mattpocock/skills/' + need)?.full, need + ' has a listing');
+    }
+    assert.ok(needs.some(need => block.includes('href="/mattpocock/skills/' + need + '/"')), id);
+  }
+});
+
 test('every published task choice points to a real comparison or review and its assessed source', () => {
   const choices = JSON.parse(read('directory/editorial/task-choices.json'));
   for (const [id, choice] of Object.entries(choices)) {

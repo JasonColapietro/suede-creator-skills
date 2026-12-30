@@ -328,11 +328,11 @@
       </section>
       <section class="panel" aria-labelledby="install-title">
         <h2 id="install-title">Install pdf</h2>
-        <p>Anthropic distributes its document skills through its own Claude Code plugin marketplace. Its repository README gives these commands:</p>
+        <p>Anthropic distributes its document skills through its own Claude Code plugin marketplace. Run this in your terminal to install the docx, pdf, pptx and xlsx skills together. Inside Claude Code, run the /plugin commands from Anthropic's README one at a time.</p>
         <div class="snippet">
-          <div class="snippet-head"><span>Claude Code</span><button type="button" class="snippet-copy" data-copy-target="install-publisher">Copy</button></div>
-          <pre><code id="install-publisher">/plugin marketplace add anthropics/skills
-/plugin install document-skills@anthropic-agent-skills</code></pre>
+          <div class="snippet-head"><span>Terminal</span><button type="button" class="snippet-copy" data-copy-target="install-publisher">Copy</button></div>
+          <pre><code id="install-publisher">claude plugin marketplace add anthropics/skills &amp;&amp;
+  claude plugin install document-skills@anthropic-agent-skills</code></pre>
         </div>
         <p class="muted">Source: <a href="https://github.com/anthropics/skills/blob/main/README.md" target="_blank" rel="noopener">Anthropic's documentation</a>.</p>
         <p>The skills CLI works with Claude Code, Codex, Cursor and other agents; the other routes copy the folder by hand.</p>
@@ -442,6 +442,7 @@ rm -rf &quot;$tmp&quot;</code></pre>
         <h2 id="similar-title">Similar skills</h2>
         <p class="muted">Skills from other publishers that share the most topics with pdf.</p>
         <div class="links">
+          <a class="link-row" href="../../../k-dense-ai/claude-scientific-skills/liteparse/"><b>liteparse</b><span>K-Dense-AI/claude-scientific-skills &middot; 95/100</span></a>
           <a class="link-row" href="../../../pspdfkit-labs/nutrient-agent-skill/nutrient-document-processing/"><b>nutrient-document-processing</b><span>PSPDFKit-labs/nutrient-agent-skill &middot; 93/100</span></a>
           <a class="link-row" href="../../../michalparkola/tapestry-skills-for-claude-code/learn-this/"><b>learn-this</b><span>michalparkola/tapestry-skills-for-claude-code &middot; 92/100</span></a>
           <a class="link-row" href="../../../minimax-ai/skills/minimax-pdf/"><b>minimax-pdf</b><span>MiniMax-AI/skills &middot; 92/100</span></a>
@@ -449,27 +450,16 @@ rm -rf &quot;$tmp&quot;</code></pre>
         </div>
       </section>
 
-      <section class="panel" aria-labelledby="related-title">
-        <h2 id="related-title">More document and office file skills</h2>
-        <div class="links">
-          <a class="link-row" href="../../../getsentry/skills/presentation-creator/"><b>presentation-creator</b><span>getsentry/skills</span></a>
-          <a class="link-row" href="../../../sanjay3290/ai-skills/google-slides/"><b>google-slides</b><span>sanjay3290/ai-skills</span></a>
-          <a class="link-row" href="../../../minimax-ai/skills/minimax-docx/"><b>minimax-docx</b><span>MiniMax-AI/skills</span></a>
-          <a class="link-row" href="../../../swarmclawai/swarmclaw/nano-pdf/"><b>nano-pdf</b><span>swarmclawai/swarmclaw</span></a>
-          <a class="link-row" href="../../../minimax-ai/skills/minimax-xlsx/"><b>minimax-xlsx</b><span>MiniMax-AI/skills</span></a>
-          <a class="link-row" href="../../../zarazhangrui/frontend-slides/frontend-slides/"><b>frontend-slides</b><span>zarazhangrui/frontend-slides</span></a>
-        </div>
-        <p><a href="../../../documents-office/">All documents and office files skills</a></p>
-      </section>
+
       <section class="panel" aria-labelledby="siblings-title">
         <h2 id="siblings-title">More from anthropics/skills</h2>
         <div class="links">
-          <a class="link-row" href="../algorithmic-art/"><b>algorithmic-art</b><span>anthropics/skills</span></a>
-          <a class="link-row" href="../brand-guidelines/"><b>brand-guidelines</b><span>anthropics/skills</span></a>
-          <a class="link-row" href="../canvas-design/"><b>canvas-design</b><span>anthropics/skills</span></a>
-          <a class="link-row" href="../discernment-nudge/"><b>discernment-nudge</b><span>anthropics/skills</span></a>
           <a class="link-row" href="../docx/"><b>docx</b><span>anthropics/skills</span></a>
-          <a class="link-row" href="../mcp-builder/"><b>mcp-builder</b><span>anthropics/skills</span></a>
+          <a class="link-row" href="../pptx/"><b>pptx</b><span>anthropics/skills</span></a>
+          <a class="link-row" href="../canvas-design/"><b>canvas-design</b><span>anthropics/skills</span></a>
+          <a class="link-row" href="../xlsx/"><b>xlsx</b><span>anthropics/skills</span></a>
+          <a class="link-row" href="../theme-factory/"><b>theme-factory</b><span>anthropics/skills</span></a>
+          <a class="link-row" href="../frontend-design/"><b>frontend-design</b><span>anthropics/skills</span></a>
         </div>
         <p><a href="../">All 17 skills in anthropics/skills</a></p>
       </section>

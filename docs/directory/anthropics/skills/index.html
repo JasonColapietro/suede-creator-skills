@@ -306,7 +306,12 @@
         </div>
           </details>
           <p><a href="https://github.com/anthropics/skills/blob/main/skills/docx/LICENSE.txt" target="_blank" rel="noopener">License</a>: Apache-2.0 governs reuse and modification of these files.</p>
-          <p>Anthropic distributes its document skills through its own Claude Code plugin marketplace. Its repository README gives these commands: <a href="https://github.com/anthropics/skills/blob/main/README.md" target="_blank" rel="noopener">Publisher setup instructions</a>.</p>
+          <p>Anthropic distributes its document skills through its own Claude Code plugin marketplace. Run this in your terminal to install the docx, pdf, pptx and xlsx skills together. Inside Claude Code, run the /plugin commands from Anthropic's README one at a time. <a href="https://github.com/anthropics/skills/blob/main/README.md" target="_blank" rel="noopener">Publisher setup instructions</a>.</p>
+        <div class="snippet">
+          <div class="snippet-head"><span>Terminal</span><button type="button" class="snippet-copy" data-copy-target="collection-publisher-0">Copy</button></div>
+          <pre><code id="collection-publisher-0">claude plugin marketplace add anthropics/skills &amp;&amp;
+  claude plugin install document-skills@anthropic-agent-skills</code></pre>
+        </div>
         <div class="snippet">
           <div class="snippet-head"><span>Select one skill: docx</span><button type="button" class="snippet-copy" data-copy-target="collection-install-0">Copy</button></div>
           <pre><code id="collection-install-0">npx skills add https://github.com/anthropics/skills/tree/main/skills/docx</code></pre>

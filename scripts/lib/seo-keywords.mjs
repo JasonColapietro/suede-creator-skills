@@ -50,6 +50,13 @@ export const SEO_KEYWORDS = {
     "claude code plugin",
     "Suede Skills",
   ],
+  "marketing.html": [
+    "claude marketing skills",
+    "claude skills for marketing",
+    "claude code marketing skills",
+    "marketing skills for claude",
+    "Suede Skills",
+  ],
   "copy.html": [
     "launch copy bank",
     "CTA copy",
@@ -363,11 +370,11 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-code.html": [
-    "code",
+    "code review",
+    "claude code review skill",
     "code review and ship grade",
     "ai code review",
     "A-F code grade",
-    "code ship grade",
     "findings-only review",
     "OWASP review",
     "deploy readiness",
@@ -508,7 +515,9 @@ export const SEO_KEYWORDS = {
     "visual QA",
   ],
   "skills/suede-deslop.html": [
-    "slop stop",
+    "ai humanizer",
+    "claude humanizer skill",
+    "deslop skill",
     "ai writing cleanup",
     "remove ai writing patterns",
     "ai prose cleanup",

@@ -743,7 +743,7 @@
           "name": "How do I install the pack?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In Claude Code, run /plugin marketplace add JasonColapietro/suede-creator-skills, then /plugin install suede-skills@suede. In Codex, run codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main, then codex plugin add suede-skills@suede-codex. The direct Codex skill installer remains available for one selected skill. Full paths live on the install page. Start with suede-seo-audit to review a page and get prioritized fixes, or suede-product-marketing to document your audience and positioning."
+            "text": "Both installs run in your terminal. For Claude Code, run claude plugin marketplace add JasonColapietro/suede-creator-skills, then claude plugin install suede-skills@suede. For Codex, run codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main, then codex plugin add suede-skills@suede-codex. The direct Codex skill installer remains available for one selected skill. Full paths live on the install page. Start with suede-seo-audit to review a page and get prioritized fixes, or suede-product-marketing to document your audience and positioning."
           }
         },
         {
@@ -4528,7 +4528,7 @@ https://example.com/pricing</pre>
 
   <div class="install-inner">
     <h2 id="install-heading" class="install-headline reveal">Install all 86 skills at once.</h2>
-    <p class="install-sub reveal reveal-d1">Two commands bring the whole pack into Claude Code or Codex. Want less? In Claude Code, <code>suede-marketing@suede</code> (56 growth skills), <code>suede-agent-workflows@suede</code>, and <code>suede-code@suede</code> install focused subsets. Bring your own company, repo, page, or product.</p>
+    <p class="install-sub reveal reveal-d1">Two commands in your terminal bring the whole pack into Claude Code or Codex. Want less? In Claude Code, <code>suede-marketing@suede</code> (<a href="marketing.html" style="text-decoration:underline;text-underline-offset:4px">56 marketing skills</a>), <code>suede-agent-workflows@suede</code>, and <code>suede-code@suede</code> install focused subsets. Bring your own company, repo, page, or product.</p>
 
     <div class="install-runtimes">
     <div class="install-terminal reveal reveal-d1">
@@ -4536,13 +4536,13 @@ https://example.com/pricing</pre>
         <span class="tdot"></span>
         <span class="tdot"></span>
         <span class="tdot"></span>
-        <span class="install-terminal-title">claude code</span>
+        <span class="install-terminal-title">terminal &middot; claude code</span>
       </div>
       <div class="install-code-block">
-        <code id="install-cmd" style="white-space:pre-line">/plugin marketplace add JasonColapietro/suede-creator-skills
-/plugin install suede-skills@suede</code>
+        <code id="install-cmd" style="white-space:pre-line">claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;
+  claude plugin install suede-skills@suede</code>
         <button class="copy-btn" id="copy-btn" aria-label="Copy Claude Code install commands" onclick="
-          var cmd='/plugin marketplace add JasonColapietro/suede-creator-skills\n/plugin install suede-skills@suede';
+          var cmd='claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;\n  claude plugin install suede-skills@suede';
           navigator.clipboard.writeText(cmd).then(function(){
             var b=document.getElementById('copy-btn');
             b.textContent='Copied';
@@ -4559,7 +4559,7 @@ https://example.com/pricing</pre>
     <div class="install-terminal">
       <div class="install-terminal-bar" aria-hidden="true">
         <span class="tdot"></span><span class="tdot"></span><span class="tdot"></span>
-        <span class="install-terminal-title">codex</span>
+        <span class="install-terminal-title">terminal &middot; codex</span>
       </div>
       <div class="install-code-block">
         <code id="codex-install-cmd" style="white-space:pre-line">codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main
@@ -5461,7 +5461,7 @@ codex plugin add suede-skills@suede-codex</code>
     <p class="ship-band-sub">Start with an SEO audit, a positioning brief, or an operations assessment. Read the workflow, install the pack, and bring your own business context.</p>
     <div class="ship-band-ctas">
       <button class="ship-band-btn" id="band-copy-btn" onclick="
-        var cmd='/plugin marketplace add JasonColapietro/suede-creator-skills\n/plugin install suede-skills@suede';
+        var cmd='claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;\n  claude plugin install suede-skills@suede';
         navigator.clipboard.writeText(cmd).then(function(){
           var b=document.getElementById('band-copy-btn');
           b.textContent='Copied';
@@ -5470,7 +5470,7 @@ codex plugin add suede-skills@suede-codex</code>
       ">Copy both commands</button>
       <a class="ship-band-link" href="skills/">Browse all skills</a>
     </div>
-    <code class="ship-band-cmd">/plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+    <code class="ship-band-cmd">claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
   </div>
 </section>
 
@@ -6019,7 +6019,7 @@ codex plugin add suede-skills@suede-codex</code>
       </details>
       <details class="faq-item">
         <summary><h3 class="faq-q">How do I install the pack?</h3></summary>
-        <p>In Claude Code, run <code>/plugin marketplace add JasonColapietro/suede-creator-skills</code>, then <code>/plugin install suede-skills@suede</code>. In Codex, run <code>codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main</code>, then <code>codex plugin add suede-skills@suede-codex</code>. The direct Codex skill installer remains available for one selected skill. Full paths live on the <a href="plugins.html">install page</a>. Start with suede-seo-audit to review a page and get prioritized fixes, or suede-product-marketing to document your audience and positioning.</p>
+        <p>Both installs run in your terminal. For Claude Code, run <code>claude plugin marketplace add JasonColapietro/suede-creator-skills</code>, then <code>claude plugin install suede-skills@suede</code>. For Codex, run <code>codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main</code>, then <code>codex plugin add suede-skills@suede-codex</code>. The direct Codex skill installer remains available for one selected skill. Full paths live on the <a href="plugins.html">install page</a>. Start with suede-seo-audit to review a page and get prioritized fixes, or suede-product-marketing to document your audience and positioning.</p>
       </details>
       <details class="faq-item">
         <summary><h3 class="faq-q">Does it work with both Claude Code and Codex?</h3></summary>

@@ -445,6 +445,7 @@ a.dir-card:hover .dir-card-head b { color: var(--accent); }
 .guide-table .num { text-align: right; white-space: nowrap; }
 @media (max-width: 720px) {
   .facts th { width: 120px; }
+  .guide-table td:last-child:not(.num) { min-width: 240px; }
   .skill-table thead { display: none; }
   .skill-table, .skill-table tbody, .skill-table tr, .skill-table td, .skill-table td.name, .skill-table td.meta, .skill-table td.desc { display: block; width: auto; max-width: none; }
   .skill-table tr { padding: 14px 16px; border-bottom: 1px solid var(--hairline); }
