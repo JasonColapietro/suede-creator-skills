@@ -26,6 +26,8 @@ Suede is an AI engineering and digital marketing company. It builds AI agents, c
 - [Suede Agent Studio](https://suedeai.app/): The agent platform.
 - [Suede Skills Directory](https://suedeai.directory/): The graded index of public Agent Skills.
 
+Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an editorial list of ten chosen from the 583 Codex plugins in the HOL catalog: https://hol.org/blog/best-codex-plugins-2026
+
 ## Start here
 
 - [Overview](https://skills.suedeai.ai/): The landing page. Two commands to install, the whole catalog, the FAQ, and the proof links behind each claim.

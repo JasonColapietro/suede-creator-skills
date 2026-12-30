@@ -956,7 +956,7 @@ function page({ here, title, description, keywords, h1Html, body, jsonld, ogType
     `    <link rel="preload" href="${a}fonts/pixelify-sans-var-latin.woff2" as="font" type="font/woff2" crossorigin>`,
     `    <link rel="stylesheet" href="${a}directory.css">`,
     `    <script src="${a}directory.js" defer></script>`,
-    here === "directory/" ? `    <link rel="stylesheet" href="${a}workflow-builder.css">\n    <script type="module" src="${a}workflow-builder.js"></script>` : null,
+    here === "directory/" ? `    <link rel="stylesheet" href="${a}workflow-builder.css">\n    <link rel="stylesheet" href="${a}recognition.css">\n    <script type="module" src="${a}workflow-builder.js"></script>` : null,
     `    <link rel="alternate" type="application/rss+xml" title="Suede Skills Directory: new listings and guides" href="${absolute ? "/directory/feed.xml" : rel(here, "directory/feed.xml")}">`,
     here.startsWith("directory/agents/") ? `    <link rel="stylesheet" href="${a}agents.css">\n    <script src="${a}agents.js" defer></script>` : null,
     extraStyle ? `    <style>${extraStyle}</style>` : null,
@@ -2966,6 +2966,15 @@ ${board(here, p.rows, p.metric, 10)}
         <p>When Suede archived a page, its HTML changed from indexable by default to an explicit noindex. Compare the two versions with the same SEO audit and inspect the directive that changed.</p>
         <p class="spotlight-actions"><a class="button" href="${rel(here, kindPath(pluginsKind))}#${esc(openGeo.id)}">See the Open GEO demo</a></p>
       </section>` : "";
+  // Suede's own pack in HOL's editorial list. Same band as the skills home and catalog.
+  const holHtml = `      <section class="hol-recognition" aria-labelledby="hol-title">
+        <img src="${rel(here, "assets/social/hol-top-10.webp")}" width="720" height="900" alt="Large number 10 with the Suede S logo inside the zero, above the words HOL.org’s top 10 Codex plugins of 2026" loading="lazy" decoding="async">
+        <div>
+          <h2 id="hol-title">Suede Skills made HOL’s top 10 Codex plugins of 2026</h2>
+          <p>HOL looked at the 583 Codex plugins in its catalog and picked ten. Suede is #10, chosen for search visibility. The pack is free and open source.</p>
+          <a href="https://hol.org/blog/best-codex-plugins-2026" target="_blank" rel="noopener">Read HOL’s list <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>`;
   const featuredNewest = newestPublishedFirst(EDITORIAL.projects.filter((p) => !isPending(p))).slice(0, 3);
   const featuredHtml = `      <section class="panel" aria-labelledby="featured-strip-title">
         <div class="board-head"><h2 id="featured-strip-title">Featured projects</h2><a class="featured-callout" href="featured/">All ${fmt(EDITORIAL.projects.length + MEMBERS.length)} featured projects and members</a></div>
@@ -3043,6 +3052,7 @@ ${kindCards.map(([p, name, text, count, icon]) => `          <a class="kind-card
 ${workflowHtml}
 ${bestOfSection(here)}
       </div>
+${holHtml}
 ${openGeoHtml}
 ${featuredHtml}
       <section class="directory-browser" id="browse" aria-labelledby="browse-title" data-directory-browser>
