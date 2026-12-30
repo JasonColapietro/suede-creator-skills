@@ -1,5 +1,6 @@
 // Run at the checkout root. Only "prepare", "directory" and "preview" write files.
 import fs from 'node:fs';
+import { checkSocialCard } from './social-card.mjs';
 import { createHash } from 'node:crypto';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { syncCatalogLog } from './lib/catalog-log.mjs';
@@ -76,6 +77,7 @@ function requireRegistration() {
 }
 
 function check() {
+  checkSocialCard();
   const level = checkRelease();
   run('node', 'scripts/generate-sitemap.mjs', '--check');
   const data = json('directory/skills.json');
@@ -114,6 +116,7 @@ function prepare() {
   // The fixer can flag stale generated book pages before the book is rebuilt.
   const result = spawnSync('npm', ['run','fix:counts'], {stdio:'inherit'});
   if (![0,1].includes(result.status)) throw result.error || new Error('Count fixer interrupted');
+  checkSocialCard();
   build('build:book');
   run('node','scripts/build-bench.mjs');
   run('node','scripts/generate-sitemap.mjs');

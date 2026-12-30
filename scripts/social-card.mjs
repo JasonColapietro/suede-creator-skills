@@ -1,6 +1,20 @@
 // Both static sites ship local PNG previews. Preserve editorial descriptions;
 // complete the metadata only when it belongs to the same image.
 import fs from "node:fs";
+import { createHash } from "node:crypto";
+
+const hashes = JSON.parse(fs.readFileSync(new URL("./social-card-digests.json", import.meta.url)));
+const card = "assets/og-image-v2.png";
+const aliases = new Set([card, "assets/og-image-cypherpunk.png"]);
+
+export function checkSocialCard() {
+  for (const [file, expected] of Object.entries(hashes)) {
+    const bytes = fs.readFileSync(new URL("../docs/" + file, import.meta.url));
+    if (createHash("sha256").update(bytes).digest("hex") !== expected) {
+      throw new Error("Stale social card (" + file + "). Run python3 scripts/render-social-card.py.");
+    }
+  }
+}
 
 const descriptions = new Map([
   ["assets/social/directory-card-v2.png", "Suede’s directory shows one dot per skill, colored by grade, for Claude Code, Codex and Cursor."],
@@ -22,6 +36,9 @@ function pngSize(asset) {
 }
 
 export function completeCard(html) {
+  // Change only our two shared images. Keep authored cards and unrelated URLs intact.
+  html = html.replace(/(<meta (?:property="og:image"|name="twitter:image(?::src)?") content="https:\/\/skills\.suedeai\.ai\/)(assets\/[\w-]+\.png)(?:\?v=[\da-f]+)?"/g,
+    (tag, prefix, asset) => aliases.has(asset) ? prefix + asset + "?v=" + hashes[card].slice(0, 12) + '"' : tag);
   const head = html.split("</head>", 1)[0];
   const image = head.match(/<meta property="og:image" content="(https:\/\/(?:skills\.suedeai\.ai|suedeai\.directory)\/((?:assets|open-geo)\/[\w/-]+\.png)(?:\?[^"]*)?)"[^>]*>/);
   if (!image) return html;
