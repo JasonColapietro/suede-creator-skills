@@ -1,10 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { sourceRoute } from '../scripts/directory/source-routes.mjs';
+import { sourceRoute, currentLicense } from '../scripts/directory/source-routes.mjs';
 
 const read = (file) => fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const data = JSON.parse(read('directory/skills.json'));
+data.skills = data.skills.map(s => ({ ...s, ...currentLicense(s, data.repos[s.repo].commit_sha) }));
 const routes = JSON.parse(read('directory/source-routes.json')).repositories;
 const updatesPath = 'directory/intake/first-party-listing-updates.json';
 const updates = new Map((fs.existsSync(new URL('../' + updatesPath, import.meta.url)) ? JSON.parse(read(updatesPath)) : [])

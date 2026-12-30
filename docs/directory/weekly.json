@@ -3598,8 +3598,8 @@
       "topics": [
         "documents"
       ],
-      "license": "Proprietary",
-      "cost_lane": "restricted",
+      "license": "Apache-2.0",
+      "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/docx/",
       "weekly_installs": 4280,
       "change_pct": -16
@@ -3664,8 +3664,8 @@
       "topics": [
         "pdf"
       ],
-      "license": "Proprietary",
-      "cost_lane": "restricted",
+      "license": "Apache-2.0",
+      "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/pdf/",
       "weekly_installs": 4420,
       "change_pct": -14
@@ -3681,8 +3681,8 @@
       "topics": [
         "presentations"
       ],
-      "license": "Proprietary",
-      "cost_lane": "restricted",
+      "license": "Apache-2.0",
+      "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/pptx/",
       "weekly_installs": 4782,
       "change_pct": -16
@@ -3783,8 +3783,8 @@
       "topics": [
         "spreadsheets"
       ],
-      "license": "Proprietary",
-      "cost_lane": "restricted",
+      "license": "Apache-2.0",
+      "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/anthropics/skills/xlsx/",
       "weekly_installs": 4141,
       "change_pct": -15

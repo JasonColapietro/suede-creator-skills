@@ -318,7 +318,10 @@ test('the generated issue keeps the approved structure, voice and data', () => {
     assert.ok(issue.includes(heading), heading);
   assert.match(issue, /🏆 most likely to succeed/);
   assert.match(issue, /not revenue forecasts/);
-  assert.match(issue, /restricted license/);
+  const popular = nlIndex.map((s) => (s.id === 'anthropics/skills/pdf' ? { ...s, lane: 'restricted' } : s));
+  const warned = buildIssue({ index: popular, feed: nlFeed, breakout, playbook, date: breakout.date });
+  assert.match(warned, /⚠️ Restricted license: pdf\. Read the terms before using it in paid client work\./);
+  assert.doesNotMatch(issue, /Restricted license: [^.]*\b(docx|pdf|pptx|xlsx)\b/);
   assert.equal((issue.match(/→ Open the .+ template\]/g) || []).length, 3);
   assert.ok(!/\{(studio|skill:)/.test(issue), 'unfilled placeholder');
   assert.ok(!/undefined|NaN/.test(issue));

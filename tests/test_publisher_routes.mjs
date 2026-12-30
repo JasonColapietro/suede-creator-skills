@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { renderListing } from '../scripts/directory/listing-pages.mjs';
-import { sourceRoute } from '../scripts/directory/source-routes.mjs';
+import { sourceRoute, currentLicense } from '../scripts/directory/source-routes.mjs';
 
 const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const index = JSON.parse(read('docs/directory/search-index.json'));
@@ -135,4 +135,43 @@ test('only a verified move keeps a folder command and the score stays with the a
     else assert.ok(!html.includes('data-copy-target="install-cli"'));
   }
   assert.ok(routes.size > 0);
+});
+
+test('a license changed after the review applies to the named skills at the reviewed revision only', () => {
+  const routes = JSON.parse(read('directory/source-routes.json')).repositories;
+  const changed = Object.entries(routes).filter(([, config]) => config.relicensed);
+  assert.ok(changed.length);
+  for (const [repo, { revision, relicensed: next }] of changed) {
+    assert.match(next.commit, /^[0-9a-f]{40}$/, repo);
+    assert.ok(snapshot.repos[repo].commit_date < next.changed && next.changed <= next.checked, `${repo}: reviewed, changed, checked in that order`);
+    for (const slug of next.skills) assert.ok(snapshot.skills.some(s => s.repo === repo && s.slug === slug), `${repo}/${slug}`);
+    const skill = { repo, slug: next.skills[0], license: 'Proprietary' };
+    assert.equal(currentLicense(skill, revision).license, next.license);
+    assert.equal(currentLicense(skill, revision).relicensed.previous_license, 'Proprietary');
+    assert.equal(currentLicense(skill, '0'.repeat(40)), null, 'a new assessment records its own license');
+    assert.equal(currentLicense({ ...skill, slug: 'another-skill' }, revision), null);
+  }
+});
+
+test("Anthropic's document skills show the Apache 2.0 license, its dates and every install route", () => {
+  for (const slug of ['docx', 'pdf', 'pptx', 'xlsx']) {
+    const id = 'anthropics/skills/' + slug;
+    const row = index.find(r => r.id === id);
+    assert.equal(row.license, 'Apache-2.0');
+    assert.notEqual(row.lane, 'restricted');
+    assert.ok(row.install.includes('https://github.com/anthropics/skills/tree/main/skills/' + slug), row.install);
+    const page = read(`docs/directory/${id}/index.html`);
+    assert.match(page, /Apache-2\.0<\/a> since November 6, 2026 \(checked December 30, 2026\)/);
+    assert.match(page, /commit\/2c5958ecac7cee2b583967a2c4981d0f4a75c579/);
+    for (const target of ['install-publisher', 'install-cli', 'install-claude', 'install-codex']) assert.ok(page.includes(`id="${target}"`), `${id}: ${target}`);
+    assert.doesNotMatch(page, /Proprietary|restricts? copying/);
+    const report = JSON.parse(read(`docs/directory/${id}/report.json`));
+    assert.equal(report.skill.license, 'Apache-2.0');
+    assert.deepEqual([report.license_change.previous_license, report.license_change.changed, report.license_change.checked], ['Proprietary', '2026-11-06', '2026-12-30']);
+  }
+  for (const file of ['docs/directory/topics/documents/index.html', 'docs/directory/topics/presentations/index.html', 'docs/directory/documents-office/index.html', 'docs/directory/stacks/documents-and-data/index.html', 'docs/directory/anthropics/skills/index.html']) {
+    const text = read(file);
+    assert.doesNotMatch(text, /proprietary terms|under a Proprietary license|docx, pdf, pptx and xlsx (are|is) published under the publisher/i, file);
+  }
+  for (const [, entry] of read('awesome/categories/documents-office.md').matchAll(/^(- .*\/directory\/anthropics\/skills\/(?:docx|pdf|pptx|xlsx)\/.*)$/gm)) assert.doesNotMatch(entry, /review terms/);
 });

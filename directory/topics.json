@@ -571,7 +571,7 @@
    "guide": [
     "Choose by the file your audience opens. PPTX skills produce editable PowerPoint files, Google Slides skills write to a Drive account, and HTML deck skills produce a web page you present from a browser.",
     "Several collections split deck work into planning, design system and single-slide steps. MiniMax ships an orchestration skill plus editing and slide-making skills; install them together so each step hands off cleanly.",
-    "Check the license on each page. The Anthropic document skills use proprietary terms that restrict copying, and the directory shows that in place of install commands."
+    "Check the license on each page. Anthropic's docx, pdf, pptx and xlsx skills have used the Apache 2.0 license since November 6, 2026 (checked December 30, 2026)."
    ]
   },
   {
@@ -985,7 +985,7 @@
    "guide": [
     "Choose by output. DOCX skills produce Word files with styles, tables and tracked changes; Google Docs skills write to Drive; conversion skills turn documents into Markdown so an agent can read them.",
     "Parsing skills differ in setup. MarkItDown and LiteParse run locally, Firecrawl parse calls its API, and Nutrient uses its processing service; the Before you install panel lists each one's requirements.",
-    "Check the license on each page. The Anthropic document skills use proprietary terms that restrict copying, and the directory shows that in place of install commands."
+    "Check the license on each page. Anthropic's docx, pdf, pptx and xlsx skills have used the Apache 2.0 license since November 6, 2026 (checked December 30, 2026)."
    ]
   },
   {

@@ -17,7 +17,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
-import { sourceRoute, sourceLinks } from "./directory/source-routes.mjs";
+import { sourceRoute, sourceLinks, currentLicense } from "./directory/source-routes.mjs";
 import { SCORE_METHOD, qualityScore, scorePoints, letterGrade, listed, qualifies, badgePair, badgeMarkdown, badgeHtml, shieldSvg, listingTarget, promotionActive } from "./directory/badges.mjs";
 import { featuredProjectsHtml, featuredProjects, directoryMembers, directoryMembersHtml, newestPublishedFirst, isPending, pendingStatusHtml } from "./directory/featured.mjs";
 import { parseGuide, renderGuideBody } from "./directory/editorial.mjs";
@@ -328,6 +328,7 @@ data.skills = data.skills.map((base) => {
   const blob = (p) => `https://github.com/${c.repo}/blob/${sourceRef}/${p}`;
   return {
     ...c,
+    ...currentLicense(c, sourceReview?.revision || meta.commit_sha),
     // Mark omissions in publisher text while retaining the original snapshot for scoring.
     description: c.description.replace(/\bskills\.sh\b/gi, "…"),
     summary: c.summary?.replace(/, skills\.sh(?=,)/gi, "").replace(/\bskills\.sh\b/gi, "the skills CLI"),
@@ -446,6 +447,10 @@ const DISPLAY_NAMES = {
   angular: "Angular", "cypress-io": "Cypress", lambdatest: "LambdaTest", veniceai: "Venice", github: "GitHub",
 };
 const publisherName = (owner, official) => (official && DISPLAY_NAMES[owner.toLowerCase()]) || owner;
+
+// When a publisher changed the license after the review: the date it changed
+// and the date Suede read the license file.
+const licenseChange = (s, date = longDate(s.relicensed.changed)) => `${date} (checked ${longDate(s.relicensed.checked)})`;
 
 // What the license lets a reader do with the files, for the install section.
 function licenseKind(s) {
@@ -1338,6 +1343,7 @@ function skillReport(s) {
     quality: { score: s.score, grade: s.grade, components: s.score_parts, checks: s.checks },
     ...(s.editorial_rating ? { editorial_rating: s.editorial_rating } : {}),
     ...(data.repos[s.repo].supplementary_citations ? { supplementary_citations: data.repos[s.repo].supplementary_citations } : {}),
+    ...(s.relicensed ? { license_change: s.relicensed } : {}),
     ...(NOTES[s.id]?.notice ? { service_notice: NOTES[s.id].notice, service_terms_url: NOTES[s.id].source } : {}),
     ...(s.install ? { install: s.install } : {}),
     security_scan_status: "not_scanned",
@@ -1531,7 +1537,7 @@ const descriptionNeedsName = new Set();
 function licenseItem(s) {
   const lic = `<a href="${esc(s.license_url)}" target="_blank" rel="noopener">${esc(s.license)}</a>`;
   return {
-    open: `<b>License:</b> ${lic}, an open-source or open-content license.`,
+    open: `<b>License:</b> ${lic}, an open-source or open-content license.${s.relicensed ? ` ${esc(publisherName(s.owner, s.official))} moved the skill to it on ${licenseChange(s, `<a href="${esc(s.relicensed.commit_url)}" target="_blank" rel="noopener">${longDate(s.relicensed.changed)}</a>`)}, after the version scored here.` : ""}`,
     noncommercial: `<b>License:</b> ${lic}, which allows non-commercial use only.`,
     restricted: `<b>License:</b> ${lic}. Its terms restrict copying the files; read them before you use the skill.`,
     unknown: `<b>License:</b> ${lic}. Read the terms before you reuse the files.`,
@@ -1701,7 +1707,12 @@ rm -rf "$tmp"`;
       ? `<p class="muted">${esc(s.license)} allows non-commercial use only. ${esc(s.repo)} is third-party code: read SKILL.md and any bundled scripts before you install it.</p>`
       : `<p class="muted">${esc(s.repo)} is third-party code. Read SKILL.md and any bundled scripts before you install it.</p>`;
   const setup = NOTES[s.id];
-  const prerequisites = setup
+  // A publisher's own install command comes first, then the general routes.
+  const prerequisites = setup?.commands
+    ? `        <p>${esc(setup.text)}</p>
+${codeBlock({ label: setup.commands[0].startsWith("/") ? "Claude Code" : "Terminal", key: "install-publisher" }, setup.commands.join("\n"))}
+        <p class="muted">Source: <a href="${esc(setup.source)}" target="_blank" rel="noopener">${esc(who)}'s documentation</a>.</p>\n`
+    : setup
     ? `        <p>${esc(setup.text)} <a href="${esc(setup.source)}" target="_blank" rel="noopener">${esc(setup.source_label || "Publisher setup instructions")}</a>.</p>\n`
     : "";
   return `      <section class="panel" aria-labelledby="install-title">
@@ -1812,7 +1823,7 @@ function skillFacts(here, s) {
     ["Topics", (TOPICS_BY_SKILL.get(s.id) || []).slice(0, 6).map((t) => `<a href="${rel(here, topicPath(t))}">${esc(t.topic.name)}</a>`).join(", ")],
     ["Cost", `<a href="${rel(here, lanePath(s.lane))}">${esc(laneById.get(s.lane).label)}</a>`],
     ["Capabilities", s.flags.filter((f) => f !== "full-page").map((f) => `<a href="${rel(here, flagPath(f))}">${esc(flagById.get(f).label)}</a>`).join(", ")],
-    ["License", `<a href="${esc(s.license_url)}" target="_blank" rel="noopener">${esc(s.license)}</a>${s.license_evidence?.length > 1 ? "<ul>" + s.license_evidence.map(e => `<li><a href="https://github.com/${esc(s.repo)}/blob/${esc(s.source_ref)}/${esc(e.file)}" target="_blank" rel="noopener">${esc(e.label)} (${esc(e.file)})</a></li>`).join("") + "</ul>" : ""}`],
+    ["License", `<a href="${esc(s.license_url)}" target="_blank" rel="noopener">${esc(s.license)}</a>${s.relicensed ? ` since ${licenseChange(s)}` : ""}${s.license_evidence?.length > 1 ? "<ul>" + s.license_evidence.map(e => `<li><a href="https://github.com/${esc(s.repo)}/blob/${esc(s.source_ref)}/${esc(e.file)}" target="_blank" rel="noopener">${esc(e.label)} (${esc(e.file)})</a></li>`).join("") + "</ul>" : ""}`],
     ["Last commit", `${longDate(s.commit_date)} (repository)`],
     ["Source assessed", s.assessment_date ? longDate(s.assessment_date) : ""],
     ["Listed since", s.listed_since === LISTED_FLOOR ? `${longDate(s.listed_since)} or earlier` : longDate(s.listed_since)],
@@ -3948,7 +3959,7 @@ function skillFaqItems(s) {
     "free-with-service": `The skill is free under ${s.license}. Its files ${listPhrase(needs.length ? needs : ["connect to an outside service"])}, so the service it talks to may need an account or a paid plan.`,
     noncommercial: `${name} is free for non-commercial use under ${s.license}. Check the license before using it in paid work.`,
     restricted: `${who} publishes ${name} under its own terms (${s.license}). Read them at the source before you install.`,
-  }[s.lane];
+  }[s.lane] + (s.relicensed ? ` ${who} moved it to that license on ${licenseChange(s)}.` : "");
   const install = sourceOnly(s) ? s.route.text : s.lane === "restricted"
     ? `Follow ${who}'s install route shown on this page; its license restricts copying the files.`
     : `Run npx skills add ${skillTreeUrl(s)} from your project, or copy the folder into .claude/skills/ for Claude Code or .agents/skills/ for Codex. The install section lists each route.`;
