@@ -122,31 +122,51 @@ export function themeIssues(state, masthead) {
   return problems;
 }
 
+const escapeHtml = text => text.replace(/&/g, '&amp;');
+
 // Match what a fresh profile needs, even if two surfaces drift together.
+// These run in a terminal. Claude Code reads two pasted /plugin lines as one
+// command and rejects it, so a copy block never holds a pair of them. The &&
+// makes the shell read both lines first. Without it, some terminals hand the
+// second line to the first command, which drops it.
+export const claudeInstall = (plugin = 'suede-skills') =>
+  'claude plugin marketplace add JasonColapietro/suede-creator-skills &&\n  claude plugin install ' + plugin + '@suede';
 export const installCommands = {
-  'Claude Code': '/plugin marketplace add JasonColapietro/suede-creator-skills\n/plugin install suede-skills@suede',
+  'Claude Code': claudeInstall(),
   Codex: 'codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main\ncodex plugin add suede-skills@suede-codex'
 };
+
+// The strip near the foot of a page has no copy button, so it gives one line.
+export const stripCommand = plugin => '<code><span class="prompt">$</span> ' +
+  escapeHtml(claudeInstall(plugin).replace(/\s+/g, ' ')) + '</code>';
+export const stripText = 'First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill\u2019s instructions are plain Markdown.';
+
+// Any text a visitor would copy whole that holds two /plugin commands.
+export function slashPairs(html) {
+  const text = html.replace(/<\/?span\b[^>]*>/g, '').replace(/&#10;|\\n/g, '\n').replace(/&rarr;/g, '\u2192');
+  return text.match(/\/plugin (?:marketplace add|install) \S+\s*(?:\n|\u2192|&amp;&amp;)\s*(?:\$ )?\/plugin [^<"'\n]*/g) ?? [];
+}
 
 export function installerIssues(installer) {
   const issues = [];
   for (const [label, expected] of Object.entries(installCommands)) {
-    if (!installer.includes('<pre><code>' + expected + '</code></pre>') ||
-        !installer.includes('data-copy="' + expected.replace('\n', '&#10;') + '"')) {
+    const html = escapeHtml(expected);
+    if (!installer.includes('<pre><code>' + html + '</code></pre>') ||
+        !installer.includes('data-copy="' + html.replace('\n', '&#10;') + '"')) {
       issues.push(label + ' installer commands differ from the expected first install');
     }
   }
   return issues;
 }
 
-export function installIssues(page) {
+export function installIssues(page, plugin) {
   const rows = [...page.matchAll(/<div class="install-row">([\s\S]*?)<\/button>/g)];
   const issues = [];
-  for (const [label, expected] of Object.entries(installCommands)) {
+  for (const [label, expected] of Object.entries({...installCommands, 'Claude Code': claudeInstall(plugin)})) {
     const matches = rows.filter(([, row]) => row.includes('<span class="install-label">' + label + '</span>'));
     const row = matches[0]?.[1] ?? '';
     const code = row.match(/<pre class="install-code">([\s\S]*?)<\/pre>/)?.[1];
-    const actual = code?.replace(/<[^>]*>/g, '').replace(/^\$ /gm, '').trim();
+    const actual = code?.replace(/<[^>]*>/g, '').replace(/^\$ /gm, '').replace(/&amp;/g, '&').trim();
     if (matches.length !== 1 || actual !== expected || !/<button\b[^>]*\sdata-install-copy\b/.test(row)) {
       issues.push(label + ' copy button needs both marketplace setup and plugin install commands');
     }
