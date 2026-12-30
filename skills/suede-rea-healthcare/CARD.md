@@ -9,7 +9,7 @@ Release record for the `suede-rea-healthcare` skill, following the NVIDIA skill-
 
 Use when asked \"how does this health brand rank\", \"reverse engineer a clinic's SEO\", \"why does ChatGPT or Claude cite them\", or \"build a healthcare SEO playbook\".
 
-Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.5; loads as a Claude Code / Codex agent skill from this directory's [SKILL.md](./SKILL.md).
+Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.6; loads as a Claude Code / Codex agent skill from this directory's [SKILL.md](./SKILL.md).
 
 ## Owner
 
@@ -60,7 +60,7 @@ Markdown analysis and recommendations returned in the agent's response. The skil
 
 ## Skill Version
 
-0.20.5 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
+0.20.6 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
 
 ## Ethical Considerations
 
