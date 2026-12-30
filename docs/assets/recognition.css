@@ -1,0 +1,51 @@
+/* recognition.css - the "HOL top 10" band on the skills home, the catalog and
+ * the directory home. Colors are literal because the three pages carry
+ * different token sets; they match the card art beside the copy. */
+.hol-recognition {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 208px minmax(0, 1fr);
+  align-items: center;
+  gap: 40px;
+  width: min(1132px, calc(100% - 48px));
+  margin: 48px auto;
+  padding: 28px;
+  border: 1px solid #2c4246;
+  border-radius: 14px;
+  background: #0c141a;
+  color: #b9cdc8;
+}
+main.shell > .hol-recognition { width: 100%; }
+/* The install page runs on a narrower measure than the other wide pages. */
+.hol-recognition:has(+ #packs.shell) { width: min(1020px, calc(100% - 48px)); }
+.hol-recognition img { display: block; width: 100%; height: auto; border: 1px solid #2c4246; border-radius: 8px; }
+.hol-recognition h2 {
+  max-width: 22ch;
+  margin: 0 0 12px;
+  color: #e8f3ee;
+  font-size: clamp(26px, 3.4vw, 38px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.hol-recognition p { max-width: 56ch; margin: 0; font-size: 17px; line-height: 1.55; }
+.hol-recognition a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  margin-top: 12px;
+  border-bottom: 0;
+  color: #b4ff45;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.hol-recognition a:hover { border-bottom: 0; color: #e8f3ee; }
+.hol-recognition a:focus-visible { outline: 2px solid #b4ff45; outline-offset: 4px; border-radius: 2px; }
+@media (max-width: 640px) {
+  .hol-recognition { grid-template-columns: 1fr; gap: 24px; padding: 20px; }
+  .hol-recognition img { max-width: 260px; }
+}

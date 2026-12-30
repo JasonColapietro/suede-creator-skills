@@ -10,6 +10,7 @@ are text-heavy and an image model garbles command strings like
 | `card-pack.html` | `award-76-skills.png` | The pack — skill count, three sample commands |
 | `card.html` | `award-ai-seo.png` | One skill — `/suede-ai-seo` as the hero |
 | `card-3.html` | `award-three-pillars.png` | Structure / Authority / Presence, then the CTA |
+| `hol-top-10.html` | `hol-top-10.png`, `hol-top-10.webp` | HOL top 10 Codex plugins of 2026. The PNG is 1080×1350 for social; the 720×900 WebP sits in the recognition band (`../recognition.css`) on the skills home, catalog, install and listings pages and the directory home. Render with `--allow-file-access-from-files` so the fonts load |
 | `directory-card.html` | `directory-card-v2.png` | Open Graph image for every SuedeAI.directory page (1200×630, render with `--window-size=1200,630 --allow-file-access-from-files` so the fonts load; first copy `docs/directory/skill-matrix.svg` to `directory-card-matrix.svg` beside it). Set in the directory's pixel face on black with the catalog row; it states no counts, so it stays true between refreshes. The `-v2` name makes social networks fetch it fresh instead of serving the cached earlier card. |
 
 Built for the Anthropic Skills Competition announcement. As an Instagram
