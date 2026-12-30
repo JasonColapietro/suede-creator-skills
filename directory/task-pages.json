@@ -130,7 +130,9 @@
     "marketing-seo",
     "writing-content"
    ],
-   "exclude": []
+   "exclude": [
+    "samber/cc-skills/substack-ghostwriting"
+   ]
   },
   {
    "id": "code-review",

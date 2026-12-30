@@ -103,5 +103,26 @@
     "related": "coderabbitai/skills/code-review/alternatives",
     "label": "Compare CodeRabbit and its alternatives",
     "source": "https://github.com/phuryn/pm-skills/blob/07b34f64ee828df08953f505b7f747aef85ae7c6/pm-ai-shipping/skills/code-review/SKILL.md"
+  },
+  "mattpocock/skills/grill-me": {
+    "heading": "Install grilling with grill-me",
+    "body": "The grill-me skill is one line long: it tells the agent to call the grilling skill, which holds the interview itself. Install both. Only you can start it, so type /grill-me before you build, then answer each round of numbered questions or reply yes to accept the recommended answer.",
+    "related": "mattpocock/skills/grilling",
+    "label": "Get the grilling skill",
+    "source": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/productivity/grill-me/SKILL.md"
+  },
+  "mattpocock/skills/grill-with-docs": {
+    "heading": "Two more skills to install with grill-with-docs",
+    "body": "This skill calls two others: grilling asks the questions, and domain-modeling handles the glossary and decision records. Install all three. If you only want the interview and no documents, use grill-me with grilling.",
+    "related": "mattpocock/skills/domain-modeling",
+    "label": "Get the domain-modeling skill",
+    "source": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/grill-with-docs/SKILL.md"
+  },
+  "mattpocock/skills/grilling": {
+    "heading": "Grilling, grill-me or grill-with-docs?",
+    "body": "Grilling holds the interview: numbered questions in rounds, a recommended answer to each, and no action until you confirm a shared understanding. It is the one to install first, because grill-me and grill-with-docs both call it. Grill-with-docs also calls domain-modeling to write a glossary and decision records.",
+    "related": "mattpocock/skills/grill-me",
+    "label": "Start the interview with /grill-me",
+    "source": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/productivity/grilling/SKILL.md"
   }
 }
