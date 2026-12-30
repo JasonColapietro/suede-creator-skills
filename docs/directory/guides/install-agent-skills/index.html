@@ -39,7 +39,7 @@
           }
         },
         "datePublished": "2026-10-23",
-        "dateModified": "2026-10-23",
+        "dateModified": "2026-12-30",
         "inLanguage": "en",
         "image": "https://skills.suedeai.ai/assets/social/directory-card-v2.png",
         "keywords": "how to install claude skills, claude code skills folder, install skills claude code, codex skills install, npx skills add, claude plugin marketplace add, where are claude skills stored",
@@ -166,7 +166,7 @@
       <h1>How to install agent skills in Claude Code, Codex and Cursor</h1>
       <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Directory</a> <span class="crumb-sep" aria-hidden="true">/</span> <a href="../">Guides</a> <span class="crumb-sep" aria-hidden="true">/</span> <span aria-current="page">How to install agent skills in Claude Code, Codex and Cursor</span></nav>
       <p class="byline muted">By <a href="https://suedeai.ai/founder" rel="author">Jason Colapietro</a>, Founder and CEO of Suede. Author of <cite>Stake Your Claim</cite>, <cite>Proof as Infrastructure</cite> and <cite>The Human Authenticity Layer</cite>, holder of the VoicePrint patent, and a builder of companies for two decades.</p>
-      <p class="dateline muted">Reviewed <time datetime="2026-10-23">October 23, 2026</time>.</p>
+      <p class="dateline muted">Reviewed <time datetime="2026-12-30">December 30, 2026</time>.</p>
       <p class="answer guide-answer"><strong>Short answer:</strong> an agent skill is a folder with a <code>SKILL.md</code> file. Put the folder where your agent looks and it loads. In Claude Code that is <code>~/.claude/skills/&lt;skill-name&gt;/</code> for every project or <code>.claude/skills/&lt;skill-name&gt;/</code> for one repository. In Codex it is <code>.agents/skills/</code> in the repository or <code>$HOME/.agents/skills/</code> for your user. To install from GitHub in one line for Claude Code, Codex, Cursor and other agents, run <code>npx skills add &lt;skill-folder-url&gt;</code>.</p>
       <section class="panel" aria-labelledby="what-is-an-agent-skill">
         <h2 id="what-is-an-agent-skill">What is an agent skill?</h2>
@@ -196,10 +196,11 @@ rm -rf &quot;$tmp&quot;</code></pre></div>
       </section>
       <section class="panel" aria-labelledby="how-do-i-install-a-claude-code-plugin-from-a-marketplace">
         <h2 id="how-do-i-install-a-claude-code-plugin-from-a-marketplace">How do I install a Claude Code plugin from a marketplace?</h2>
-        <p>Plugins bundle skills with agents, hooks and MCP servers. Installing one takes two steps: add the marketplace, then install the plugin from it.</p>
-        <div class="snippet"><pre><code class="language-text">/plugin marketplace add anthropics/claude-plugins-community
-/plugin install &lt;plugin-name&gt;@claude-community</code></pre></div>
-        <p>Claude Code adds the official Anthropic marketplace, <code>claude-plugins-official</code>, automatically the first time you start it interactively. Install from it with <code>/plugin install &lt;name&gt;@claude-plugins-official</code>. To install from your shell without the interactive panel, use <code>claude plugin install &lt;name&gt;@&lt;marketplace&gt;</code>. Run <code>/plugin</code> and open the <strong>Discover</strong> tab to browse. (<a href="https://code.claude.com/docs/en/discover-plugins" target="_blank" rel="noopener">Claude Code docs: discover plugins</a>)</p>
+        <p>Plugins bundle skills with agents, hooks and MCP servers. Installing one takes two steps: add the marketplace, then install the plugin from it. In your terminal:</p>
+        <div class="snippet"><pre><code class="language-sh">claude plugin marketplace add anthropics/claude-plugins-community &amp;&amp;
+  claude plugin install plugin-name@claude-community</code></pre></div>
+        <p>Inside Claude Code, run the same two steps one at a time: <code>/plugin marketplace add anthropics/claude-plugins-community</code>, then <code>/plugin install plugin-name@claude-community</code>.</p>
+        <p>Claude Code adds the official Anthropic marketplace, <code>claude-plugins-official</code>, automatically the first time you start it interactively. Install from it with <code>/plugin install &lt;name&gt;@claude-plugins-official</code>, or <code>claude plugin install &lt;name&gt;@claude-plugins-official</code> in your terminal. Run <code>/plugin</code> and open the <strong>Discover</strong> tab to browse. (<a href="https://code.claude.com/docs/en/discover-plugins" target="_blank" rel="noopener">Claude Code docs: discover plugins</a>)</p>
         <p>Anthropic's own warning is worth repeating: plugins and marketplaces can execute code on your machine with your user privileges, so install only from sources you trust.</p>
       </section>
       <section class="panel" aria-labelledby="how-do-i-install-a-skill-in-codex">

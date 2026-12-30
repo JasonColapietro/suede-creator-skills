@@ -30,7 +30,7 @@
         "name": "anthropics/skills Agent Skills (17) | Suede",
         "description": "17 agent skills from anthropics/skills, including algorithmic-art, brand-guidelines. Install steps, Suede Skill Check grades and a README badge.",
         "url": "https://skills.suedeai.ai/directory/anthropics/skills/",
-        "dateModified": "2026-12-24",
+        "dateModified": "2026-12-30",
         "isPartOf": {
           "@type": "CollectionPage",
           "@id": "https://skills.suedeai.ai/directory/#directory",
@@ -305,7 +305,12 @@
         </div>
           </details>
           <p><a href="https://github.com/anthropics/skills/blob/main/skills/docx/LICENSE.txt" target="_blank" rel="noopener">License</a>: Proprietary restricts copying. Use the publisher's installation route.</p>
-          <p>Anthropic distributes its document skills through its own Claude Code plugin marketplace. Its repository README gives these commands: <a href="https://github.com/anthropics/skills/blob/main/README.md" target="_blank" rel="noopener">Publisher setup instructions</a>.</p>
+          <p>Anthropic distributes its document skills through its own Claude Code plugin marketplace. Run this in your terminal to install the docx, pdf, pptx and xlsx skills together. Inside Claude Code, run the /plugin commands from Anthropic's README one at a time. <a href="https://github.com/anthropics/skills/blob/main/README.md" target="_blank" rel="noopener">Publisher setup instructions</a>.</p>
+        <div class="snippet">
+          <div class="snippet-head"><span>Terminal</span><button type="button" class="snippet-copy" data-copy-target="collection-publisher-0">Copy</button></div>
+          <pre><code id="collection-publisher-0">claude plugin marketplace add anthropics/skills &amp;&amp;
+  claude plugin install document-skills@anthropic-agent-skills</code></pre>
+        </div>
 
           <p><a href="docx/report.json" download>Download docx score report</a> · <a href="docx/">Read the full docx review and install guide</a></p>
         </article>

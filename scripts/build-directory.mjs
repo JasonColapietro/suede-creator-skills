@@ -1672,7 +1672,7 @@ function installSection(here, s) {
     const note = NOTES[s.id];
     const route = note
       ? `        <p>${esc(note.text)}</p>
-${codeBlock({ label: "Claude Code", key: "install-publisher" }, note.commands.join("\n"))}
+${codeBlock({ label: "Terminal", key: "install-publisher" }, note.commands.join("\n"))}
         <p class="muted">Source: <a href="${esc(note.source)}" target="_blank" rel="noopener">${esc(who)}'s documentation</a>.</p>`
       : `        <p>The directory shows no install commands for it. Read the <a href="${esc(s.license_url)}" target="_blank" rel="noopener">license terms</a> before you use the skill.</p>`;
     return `      <section class="panel" aria-labelledby="install-title">
@@ -2062,7 +2062,7 @@ function collectionChoice(here, s, index) {
 ${factsTable(s.score_parts.map((p) => [esc(p.label), `${p.points} of ${p.max}`]))}
           </details>
           <p><a href="${esc(s.license_url)}" target="_blank" rel="noopener">License</a>: ${esc(license)}</p>
-${operational ? `          <ul>${operational}</ul>\n` : ""}${setup?.text ? `          <p>${esc(setup.text)} <a href="${esc(setup.source)}" target="_blank" rel="noopener">Publisher setup instructions</a>.</p>\n` : ""}${command}
+${operational ? `          <ul>${operational}</ul>\n` : ""}${setup?.text ? `          <p>${esc(setup.text)} <a href="${esc(setup.source)}" target="_blank" rel="noopener">Publisher setup instructions</a>.</p>\n` : ""}${setup?.commands ? `${codeBlock({ label: "Terminal", key: `collection-publisher-${index}` }, setup.commands.join("\n"))}\n` : ""}${command}
           <p><a href="${rel(here, `${skillPath(s)}report.json`)}" download>Download ${esc(displayName(s))} score report</a>${s.featured || s.full_page ? ` · <a href="${rel(here, skillPath(s))}">Read the full ${esc(displayName(s))} review and ${sourceOnly(s) ? "source update" : "install guide"}</a>` : s.route?.kind === "unavailable" ? "" : ` · <a href="${esc(s.folder_url)}" target="_blank" rel="noopener">Browse the skill's source folder</a>`}</p>
         </article>`;
 }
