@@ -2,6 +2,7 @@
 // its neighbours, not only back up to the catalog. Before
 // scripts/build-related-skills.mjs, 48 of the 76 skill pages linked to no
 // other skill page.
+import "./test_marketing_page.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -49,6 +50,20 @@ test("related lists name only real skill pages, never the page itself, capped", 
     assert.ok(!list.includes(name), `${name} lists itself`);
     for (const n of list) assert.ok(skills.has(n), `${name} lists missing page ${n}`);
   }
+});
+
+test("a short list is topped up from the skill's own lane, not from the start of the alphabet", () => {
+  const skill = (name, lane, source = "") => [name, { name, source, specialty: "found", lane }];
+  const graph = new Map([
+    skill("suede-ab-testing", "Measure"), skill("suede-ad-creative", "Measure"), skill("suede-ads", "Measure"),
+    skill("suede-link-map", "Search", "Use suede-site-audit first."),
+    skill("suede-page-titles", "Search", "Use suede-site-audit first."),
+    skill("suede-rank-watch", "Search"),
+    skill("suede-site-audit", "Search"),
+  ]);
+  const related = computeRelated(graph);
+  // Its own route, then the lane sibling with the same route, then the rest of the lane.
+  assert.deepEqual(related.get("suede-link-map").slice(0, 3), ["suede-site-audit", "suede-page-titles", "suede-rank-watch"]);
 });
 
 test("rendering is idempotent and keeps hand-written sections", () => {

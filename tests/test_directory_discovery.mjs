@@ -4,10 +4,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
+import { currentLicense } from '../scripts/directory/source-routes.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (name) => fs.readFileSync(path.join(root, name), 'utf8');
 const data = JSON.parse(read('directory/skills.json'));
+data.skills = data.skills.map((s) => ({ ...s, ...currentLicense(s, data.repos[s.repo].commit_sha) }));
 const updatesPath = 'directory/intake/first-party-listing-updates.json';
 const updates = new Map((fs.existsSync(path.join(root, updatesPath)) ? JSON.parse(read(updatesPath)) : [])
   .map(update => [`${update.repository}/${update.listing.slug}`, update]));
@@ -15,7 +17,7 @@ const index = JSON.parse(read('docs/directory/search-index.json'));
 const fullPages = new Set(JSON.parse(read('directory/growth/full-pages.json')).skills);
 const hasPage = skill => Boolean(skill.featured || fullPages.has(`${skill.repo}/${skill.slug}`.toLowerCase()));
 
-test('search covers every eligible skill exactly once with unchanged score, category and license', () => {
+test('search covers every eligible skill exactly once with unchanged score and category and its current license', () => {
   assert.equal(index.length, data.skills.length);
   assert.equal(new Set(index.map((skill) => skill.href)).size, data.skills.length);
   for (const baseline of data.skills) {
