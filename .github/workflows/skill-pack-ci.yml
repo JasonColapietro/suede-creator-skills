@@ -64,7 +64,10 @@ jobs:
       - name: Install locked dependencies
         run: npm ci --ignore-scripts
 
-      - name: Check pack inventory and changelog headroom
+      - name: Warn about missing or duplicate test runners
+        run: python3 scripts/ci_test_coverage.py
+
+      - name: Check pack inventory, sitemap dates and changelog headroom
         run: node scripts/pack-ship.mjs check
 
       - name: Validate and test the public pack

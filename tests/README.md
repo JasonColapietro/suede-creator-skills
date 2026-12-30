@@ -38,6 +38,14 @@ that pattern.
 
 ## Checking that a file runs
 
+Run `python3 scripts/ci_test_coverage.py` with the CI parser dependencies installed.
+It warns about top-level `tests/test_*.mjs` and `tests/test_*.py` files with zero or
+multiple runners. It follows the pack workflow's npm scripts, Node entry points,
+literal local imports, browser helpers and Python discovery patterns. An individual
+Python smoke method is separate from a full-file run. Each Node entry has its own
+import cache. If the workflow adopts a different runner or dynamic paths, extend
+the checker and its fixtures to recognize them. Warnings are advisory.
+
 ```bash
 grep -n "test_example.mjs" package.json .github/workflows/*.yml tests/*.mjs
 ```

@@ -69,6 +69,7 @@ function requireRegistration() {
 
 function check() {
   const level = checkRelease();
+  run('node', 'scripts/generate-sitemap.mjs', '--check');
   const data = json('directory/skills.json');
   const receipt = currentReceipt('.', data);
   const files = new Map();

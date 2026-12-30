@@ -34,6 +34,11 @@ issues. The command checks registration and compares files at the repository roo
 and under `skills/` with the current directory receipt and active updates. A new
 root file can change the evidence even when every skill description is identical.
 
+Compare each directory sitemap date with the page’s declared `dateModified`.
+The check reports the URL and both dates. Review the page, then run
+`node scripts/generate-sitemap.mjs` if its declaration is correct. Dates
+derived from Git retain their merge grace period.
+
 Check the version report even when the inventory matches. It compares the
 working tree with the last change to `VERSION` on the first-parent history of
 `origin/main`. A warning lists skills added, updated or removed while plugin
@@ -82,7 +87,9 @@ intake. Preserve the reviewed commit in history when merging.
 Run `node scripts/pack-ship.mjs preview suede-pack-ship`, replacing the example
 slug with the affected skills, separated by spaces. The helper builds the
 production Skills site, serves it over loopback HTTP and checks the homepage,
-catalog and selected pages at 390 and 1280 pixels. Inspect the resulting PNGs
+catalog, installer and selected pages at 320, 390 and 1280 pixels. It checks
+the catalog commands and each installer tab for clipped text after fonts
+and layout settle. Inspect the resulting PNGs
 for clipped text, incorrect links and misplaced content. A local file URL
 can silently drop the theme. Never use one as visual evidence.
 

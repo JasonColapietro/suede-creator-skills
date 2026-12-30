@@ -24,8 +24,40 @@ function serve(root) {
   }).listen(0, '127.0.0.1');
 }
 
-async function renderedTheme() {
+async function settle() {
   await document.fonts.ready;
+  await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)));
+}
+
+// A command may scroll inside its own box even when the page fits.
+export async function commandIssues(page, selector) {
+  await page.evaluate(settle);
+  return page.locator(selector + ':visible').evaluateAll(commands => {
+    if (!commands.length) return ['missing visible install command'];
+    const issues = [];
+    for (const box of commands) {
+      const rect = box.getBoundingClientRect();
+      const excess = Math.max(box.scrollWidth - box.clientWidth, -rect.left, rect.right - innerWidth);
+      if (excess > 0.5) issues.push('install command exceeds bounds by ' + Math.ceil(excess) + 'px');
+    }
+    return issues;
+  });
+}
+
+async function installerIssues(page) {
+  const tabs = await page.locator('.picker-tabs [role="tab"]').all();
+  if (!tabs.length) return ['missing installer tabs'];
+  const issues = [];
+  for (const tab of tabs) {
+    const id = await tab.getAttribute('aria-controls');
+    await tab.click();
+    const problems = await commandIssues(page, '#' + id + ' .terminal-body pre');
+    issues.push(...problems.map(problem => id + ': ' + problem));
+  }
+  return issues;
+}
+
+function renderedTheme() {
   const body = getComputedStyle(document.body);
   return {
     protocol: location.protocol,
@@ -69,22 +101,25 @@ export async function preview(names) {
     const page = await browser.newPage({serviceWorkers:'block', reducedMotion:'reduce'});
     await page.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
     const captures = new Map();
-    for (const [label, route] of [['home','/'], ['catalog','/skills/'], ...names.map(n => [n,'/skills/' + n + '.html'])]) {
-      for (const width of [390, 1280]) {
+    for (const [label, route] of [['home','/'], ['catalog','/skills/'], ['installer','/plugins.html'], ...names.map(n => [n,'/skills/' + n + '.html'])]) {
+      for (const width of [320, 390, 1280]) {
         await page.setViewportSize({ width, height:850 });
         const response = await page.goto(origin + route);
         if (!response?.ok() || page.url() !== origin + route) throw new Error('Cannot load ' + route);
         await page.locator('h1').first().waitFor({state:'visible'});
+        await page.evaluate(settle);
         const state = await page.evaluate(renderedTheme);
-        const issues = themeIssues(state, route !== '/');
-        if (route.endsWith('.html')) {
+        const issues = themeIssues(state, route.startsWith('/skills/'));
+        if (route === '/skills/') issues.push(...await commandIssues(page, '.install-all code'));
+        if (route.startsWith('/skills/') && route.endsWith('.html')) {
           // Illustrated pages keep their own hero and put the grid at the end of main.
           const tiles = page.locator('main .skill-position .pack-matrix .pack-tile:visible');
           const count = await tiles.count();
           if (count !== active.length) issues.push('skill grid shows ' + count + ' of ' + active.length + ' tiles');
         }
-        // Keep the initial homepage view for screenshots, then exercise the disclosure.
+        // Capture the initial view before changing tabs or expanding the catalog.
         const capture = await page.screenshot({animations:'disabled'});
+        if (route === '/plugins.html') issues.push(...await installerIssues(page));
         if (route === '/') issues.push(...await renderedCatalogIssues(page, active));
         if (issues.length) throw new Error(route + ' at ' + width + 'px: ' + issues.join(', ') + '\n' + JSON.stringify(state));
         captures.set(label + '-' + width + '.png', capture);
