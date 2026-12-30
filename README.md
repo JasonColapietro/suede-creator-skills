@@ -355,7 +355,7 @@ Suede Skills gives founders, marketers, and small teams reusable workflows for S
 
 These are **public, broadly reusable, open-source skill folders**, installable from one path. Every `skills/<name>/SKILL.md` is readable on GitHub. The pack also covers campaign planning, code review, app delivery, and music release prep. Original work is MIT licensed; adapted components keep their upstream licenses, listed in [NOTICE.md](NOTICE.md). No binaries, no telemetry, no accounts.
 
-<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 86 skills in six specialties. Ship 13, Craft 14, Get found 26, Demand channels 9, Revenue and retention 10, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
+<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 86 skills in 6 specialties. Ship 15, Craft 14, Get found 26, Demand channels 9, Revenue and retention 10, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
 
 ## Suede Awesome Everything
 
