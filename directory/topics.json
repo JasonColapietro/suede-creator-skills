@@ -1039,7 +1039,8 @@
     "frontend-design"
    ],
    "exclude": [
-    "gooseworks-ai/goose-skills/content-asset-creator"
+    "gooseworks-ai/goose-skills/content-asset-creator",
+    "samber/cc-skills/substack-ghostwriting"
    ],
    "noun": "SEO",
    "intro": "SEO skills give your agent a working search practice: full-site and single-page audits, technical crawls, schema markup, hreflang, sitemaps, backlinks, local SEO and keyword clustering. Some run as pure procedure on the pages you supply; others pull live rankings and link data through a connected data source.",

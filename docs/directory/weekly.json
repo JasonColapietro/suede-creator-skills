@@ -440,13 +440,13 @@
     {
       "id": "seo",
       "name": "SEO",
-      "skills": 110,
+      "skills": 109,
       "weekly_installs": 31411,
       "change_pct": -13,
       "best": [
-        "samber/cc-skills/substack-ghostwriting",
         "popiliadam/platinum-seo-engine/brand-onboarding",
-        "popiliadam/platinum-seo-engine/cannibalization"
+        "popiliadam/platinum-seo-engine/cannibalization",
+        "popiliadam/platinum-seo-engine/content-decay"
       ]
     },
     {
@@ -12438,9 +12438,7 @@
       "score": 99,
       "grade": "A",
       "category": "writing-content",
-      "topics": [
-        "seo"
-      ],
+      "topics": [],
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/samber/cc-skills/substack-ghostwriting/"

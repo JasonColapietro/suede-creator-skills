@@ -99,7 +99,7 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
   - [Workflow Automation skills](https://skills.suedeai.ai/directory/topics/workflow-automation/): 14 listed skills.
   - [Documents skills](https://skills.suedeai.ai/directory/topics/documents/): 21 listed skills.
   - [PDF skills](https://skills.suedeai.ai/directory/topics/pdf/): 14 listed skills.
-  - [SEO skills](https://skills.suedeai.ai/directory/topics/seo/): 118 listed skills.
+  - [SEO skills](https://skills.suedeai.ai/directory/topics/seo/): 117 listed skills.
   - [AI Search Visibility skills](https://skills.suedeai.ai/directory/topics/ai-search-visibility/): 31 listed skills.
   - [Email skills](https://skills.suedeai.ai/directory/topics/email/): 41 listed skills.
   - [Social Media skills](https://skills.suedeai.ai/directory/topics/social-media/): 61 listed skills.
