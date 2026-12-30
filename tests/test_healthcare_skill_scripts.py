@@ -117,6 +117,20 @@ class HealthcareLibrary(unittest.TestCase):
         self.assertFalse(rows[0]["FAQ schema"])
         self.assertIn("2025  +1  total 1", printed)
 
+    def test_nested_sitemaps_and_redirects_stay_on_the_reviewed_origin(self):
+        with Site({}) as site, Site({}) as other:
+            other.pages["/external.xml"] = self.sitemap(site.url + "/articles/foreign")
+            site.pages["/sitemap.xml"] = (200, "<sitemapindex><loc>" + other.url +
+                "/external.xml</loc><loc>" + site.url + "/public.xml</loc></sitemapindex>")
+            site.pages["/public.xml"] = self.sitemap(site.url + "/articles/local")
+            self.assertEqual(library.urls(site.url + "/sitemap.xml", set()), [site.url + "/articles/local"])
+            site.pages["/moved"] = (302, site.url + "/public.xml")
+            self.assertIn("<urlset>", library.get(site.url + "/moved"))
+            site.pages["/leaves"] = (302, other.url + "/external.xml")
+            with self.assertRaises(ValueError):
+                library.get(site.url + "/leaves")
+            self.assertEqual(other.hits, [])
+
     def test_get_refuses_file_urls(self):
         with self.assertRaises(ValueError):
             library.get(Path(__file__).as_uri())

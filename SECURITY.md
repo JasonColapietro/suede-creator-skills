@@ -35,8 +35,10 @@ These exceptions are not a security certification. Changes to an excepted path r
 
 The HOL action runs plugin-scanner 3.61.0 and enforces the score and severity gate.
 The separate skill coverage workflow uses the HOL Guard 3.64.0a42 Cisco adapter
-and the corresponding locked Cisco skill scanner 2.3.3. It compares the 0.20.1
-source at `79381c44865c` with the proposed revision, using the balanced preset
+and the corresponding locked Cisco skill scanner 2.3.3. Every pull request and
+push to main runs the scan. Release diffs can exceed GitHub’s path filter limit.
+It compares the reviewed 0.20.4 source at `05b5b1a10ae5` with the proposed
+revision, using the balanced preset
 and a ten-minute budget per tree. It scans the entire skills directory together
 and checks the folder list against the MCP catalog. It fails on incomplete
 analysis, new high or critical findings, or changes to files with those findings.
@@ -45,3 +47,5 @@ The job logs rule IDs, paths, counts and available line numbers for both trees.
 A successful comparison can include unresolved matches in unchanged files.
 The external registry runs independently. Its repository-wide MCP analysis
 has a different scope from the skill scan and the npm and Python packages.
+See the [December 2026 review](.github/review-evidence/hol/README.md) for
+the two reports, the fixes and the remaining verification steps.

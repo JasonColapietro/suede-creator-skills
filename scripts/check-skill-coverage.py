@@ -1,6 +1,7 @@
 """Check scan completeness independently of the existing severity gate."""
 from collections import Counter
 from importlib.metadata import version
+import os
 import sys
 import json
 from pathlib import Path
@@ -40,6 +41,13 @@ def main():
     baseline = check(Path(sys.argv[1]).resolve())
     current = check(root)
     print(f"High/critical matches: {sum(baseline.values())} published, {sum(current.values())} current")
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as report:
+            report.write("## Cisco skill scan\n\n")
+            report.write(f"Full catalog scanned. High or critical matches in 0.20.4: {sum(baseline.values())}. "
+                         f"Matches in this revision: {sum(current.values())}.\n\n")
+            report.write("Review the job log for paths and lines. The comparison rejects new matches "
+                         "and changes to previously flagged files. HOL runs a separate MCP scan.\n")
     # Only unchanged files with identical findings can carry an existing match.
     for key, count in current.items():
         path, rule, severity = key

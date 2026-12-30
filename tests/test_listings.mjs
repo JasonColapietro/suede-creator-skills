@@ -70,6 +70,7 @@ test("software identity excludes author profiles and curated collections", () =>
     "https://www.skillsdirectory.com/authors/jasoncolapietro",
     "https://claudskills.com/author/jasoncolapietro/",
     "https://github.com/VoltAgent/awesome-agent-skills",
+    "https://github.com/hashgraph-online/awesome-codex-plugins",
     "https://www.skillsdirectory.com/skills/jasoncolapietro-suede-seo-audit",
     "https://www.npmjs.com/package/suede-skills-mcp",
   ];
@@ -79,6 +80,7 @@ test("software identity excludes author profiles and curated collections", () =>
     const node = graph.mainEntity ?? graph["@graph"].find((entry) => entry["@type"] === "SoftwareSourceCode");
     assert.equal(node.codeRepository, "https://github.com/JasonColapietro/suede-creator-skills");
     assert.ok(node.sameAs.includes("https://pypi.org/project/suede-creator-skills/"));
+    assert.ok(node.sameAs.includes("https://hol.org/registry/plugins/suede%2Fsuede-skills"));
     for (const url of mismatchedEntities) {
       assert.ok(!node.sameAs.includes(url), `${page} must not identify the pack as ${url}`);
     }
