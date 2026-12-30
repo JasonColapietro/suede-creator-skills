@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://skills.suedeai.ai/directory/plugins/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -338,7 +338,7 @@
   </url>
   <url>
     <loc>https://skills.suedeai.ai/directory/anthropics/skills/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -752,7 +752,7 @@
   </url>
   <url>
     <loc>https://skills.suedeai.ai/directory/guides/install-agent-skills/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3428,7 +3428,7 @@
   </url>
   <url>
     <loc>https://skills.suedeai.ai/directory/anthropics/skills/docx/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -3452,13 +3452,13 @@
   </url>
   <url>
     <loc>https://skills.suedeai.ai/directory/anthropics/skills/pdf/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://skills.suedeai.ai/directory/anthropics/skills/pptx/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -3494,7 +3494,7 @@
   </url>
   <url>
     <loc>https://skills.suedeai.ai/directory/anthropics/skills/xlsx/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
