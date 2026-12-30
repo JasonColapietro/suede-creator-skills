@@ -176,14 +176,11 @@ export function linkTargets(markdown) {
 //   {{grade:<listing id>}}  its letter grade
 //   {{top:<listing id>}}    its score, in a sentence that calls it the highest;
 //                           refused once another pick matches or beats it
-//   {{lead}}                the table's best pick, or the picks that tie for it:
-//                           "deep-reader at 98/100"
 //   {{snapshot}}            the date of the snapshot the scores belong to
 // A score from the past keeps its number when its date follows it:
 // "89/100 on November 2, 2026".
 const TYPED_SCORE = /\b\d{1,3}\/100(?! (?:on|as of) [A-Z][a-z]+ \d{1,2}, \d{4})|\b\d{2} · [A-F][+-]?(?![a-z])/;
 const HIGHEST = /\b(?:highest|top|best)[- ]scor/i;
-const listNames = (items) => (items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items.at(-1)}`);
 
 // skill(id) returns { score, grade } for a listing id, or undefined. The result
 // is the stack with every token filled in and, when the article says its table is
@@ -202,8 +199,7 @@ export function fillStackScores(stack, { skill, snapshot }) {
   const picks = [...rows].sort((a, b) => b.score - a.score);
   if (/\bin score order\b/.test(stack.markdown)) rows.forEach((row, i) => { lines[row.at] = picks[i].line; });
   const best = picks.filter((p) => p.score === picks[0].score);
-  const lead = (names) => `${names ? listNames(best.map((p) => p.name)) : `${best.length} skills`} at ${best[0].score}/100`;
-  const fill = (text, names = true) => {
+  const fill = (text) => {
     const typed = text.match(TYPED_SCORE);
     if (typed) fail(`"${typed[0]}" is typed; use a {{score:...}} token, or put the date after a past score`);
     for (const sentence of text.split(/(?<=[.!?])\s+/)) if (HIGHEST.test(sentence) && !sentence.includes("{{top:")) fail(`needs a {{top:...}} token: ${sentence}`);
@@ -211,13 +207,10 @@ export function fillStackScores(stack, { skill, snapshot }) {
       if (kind === "score" && id) return score(id);
       if (kind === "grade" && id) return find(id).grade || fail(`${id} has no grade`);
       if (kind === "top" && id) return best.length === 1 && best[0].id === id ? score(id) : fail(`${id} is no longer the one highest score in the table; rewrite the sentence`);
-      if (kind === "lead" && !id && best.length) return lead(names);
       if (kind === "snapshot" && !id) return snapshot;
       return fail(`unknown token ${token}`);
     });
     return /\{\{|\}\}/.test(out) ? fail("unreadable token") : out;
   };
-  let description = fill(stack.meta_description);
-  if (description.length > 155) description = fill(stack.meta_description, false);
-  return { ...stack, markdown: fill(lines.join("\n")), meta_description: description, summary: fill(stack.summary) };
+  return { ...stack, markdown: fill(lines.join("\n")), meta_description: fill(stack.meta_description), summary: fill(stack.summary) };
 }

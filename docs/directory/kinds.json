@@ -14,7 +14,7 @@
      "publisher": "Anthropic",
      "official": true,
      "summary": "Anthropic's sample mods: token-weather forecasts context use above the prompt, blast-radius holds risky commands such as force pushes until you confirm them, and replay-theater steps through the last turn's edits.",
-     "install": "claude plugin install token-weather@claude-code-playground-mods --scope user",
+     "install": "git clone https://github.com/anthropics/claude-code-playground &&\n  claude plugin marketplace add ./claude-code-playground/claude-code/mods &&\n  claude plugin install token-weather@claude-code-playground-mods --scope user",
      "license": null
     },
     {
