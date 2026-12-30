@@ -25,6 +25,7 @@ import { bestClaudeSkillsMarkdown, assessmentDates } from "./directory/best-clau
 import { fitSentences, sameOwnContent } from "./directory/metadata.mjs";
 import { loadBreakoutHistory, ARCHIVE_PATH as RISING_ARCHIVE_PATH } from "./directory/rising-archive.mjs";
 import { loadTaskConfig, planTasks, planAlternatives, resolveTaskOwners, isFirstParty, withArticle, TASK_GATE, PER_REPO_MAX } from "./directory/task-pages.mjs";
+import { planRelated } from "./directory/related-listings.mjs";
 import { loadTopicConfig, planTopics, topicsBySkill, similarByTopic, TOPIC_GATE, TOPIC_SMALL_MAX, RELATED_TOPICS_MAX } from "./directory/topics.mjs";
 import { LANES, FLAGS, laneById, flagById, costLane, skillFlags, planFacets } from "./directory/facets.mjs";
 import { loadListedSince, applyListedSince, serializeLedger, isNewListing, isRecentlyUpdated, NEW_DAYS } from "./directory/listed-since.mjs";
@@ -616,6 +617,10 @@ const TOPIC_CONFIG = loadTopicConfig(path.join(repoRoot, "directory", "topics.js
 const TOPIC_PLAN = planTopics(TOPIC_CONFIG, data.skills);
 const TOPICS = TOPIC_PLAN.topics.filter((t) => t.published);
 const TOPICS_BY_SKILL = topicsBySkill(TOPIC_PLAN);
+// The skills each listing page links to, by closeness and then by who has the
+// fewest links from other listings. The rule is in related-listings.mjs.
+const similarSkills = (s, max) => (isFirstParty(s) ? [] : similarByTopic(s, TOPICS_BY_SKILL, max).filter((o) => !isFirstParty(o)));
+const RELATED = planRelated(data.skills, { topicIds: (s) => (TOPICS_BY_SKILL.get(s.id) || []).map((t) => t.topic.id), similar: (s) => similarSkills(s, 6), isFirstParty });
 for (const [id, topic] of resolveTaskOwners(TASKS, TOPIC_PLAN.topics)) TASK_OWNERS.set(id, topic);
 const OWNED_TASK = new Map(TASKS.filter(taskOwner).map((t) => [taskOwner(t).topic.id, t]));
 const topicPath = (t) => `${TOPICS_PATH}${t.topic.id}/`;
@@ -1857,12 +1862,8 @@ ${fileNames.map((f) => `          <li><code>${esc(f)}</code></li>`).join("\n")}
   const checks = CHECKS.map((c) => `              <tr><td>${esc(c.label)}</td><td class="${s.checks[c.id] ? "pass" : "miss"}">${s.checks[c.id] ? "Pass" : "Not met"}</td></tr>`).join("\n");
   const rawPoints = s.score_parts.reduce((n, p) => n + p.points, 0);
   const pointRows = s.score_parts.map((p) => `              <tr><td>${esc(p.label)}</td><td${p.points === p.max ? ' class="pass"' : p.points ? "" : ' class="miss"'}>${p.points} of ${p.max}</td></tr>`).join("\n");
-  const sameCat = featured
-    .filter((o) => o.category === s.category && o.repo_slug !== s.repo_slug)
-    .sort((a, b) => b.lists.length - a.lists.length || a.id.localeCompare(b.id));
-  const h = [...s.id].reduce((acc, ch) => (acc * 31 + ch.charCodeAt(0)) >>> 0, 7);
-  const related = [...new Map(Array.from({ length: Math.min(6, sameCat.length) }, (_, k) => sameCat[(h + k * 7) % sameCat.length]).map((o) => [o.id, o])).values()];
-  const siblings = r.skills.filter((o) => o.featured && o.id !== s.id).slice(0, 6);
+  const related = RELATED.category.get(s.id) || [];
+  const siblings = RELATED.repository.get(s.id) || r.skills.filter((o) => o.featured && o.id !== s.id).slice(0, 6);
   const skillFaq = faqBlock(here, skillFaqItems(s));
   const body = `${bc.html}
       <div class="skill-head">
@@ -3968,15 +3969,14 @@ function skillFaqItems(s) {
     [`How good is ${name}?`, `It scores ${s.score}/100, grade ${s.grade}, on the Suede Skill Check, which adds structure, description quality, instruction depth, bundled files, maintenance and curated-list citations from its published files.`],
   ].filter(Boolean);
   const alt = altBySkill.get(s.id);
-  const similar = similarByTopic(s, TOPICS_BY_SKILL, 3).filter((o) => !isFirstParty(o));
+  const similar = similarSkills(s, 3);
   if (!isFirstParty(s) && alt) faq.push([`What are alternatives to ${name}?`, `${listPhrase(alt.peers.slice(0, 3).map((o) => `${displayName(o)} from ${o.repo}`))} do similar work. Its alternatives page compares ${plural(alt.peers.length, "skill")} from other publishers.`]);
   else if (!isFirstParty(s) && similar.length) faq.push([`What are alternatives to ${name}?`, `Skills that share its topics include ${listPhrase(similar.map((o) => `${displayName(o)} from ${o.repo}`))}.`]);
   return faq;
 }
 
 function similarPanel(here, s) {
-  if (isFirstParty(s)) return "";
-  const list = similarByTopic(s, TOPICS_BY_SKILL, 6).filter((o) => !isFirstParty(o));
+  const list = similarSkills(s, 6);
   if (!list.length) return "";
   return `      <section class="panel" aria-labelledby="similar-title">
         <h2 id="similar-title">Similar skills</h2>
@@ -4900,7 +4900,7 @@ const GROWTH_HELPERS = {
   similar: similarPanel,
   siblings: (here, s) => {
     const r = repos.get(s.repo_slug);
-    const list = r.skills.filter((o) => (o.featured || o.full_page) && o.id !== s.id).sort((x, y) => y.score - x.score || x.id.localeCompare(y.id)).slice(0, 6);
+    const list = RELATED.repository.get(s.id) || r.skills.filter((o) => (o.featured || o.full_page) && o.id !== s.id).sort((x, y) => y.score - x.score || x.id.localeCompare(y.id)).slice(0, 6);
     if (!list.length) return "";
     return `      <section class="panel" aria-labelledby="siblings-title">
         <h2 id="siblings-title">More from ${esc(s.repo)}</h2>
