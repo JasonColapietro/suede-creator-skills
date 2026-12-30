@@ -9,7 +9,7 @@ Release record for the `suede-pack-ship` skill, following the NVIDIA skill-card 
 
 Use when asked to \"ship a Suede skill\", add a skill to Suede Skills or refresh a first-party listing after a pack change.
 
-Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.1; loads as a Claude Code / Codex agent skill from this directory's [SKILL.md](./SKILL.md).
+Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.2; loads as a Claude Code / Codex agent skill from this directory's [SKILL.md](./SKILL.md).
 
 ## Owner
 
@@ -23,7 +23,7 @@ MIT ([LICENSE](../../LICENSE)). The pack's combined license expression is `MIT A
 
 Target users: developers and creators running the skill inside a Claude Code or Codex CLI session.
 
-Use when asked to \"ship a Suede skill\", add a skill to Suede Skills or refresh a first-party listing after a pack change. Check registration, rebuild cards and docs, pin the reviewed files, verify the current theme and flag changelog drift.
+Use when asked to \"ship a Suede skill\", add a skill to Suede Skills or refresh a first-party listing after a pack change. Check registration, rebuild cards and docs, pin the reviewed files, verify the current theme and flag version drift or a stale changelog.
 
 Out of scope — shipping an app, general code review (suede-code) or a registry release.
 
@@ -60,7 +60,7 @@ Structured Markdown returned in the agent's response, shaped by the output contr
 
 ## Skill Version
 
-0.20.1 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
+0.20.2 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
 
 ## Ethical Considerations
 

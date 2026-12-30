@@ -1,7 +1,7 @@
 {
   "name": "Suede Skills",
-  "version": "0.20.1",
-  "updated": "2026-12-28",
+  "version": "0.20.2",
+  "updated": "2026-12-29",
   "homepage": "https://skills.suedeai.ai/",
   "repository": "https://github.com/JasonColapietro/suede-creator-skills",
   "summary": "Local MCP access to the open-source Suede skill pack: SEO, AEO, and GEO audits, visibility grading, conversion copy and design, one-pass code review and A-F grade, any-repo CI ship gate, workflow planning, AI eval design, artist campaigns, and creator rights tools.",
@@ -1139,8 +1139,8 @@
       "specialty": "ship",
       "lane": "Orchestration & routing",
       "line": "Ship a Suede skill with updated docs, a verified directory listing and a preview of the live theme.",
-      "description": "Use when asked to \"ship a Suede skill\", add a skill to Suede Skills or refresh a first-party listing after a pack change. Check registration, rebuild cards and docs, pin the reviewed files, verify the current theme and flag changelog drift. NOT FOR: shipping an app, general code review (suede-code) or a registry release.",
-      "useWhen": "Add or update a skill in Suede Skills and check the pack directory inventory, changelog and production preview.",
+      "description": "Use when asked to \"ship a Suede skill\", add a skill to Suede Skills or refresh a first-party listing after a pack change. Check registration, rebuild cards and docs, pin the reviewed files, verify the current theme and flag version drift or a stale changelog. NOT FOR: shipping an app, general code review (suede-code) or a registry release.",
+      "useWhen": "Add or update a skill in Suede Skills and check the pack directory inventory, version drift, changelog and production preview.",
       "displayName": "Suede Pack Ship Skills"
     }
   ],

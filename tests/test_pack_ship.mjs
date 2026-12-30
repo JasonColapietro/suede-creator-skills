@@ -1,7 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { homepageLinkIssues, drift, inventoryIssues, themeIssues, receiptFor } from '../scripts/lib/pack-ship.mjs';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { versionReport, homepageLinkIssues, drift, inventoryIssues, themeIssues, receiptFor } from '../scripts/lib/pack-ship.mjs';
 
 test('ship log warns ten commits early, including pending merges, with the existing inclusive limit', () => {
   for (const [distance, level] of [[29,'ok'], [30,'warn'], [40,'warn'], [41,'late']]) {
@@ -57,4 +61,54 @@ test('the homepage catalog needs one real link per skill, including rows and chi
     assert.ok(check(broken).includes('missing homepage catalog link one'));
   }
   assert.deepEqual(check(row + row), ['duplicate homepage catalog link one']);
+});
+
+test('version drift uses the last VERSION change on main, including changes merged since then', t => {
+  const cwd = fs.mkdtempSync(path.join(os.tmpdir(), 'pack-version-'));
+  t.after(() => fs.rmSync(cwd, { recursive:true, force:true }));
+  const git = (...args) => execFileSync('git', ['-c', 'user.email=test@example.org', '-c',
+    'user.name=Test', '-c', 'commit.gpgSign=false', ...args], { cwd, encoding:'utf8' }).trim();
+  function write(file, value) {
+    fs.mkdirSync(path.dirname(path.join(cwd, file)), { recursive:true });
+    fs.writeFileSync(path.join(cwd, file), value);
+  }
+  function bump(version) {
+    write('VERSION', version + '\n');
+    for (const file of ['.claude-plugin/plugin.json', '.codex-plugin/plugin.json']) {
+      write(file, JSON.stringify({version}));
+    }
+  }
+  function land() {
+    git('add', '.');
+    git('commit', '-qm', 'fixture');
+    git('update-ref', 'refs/remotes/origin/main', 'HEAD');
+  }
+  git('init', '-q');
+  bump('0.20.1');
+  write('skills/one/SKILL.md', 'original');
+  write('skills/old/SKILL.md', 'old');
+  land();
+  write('docs/index.html', 'Updated copy');
+  write('skills/one/CARD.md', 'Generated card');
+  land();
+  assert.equal(versionReport(cwd).warn, false);
+  write('skills/one/references/example.md', 'new example');
+  write('skills/one/scripts/helper.py', 'print(1)');
+  land();
+  assert.match(versionReport(cwd).message, /1 updated.*one/);
+  write('skills/two/SKILL.md', 'new');
+  fs.unlinkSync(path.join(cwd, 'skills/old/SKILL.md'));
+  const report = versionReport(cwd);
+  assert.equal(report.warn, true);
+  assert.match(report.message, /0\.20\.1/);
+  assert.match(report.message, /1 added.*two/);
+  assert.match(report.message, /1 removed.*old/);
+  write('VERSION', '0.20.2');
+  assert.equal(versionReport(cwd).warn, true, 'a partial bump leaves plugin installs stale');
+  bump('0.20.2');
+  assert.equal(versionReport(cwd).warn, false);
+  land();
+  assert.equal(versionReport(cwd).warn, false);
+  write('skills/one/SKILL.md', 'local edit');
+  assert.equal(versionReport(cwd).warn, true);
 });

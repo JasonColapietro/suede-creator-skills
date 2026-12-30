@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { currentReceipt, drift, homepageLinkIssues, inventoryIssues, repo } from './lib/pack-ship.mjs';
+import { versionReport, currentReceipt, drift, homepageLinkIssues, inventoryIssues, repo } from './lib/pack-ship.mjs';
 
 const read = file => fs.readFileSync(file, 'utf8');
 const json = file => JSON.parse(read(file));
@@ -11,7 +11,7 @@ const run = (cmd, ...args) => execFileSync(cmd, args, { stdio:'inherit' });
 const build = task => run('npm', 'run', task);
 const updates = () => json('directory/intake/first-party-listing-updates.json');
 
-function checkLog() {
+function checkRelease() {
   const html = read('docs/index.html');
   const entry = html.match(/<li class="clog-item"[^>]*>[\s\S]*?<\/li>/)?.[0];
   const advertised = html.match(/class="clog-spark-caption[^"]*">(\d+) commits/);
@@ -36,6 +36,8 @@ function checkLog() {
   const prefix = warning && process.env.GITHUB_ACTIONS ? '::warning::' : '';
   console.log(prefix + 'Changelog ' + level + ' | main ' + actual + ', advertised ' + advertised[1] +
     ', prepared base lag ' + (base ?? 'n/a') + ', pending ' + pending + ', worst ' + worst + '/40.' + warning);
+  const report = versionReport();
+  console.log((report.warn && process.env.GITHUB_ACTIONS ? '::warning::' : '') + report.message);
   return level;
 }
 
@@ -66,7 +68,7 @@ function requireRegistration() {
 }
 
 function check() {
-  const level = checkLog();
+  const level = checkRelease();
   const data = json('directory/skills.json');
   const receipt = currentReceipt('.', data);
   const files = new Map();
@@ -96,7 +98,7 @@ function check() {
 
 function prepare() {
   requireRegistration();
-  checkLog();
+  checkRelease();
   for (const task of ['sync:collectors','build:lines','build:cards','build:skills-sh','build:related']) build(task);
   run('node','scripts/sync-first-party-public.mjs');
   // The fixer can flag stale generated book pages before the book is rebuilt.

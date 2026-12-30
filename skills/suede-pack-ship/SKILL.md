@@ -1,6 +1,6 @@
 ---
 name: suede-pack-ship
-description: "Use when asked to \"ship a Suede skill\", add a skill to Suede Skills or refresh a first-party listing after a pack change. Check registration, rebuild cards and docs, pin the reviewed files, verify the current theme and flag changelog drift. NOT FOR: shipping an app, general code review (suede-code) or a registry release."
+description: "Use when asked to \"ship a Suede skill\", add a skill to Suede Skills or refresh a first-party listing after a pack change. Check registration, rebuild cards and docs, pin the reviewed files, verify the current theme and flag version drift or a stale changelog. NOT FOR: shipping an app, general code review (suede-code) or a registry release."
 metadata:
   display-name: "Suede Pack Ship Skills"
 ---
@@ -33,6 +33,15 @@ Run `git status --short` and `node scripts/pack-ship.mjs check`. Record pre-exis
 issues. The command checks registration and compares files at the repository root
 and under `skills/` with the current directory receipt and active updates. A new
 root file can change the evidence even when every skill description is identical.
+
+Check the version report even when the inventory matches. It compares the
+working tree with the last change to `VERSION` on the first-parent history of
+`origin/main`. A warning lists skills added, updated or removed while plugin
+versions stayed the same. Scripts and references count. Generated `CARD.md`
+changes alone do not. Existing installs may report that they are current
+while missing these changes. Report the affected skills and recommend a
+version bump for the next release. Only publish to the requested registries
+when authorized. A version bump alone does not prove publication.
 
 The changelog warning starts at 30 commits. It considers both the prepared
 base and the advertised total, including the expected merge. At 41 the limit
@@ -91,7 +100,7 @@ confirm preview rejects it before accepting screenshots from the intact build.
 
 ## Output
 
-Report the changed skills, reviewed revision, directory coverage, changelog
+Report the plugin version, changed skills, reviewed revision, directory coverage, changelog
 distance, tested URLs and widths, test result and PR state. Link the evidence.
 Distinguish a local preview from a verified deployment. Identify unresolved
 issues and give the next concrete recovery step for each.

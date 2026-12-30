@@ -60,7 +60,16 @@ try {
    ['skill','/skills/suede-seo-audit.html','.seo-toolkit-gallery',6],
    ['changelog','/#changelog','.clog-item:has(img[src*="seo-toolkit/"])',1]]) {
    await page.goto(`http://127.0.0.1:${server.address().port}${url}`);
-   const section=page.locator(selector);await section.scrollIntoViewIfNeeded();
+   const section=page.locator(selector);
+   // New releases push the illustrated entry below the four initially shown.
+   if(name==='changelog' && await section.getAttribute('hidden')!==null) {
+    const toggle=page.locator('#clog-toggle');
+    assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+    await toggle.click();
+    assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+    assert.ok(await section.isVisible(),'Show all must reveal the illustrated entry');
+   }
+   await section.scrollIntoViewIfNeeded();
    await page.evaluate(()=>document.fonts.ready);
    const images=section.locator('img[src*="seo-toolkit/"]');assert.equal(await images.count(),count);
    for(const image of await images.all()) {
