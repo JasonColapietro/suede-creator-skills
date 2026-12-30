@@ -1,6 +1,7 @@
 // skills.suedeai.ai on Vercel: the pack site without /directory/, linking to suedeai.directory.
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { checkSocialCard } from "../scripts/social-card.mjs";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
@@ -103,6 +104,25 @@ test("the built skills site has no directory pages, no old directory URLs and no
   } finally { fs.rmSync(out, { recursive: true, force: true }); }
 });
 
+test("Skills share artwork matches the catalog grid and the approved logo", () => {
+  const read = file => fs.readFileSync(new URL("../" + file, import.meta.url), "utf8");
+  const svg = read("docs/assets/og-image-v2.svg");
+  checkSocialCard();
+  const { skills, specialties } = JSON.parse(read("mcp/catalog.json"));
+  const css = read("docs/assets/pack-masthead.css");
+  assert.ok(!svg.includes("cipher-knot"), "Retired knot artwork");
+  assert.match(svg, /<rect width="1200" height="630" fill="#000000"/);
+  assert.match(svg, /data-approved-suede-mark="true" href="suede-ai-logo-transparent.png"/);
+  assert.ok(svg.includes('id="skill-count">' + skills.length + '</text>'));
+  const groups = [...svg.matchAll(/<g data-specialty="([^"]+)" fill="(#[a-f0-9]{6})">([\s\S]*?)<\/g>/g)];
+  assert.equal(groups.length, 6);
+  assert.deepEqual(groups.map(m => m[1]), specialties.map(s => s.key));
+  for (const [, key, color, tiles] of groups) {
+    assert.ok(css.includes('[data-specialty="' + key + '"] { --tile: ' + color + ';'), key);
+    assert.equal((tiles.match(/<rect /g) || []).length, skills.filter(s => s.specialty === key).length, key);
+  }
+});
+
 test("Skills share previews use the current rendered card and a content-based cache key", () => {
   const docs = new URL("../docs/", import.meta.url);
   const receipt = JSON.parse(fs.readFileSync(new URL("../scripts/social-card-digests.json", import.meta.url)));
@@ -113,6 +133,7 @@ test("Skills share previews use the current rendered card and a content-based ca
   for (const rel of ["index.html", "skills/index.html", "guide.html", "skills/suede-code.html"]) {
     const html = skillsText(fs.readFileSync(new URL(rel, docs), "utf8"), ".html", OLD + "/" + rel);
     const og = new URL(html.match(/property="og:image" content="([^"]+)"/)[1]);
+    assert.match(html, /property="og:image:alt" content="[^"]*one square per skill/);
     assert.equal(og.searchParams.get("v"), png.slice(0, 12), rel);
     assert.equal(html.match(/name="twitter:image" content="([^"]+)"/)[1], og.href);
     assert.equal(digest(og.pathname.slice(1)), png);

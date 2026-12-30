@@ -1,26 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">Suede Skills</title>
-  <desc id="desc">Open-source agent skills for Claude Code and OpenAI Codex, with a lime and cyan wireframe knot.</desc>
-  <defs>
-    <radialGradient id="glow"><stop stop-color="#20433f"/><stop offset="1" stop-color="#0c1519"/></radialGradient>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.25" fill="#355651"/></pattern>
-  </defs>
-  <rect width="1200" height="630" fill="#0c1519"/>
-  <ellipse cx="922" cy="263" rx="440" ry="300" fill="url(#glow)"/>
-  <rect x="650" width="550" height="486" fill="url(#dots)"/>
-  <image x="633" y="83" width="534" height="334" xlink:href="cipher-knot.png"/>
-  <g transform="translate(76 70)">
-    <g id="suede-mark">
-      <image data-approved-suede-mark="true" href="suede-ai-logo-transparent.png" width="64" height="64"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Suede Skills Catalog</title>
+  <desc id="desc">Open-source skills for Claude Code and Codex. Each colored square represents one skill in its specialty.</desc>
+  <style>
+    @font-face { font-family: Geist; src: url("fonts/geist-var-latin.woff2"); font-weight: 100 900; }
+    text { font-family: Geist, sans-serif; }
+  </style>
+  <rect width="1200" height="630" fill="#000000"/>
+  <g id="suede-mark">
+    <image data-approved-suede-mark="true" href="suede-ai-logo-transparent.png" x="43" y="40" width="90" height="90"/>
+  </g>
+  <g fill="#f7f8f8">
+    <text x="133" y="98" font-size="36" font-weight="610" letter-spacing="-1.45">Suede Skills</text>
+    <g font-size="70" font-weight="600" letter-spacing="-3">
+      <text x="60" y="280">Find your next skill.</text>
+      <text x="60" y="358" fill="#8a8f98">Choose your pack.</text>
     </g>
-    <text x="84" y="41" fill="#e6f3ee" font-family="Arial, sans-serif" font-size="25" font-weight="bold" letter-spacing="3">SUEDE SKILLS</text>
+    <g transform="translate(722 194)">
+      <text font-size="54" font-weight="550" letter-spacing="-2.5" id="skill-count">86</text>
+      <text x="72" y="-3" fill="#b1b5bd" font-size="23">skills by specialty</text>
+      <g transform="translate(0 25)">
+        <g data-specialty="ship" fill="#00ca52"><rect x="0" y="0" width="23" height="23"/><rect x="26" y="0" width="23" height="23"/><rect x="52" y="0" width="23" height="23"/><rect x="78" y="0" width="23" height="23"/><rect x="104" y="0" width="23" height="23"/><rect x="130" y="0" width="23" height="23"/><rect x="156" y="0" width="23" height="23"/><rect x="182" y="0" width="23" height="23"/><rect x="208" y="0" width="23" height="23"/><rect x="234" y="0" width="23" height="23"/><rect x="260" y="0" width="23" height="23"/><rect x="286" y="0" width="23" height="23"/><rect x="312" y="0" width="23" height="23"/><rect x="338" y="0" width="23" height="23"/><rect x="364" y="0" width="23" height="23"/></g>
+        <g data-specialty="craft" fill="#50a8ff"><rect x="390" y="0" width="23" height="23"/><rect x="0" y="26" width="23" height="23"/><rect x="26" y="26" width="23" height="23"/><rect x="52" y="26" width="23" height="23"/><rect x="78" y="26" width="23" height="23"/><rect x="104" y="26" width="23" height="23"/><rect x="130" y="26" width="23" height="23"/><rect x="156" y="26" width="23" height="23"/><rect x="182" y="26" width="23" height="23"/><rect x="208" y="26" width="23" height="23"/><rect x="234" y="26" width="23" height="23"/><rect x="260" y="26" width="23" height="23"/><rect x="286" y="26" width="23" height="23"/><rect x="312" y="26" width="23" height="23"/></g>
+        <g data-specialty="found" fill="#ffb200"><rect x="338" y="26" width="23" height="23"/><rect x="364" y="26" width="23" height="23"/><rect x="390" y="26" width="23" height="23"/><rect x="0" y="52" width="23" height="23"/><rect x="26" y="52" width="23" height="23"/><rect x="52" y="52" width="23" height="23"/><rect x="78" y="52" width="23" height="23"/><rect x="104" y="52" width="23" height="23"/><rect x="130" y="52" width="23" height="23"/><rect x="156" y="52" width="23" height="23"/><rect x="182" y="52" width="23" height="23"/><rect x="208" y="52" width="23" height="23"/><rect x="234" y="52" width="23" height="23"/><rect x="260" y="52" width="23" height="23"/><rect x="286" y="52" width="23" height="23"/><rect x="312" y="52" width="23" height="23"/><rect x="338" y="52" width="23" height="23"/><rect x="364" y="52" width="23" height="23"/><rect x="390" y="52" width="23" height="23"/><rect x="0" y="78" width="23" height="23"/><rect x="26" y="78" width="23" height="23"/><rect x="52" y="78" width="23" height="23"/><rect x="78" y="78" width="23" height="23"/><rect x="104" y="78" width="23" height="23"/><rect x="130" y="78" width="23" height="23"/><rect x="156" y="78" width="23" height="23"/></g>
+        <g data-specialty="demand" fill="#e481fa"><rect x="182" y="78" width="23" height="23"/><rect x="208" y="78" width="23" height="23"/><rect x="234" y="78" width="23" height="23"/><rect x="260" y="78" width="23" height="23"/><rect x="286" y="78" width="23" height="23"/><rect x="312" y="78" width="23" height="23"/><rect x="338" y="78" width="23" height="23"/><rect x="364" y="78" width="23" height="23"/><rect x="390" y="78" width="23" height="23"/></g>
+        <g data-specialty="revenue" fill="#ff7f66"><rect x="0" y="104" width="23" height="23"/><rect x="26" y="104" width="23" height="23"/><rect x="52" y="104" width="23" height="23"/><rect x="78" y="104" width="23" height="23"/><rect x="104" y="104" width="23" height="23"/><rect x="130" y="104" width="23" height="23"/><rect x="156" y="104" width="23" height="23"/><rect x="182" y="104" width="23" height="23"/><rect x="208" y="104" width="23" height="23"/><rect x="234" y="104" width="23" height="23"/></g>
+        <g data-specialty="position" fill="#41d4c9"><rect x="260" y="104" width="23" height="23"/><rect x="286" y="104" width="23" height="23"/><rect x="312" y="104" width="23" height="23"/><rect x="338" y="104" width="23" height="23"/><rect x="364" y="104" width="23" height="23"/><rect x="390" y="104" width="23" height="23"/><rect x="0" y="130" width="23" height="23"/><rect x="26" y="130" width="23" height="23"/><rect x="52" y="130" width="23" height="23"/><rect x="78" y="130" width="23" height="23"/><rect x="104" y="130" width="23" height="23"/><rect x="130" y="130" width="23" height="23"/></g>
+      </g>
+      <g transform="translate(0 214)" fill="#d0d6e0" font-size="18">
+        <rect x="0" y="-12" width="12" height="12" fill="#00ca52"/><text x="21" y="0">Ship</text>
+        <rect x="212" y="-12" width="12" height="12" fill="#50a8ff"/><text x="233" y="0">Craft</text>
+        <rect x="0" y="18" width="12" height="12" fill="#ffb200"/><text x="21" y="30">Get found</text>
+        <rect x="212" y="18" width="12" height="12" fill="#e481fa"/><text x="233" y="30">Demand channels</text>
+        <rect x="0" y="48" width="12" height="12" fill="#ff7f66"/><text x="21" y="60">Revenue &amp; retention</text>
+        <rect x="212" y="48" width="12" height="12" fill="#41d4c9"/><text x="233" y="60">Strategy &amp; rights</text>
+      </g>
+    </g>
+    <path d="M64 516H1136" stroke="#34343a" stroke-width="2"/>
+    <text x="64" y="578" font-size="26" letter-spacing="-.5" fill="#d0d6e0">Open-source skills for Claude Code and Codex.</text>
+    <text x="1136" y="578" text-anchor="end" fill="#d9ff5c" font-size="26" font-weight="540" letter-spacing="-.6">skills.suedeai.ai</text>
   </g>
-  <g font-family="Georgia, 'Liberation Serif', serif" font-weight="bold" letter-spacing="-2">
-    <text x="72" y="275" font-size="100" fill="#e6f3ee">Open-source</text>
-    <text x="72" y="382" font-size="108" fill="#b6ff4d" font-style="italic">agent skills.</text>
-  </g>
-  <path d="M76 476H1124" stroke="#395559" stroke-width="2"/>
-  <text x="76" y="558" fill="#b6ff4d" font-family="Arial, sans-serif" font-size="83" font-weight="bold" letter-spacing="-1" id="skill-count">86</text>
-  <text x="191" y="545" fill="#d5e2df" font-family="Arial, sans-serif" font-size="20" font-weight="bold" letter-spacing="2">INSTALLABLE SKILLS</text>
-  <text x="1124" y="545" text-anchor="end" fill="#a5dbd8" font-family="Arial, sans-serif" font-size="24">Claude Code + OpenAI Codex</text>
 </svg>

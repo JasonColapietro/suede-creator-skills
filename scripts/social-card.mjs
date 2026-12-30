@@ -1,5 +1,6 @@
 // Both static sites ship local PNG previews. Preserve editorial descriptions;
 // complete the metadata only when it belongs to the same image.
+import { catalogCard } from "./lib/catalog-card.mjs";
 import fs from "node:fs";
 import { createHash } from "node:crypto";
 
@@ -8,17 +9,20 @@ const card = "assets/og-image-v2.png";
 const aliases = new Set([card, "assets/og-image-cypherpunk.png"]);
 
 export function checkSocialCard() {
+  if (fs.readFileSync(new URL("../docs/assets/og-image-v2.svg", import.meta.url), "utf8") !== catalogCard()) {
+    throw new Error("Social artwork differs from the catalog. Run node scripts/render-social-card.mjs.");
+  }
   for (const [file, expected] of Object.entries(hashes)) {
     const bytes = fs.readFileSync(new URL("../docs/" + file, import.meta.url));
     if (createHash("sha256").update(bytes).digest("hex") !== expected) {
-      throw new Error("Stale social card (" + file + "). Run python3 scripts/render-social-card.py.");
+      throw new Error("Stale social card (" + file + "). Run node scripts/render-social-card.mjs.");
     }
   }
 }
 
 const descriptions = new Map([
   ["assets/social/directory-card-v2.png", "Suede’s directory shows one dot per skill, colored by grade, for Claude Code, Codex and Cursor."],
-  ["assets/og-image-v2.png", "Suede Skills offers open-source agent skills for Claude Code and OpenAI Codex."],
+  ["assets/og-image-v2.png", "Suede Skills catalog with one square per skill, color-coded by specialty. Open-source agent skills for Claude Code and Codex."],
   ["assets/release-linter-preview.png", "Music Release Linter flags launch blockers in a Markdown report and a JSON file."],
   ["assets/rights-passport-preview.png", "Suede Rights Passport builds a transfer package with RIGHTS_PASSPORT.md and suede-intake.json."],
 ]);
