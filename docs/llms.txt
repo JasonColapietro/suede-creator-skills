@@ -345,6 +345,7 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
 
 ## Marketing and growth skills, run by the same agent that reviews the code
 
+- [Claude marketing skills](https://skills.suedeai.ai/marketing.html): the page for the `suede-marketing` plugin, with install commands, what to ask first and every marketing skill by job.
 - [Suede A/B Testing Skills](https://skills.suedeai.ai/skills/suede-ab-testing.html): Test so the result means something.
 - [Suede Ad Creative Skills](https://skills.suedeai.ai/skills/suede-ad-creative.html): Produce ad creative at volume.
 - [Suede Ads Skills](https://skills.suedeai.ai/skills/suede-ads.html): Run paid acquisition that pays back.

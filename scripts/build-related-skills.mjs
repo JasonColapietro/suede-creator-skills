@@ -5,8 +5,11 @@
 // 48 of them linked to no other skill page at all: a reader (or a crawler)
 // who landed on one could only go back up to the catalog. Each page now links
 // the pack skills its own SKILL.md names, then the skills whose SKILL.md names
-// it, then skills from the same catalog category, so every spoke links its
-// neighbours and the links follow the routing the skills already describe.
+// it. A page with fewer than MIN_RELATED of those is topped up from its own lane
+// in mcp/catalog.json, then its specialty. Skills that route to the same place go
+// first, then the ones with the fewest links. The lane keeps the topic close (an
+// SEO page links SEO pages) and the fewest-links order stops the first names in
+// the alphabet taking every slot.
 //
 // Pages that carry a hand-written <h2>Related skills</h2> keep it untouched.
 // Generated sections sit between related-skills markers and are rewritten in
@@ -34,6 +37,8 @@ const pick = (html, re) => (html.match(re) || [])[1] || "";
 export function loadSkills(root = repoRoot) {
   const sRoot = path.join(root, "skills");
   const pRoot = path.join(root, "docs", "skills");
+  const catalog = JSON.parse(fs.readFileSync(path.join(root, "mcp", "catalog.json"), "utf8"));
+  const placed = new Map(catalog.skills.map((k) => [k.name, k]));
   const skills = new Map();
   for (const name of fs.readdirSync(sRoot).sort()) {
     const skillMd = path.join(sRoot, name, "SKILL.md");
@@ -48,7 +53,8 @@ export function loadSkills(root = repoRoot) {
       html,
       label: pick(html, /<span class="h1-task">([\s\S]*?)<\/span>/).trim() || name,
       description: pick(html, /<meta name="description" content="([^"]*)"/).trim(),
-      category: pick(html, /<div class="eyebrow">[^<]*?&middot;\s*([^<]*?)\s*<\/div>/).trim(),
+      specialty: placed.get(name)?.specialty || "",
+      lane: placed.get(name)?.lane || "",
     });
   }
   return skills;
@@ -69,16 +75,27 @@ export function computeRelated(skills) {
   const names = new Set(skills.keys());
   const out = new Map();
   const mentioned = new Map([...skills].map(([n, s]) => [n, mentions(s.source, n, names)]));
-  for (const [name, s] of skills) {
+  const linked = new Map([...names].map((n) => [n, 0]));
+  for (const name of names) {
     const list = [...mentioned.get(name)];
-    const add = (n) => { if (n !== name && !list.includes(n)) list.push(n); };
     // Skills whose own SKILL.md routes to this one.
-    for (const [other, refs] of mentioned) if (refs.includes(name)) add(other);
-    // Top up from the same catalog category.
-    if (list.length < MIN_RELATED && s.category) {
-      for (const [other, o] of skills) if (o.category === s.category) add(other);
-    }
+    for (const [other, refs] of mentioned) if (other !== name && refs.includes(name) && !list.includes(other)) list.push(other);
     out.set(name, list.slice(0, MAX_RELATED));
+    for (const n of out.get(name)) linked.set(n, linked.get(n) + 1);
+  }
+  // Top up the short lists: own lane first, then own specialty, fewest links first.
+  for (const [name, s] of skills) {
+    const list = out.get(name);
+    if (list.length >= MIN_RELATED) continue;
+    const near = (o) => (o.specialty !== s.specialty ? 2 : o.lane === s.lane ? 0 : 1);
+    // Two skills that route to the same third one do neighbouring work.
+    const apart = (o) => (mentioned.get(o.name).some((n) => mentioned.get(name).includes(n)) ? 0 : 1);
+    const candidates = [...skills.values()].filter((o) => o.name !== name && !list.includes(o.name) && near(o) < 2)
+      .sort((x, y) => near(x) - near(y) || apart(x) - apart(y) || linked.get(x.name) - linked.get(y.name) || x.name.localeCompare(y.name));
+    for (const o of candidates.slice(0, MAX_RELATED - list.length)) {
+      list.push(o.name);
+      linked.set(o.name, linked.get(o.name) + 1);
+    }
   }
   return out;
 }
