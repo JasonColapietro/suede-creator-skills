@@ -24,6 +24,25 @@ test("every indexable skill page links at least two other skill pages", () => {
   assert.deepEqual(thin, [], `skill pages with fewer than two sibling links: ${thin.join(", ")}`);
 });
 
+// Skill pages recommend directory listings from their own copy. Those links are
+// written by hand, so nothing else would notice a listing that is renamed or
+// dropped, or an address that lost its final slash and now redirects.
+test("directory links in skill page copy point at built pages, at their final addresses", () => {
+  const linking = [];
+  for (const [name, s] of skills) {
+    const html = fs.readFileSync(s.page, "utf8");
+    const main = html.slice(html.indexOf("<main"), html.indexOf("</main>"));
+    const links = [...main.matchAll(/href="https:\/\/suedeai\.directory(\/[^"]+)"/g)].map((m) => m[1]);
+    if (links.length) linking.push(name);
+    assert.ok(links.length <= 3, `${name} links ${links.length} directory pages`);
+    for (const link of links) {
+      assert.match(link, /^\/[^?#]+\/$/, `${name} -> ${link}`);
+      assert.ok(fs.existsSync(path.join(repoRoot, "docs/directory", link, "index.html")), `${name} links missing listing ${link}`);
+    }
+  }
+  assert.ok(linking.length >= 18, `only ${linking.length} skill pages link a listing`);
+});
+
 test("related lists name only real skill pages, never the page itself, capped", () => {
   for (const [name, list] of computeRelated(skills)) {
     assert.ok(list.length <= MAX_RELATED, name);
