@@ -37,7 +37,6 @@
       "name": "suede-workflow-skills",
       "displayName": "Suede Workflow Skills",
       "description": "Public open-source workflow umbrella: SEO, AEO, and GEO audits, visibility grading, conversion copy and design, reference-site restyling, site alchemy, one-pass code review and A-F grade, any-repo CI ship gate, AI eval design, agent-team orchestration, launch and install packaging, app shipping, plus the artist campaign and rights tools.",
-      "publicInstall": "python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py --repo JasonColapietro/suede-creator-skills --path skills/suede-workflow-skills",
       "mcpServer": "suede_skills_mcp",
       "skills": [
         "android-app-factory",
@@ -76,7 +75,6 @@
       "name": "suede-creator-skills",
       "displayName": "Suede Skills",
       "description": "Public artist and creator skills: a full artist campaign builder, neutral sync review packaging, release linting, and a rights passport that audits ownership, splits, samples, and provenance before it packages the transfer.",
-      "publicInstall": "python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py --repo JasonColapietro/suede-creator-skills --path skills/suede-campaign-in-a-box skills/suede-sync-packaging skills/suede-release-linter skills/suede-rights-passport",
       "mcpServer": "suede_skills_mcp",
       "skills": [
         "suede-campaign-in-a-box",
@@ -405,7 +403,7 @@
     },
     {
       "name": "suede-clip-to-guide",
-      "area": "workflow",
+      "area": "marketing",
       "specialty": "craft",
       "lane": "Creative assets",
       "line": "Pull the strongest moment from a video and use it to send people to your full guide.",
