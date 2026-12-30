@@ -62,6 +62,18 @@ export function sourceRoute(skill, revision) {
   return null;
 }
 
+// A publisher can change a skill's license after the review. The listing then
+// states the current license with both dates, while the score and the saved
+// record keep describing the reviewed version.
+export function currentLicense(skill, revision) {
+  const config = inventory.repositories[skill.repo];
+  const next = config?.relicensed;
+  if (!next || revision !== config.revision || !next.skills.includes(skill.slug)) return null;
+  const {license, open_license, changed, commit, checked} = next;
+  return {license, open_license, relicensed: {previous_license: skill.license, changed, checked,
+    commit_url: 'https://github.com/' + skill.repo + '/commit/' + commit}};
+}
+
 // Keep the exact historical source in the report and avoid dead anchors in
 // reader-facing HTML. Only confirmed unavailable repository paths qualify.
 export function sourceLinks(repos) {

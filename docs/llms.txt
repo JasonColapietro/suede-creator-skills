@@ -268,7 +268,7 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
   - [Market Research skills](https://skills.suedeai.ai/directory/topics/market-research/): 15 listed skills.
   - [Press Releases and PR skills](https://skills.suedeai.ai/directory/topics/press-releases/): 6 listed skills.
   - [Newsletters skills](https://skills.suedeai.ai/directory/topics/newsletters/): 9 listed skills.
-- [Skills by cost and license](https://skills.suedeai.ai/directory/pricing/): free and open source (3,648), free skill, needs a service (339), non-commercial license (80), restricted license (27).
+- [Skills by cost and license](https://skills.suedeai.ai/directory/pricing/): free and open source (3,652), free skill, needs a service (339), non-commercial license (80), restricted license (23).
 - [Skills by capability](https://skills.suedeai.ai/directory/features/): 14 capability filters, including official publishers, MCP servers, API keys and no-setup skills.
 - [New agent skills](https://skills.suedeai.ai/directory/new/): 169 new listings and 158 updated in the 30 days through December 24, 2026; the global source snapshot remains October 22, 2026.
 - [Top 100 agent skills](https://skills.suedeai.ai/directory/top/): the highest Suede Skill Check scores among third-party skills.

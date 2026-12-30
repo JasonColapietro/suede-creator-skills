@@ -234,7 +234,7 @@
     "meta": "Document skills for Claude Code and Codex: read, create and edit Word, PDF, PowerPoint and Excel files, fill forms and convert formats.",
     "intro": "Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an agent the libraries and procedures to read, create and edit office documents that open cleanly in the apps people use.",
     "guide": [
-      "Check the license first. Some widely used document skills are published under proprietary terms that restrict copying, and their pages say so in place of install commands.",
+      "Check the license first. Anthropic's docx, pdf, pptx and xlsx skills have used the Apache 2.0 license since November 6, 2026 (checked December 30, 2026). When a skill's terms restrict copying, its page says so in place of install commands.",
       "Document skills rely on bundled scripts and Python or Node libraries; the scripts list on each page shows what will run.",
       "Ask the agent to open and check the file it produced. Skills that verify output catch formatting problems a text-only answer hides."
     ]

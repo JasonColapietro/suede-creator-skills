@@ -119,7 +119,7 @@ A Claude skill is a folder with a SKILL.md file that teaches Claude Code or anot
 
 ### Are the best Claude skills free?
 
-24 of the 25 skills in the table list an open license. Each listing shows its license and links to its source repository.
+Yes. All 25 skills in the table list an open license, and each links to its source repository. Some call outside services that need your own account.
 
 ### Do these skills work in Codex and Cursor too?
 
@@ -135,4 +135,4 @@ The directory re-reads its sources on each refresh and recomputes scores from th
 - Grades across those skills: 2,443 A, 1,524 B, 41 C and 0 D.
 - 35 skills share the highest score, 99 on the 0 to 99 scale.
 - The most installed listed skill is `find-skills` from vercel-labs/skills, with 4,924,489 installs recorded by the Vercel Skills CLI as of December 27, 2026.
-- 24 of the top 25 skills, one per repository, list an open license.
+- 25 of the top 25 skills, one per repository, list an open license.

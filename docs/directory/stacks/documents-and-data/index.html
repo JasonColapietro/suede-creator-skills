@@ -39,7 +39,7 @@
           }
         },
         "datePublished": "2026-11-02",
-        "dateModified": "2026-12-13",
+        "dateModified": "2026-12-30",
         "inLanguage": "en",
         "image": "https://skills.suedeai.ai/assets/social/directory-card-v2.png",
         "keywords": "document agent skills, docx skill, read long pdf skill, sql query agent skill, literature review skill, data skills claude code",
@@ -213,7 +213,7 @@
       <h1>Which agent skills should you stack for documents and data?</h1>
       <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Directory</a> <span class="crumb-sep" aria-hidden="true">/</span> <a href="../">Stacks</a> <span class="crumb-sep" aria-hidden="true">/</span> <span aria-current="page">Which agent skills should you stack for documents and data?</span></nav>
       <p class="byline muted">By <a href="https://suedeai.ai/founder" rel="author">Jason Colapietro</a>, Founder and CEO of Suede. Author of <cite>Stake Your Claim</cite>, <cite>Proof as Infrastructure</cite> and <cite>The Human Authenticity Layer</cite>, holder of the VoicePrint patent, and a builder of companies for two decades.</p>
-      <p class="dateline muted">Reviewed <time datetime="2026-12-13">December 13, 2026</time>. Scores and counts come from the directory snapshot of <time datetime="2026-10-22">October 22, 2026</time>.</p>
+      <p class="dateline muted">Reviewed <time datetime="2026-12-30">December 30, 2026</time>. Scores and counts come from the directory snapshot of <time datetime="2026-10-22">October 22, 2026</time>.</p>
       <aside class="suede-first" aria-label="Suede's skill for this task">
         <img src="../../../assets/suede-ai-logo-transparent.webp" alt="" width="40" height="40">
         <p class="kicker">The Suede skill that covers this task</p>
@@ -253,18 +253,19 @@
       </section>
       <section class="panel" aria-labelledby="install-the-stack">
         <h2 id="install-the-stack">Install the stack</h2>
-        <p>For Word documents, review the <a href="../../anthropics/skills/docx/">docx license and setup</a>, then follow <a href="https://github.com/anthropics/skills/blob/main/README.md" target="_blank" rel="noopener">Anthropic’s Claude Code instructions</a> to install the document-skills plugin. The five commands below cover the other skills.</p>
-        <div class="snippet"><pre><code class="language-bash">npx skills add https://github.com/tronghieu/agent-skills/tree/main/skills/deep-reader
+        <p>Each command adds one skill. Anthropic also ships docx with its pdf, pptx and xlsx skills as a Claude Code plugin; <a href="https://github.com/anthropics/skills/blob/main/README.md" target="_blank" rel="noopener">its README</a> gives those commands.</p>
+        <div class="snippet"><pre><code class="language-bash">npx skills add https://github.com/anthropics/skills/tree/main/skills/docx
+npx skills add https://github.com/tronghieu/agent-skills/tree/main/skills/deep-reader
 npx skills add https://github.com/google/skills/tree/main/skills/cloud/dbt-sf-to-bq-translator
 npx skills add https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/skills/literature-review
 npx skills add https://github.com/getsentry/skills/tree/main/skills/presentation-creator
 npx skills add https://github.com/sanjay3290/ai-skills/tree/main/skills/mssql</code></pre></div>
-        <p>The <a href="https://github.com/vercel-labs/skills" target="_blank" rel="noopener">skills CLI</a> works for Claude Code, Codex, Cursor and other agents, and each of these five listings explains how to copy the skill folder by hand.</p>
+        <p>The <a href="https://github.com/vercel-labs/skills" target="_blank" rel="noopener">skills CLI</a> works for Claude Code, Codex, Cursor and other agents, and each of these six listings explains how to copy the skill folder by hand.</p>
       </section>
       <section class="panel" aria-labelledby="what-to-check-before-you-install">
         <h2 id="what-to-check-before-you-install">What to check before you install</h2>
         <ul>
-          <li>Licenses: the directory records docx under a Proprietary license, so read its terms before you use it in a commercial product. deep-reader and literature-review are MIT; dbt-sf-to-bq-translator, presentation-creator and mssql are Apache-2.0.</li>
+          <li>Licenses: docx, dbt-sf-to-bq-translator, presentation-creator and mssql are Apache-2.0; deep-reader and literature-review are MIT. docx moved to Apache-2.0 on November 6, 2026 (checked December 30, 2026).</li>
           <li>Services: mssql needs connection details and credentials for each database. dbt-sf-to-bq-translator uses the BigQuery Translation Service. literature-review queries PubMed, arXiv and bioRxiv. A skill that connects to a database is one to read line by line before you give it a password.</li>
           <li>Read each SKILL.md before you enable it. The directory has not security scanned any skill.</li>
         </ul>
@@ -274,9 +275,9 @@ npx skills add https://github.com/sanjay3290/ai-skills/tree/main/skills/mssql</c
         <h3 id="is-there-a-spreadsheet-skill-in-this-stack">Is there a spreadsheet skill in this stack?</h3>
         <p>No. None of the six summaries covers spreadsheet files, and I would rather say so than pad the table. The route here is SQL in, document out: query with mssql, then write the result up with docx or presentation-creator. If you need to edit a workbook directly, look for a skill whose summary says so and read its SKILL.md first.</p>
         <h3 id="do-these-skills-work-in-codex-and-cursor">Do these skills work in Codex and Cursor?</h3>
-        <p>Yes. All six use the <a href="https://agentskills.io/" target="_blank" rel="noopener">Agent Skills</a> format, so the same folder works in Claude Code, Codex, Cursor and any other agent that reads a SKILL.md. Five of the six have a skills CLI command above. For docx, check the license and use the setup instructions that Anthropic publishes for Claude Code.</p>
-        <h3 id="why-is-docx-proprietary-when-the-rest-are-open">Why is docx proprietary when the rest are open?</h3>
-        <p>I cannot tell you the reason; I can tell you what the directory records. docx is listed under a Proprietary license and the other five under MIT or Apache-2.0. That does not make it unusable. It means you read the terms rather than assume them, especially if the documents you produce are sold or redistributed.</p>
+        <p>Yes. All six use the <a href="https://agentskills.io/" target="_blank" rel="noopener">Agent Skills</a> format, so the same folder works in Claude Code, Codex, Cursor and any other agent that reads a SKILL.md. Each has a skills CLI command above.</p>
+        <h3 id="is-docx-open-source-like-the-rest">Is docx open source like the rest?</h3>
+        <p>Yes. Anthropic <a href="https://github.com/anthropics/skills/commit/2c5958ecac7cee2b583967a2c4981d0f4a75c579" target="_blank" rel="noopener">moved docx to the Apache-2.0 license</a> on November 6, 2026 (checked December 30, 2026). Before that it had its own terms, which restricted copying. The other five use MIT or Apache-2.0.</p>
       </section>
       </div>
       <aside class="panel cta-placement" aria-labelledby="cta-guide-footer-agency" data-cta-placement="guide-footer" data-cta-variant="agency">
