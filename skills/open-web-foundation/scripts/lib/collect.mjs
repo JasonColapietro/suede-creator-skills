@@ -1,5 +1,5 @@
 import { existsSync, readFileSync, readdirSync, realpathSync, statSync } from "node:fs";
-import { join, sep } from "node:path";
+import { isAbsolute, join, relative, sep } from "node:path";
 import { gunzipSync } from "node:zlib";
 import { parseHtml, all, rawText, squash } from "./html.mjs";
 import { parseRobots, isAllowed } from "./robots.mjs";
@@ -61,9 +61,21 @@ export function dirTransport(dir) {
   return async (url) => {
     const path = decodeURIComponent(new URL(url).pathname);
     const base = join(root, path);
-    const found = [base, `${base}.html`, join(base, "index.html")].find((p) => (p === root || p.startsWith(root + sep)) && existsSync(p) && statSync(p).isFile());
+    let found, requested;
+    for (const candidate of [base, `${base}.html`, join(base, "index.html")]) {
+      if (candidate !== root && !candidate.startsWith(root + sep)) continue;
+      if (!existsSync(candidate)) continue;
+      const resolved = realpathSync(candidate);
+      const rel = relative(root, resolved);
+      if (isAbsolute(rel) || rel === ".." || rel.startsWith(".." + sep)) continue;
+      if (statSync(resolved).isFile()) {
+        found = resolved;
+        requested = candidate;
+        break;
+      }
+    }
     const type = found ? TYPES[found.split(".").pop().toLowerCase()] ?? "application/octet-stream" : "text/plain";
-    const at = found?.endsWith(`${sep}index.html`) && !path.endsWith("/") && !path.endsWith("index.html") ? `${url}/` : url;
+    const at = requested?.endsWith(`${sep}index.html`) && !path.endsWith("/") && !path.endsWith("index.html") ? `${url}/` : url;
     return { url: at, status: found ? 200 : 404, headers: new Headers({ "content-type": type }), hops: [], body: found ? readFileSync(found) : Buffer.alloc(0) };
   };
 }

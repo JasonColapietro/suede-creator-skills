@@ -1,15 +1,18 @@
 name: Skill scan coverage
 on:
+  # Generated directory reports can push the first skill past GitHub's
+  # 3,000-file path filter. Always run on PRs and on the landed revision.
   pull_request:
-    paths:
-      - "skills/**"
-      - ".github/workflows/skill-coverage.yml"
-      - "scripts/check-skill-coverage.py"
-      - "mcp/catalog.json"
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: skill-coverage-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   coverage:
@@ -20,11 +23,11 @@ jobs:
         with:
           persist-credentials: false
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
-      - name: Check out the published 0.20.1 comparison tree
+      - name: Check out the published 0.20.4 comparison tree
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-          ref: 79381c44865c0f343a5fddc6f6d1fb5770c57feb
+          ref: 05b5b1a10ae544d9f7e5c7091c89405b3c69263d
           path: comparison
           sparse-checkout: |
             skills

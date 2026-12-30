@@ -3,7 +3,7 @@
 
 library.py SITEMAP_URL --match /articles/ [--limit 2000] [--out library.json]
 """
-import argparse, collections, gzip, json, re, sys, time, urllib.error, urllib.request, urllib.robotparser
+import argparse, collections, gzip, io, json, re, sys, time, urllib.error, urllib.request, urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor
 from html import unescape
 from urllib.parse import urlparse
@@ -12,12 +12,38 @@ AGENT = "library-read"  # the name robots.txt rules are matched against
 UA = f"Mozilla/5.0 (compatible; {AGENT}/0.1)"
 
 
+MAX_BYTES = 6_000_000
+
+
+def origin(url):
+    try:
+        parsed = urlparse(url)
+        if (parsed.scheme not in ("http", "https") or not parsed.hostname
+                or parsed.username is not None or parsed.password is not None):
+            return None
+        port = parsed.port if parsed.port is not None else (443 if parsed.scheme == "https" else 80)
+        return parsed.scheme, parsed.hostname, port
+    except ValueError:
+        return None
+
+
+class SameOrigin(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if origin(req.full_url) != origin(newurl):
+            raise ValueError("redirect left the sitemap origin")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def get(url):
-    if urlparse(url).scheme not in ("http", "https"):  # sitemap entries are untrusted
-        raise ValueError("not an http(s) url")
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as r:
-        b = r.read(6_000_000)
-    return (gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b).decode("utf8", "ignore")
+    if not origin(url):
+        raise ValueError("expected an HTTP(S) URL without credentials")
+    request = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.build_opener(SameOrigin()).open(request, timeout=30) as r:
+        b = r.read(MAX_BYTES)
+    if b[:2] == b"\x1f\x8b":
+        with gzip.GzipFile(fileobj=io.BytesIO(b)) as stream:
+            b = stream.read(MAX_BYTES)
+    return b.decode("utf8", "ignore")
 
 
 def load_robots(origin):
@@ -32,16 +58,13 @@ def load_robots(origin):
     return robots
 
 
-def site(url):
-    return (urlparse(url).hostname or "").removeprefix("www.")
-
-
 def urls(sitemap, seen):
     if sitemap in seen or len(seen) > 60:
         return []
     seen.add(sitemap)
     xml = get(sitemap)
     locs = [unescape(u.strip()) for u in re.findall(r"<loc>(.*?)</loc>", xml, re.S)]
+    locs = [u for u in locs if origin(u) == origin(sitemap)]
     return [u for s in locs for u in urls(s, seen)] if "<sitemapindex" in xml else locs
 
 
@@ -65,17 +88,18 @@ def main():
     ap.add_argument("sitemap"); ap.add_argument("--match", default="/"); ap.add_argument("--limit", type=int, default=2000); ap.add_argument("--out", default="library.json")
     a = ap.parse_args()
     p = urlparse(a.sitemap)
-    if p.scheme not in ("http", "https"):
+    if not origin(a.sitemap):
         sys.exit("the sitemap must be an http(s) url")
     robots = load_robots(f"{p.scheme}://{p.netloc}")
     # robots.txt was read for this host only, so pages on other hosts are left out
-    found = [u for u in dict.fromkeys(urls(a.sitemap, set())) if a.match in u and site(u) == site(a.sitemap)]
+    found = [u for u in dict.fromkeys(urls(a.sitemap, set())) if a.match in u]
     todo = [u for u in found if robots.can_fetch(AGENT, u)][:a.limit]
     if not todo:
         sys.exit("no matching pages that robots.txt allows")
     with ThreadPoolExecutor(4) as pool:
         rows = list(pool.map(article, todo))
-    json.dump(rows, open(a.out, "w"), ensure_ascii=False, indent=1)
+    with open(a.out, "w", encoding="utf-8") as output:
+        json.dump(rows, output, ensure_ascii=False, indent=1)
     ok = [r for r in rows if "error" not in r]
     print(f"{len(found)} matching pages, {len(ok)} read, {len(rows) - len(ok)} failed")
     for k in ("clinical review line", "video", "references", "FAQ schema"):
