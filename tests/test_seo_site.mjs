@@ -51,6 +51,8 @@ try {
    const excess=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
    if(excess>0) failures.push({path,width,excess});
    if(path.startsWith('/skills/')) {
+    const commands=await commandIssues(page,'pre.install-code');
+    assert.deepEqual(commands,[],path+' at '+width+'px: '+commands.join(', '));
     const image=page.locator('.hero-grid > img');
     await image.evaluate(el=>el.decode());
     const dimensions=await image.evaluate(el=>['width','height'].map(key=>Number(el.getAttribute(key))));

@@ -112,3 +112,33 @@ test('version drift uses the last VERSION change on main, including changes merg
   write('skills/one/SKILL.md', 'local edit');
   assert.equal(versionReport(cwd).warn, true);
 });
+
+test('skill pages include both first-install steps in the copyable commands', async () => {
+  const { installerIssues, installIssues } = await import('../scripts/lib/pack-ship.mjs');
+  const page = fs.readFileSync('docs/skills/suede-pack-ship.html', 'utf8');
+  const installer = fs.readFileSync('docs/plugins.html', 'utf8');
+  assert.deepEqual(installIssues(page), []);
+  assert.deepEqual(installerIssues(installer), []);
+  assert.ok(installerIssues(installer.replace('codex plugin marketplace add', 'wrong')).length);
+  const setup = 'codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main';
+  for (const broken of [page.replace(setup, ''), page.replace('--ref main', '--ref wrong'),
+    page.replace('codex plugin add suede-skills@suede-codex', ''), page.replace('data-install-copy', 'disabled')]) {
+    assert.ok(installIssues(broken).length);
+  }
+});
+
+test('catalog release summary follows homepage entries and links to the full history', async () => {
+  const { syncCatalogLog } = await import('../scripts/lib/catalog-log.mjs');
+  const home = fs.readFileSync('docs/index.html', 'utf8');
+  const catalog = fs.readFileSync('docs/skills/index.html', 'utf8');
+  assert.ok(syncCatalogLog(home, catalog) === catalog, 'catalog summary is stale');
+  const changed = home.replace(/<h3 class="clog-title">[^<]*<\/h3>/, '<h3 class="clog-title">A new change</h3>');
+  assert.match(syncCatalogLog(changed, catalog), /<h3 class="clog-title">A new change<\/h3>/);
+  for (const stale of [catalog.replace(/class="clog-fresh">Version [^ ]+/, 'class="clog-fresh">Version 0.0.0'),
+    catalog.replace(/class="clog-date">[\d-]+/, 'class="clog-date">2000-01-01'),
+    catalog.replace(/class="clog-hash[^"]*" href="[^"]+"/, 'class="clog-hash" href="#wrong"'),
+    catalog.replace(/(<a id="hero-shiplog"[^>]*href=")[^"]+/, '$1#changelog')]) {
+    assert.ok(stale !== catalog, 'fixture must alter the catalog');
+    assert.ok(syncCatalogLog(home, stale) === catalog, 'stale release must be repaired');
+  }
+});

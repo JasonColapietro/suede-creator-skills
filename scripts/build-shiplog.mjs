@@ -28,6 +28,7 @@
 //   node scripts/build-shiplog.mjs            rewrite the stamp in place
 //   node scripts/build-shiplog.mjs --check    report drift, exit 1 if stale
 import fs from "node:fs";
+import { syncCatalogLog } from "./lib/catalog-log.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
@@ -198,6 +199,9 @@ if (status === "prepared") {
   );
 }
 
+// Use the final prepared base anchor as well as the title and detail.
+pages[1].text = syncCatalogLog(pages[0].text, pages[1].text);
+
 // 2. The commit-activity sparkline and its caption, on the homepage only. The
 //    aria-label restates the same series in words for screen readers, so it is
 //    regenerated from the same numbers instead of being left to hand-editing --
@@ -254,7 +258,7 @@ if (status === "prepared") {
 //    drift. Only the closing call to action is written per page.
 const SHIPLOG_TAIL = {
   "docs/index.html": "Jump to the full changelog.",
-  "docs/skills/index.html": "Jump to the changelog.",
+  "docs/skills/index.html": "Read the full changelog on the homepage.",
   "docs/guide.html": "Read the full changelog on the homepage."
 };
 

@@ -2,7 +2,8 @@
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { versionReport, currentReceipt, drift, homepageLinkIssues, inventoryIssues, repo } from './lib/pack-ship.mjs';
+import { syncCatalogLog } from './lib/catalog-log.mjs';
+import { installerIssues, installIssues, versionReport, currentReceipt, drift, homepageLinkIssues, inventoryIssues, repo } from './lib/pack-ship.mjs';
 
 const read = file => fs.readFileSync(file, 'utf8');
 const json = file => JSON.parse(read(file));
@@ -52,10 +53,17 @@ function registration() {
     for (const name of active) if (!names.includes(name)) issues.push('missing ' + label + ' entry ' + name);
     for (const name of names) if (!active.includes(name)) issues.push('retired ' + label + ' entry ' + name);
   }
-  const home = read('docs/index.html'), index = read('docs/skills/index.html').replaceAll('href="./', 'href="');
+  const home = read('docs/index.html'), catalogPage = read('docs/skills/index.html');
+  const index = catalogPage.replaceAll('href="./', 'href="');
+  issues.push(...installerIssues(read('docs/plugins.html')));
+  if (syncCatalogLog(home, catalogPage) !== catalogPage) {
+    issues.push('Catalog changelog differs from homepage. Run npm run build:shiplog.');
+  }
   issues.push(...homepageLinkIssues(home, active));
   for (const name of active) {
-    if (!fs.existsSync('docs/skills/' + name + '.html')) issues.push('missing page ' + name);
+    const file = 'docs/skills/' + name + '.html';
+    if (!fs.existsSync(file)) issues.push('missing page ' + name);
+    else issues.push(...installIssues(read(file)).map(issue => file + ': ' + issue));
     if (!home.includes('https://skills.suedeai.ai/skills/' + name + '.html"')) issues.push('missing homepage schema entry ' + name);
     if (!index.includes('href="' + name + '.html"')) issues.push('missing catalog link ' + name);
   }
@@ -98,6 +106,7 @@ function check() {
 }
 
 function prepare() {
+  build('build:shiplog');
   requireRegistration();
   checkRelease();
   for (const task of ['sync:collectors','build:lines','build:cards','build:skills-sh','build:related']) build(task);

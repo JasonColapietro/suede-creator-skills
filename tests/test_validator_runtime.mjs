@@ -986,6 +986,11 @@ test("build-shiplog propagates one changelog edit to every ship-log card", compl
     assert.ok(card, `${relative} must still carry a ship-log card`);
     assert.match(card, new RegExp(`class="hero-shiplog-top">Prepared Sep 4 <b>&middot; base ${expectedBase}</b>`));
     assert.match(card, new RegExp(`class="hero-shiplog-title">${newTitle}<`));
+    if (relative === "docs/skills/index.html") {
+      assert.match(text, /class="clog-fresh">Version \S+ prepared 2026-09-04</);
+      assert.ok(text.includes(`<h3 class="clog-title">${newTitle}</h3>`));
+      assert.ok(text.includes(`>base ${expectedBase}</a>`));
+    }
     // The spoken name has to CONTAIN what the card shows, or a screen reader is
     // told a different story than the page tells, which is what Lighthouse
     // reports as `label-content-name-mismatch`. The stamp, the title and the

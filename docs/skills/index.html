@@ -372,6 +372,7 @@
     .clog-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; margin-top: 8px; align-items: start; }
     .clog-rail { position: sticky; top: 96px; }
     .clog-rail .section-sub { margin-bottom: 20px; }
+    .clog-rail .clog-more { display: block; width: fit-content; }
     .clog-fresh {
       display: inline-flex; align-items: center; gap: 8px;
       font-family: var(--mono); font-size: 12.5px; color: var(--gold);
@@ -1250,341 +1251,69 @@
   </section>
 
   <section class="shell" id="changelog" aria-labelledby="changelog-headline">
-    <a id="hero-shiplog" data-status="released" href="#changelog" aria-label="Ship log. Released Dec 29 &middot; 5916b19 Catch stale sitemap dates and clipped install commands 915 commits &middot; 32 weeks &middot; read the full ship log -&gt;. Jump to the changelog.">
+    <a id="hero-shiplog" data-status="released" href="../#changelog" aria-label="Ship log. Released Dec 29 &middot; 5916b19 Catch stale sitemap dates and clipped install commands 918 commits &middot; 32 weeks &middot; read the full ship log -&gt;. Read the full changelog on the homepage.">
       <span class="hero-spark" aria-hidden="true">
-        <span style="height:6%"></span>
+        <span style="height:5%"></span>
         <span style="height:0%"></span>
         <span style="height:1%"></span>
         <span style="height:2%"></span>
-        <span style="height:73%"></span>
+        <span style="height:71%"></span>
+        <span style="height:27%"></span>
+        <span style="height:34%"></span>
+        <span style="height:29%"></span>
+        <span style="height:37%"></span>
+        <span style="height:20%"></span>
+        <span style="height:20%"></span>
+        <span style="height:43%"></span>
         <span style="height:28%"></span>
-        <span style="height:36%"></span>
-        <span style="height:30%"></span>
-        <span style="height:38%"></span>
-        <span style="height:21%"></span>
-        <span style="height:21%"></span>
-        <span style="height:44%"></span>
-        <span style="height:29%"></span>
-        <span style="height:29%"></span>
+        <span style="height:28%"></span>
         <span style="height:13%"></span>
-        <span style="height:41%"></span>
-        <span style="height:21%"></span>
+        <span style="height:40%"></span>
+        <span style="height:20%"></span>
         <span style="height:3%"></span>
         <span style="height:0%"></span>
-        <span style="height:16%"></span>
+        <span style="height:15%"></span>
         <span style="height:8%"></span>
-        <span style="height:61%"></span>
-        <span style="height:53%"></span>
-        <span style="height:40%"></span>
-        <span style="height:41%"></span>
-        <span style="height:17%"></span>
-        <span style="height:41%"></span>
-        <span style="height:68%"></span>
-        <span style="height:43%"></span>
+        <span style="height:59%"></span>
+        <span style="height:52%"></span>
         <span style="height:39%"></span>
-        <span style="height:53%"></span>
+        <span style="height:40%"></span>
+        <span style="height:16%"></span>
+        <span style="height:40%"></span>
+        <span style="height:66%"></span>
+        <span style="height:42%"></span>
+        <span style="height:38%"></span>
+        <span style="height:52%"></span>
         <span style="height:100%"></span>
       </span>
       <span class="hero-shiplog-text">
         <span class="hero-shiplog-top">Released Dec 29 <b>&middot; 5916b19</b></span>
         <span class="hero-shiplog-title">Catch stale sitemap dates and clipped install commands</span>
-        <span class="hero-shiplog-more">915 commits &middot; 32 weeks &middot; read the full ship log -&gt;</span>
+        <span class="hero-shiplog-more">918 commits &middot; 32 weeks &middot; read the full ship log -&gt;</span>
       </span>
     </a>
     <div class="clog-grid">
       <div class="clog-rail reveal">
-        <h2 id="changelog-headline">Changelog. Straight from main.</h2>
-        <p class="section-sub">Every entry is a real commit: what changed, when it landed, and the hash that proves it. No "various improvements."</p>
-        <p class="clog-fresh">Version 0.18.0 released 2026-09-06</p>
-        <a class="clog-more" href="https://github.com/JasonColapietro/suede-creator-skills/commits/main" target="_blank" rel="noopener">Full history on GitHub -&gt;</a>
+        <h2 id="changelog-headline">Latest changes</h2>
+        <p class="section-sub">See the three most recent updates to Suede Skills.</p>
+        <p class="clog-fresh">Version 0.20.3 released 2026-12-29</p>
+        <a class="clog-more" href="../#changelog">View the full changelog &rarr;</a>
       </div>
       <ol class="clog reveal">
         <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-09-06</span>
-            <span class="clog-tag">New skills</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/317f6d5" target="_blank" rel="noopener" aria-label="View commit 317f6d5 on GitHub">317f6d5</a>
-          </p>
-          <h3>Google Play delivery and cross-surface parity join the pack</h3>
-          <p class="clog-detail">Version 0.18.0 adds two skills. <code>suede-play-release</code> takes an Android build from credential preflight through AAB upload, track promotion, and a staged rollout, then reads back from the Play Developer API what production is actually serving. <code>suede-parity-contract</code> generates a machine-readable contract from one surface's live constants and makes every other surface assert against it, so a threshold that drifts between web, iOS, and Android fails a test instead of reaching a user. Both ship in the full plugin; the pack now counts 76 skills.</p>
+          <p class="clog-meta"><span class="clog-date">2026-12-29</span><span class="clog-tag">Pack Ship</span><a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/5916b19fc8be3d612ce6751e8581e42b4f71f2f1" target="_blank" rel="noopener" aria-label="View commit 5916b19 on GitHub">5916b19</a></p>
+          <h3 class="clog-title">Catch stale sitemap dates and clipped install commands</h3>
+          <p class="clog-detail">Version 0.20.3 landed on main for Claude Code and Codex. Pack Ship checks directory dates and previews install commands down to 320 pixels. All seven installer tabs wrap long commands. CI warns when tests are skipped or run twice.</p>
         </li>
         <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-09-05</span>
-            <span class="clog-tag clog-tag--fix">Fix</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/d8ba14d" target="_blank" rel="noopener" aria-label="View commit d8ba14d on GitHub">d8ba14d</a>
-          </p>
-          <h3>The marketplace loads again, and the 74 skills pass an audit</h3>
-          <p class="clog-detail">Version 0.17.0 fixes the plugin manifests so the four marketplace entries load in Claude Code 2.1: the full pack is a strict manifest, the three subsets root at <code>skills/</code>, and the Graph Flo XR agent profiles ship inside their skill folder. A read-through of the 74 skills repaired 19 defects, among them two truncated Codex descriptions, two stale Suede Ship Gate names, a dead slash-tool reference, an advisory-gate contradiction, two <code>NOT FOR</code> clauses the validator could not see, and nine catalog descriptions resynced to their skills. <code>DISTRIBUTION.md</code> records where the pack is listed and where it is not, the homepage proof tape says 74 and is now guarded, and a vendorable <code>frontend-design-review</code> copy gives single-skill directories a stable link.</p>
+          <p class="clog-meta"><span class="clog-date">2026-12-29</span><span class="clog-tag">Plugin update</span><a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/b2a5d97e0b77d71680b511c1612461ff6bf07800" target="_blank" rel="noopener" aria-label="View commit b2a5d97 on GitHub">b2a5d97</a></p>
+          <h3 class="clog-title">Get Upskill and Pack Ship in your plugin update</h3>
+          <p class="clog-detail">Version 0.20.2 landed on main for Claude Code and Codex. Update the plugin to get all 86 skills. Upskill finds recurring corrections in a project. Pack Ship now warns when skill files change without a plugin version bump, so maintainers can catch missed updates before users do.</p>
         </li>
         <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-26</span>
-            <span class="clog-tag">Design</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/ae08836" target="_blank" rel="noopener" aria-label="View commit ae08836 on GitHub">ae08836</a>
-          </p>
-          <h3>Both design skills get a vetted component source</h3>
-          <p class="clog-detail">Version 0.16.0 gives <code>suede-design</code> and <code>johnny-suede-design</code> one vetted UI component-source reference each, listing only sources that cleared a live load, a license read, and a threat-reputation scan, each pinned to its source repository. A seven-check adoption checklist governs every import, one evaluated source is held as not-yet-vetted with its promotion conditions stated, and the reference loads only during component imports.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-21</span>
-            <span class="clog-tag">Orchestration</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/d8a6ae8" target="_blank" rel="noopener" aria-label="View commit d8a6ae8 on GitHub">d8a6ae8</a>
-          </p>
-          <h3>Graph search replaces the fixed shipping DAG</h3>
-          <p class="clog-detail">Version 0.15.0 replaces <code>suede-graph-flo-xr</code>'s fixed single-plan DAG with a bounded Graph-of-Thoughts search. It generates competing plans, scores and prunes them, adversarially refutes and improves survivors, aggregates compatible lanes, then builds, reviews, and gates only the selected plan. Light, standard, and deep stop at 55, 110, and 200 total agent calls. Production access remains read-only; the skill never deploys.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag">MCP</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/1e2d70e" target="_blank" rel="noopener" aria-label="View commit 1e2d70e on GitHub">1e2d70e</a>
-          </p>
-          <h3>Six specialities, and an MCP that navigates them</h3>
-          <p class="clog-detail">Version 0.14.0 splits the lopsided specialty and gives the MCP a way through the whole pack. The five-way cut shipped hours earlier left <em>Convert &amp; earn</em> at 23 while every other bucket sat between 9 and 15, so it splits on its real seam: Demand channels 8 and Revenue &amp; retention 15, alongside Ship 13, Craft 9, Get found 12, and Strategy &amp; rights 14. Largest bucket 23 to 15. The MCP could previously only be pointed at the three bundle areas; it now ships <code>list_suede_specialties</code> and a <code>suede://specialties</code> resource so a client picks a group before asking for skills, accepts <code>--profile</code> for any one specialty, and advertises only the specialities a given profile can serve. Closes a real hole on the way: <code>amazon-returns-recovery</code> and <code>subscription-recovery</code> sat in the catalog and on the site behind no registered server, unreachable by any MCP client. <code>consumer</code> was a valid profile that <code>.mcp.json</code> did not register.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag clog-tag--fix">Rework</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/67c4c7f" target="_blank" rel="noopener" aria-label="View commit 67c4c7f on GitHub">67c4c7f</a>
-          </p>
-          <h3>The pack gets five specialities</h3>
-          <p class="clog-detail">Version 0.13.0 re-cuts how the pack is browsed. The 73 skills were grouped four ways by <code>area</code> (marketing 41, workflow 25, creator 5, consumer 2) and separately eight ways on the catalog page, with two more inconsistent cuts on the homepage. Marketing was a 41-name wall in every one of them. There are now five specialities, each with named sub-lanes: Ship 13, Craft 9, Get found 12, Convert &amp; earn 23, Strategy &amp; rights 14. The largest bucket goes 41 to 23. <code>area</code> is deliberately unchanged. It still decides which plugin bundle and MCP profile ships a skill, so nothing moved between install surfaces. <code>list_suede_skills</code> and <code>search_suede_skills</code> take a <code>specialty</code> filter, and the per-specialty counts on all three site surfaces are generated guards, not hand-typed numbers.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag clog-tag--guard">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/687d7b9" target="_blank" rel="noopener" aria-label="View commit 687d7b9 on GitHub">687d7b9</a>
-          </p>
-          <h3>Every page in the estate shares one mobile nav</h3>
-          <p class="clog-detail">The last page still carrying its own navigation markup moves onto the shared no-JS-safe <code>&lt;details&gt;</code> disclosure, and a drift guard now covers all 101 pages, so a page added later cannot ship a nav that behaves differently from the rest of the estate.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag clog-tag--guard">Perf</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/51bcfd0" target="_blank" rel="noopener" aria-label="View commit 51bcfd0 on GitHub">51bcfd0</a>
-          </p>
-          <h3>Interior pages stop re-downloading their stylesheet</h3>
-          <p class="clog-detail">The interior-page CSS was inlined into every page, so a reader moving between skill pages paid for the same bytes on every navigation. It is now one extracted stylesheet the browser caches once and reuses across the estate.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag clog-tag--guard">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/f7ca90b" target="_blank" rel="noopener" aria-label="View commit f7ca90b on GitHub">f7ca90b</a>
-          </p>
-          <h3>All 73 skill pages get the same install block</h3>
-          <p class="clog-detail">Install instructions differed page to page in wording and placement. Every skill page now carries an identical install block with a copy button, so the path from reading a skill to running it is the same everywhere.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag clog-tag--guard">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/86f7c99" target="_blank" rel="noopener" aria-label="View commit 86f7c99 on GitHub">86f7c99</a>
-          </p>
-          <h3>The estate gets a display face and a truth sweep</h3>
-          <p class="clog-detail">Fraunces lands as the display face, the hero gains contrast, and every stated pack figure is re-measured against the real count after the pack moved 71 to 73 — the growth had left stale numbers on pages the existing guards did not cover. Ships with a set of mobile P0 fixes found in the same pass.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-15</span>
-            <span class="clog-tag">Rework</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/1163506" target="_blank" rel="noopener" aria-label="View commit 1163506 on GitHub">1163506</a>
-          </p>
-          <h3>The entire skill pack gets its first major redesign</h3>
-          <p class="clog-detail">Version 0.12.0 gives all 73 skills clearer routing, 1,149 fewer hot-path instruction lines, progressive-disclosure references, and bounded orchestration. The portable <code>SKILL.md</code> format gives Grok and other skills-compatible agents a leaner signal without changing Claude Code, Codex, or MCP installs.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-10</span>
-            <span class="clog-tag clog-tag--fix">MCP</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/a49a998" target="_blank" rel="noopener" aria-label="View commit a49a998 on GitHub">a49a998</a>
-          </p>
-          <h3>Skill search stops needing your exact wording</h3>
-          <p class="clog-detail">A shared four-character stem now counts toward a match in <code>search_suede_skills</code>, and a stopword list replaces the length floor that dropped <code>ai</code> and <code>qa</code>. A 15-case routing eval runs in CI.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-09</span>
-            <span class="clog-tag clog-tag--fix">MCP</span>
-          <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/15de94d" target="_blank" rel="noopener" aria-label="View commit 15de94d on GitHub">15de94d</a>
-          </p>
-          <h3>41 skills come out from behind the MCP</h3>
-          <p class="clog-detail">Version 0.11.0 gives the marketing and consumer lanes a profile that can reach them. Adds a <code>suede_marketing_mcp</code> registration, a <code>search_suede_skills</code> tool that ranks skills against a task description, and <code>includeBody</code> on <code>get_suede_skill</code>.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-04</span>
-            <span class="clog-tag">New skill</span>
-          </p>
-          <h3>The shipping DAG gets a copy twin</h3>
-          <p class="clog-detail"><code>suede-ship-copy</code> runs the same graph over a piece of writing: five blind research lenses, an audit that opens every agent-generated claim against its source, three independent angles, one message per section, adversarial review, and a deslop pass. Facts you supply yourself are given and never audited. The pack moves 69 -&gt; 70.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-04</span>
-            <span class="clog-tag">New skill</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/a086a81" target="_blank" rel="noopener" aria-label="View commit a086a81 on GitHub">a086a81</a>
-          </p>
-          <h3>Instagram growth gets an evidence system</h3>
-          <p class="clog-detail">Version 0.10.0 adds <code>suede-instagram-growth</code>: authorized account audits, attention-versus-conversion mapping, Reels, carousels, Stories, experiment cards, and an approval-gated daily loop. The pack moves 68 -&gt; 70 and the marketing lane moves 38 -&gt; 39.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-04</span>
-            <span class="clog-tag clog-tag--fix">Route fix</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/831214b" target="_blank" rel="noopener" aria-label="View commit 831214b on GitHub">831214b</a>
-          </p>
-          <h3>Shipping and CI stop sharing one name</h3>
-          <p class="clog-detail"><code>suede-ci-gate</code> now unambiguously owns CI and branch protection, while <code>suede-graph-flo-xr</code> owns the full shipping DAG. Public catalog, install, routing, documentation, and sitemap references match.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-03</span>
-            <span class="clog-tag">New skill</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/e51c635" target="_blank" rel="noopener" aria-label="View commit e51c635 on GitHub">e51c635</a>
-          </p>
-          <h3>The canonical shipping DAG joins the pack</h3>
-          <p class="clog-detail"><code>suede-graph-flo-xr</code> adds scout, multi-lens research, gap criticism, collision-free lanes, parallel build, dual review, adversarial refutation, integration gates, and release verification. The pack moves 67 -&gt; 68.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-01</span>
-            <span class="clog-tag clog-tag--fix">Fix</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/67a2b51" target="_blank" rel="noopener" aria-label="View commit 67a2b51 on GitHub">67a2b51</a>
-          </p>
-          <h3>Reserved MCP metadata no longer breaks startup</h3>
-          <p class="clog-detail">Version 0.9.2 accepts the protocol-reserved <code>_meta</code> object sent by current Codex clients while continuing to reject unrelated parameters. Both Suede MCP profiles now complete discovery.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-01</span>
-            <span class="clog-tag clog-tag--fix">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/f7cd12e" target="_blank" rel="noopener" aria-label="View commit f7cd12e on GitHub">f7cd12e</a>
-          </p>
-          <h3>The thirty-eight marketing skills stop being invisible</h3>
-          <p class="clog-detail">The marketing and growth lane opened inside the gold install band instead of the catalog, rendering gold on gold at a contrast ratio of 1.0. The same thirty-eight were missing from <code>llms.txt</code> and their plugin was advertised nowhere. Counts on this page still read 28. Every fix ships with a validator guard.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-01</span>
-            <span class="clog-tag clog-tag--guard">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/8e30eca" target="_blank" rel="noopener" aria-label="View commit 8e30eca on GitHub">8e30eca</a>
-          </p>
-          <h3>Seventy-two pages become keyboard passable</h3>
-          <p class="clog-detail">All 68 skill pages plus the catalog, install, copy bank and both blog pages now ship a skip link targeting a focusable <code>&lt;main&gt;</code>, per WCAG 2.4.1. Four homepage labels also stopped using the fill-only red as text, clearing 4.5:1 against every composited background.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-28</span>
-            <span class="clog-tag clog-tag--fix">Rework</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/189ae51" target="_blank" rel="noopener" aria-label="View commit 189ae51 on GitHub">189ae51</a>
-          </p>
-          <h3>The marketing stack becomes Suede-native</h3>
-          <p class="clog-detail">Version 0.9.1 rewrites thirty-eight marketing and growth skills around Suede contracts, evidence and authority boundaries, interruption-safe state, deterministic routing, and aligned metadata, evals, references, and docs.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-27</span>
-            <span class="clog-tag">New skill</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/f0c3751" target="_blank" rel="noopener" aria-label="View commit f0c3751 on GitHub">f0c3751</a>
-          </p>
-          <h3>The anti-slop pass joins the pack</h3>
-          <p class="clog-detail">suede-deslop strips AI writing patterns from finished prose: a merged kill list, structure fixes, active voice, varied rhythm, and a 50-point score gate. The pack goes 28 -&gt; 29.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-27</span>
-            <span class="clog-tag clog-tag--fix">Fix</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/6cc4e3f" target="_blank" rel="noopener" aria-label="View commit 6cc4e3f on GitHub">6cc4e3f</a>
-          </p>
-          <h3>Fleet runs survive a sleeping Mac</h3>
-          <p class="clog-detail">suede-codex-fleet now spawns every worker under caffeinate -i: the machine holds awake for exactly as long as workers run, releases the moment the fleet drains, and the slept-mid-run failure signature gets its own troubleshooting entry.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-25</span>
-            <span class="clog-tag">New skill</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/7cc263a" target="_blank" rel="noopener" aria-label="View commit 7cc263a on GitHub">7cc263a</a>
-          </p>
-          <h3>Full Send joins the public pack</h3>
-          <p class="clog-detail">Version 0.7.0 adds the outcome router, one honest Codex marketplace entry, Codex-native plugin metadata, workflow MCP discovery, deterministic triggers, and synchronized full-pack docs.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-20</span>
-            <span class="clog-tag clog-tag--guard">Guard</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/aeaa416" target="_blank" rel="noopener" aria-label="View commit aeaa416 on GitHub">aeaa416</a>
-          </p>
-          <h3>The validator now polices what the public copy is allowed to say</h3>
-          <p class="clog-detail">Reserved internal names can never appear in a public file again: every public text file is scanned against hashed sequences, so a slip fails the build instead of shipping.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-19</span>
-            <span class="clog-tag clog-tag--guard">Guard</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/7be1d7c" target="_blank" rel="noopener" aria-label="View commit 7be1d7c on GitHub">7be1d7c</a>
-          </p>
-          <h3>Plugin packaging gets a semver contract</h3>
-          <p class="clog-detail">The packaged plugin must version like it means it. Tests cover shallow and versioned installs, and <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/e1adeff" target="_blank" rel="noopener">e1adeff</a> makes packaged-plugin history validate safely on the same day.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-19</span>
-            <span class="clog-tag">Quality</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/678f796" target="_blank" rel="noopener" aria-label="View commit 678f796 on GitHub">678f796</a>
-          </p>
-          <h3>The creator lane gets industry-benchmark upgrades</h3>
-          <p class="clog-detail">Rights Passport, MCP lifecycle, deterministic routing, and immutable CI, validated against current main and passed through an independent adversarial review.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-19</span>
-            <span class="clog-tag clog-tag--guard">Guard</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/406a1d5" target="_blank" rel="noopener" aria-label="View commit 406a1d5 on GitHub">406a1d5</a>
-          </p>
-          <h3>The changelog audits itself</h3>
-          <p class="clog-detail">The build fails if a cited hash doesn't resolve to a real commit, entries fall out of date order, or the versioned release pill disagrees with the release entry. This page can't quietly lie.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-19</span>
-            <span class="clog-tag">New skills</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/6acc19f" target="_blank" rel="noopener" aria-label="View commit 6acc19f on GitHub">6acc19f</a>
-          </p>
-          <h3>Android lane opens: android-app-factory + suede-recommend-next-action</h3>
-          <p class="clog-detail">One prompt to a Play-Store-ready Kotlin/Compose build, plus a skill that reads repo state and names the single next move. The pack goes 25 -&gt; 27.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-18</span>
-            <span class="clog-tag clog-tag--fix">Fix</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/df4c925" target="_blank" rel="noopener" aria-label="View commit df4c925 on GitHub">df4c925</a>
-          </p>
-          <h3>MCP server finds its skills from any install path</h3>
-          <p class="clog-detail"><code>suede_creator_mcp</code> now resolves its catalog through <code>CLAUDE_PLUGIN_ROOT</code> instead of assuming a fixed layout, so marketplace-cache installs stop coming up empty.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-13</span>
-            <span class="clog-tag">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/7cdb9df" target="_blank" rel="noopener" aria-label="View commit 7cdb9df on GitHub">7cdb9df</a>
-          </p>
-          <h3>Homepage v2: the hero terminal rotates all six lanes</h3>
-          <p class="clog-detail">Ten commits in one sitting: a live sample session that cycles disciplines, a lane index, and copy with an actual hook.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-12</span>
-            <span class="clog-tag">New skills</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/a2db2a8" target="_blank" rel="noopener" aria-label="View commit a2db2a8 on GitHub">a2db2a8</a>
-          </p>
-          <h3>Consumer-recovery lane: the negotiator points at your bills</h3>
-          <p class="clog-detail">amazon-returns-recovery runs fee discovery and live-chat disputes; subscription-recovery generalizes it to any recurring charge.</p>
+          <p class="clog-meta"><span class="clog-date">2026-12-28</span><span class="clog-tag">SEO audit</span><a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/79381c44865c0f343a5fddc6f6d1fb5770c57feb" target="_blank" rel="noopener" aria-label="View commit 79381c4 on GitHub">79381c4</a></p>
+          <h3 class="clog-title">Compare sitemap coverage and Maps visibility offline</h3>
+          <p class="clog-detail">Version 0.20.1 added offline comparisons to Suede SEO Audit. Match sitemap entries to saved HTML and see which locations entered or left the top three in Maps. Both checks work with your exports and show where evidence is missing.</p>
         </li>
       </ol>
     </div>
