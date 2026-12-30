@@ -20,6 +20,7 @@ import { fileURLToPath } from "node:url";
 import { completeCard } from "./social-card.mjs";
 import { build as buildDirectory, completeEntity, injectAgentView, OLD, NEW } from "./build-directory-site.mjs";
 import { copySignupScript, skillsForm, withEmailCapture } from "./email-capture.mjs";
+import { copyVisitScript, withVisitCount } from "./visit-count.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const TEXT = new Set([".html", ".xml", ".txt", ".json", ".js", ".svg"]);
@@ -165,7 +166,7 @@ function copySkills(src, dest, relBase, positions, lastmods) {
     if (TEXT.has(ext)) {
       const content = skillsText(fs.readFileSync(s, "utf8"), ext, `${OLD}/${rel}`);
       fs.writeFileSync(d, ext === ".html" && !rel.startsWith("assets/")
-        ? withEmailCapture(enrichStructuredData(styleSkillsPage(content, positions.get(rel)), `${OLD}/${rel}`, lastmods), "skills.suedeai.ai", skillsForm(rel))
+        ? withVisitCount(withEmailCapture(enrichStructuredData(styleSkillsPage(content, positions.get(rel)), `${OLD}/${rel}`, lastmods), "skills.suedeai.ai", skillsForm(rel)))
         : content);
     }
     else fs.copyFileSync(s, d);
@@ -229,6 +230,7 @@ export function buildSkills(out, root = ROOT) {
   fs.mkdirSync(out, { recursive: true });
   copySkills(path.join(root, "docs"), out, "", catalogPositions(root), sitemapLastmods(fs.readFileSync(path.join(root, "docs/sitemap.xml"), "utf8")));
   copySignupScript(out);
+  copyVisitScript(out);
   checkSkillPages(out, packSkills(root));
 }
 
