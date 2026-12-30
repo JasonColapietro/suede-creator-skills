@@ -357,6 +357,7 @@ test("the plugin install blocks are the terminal form, joined so both lines run"
     const labels = [...pageHtml(`directory/anthropics/skills/${name}`).matchAll(/<div class="snippet-head"><span>([^<]*)<\/span>[\s\S]*?<pre[^>]*>([\s\S]*?)<\/pre>/g)].filter((m) => m[2].includes("claude plugin ")).map((m) => m[1]);
     assert.deepEqual(labels, ["Terminal"], `${name}: a terminal command is labelled Terminal`);
   }
+  assert.equal(block("directory/anthropics/skills", "marketplace add"), block("directory/anthropics/skills/docx", "marketplace add"), "the collection page shows the command its text refers to");
   const entry = pageHtml("directory/plugins").match(/<article class="kind-entry" id="anthropic-agent-skills">[\s\S]*?<\/article>/)[0];
   assert.match(decode(entry), /claude plugin marketplace add anthropics\/skills &&\n  claude plugin install document-skills@anthropic-agent-skills/, "the marketplace is added before its plugin is installed");
   assert.equal(block("directory/guides/install-agent-skills", "marketplace add").trim(), "claude plugin marketplace add anthropics/claude-plugins-community &&\n  claude plugin install plugin-name@claude-community");
