@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import './test_related_listings.mjs';
 import { search, fetchIndex, main } from '../directory/suede-directory/scripts/search.mjs';
 import { comparisonPairs, badgeHubStats } from '../scripts/directory/growth.mjs';
 
