@@ -118,6 +118,7 @@ function prepare() {
   checkRelease();
   for (const task of ['sync:collectors','build:lines','build:cards','build:skills-sh','build:related']) build(task);
   run('node','scripts/sync-first-party-public.mjs');
+  run('node','scripts/build-marketing-page.mjs');
   run('node', 'scripts/build-readme-art.mjs');
   // The fixer can flag stale generated book pages before the book is rebuilt.
   const result = spawnSync('npm', ['run','fix:counts'], {stdio:'inherit'});
