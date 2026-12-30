@@ -20,6 +20,7 @@ import { fileURLToPath } from "node:url";
 import { completeCard } from "./social-card.mjs";
 import { build as buildDirectory, completeEntity, injectAgentView, OLD, NEW } from "./build-directory-site.mjs";
 import { copySignupScript, skillsForm, withEmailCapture } from "./email-capture.mjs";
+import { copyVisitScript, withVisitCount } from "./visit-count.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const TEXT = new Set([".html", ".xml", ".txt", ".json", ".js", ".svg"]);
@@ -141,12 +142,26 @@ export function enrichStructuredData(html, pageUrl, lastmods) {
   return html.replace("</head>", `<script type="application/ld+json">\n${JSON.stringify(crumbs, null, 2)}\n</script>\n</head>`);
 }
 
+// Every skill page ends with copyable install commands. The first hero button goes
+// there, so installing never starts with a trip off the page. Other hero buttons
+// stay as secondary ones, and the install page is still in the nav and in the block.
+export function leadWithInstall(html) {
+  if (!html.includes('id="install-block-title"')) return html;
+  return html.replace(/(<p class="lead">[\s\S]*?<\/p>\s*<p>)([\s\S]*?)(?=<\/p>)/, (all, before, buttons) => {
+    const rest = [...buttons.matchAll(/<a class="button(?: secondary)?" href="([^"]+)">([\s\S]*?)<\/a>/g)].filter(([, href]) => href !== "../plugins.html");
+    if (!rest.length) return all;
+    return before + ['<a class="button" href="#install-block-title">Install this skill</a>',
+      ...rest.map(([, href, label]) => `<a class="button secondary" href="${href}">${label}</a>`)].join(" ");
+  });
+}
+
 function styleSkillsPage(html, position) {
   if (!/<h1\b/.test(html) || html.includes('class="shell directory"')) return html;
   const style = name => '<link rel="stylesheet" href="/assets/' + name + '.css">';
   const links = (position ? style("pack-masthead") + "\n" : "") + style("skills-theme");
   html = html.replace("</head>", links + "\n</head>").replaceAll("fonts/fraunces-var.woff2", "fonts/geist-var-latin.woff2");
   if (!position) return html;
+  html = leadWithInstall(html);
   // Two illustrated skills already have a two-column hero. Keep their art.
   if (html.includes('<div class="hero-grid">')) return html.replace('</main>', position + '\n</main>');
   return html.replace(/(<main\b[^>]*>\s*)(<div class="eyebrow">[\s\S]*?<p class="lead">[\s\S]*?<\/p>\s*<p>[\s\S]*?<\/p>)/,
@@ -165,7 +180,7 @@ function copySkills(src, dest, relBase, positions, lastmods) {
     if (TEXT.has(ext)) {
       const content = skillsText(fs.readFileSync(s, "utf8"), ext, `${OLD}/${rel}`);
       fs.writeFileSync(d, ext === ".html" && !rel.startsWith("assets/")
-        ? withEmailCapture(enrichStructuredData(styleSkillsPage(content, positions.get(rel)), `${OLD}/${rel}`, lastmods), "skills.suedeai.ai", skillsForm(rel))
+        ? withVisitCount(withEmailCapture(enrichStructuredData(styleSkillsPage(content, positions.get(rel)), `${OLD}/${rel}`, lastmods), "skills.suedeai.ai", skillsForm(rel)))
         : content);
     }
     else fs.copyFileSync(s, d);
@@ -213,6 +228,7 @@ export function checkSkillPages(out, skills) {
     for (const [part, re] of [["skill label", /<div class="eyebrow">/], ["title", /<h1\b/], ["lead", /<p class="lead">/], ["skill grid", /<figure class="pack-snapshot skill-position">/]]) {
       if (!re.test(hero)) fail(`masthead has no ${part}`);
     }
+    if (!/<a class="button" href="#install-block-title">/.test(hero) || !body.includes('id="install-block-title"')) fail("the first hero button must open the install commands on this page");
     const tiles = [...body.matchAll(/<i class="pack-tile" data-specialty="[a-z]+"( data-current)?><\/i>/g)];
     if (tiles.length !== skills.length) fail(`skill grid has ${tiles.length} squares for ${skills.length} skills`);
     const marked = tiles.flatMap((m, i) => m[1] ? [i] : []);
@@ -229,6 +245,7 @@ export function buildSkills(out, root = ROOT) {
   fs.mkdirSync(out, { recursive: true });
   copySkills(path.join(root, "docs"), out, "", catalogPositions(root), sitemapLastmods(fs.readFileSync(path.join(root, "docs/sitemap.xml"), "utf8")));
   copySignupScript(out);
+  copyVisitScript(out);
   checkSkillPages(out, packSkills(root));
 }
 

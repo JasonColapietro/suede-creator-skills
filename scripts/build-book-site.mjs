@@ -25,6 +25,7 @@ import {
   repoRoot,
 } from "./lib/book.mjs";
 import { SEO_KEYWORDS } from "./lib/seo-keywords.mjs";
+import { stripCommand, stripText } from "./lib/pack-ship.mjs";
 
 const outDir = path.join(repoRoot, "docs", "book");
 
@@ -88,6 +89,9 @@ function bookKeywords(file) {
 
 // Short summaries for search and sharing. Keep the chapter introductions in the text.
 const chapterSummaries = new Map([
+  ["anatomy-of-a-skill", "A real SKILL.md taken apart: frontmatter, routing description, body, bundled references and scripts, and an advisory-gate policy that leaves you the decision."],
+  ["getting-found", "Distribution as engineering: the shift from ranking to being cited, nine audit lanes, an A-F visibility grade, and why a page must be quotable to be cited."],
+  ["taste-judgment-and-stopping", "Which decisions are yours, why a bug fix that becomes a refactor is a judgment failure, and how to tell finished from merely different."],
   ["design-and-copy-are-engineering", "Use design tokens, contrast checks and copy reviews to catch problems that only appear when you read and use a finished page."],
   ["evidence-or-it-did-not-ship", "Learn to verify a software release through three failures involving incomplete test logs, unreadable pages and a test file in production."],
   ["the-s-tier-ladder", "Compare five tiers of AI-assisted work. Use your own session history to see how you verify results, spot recurring mistakes and improve."],
@@ -166,9 +170,9 @@ ${body}
     <section class="ship-strip" aria-label="Install the pack">
       <div class="ship-strip-shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">${stripText}</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          ${stripCommand()}
           <a href="${up}plugins.html">All install paths</a>
         </div>
       </div>
@@ -362,7 +366,7 @@ ${group.pages
   .join("\n\n");
 
 const indexDek =
-  "A free book on how agent skills actually work and how a builder gets genuinely good with them. Fourteen chapters, grounded in a public " + SKILL_COUNT + "-skill repo you can check line by line.";
+  "A free book on how agent skills work and how to get good with them. Fourteen chapters, grounded in a public " + SKILL_COUNT + "-skill repo you can check line by line.";
 
 const indexBody = `      <p class="eyebrow">Book &middot; August 10, 2026</p>
       <h1>S-Tier</h1>

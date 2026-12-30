@@ -79,19 +79,20 @@ export function buildIssue({ index, feed, breakout, playbook, date, firstIssue =
   const free = third.filter((s) => s.lane === 'free-open-source' && s.install_reviewed && s.score >= 90 && playbook.free_categories.includes(s.category)).sort((a, b) => installs(b) - installs(a)).slice(0, 5);
   const hero = breakout.repos[0];
 
+  // Filled as the rows are written: the skills whose terms restrict copying.
+  const restricted = new Set();
   const job = (j) => {
     const name = j.match ? new RegExp(j.match, 'i') : null;
     const hits = third.filter((s) => (s.topics || []).some((t) => j.topics.includes(t)) && (!name || name.test(s.name)));
     const best = j.no_skill ? null : (j.pin && byId.get(j.pin)) || hits.filter((s) => installs(s) >= 500).sort((a, b) => b.score - a.score || installs(b) - installs(a))[0];
     const popular = j.no_skill ? null : [...hits].sort((a, b) => installs(b) - installs(a))[0];
-    const warn = (s) => (s && /restricted/.test(s.lane) ? ' ⚠️' : '');
+    const warn = (s) => { if (!s || !/restricted/.test(s.lane)) return ''; restricted.add(s.name); return ' ⚠️'; };
     const parts = [];
     if (best) parts.push(`${link(best)} ${best.score} ${best.grade}${warn(best)}`);
     else parts.push('no strong skill yet');
     if (popular && best && popular.id !== best.id) parts.push(`most used ${link(popular)} ${popular.score} ${popular.grade}${warn(popular)}`);
     return `- **${j.label}:** ${parts.join(', ')}${j.template ? ` · run it: ${tpl(j.template)}` : ''}`;
   };
-  const restricted = playbook.jobs.some((j) => /⚠️/.test(job(j)));
 
   const card = (i, n) => [
     `**#${n} · ${i.name} · ${i.total}/20${i === top ? ' 🏆 most likely to succeed' : ''}**`,
@@ -139,7 +140,7 @@ export function buildIssue({ index, feed, breakout, playbook, date, firstIssue =
   L.push(`> **Know someone picking an AI side business? Forward them #1.**`, '', ...(playbook.star ? [`**⭐ [Star Suede Skills on GitHub](${playbook.star})** so more builders find graded skills.`, ''] : []), '---', '');
   L.push('## 🧰 Pick your stack: the best-graded tool for each money job', '', 'The best-graded skill people actually use (500+ installs), then the Agent Studio workflow that runs the job for you. Use the **skill** while you work alongside your AI agent; use the **workflow** when the job should run on its own.', '');
   L.push(...playbook.jobs.map(job), '');
-  if (restricted) L.push('⚠️ Anthropic\'s document skills (docx, pdf, xlsx) use a restricted license. Read the terms before using them in paid client work.', '');
+  if (restricted.size) L.push(`⚠️ Restricted license: ${[...restricted].join(', ')}. Read the terms before using ${restricted.size === 1 ? 'it' : 'them'} in paid client work.`, '');
   L.push('**Rule of thumb:** use skills when you\'re at the keyboard with Claude Code, Codex or Cursor. Use an Agent Studio workflow when the job should run on a schedule, or for a paying customer, without you.', '');
   if (moving.length) {
     L.push(`## 📈 Where buyers' work is moving: ${pct(moving.at(-1).change_pct)} to ${pct(moving[0].change_pct)} this week`, '', 'A use case groups every skill for one kind of work, such as sales or SEO. The percentage compares installs in the latest week with the week before, so it shows where builders are putting agents to work right now.', '');

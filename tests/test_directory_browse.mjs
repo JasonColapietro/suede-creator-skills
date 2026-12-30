@@ -18,6 +18,7 @@ import { loadTopicConfig, topicMatch, planTopics, topicsBySkill, similarByTopic,
 import { LANES, FLAGS, costLane, needsService, skillFlags, planFacets } from "../scripts/directory/facets.mjs";
 import { loadListedSince, applyListedSince, serializeLedger, isNewListing, isRecentlyUpdated, daysBetween, NEW_DAYS } from "../scripts/directory/listed-since.mjs";
 import { isFirstParty } from "../scripts/directory/task-pages.mjs";
+import { currentLicense } from "../scripts/directory/source-routes.mjs";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const docs = path.join(repoRoot, "docs");
@@ -302,6 +303,7 @@ test("isNewListing excludes the floor date and anything older than 30 days", () 
 // ------------------------------------------------------------ the dataset, expanded like the build
 
 const data = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory", "skills.json"), "utf8"));
+data.skills = data.skills.map((s) => ({ ...s, ...currentLicense(s, data.repos[s.repo].commit_sha) }));
 const updatesPath = path.join(repoRoot, "directory", "intake", "first-party-listing-updates.json");
 const updates = new Map((fs.existsSync(updatesPath) ? JSON.parse(fs.readFileSync(updatesPath, "utf8")) : [])
   .map(update => [`${update.repository}/${update.listing.slug}`, update]));
