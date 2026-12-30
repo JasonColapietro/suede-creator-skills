@@ -231,7 +231,7 @@
     {
       "id": "check-result",
       "surface": "check_tool",
-      "where": "Below the Skill AI-visibility check results. The first variant shows when the skill is listed; the second when it is not found.",
+      "where": "Use b-not-found for a missing listing. The full audit offer stays on hold. Listed skills use directory-skill-check.",
       "variants": [
         {
           "id": "a-listed",
@@ -282,6 +282,62 @@
           "body": "Suede Agent Studio builds multi-agent automation for businesses.",
           "button": "suedeai.app",
           "url": "https://suedeai.app/?utm_source=skills.suedeai.ai&utm_medium=github&utm_campaign=awesome-readme&utm_content=agent-studio"
+        }
+      ]
+    },
+    {
+      "id": "directory-skill-check",
+      "surface": "check_tool",
+      "where": "After a listed skill’s score and component breakdown.",
+      "variants": [
+        {
+          "id": "homepage",
+          "headline": "Can AI crawlers read your product homepage?",
+          "body": "Suede SEO checks crawler access, metadata and structured data, then ranks the fixes. Verify your email to get the free report.",
+          "button": "Run the free GEO audit",
+          "url": "https://suedeai.agency/audit?utm_source=skills.suedeai.ai&utm_medium=tool&utm_campaign=directory-skill-check&utm_content=homepage"
+        }
+      ]
+    },
+    {
+      "id": "directory-publisher-guide",
+      "surface": "guide",
+      "where": "After the skill visibility guide.",
+      "variants": [
+        {
+          "id": "assessment",
+          "headline": "Does your product come up when buyers ask for a recommendation?",
+          "body": "Tell Suede SEO what your product does and who buys it. Jason checks which products AI recommends, shows the sources it cites and suggests what to fix first.",
+          "button": "Request a free assessment",
+          "url": "https://suedeai.agency/assessment?utm_source=skills.suedeai.ai&utm_medium=guide&utm_campaign=directory-publisher-guide&utm_content=assessment"
+        }
+      ]
+    },
+    {
+      "id": "directory-seo-guide",
+      "surface": "guide",
+      "where": "After the SEO skills guide.",
+      "variants": [
+        {
+          "id": "assessment",
+          "headline": "Which SEO fix should you make first?",
+          "body": "Get a free review from Suede SEO. Jason checks how AI answers questions about your service and sends the questions, cited sources and a prioritized list of fixes.",
+          "button": "Request a free assessment",
+          "url": "https://suedeai.agency/assessment?utm_source=skills.suedeai.ai&utm_medium=guide&utm_campaign=directory-seo-guide&utm_content=assessment"
+        }
+      ]
+    },
+    {
+      "id": "directory-seo-stack",
+      "surface": "guide",
+      "where": "After the SEO and AI search stack.",
+      "variants": [
+        {
+          "id": "assessment",
+          "headline": "Get a baseline before you change your site",
+          "body": "Share a question your buyers ask. Jason at Suede SEO checks which businesses AI recommends and which sources it cites. Use the same question to check your progress after the changes.",
+          "button": "Request a free assessment",
+          "url": "https://suedeai.agency/assessment?utm_source=skills.suedeai.ai&utm_medium=guide&utm_campaign=directory-seo-stack&utm_content=assessment"
         }
       ]
     }

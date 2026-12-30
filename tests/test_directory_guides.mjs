@@ -284,3 +284,55 @@ test("skill check preserves external skill identity without a display slug", asy
   assert.deepEqual(output.requested, ["../search-index.json", "../external/report.json"]);
   assert.equal(output.status, "external-skill scores 91/100.");
 });
+
+for (const [page, destination, campaign] of [
+  ["check", "/audit", "directory-skill-check"],
+  ["guides/skill-ai-visibility", "/assessment", "directory-publisher-guide"],
+  ["guides/best-seo-skills", "/assessment", "directory-seo-guide"],
+  ["stacks/seo-and-ai-search", "/assessment", "directory-seo-stack"],
+]) {
+  test(`search handoff from ${page} reaches its offer with a distinct campaign`, () => {
+    const html = pageHtml(`directory/${page}/`);
+    const placement = page === "check"
+      ? html.split('data-check-cta="listed"')[1].split("</div>")[0]
+      : html;
+    const links = [...placement.matchAll(/href="([^"]+)" data-cta="[^"]+"/g)]
+      .map(([, href]) => new URL(decode(href), BASE))
+      .filter((url) => url.origin === "https://suedeai.agency");
+    assert.equal(links.length, 1);
+    assert.equal(links[0].pathname, destination);
+    assert.equal(links[0].searchParams.get("utm_campaign"), campaign);
+    assert.equal(links[0].searchParams.get("utm_medium"), page === "check" ? "tool" : "guide");
+  });
+}
+
+test("an unlisted skill still goes straight to the listing request", () => {
+  const missing = pageHtml("directory/check/").split('data-check-cta="missing"')[1].split("</div>")[0];
+  assert.match(missing, /href="\.\.\/submit\/"/);
+  assert.doesNotMatch(missing, /suedeai\.agency/);
+});
+
+for (const [page, column] of [["guides/best-seo-skills", 3], ["stacks/seo-and-ai-search", 2]]) {
+  test(`published scores in ${page} agree with the linked listings`, () => {
+    const html = pageHtml(`directory/${page}/`);
+    const listings = JSON.parse(read("docs/directory/search-index.json"));
+    const rows = [...html.matchAll(/<tr>(<td[\s\S]*?)<\/tr>/g)];
+    assert.ok(rows.length > 0);
+    for (const [, row] of rows) {
+      const href = row.match(/href="([^"]+)"/)[1];
+      const target = new URL(href, `${BASE}/directory/${page}/`);
+      const listing = listings.find(s => s.href === target.pathname + target.hash);
+      assert.ok(listing, `Use the current listing URL for ${href}`);
+      const cells = [...row.matchAll(/<td[^>]*>(.*?)<\/td>/g)];
+      assert.equal(cells[column][1], `${listing.score} · ${listing.grade}`, href);
+    }
+  });
+}
+
+test("the homepage exposes the search and publishing resources outside collapsed panels", () => {
+  const main = pageHtml("directory").split("<main")[1].split("</main>")[0];
+  const visible = main.replace(/<details\b[^>]*>[\s\S]*?<\/details>/g, "");
+  for (const href of ["guides/best-seo-skills/", "guides/skill-ai-visibility/", "check/", "stacks/seo-and-ai-search/"]) {
+    assert.ok(visible.includes(`href="${href}"`), href);
+  }
+});

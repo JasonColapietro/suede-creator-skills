@@ -2,32 +2,32 @@
 
 By [Jason Colapietro](https://suedeai.ai/founder), Founder and CEO of Suede. Author of *Stake Your Claim*, *Proof as Infrastructure* and *The Human Authenticity Layer*, holder of the VoicePrint patent, and a builder of companies for two decades.
 
-Reviewed October 23, 2026. Figures come from the Agent Skills Directory snapshot of October 19, 2026.
+Reviewed December 30, 2026.
 
-**Short answer:** a skill gets found in two places. Agents pick it from its `description`, so write that line as a precise answer to "when should I use this?" with a boundary and an example phrase. People and AI assistants find it on the web, so give it a crawlable home (the README or a docs page) that answers the question in its first lines, get it listed in the directories and curated lists that search engines and models already read, and link those listings back to your repository with a badge. Then measure what changed.
+**Give your skill a clear example and a stopping point.** In a December 30 review of 4,008 third-party skills, only 166 (4.1%) earned points for both a quoted example and a boundary. Check your [skill report](https://skills.suedeai.ai/directory/check/) to see which signals the directory found.
 
 ## Why does discoverability matter for a skill?
 
-There are thousands of public skills. The Agent Skills Directory alone lists 3,798 from 159 repositories after filtering. A skill nobody finds does not get installed, and a skill an agent never selects does not get used, however good its instructions are.
+A publisher has two audiences. A developer needs to know which problem the skill solves before installing it. An agent needs to know when to select it once it is installed. Give both a concrete example.
 
 ## What makes an agent choose your skill?
 
-The description. Claude Code loads every installed skill's description at the start of a session and reads the body only when the description matches the task. Three things in that one line do most of the work:
+Write a description that makes the decision easy. For example, a metadata checker could say “Use for requests like ‘check the page title against the H1’. Report mismatches and suggest a revision. Do not use for a full site crawl.” Then test it with a matching request and a nearby task it should skip.
 
 1. **A trigger.** Say when to use the skill, in the words people actually type.
-2. **A boundary.** Say when *not* to use it and which skill to use instead. In the directory snapshot, only 13.5% of listed skill descriptions do this.
-3. **An example phrase.** Quote a request that should fire the skill. Only 25.2% of listed descriptions include one.
+2. **A boundary.** Name a related task the skill should skip and point to a better option.
+3. **An example phrase.** Quote a request that should trigger the skill.
 
-Both the boundary and the example earn points in the directory's [0–99 quality score](https://skills.suedeai.ai/directory/methodology/), because they make selection more reliable.
+The [grading rubric](https://skills.suedeai.ai/directory/methodology/) checks for a quoted phrase and common boundary wording. These text checks can miss a valid description or match an unrelated quotation. Test how your agent actually chooses.
 
 ## What else raises a skill's quality score?
 
 The directory publishes every component. The ones fully in a publisher's control:
 
 - Pass the structural checks: frontmatter on line one, a lowercase hyphenated `name` that matches the folder, a 50 to 1,024 character description that says when to use it, a body of 500 lines or fewer, a declared license.
-- Keep the body between 500 and 3,000 words, and move detail into reference files (47.1% of listed skills bundle references).
-- Declare `allowed-tools` (14.7% do) and `compatibility` (13.9% do).
-- Commit regularly. Full recency points go to repositories with a commit in the 30 days before the snapshot, and the credit steps down to zero after a year.
+- Make the instructions specific enough to complete the task. Move long examples and supporting details into reference files.
+- Declare `allowed-tools` and `compatibility` where relevant.
+- Keep the repository current. The highest maintenance credit goes to a commit within 90 days of the scoring snapshot.
 
 Skills scoring 80 to 99 get two README quality shields. Skills below 80 get a list of their largest open points on their listing page.
 
@@ -67,7 +67,7 @@ Run the [Skill AI-visibility check](https://skills.suedeai.ai/directory/check/).
 
 When the skill is part of a product, and the product needs to show up when buyers ask ChatGPT, Perplexity, Claude or Google for a recommendation. That goes past one README: it is your docs, your comparison pages, your entity consistency across the web, and measurement of which answers cite you.
 
-Suede's [AEO, GEO and SEO team](https://suedeai.agency/?utm_source=skills.suedeai.ai&utm_medium=guide&utm_campaign=skill-ai-visibility&utm_content=help-section) does that work for companies. [Talk to Suede about AI visibility](https://suedeai.agency/?utm_source=skills.suedeai.ai&utm_medium=guide&utm_campaign=skill-ai-visibility&utm_content=help-section-cta).
+Suede’s [SEO team](https://suedeai.agency/?utm_source=skills.suedeai.ai&utm_medium=guide&utm_campaign=skill-ai-visibility&utm_content=help-section) reviews which products AI recommends to potential buyers. [Request a free assessment](https://suedeai.agency/assessment?utm_source=skills.suedeai.ai&utm_medium=guide&utm_campaign=directory-publisher-guide&utm_content=inline).
 
 ## FAQ
 
@@ -93,8 +93,8 @@ Yes. Use the same listing form to request a correction or removal.
 
 ## Quotable facts
 
-- 13.5% of the 3,798 listed skills state when not to use them in their description (snapshot of October 19, 2026).
-- 25.2% of listed skills quote an example trigger phrase in their description.
-- 47.1% bundle reference files; 14.7% declare `allowed-tools`; 13.9% declare `compatibility`.
-- The highest score in the snapshot is 95/100, and the median is 78.
-- 125 listed skills earn an A grade (90–99).
+- On December 30, 2026, we checked the [published reports](https://skills.suedeai.ai/directory/api/) for 4,008 third-party skills across 190 repositories. We excluded Suede’s own skills.
+- Of those reports, 555 earned boundary points and 1,052 earned example points.
+- Only 166 (4.1%) earned both. Another 2,567 (64.0%) earned neither.
+- To reproduce the count, use the search index, exclude JasonColapietro/suede-creator-skills and count reports with positive points for both `boundary` and `example` in `quality.components`.
+- These counts describe the saved skill files. They measure neither installs nor how often an agent picks the right skill.

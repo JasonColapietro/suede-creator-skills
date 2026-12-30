@@ -6,7 +6,21 @@
     <atom:link href="https://suedeai.directory/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New agent skill listings and guides from the Suede Skills Directory, a graded index of public Agent Skills for Claude Code, Codex and Cursor.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Best SEO, AEO and GEO skills for Claude Code and Codex</title>
+      <link>https://suedeai.directory/guides/best-seo-skills/</link>
+      <guid isPermaLink="true">https://suedeai.directory/guides/best-seo-skills/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Compare 18 open-source SEO skills for Claude Code and Codex by task, grade and source. Choose a tool for technical audits, schema or AI search visibility.</description>
+    </item>
+    <item>
+      <title>How to get your agent skill found in search and cited by AI assistants</title>
+      <link>https://suedeai.directory/guides/skill-ai-visibility/</link>
+      <guid isPermaLink="true">https://suedeai.directory/guides/skill-ai-visibility/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How skill publishers get picked by agents, found in search and cited by AI assistants: descriptions that trigger, READMEs that answer, listings and badges.</description>
+    </item>
     <item>
       <title>New listing: bm-design-system from buildermethods/bm-skills</title>
       <link>https://suedeai.directory/buildermethods/bm-skills/#bm-design-system</link>
@@ -405,20 +419,6 @@
       <guid isPermaLink="true">https://suedeai.directory/guides/skills-vs-mcp-servers/</guid>
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
       <description>A skill adds method, an MCP server adds access, a plugin packages both. When to use each, how they combine, and what each costs in context and risk.</description>
-    </item>
-    <item>
-      <title>Best SEO, AEO and GEO skills for Claude Code and Codex</title>
-      <link>https://suedeai.directory/guides/best-seo-skills/</link>
-      <guid isPermaLink="true">https://suedeai.directory/guides/best-seo-skills/</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The highest-scoring SEO skills for Claude Code and Codex, by job: audits, schema, AI search (AEO and GEO), keywords, local and programmatic SEO.</description>
-    </item>
-    <item>
-      <title>How to get your agent skill found in search and cited by AI assistants</title>
-      <link>https://suedeai.directory/guides/skill-ai-visibility/</link>
-      <guid isPermaLink="true">https://suedeai.directory/guides/skill-ai-visibility/</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <description>How skill publishers get picked by agents, found in search and cited by AI assistants: descriptions that trigger, READMEs that answer, listings and badges.</description>
     </item>
     <item>
       <title>How to install agent skills in Claude Code, Codex and Cursor</title>
