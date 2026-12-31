@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "JasonColapietro/suede-creator-skills",
-  "source_revision": "386a5d55247af7a4c760c345b16fe5dad2b2bf7a",
+  "source_revision": "27553f231c133da01752d1f1461d5c9554259e35",
   "source_branch": "main",
   "source_status": "proposed_draft_revision",
   "assessment_date": "2026-12-30",
@@ -104,7 +104,7 @@
     "AGENTS.md": "f8af62eb709ba443f0c7e6f841d6b342b967035288cc956bd26579f83e6fd88e",
     "CITATION.cff": "9f65d4171d419e2a95ab1ca3d244887567128bb8f837b3065e58605b73ba0576",
     "CLAUDE.md": "24a0635b77c0a9687d3b7fbb3c6c44da986a4a6fdfecd3aa76cc0198d8d32961",
-    "COPY.md": "314d8ead9aa8d32a5e80f82155f49386fae3b77a8392f7de41eb280758da4b3c",
+    "COPY.md": "74ee68c5135e6a0c1c0e83df5335b9a2885bae87b1808b34ce587e7a1262c8ce",
     "DESIGN.md": "8e7caf6772f04e99a63d3f2c2ce7f7e48cfff2131091609682c44d29377950c3",
     "DISTRIBUTION.md": "a784455e171d5aefd14d33763794a897411bead69bc17632db1becaadc432eb9",
     "Dockerfile": "8ba1b482815ab6fb87674f7e8692ddba03949ebc15a90e0f4b960a0917d4280d",
@@ -466,7 +466,7 @@
     "skills/suede-graph-flo-xr/workflows/tests/test_plan_path_safety.mjs": "867319abbcb526fdd18326f39de1021b578407e27f8838cb2f9bc2c8c8d6caaf",
     "skills/suede-graph-flo-xr/workflows/tests/test_score_resilience.mjs": "274c630e5c97b16a7b25d92350f2a009733b909114ba5f7698dfe9de70569b2f",
     "skills/suede-gtm-roadmap/CARD.md": "67ebf501281036f288368158a2be09202ec05194264be49765041235ace688e4",
-    "skills/suede-gtm-roadmap/SKILL.md": "fe884a1cd13a362e06bcd69032155d671cc2b1c161c4035d099f6c4b98f4c3df",
+    "skills/suede-gtm-roadmap/SKILL.md": "963ee5b81d3a74096d302974c4d63fe65447dee46331164ed73dc8f2772eb113",
     "skills/suede-gtm-roadmap/agents/openai.yaml": "d7906860f7a7490cf4d02933e09c036916058374bf506298f8bc5403069a0753",
     "skills/suede-gtm-roadmap/evals/evals.json": "8236afeabc060117a4379a44df1e4d0ab7a54ca8ecfd8ea7cf1ef11057e674ac",
     "skills/suede-gtm-roadmap/references/channels.md": "1b9b0f34574e40315dc75f1458d29f75b8d549724d18be7eeea13989ec023375",
@@ -1010,6 +1010,6 @@
   "external_before_sha256": "788970d2ce76c9529ba5318274b7a2a7cde3f63aaccb2257c48736075a1219f8",
   "external_after_sha256": "788970d2ce76c9529ba5318274b7a2a7cde3f63aaccb2257c48736075a1219f8",
   "security_scan_status": "not_scanned",
-  "dataset_before_sha256": "3fc85c157ef27729b268f8cd4f93a6a3a6c168a0c169fc1e05a948d65f6754f8",
-  "dataset_after_sha256": "db665e6ca587147722a8dcb55e88eb1de9500e077d1e7dc6f9a01a643be8c502"
+  "dataset_before_sha256": "dc13ed02fbcc89394f5b6609eecb9908d4b54587a467d753de14167ec98bb984",
+  "dataset_after_sha256": "6a7a60338534816c10247b29c94a5b7a06c1c2fbc53417e8789111dcfbafaeb9"
 }
