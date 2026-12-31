@@ -10,6 +10,7 @@ import fs from "node:fs";
 import vm from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { fillStackScores } from "../scripts/directory/editorial.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const docs = path.join(root, "docs");
@@ -360,6 +361,118 @@ test("the plugin install blocks are the terminal form, joined so both lines run"
   assert.equal(block("directory/anthropics/skills", "marketplace add"), block("directory/anthropics/skills/docx", "marketplace add"), "the collection page shows the command its text refers to");
   const entry = pageHtml("directory/plugins").match(/<article class="kind-entry" id="anthropic-agent-skills">[\s\S]*?<\/article>/)[0];
   assert.match(decode(entry), /claude plugin marketplace add anthropics\/skills &&\n  claude plugin install document-skills@anthropic-agent-skills/, "the marketplace is added before its plugin is installed");
+  // Claude Code adds Anthropic's own marketplace itself; every other one has to
+  // be added in the block that installs from it.
+  const installs = [...pageHtml("directory/plugins").matchAll(/<pre[^>]*>([\s\S]*?)<\/pre>/g)].map((m) => decode(m[1].replace(/<[^>]+>/g, ""))).filter((text) => /plugin install \S+@(?!claude-plugins-official\b)/.test(text));
+  assert.ok(installs.some((text) => text.includes("token-weather@claude-code-playground-mods")));
+  for (const text of installs) assert.match(text, /plugin marketplace add \S+ &&\n\s*claude plugin install /, text);
   assert.equal(block("directory/guides/install-agent-skills", "marketplace add").trim(), "claude plugin marketplace add anthropics/claude-plugins-community &&\n  claude plugin install plugin-name@claude-community");
   assert.match(block("directory/plugins", "marketplace add owner/repo"), /^claude plugin marketplace add owner\/repo &&\n  claude plugin install plugin-name@marketplace-name\n/);
+});
+
+// The recommended stacks state scores in their tables, their prose, their
+// descriptions and their markup. Each one is read from the built page and
+// checked against the score on the skill's own listing.
+const lastAt = (text, word) => [...text.matchAll(new RegExp(`(?<![\\w-])${word}(?![\\w-])`, "gi"))].at(-1)?.index ?? -1;
+
+test("every score a stack article states is the one on the skill's listing", () => {
+  const listings = new Map(JSON.parse(read("docs/directory/search-index.json")).map((row) => [row.id, row]));
+  const snapshot = new Date(`${JSON.parse(read("directory/skills.json")).generated}T00:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+  const llms = read("docs/llms.txt");
+  const stacks = JSON.parse(read("directory/editorial/stacks.json")).stacks.filter((s) => s.status === "published");
+  let stated = 0;
+  for (const { id } of stacks) {
+    const html = pageHtml(`directory/stacks/${id}`);
+    const article = html.split('<div class="article">')[1].split("</main>")[0];
+    const plain = (markup) => decode(markup.replace(/<[^>]+>/g, ""));
+    const picks = [...article.matchAll(/<tr><td><a href="([^"]+)">([^<]+)<\/a><\/td><td>(.*?)<\/td><td>(\d+)(?:\/100| · ([A-F]))<\/td>/g)].map(([, href, name, repo, score, grade]) => {
+      const { pathname, hash } = new URL(href, `${BASE}/directory/stacks/${id}/`);
+      const listing = listings.get(`${pathname}${hash.slice(1)}`.replace(/^\/directory\/|\/$/g, ""));
+      assert.ok(listing, `${id}: no listing for ${href}`);
+      assert.equal(Number(score), listing.score, `${id}: the table gives ${name} ${score}, its listing ${listing.score}`);
+      if (grade) assert.equal(grade, listing.grade, `${id}: ${name}`);
+      return { name: decode(name), owner: plain(repo).split("/")[0], score: listing.score };
+    });
+    assert.ok(picks.length >= 4, `${id}: read ${picks.length} table rows`);
+    stated += picks.length;
+    if (article.includes("in score order")) {
+      assert.deepEqual(picks.map((p) => p.score), picks.map((p) => p.score).sort((a, b) => b - a), `${id}: the table is not in score order`);
+      assert.ok(article.includes(`directory snapshot of ${snapshot}`), `${id}: names another snapshot`);
+    }
+
+    // A score belongs to the skill named last before it. Two picks can share a
+    // name, and the text then tells them apart by owner: "LambdaTest's (95/100)".
+    const labels = picks.map((p) => ({ ...p, label: picks.filter((o) => o.name === p.name).length > 1 ? `${p.owner}'s` : p.name }));
+    const description = decode(html.match(/<meta name="description" content="([^"]*)">/)[1]);
+    const prose = article.replace(/<table[\s\S]*?<\/table>/g, "").match(/<(p|li|h2|h3)\b[^>]*>[\s\S]*?<\/\1>/g).map(plain);
+    for (const text of [description, ...prose]) {
+      for (const m of text.matchAll(/(\d+)\/100/g)) {
+        const named = labels.map((p) => ({ ...p, at: lastAt(text.slice(0, m.index), p.label) })).sort((a, b) => b.at - a.at)[0];
+        assert.ok(named.at >= 0, `${id}: whose score is ${m[0]} in "${text}"`);
+        assert.equal(Number(m[1]), named.score, `${id}: gives ${named.label} ${m[0]}, its listing ${named.score}: "${text}"`);
+        stated++;
+      }
+    }
+
+    // "The highest score" has to name the one skill that has it.
+    const best = labels.filter((p) => p.score === Math.max(...picks.map((o) => o.score))).map((p) => p.label);
+    for (const sentence of prose.flatMap((text) => text.split(/(?<=[.!?])\s+/))) {
+      const claim = sentence.search(/\b(highest|top|best)[- ]scor/i);
+      if (claim < 0) continue;
+      const [subject] = labels.map((p) => ({ ...p, at: lastAt(sentence.slice(0, claim), p.label) })).sort((a, b) => b.at - a.at);
+      assert.deepEqual([subject.at >= 0 && subject.label], best, `${id}: "${sentence}"`);
+    }
+
+    const markup = jsonld(html).find((node) => node["@type"] === "Article");
+    assert.equal(markup.description, description, `${id}: Article markup`);
+    assert.ok(llms.includes(`/stacks/${id}/): ${description}\n`), `${id}: llms.txt`);
+    assert.deepEqual(jsonld(html).find((node) => node["@type"] === "ItemList").itemListElement.map((item) => item.name), picks.map((p) => p.name), `${id}: ItemList order`);
+  }
+  assert.ok(stated > 80, `read ${stated} scores`);
+});
+
+// The description leads with the skill the article sends a reader to first, not
+// with the one that happens to score highest. That is the skill its "only
+// install one" answer names, or else the first one the short answer names.
+test("a stack description names the article's own first pick first", () => {
+  const text = (markup) => decode(markup.replace(/<[^>]+>/g, ""));
+  let checked = 0;
+  for (const { id } of JSON.parse(read("directory/editorial/stacks.json")).stacks.filter((s) => s.status === "published")) {
+    const html = pageHtml(`directory/stacks/${id}`);
+    const description = decode(html.match(/<meta name="description" content="([^"]*)">/)[1]);
+    for (const name of ["og:description", "twitter:description"]) assert.equal(decode(html.match(new RegExp(`="${name}" content="([^"]*)"`))[1]), description, `${id}: ${name}`);
+    const scored = [...description.matchAll(/([\w-]+) at \d+\/100/g)].map((m) => m[1]);
+    if (!scored.length) continue;
+    const answer = text(html.match(/<p class="answer guide-answer">([\s\S]*?)<\/p>/)[1]);
+    const names = [...html.matchAll(/<tr><td><a href="[^"]+">([^<]+)<\/a><\/td>/g)].map((m) => decode(m[1]));
+    const only = html.match(/<h3[^>]*>[^<]*only install one[^<]*<\/h3>\s*<p>([\s\S]*?)<\/p>/);
+    const source = only ? text(only[1]) : answer;
+    const [first] = names.map((name) => ({ name, at: source.search(new RegExp(`(?<![\\w-])${name}(?![\\w-])`)) })).filter((n) => n.at >= 0).sort((a, b) => a.at - b.at);
+    assert.equal(description.match(/First pick: ([\w-]+) at \d+\/100/)?.[1], first.name, `${id}: the article sends readers to ${first.name} first, but its description says "${description}"`);
+    assert.equal(scored[0], first.name, `${id}: "${description}"`);
+    for (const name of scored) assert.ok(lastAt(answer, name) >= 0, `${id}: the description scores ${name}, which the short answer never mentions`);
+    checked++;
+  }
+  assert.equal(checked, 8, "stack descriptions that state a score");
+});
+
+test("a typed score, a stale claim or an unknown skill stops the stack build", () => {
+  const scores = { "a/b/one": { score: 90, grade: "A" }, "a/b/two": { score: 95, grade: "A" }, "a/b/three": { score: 95, grade: "A" } };
+  const row = (id, shown = id) => `| [${id.split("/")[2]}](https://example.com/directory/${id}/) | a/b | {{score:${shown}}}/100 | Text. |`;
+  const build = (over = {}, picks = scores) => fillStackScores(
+    { source: "x.md", markdown: ["Two skills, in score order.", "", "| Skill | Repository | Score | What |", "| --- | --- | --- | --- |", row("a/b/one"), row("a/b/two"), over.row || "", "", over.text || ""].filter((line, i) => i < 6 || line).join("\n"), meta_description: over.meta || "Two skills. First pick: one at {{score:a/b/one}}/100.", summary: "Two skills." },
+    { skill: (id) => picks[id], snapshot: "October 22, 2026" });
+  const good = build({ text: "two is the highest-scoring pick at {{top:a/b/two}}/100 in the {{snapshot}} snapshot." });
+  assert.equal(good.meta_description, "Two skills. First pick: one at 90/100.");
+  assert.ok(good.markdown.indexOf("[two]") < good.markdown.indexOf("[one]"), "the table follows the scores");
+  assert.match(good.markdown, /two is the highest-scoring pick at 95\/100 in the October 22, 2026 snapshot\.$/);
+  assert.match(build({ text: "one scored 89/100 on November 2, 2026." }).markdown, /89\/100 on November 2, 2026/, "a dated score is a record and stays");
+  assert.throws(() => build({ text: "one (90/100) is fast." }), /"90\/100" is typed/);
+  assert.throws(() => build({ meta: "Two skills. First pick: one at 90/100." }), /is typed/);
+  assert.throws(() => build({ text: "two is the top score in the set." }), /needs a \{\{top/);
+  assert.throws(() => build({ text: "The highest score is {{top:a/b/one}}/100." }), /no longer the one highest/);
+  assert.throws(() => build({ row: row("a/b/three"), text: "The highest score is {{top:a/b/two}}/100." }), /no longer the one highest/);
+  assert.throws(() => build({ text: "{{score:a/b/gone}}/100" }), /no listing for a\/b\/gone/);
+  assert.throws(() => build({ row: row("a/b/three", "a/b/one") }), /shows the score of a\/b\/one/);
+  assert.throws(() => build({ text: "{{scores:a/b/one}}" }), /unknown token/);
 });

@@ -338,7 +338,9 @@ claude plugin validate ./some-mod</code></pre>
           <article class="kind-entry" id="claude-code-playground">
             <div><h3><a href="https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods" target="_blank" rel="noopener">Claude Code playground mods</a></h3><p class="kind-meta">anthropics/claude-code-playground</p><p>Anthropic's sample mods: token-weather forecasts context use above the prompt, blast-radius holds risky commands such as force pushes until you confirm them, and replay-theater steps through the last turn's edits.</p></div>
             <div class="kind-side"><span class="status-chip is-official">Official publisher</span><span>Listed, not graded</span><a href="https://github.com/anthropics/claude-code-playground" target="_blank" rel="noopener">GitHub</a></div>
-            <pre><code>claude plugin install token-weather@claude-code-playground-mods --scope user</code></pre>
+            <pre><code>git clone https://github.com/anthropics/claude-code-playground &amp;&amp;
+  claude plugin marketplace add ./claude-code-playground/claude-code/mods &amp;&amp;
+  claude plugin install token-weather@claude-code-playground-mods --scope user</code></pre>
           </article>
           <article class="kind-entry" id="claude-code-built-in-mods">
             <div><h3><a href="https://github.com/anthropics/claude-code/tree/main/mods" target="_blank" rel="noopener">Claude Code built-in mods</a></h3><p class="kind-meta">anthropics/claude-code</p><p>The source of the mods that ship inside Claude Code, including the diff pane and the AGENTS.md loader, with the type definitions a mod author imports.</p></div>
