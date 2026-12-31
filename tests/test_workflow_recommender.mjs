@@ -119,8 +119,11 @@ test('task relevance outranks quality scores and does not force a vendor-specifi
   assert.ok(!ids(generic).includes('zxkane/aws-skills/aws-agentic-ai'));
 });
 
+// The spreadsheet skill as it is listed when its publisher restricts copying.
+const restrictedCatalog = catalog.map(skill => skill.id === 'anthropics/skills/xlsx' ? { ...skill, license: 'Proprietary', lane: 'restricted', install: null } : skill);
+
 test('keeps restricted licenses, flags, null install commands and actual quality grades', () => {
-  const result = recommendWorkflow('Analyze CSV sales data and prepare a report', catalog);
+  const result = recommendWorkflow('Analyze CSV sales data and prepare a report', restrictedCatalog);
   const spreadsheet = result.steps.find(step => step.skill.id === 'anthropics/skills/xlsx').skill;
   assert.equal(spreadsheet.license, 'Proprietary');
   assert.equal(spreadsheet.install, null);
@@ -326,9 +329,12 @@ test('planner free-only filter uses catalog lanes and never implies that runtime
     assert.equal(skill.lane, 'free-open-source');
   }
   assert.match(result.notices.join(' '), /service|runtime/i);
-  const restricted = planWorkflow('Analyze CSV sales data and prepare a report', catalog, { freeOnly: true });
+  const restricted = planWorkflow('Analyze CSV sales data and prepare a report', restrictedCatalog, { freeOnly: true });
   assert.equal(restricted.status, 'clarify');
   assert.deepEqual(restricted.steps, []);
+  const open = planWorkflow('Analyze CSV sales data and prepare a report', catalog, { freeOnly: true });
+  assert.equal(open.status, 'ready');
+  assert.ok(ids(open).includes('anthropics/skills/xlsx'));
 });
 
 test('planner simple mode keeps a short buildable sequence rather than dropping the core skill', () => {

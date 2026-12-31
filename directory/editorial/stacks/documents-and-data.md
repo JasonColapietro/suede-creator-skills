@@ -30,9 +30,10 @@ Six skills, in score order. Scores come from the directory snapshot of October 2
 
 ## Install the stack
 
-For Word documents, review the [docx license and setup](https://skills.suedeai.ai/directory/anthropics/skills/docx/), then follow [Anthropic’s Claude Code instructions](https://github.com/anthropics/skills/blob/main/README.md) to install the document-skills plugin. The five commands below cover the other skills.
+Each command adds one skill. Anthropic also ships docx with its pdf, pptx and xlsx skills as a Claude Code plugin; [its README](https://github.com/anthropics/skills/blob/main/README.md) gives those commands.
 
 ```bash
+npx skills add https://github.com/anthropics/skills/tree/main/skills/docx
 npx skills add https://github.com/tronghieu/agent-skills/tree/main/skills/deep-reader
 npx skills add https://github.com/google/skills/tree/main/skills/cloud/dbt-sf-to-bq-translator
 npx skills add https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/skills/literature-review
@@ -40,11 +41,11 @@ npx skills add https://github.com/getsentry/skills/tree/main/skills/presentation
 npx skills add https://github.com/sanjay3290/ai-skills/tree/main/skills/mssql
 ```
 
-The [skills CLI](https://github.com/vercel-labs/skills) works for Claude Code, Codex, Cursor and other agents, and each of these five listings explains how to copy the skill folder by hand.
+The [skills CLI](https://github.com/vercel-labs/skills) works for Claude Code, Codex, Cursor and other agents, and each of these six listings explains how to copy the skill folder by hand.
 
 ## What to check before you install
 
-- Licenses: the directory records docx under a Proprietary license, so read its terms before you use it in a commercial product. deep-reader and literature-review are MIT; dbt-sf-to-bq-translator, presentation-creator and mssql are Apache-2.0.
+- Licenses: docx, dbt-sf-to-bq-translator, presentation-creator and mssql are Apache-2.0; deep-reader and literature-review are MIT. docx moved to Apache-2.0 on November 6, 2026 (checked December 30, 2026).
 - Services: mssql needs connection details and credentials for each database. dbt-sf-to-bq-translator uses the BigQuery Translation Service. literature-review queries PubMed, arXiv and bioRxiv. A skill that connects to a database is one to read line by line before you give it a password.
 - Read each SKILL.md before you enable it. The directory has not security scanned any skill.
 
@@ -56,8 +57,8 @@ No. None of the six summaries covers spreadsheet files, and I would rather say s
 
 ### Do these skills work in Codex and Cursor?
 
-Yes. All six use the [Agent Skills](https://agentskills.io/) format, so the same folder works in Claude Code, Codex, Cursor and any other agent that reads a SKILL.md. Five of the six have a skills CLI command above. For docx, check the license and use the setup instructions that Anthropic publishes for Claude Code.
+Yes. All six use the [Agent Skills](https://agentskills.io/) format, so the same folder works in Claude Code, Codex, Cursor and any other agent that reads a SKILL.md. Each has a skills CLI command above.
 
-### Why is docx proprietary when the rest are open?
+### Is docx open source like the rest?
 
-I cannot tell you the reason; I can tell you what the directory records. docx is listed under a Proprietary license and the other five under MIT or Apache-2.0. That does not make it unusable. It means you read the terms rather than assume them, especially if the documents you produce are sold or redistributed.
+Yes. Anthropic [moved docx to the Apache-2.0 license](https://github.com/anthropics/skills/commit/2c5958ecac7cee2b583967a2c4981d0f4a75c579) on November 6, 2026 (checked December 30, 2026). Before that it had its own terms, which restricted copying. The other five use MIT or Apache-2.0.

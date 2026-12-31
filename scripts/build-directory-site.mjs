@@ -303,6 +303,20 @@ function addMakerLinks(html) {
   });
 }
 
+// Claim links and report downloads outnumber the site's pages. Each opens a
+// noindex sign-in screen or a noindex JSON file, so tell crawlers to spend their
+// requests on the listings. Visitors see and use the same links.
+export function crawlHints(html) {
+  return html.replace(/<a (?=[^>]*\bhref="(?:\/maker\/\?id=[^"]*|(?:[^"]*\/)?report\.json)")(?![^>]*\brel=)[^>]*(?=>)/g, tag => tag + ' rel="nofollow"');
+}
+
+// The guides hub and the best-skills guide had links from a handful of pages.
+// Put both in the footer beside the other lists.
+const FOOTER_BY_TASK = />By task<\/a>(\s*<span class="footer-divider" aria-hidden="true">\|<\/span>\s*)/;
+export function guideFooterLinks(html) {
+  return html.replace(FOOTER_BY_TASK, (link, divider) => `>By task</a>${divider}<a href="/guides/">Guides</a>${divider}<a href="/guides/best-claude-skills/">Best Claude skills</a>${divider}`);
+}
+
 // Cookieless GA4 for suedeai.directory, reported into the Suede property. The tag
 // runs only on the production host and stays off for Do Not Track and GPC.
 export const ANALYTICS_ID = "G-K2298XNBD8";
@@ -344,7 +358,7 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
   copyTree(dirSrc, out, (text, ext, file) => {
     const rel = path.relative(dirSrc, file).split(path.sep).join("/");
     const page = transformPage(text, ext, file, rel);
-    return ext === ".html" ? withEmailCapture(page, "suedeai.directory", directoryForm(rel, page)) : page;
+    return ext === ".html" ? crawlHints(guideFooterLinks(withEmailCapture(page, "suedeai.directory", directoryForm(rel, page)))) : page;
   });
   function transformPage(text, ext, file, rel) {
     const original = rewriteText(text, ext, `${OLD}/directory/${rel}`, { agentView: !rel.startsWith("maker/") });

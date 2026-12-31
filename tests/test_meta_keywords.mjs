@@ -112,6 +112,8 @@ const HEAD_TERM_OWNERS = {
   "claude code skills": "index.html", // 12,100/mo
   "claude code skills guide": "guide.html",
   "codex skills": "index.html",
+  "claude marketing skills": "marketing.html",
+  "claude humanizer skill": "skills/suede-deslop.html",
   "agent skills marketplace": "index.html",
 };
 // Owned by another Suede property, so no page here carries them.
@@ -150,6 +152,13 @@ test("skill pages lead with a term that is in both the <title> and the <h1>", ()
     if (title.length > 66) failures.push(`${rel}: <title> is ${title.length} chars`);
   }
   assert.deepEqual(failures, [], `\n${failures.join("\n")}`);
+});
+
+test("every skill page has a headline after the product name", () => {
+  // The product name renders as a small label, so a heading with nothing else
+  // leaves the page without a visible headline.
+  const bare = pages.filter(({ rel, html }) => rel.startsWith("skills/") && /<h1\b[^>]*>\s*<span class="h1-task">[^<]*<\/span>\s*<\/h1>/.test(html)).map((p) => p.rel);
+  assert.deepEqual(bare, [], `no headline in the <h1>: ${bare.join(", ")}`);
 });
 
 test("apply-seo-keywords --check passes", () => {

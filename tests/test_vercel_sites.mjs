@@ -6,7 +6,7 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { buildSkills, packSkills, toDirectoryHost, skillsText, enrichStructuredData, sitemapLastmods } from "../scripts/build-vercel.mjs";
+import { buildSkills, leadWithInstall, packSkills, toDirectoryHost, skillsText, enrichStructuredData, sitemapLastmods } from "../scripts/build-vercel.mjs";
 import { build as buildDirectory } from "../scripts/build-directory-site.mjs";
 import { addCard, addInline, inlineForm, signupTag, SIGNUP_SCRIPT } from "../scripts/email-capture.mjs";
 import { VISIT_SCRIPT, withVisitCount } from "../scripts/visit-count.mjs";
@@ -217,6 +217,18 @@ test("directory index.html aliases permanently consolidate without changing pack
   for (const p of ["/index.html", "/featured/index.html", "/topics/seo/index.html"]) assert.ok(matches("suedeai.directory", p));
   for (const p of ["/", "/featured/", "/robots.txt", "/sitemap.xml", "/badges/featured.svg", "/google4b0bcf0a4950299c.html"]) assert.ok(!matches("suedeai.directory", p));
   assert.ok(!matches("skills.suedeai.ai", "/index.html"));
+});
+
+test("a skill page's first hero button opens the install commands and keeps every other link", () => {
+  const page = (buttons) => `<p class="lead">Lead.</p>\n      <p>${buttons}</p><h2 id="install-block-title">Install this skill</h2>`;
+  const install = '<a class="button" href="#install-block-title">Install this skill</a>';
+  const folder = '<a class="button secondary" href="https://github.com/o/r">View skill folder</a>';
+  const other = '<a class="button secondary" href="b.html">Pair</a>';
+  assert.equal(leadWithInstall(page('<a class="button" href="https://github.com/o/r">View skill folder</a> <a class="button secondary" href="../plugins.html">Install options</a>')), page(`${install} ${folder}`));
+  assert.equal(leadWithInstall(page('<a class="button" href="../plugins.html">Install the skill</a> ' + folder)), page(`${install} ${folder}`));
+  assert.equal(leadWithInstall(page('<a class="button" href="https://github.com/o/r">View skill folder</a> ' + other)), page(`${install} ${folder} ${other}`));
+  const noBlock = '<p class="lead">Lead.</p>\n<p><a class="button" href="x.html">X</a></p>';
+  assert.equal(leadWithInstall(noBlock), noBlock);
 });
 
 test("each project's vercel.app alias 308s every path to its own domain", () => {

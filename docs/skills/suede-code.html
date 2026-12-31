@@ -3,29 +3,29 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Suede Code Skills for Claude Code &amp; Codex</title>
-    <meta name="description" content="Code review and ship grade in one run: severity-ranked findings with file and line evidence, plus an A to F grade capped by the weakest of seven lanes.">
-    <meta name="keywords" content="code, code review and ship grade, ai code review, A-F code grade, code ship grade, findings-only review, OWASP review, deploy readiness, Next.js review, TypeScript review">
+    <title>Suede Code Skills: Code Review for Claude Code &amp; Codex</title>
+    <meta name="description" content="A code review skill for Claude Code and Codex: severity-ranked findings with file and line evidence, plus an A to F grade capped by the weakest of seven lanes.">
+    <meta name="keywords" content="code review, claude code review skill, code review and ship grade, ai code review, A-F code grade, findings-only review, OWASP review, deploy readiness, Next.js review, TypeScript review">
     <meta name="author" content="Jason Colapietro">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <link rel="canonical" href="https://skills.suedeai.ai/skills/suede-code.html">
     <link rel="icon" href="../assets/favicon-64.png" type="image/png">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Suede Code Skills for Claude Code &amp; Codex">
-    <meta property="og:description" content="Code review and ship grade in one run: severity-ranked findings with file and line evidence, plus an A to F grade capped by the weakest of seven lanes.">
+    <meta property="og:title" content="Suede Code Skills: Code Review for Claude Code &amp; Codex">
+    <meta property="og:description" content="A code review skill for Claude Code and Codex: severity-ranked findings with file and line evidence, plus an A to F grade capped by the weakest of seven lanes.">
     <meta property="og:url" content="https://skills.suedeai.ai/skills/suede-code.html">
     <meta property="og:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Suede Code Skills for Claude Code &amp; Codex">
-    <meta name="twitter:description" content="Code review and ship grade in one run: severity-ranked findings with file and line evidence, plus an A to F grade capped by the weakest of seven lanes.">
+    <meta name="twitter:title" content="Suede Code Skills: Code Review for Claude Code &amp; Codex">
+    <meta name="twitter:description" content="A code review skill for Claude Code and Codex: severity-ranked findings with file and line evidence, plus an A to F grade capped by the weakest of seven lanes.">
     <meta name="twitter:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "@id": "https://skills.suedeai.ai/skills/suede-code.html#article",
-  "headline": "Suede Code Skills for Claude Code & Codex",
-  "description": "One run returns both halves of a review: severity-ranked findings with file and line evidence, and the A to F ship grade where the weakest of seven lanes caps the letter. A hardcoded secret, or an auth check a request param can walk around, locks the grade at F and prints the file and the line. It runs only when you ask for a review, a grade, a security check, or a merge verdict.",
+  "headline": "Suede Code Skills: Code Review for Claude Code & Codex",
+  "description": "A code review skill for Claude Code and Codex. One run returns both halves of a review: severity-ranked findings with file and line evidence, and the A to F ship grade where the weakest of seven lanes caps the letter. A hardcoded secret, or an auth check a request param can walk around, locks the grade at F and prints the file and the line. It runs only when you ask for a review, a grade, a security check, or a merge verdict.",
   "url": "https://skills.suedeai.ai/skills/suede-code.html",
   "datePublished": "2026-07-05",
   "author": {
@@ -119,8 +119,8 @@
     </header>
     <main id="main" tabindex="-1" class="shell">
       <div class="eyebrow">/suede-code &middot; Code review + ship grade</div>
-      <h1><span class="h1-task">Suede Code Skills</span> Every merge gets a verdict it can't argue with.</h1>
-      <p class="lead">One run returns both halves of a review: severity-ranked findings with file and line evidence, and the A to F ship grade where the weakest of seven lanes caps the letter. A hardcoded secret, or an auth check a request param can walk around, locks the grade at F and prints the file and the line. It runs only when you ask for a review, a grade, a security check, or a merge verdict.</p>
+      <h1><span class="h1-task">Suede Code Skills</span> Code review that gives every merge a verdict it can't argue with.</h1>
+      <p class="lead">A code review skill for Claude Code and Codex. One run returns both halves of a review: severity-ranked findings with file and line evidence, and the A to F ship grade where the weakest of seven lanes caps the letter. A hardcoded secret, or an auth check a request param can walk around, locks the grade at F and prints the file and the line. It runs only when you ask for a review, a grade, a security check, or a merge verdict.</p>
       <p><a class="button" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-code">View skill folder</a> <a class="button secondary" href="../plugins.html">Install options</a></p>
 
       <div class="plain-ask" aria-label="Example request that routes to this skill">
@@ -185,12 +185,17 @@ cp -R /tmp/suede-creator-skills/skills/suede-code .claude/skills/</code></pre>
       </section>
 
       <section class="panel">
+        <h2>Go deeper on one part of the change</h2>
+        <p>The ship grade covers the whole change. When one part needs its own pass, the <a href="https://suedeai.directory/topics/golang/">Go skills for Claude Code and Codex</a> cover error handling, concurrency and interface design, Sentry's <a href="https://suedeai.directory/getsentry/skills/security-review/">security review skill</a> checks for injection, XSS and authorization bugs, and obra's <a href="https://suedeai.directory/obra/superpowers/systematic-debugging/">systematic debugging skill</a> works through a failing test before anyone proposes a fix.</p>
+      </section>
+
+      <section class="panel">
         <h2>Related skills</h2>
         <p>Related pages: <a href="suede-ci-gate.html">Suede Ship Gate</a> makes CI enforce the verdict, and <a href="suede-ai-eval.html">Suede Eval</a> covers LLM and agent behavior the diff ships.</p>
       </section>
       <section class="install-block" aria-labelledby="install-block-title">
         <h2 id="install-block-title">Install this skill</h2>
-        <p class="install-lede">It ships inside the Suede Skills pack, so one install brings the whole pack and this skill with it. Choose Claude Code or Codex. Copy both lines for your first install.</p>
+        <p class="install-lede">It ships inside the Suede Skills pack, so one install brings the whole pack and this skill with it. Choose Claude Code or Codex. Copy both lines into your terminal for your first install.</p>
         <div class="install-term">
           <div class="install-term-bar">
             <span class="install-term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -199,8 +204,8 @@ cp -R /tmp/suede-creator-skills/skills/suede-code .claude/skills/</code></pre>
           <div class="install-row">
             <div class="install-cmd">
               <span class="install-label">Claude Code</span>
-              <pre class="install-code"><span class="install-prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills
-<span class="install-prompt">$</span> /plugin install suede-skills@suede</pre>
+              <pre class="install-code"><span class="install-prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;
+  claude plugin install suede-skills@suede</pre>
             </div>
             <button class="install-copy" type="button" data-install-copy aria-label="Copy the Claude Code install commands">Copy</button>
           </div>
@@ -220,9 +225,9 @@ cp -R /tmp/suede-creator-skills/skills/suede-code .claude/skills/</code></pre>
     <section class="ship-strip" aria-label="Install the pack">
       <div class="shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
           <a href="../plugins.html">All install paths</a>
         </div>
       </div>

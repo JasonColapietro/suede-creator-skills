@@ -64,6 +64,22 @@
       ],
       "revision": "8e715c3826878c9ae251b60e2fd4967a56048a71"
     },
+    "anthropics/skills": {
+      "relicensed": {
+        "changed": "2026-11-06",
+        "checked": "2026-12-30",
+        "commit": "2c5958ecac7cee2b583967a2c4981d0f4a75c579",
+        "license": "Apache-2.0",
+        "open_license": true,
+        "skills": [
+          "docx",
+          "pdf",
+          "pptx",
+          "xlsx"
+        ]
+      },
+      "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44"
+    },
     "apify/agent-skills": {
       "revision": "d522584df6d01746d76b0c674f375cc7d48a838f"
     },
