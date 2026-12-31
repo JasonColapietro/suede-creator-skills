@@ -133,7 +133,15 @@ function notFor(description) {
   return match ? match[1].trim() : null;
 }
 
+// Skills whose own files name nobody but Suede. Their cards leave out the template
+// credit and the owner's personal name, and call the host "agent" instead of naming one.
+const SUEDE_ONLY = new Set(["suede-gtm-roadmap"]);
+
 function buildCard(name) {
+  const suedeOnly = SUEDE_ONLY.has(name);
+  const template = suedeOnly ? "" : ", following the NVIDIA skill-card template (<https://docs.nvidia.com/skills/skill-cards>)";
+  const host = suedeOnly ? "coding agent" : "Claude Code or Codex CLI";
+  const owner = suedeOnly ? "Suede (<https://skills.suedeai.ai/>)" : `${plugin.author.name}, Suede (<${plugin.author.url}>)`;
   const dir = path.join(skillsDir, name);
   const source = fs.readFileSync(path.join(dir, "SKILL.md"), "utf8");
   const description = parseFrontmatter(source);
@@ -163,7 +171,7 @@ function buildCard(name) {
   lines.push("<!-- Regenerate with: npm run build:cards -->");
   lines.push("");
   lines.push(
-    `Release record for the \`${name}\` skill, following the NVIDIA skill-card template (<https://docs.nvidia.com/skills/skill-cards>). It tells a reviewer what the skill does, who owns it, what it needs, what could go wrong, and what evidence backs the release — without requiring them to open the source first.`,
+    `Release record for the \`${name}\` skill${template}. It tells a reviewer what the skill does, who owns it, what it needs, what could go wrong, and what evidence backs the release — without requiring them to open the source first.`,
   );
   lines.push("");
   lines.push("## Description");
@@ -171,12 +179,12 @@ function buildCard(name) {
   lines.push(firstSentence(description));
   lines.push("");
   lines.push(
-    `Status: production. Ships in the \`suede-skills\` plugin (the full pack) at release ${version}; loads as a Claude Code / Codex agent skill from this directory's [SKILL.md](./SKILL.md).`,
+    `Status: production. Ships in the \`suede-skills\` plugin (the full pack) at release ${version}; loads as ${suedeOnly ? "an agent" : "a Claude Code / Codex agent"} skill from this directory's [SKILL.md](./SKILL.md).`,
   );
   lines.push("");
   lines.push("## Owner");
   lines.push("");
-  lines.push(`${plugin.author.name}, Suede (<${plugin.author.url}>). Security contact: \`info@suedeai.ai\` per [SECURITY.md](../../SECURITY.md).`);
+  lines.push(`${owner}. Security contact: \`info@suedeai.ai\` per [SECURITY.md](../../SECURITY.md).`);
   lines.push("");
   lines.push("## License / Terms of Use");
   lines.push("");
@@ -192,7 +200,7 @@ function buildCard(name) {
   lines.push("");
   lines.push("## Use Case");
   lines.push("");
-  lines.push("Target users: developers and creators running the skill inside a Claude Code or Codex CLI session.");
+  lines.push(`Target users: developers and creators running the skill inside a ${host} session.`);
   if (when) {
     lines.push("");
     lines.push(`${when}.`);
@@ -208,7 +216,7 @@ function buildCard(name) {
   lines.push("");
   lines.push("## Requirements / Dependencies");
   lines.push("");
-  lines.push("- A Claude Code or Codex CLI session with the `suede-skills` plugin installed (install options: <https://skills.suedeai.ai/>).");
+  lines.push(`- A ${host} session with the \`suede-skills\` plugin installed (install options: <https://skills.suedeai.ai/>).`);
   if (bundles.length) {
     lines.push(`- Bundled files loaded relative to this directory: ${bundles.join(", ")}.`);
   } else {

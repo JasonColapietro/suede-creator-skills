@@ -102,7 +102,7 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
   - [SEO skills](https://skills.suedeai.ai/directory/topics/seo/): 117 listed skills.
   - [AI Search Visibility skills](https://skills.suedeai.ai/directory/topics/ai-search-visibility/): 31 listed skills.
   - [Email skills](https://skills.suedeai.ai/directory/topics/email/): 41 listed skills.
-  - [Social Media skills](https://skills.suedeai.ai/directory/topics/social-media/): 62 listed skills.
+  - [Social Media skills](https://skills.suedeai.ai/directory/topics/social-media/): 61 listed skills.
   - [Advertising skills](https://skills.suedeai.ai/directory/topics/ads/): 64 listed skills.
   - [Content Marketing skills](https://skills.suedeai.ai/directory/topics/content-marketing/): 26 listed skills.
   - [Marketing Analytics skills](https://skills.suedeai.ai/directory/topics/marketing-analytics/): 21 listed skills.
