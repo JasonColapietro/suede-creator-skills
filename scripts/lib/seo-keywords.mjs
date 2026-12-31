@@ -597,6 +597,15 @@ export const SEO_KEYWORDS = {
     "marketing operations",
     "Suede Skills",
   ],
+  "skills/suede-gtm-roadmap.html": [
+    "GTM roadmap",
+    "go to market roadmap",
+    "go to market strategy",
+    "marketing channel order",
+    "which marketing channel first",
+    "small business marketing",
+    "Suede Skills",
+  ],
   "skills/suede-marketing-plan.html": [
     "marketing planning",
     "marketing plan",

@@ -5,11 +5,11 @@
   </picture>
 </a>
 
-**[Search the catalog](https://skills.suedeai.ai/skills/#catalog)** · **[Browse by pack](#browse-by-pack)** · **[Browse skill source](#the-skills)** · **[Install all 86 skills](#install-all-86-skills)**
+**[Search the catalog](https://skills.suedeai.ai/skills/#catalog)** · **[Browse by pack](#browse-by-pack)** · **[Browse skill source](#the-skills)** · **[Install all 87 skills](#install-all-87-skills)**
 
 Suede publishes open-source skills for Claude Code, Codex, and other agents. Search by task, inspect a skill’s instructions on GitHub, or install a focused pack.
 
-## Install all 86 skills
+## Install all 87 skills
 
 One line gets you the whole pack. Paste the one for your agent into a terminal, then restart the agent.
 
@@ -181,7 +181,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 <a name="spec-position"></a>
 
-### Strategy & rights · 12
+### Strategy & rights · 13
 
 *Know the market you are in and own what you make.*
 
@@ -190,6 +190,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 | [`suede-competitor-profiling`](skills/suede-competitor-profiling) | Keep a sourced file on what each rival charges, ships, and gets praised for. | “research these competitors” |
 | [`suede-competitors`](skills/suede-competitors) | Write a fair comparison page that helps buyers choose you and switch. | “write a comparison page” |
 | [`suede-customer-research`](skills/suede-customer-research) | Turn interviews, tickets, and reviews into customer quotes you can trace and use. | “synthesize these interviews” |
+| [`suede-gtm-roadmap`](skills/suede-gtm-roadmap) | Decide which marketing channel to add next, and what has to work before you add another. | “which channel should we add next” |
 | [`suede-marketing-council`](skills/suede-marketing-council) | Put one hard marketing call to a panel of simulated advisors and hear where they split. | “pressure-test this channel bet” |
 | [`suede-marketing-loops`](skills/suede-marketing-loops) | Hand a weekly marketing chore to an agent, with rules for when to act and when to stop. | “create a weekly ranking watch” |
 | [`suede-marketing-plan`](skills/suede-marketing-plan) | Plan your next 90 days of marketing around the budget and people you have. | “what should we try next” |
@@ -355,7 +356,7 @@ Suede Skills gives founders, marketers, and small teams reusable workflows for S
 
 These are **public, broadly reusable, open-source skill folders**, installable from one path. Every `skills/<name>/SKILL.md` is readable on GitHub. The pack also covers campaign planning, code review, app delivery, and music release prep. Original work is MIT licensed; adapted components keep their upstream licenses, listed in [NOTICE.md](NOTICE.md). No binaries, no telemetry, no accounts.
 
-<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 86 skills in 6 specialties. Ship 15, Craft 14, Get found 26, Demand channels 9, Revenue and retention 10, Strategy and rights 12, each broken into lanes with every skill listed." width="100%">
+<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 87 skills in 6 specialties. Ship 15, Craft 14, Get found 26, Demand channels 9, Revenue and retention 10, Strategy and rights 13, each broken into lanes with every skill listed." width="100%">
 
 ## Suede Awesome Everything
 
@@ -377,7 +378,7 @@ The SEO skill is [listed on seoskills.sh](https://seoskills.sh/jasoncolapietro/s
 <details>
 <summary>Project badges and listings</summary>
 
-[![Skills: 86](https://img.shields.io/badge/skills-86-c8a96e?labelColor=080808)](#the-skills)
+[![Skills: 87](https://img.shields.io/badge/skills-87-c8a96e?labelColor=080808)](#the-skills)
 [![Licenses: MIT + BSD](https://img.shields.io/badge/licenses-MIT_%2B_BSD-c8a96e?labelColor=080808)](NOTICE.md)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
 [![Codex](https://img.shields.io/badge/Codex-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)

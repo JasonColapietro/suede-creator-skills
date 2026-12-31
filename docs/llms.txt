@@ -367,6 +367,7 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
 - [Suede Image Skills](https://skills.suedeai.ai/skills/suede-image.html): Create and optimize marketing imagery.
 - [Suede Influencer Outreach Skills](https://skills.suedeai.ai/skills/suede-influencer-outreach.html): Pitch creators with messages they answer.
 - [Suede Lead Magnet Skills](https://skills.suedeai.ai/skills/suede-lead-magnets.html): Decide what to give away for an email.
+- [Suede GTM Roadmap Skills](https://skills.suedeai.ai/skills/suede-gtm-roadmap.html): Put your marketing channels in order. Get the one step to take now, what has to work before the next one starts, and what to leave for later.
 - [Suede Marketing Council Skills](https://skills.suedeai.ai/skills/suede-marketing-council.html): Put one marketing decision to a panel of role-based advisors, map where they disagree, and synthesize a recommendation.
 - [Suede Marketing Loop Skills](https://skills.suedeai.ai/skills/suede-marketing-loops.html): Turn marketing into a recurring loop an agent runs on a cadence.
 - [Suede Marketing Planning Skills](https://skills.suedeai.ai/skills/suede-marketing-plan.html): Produce a full marketing plan structured by acquisition, activation, retention, referral, and revenue, or a ranked shortlist of tactics when that is all you need.

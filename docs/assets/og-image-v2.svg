@@ -16,7 +16,7 @@
       <text x="60" y="358" fill="#8a8f98">Choose your pack.</text>
     </g>
     <g transform="translate(722 194)">
-      <text font-size="54" font-weight="550" letter-spacing="-2.5" id="skill-count">86</text>
+      <text font-size="54" font-weight="550" letter-spacing="-2.5" id="skill-count">87</text>
       <text x="72" y="-3" fill="#b1b5bd" font-size="23">skills by specialty</text>
       <g transform="translate(0 25)">
         <g data-specialty="ship" fill="#00ca52"><rect x="0" y="0" width="23" height="23"/><rect x="26" y="0" width="23" height="23"/><rect x="52" y="0" width="23" height="23"/><rect x="78" y="0" width="23" height="23"/><rect x="104" y="0" width="23" height="23"/><rect x="130" y="0" width="23" height="23"/><rect x="156" y="0" width="23" height="23"/><rect x="182" y="0" width="23" height="23"/><rect x="208" y="0" width="23" height="23"/><rect x="234" y="0" width="23" height="23"/><rect x="260" y="0" width="23" height="23"/><rect x="286" y="0" width="23" height="23"/><rect x="312" y="0" width="23" height="23"/><rect x="338" y="0" width="23" height="23"/><rect x="364" y="0" width="23" height="23"/></g>
