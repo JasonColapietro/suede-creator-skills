@@ -1146,12 +1146,39 @@
     {
       "id": "marketing-planning",
       "skills": [
+        "suede-gtm-roadmap",
         "suede-marketing-plan",
         "suede-marketing-council",
         "suede-marketing-loops"
       ],
       "fallback": "clarify",
       "routes": [
+        {
+          "skill": "suede-gtm-roadmap",
+          "positive": [
+            "which channel",
+            "channel first",
+            "channel next",
+            "add another channel",
+            "what order",
+            "GTM roadmap",
+            "go to market sequence",
+            "should we start"
+          ],
+          "negative": [
+            "90 day plan",
+            "12 month roadmap",
+            "shortlist",
+            "tactic library",
+            "simulated advisors",
+            "recurring workflow"
+          ],
+          "metadataMustContain": [
+            "which channel should we add next",
+            "GTM roadmap",
+            "what order"
+          ]
+        },
         {
           "skill": "suede-marketing-plan",
           "positive": [
@@ -1211,6 +1238,31 @@
         }
       ],
       "cases": [
+        {
+          "id": "gtm-roadmap-positive",
+          "mode": "positive",
+          "prompt": "Which channel should we add next, and what has to work before we add another channel?",
+          "expected": "suede-gtm-roadmap"
+        },
+        {
+          "id": "gtm-roadmap-negative-plan",
+          "mode": "negative",
+          "prompt": "Should we start a podcast? We need more members and don't know what order to do things in.",
+          "expected": "suede-gtm-roadmap",
+          "forbidden": [
+            "suede-marketing-plan",
+            "suede-marketing-council"
+          ]
+        },
+        {
+          "id": "marketing-plan-negative-roadmap",
+          "mode": "negative",
+          "prompt": "Write a 90 day plan and 12 month roadmap for our board, with budget and team.",
+          "expected": "suede-marketing-plan",
+          "forbidden": [
+            "suede-gtm-roadmap"
+          ]
+        },
         {
           "id": "marketing-plan-positive",
           "mode": "positive",

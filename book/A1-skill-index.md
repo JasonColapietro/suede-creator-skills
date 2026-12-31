@@ -111,7 +111,8 @@ Monetization: `suede-pricing`, `suede-offers` (persuasion mechanics included),
 
 Measurement and operations: `suede-analytics`, `suede-attribution`,
 `suede-ab-testing`, `suede-revops`, `suede-sales-enablement`,
-`suede-marketing-plan` (tactic shortlists included), `suede-marketing-loops`,
+`suede-gtm-roadmap` (which channel to add next), `suede-marketing-plan`
+(tactic shortlists included), `suede-marketing-loops`,
 `suede-marketing-council`, `suede-product-marketing`, `suede-customer-research`,
 `suede-competitor-profiling`, `suede-reverse-engineer-anyone`.
 

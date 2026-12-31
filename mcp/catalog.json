@@ -1,6 +1,6 @@
 {
   "name": "Suede Skills",
-  "version": "0.20.6",
+  "version": "0.20.7",
   "updated": "2026-12-30",
   "homepage": "https://skills.suedeai.ai/",
   "repository": "https://github.com/JasonColapietro/suede-creator-skills",
@@ -111,6 +111,7 @@
         "suede-internal-linking",
         "suede-lead-magnets",
         "suede-link-outreach",
+        "suede-gtm-roadmap",
         "suede-marketing-council",
         "suede-marketing-loops",
         "suede-marketing-plan",
@@ -242,11 +243,11 @@
       "key": "position",
       "label": "Strategy & rights",
       "summary": "Know the market you are in and own what you make.",
-      "count": 12,
+      "count": 13,
       "lanes": [
         {
           "label": "Strategy & research",
-          "count": 8
+          "count": 9
         },
         {
           "label": "Creator toolkit",
@@ -612,6 +613,16 @@
       "displayName": "Suede Lead Magnet Skills"
     },
     {
+      "name": "suede-gtm-roadmap",
+      "area": "marketing",
+      "specialty": "position",
+      "lane": "Strategy & research",
+      "line": "Decide which marketing channel to add next, and what has to work before you add another.",
+      "description": "Use when asked \"which channel should we add next\", \"should we start a podcast\" (or ads, or TikTok), \"what order should we do our marketing in\", for a GTM roadmap or go-to-market sequence, or \"is this channel working well enough to add another\". Checks that inquiries are answered and tracked, matches channels to how the buyers buy, then puts them in order with a first move, proof to look for, and a gate that opens the next step. NOT FOR: a full marketing plan or tactic shortlist (use suede-marketing-plan), a debate over one contested bet (use suede-marketing-council), positioning (use suede-product-marketing), CRM rules (use suede-revops), or running a channel (use its own skill).",
+      "useWhen": "The user is choosing which marketing or sales channel to add, stop or fix next, and wants an order with a test for moving on.",
+      "displayName": "Suede GTM Roadmap Skills"
+    },
+    {
       "name": "suede-marketing-council",
       "area": "marketing",
       "specialty": "position",
@@ -637,7 +648,7 @@
       "specialty": "position",
       "lane": "Strategy & research",
       "line": "Plan your next 90 days of marketing around the budget and people you have.",
-      "description": "Suede Marketing Planning Skills: a scored tactic shortlist or a full AARRR operating plan with a 90-day plan, 12-month roadmap, and measurement. Use when asked \"what should we try next\" or for a marketing plan grounded in budget, capacity, and evidence. NOT FOR: channel execution, contested bets (suede-marketing-council), recurring loops (suede-marketing-loops), or positioning alone (suede-product-marketing).",
+      "description": "Suede Marketing Planning Skills: a scored tactic shortlist or a full AARRR operating plan with a 90-day plan, 12-month roadmap, and measurement. Use when asked \"what should we try next\" or for a marketing plan grounded in budget, capacity, and evidence. NOT FOR: the order to add channels in (suede-gtm-roadmap), channel execution, contested bets (suede-marketing-council), recurring loops (suede-marketing-loops), or positioning alone (suede-product-marketing).",
       "useWhen": "The user needs a comprehensive marketing or go-to-market plan for a company, client, or their own product.",
       "displayName": "Suede Marketing Planning Skills"
     },

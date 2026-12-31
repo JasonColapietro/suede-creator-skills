@@ -159,6 +159,7 @@ brand. Source inspection supports source findings, not a rendered visual pass.
 
 | Need | Skill |
 |---|---|
+| Which channel to add next, in what order, and when to add another | `suede-gtm-roadmap` |
 | Plan or tactic shortlist; loops; multi-role critique | `suede-marketing-plan`; `suede-marketing-loops`; `suede-marketing-council` |
 | Competitor comparison pages; one rival in depth | `suede-competitors`; `suede-competitor-profiling` |
 | Buyer research, positioning, product messaging | `suede-customer-research`, `suede-product-marketing` |
