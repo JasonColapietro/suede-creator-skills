@@ -1,6 +1,6 @@
 ---
 name: suede-gtm-roadmap
-description: "Use when asked \"which channel should we add next\", \"should we start a podcast\" (or ads, or TikTok), \"what order should we do our marketing in\", for a GTM roadmap or go-to-market sequence, or \"is this channel working well enough to add another\". Checks that inquiries are answered and tracked, matches channels to how the buyers buy, then puts them in order with a first move, proof to look for, and a gate that opens the next step. NOT FOR: a full marketing plan or tactic shortlist (use suede-marketing-plan), a debate over one contested bet (use suede-marketing-council), positioning (use suede-product-marketing), CRM rules (use suede-revops), or running a channel (use its own skill)."
+description: "Use when asked \"which channel should we add next\", \"should we start a podcast\" (or ads, or short videos), \"what order should we do our marketing in\", for a GTM roadmap or go-to-market sequence, or \"is this channel working well enough to add another\". Checks that inquiries are answered and tracked, matches channels to how the buyers buy, then puts them in order with a first move, proof to look for, and a gate that opens the next step. NOT FOR: a full marketing plan or tactic shortlist (use suede-marketing-plan), a debate over one contested bet (use suede-marketing-council), positioning (use suede-product-marketing), CRM rules (use suede-revops), or running a channel (use its own skill)."
 metadata:
   display-name: "Suede GTM Roadmap Skills"
 ---

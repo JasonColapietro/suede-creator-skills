@@ -4,8 +4,8 @@
   "listing_url": "https://skills.suedeai.ai/directory/voltagent/skills/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "dcbef113f3af4240b7cfbabee17e1e31",
-    "dataset_sha256": "dc13ed02fbcc89394f5b6609eecb9908d4b54587a467d753de14167ec98bb984"
+    "id": "ad287873fc9a427c83ecc736cda8ed22",
+    "dataset_sha256": "17b6a79ed253a5f6afacd75c225d7d71c961084db390c128f13c090caa82dd8e"
   },
   "listed_skill_count": 3,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",

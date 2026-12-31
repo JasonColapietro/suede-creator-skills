@@ -20,7 +20,7 @@ import { fileURLToPath } from "node:url";
 import { sourceRoute, sourceLinks, currentLicense } from "./directory/source-routes.mjs";
 import { SCORE_METHOD, qualityScore, scorePoints, letterGrade, listed, qualifies, badgePair, badgeMarkdown, badgeHtml, shieldSvg, listingTarget, promotionActive } from "./directory/badges.mjs";
 import { featuredProjectsHtml, featuredProjects, directoryMembers, directoryMembersHtml, newestPublishedFirst, isPending, pendingStatusHtml } from "./directory/featured.mjs";
-import { parseGuide, renderGuideBody } from "./directory/editorial.mjs";
+import { fillStackScores, parseGuide, renderGuideBody } from "./directory/editorial.mjs";
 import { bestClaudeSkillsMarkdown, assessmentDates } from "./directory/best-claude-skills.mjs";
 import { fitSentences, sameOwnContent } from "./directory/metadata.mjs";
 import { loadBreakoutHistory, ARCHIVE_PATH as RISING_ARCHIVE_PATH } from "./directory/rising-archive.mjs";
@@ -708,16 +708,18 @@ const kindEntries = (k) => k.sections.flatMap((sec) => sec.entries);
 // Jason's recommended stacks: one article per task. Each names one Suede
 // skill above the article; the article body itself recommends third-party
 // skills only, and the build refuses a body that names a Suede skill.
+// Scores in an article are tokens that fillStackScores (editorial.mjs) replaces
+// with the figures published here.
 const STACKS_FILE = path.join(repoRoot, "directory", "editorial", "stacks.json");
 const STACKS_DOC = fs.existsSync(STACKS_FILE) ? JSON.parse(fs.readFileSync(STACKS_FILE, "utf8")) : null;
 const STACKS = (() => {
   if (!STACKS_DOC) return [];
   const out = [];
+  const byId = new Map(data.skills.map((s) => [s.id, s]));
   for (const st of STACKS_DOC.stacks) {
     if (!/^[a-z0-9-]+$/.test(st.id) || !["draft", "published"].includes(st.status)) throw new Error(`stacks.json: invalid stack ${st.id}`);
     if (st.status !== "published") continue;
     for (const f of ["title", "h1", "meta_description", "task", "summary", "source", "date_published", "date_modified"]) if (typeof st[f] !== "string" || !st[f].trim()) throw new Error(`stacks.json: ${st.id} needs ${f}`);
-    if (st.title.length > 60 || st.meta_description.length < 70 || st.meta_description.length > 155) throw new Error(`stacks.json: ${st.id} title or meta out of range`);
     if (!st.suede || !/^suede-[a-z0-9-]+$/.test(st.suede.skill) || typeof st.suede.pitch !== "string") throw new Error(`stacks.json: ${st.id} needs a suede pick`);
     if (!data.skills.some((x) => isFirstParty(x) && x.name === st.suede.skill)) throw new Error(`stacks.json: ${st.id} names a Suede skill the directory does not list: ${st.suede.skill}`);
     const markdown = fs.readFileSync(path.join(repoRoot, st.source), "utf8");
@@ -725,7 +727,9 @@ const STACKS = (() => {
     // The byline and the directory's own link targets may name Suede; the prose may not.
     const body = markdown.split("\n").slice(1).join("\n").replace(/^\s*By \[Jason Colapietro\][^\n]*\n/m, "").replace(/\]\(https?:[^)\s]+\)/g, "]()");
     if (/suede/i.test(body)) throw new Error(`${st.source}: the article body must not name Suede or a Suede skill`);
-    out.push({ ...st, markdown });
+    const filled = fillStackScores({ ...st, markdown }, { skill: (id) => byId.get(id), snapshot: longDate(data.generated) });
+    if (filled.title.length > 60 || filled.meta_description.length < 70 || filled.meta_description.length > 155) throw new Error(`stacks.json: ${st.id} title or meta out of range`);
+    out.push(filled);
   }
   return out.sort((a, b) => a.priority - b.priority || a.id.localeCompare(b.id));
 })();
@@ -4791,7 +4795,7 @@ function renderStack(st) {
   const bc = crumbs(here, [["directory/", "Directory"], [STACKS_PATH, "Stacks"], [null, st.h1]]);
   const others = STACKS.filter((o) => o.id !== st.id);
   const body = `${bc.html}
-${guideByline({ date_modified: st.date_modified, data_snapshot: st.data_snapshot })}
+${guideByline({ date_modified: st.date_modified, data_snapshot: data.generated })}
 ${suedePick(here, st)}
       <div class="article">
 ${html}
@@ -4807,7 +4811,8 @@ ${others.map((o) => `          <a class="link-row" href="${rel(here, stackPath(o
   const jsonld = [
     { "@context": "https://schema.org", "@type": "Article", "@id": `${url(here)}#article`, headline: st.h1, name: st.title, description: st.meta_description, url: url(here),
       mainEntityOfPage: { "@type": "WebPage", "@id": url(here), breadcrumb: { "@id": `${url(here)}#breadcrumb` } },
-      datePublished: st.date_published, dateModified: st.date_modified, inLanguage: "en", image: OG_IMAGE, keywords: (st.keywords || []).join(", "), author: PERSON, publisher: ORGANIZATION_PUBLISHER, isPartOf: DIRECTORY_REF },
+      // The page changes when a score does; date_modified stays the day a person last reviewed it.
+      datePublished: st.date_published, dateModified: PAGE_DATE, inLanguage: "en", image: OG_IMAGE, keywords: (st.keywords || []).join(", "), author: PERSON, publisher: ORGANIZATION_PUBLISHER, isPartOf: DIRECTORY_REF },
     bc.ld,
   ];
   if (tableLinks.length) jsonld.push({ "@context": "https://schema.org", "@type": "ItemList", "@id": `${url(here)}#picks`, name: st.h1, numberOfItems: tableLinks.length, itemListElement: tableLinks.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, url: t.target })) });

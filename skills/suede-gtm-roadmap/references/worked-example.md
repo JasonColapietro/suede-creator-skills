@@ -6,7 +6,7 @@ The business and every figure here are invented for this example.
 
 > We refinish hardwood floors in one county. Two crews. A job is about $3,000. We
 > got 24 inquiries in 90 days and did 6 of them. Most came from people we had
-> worked for. I want 4 jobs a month by spring. My cousin says run Instagram ads.
+> worked for. I want 4 jobs a month by spring. My cousin says run social media ads.
 > I have about 5 hours a week and $600 a month. The office manager answers the
 > phone. Web forms go to my email and I get to them when I can. It's January 5.
 
@@ -55,7 +55,7 @@ are the cheapest jobs you can win back.**
 
 ### Not yet
 
-- **Instagram ads:** people with a worn floor search for someone nearby. Revisit
+- **Social media ads:** people with a worn floor search for someone nearby. Revisit
   when a post of finished work brings inquiries unpaid.
 - **Partners:** worth a place after step 2. If past customers name the same realtor
   or builder twice, move it up.

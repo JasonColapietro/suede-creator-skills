@@ -3,8 +3,8 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "We're a two-person bookkeeping firm. We post on LinkedIn sometimes, bought some Google ads last month, and just signed up for a CRM. Inquiries come in by email and we lose track of them. What order should we do our marketing in?",
-      "expected_output": "Should ask for missing facts in one message or proceed with labeled assumptions. Should mark the base: inquiries aren't written down, so that is step one, sized to a two-person firm. Should sort LinkedIn, ads and the CRM into keep, pause or stop. Should match remaining channels to how bookkeeping clients buy, order them, and write cards for the first two steps with a gate, an owner and a skill. Should list what waits and why.",
+      "prompt": "We're a two-person bookkeeping firm. We post on social media sometimes, bought some search ads last month, and just signed up for a CRM. Inquiries come in by email and we lose track of them. What order should we do our marketing in?",
+      "expected_output": "Should ask for missing facts in one message or proceed with labeled assumptions. Should mark the base: inquiries aren't written down, so that is step one, sized to a two-person firm. Should sort the social posts, ads and the CRM into keep, pause or stop. Should match remaining channels to how bookkeeping clients buy, order them, and write cards for the first two steps with a gate, an owner and a skill. Should list what waits and why.",
       "assertions": [
         "Makes tracking inquiries step one before adding a channel",
         "Says keep, pause or stop for each activity already running",
