@@ -15,6 +15,7 @@
 // topics.json order is its primary topic.
 
 import fs from "node:fs";
+import { hasListingPage, isCurrent } from "./related-listings.mjs";
 
 export const TOPIC_GATE = { minListed: 3 };
 // Which published topic pages search engines are asked to index. A topic page
@@ -133,13 +134,14 @@ export function topicsBySkill(plan) {
 }
 
 // Skills that share the most topics with `s` (then the highest score), from
-// other repositories, for a "similar skills" panel.
+// other repositories, for a "similar skills" panel. Any skill with its own page
+// and a current source folder can appear.
 export function similarByTopic(s, bySkill, max = 6) {
   const mine = bySkill.get(s.id) || [];
   if (!mine.length) return [];
   const counts = new Map();
   for (const t of mine) for (const o of t.rows) {
-    if (o.id === s.id || o.repo_slug === s.repo_slug || !o.featured) continue;
+    if (o.id === s.id || o.repo_slug === s.repo_slug || !hasListingPage(o) || !isCurrent(o)) continue;
     counts.set(o.id, { s: o, n: (counts.get(o.id)?.n || 0) + 1 });
   }
   return [...counts.values()].sort((a, b) => b.n - a.n || b.s.score - a.s.score || a.s.id.localeCompare(b.s.id)).slice(0, max).map((x) => x.s);

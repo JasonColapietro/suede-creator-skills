@@ -5,6 +5,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { CHECK_IDS, SCORE_METHOD, listed, qualityScore, letterGrade, listingTarget } from './directory/badges.mjs';
+import { currentLicense } from './directory/source-routes.mjs';
 import { directoryMembers, memberSkillPath, featuredProjects, isPending, PENDING_LABEL } from './directory/featured.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -43,8 +44,11 @@ export function loadInputs(root = ROOT) {
     if (!/^directory\/guides\/[a-z0-9-]+\/$/.test(g.path)) throw new Error(`Invalid guide path: ${g.id}`);
     if (!/^directory\/editorial\/[a-z0-9-]+\.md$/.test(g.source) || !fs.existsSync(path.join(root, g.source))) throw new Error(`Missing guide source: ${g.id}`);
   }
+  // The listing states a publisher's current license, as the site does.
+  const data = JSON.parse(bytes);
+  data.skills = data.skills.map((s) => ({ ...s, ...currentLicense(s, data.repos[s.repo]?.commit_sha) }));
   return {
-    data: JSON.parse(bytes), sha256: createHash('sha256').update(bytes).digest('hex'),
+    data, sha256: createHash('sha256').update(bytes).digest('hex'),
     categories: read('categories'), inclusions: read('inclusions'), exclusions: read('exclusions'),
     // One CTA source for the site and this catalog: directory/services-cta.json.
     editorial: read('featured-projects'), notes: optional('notes', {}), guides, ctas: optional('services-cta', { campaigns: [], lead_by_category: {} }),

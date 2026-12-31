@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "JasonColapietro/suede-creator-skills",
-  "source_revision": "ef3e47a23bcac26dcedf8d8f6374ba5061957091",
+  "source_revision": "52eb09bc22c7f53b26247648f17c3b8b2f4b72f8",
   "source_branch": "main",
   "source_status": "proposed_draft_revision",
   "assessment_date": "2026-12-30",
@@ -103,7 +103,7 @@
     "AGENTS.md": "f8af62eb709ba443f0c7e6f841d6b342b967035288cc956bd26579f83e6fd88e",
     "CITATION.cff": "ec50e6412564144c3e3fb694e395d974e83c184a21876f6e4fc5b3c16203d770",
     "CLAUDE.md": "24a0635b77c0a9687d3b7fbb3c6c44da986a4a6fdfecd3aa76cc0198d8d32961",
-    "COPY.md": "74ee68c5135e6a0c1c0e83df5335b9a2885bae87b1808b34ce587e7a1262c8ce",
+    "COPY.md": "314d8ead9aa8d32a5e80f82155f49386fae3b77a8392f7de41eb280758da4b3c",
     "DESIGN.md": "8e7caf6772f04e99a63d3f2c2ce7f7e48cfff2131091609682c44d29377950c3",
     "DISTRIBUTION.md": "a784455e171d5aefd14d33763794a897411bead69bc17632db1becaadc432eb9",
     "Dockerfile": "8ba1b482815ab6fb87674f7e8692ddba03949ebc15a90e0f4b960a0917d4280d",
@@ -601,7 +601,7 @@
     "skills/suede-organic-gap-research/evals/evals.json": "680c7b0494a72d3367b66026ba96000e1416ce74d533fdc7f4046365f29fca54",
     "skills/suede-organic-gap-research/references/gap-evidence.md": "92b5fbe51b6dbf57870995d8799a63f10a468ecb339ab6f72b95d20e4a421145",
     "skills/suede-pack-ship/CARD.md": "db0478949f4d0bc6d87fb1655a1c9b8f9980ca23fb65e2b37e5c329cf6bd6975",
-    "skills/suede-pack-ship/SKILL.md": "8aa2b43a4fcd21064432ce84f351427f530e781fbc76f283d652bf98ea920396",
+    "skills/suede-pack-ship/SKILL.md": "6a161317871841cfe27d5e9b0d52004ac756ffe02c94ec92a6c95dfa63bcd7db",
     "skills/suede-pack-ship/agents/openai.yaml": "780ce23e5b0f4ad945b003c43274bf9bb69ab351fffa9818e6721fe7ab675d10",
     "skills/suede-pack-ship/references/registration.md": "af5aea76ecd8177489f263eb15f1fd4c76a801191fd9fb9da3f87613adaedb96",
     "skills/suede-parity-contract/CARD.md": "11123f6b44a5ecfbf56dedc708518f2329dd41cb93f523afbdd9cd6a51658e32",
@@ -1004,5 +1004,5 @@
   "external_after_sha256": "788970d2ce76c9529ba5318274b7a2a7cde3f63aaccb2257c48736075a1219f8",
   "security_scan_status": "not_scanned",
   "dataset_before_sha256": "b4b56de15c5942e5a7a1fd1270dbc9926cea9cada582602f25ec5167244d2fef",
-  "dataset_after_sha256": "57b165c9e9841d87f05797d94ac5c3d41a72e96253f41b80d5d0793aa9ad411d"
+  "dataset_after_sha256": "3fc85c157ef27729b268f8cd4f93a6a3a6c168a0c169fc1e05a948d65f6754f8"
 }

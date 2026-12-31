@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Chapter 2. Anatomy of a Skill | S-Tier, the builder's book</title>
-    <meta name="description" content="A real SKILL.md taken apart: frontmatter, routing description, body, bundled references and scripts, and the advisory-gate policy that keeps a grader from blocking you.">
+    <meta name="description" content="A real SKILL.md taken apart: frontmatter, routing description, body, bundled references and scripts, and an advisory-gate policy that leaves you the decision.">
     <meta name="keywords" content="SKILL.md anatomy, skill frontmatter, skill description field, S-Tier builder's book">
     <meta name="author" content="Jason Colapietro">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -16,12 +16,12 @@
     <link rel="stylesheet" href="../assets/book.css">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Chapter 2. Anatomy of a Skill | S-Tier, the builder's book">
-    <meta property="og:description" content="A real SKILL.md taken apart: frontmatter, routing description, body, bundled references and scripts, and the advisory-gate policy that keeps a grader from blocking you.">
+    <meta property="og:description" content="A real SKILL.md taken apart: frontmatter, routing description, body, bundled references and scripts, and an advisory-gate policy that leaves you the decision.">
     <meta property="og:url" content="https://skills.suedeai.ai/book/anatomy-of-a-skill.html">
     <meta property="og:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Chapter 2. Anatomy of a Skill | S-Tier, the builder's book">
-    <meta name="twitter:description" content="A real SKILL.md taken apart: frontmatter, routing description, body, bundled references and scripts, and the advisory-gate policy that keeps a grader from blocking you.">
+    <meta name="twitter:description" content="A real SKILL.md taken apart: frontmatter, routing description, body, bundled references and scripts, and an advisory-gate policy that leaves you the decision.">
     <meta name="twitter:image" content="https://skills.suedeai.ai/assets/og-image-v2.png">
     <script type="application/ld+json">
 {
@@ -30,7 +30,7 @@
   "@id": "https://skills.suedeai.ai/book/anatomy-of-a-skill.html#chapter",
   "name": "Chapter 2. Anatomy of a Skill",
   "headline": "Anatomy of a Skill",
-  "description": "A real SKILL.md taken apart: frontmatter, routing description, body, bundled references and scripts, and the advisory-gate policy that keeps a grader from blocking you.",
+  "description": "A real SKILL.md taken apart: frontmatter, routing description, body, bundled references and scripts, and an advisory-gate policy that leaves you the decision.",
   "keywords": "SKILL.md anatomy, skill frontmatter, skill description field, S-Tier builder's book",
   "url": "https://skills.suedeai.ai/book/anatomy-of-a-skill.html",
   "position": 3,
@@ -130,7 +130,7 @@ description: "Suede code review and A-F ship grade for a diff, PR, branch, or co
       <p>Across all 86 skills, the frontmatter carries <code>name</code> 86 times and <code>description</code> 86 times. Eighty-six of them add a <code>metadata</code> block with a version string, a convention the marketing and growth skills brought with them. Nothing else appears. The schema is small on purpose, because everything the frontmatter does happens before the body is read.</p>
       <p><code>name</code> matches the folder and is the handle. It is what you type when you invoke the skill directly, and what other skills reference when they route work elsewhere. Keep it stable. A rename breaks every routing line in every other skill that points at it, and those lines are plain text, so nothing will tell you.</p>
       <h2 id="the-description-carries-the-routing-burden">The description carries the routing burden</h2>
-      <p>The description is the only part of a skill that stays in the agent's context when the skill is not running. In this repo the 86 files total 1,039,861 bytes; the 86 descriptions together are 37,550. The agent holds the small number and reaches for the large one only when a description matches.</p>
+      <p>The description is the only part of a skill that stays in the agent's context when the skill is not running. In this repo the 86 files total 1,040,390 bytes; the 86 descriptions together are 37,550. The agent holds the small number and reaches for the large one only when a description matches.</p>
       <p>That makes the description a router, not a summary. It has to answer two questions well enough that an agent mid-task can decide in one pass: what does this produce, and when should it fire.</p>
       <p>Look at what <code>suede-code</code> does with 494 characters. "Suede code review and A-F ship grade for a diff, PR, branch, or commit range" states the artifact. The next clauses name what comes back and the three modes, so a caller who only wants the letter knows it can ask for one. The trigger list catches the request in the words a caller actually types: "find the bugs before merge", "give it a letter", "should this merge". Then the last sentence does the real work: "NOT FOR: making CI enforce the verdict on every merge (use suede-ci-gate)." That clause exists because <code>suede-ci-gate</code> lives next door and produces something different, and without it an agent would pick between them by coin flip.</p>
       <p><code>suede-deslop</code> does the same job in 433 characters:</p>
@@ -213,9 +213,9 @@ policy:
     <section class="ship-strip" aria-label="Install the pack">
       <div class="ship-strip-shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
           <a href="../plugins.html">All install paths</a>
         </div>
       </div>

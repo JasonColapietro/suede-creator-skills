@@ -12,7 +12,7 @@
   "cost_lanes": [
     [
       "free-open-source",
-      3567
+      3571
     ],
     [
       "free-with-service",
@@ -24,7 +24,7 @@
     ],
     [
       "restricted",
-      27
+      23
     ]
   ],
   "categories": [

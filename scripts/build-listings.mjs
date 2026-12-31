@@ -22,6 +22,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { SEO_KEYWORDS } from "./lib/seo-keywords.mjs";
+import { stripCommand, stripText } from "./lib/pack-ship.mjs";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const checkOnly = process.argv.includes("--check");
@@ -226,9 +227,9 @@ ${sections}
     <section class="ship-strip" aria-label="Install the pack">
       <div class="ship-strip-shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">${stripText}</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          ${stripCommand()}
           <a href="plugins.html">All install paths</a>
         </div>
       </div>

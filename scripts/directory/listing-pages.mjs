@@ -14,6 +14,9 @@ const esc = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replac
 
 // Expand ambiguous names against the specific publisher's listing. Keep the
 // actual package names in the index, SoftwareSourceCode node and CLI examples.
+// Each entry is [title name, description, H1]. The H1 defaults to the title
+// name; set it when readers know the skill by its package name, so the title
+// keeps that name and the H1 adds what the skill does.
 const editorial = new Map([
   ['mattpocock/skills/tdd', ['Test-Driven Development', 'Build a feature or fix a bug with a test-first workflow. Review Matt Pocock’s TDD skill, source, license and installation steps.']],
   ['product-on-purpose/pm-skills/foundation-prioritized-action-plan', ['Prioritized Action Plan', 'Turn product notes into ranked actions, risks and supporting evidence. Review the source and install the foundation-prioritized-action-plan skill.']],
@@ -35,8 +38,8 @@ const editorial = new Map([
   ['zeropointrepo/youtube-skills/yt', ['YouTube Search and Transcripts']],
   ['github/awesome-copilot/prd', ['Product Requirements Document']],
   ['mattpocock/skills/pr', ['Pull Request Description', 'Write the body of a pull request with Matt Pocock’s PR skill. Read its instructions, license and installation steps.']],
-  ['mattpocock/skills/grill-me', ['Plan and Design Interview']],
-  ['mattpocock/skills/grilling', ['Decision Stress Test']],
+  ['mattpocock/skills/grill-me', ['Grill Me', 'Type /grill-me and Claude Code interviews you about a plan or design before you build. See how the skill works, its license and how to install it.', 'Grill Me: Plan and Design Interview']],
+  ['mattpocock/skills/grilling', ['Grilling', 'Test a plan or decision with numbered questions, each with a recommended answer. Read how Matt Pocock’s Grilling skill works and how to install it.', 'Grilling: Decision Stress Test']],
   ['mattpocock/skills/ask-matt', ['Choose an Engineering Workflow']],
   ['mattpocock/skills/wait-what', ['Rephrase an Explanation']],
   ['mattpocock/skills/to-spec', ['Conversation to Specification']],
@@ -80,7 +83,9 @@ function publisher(row) {
 }
 
 function titleFor(row, task, by) {
-  if (row.slug) return [task + ' for Claude Code and Codex', task + ' for Claude Code', task].find(t => t.length <= 60);
+  // Suede's own skills have a product page on skills.suedeai.ai that owns the
+  // skill's name. The listing's title says what the directory adds to it.
+  if (row.slug) return [task + ' | Grade, Source and Install', task + ' | Grade and Source', task].find(t => t.length <= 60);
   const label = /\bSkills?$/.test(task) ? task : task + ' Skill';
   return [label + ' for Claude Code | ' + by, label + ' for Claude Code', label + ' | ' + by, label, task]
     .find(t => t.length <= 60);
@@ -105,6 +110,7 @@ function descriptionFor(row, by, original) {
   }
   const custom = editorial.get(row.id)?.[1];
   if (custom) return custom;
+  if (row.slug) return `See how ${row.name} scored ${row.score}/100 (${row.grade}) on the Suede Skill Check, read the source and ${row.license} license, and install it in Claude Code or Codex.`;
   if (row.source_status === 'replacement') {
     const name = taskName(row);
     const replacement = row.publisher_setup_url.split('/').at(-1);
@@ -185,6 +191,7 @@ export function renderListing(rel, html) {
   const row = listings.get(rel);
   if (!row) return html;
   const task = taskName(row), by = publisher(row);
+  const heading = (!row.slug && editorial.get(row.id)?.[2]) || task;
   const title = titleFor(row, task, by);
   if (!title) throw new Error('No title fits ' + row.id);
   let description;
@@ -200,7 +207,7 @@ export function renderListing(rel, html) {
   html = html.replace(/<title>[^<]*<\/title>/, () => '<title>' + esc(title) + '</title>')
     .replace(/(<meta (?:property|name)="(?:og:|twitter:)?(title|description)" content=")[^"]*"/g,
       (_, start, key) => start + esc(key === 'title' ? title : description) + '"')
-    .replace(/<h1>[^<]* <span class="h1-sub">/, () => `<h1>${esc(task)} <span class="h1-sub">`)
+    .replace(/<h1>[^<]* <span class="h1-sub">/, () => `<h1>${esc(heading)} <span class="h1-sub">`)
     .replace(/<p class="lead">[\s\S]*?<\/p>/, lead => lead + '\n' + navigation(row));
   const guide = examples[row.id];
   if (guide) {

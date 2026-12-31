@@ -116,7 +116,7 @@ Practical guides by Jason Colapietro, built on the directory’s published data.
 - **[How to install agent skills in Claude Code, Codex and Cursor](https://skills.suedeai.ai/directory/guides/install-agent-skills/)**: Where Claude Code and Codex load skills, how to install from GitHub with one command, how plugin marketplaces work, and what to check before you install.
 - **[Agent skills vs MCP servers vs plugins: which one do you need?](https://skills.suedeai.ai/directory/guides/skills-vs-mcp-servers/)**: A skill adds method, an MCP server adds access, a plugin packages both. When to use each, how they combine, and what each costs in context and risk.
 - **[How to get your agent skill found in search and cited by AI assistants](https://skills.suedeai.ai/directory/guides/skill-ai-visibility/)**: How skill publishers get picked by agents, found in search and cited by AI assistants: descriptions that trigger, READMEs that answer, listings and badges.
-- **[Best Claude skills: the highest-graded agent skills](https://skills.suedeai.ai/directory/guides/best-claude-skills/)**: The best Claude skills ranked by Suede Skill Check score: the top 25 third-party skills and the top pick in each category, with licenses and sources.
+- **[Best Claude skills: the highest-graded agent skills](https://skills.suedeai.ai/directory/guides/best-claude-skills/)**: The best Claude skills by score, one from each repository, plus the most installed skills and the top pick in each category, with sources.
 
 ## Add your badge
 
@@ -159,7 +159,7 @@ The [publisher index](publishers.md) credits every listed repository and its own
 
 Accepted listing requests also enter through the [inclusion register](../directory/inclusions.json). Descriptions and scores come from [the saved dataset](../directory/skills.json); category copy comes from [the category definitions](../directory/categories.json). Upstream skills retain their own licenses and authorship.
 
-Dataset SHA-256: `57b165c9e9841d87f05797d94ac5c3d41a72e96253f41b80d5d0793aa9ad411d`.
+Dataset SHA-256: `3fc85c157ef27729b268f8cd4f93a6a3a6c168a0c169fc1e05a948d65f6754f8`.
 
 ## Contribute and update
 

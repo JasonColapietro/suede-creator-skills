@@ -38,10 +38,10 @@
 <li><strong>MCP server:</strong> optional. A dependency-free stdio server that helps an agent pick the right skill, run a live A-F page audit for Google and AI search, and check copy against the house rules.</li>
 <li><strong>Directory:</strong> the Suede Skills Directory at suedeai.directory lists skills from Suede and other authors. The Suede Skill Check scores each listing from 0 to 99. Suede excludes its own skills from ranked shortlists.</li>
 </ul>
-<h2>How to install</h2><p>In Claude Code, add the marketplace and install the pack:</p>
-<pre><code>/plugin marketplace add JasonColapietro/suede-creator-skills
-/plugin install suede-skills@suede</code></pre>
-<p>In Codex, add the Codex marketplace and install the plugin:</p>
+<h2>How to install</h2><p>For Claude Code, run these in your terminal to add the marketplace and install the pack:</p>
+<pre><code>claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;
+  claude plugin install suede-skills@suede</code></pre>
+<p>For Codex, add the Codex marketplace and install the plugin, also in your terminal:</p>
 <pre><code>codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main
 codex plugin add suede-skills@suede-codex</code></pre>
 <p>The <a href="https://github.com/JasonColapietro/suede-creator-skills#install-in-30-seconds">repository README</a> lists the other routes: one skill at a time, the Python package and a plain clone. The <a href="/guide.html">guide</a> explains what changes once the pack is installed.</p>

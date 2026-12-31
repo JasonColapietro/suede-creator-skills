@@ -1,5 +1,6 @@
 // Run at the checkout root. Only "prepare", "directory" and "preview" write files.
 import fs from 'node:fs';
+import { auditProfiles } from './lib/mcp-profiles.mjs';
 import { checkSocialCard } from './social-card.mjs';
 import { createHash } from 'node:crypto';
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -46,6 +47,9 @@ function checkRelease() {
 function registration() {
   const issues = [];
   const catalog = json('mcp/catalog.json');
+  const audit = auditProfiles(catalog, json('.claude-plugin/marketplace.json'));
+  issues.push(...audit.issues);
+  if (!audit.issues.length) console.log('Verified membership, counts and install commands for ' + audit.profiles.length + ' MCP profiles.');
   const active = fs.readdirSync('skills').filter(name => fs.existsSync('skills/' + name + '/SKILL.md'));
   for (const [label, names] of [
     ['MCP catalog', catalog.skills.map(s => s.name)],
@@ -114,6 +118,7 @@ function prepare() {
   checkRelease();
   for (const task of ['sync:collectors','build:lines','build:cards','build:skills-sh','build:related']) build(task);
   run('node','scripts/sync-first-party-public.mjs');
+  run('node','scripts/build-marketing-page.mjs');
   run('node', 'scripts/build-readme-art.mjs');
   // The fixer can flag stale generated book pages before the book is rebuilt.
   const result = spawnSync('npm', ['run','fix:counts'], {stdio:'inherit'});

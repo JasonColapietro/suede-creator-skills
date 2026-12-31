@@ -127,6 +127,42 @@ test('skill pages include both first-install steps in the copyable commands', as
   }
 });
 
+// Claude Code reads two pasted /plugin lines as one command and installs nothing,
+// so anything copied whole has to be the terminal form.
+test('every install block, strip and copy button gives commands that work when pasted together', async () => {
+  const { claudeInstall, installIssues, slashPairs, stripCommand } = await import('../scripts/lib/pack-ship.mjs');
+  for (const plugin of ['suede-skills', 'suede-marketing']) {
+    assert.deepEqual(claudeInstall(plugin).split('\n'), [
+      'claude plugin marketplace add JasonColapietro/suede-creator-skills &&', `  claude plugin install ${plugin}@suede`]);
+  }
+  const add = '/plugin marketplace add a/b';
+  for (const broken of [`<pre><code>${add}\n/plugin install c@d</code></pre>`, `data-copy="${add}&#10;/plugin install c@d"`,
+    `var cmd='${add}\\n/plugin install c@d';`, `<code>${add} &rarr; /plugin install c@d</code>`,
+    `<pre><span class="install-prompt">$</span> ${add}\n<span class="install-prompt">$</span> /plugin install c@d</pre>`]) {
+    assert.equal(slashPairs(broken).length, 1, broken);
+  }
+  assert.deepEqual(slashPairs(`<pre>${add}</pre>\n<pre>/plugin install c@d</pre>`), [], 'separate steps are fine');
+
+  // The directory has its own generator and tests.
+  const pages = fs.globSync(['docs/**/*.{html,txt}', 'mcp/*']).filter(file => !file.startsWith('docs/directory/'));
+  let blocks = 0, strips = 0;
+  for (const file of pages) {
+    const page = fs.readFileSync(file, 'utf8');
+    const plugin = file === 'docs/marketing.html' ? 'suede-marketing' : 'suede-skills';
+    assert.deepEqual(slashPairs(page), [], file);
+    if (page.includes('class="install-block"')) { blocks++; assert.deepEqual(installIssues(page, plugin), [], file); }
+    if (/class="ship-strip-row">\s*<code>/.test(page)) { strips++; assert.ok(page.includes(stripCommand(plugin)), file + ' strip command'); }
+  }
+  const skills = JSON.parse(fs.readFileSync('mcp/catalog.json', 'utf8')).skills.length;
+  assert.equal(blocks, skills + 1, 'every skill page and the marketing page');
+  assert.ok(strips > skills, 'strips found');
+
+  const home = fs.readFileSync('docs/index.html', 'utf8');
+  const shown = home.match(/<code id="install-cmd"[^>]*>([^<]*)<\/code>/)[1];
+  const copied = [...home.matchAll(/var cmd='(claude [^']*)'/g)].map(match => match[1].replace('\\n', '\n'));
+  assert.deepEqual([shown, ...copied].map(text => text.replaceAll('&amp;', '&')), Array(3).fill(claudeInstall()));
+});
+
 test('catalog release summary follows homepage entries and links to the full history', async () => {
   const { syncCatalogLog } = await import('../scripts/lib/catalog-log.mjs');
   const home = fs.readFileSync('docs/index.html', 'utf8');
@@ -204,4 +240,43 @@ test('Pack Ship catches stale README artwork even with the correct headline tota
   assert.throws(() => run(generator, '--check'), /hero-mobile\.svg/);
   run(generator);
   run(generator, '--check');
+});
+
+test('Pack Ship verifies the real MCP tools and resources across every profile', async () => {
+  const { auditProfiles } = await import('../scripts/lib/mcp-profiles.mjs');
+  const catalog = JSON.parse(fs.readFileSync('mcp/catalog.json', 'utf8'));
+  const marketplace = JSON.parse(fs.readFileSync('.claude-plugin/marketplace.json', 'utf8'));
+  const { profiles, issues } = auditProfiles(catalog, marketplace);
+  assert.deepEqual(profiles.sort(), [
+    'all', 'artist', 'consumer', 'craft', 'creator', 'demand', 'found',
+    'marketing', 'position', 'revenue', 'ship', 'workflow'
+  ]);
+  assert.deepEqual(issues, []);
+});
+
+test('Pack Ship rejects partial installs, inflated counts and a missing marketing skill independently', async () => {
+  const { probeProfile, checkProfile } = await import('../scripts/lib/mcp-profiles.mjs');
+  const catalog = JSON.parse(fs.readFileSync('mcp/catalog.json', 'utf8'));
+  const bundle = catalog.plugins.find(p => p.name === 'suede-marketing');
+  const expected = catalog.skills.filter(s => bundle.skills.includes(s.name));
+  const good = probeProfile('marketing', expected.map(s => s.name));
+  const clip = 'suede-clip-to-guide';
+  assert.ok(expected.some(s => s.name === clip));
+  const errors = mutate => {
+    const replies = structuredClone(good);
+    mutate(replies);
+    const issues = [];
+    checkProfile('marketing', expected, replies, issue => issues.push(issue));
+    return issues.join('\n');
+  };
+  assert.equal(errors(() => {}), '');
+  assert.match(errors(r => { r.codex.content[0].text = 'Restart Codex.'; }), /stale codex install/);
+  assert.match(errors(r => { r.plugin.content[0].text = ''; }), /stale plugin install/);
+  assert.match(errors(r => { r.codex.structuredContent.commands.profileCodex += ' skills/suede-code'; }), /stale profileCodex/);
+  assert.match(errors(r => { r.groups.structuredContent.specialties[0].count++; }), /advertises/);
+  assert.match(errors(r => { r.groups.structuredContent.specialties[0].lanes[0].count++; }), /advertises/);
+  assert.match(errors(r => {
+    r.skills.structuredContent.skills = r.skills.structuredContent.skills.filter(s => s.name !== clip);
+  }), /missing suede-clip-to-guide/);
+  assert.match(errors(r => { r['get/' + clip].isError = true; }), /get_suede_skill failed for suede-clip-to-guide/);
 });

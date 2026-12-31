@@ -53,7 +53,7 @@ export function inlineForm(form) {
 
 // Pages that are not pages a reader lands on: verification files, social
 // card templates, redirect stubs.
-function isReaderPage(html) {
+export function isReaderPage(html) {
   return html.includes("</head>") && !/http-equiv="refresh"/i.test(html) && /<body\b/i.test(html);
 }
 
