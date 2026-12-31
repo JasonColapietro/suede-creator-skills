@@ -124,13 +124,14 @@ test("task pages ask the question, answer it in 40 to 60 words and name the top 
     assert.ok(words(answer) >= 40 && words(answer) <= 60, `${t.job.id}: direct answer is ${words(answer)} words`);
     assert.ok(answer.startsWith(`${name} from ${top.repo}`) && answer.includes(`${top.score}/100`), `${t.job.id}: answer must lead with the top pick and its score`);
     assert.ok(meta(html).includes(name) && meta(html).includes(`${top.score}/100`), `${t.job.id}: meta must name the top pick and its score`);
-    // The comparison table: one row per ranked skill, in score order.
+    // The comparison table: one row per ranked skill, in the
+    // shortlist's order (tests/test_directory_ranking.mjs covers the rule).
     const table = (html.match(/<table class="skill-table compare-table" id="task-skills">[\s\S]*?<\/table>/) || [""])[0];
     assert.match(table, /<th scope="col">Skill<\/th><th scope="col">Publisher<\/th><th scope="col">Suede Skill Check<\/th><th scope="col">License<\/th><th scope="col">What it does<\/th>/);
     const tbody = (table.match(/<tbody>[\s\S]*<\/tbody>/) || [""])[0];
     assert.equal((tbody.match(/<tr>/g) || []).length, t.rows.length, `${t.job.id}: table rows`);
     const scores = [...table.matchAll(/title="Suede Skill Check: (\d+)\/100/g)].map((m) => Number(m[1]));
-    assert.deepEqual(scores, [...scores].sort((a, b) => b - a), `${t.job.id}: table not in score order`);
+    assert.deepEqual(scores, t.rows.map((s) => s.score), `${t.job.id}: table out of order`);
     assert.ok(visibleFaq(html).length >= 4 && visibleFaq(html).length <= 6, `${t.job.id}: expected 4 to 6 questions`);
   }
 });

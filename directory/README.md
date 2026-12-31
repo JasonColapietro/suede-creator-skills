@@ -156,6 +156,8 @@ The build writes these pages beside the category directories:
 - `/saved/`: the reader's save list. It lives in the browser's local storage, needs no account, and never leaves the browser.
 - `/feed.xml`: an RSS feed of new listings for readers who follow the directory.
 
+Every ranked list for a job follows one rule (`scripts/directory/named-first.mjs`): skills whose name or title matches the job come first, then the other matches, and each group keeps its score order and tie-break. A name match that starts partway through a word ("arize" in `summarize`) counts only when the skill's summary matches the job too. The rule covers a topic page's summary, meta description, FAQ and tile, the task shortlists and their `llms.txt` lines. A topic page that carries a shortlist takes its summary from it, so one page names one leader. The full table on a topic page keeps its own order: full pages first, then by name. Alternatives pages, category pages, cost lanes, capability pages and `/top/` stay in score order. The rule never looks at the publisher, and Suede's own skills stay out of every ranked list.
+
 When editing `topics.json`, run `node scripts/directory/topics-count.mjs`. It prints every topic's match count and whether it publishes. Give it a topic id to list that topic's matches with the reason each one matched, or `--unmatched` to list the skills no published topic claims.
 
 ## Listing requests

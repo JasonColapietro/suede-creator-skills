@@ -166,7 +166,8 @@ test("the owner topic page carries the ranked shortlist and stays indexable and 
     const tbody = (section.match(/<table class="skill-table compare-table" id="task-skills">[\s\S]*?<tbody>([\s\S]*?)<\/tbody>/) || [])[1] || "";
     assert.equal((tbody.match(/<tr>/g) || []).length, t.rows.length, `${rel}: shortlist rows`);
     const scores = [...tbody.matchAll(/title="Suede Skill Check: (\d+)\/100/g)].map((m) => Number(m[1]));
-    assert.deepEqual(scores, [...scores].sort((a, b) => b - a), `${rel}: shortlist not in score order`);
+    // The order itself is covered by tests/test_directory_ranking.mjs.
+    assert.deepEqual(scores, t.rows.map((s) => s.score), `${rel}: shortlist out of order`);
     assert.doesNotMatch(section, /JasonColapietro\/suede-creator-skills/i, `${rel}: a Suede skill reached a ranking`);
     assert.ok(html.indexOf('id="shortlist"') < html.indexOf('id="all-title"'), `${rel}: the shortlist sits above the full list`);
   }

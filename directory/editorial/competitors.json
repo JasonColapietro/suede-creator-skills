@@ -88,7 +88,7 @@
         ["What does claude-plugins.dev install?", "Claude Code plugins with npx claude-plugins install, and agent skills with npx skills-installer install. The Suede Skills Directory gives npx skills add and a manual copy route on every listing."]
       ],
       "alt_faq": [
-        ["Which claude-plugins.dev alternative ranks skills by task?", "The Suede Skills Directory. Its {tasks} task shortlists rank the highest-scoring skills for jobs such as code review and SEO, and its {alternatives} alternatives pages compare skills from different publishers that do the same work."]
+        ["Which claude-plugins.dev alternative ranks skills by task?", "The Suede Skills Directory. Its {tasks} task shortlists rank graded skills for jobs such as code review and SEO, and its {alternatives} alternatives pages compare skills from different publishers that do the same work."]
       ],
       "sources": [
         { "title": "claude-plugins.dev", "url": "https://claude-plugins.dev/" },

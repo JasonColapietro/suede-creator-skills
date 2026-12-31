@@ -536,13 +536,13 @@ test('a topic page never leads with a skill its own shortlist excludes', () => {
   assert.ok(jobs.length >= 6, `${jobs.length} topics own a shortlist with exclusions`);
   for (const job of jobs) {
     const html = read(`docs/directory/topics/${job.owner}/index.html`);
-    const answer = html.match(/<p class="answer"><b>Highest-scoring[\s\S]*?<\/p>/)?.[0];
+    const answer = html.match(/<p class="answer"><b>First-ranked[\s\S]*?<\/p>/)?.[0];
     const description = html.match(/<meta name="description" content="([^"]*)"/)[1];
     assert.ok(answer, `${job.owner} has a short answer`);
     for (const id of job.exclude) {
       const [owner, repo, slug] = id.toLowerCase().split('/');
       assert.ok(!answer.includes(`/${owner}/${repo}/${slug}/"`), `${job.owner} short answer names ${id}`);
-      assert.ok(!description.includes(`${slug} leads`), `${job.owner} description names ${id}`);
+      assert.ok(!description.includes(`${slug} ranks first`) && !description.includes(`First: ${slug} `), `${job.owner} description names ${id}`);
     }
   }
 });
