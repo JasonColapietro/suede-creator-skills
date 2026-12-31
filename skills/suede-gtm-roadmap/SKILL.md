@@ -27,9 +27,9 @@ inbox makes the starting point more exact, and is optional.
 | "We do everything and nothing works" | Steps 1 to 6, starting with what is already running. |
 
 **Short answer:** the verdict and its main reason in one sentence, a second reason if
-the deadline or the size of the sale gives one, what to do instead with its first move
-and one calendar date to read the result, and what would change the answer. No table,
-no cards, about 200 words.
+the deadline or the size of the sale gives one, what to do instead with its first move,
+the skill that does it and one calendar date to read the result, and what would change
+the answer. No table, no cards, about 200 words.
 
 ## Steps
 

@@ -9,6 +9,8 @@ import path from "node:path";
 import { buildSkills, leadWithInstall, packSkills, toDirectoryHost, skillsText, enrichStructuredData, sitemapLastmods } from "../scripts/build-vercel.mjs";
 import { build as buildDirectory } from "../scripts/build-directory-site.mjs";
 import { addCard, addInline, inlineForm, signupTag, SIGNUP_SCRIPT } from "../scripts/email-capture.mjs";
+import { VISIT_SCRIPT, withVisitCount } from "../scripts/visit-count.mjs";
+import vm from "node:vm";
 
 const OLD = "https://skills.suedeai.ai";
 const NEW = "https://suedeai.directory";
@@ -543,6 +545,88 @@ test("both hosts state who Suede is: canon company and founder facts, official s
   }
 });
 
+// The visit counter runs in a stand-in browser. No request leaves the test.
+function runVisitCount({ hostname = "skills.suedeai.ai", nav = {}, copyFails = false, referrer = "" } = {}) {
+  const loaded = [], written = [];
+  let referrerAtLoad;
+  const clipboard = { writeText: text => { written.push(text); return copyFails ? Promise.reject(new Error("denied")) : Promise.resolve(); } };
+  const context = vm.createContext({
+    URL, URLSearchParams, location: { hostname }, navigator: { clipboard, ...nav },
+    document: { referrer, createElement: () => ({}), head: { appendChild: el => { loaded.push(el.src); referrerAtLoad = context.document.referrer; } } },
+  });
+  context.window = context;
+  vm.runInContext(fs.readFileSync(VISIT_SCRIPT, "utf8"), context);
+  const queue = () => [...(context.vaq || [])].map(args => [...args]);
+  return { clipboard, loaded, written, referrerAtLoad, events: () => queue().filter(([type]) => type === "event").map(([, data]) => JSON.parse(JSON.stringify(data))),
+    beforeSend: event => queue().find(([type]) => type === "beforeSend")[1](event), counting: () => "va" in context };
+}
+
+test("visit counting stays off outside the live site and for visitors who opt out", async () => {
+  assert.deepEqual(runVisitCount().loaded, ["/_vercel/insights/script.js"]);
+  for (const off of [{ hostname: "localhost" }, { hostname: "suedeai.directory" }, { hostname: "suedeai-skills-git-x.vercel.app" },
+    { nav: { doNotTrack: "1" } }, { nav: { globalPrivacyControl: true } }]) {
+    const page = runVisitCount(off);
+    await page.clipboard.writeText("/plugin install suede-skills@suede");
+    assert.deepEqual([page.loaded, page.counting(), page.written.length], [[], false, 1], JSON.stringify(off));
+  }
+});
+
+test("a visit keeps plain campaign tags only, and an event keeps the path only", () => {
+  const { beforeSend } = runVisitCount();
+  const page = "https://skills.suedeai.ai/plugins.html";
+  const tags = "?utm_source=news.letter&utm_medium=email&utm_campaign=jan-2027&utm_term=ci_gate&utm_content=v2";
+  assert.equal(beforeSend({ type: "pageview", url: `${page}${tags}&email=a%40b.c&token=1#codex` }).url, page + tags);
+  assert.equal(beforeSend({ type: "event", url: page + tags }).url, page);
+  for (const value of ["jane%40example.com", "jane@example.com", "jane%2540example.com", "Jane+Doe", "Jane%20Doe", "x".repeat(65)]) {
+    assert.equal(beforeSend({ type: "pageview", url: `${page}?utm_source=x&utm_content=${value}` }).url, `${page}?utm_source=x`, value);
+  }
+  assert.equal(beforeSend({ type: "pageview", url: `${page}?utm_email=jane&utm_id=7` }).url, page, "only the five standard tags");
+});
+
+test("a page path that holds an email address is not counted", () => {
+  const { beforeSend } = runVisitCount();
+  for (const type of ["pageview", "event"]) for (const name of ["jane@example.com", "jane%40example.com", "jane%2540example.com"]) {
+    assert.equal(beforeSend({ type, url: `https://skills.suedeai.ai/u/${name}` }), null, `${type} ${name}`);
+  }
+});
+
+test("Vercel's script finds the referring site, never the page there or its query", () => {
+  for (const [referrer, sent] of [["https://ref.example/account?email=jane@example.com#x", "https://ref.example/"],
+    ["android-app://com.example.reader/open?q=jane", "android-app://com.example.reader/"], ["", ""]]) {
+    assert.equal(runVisitCount({ referrer }).referrerAtLoad, sent, referrer);
+  }
+});
+
+test("copying an install command records the pack name and nothing else", async () => {
+  const page = runVisitCount();
+  const { installCommands } = await import("../scripts/lib/pack-ship.mjs");
+  const plugins = JSON.parse(fs.readFileSync(new URL("../.claude-plugin/marketplace.json", import.meta.url), "utf8")).plugins.map(p => p.name);
+  const counted = [
+    ...Object.values(installCommands).map(text => [text, "suede-skills"]),
+    ...plugins.flatMap(name => [[`/plugin install ${name}@suede`, name], [`claude plugin install ${name}@suede`, name]]),
+    ["npx skills add JasonColapietro/suede-creator-skills --all", "suede-skills"],
+    ["pipx install suede-creator-skills\nsuede-skills install", "suede-skills"],
+    ["git clone https://github.com/JasonColapietro/suede-creator-skills.git && bash suede-creator-skills/install.sh", "suede-skills"],
+  ];
+  const ignored = ["my private text", "/plugin marketplace add JasonColapietro/suede-creator-skills", "claude plugin install other@market",
+    "npx skills add JasonColapietro/suede-creator-skills --skill suede-ads", "Use suede-code to review my staged diff"];
+  for (const text of [...counted.map(([text]) => text), ...ignored]) await page.clipboard.writeText(text);
+  assert.deepEqual(page.events(), counted.map(([, pack]) => ({ name: "install_command_copied", data: { pack } })));
+  assert.equal(page.written.length, counted.length + ignored.length, "every copy still happens");
+
+  const denied = runVisitCount({ copyFails: true });
+  await assert.rejects(denied.clipboard.writeText(counted[0][0]), /denied/);
+  assert.deepEqual(denied.events(), [], "a failed copy is not counted");
+});
+
+test("the privacy note sits in the footer, once, and a page with nowhere to put it fails", () => {
+  const page = "<html><head></head><body><main><p>x</p></main><footer><p>y</p></footer></body></html>";
+  const once = withVisitCount(page);
+  assert.ok(once.indexOf("<p data-visit-note") > once.indexOf("<footer>") && once.indexOf("<p data-visit-note") < once.indexOf("</footer>"));
+  assert.equal(withVisitCount(once), once);
+  assert.throws(() => withVisitCount("<html><head></head><body><p>x</p></body></html>"), /privacy note/);
+});
+
 // Email sign-up: the shared Suede script served from each site's own origin,
 // the card on every page, inline forms on content pages, and the existing free
 // downloads as lead magnets.
@@ -595,6 +679,9 @@ test("the directory build ships the script byte for byte and puts the card on ev
   assert.match(state, /data-reward-url="\/state-of-agent-skills\/grades\.csv"/);
   assert.ok(fs.existsSync(path.join(out, "state-of-agent-skills/grades.csv")));
   assert.ok(state.indexOf("data-email-signup-inline") < state.indexOf('href="grades.csv" download'), "form sits above the existing download");
+  // Visit counting belongs to skills.suedeai.ai. The directory has its own.
+  assert.ok(!fs.existsSync(path.join(out, "visit-count.js")));
+  assert.deepEqual(htmlFiles(out).filter(rel => /visit-count|_vercel\/insights/.test(readOut(out, rel))), []);
   // Listing owners' sign-in pages keep the card away and get no inline form.
   assert.match(readOut(out, "maker/index.html"), /data-skip="[^"]*\/maker\/\*"/);
   assert.doesNotMatch(readOut(out, "maker/index.html"), /data-email-signup-inline/);
@@ -610,7 +697,18 @@ test("the skills build puts the card on every page and gives the S-Tier PDF to b
     return html.split(CARD).length !== 2;
   });
   assert.deepEqual(missing, []);
+  // Every reader page counts the visit once and says so on the page.
+  assert.deepEqual(fs.readFileSync(path.join(out, "visit-count.js")), fs.readFileSync(VISIT_SCRIPT));
+  assert.deepEqual(htmlFiles(out).filter(rel => {
+    const html = readOut(out, rel);
+    const reader = !/http-equiv="refresh"/i.test(html) && /<body\b/i.test(html) && !rel.startsWith("assets/");
+    const count = part => html.split(part).length - 1;
+    return count('<script src="/visit-count.js" defer></script>') !== Number(reader) || count("<p data-visit-note") !== Number(reader);
+  }), []);
   assert.match(readOut(out, "index.html"), /data-email-signup-inline data-source="home"/);
+  // The lower copy button says where its commands go.
+  const band = readOut(out, "index.html").match(/<section id="ship-band"[\s\S]*?<\/section>/)[0];
+  assert.match(band.replace(/<[^>]*>/g, " "), /\bterminal\b/);
   assert.match(readOut(out, "open-geo/index.html"), /data-email-signup-inline data-source="open-geo"/);
   assert.match(readOut(out, "skills/suede-seo-audit.html"), /data-email-signup-inline data-source="skill-page"/);
   assert.match(readOut(out, "blog/why-breadth-is-free.html"), /data-email-signup-inline data-source="article-end"/);
