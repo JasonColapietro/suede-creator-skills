@@ -61,10 +61,15 @@ test("generic price specifications work but selected-price currency cannot be bo
 });
 
 test("future datetime expiry is accepted and invalid or past dates are flagged", () => {
-  for (const priceValidUntil of ["2026-12-31", "2026-12-31T23:59:59+00:00", "2026-12-31T23:59:59Z"]) {
+  // The audit uses the current UTC review date. Keep fixtures safely on either side of it.
+  const now = Date.now();
+  const day = 24 * 60 * 60 * 1000;
+  const future = new Date(now + 7 * day).toISOString().slice(0, 10);
+  const past = new Date(now - 7 * day).toISOString().slice(0, 10);
+  for (const priceValidUntil of [future, `${future}T23:59:59+00:00`, `${future}T23:59:59Z`]) {
     assert.ok(!codes(merchant(product({ offers: { ...product().offers, priceValidUntil } }))).includes("merchant-price-expiry"));
   }
-  for (const priceValidUntil of ["2024-01-01", "2027-02-30", "2026-12-31T29:59:59Z"]) {
+  for (const priceValidUntil of [past, "2027-02-30", `${future}T29:59:59Z`]) {
     assert.ok(codes(merchant(product({ offers: { ...product().offers, priceValidUntil } }))).includes("merchant-price-expiry"));
   }
 });
