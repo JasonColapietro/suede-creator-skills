@@ -26,6 +26,7 @@
     "seo",
     "mcp"
   ],
+  "icon": "./.claude-plugin/icon.png",
   "skills": "./skills/",
   "agents": [
     "./skills/suede-graph-flo-xr/agents/suede-graph-flo-xr-scout.md",

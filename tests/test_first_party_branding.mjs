@@ -1,3 +1,4 @@
+import './test_openai_plugin.mjs';
 import './test_visibility_scope.mjs';
 import './test_pack_ship.mjs';
 import './test_founder_recognition.mjs';
