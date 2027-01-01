@@ -25,8 +25,9 @@ import { bestClaudeSkillsMarkdown, assessmentDates } from "./directory/best-clau
 import { fitSentences, sameOwnContent } from "./directory/metadata.mjs";
 import { loadBreakoutHistory, ARCHIVE_PATH as RISING_ARCHIVE_PATH } from "./directory/rising-archive.mjs";
 import { loadTaskConfig, planTasks, planAlternatives, resolveTaskOwners, isFirstParty, withArticle, TASK_GATE, PER_REPO_MAX } from "./directory/task-pages.mjs";
+import { ORDER_RULE, byScore, namedFirst } from "./directory/named-first.mjs";
 import { planRelated } from "./directory/related-listings.mjs";
-import { loadTopicConfig, planTopics, topicsBySkill, similarByTopic, TOPIC_GATE, TOPIC_SMALL_MAX, RELATED_TOPICS_MAX } from "./directory/topics.mjs";
+import { loadTopicConfig, planTopics, topicLeaders, topicsBySkill, similarByTopic, TOPIC_GATE, TOPIC_SMALL_MAX, RELATED_TOPICS_MAX } from "./directory/topics.mjs";
 import { LANES, FLAGS, laneById, flagById, costLane, skillFlags, planFacets } from "./directory/facets.mjs";
 import { loadListedSince, applyListedSince, serializeLedger, isNewListing, isRecentlyUpdated, NEW_DAYS } from "./directory/listed-since.mjs";
 import { validateInstalls } from "./directory/installs.mjs";
@@ -629,6 +630,10 @@ const RELATED = planRelated(data.skills, { topicIds: (s) => (TOPICS_BY_SKILL.get
 for (const [id, topic] of resolveTaskOwners(TASKS, TOPIC_PLAN.topics)) TASK_OWNERS.set(id, topic);
 const OWNED_TASK = new Map(TASKS.filter(taskOwner).map((t) => [taskOwner(t).topic.id, t]));
 const topicPath = (t) => `${TOPICS_PATH}${t.topic.id}/`;
+// The skills a topic page names first. A page that carries a task's shortlist
+// takes them from it, so its summary, meta description, FAQ and tile name the
+// same leader as the shortlist and its llms.txt line.
+const leadersOf = (t) => topicLeaders(t, OWNED_TASK.get(t.topic.id)?.rows);
 const groupById = new Map(TOPIC_CONFIG.groups.map((g) => [g.id, g]));
 const FACETS = planFacets(data.skills);
 const LANES_LIVE = FACETS.lanes.filter((l) => l.rows.length);
@@ -638,7 +643,6 @@ const flagPath = (id) => `${FEATURES_PATH}${id}/`;
 const LISTED_FILE = path.join(repoRoot, "directory", "listed-since.json");
 const LISTED_NEXT = applyListedSince(loadListedSince(LISTED_FILE), data.skills, data.generated).next;
 const LISTED_FLOOR = Object.values(LISTED_NEXT.dates).reduce((m, d) => (d < m ? d : m), data.generated);
-const byScore = (a, b) => b.score - a.score || b.lists.length - a.lists.length || a.id.localeCompare(b.id);
 // A Suede-only reassessment must not advance third-party browse windows.
 const BROWSE_DATE = data.skills.reduce((latest, s) => {
   if (isFirstParty(s)) return latest;
@@ -2525,7 +2529,7 @@ function taskDirectAnswer(t) {
   const top = t.rows[0];
   const repoCount = new Set(t.rows.map((s) => s.repo_slug)).size;
   const of = t.rows.length === t.matches.length ? `all ${fmt(t.matches.length)}` : `the top ${fmt(t.rows.length)} of ${fmt(t.matches.length)}`;
-  const lead = `${displayName(top)} from ${top.repo} is the highest-scoring Claude Code skill for ${t.job.topic}, at ${top.score}/100 (grade ${top.grade}) on the Suede Skill Check.`;
+  const lead = `${displayName(top)} from ${top.repo} ranks first among Claude Code skills for ${t.job.topic}, with ${top.score}/100 (grade ${top.grade}) on the Suede Skill Check.`;
   const table = `The table below compares ${of} listed ${t.job.noun} skills from ${plural(repoCount, "repository", "repositories")} by score, publisher and license, using the ${longDate(data.generated)} snapshot of ${SITE_LABEL}.`;
   return answerWithin([`${lead} ${table}`, `${lead} ${table} Every score follows the published rubric.`, `${lead.replace(/ \(grade [A-D]\)/, "")} ${table}`], `task ${t.job.id}`);
 }
@@ -2535,11 +2539,11 @@ function taskFaq(t) {
   const drivers = fullPointDrivers(top);
   const subject = `${t.job.noun} skills on this page`;
   const faq = [
-    [`Which ${t.job.noun} skill has the highest Suede Skill Check score?`, `${displayName(top)} from ${top.repo} scores ${top.score}/100, grade ${top.grade}, the highest of the ${fmt(t.matches.length)} listed ${t.job.noun} skills in the ${longDate(data.generated)} snapshot.${drivers.length ? ` It earns full points for ${listPhrase(drivers)}.` : ""}${t.rows[1] ? ` ${displayName(t.rows[1])} from ${t.rows[1].repo} follows at ${t.rows[1].score}/100.` : ""}`],
+    [`Which ${t.job.noun} skill ranks first?`, `${displayName(top)} from ${top.repo} ranks first of the ${fmt(t.matches.length)} listed ${t.job.noun} skills, with ${top.score}/100 (grade ${top.grade}) on the Suede Skill Check in the ${longDate(data.generated)} snapshot. ${ORDER_RULE}${drivers.length ? ` ${displayName(top)} earns full points for ${listPhrase(drivers)}.` : ""}${t.rows[1] ? ` ${displayName(t.rows[1])} from ${t.rows[1].repo} follows at ${t.rows[1].score}/100.` : ""}`],
     [`How do I install ${withArticle(t.job.noun)} skill in Claude Code?`, installAnswer(t.rows, t.job.noun)],
     [`Are these ${t.job.noun} skills free?`, freeAnswer(t.rows, subject)],
     [`Do these ${t.job.noun} skills work with Codex and Cursor?`, agentsAnswer(t.rows, subject)],
-    [`How does ${SITE_LABEL} rank ${t.job.noun} skills?`, `By Suede Skill Check score from 0 to 99, which adds structure, description quality, instruction depth, bundled files, maintenance and curated-list citations, all read from each skill's published files. A skill joins this page when its name or summary matches the ${t.job.topic} keyword map; each repository fills at most three rows, so the table compares publishers.`],
+    [`How does ${SITE_LABEL} rank ${t.job.noun} skills?`, `${ORDER_RULE} The score runs from 0 to 99 and adds structure, description quality, instruction depth, bundled files, maintenance and curated-list citations, all read from each skill's published files. A skill joins this page when its name or summary matches the ${t.job.topic} keyword map; each repository fills at most three rows, so the table compares publishers.`],
   ];
   const official = t.rows.filter((s) => s.official);
   if (official.length) {
@@ -2570,7 +2574,7 @@ function renderTask(t) {
       </ul>
       <section class="panel" aria-labelledby="compare-title">
         <h2 id="compare-title">Compare ${fmt(t.rows.length)} Claude Code skills for ${esc(t.job.topic)}</h2>
-        <p class="muted">Ranked by Suede Skill Check score. Linked names open the directory listing; scores come from the <a href="${rel(here, "directory/methodology/")}#score">published rubric</a>.</p>
+        <p class="muted">${ORDER_RULE} Linked names open the directory listing; scores come from the <a href="${rel(here, "directory/methodology/")}#score">published rubric</a>.</p>
 ${compareTable(here, t.rows, { id: "task-skills" })}
       </section>
 ${faq.html}
@@ -2589,10 +2593,10 @@ ${servicesCta("task", cats[0], here)}
   const title = taskTitle(t);
   const n = t.rows.length;
   const description = fitMeta([
-    `Compare ${n} graded Claude Code skills for ${t.job.topic}. ${displayName(top)} from ${top.repo} leads at ${top.score}/100 on the Suede Skill Check.`,
-    `Compare ${n} graded Claude Code skills for ${t.job.topic}. ${displayName(top)} leads at ${top.score}/100 on the Suede Skill Check.`,
-    `${displayName(top)} leads ${n} graded Claude Code skills for ${t.job.topic} at ${top.score}/100. Compare scores, licenses and installs.`,
-    `${displayName(top)} leads ${n} Claude Code skills for ${t.job.topic} at ${top.score}/100.`,
+    `Compare ${n} graded Claude Code skills for ${t.job.topic}. ${displayName(top)} from ${top.repo} ranks first (${top.score}/100 on the Suede Skill Check).`,
+    `Compare ${n} graded Claude Code skills for ${t.job.topic}. ${displayName(top)} ranks first (${top.score}/100 on the Suede Skill Check).`,
+    `${displayName(top)} (${top.score}/100) ranks first of ${n} graded Claude Code skills for ${t.job.topic}. Compare scores, licenses and installs.`,
+    `${displayName(top)} (${top.score}/100) ranks first of ${n} Claude Code skills for ${t.job.topic}.`,
   ], `task ${t.job.id}`);
   const keywords = setKeywords(here, [`claude code skills for ${t.job.topic}`, `best ${t.job.noun} skills for claude code`, `${t.job.noun} claude skills`, `${t.job.noun} agent skills`, `${t.job.noun} skills for codex`, `best claude skills for ${t.job.topic}`]);
   files.set(`${here}index.html`, page({
@@ -2628,7 +2632,7 @@ ${servicesCta("task", cats[0], here)}
       bc.ld,
       faq.ld,
     ],
-    footerNote: `Claude Code skills for ${esc(t.job.topic)}, ranked by the Suede Skill Check on ${SITE_LABEL}. Every skill belongs to its publisher and links to its source.`,
+    footerNote: `Claude Code skills for ${esc(t.job.topic)}, graded by the Suede Skill Check on ${SITE_LABEL}. Every skill belongs to its publisher and links to its source.`,
   }));
 }
 
@@ -2668,8 +2672,8 @@ function shortlistSection(here, k) {
   const alts = k.rows.map((s) => altBySkill.get(s.id)).filter(Boolean);
   return `      <section class="panel" id="${SHORTLIST_ID}" aria-labelledby="${SHORTLIST_ID}-title">
         <h2 id="${SHORTLIST_ID}-title">Best Claude Code skills for ${esc(k.job.topic)}: ${fmt(k.rows.length)} ranked</h2>
-        <p>${esc(displayName(top))} from ${esc(top.repo)} is the highest-scoring Claude Code skill for ${esc(k.job.topic)}, at ${top.score}/100 (grade ${top.grade}) on the Suede Skill Check.${k.rows[1] ? ` ${esc(displayName(k.rows[1]))} from ${esc(k.rows[1].repo)} follows at ${k.rows[1].score}/100.` : ""}</p>
-        <p class="muted">Ranked by Suede Skill Check score, with at most ${PER_REPO_MAX} skills from one repository so the table compares publishers. Suede's own skills are never ranked. Scores come from the <a href="${rel(here, "directory/methodology/")}#score">published rubric</a>.</p>
+        <p>${esc(displayName(top))} from ${esc(top.repo)} ranks first among Claude Code skills for ${esc(k.job.topic)}, with ${top.score}/100 (grade ${top.grade}) on the Suede Skill Check.${k.rows[1] ? ` ${esc(displayName(k.rows[1]))} from ${esc(k.rows[1].repo)} follows at ${k.rows[1].score}/100.` : ""}</p>
+        <p class="muted">${ORDER_RULE} At most ${PER_REPO_MAX} skills come from one repository, so the table compares publishers. Suede's own skills are never ranked. Scores come from the <a href="${rel(here, "directory/methodology/")}#score">published rubric</a>.</p>
 ${compareTable(here, k.rows, { id: "task-skills" })}
 ${alts.length ? `        <h3>Compare alternatives</h3>
         <div class="links">
@@ -2682,16 +2686,16 @@ function renderTaskHub() {
   const here = TASKS_PATH;
   const hubFaq = faqBlock(here, [
     ["What is a Claude Code skill?", "A skill is a folder with a SKILL.md file: a name, a description that tells the agent when to use it, and the instructions it follows, sometimes with scripts and reference files beside it. Claude Code loads a skill when a request matches its description. Codex and Cursor read the same Agent Skills format."],
-    ["How are the shortlists ranked?", `By Suede Skill Check score from 0 to 99, which adds structure, description quality, instruction depth, bundled files, maintenance and curated-list citations, all read from each skill's published files. Each repository fills at most three rows, so a table compares publishers instead of one repository's variations.`],
+    ["How are the shortlists ranked?", `${ORDER_RULE} The score runs from 0 to 99 and adds structure, description quality, instruction depth, bundled files, maintenance and curated-list citations, all read from each skill's published files. Each repository fills at most three rows, so a table compares publishers instead of one repository's variations.`],
     ["Are the skills on these shortlists free?", "Every listed skill is published in a public GitHub repository and costs nothing to download. Each table shows the license, so you can see at a glance which skills allow commercial use. Skills that call an outside service may need an account with that service."],
     ["Do the shortlists include Suede's own skills?", "No. Suede publishes this directory, so its own skills are never ranked on a task page. They are catalogued separately on the Suede Skills site and pass the same listing rules."],
     ["How often do the shortlists change?", `Each directory refresh re-reads the source repositories and rescores every listed skill, so rankings follow the published files. The figures on each page name the snapshot they come from; this hub uses the ${longDate(data.generated)} snapshot.`],
   ]);
   const bc = crumbs(here, [["directory/", "Directory"], [null, "Skills by task"]]);
   const title = `Claude Code Skills by Task: ${TASKS.length} Graded Shortlists`;
-  const description = fitMeta([`Find the best Claude Code skills for ${TASKS.slice(0, 4).map((t) => t.job.topic).join(", ")} and ${fmt(TASKS.length - 4)} more tasks, ranked by the Suede Skill Check.`, `Find the best Claude Code skills for ${fmt(TASKS.length)} tasks, each a shortlist ranked by the Suede Skill Check with scores and licenses.`], "task hub");
+  const description = fitMeta([`Find the best Claude Code skills for ${TASKS.slice(0, 4).map((t) => t.job.topic).join(", ")} and ${fmt(TASKS.length - 4)} more tasks, graded by the Suede Skill Check.`, `Find the best Claude Code skills for ${fmt(TASKS.length)} tasks, each a shortlist graded by the Suede Skill Check with scores and licenses.`], "task hub");
   const body = `${bc.html}
-      <p class="lead">Pick the job, get the shortlist. Each page answers one question, such as which skills are best for ${esc(listPhrase(TASKS.slice(0, 3).map((t) => t.job.topic)))}, with a comparison table ranked by the Suede Skill Check and answers on install, licenses and agent support.</p>
+      <p class="lead">Pick the job, get the shortlist. Each page answers one question, such as which skills are best for ${esc(listPhrase(TASKS.slice(0, 3).map((t) => t.job.topic)))}, with a graded comparison table and answers on install, licenses and agent support. ${ORDER_RULE}</p>
       <section class="panel" aria-labelledby="tasks-title">
         <h2 id="tasks-title">${plural(TASKS.length, "task")}</h2>
         <div class="links">
@@ -2706,7 +2710,7 @@ ${TASKS.map((t) => `          <a class="link-row" href="${taskHref(here, t)}"><b
       <section class="panel" aria-labelledby="use-title">
         <h2 id="use-title">How to use a shortlist</h2>
         <ol>
-          <li><b>Read the direct answer.</b> The first paragraph names the highest-scoring skill for the task and how many listed skills were compared.</li>
+          <li><b>Read the direct answer.</b> The first paragraph names the skill that ranks first for the task and how many listed skills were compared.</li>
           <li><b>Scan the table.</b> Each row shows the skill, its publisher, its Suede Skill Check score and its license, with a one-line description of what it does. Official publishers are marked.</li>
           <li><b>Open the full skill page.</b> It lists the files in the skill folder, the scripts, credentials and outside hosts it uses, and copy-ready install commands for Claude Code and Codex.</li>
           <li><b>Install one skill and try it.</b> Run the install command, then give your agent a request that matches the skill's description.</li>
@@ -2815,7 +2819,7 @@ ${faq.html}
         <h2 id="next-title">Keep comparing</h2>
         <div class="links">
           <a class="link-row" href="${rel(here, skillPath(s))}"><b>${esc(displayName(s))}</b><span>Install steps, score breakdown and README badge</span></a>
-          <a class="link-row" href="${taskHref(here, a.task)}"><b>Best Claude Code skills for ${esc(a.task.job.topic)}</b><span>${plural(a.task.rows.length, "skill")} ranked by the Suede Skill Check</span></a>
+          <a class="link-row" href="${taskHref(here, a.task)}"><b>Best Claude Code skills for ${esc(a.task.job.topic)}</b><span>${plural(a.task.rows.length, "skill")} compared</span></a>
 ${more.map((o) => `          <a class="link-row" href="${rel(here, altPath(o.s))}"><b>${esc(altName(o.s))} alternatives</b><span>${plural(o.peers.length, "similar skill")}</span></a>`).join("\n")}
         </div>
       </section>`;
@@ -4024,8 +4028,8 @@ const TILE_MAX_DOTS = TILE_COLS * 6;
 const gradeCounts = (rows) => Object.fromEntries(["A", "B", "C", "D"].map((g) => [g, rows.filter((s) => s.grade === g).length]));
 const gradeSummary = (rows) => { const n = gradeCounts(rows); return `${n.A} grade A, ${n.B} grade B, ${n.C} grade C and ${n.D} grade D`; };
 function topPick(t) {
-  const ranked = t.rows.filter((s) => !isFirstParty(s)).sort((a, b) => Number(b.featured) - Number(a.featured) || byScore(a, b));
-  return ranked[0] || null;
+  const rest = () => t.rows.filter((s) => !isFirstParty(s)).sort(namedFirst((s) => t.named.has(s.id), byScore));
+  return leadersOf(t)[0] || rest()[0] || null;
 }
 // One 4px dot on a 6px cell per skill, best score first, one path per grade.
 function tileMatrix(t) {
@@ -4066,7 +4070,7 @@ function bestOfSection(here) {
   }
   return `      <section class="panel best-of" aria-labelledby="best-of-title">
         <div class="board-head"><h2 id="best-of-title">Best of</h2></div>
-        <p class="muted">Each tile charts its topic: one dot per listed skill, best score first, colored by grade, with the top pick named. Suede's own skills are not ranked.</p>
+        <p class="muted">Each tile charts its topic: one dot per listed skill, best score first, colored by grade, with the page's first-ranked skill named. ${ORDER_RULE} Suede's own skills are not ranked.</p>
         <div class="tile-grid">
 ${BEST_OF.map((t) => topicTile(here, t)).join("\n")}
         </div>
@@ -4151,7 +4155,8 @@ ${skillTable(here, rows, { id, showRepo: true, caption })}`;
 const nameOrCount = (xs, noun) => (xs.length <= 3 ? listPhrase(xs.map((s) => displayName(s))) : `${fmt(xs.length)} ${noun}`);
 
 // Questions a searcher brings to a topic page, answered from that topic's own
-// rows: its top pick, its licenses, its install route and how it was matched.
+// rows: its first-ranked skill, its licenses, its install route and how it was matched.
+// A page without a shortlist ranks its full pages, and says so.
 function topicFaq(t, best) {
   const { noun } = t.topic;
   const rows = t.rows;
@@ -4159,7 +4164,7 @@ function topicFaq(t, best) {
   const faq = [];
   if (top) {
     const drivers = fullPointDrivers(top);
-    faq.push([`Which ${noun} skill has the highest Suede Skill Check score?`, `${displayName(top)} from ${top.repo} scores ${top.score}/100, grade ${top.grade}, the highest-scoring ${noun} skill with a full directory page in the ${longDate(data.generated)} snapshot.${drivers.length ? ` It earns full points for ${listPhrase(drivers)}.` : ""}${best[1] ? ` ${displayName(best[1])} from ${best[1].repo} follows at ${best[1].score}/100.` : ""} Suede's own skills are not ranked.`]);
+    faq.push([`Which ${noun} skill ranks first?`, `${displayName(top)} from ${top.repo} ranks first${OWNED_TASK.has(t.topic.id) ? "" : ` among ${noun} skills with a full directory page`}, with ${top.score}/100 (grade ${top.grade}) on the Suede Skill Check in the ${longDate(data.generated)} snapshot. ${ORDER_RULE}${drivers.length ? ` ${displayName(top)} earns full points for ${listPhrase(drivers)}.` : ""}${best[1] ? ` The next skill from another repository is ${displayName(best[1])} from ${best[1].repo}, with ${best[1].score}/100.` : ""} Suede's own skills are not ranked.`]);
   }
   const kinds = { open: [], noncommercial: [], restricted: [], unknown: [] };
   for (const s of rows) kinds[licenseKind(s)].push(s);
@@ -4207,7 +4212,7 @@ function renderTopic(t) {
   const rows = t.rows;
   const repoCount = new Set(rows.map((s) => s.repo_slug)).size;
   const full = rows.filter((s) => s.featured).length;
-  const best = bestOf(rows);
+  const best = leadersOf(t);
   const intro = t.topic.intro || `Agent skills for ${noun} work in Claude Code, Codex and Cursor, collected from ${plural(repoCount, "repository", "repositories")} across the directory's categories.`;
   const catCounts = t.categories.map((c) => [c, rows.filter((s) => s.category === c).length]).sort((a, b) => b[1] - a[1]);
   const scripts = rows.filter((s) => s.has_scripts).length;
@@ -4222,7 +4227,7 @@ function renderTopic(t) {
   // the rest of its group, largest first.
   const siblings = small && !related.length ? TOPICS.filter((o) => o !== t && o.topic.group === t.topic.group).sort((a, b) => b.rows.length - a.rows.length || a.topic.name.localeCompare(b.topic.name)).slice(0, RELATED_TOPICS_MAX) : [];
   const body = `      <p class="lead">${esc(intro)}</p>
-${best.length ? `      <p class="answer"><b>Highest-scoring ${esc(noun)} skills</b> in the ${longDate(data.generated)} snapshot: ${listPhrase(best.map((s) => `<a href="${rel(here, skillPath(s))}">${esc(displayName(s))}</a> from ${esc(s.repo)} (${s.score}/100)`))}. Scores come from the <a href="${rel(here, "directory/methodology/")}">Suede Skill Check</a>.</p>` : ""}
+${best.length ? `      <p class="answer"><b>First-ranked ${esc(noun)} ${best.length === 1 ? "skill" : "skills"}</b>${owned ? "" : best.length === 1 ? " with a full page" : " with full pages"} in the ${longDate(data.generated)} snapshot${best.length === 1 ? "" : ", one from each repository"}: ${listPhrase(best.map((s) => `${listingLink(here, s)} from ${esc(s.repo)} (${s.score}/100)`))}. ${owned ? "" : `${ORDER_RULE} `}Scores come from the <a href="${rel(here, "directory/methodology/")}">Suede Skill Check</a>.</p>` : ""}
       <ul class="stat-row" aria-label="Topic size">
         <li><b>${fmt(rows.length)}</b> listed skills</li>
         <li><b>${fmt(repoCount)}</b> repositories</li>
@@ -4256,7 +4261,8 @@ ${servicesCta("browse", catCounts[0][0], here)}`;
     trail: [["directory/", "Directory"], [TOPICS_PATH, "Topics"], [null, name]],
     title: pickTitle([`${name} Skills for Claude Code and Codex`, `${name} Agent Skills for Claude Code`, `${name} Agent Skills`, `${name} Skills | Suede`], `topic ${t.topic.id}`),
     description: fitMeta([
-      `Browse ${fmt(n)} ${noun} skills for Claude Code and Codex from ${plural(repoCount, "repository", "repositories")}, graded 0 to 99 and linked to source.${top ? ` ${displayName(top)} leads at ${top.score}/100.` : ""}`,
+      `Browse ${fmt(n)} ${noun} skills for Claude Code and Codex from ${plural(repoCount, "repository", "repositories")}, graded 0 to 99 and linked to source.${top ? ` ${displayName(top)} ranks first (${top.score}/100).` : ""}`,
+      ...(top ? [`Browse ${fmt(n)} ${noun} skills for Claude Code and Codex from ${plural(repoCount, "repository", "repositories")}, graded 0 to 99 and linked to source. First: ${displayName(top)} (${top.score}/100).`] : []),
       `Browse ${fmt(n)} ${noun} skills for Claude Code and Codex from ${plural(repoCount, "repository", "repositories")}, graded 0 to 99 and linked to source.`,
       `${fmt(n)} ${noun} skills for Claude Code and Codex, graded 0 to 99.`,
       `${fmt(n)} ${noun} agent skills for Claude Code, Codex and Cursor, each graded 0 to 99 on the Suede Skill Check.`,
@@ -5643,7 +5649,7 @@ const llmsCheckLine = `- [Skill AI-visibility check](${url(CHECK_PATH)}): A free
 const llmsAgents = fs.existsSync(path.join(repoRoot, "directory/agents.json")) ? [`- [AI Agents](${DIR_URL}agents/): ${agentCounts.products} products and ${agentCounts.editions} runnable repository and hosted editions, with separate documentation, repository evidence and hosted disclosure ratings /10.${agentCounts.ungraded ? ` Browse [${agentCounts.ungraded} ungraded agents](${DIR_URL}agents/ungraded/) with official sources.` : ""}`] : [];
 // Then the task pages, so "best Claude Code skills for <task>" has a page to cite.
 const llmsTaskLines = TASKS.length
-  ? [`- [Claude Code skills by task](${url(TASKS_PATH)}): ${TASKS.length} graded shortlists, one per task, each with a comparison table and answers on install, licenses and agent support:`, ...TASKS.map((t) => `  - [Best Claude Code skills for ${t.job.topic}](${url(taskPath(t))}): ${displayName(t.rows[0])} from ${t.rows[0].repo} leads at ${t.rows[0].score}/100; ${t.rows.length} skills compared.`)]
+  ? [`- [Claude Code skills by task](${url(TASKS_PATH)}): ${TASKS.length} graded shortlists, one per task, each with a comparison table and answers on install, licenses and agent support. ${ORDER_RULE}`, ...TASKS.map((t) => `  - [Best Claude Code skills for ${t.job.topic}](${url(taskPath(t))}): ${displayName(t.rows[0])} from ${t.rows[0].repo} ranks first with ${t.rows[0].score}/100; ${t.rows.length} skills compared.`)]
   : [];
 const llmsMoreLines = [
   `- [Security](${url(SECURITY_PATH)}): What the directory checks before listing a skill (structure, license, policy, what the files touch on ${fmt(featured.length)} full pages), three documented registry attacks with sources, and a review checklist.`,

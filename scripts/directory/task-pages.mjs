@@ -12,6 +12,7 @@
 // summary mentions the job only in passing.
 
 import fs from "node:fs";
+import { isNamedFor, nameText, namedFirst } from "./named-first.mjs";
 
 // Suede publishes the directory, so its own skills never appear in a
 // ranking or as an alternative: the directory promises neutrality.
@@ -88,15 +89,20 @@ export function loadTaskConfig(file, categorySlugs) {
   return cfg;
 }
 
+// Whether a skill's one-sentence summary matches the job, in a category the job
+// allows.
+const mentionsJob = (job, s) => Boolean(job.textRe) && job.categories.includes(s.category) && job.textRe.test(s.summary || firstSentence(s.description));
+
 // Why a skill matched, or null. "name" outranks "text" when two skills tie.
 export function matchReason(job, s) {
   if (isFirstParty(s) || job.excludeSet.has(`${s.repo}/${s.slug}`.toLowerCase())) return null;
   const nameFits = !job.nameCategories || job.nameCategories.includes(s.category);
-  if (nameFits && job.nameRe.test(`${s.name.replace(/[-_]+/g, " ")} ${s.display_name || ""}`)) return "name";
-  if (job.textRe && job.categories.includes(s.category) && job.textRe.test(s.summary || firstSentence(s.description))) return "text";
-  return null;
+  if (nameFits && job.nameRe.test(nameText(s))) return "name";
+  return mentionsJob(job, s) ? "text" : null;
 }
 
+// Score order with the shortlist's own tie-break. The match list and the
+// alternatives pages use it as it is; a shortlist puts named skills first.
 const rank = (a, b) =>
   b.s.score - a.s.score || (a.reason === "name" ? 0 : 1) - (b.reason === "name" ? 0 : 1) || Number(b.s.featured) - Number(a.s.featured) || b.s.lists.length - a.s.lists.length || a.s.id.localeCompare(b.s.id);
 
@@ -106,18 +112,20 @@ export function planTasks(cfg, skills) {
     const matches = skills.map((s) => ({ s, reason: matchReason(job, s) })).filter((m) => m.reason).sort(rank);
     const strong = matches.filter((m) => m.s.featured && m.s.score >= TASK_GATE.strongScore);
     const published = matches.length >= TASK_GATE.minListed && strong.length >= TASK_GATE.minStrongPages;
-    // The table keeps the ranking but caps each repository, so one large
-    // collection cannot fill a comparison on its own.
+    const named = new Set(matches.filter((m) => m.reason === "name" && isNamedFor(job.nameRe, m.s, mentionsJob(job, m.s))).map((m) => m.s.id));
+    // The table puts skills named for the job first (named-first.mjs), then
+    // caps each repository, so one large collection cannot fill a comparison
+    // on its own.
     const perRepo = new Map();
     const rows = [];
-    for (const m of matches) {
+    for (const m of [...matches].sort(namedFirst((x) => named.has(x.s.id), rank))) {
       const n = perRepo.get(m.s.repo_slug) || 0;
       if (n >= PER_REPO_MAX) continue;
       perRepo.set(m.s.repo_slug, n + 1);
       rows.push(m.s);
       if (rows.length === TABLE_MAX) break;
     }
-    return { job, matches: matches.map((m) => m.s), reasons: new Map(matches.map((m) => [m.s.id, m.reason])), strong: strong.map((m) => m.s), published, rows };
+    return { job, matches: matches.map((m) => m.s), reasons: new Map(matches.map((m) => [m.s.id, m.reason])), named, strong: strong.map((m) => m.s), published, rows };
   });
 }
 

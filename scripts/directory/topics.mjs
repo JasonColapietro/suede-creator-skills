@@ -16,6 +16,8 @@
 
 import fs from "node:fs";
 import { hasListingPage, isCurrent } from "./related-listings.mjs";
+import { byScore, isNamedFor, nameText, namedFirst } from "./named-first.mjs";
+import { isFirstParty } from "./task-pages.mjs";
 
 export const TOPIC_GATE = { minListed: 3 };
 // Which published topic pages search engines are asked to index. A topic page
@@ -88,17 +90,20 @@ export function loadTopicConfig(file, categorySlugs) {
   return cfg;
 }
 
+// Whether a skill's summary (or, with scope "description", its description)
+// matches the topic's text pattern, in a category the topic allows.
+function mentionsTopic(topic, s) {
+  if (!topic.textRe || !topic.categories.includes(s.category)) return false;
+  return topic.textRe.test(topic.scope === "description" ? String(s.description || "") : s.summary || firstSentence(s.description));
+}
+
 // Why a skill matched a topic, or null. "name" outranks "path" outranks "text".
 export function topicMatch(topic, s) {
   if (topic.excludeSet.has(`${s.repo}/${s.slug}`.toLowerCase())) return null;
   const nameFits = !topic.nameCategories || topic.nameCategories.includes(s.category);
-  if (topic.nameRe && nameFits && topic.nameRe.test(`${s.name.replace(/[-_]+/g, " ")} ${s.display_name || ""}`)) return "name";
+  if (topic.nameRe && nameFits && topic.nameRe.test(nameText(s))) return "name";
   if (topic.pathRe && nameFits && s.dir !== "." && topic.pathRe.test(String(s.dir).replace(/[-_/]+/g, " "))) return "path";
-  if (topic.textRe && topic.categories.includes(s.category)) {
-    const text = topic.scope === "description" ? String(s.description || "") : s.summary || firstSentence(s.description);
-    if (topic.textRe.test(text)) return "text";
-  }
-  return null;
+  return mentionsTopic(topic, s) ? "text" : null;
 }
 
 // Table order matches the category pages: full pages first, then by name.
@@ -113,14 +118,33 @@ export function planTopics(cfg, skills) {
       if (r) reasons.set(s.id, r);
     }
     const rows = skills.filter((s) => reasons.has(s.id)).sort(byListing);
+    // The rows named for the topic, which every ranked list puts first
+    // (named-first.mjs). The table itself keeps its own order.
+    const named = new Set(rows.filter((s) => reasons.get(s.id) === "name" && isNamedFor(topic.nameRe, s, mentionsTopic(topic, s))).map((s) => s.id));
     const strong = rows.filter((s) => s.featured && s.score >= 80);
     const published = rows.length >= TOPIC_GATE.minListed;
     const categories = [...new Set(rows.map((s) => s.category))];
-    return { topic, rows, reasons, strong, published, indexable: published && !isThinTopic(rows), categories };
+    return { topic, rows, reasons, named, strong, published, indexable: published && !isThinTopic(rows), categories };
   });
   const byGroup = new Map(cfg.groups.map((g) => [g.id, { group: g, topics: [] }]));
   for (const t of topics) byGroup.get(t.topic.group).topics.push(t);
   return { topics, groups: [...byGroup.values()] };
+}
+
+// The skills a topic page names first, one from each repository: the page's
+// own ranked shortlist when it carries one (`shortlist`, the rows of the task
+// the topic owns), so the summary and the shortlist never name different
+// leaders, else its full pages in named-first order. Suede's own skills are
+// never ranked.
+export function topicLeaders(t, shortlist = null, n = 3) {
+  const ranked = shortlist || t.rows.filter((s) => s.featured && !isFirstParty(s)).sort(namedFirst((s) => t.named.has(s.id), byScore));
+  const leaders = [];
+  for (const s of ranked) {
+    if (leaders.some((o) => o.repo_slug === s.repo_slug)) continue;
+    leaders.push(s);
+    if (leaders.length === n) break;
+  }
+  return leaders;
 }
 
 // The topics that list a skill, in topics.json order; the first is primary.
