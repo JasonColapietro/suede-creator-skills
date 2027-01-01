@@ -21,7 +21,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
 const data = JSON.parse(read('directory/featured-projects.json'));
 const published = () => read('docs/directory/featured/index.html');
-const recentIds = ['kling-global', 'platinum-seo-engine', 'cc-skills', 'openhop', 'bm-skills', 'vidmoat', 'ai-wrapped', 'instockfetch', 'akii', 'lead-scorer', 'alphasift', 'zeroai', 'scrapeatlas', 'aihot', 'asoscan', 'go-public', 'nexscope-amazon', 'nexscope-ecommerce', 'deed-page', 'resume-tribunal', 'siebly-crypto-exchange-api', 'tecadrise-bot', 'govisit', 'datacircle', 'resume-claim-guard', 'socratic-story-cartographer', 'agentswarm-work', 'cloudgpu', 'poptin-email-marketing', 'shiptopaid-lite', 'video-director', 'agent-qa', 'berlin-job-search', 'bulkpublish', 'empacer', 'frametell', 'inkroom', 'lfr', 'trong-hieu', 'geekflare', 'cisco-skill-scanner', 'opsibyte', 'extra-caffeine', 'costory', 'appie', 'coalwash', 'design-os', 'lava', 'arcmira'];
+const recentIds = ['platinum-seo-engine', 'cc-skills', 'openhop', 'bm-skills', 'kling-global', 'vidmoat', 'ai-wrapped', 'instockfetch', 'akii', 'lead-scorer', 'alphasift', 'zeroai', 'scrapeatlas', 'aihot', 'asoscan', 'go-public', 'nexscope-amazon', 'nexscope-ecommerce', 'deed-page', 'resume-tribunal', 'siebly-crypto-exchange-api', 'tecadrise-bot', 'govisit', 'datacircle', 'resume-claim-guard', 'socratic-story-cartographer', 'agentswarm-work', 'cloudgpu', 'poptin-email-marketing', 'shiptopaid-lite', 'video-director', 'agent-qa', 'berlin-job-search', 'bulkpublish', 'empacer', 'frametell', 'inkroom', 'lfr', 'trong-hieu', 'geekflare', 'cisco-skill-scanner', 'opsibyte', 'extra-caffeine', 'costory', 'appie', 'coalwash', 'design-os', 'lava', 'arcmira'];
+const pinnedIds = recentIds.slice(0, 5);
 const pendingIds = ['scrapeatlas', 'berlin-job-search', 'bulkpublish', 'empacer', 'inkroom', 'lfr'];
 const reviewedIds = recentIds.filter((id) => !pendingIds.includes(id) && data.projects.some((p) => p.id === id));
 const cardOf = (html, id) => html.split(`id="${id}"`)[1]?.split('</article>')[0];
@@ -71,10 +72,10 @@ test('an editor tie order puts a same-moment entry first without passing a newer
   assert.deepEqual(featured.newestPublishedFirst(entries).map((p) => p.id), ['newer', 'kling-global', 'aihot', 'asoscan', 'go-public', 'older']);
 });
 
-test('the directory homepage shows Kling AI Global among the three newest featured projects', () => {
+test('the directory homepage strip shows the first three pinned makers', () => {
   const editorial = JSON.parse(fs.readFileSync(path.join(root, 'directory', 'featured-projects.json'), 'utf8'));
   const home = featured.newestPublishedFirst(editorial.projects.filter((p) => !featured.isPending(p))).slice(0, 3).map((p) => p.id);
-  assert.ok(home.includes('kling-global'), home.join(', '));
+  assert.deepEqual(home, ['platinum-seo-engine', 'cc-skills', 'openhop']);
 });
 
 test('a featured project tie order must be a positive whole number', () => {
@@ -98,7 +99,7 @@ test('featured cards, navigation, numbering, badge snippets and structured data 
   assert.deepEqual(collection.mainEntity.itemListElement.map((p) => new URL(p.url).hash.slice(1)), recentIds);
 });
 
-test('a newly published project comes first after the pinned Kling AI Global across regeneration and shuffled source order', () => {
+test('a newly published project comes first after the pinned projects across regeneration and shuffled source order', () => {
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'featured-recency-'));
   try {
     for (const dir of ['scripts', 'directory', 'docs']) fs.cpSync(path.join(root, dir), path.join(fixture, dir), { recursive: true });
@@ -110,7 +111,7 @@ test('a newly published project comes first after the pinned Kling AI Global acr
     fs.writeFileSync(metadata, JSON.stringify(editorial));
     build();
     const first = fs.readFileSync(output, 'utf8');
-    assert.deepEqual(articleIds(first), ['kling-global', 'z-new-feature', ...recentIds.slice(1)]);
+    assert.deepEqual(articleIds(first), [...pinnedIds, 'z-new-feature', ...recentIds.slice(pinnedIds.length)]);
     editorial.projects.reverse(); editorial.members.reverse();
     fs.writeFileSync(metadata, JSON.stringify(editorial));
     fs.utimesSync(metadata, new Date('2099-01-01'), new Date('2099-01-01'));
@@ -371,10 +372,10 @@ test('featured page has a discoverable route, truthful structured data and selec
   const blocks = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
   const collection = blocks.find((x) => x['@type'] === 'CollectionPage');
   assert.equal(collection.mainEntity.numberOfItems, recentIds.length);
-  assert.deepEqual(collection.mainEntity.itemListElement.map((p) => p.name), ['Kling AI Global', 'Platinum SEO Engine', 'cc-skills', 'OpenHop', 'Builder Methods Skills', 'Vidmoat', 'AI Wrapped', 'InStockFetch', 'Akii', 'Lead Scorer', 'AlphaSift', 'ZeroAi', 'Scrape Atlas', 'AIHOT', 'ASOScan', 'go-public', 'Nexscope Amazon Skills', 'Nexscope eCommerce Skills', 'deed.page', 'Resume Tribunal', 'Siebly Crypto Exchange API', 'TecAdRise Bot', 'GoVisit Agent Skills', 'Datacircle', 'Resume Claim Guard', 'Socratic Story Cartographer', 'agentswarm-work', 'CloudGPU', 'Email Marketing Skills by Poptin', 'ShipToPaid Lite', 'Video Director', 'agent-qa CLI by Vostride', 'Berlin Job Search', 'BulkPublish', 'Empacer', 'Frametell', 'InkRoom', 'lfr', 'Trong Hieu agent skills', 'Geekflare', 'Cisco AI Defense Skill Scanner', 'Opsibyte', 'Extra Caffeine', 'Costory', 'Appie', 'CoalWash', 'DESIGN:OS CLI', 'Lava', 'Arcmira']);
+  assert.deepEqual(collection.mainEntity.itemListElement.map((p) => p.name), ['Platinum SEO Engine', 'cc-skills', 'OpenHop', 'Builder Methods Skills', 'Kling AI Global', 'Vidmoat', 'AI Wrapped', 'InStockFetch', 'Akii', 'Lead Scorer', 'AlphaSift', 'ZeroAi', 'Scrape Atlas', 'AIHOT', 'ASOScan', 'go-public', 'Nexscope Amazon Skills', 'Nexscope eCommerce Skills', 'deed.page', 'Resume Tribunal', 'Siebly Crypto Exchange API', 'TecAdRise Bot', 'GoVisit Agent Skills', 'Datacircle', 'Resume Claim Guard', 'Socratic Story Cartographer', 'agentswarm-work', 'CloudGPU', 'Email Marketing Skills by Poptin', 'ShipToPaid Lite', 'Video Director', 'agent-qa CLI by Vostride', 'Berlin Job Search', 'BulkPublish', 'Empacer', 'Frametell', 'InkRoom', 'lfr', 'Trong Hieu agent skills', 'Geekflare', 'Cisco AI Defense Skill Scanner', 'Opsibyte', 'Extra Caffeine', 'Costory', 'Appie', 'CoalWash', 'DESIGN:OS CLI', 'Lava', 'Arcmira']);
   const description = page.match(/<meta name="description" content="([^"]*)"/)[1];
   assert.ok(description.length >= 70 && description.length <= 155, description);
-  assert.match(description, /^Meet Kling AI Global, .* and \d+ more: featured agent projects with source and setup\.$/);
+  assert.match(description, /^Meet Platinum SEO Engine, .* and \d+ more: featured agent projects with source and setup\.$/);
   assert.match(page, /README-badge verification is tracked separately/);
   assert.match(page, /href="\.\.\/submit\/"/);
   assert.match(page, /href="\.\.\/methodology\/"/);
@@ -758,14 +759,14 @@ test('a pinned entry stays above newer entries; the rest stay newest first', () 
   assert.deepEqual(featured.newestPublishedFirst(entries).map((p) => p.id), ['pinned-one', 'newest', 'middle', 'older']);
 });
 
-test('Kling AI Global is pinned at the top of the featured page, above newer projects', () => {
+test('the four invited makers and Kling AI Global are pinned at the top of the featured page, above newer projects', () => {
   const editorial = JSON.parse(fs.readFileSync(path.join(root, 'directory', 'featured-projects.json'), 'utf8'));
   const newer = { ...structuredClone(editorial.projects.find((p) => p.id === 'aihot')), id: 'newer-project', published_at: '2099-01-01T00:00:00Z' };
   const order = featured.newestPublishedFirst([...featured.featuredProjects(editorial), newer]).map((p) => p.id);
-  assert.deepEqual(order.slice(0, 2), ['kling-global', 'newer-project']);
+  assert.deepEqual(order.slice(0, 6), [...pinnedIds, 'newer-project']);
   const page = fs.readFileSync(path.join(root, 'docs', 'directory', 'featured', 'index.html'), 'utf8');
   const first = page.match(/<article class="featured-project" id="([a-z0-9-]+)"/);
-  assert.equal(first?.[1], 'kling-global');
+  assert.equal(first?.[1], 'platinum-seo-engine');
 });
 
 test('a featured project pin must be exactly true', () => {

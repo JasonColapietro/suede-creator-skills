@@ -1272,6 +1272,7 @@
     {
       "id": "platinum-seo-engine",
       "published_at": "2026-12-24T06:00:00Z",
+      "pinned": true,
       "tie_order": 1,
       "name": "Platinum SEO Engine",
       "repo": "popiliadam/platinum-seo-engine",
@@ -1313,6 +1314,7 @@
     {
       "id": "cc-skills",
       "published_at": "2026-12-24T06:00:00Z",
+      "pinned": true,
       "tie_order": 2,
       "name": "cc-skills",
       "repo": "samber/cc-skills",
@@ -1354,6 +1356,7 @@
     {
       "id": "openhop",
       "published_at": "2026-12-24T06:00:00Z",
+      "pinned": true,
       "tie_order": 3,
       "name": "OpenHop",
       "repo": "naorsabag/openhop",
@@ -1381,6 +1384,7 @@
     {
       "id": "bm-skills",
       "published_at": "2026-12-24T06:00:00Z",
+      "pinned": true,
       "tie_order": 4,
       "name": "Builder Methods Skills",
       "repo": "buildermethods/bm-skills",
