@@ -31,11 +31,13 @@ First, check if `.agents/product-marketing.md` already exists. Also check `.clau
 
 **If it exists:**
 - Read it and summarize what's captured: note its current **Document version** and the last few **Changelog** entries so the user sees where the doc stands and what's changed recently
-- Ask which sections they want to update
+- Ask which sections they want to update; if the request already names the change, skip that question and draft the changed sections now, sourced `[src: user]`, with unknown details marked `[unverified]`
 - Only gather info for those sections
 - On any substantive save, bump the version and add a changelog entry (see Step 4). This doc is the shared context every other marketing skill reads, so a dated paper trail of *what changed and why* is worth keeping.
 
-**If it doesn't exist, offer two options:**
+**If you can't read it in this session**, still draft the requested changes as drop-in section replacements and say they merge once the file is read, preserving everything else in it.
+
+**If it doesn't exist, offer two options** (when the request already states facts, open the v1 draft with them, sourced `[src: user]`, in the same reply):
 
 1. **Auto-draft from codebase** (recommended): You'll study the repo: README, landing pages, marketing copy, package.json, etc., and draft a V1 of the context document. The user then reviews, corrects, and fills gaps. This is faster than starting from scratch.
 

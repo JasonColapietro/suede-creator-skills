@@ -598,7 +598,7 @@ after the review-state transition.
 
 ## Failure modes to watch for
 
-- **Skipping intake.** A plan written without proper intake is generic and won't survive contact with the founder. Always do the full ten-topic intake unless the user explicitly waives it.
+- **Skipping intake.** A plan written without proper intake is generic and won't survive contact with the founder. Run the full ten-topic intake unless the user waives it, but draft alongside it: a first draft on labeled assumptions beats an intake form alone, and each answer replaces an assumption.
 - **Pretending data exists.** If you can't confirm a number (current MRR, retention rate, etc.), don't guess. Mark it `[TBD: to confirm with team]` in the plan and add to open decisions.
 - **Ignoring the brand voice.** If the client has a strong voice (most do), every section must respect it. Read the voice rules before drafting any copy-adjacent text.
 - **Padding the idea bank.** Section 12 is comprehensive only if it includes the skip list with reasons. Don't pad with ideas that clearly don't fit just to hit the 142.

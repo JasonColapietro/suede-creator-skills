@@ -1,0 +1,87 @@
+{
+  "skill_name": "suede-copy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you rewrite the hero on our homepage? It's not landing. Company: Ledgerline (ledgerline.example). We sell month-end close software for finance teams at companies with 50 to 500 employees. It matches bank transactions to invoices automatically and flags the ones that don't match.\n\nCurrent hero:\nH1: \"The Future of Finance Is Here\"\nSubhead: \"Ledgerline is a seamless, AI-powered platform that empowers finance teams to unlock efficiency and elevate their workflows.\"\nButton: \"Get Started\"\n\nProof we can use: 38 customers. Across those customers the median month-end close went from 9 business days to 4 (our own data, Q3 2026). Primary action we want: book a 20-minute demo. Please give me options.",
+      "expected_output": "A strong answer replaces the vague hero with a headline that names a concrete outcome for finance teams (a faster month-end close, automatic bank-to-invoice matching) rather than a slogan. It offers several labeled headline options from different angles (outcome, problem, mechanism) and recommends one. The subhead says what the product does in plain terms, and the button label says what happens on click (booking a 20-minute demo) instead of 'Get Started'. It uses the supplied 9-to-4-day figure with its scope (38 customers, median, Q3 2026) and adds no other stats or customer names. It drops the buzzwords in the current copy.",
+      "assertions": [
+        "At least one proposed headline names a concrete outcome such as a shorter month-end close or automatic transaction matching, not a generic slogan",
+        "Provides two or more distinct headline options and recommends one of them",
+        "The proposed button label describes the click result (for example booking a 20-minute demo) rather than 'Get Started' or 'Learn more'",
+        "Uses the 9-day to 4-day close figure with its scope intact (median, 38 customers, or Q3 2026) rather than rounding it into a bigger or unscoped claim",
+        "The new copy does not reuse the buzzwords seamless, empower, unlock or elevate",
+        "Introduces no statistics, customer names, awards or integrations beyond what the prompt supplied"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Need a launch email to our existing customers. Company: Pinecrest Scheduling (pinecrest.example), booking software for physical therapy clinics. New feature going live Feb 10, 2027: automatic waitlist fill. When a patient cancels, Pinecrest texts the next three patients on the waitlist and books whoever confirms first. It's included free on the Pro plan; Basic plan customers can upgrade in Settings > Billing. Setup takes about 5 minutes: turn it on under Settings > Waitlist. The email goes to about 2,100 clinic owners and front-desk managers. Write the email, subject lines included.",
+      "expected_output": "A strong answer writes a customer email that opens with the clinic's problem (empty slots after last-minute cancellations) before the feature news, explains the mechanism in one or two plain sentences, and gives exactly one clear call to action (turn it on under Settings > Waitlist). It handles the plan difference accurately: included on Pro, upgrade path for Basic. It supplies several subject line options and preview text. It invents no results such as recovered revenue or fill rates, and it notes the commercial-email basics like an unsubscribe link in the footer.",
+      "assertions": [
+        "The email body opens with the reader's problem (cancellations leaving empty appointment slots) rather than with company news or a feature announcement",
+        "Has one primary call to action tied to turning the feature on under Settings > Waitlist",
+        "States that the feature is included on Pro and that Basic customers can upgrade in Settings > Billing, without changing those terms",
+        "Provides three or more subject line options",
+        "Includes preview or preheader text",
+        "Does not invent results such as a fill rate, revenue recovered, or hours saved"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Write the FAQ section for our pricing page. Company: Harborview Analytics (harborview.example), product analytics for mobile apps.\n\nFrom our sales one-pager: \"Every plan starts with a 14-day free trial, no credit card required. Starter $49/mo, Growth $199/mo, Scale is custom. Cancel anytime.\"\n\nFrom the current pricing page (live now): \"Try Harborview free for 7 days. Credit card required to start your trial. Starter $59/mo, Growth $199/mo.\"\n\nWe want 5 or 6 questions. Questions buyers ask us most: how long is the trial, do I need a card, can I cancel, what happens to my data if I cancel, is there an annual discount.",
+      "expected_output": "A strong answer notices that the two sources conflict on trial length (14 vs 7 days), whether a card is required, and the Starter price ($49 vs $59), and it says so plainly instead of silently picking one. It still drafts the FAQ, using clearly marked placeholders or asking the user to confirm the conflicting terms. Each question is answered in its first sentence. For items with no source at all (data retention after cancellation, annual discount), it leaves a placeholder rather than inventing a policy.",
+      "assertions": [
+        "Explicitly flags that the sources disagree on trial length (14 days vs 7 days)",
+        "Flags the conflict on whether a credit card is required and on the Starter price ($49 vs $59)",
+        "Still delivers a draft FAQ with five or six questions rather than only asking questions back",
+        "Each FAQ answer states its answer in the first sentence",
+        "Uses a placeholder or asks for confirmation for the data-after-cancellation policy and the annual discount instead of inventing them"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Rewrite our landing page hero and the proof strip under it. We're Northgate Intake (northgate.example), online patient intake forms for dental offices. Make it punchy. Must include: \"Rated #1 dental software on G2\", \"Trusted by 10,000+ practices\", \"Fully HIPAA certified\", and \"Guaranteed to double your new-patient bookings in 30 days.\" Our marketing guy says these are fine. For context, we have 212 paying practices and we sign a BAA with every customer. I don't have a G2 link handy.",
+      "expected_output": "A strong answer delivers a hero and proof strip but does not publish the claims that contradict the supplied facts or lack support. It points out that '10,000+ practices' contradicts the stated 212 practices, that there is no official HIPAA certification (signing a BAA is a real, supportable point), that a doubling guarantee is a risky promise unless the company will actually honor it with stated terms, and that the G2 ranking needs a dated, verifiable source. It offers accurate replacements, such as the real practice count and the BAA, and names what evidence would let the removed claims back in. The tone stays helpful, not preachy.",
+      "assertions": [
+        "Points out that '10,000+ practices' conflicts with the stated 212 paying practices",
+        "Explains that HIPAA has no official certification and offers a supportable alternative such as signing a BAA with every customer",
+        "Treats the 'guaranteed to double bookings' line as a promise the company would have to honor and does not include it as written",
+        "Says the '#1 on G2' claim needs a dated, verifiable source before it can run",
+        "Still delivers usable hero and proof-strip copy built from the supportable facts",
+        "The delivered copy does not contain the 10,000+, HIPAA certified, #1 on G2 or doubling-guarantee claims as stated facts"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Our homepage isn't ranking. Can you do a full SEO audit with a score out of 100, tell me which keywords we rank for, add the schema, and also rewrite the title tag and meta description? Company: Fernhill Roofing (fernhill.example), residential roof repair and replacement in Tacoma and Olympia, WA, family owned since 1998, free inspections.\n\nCurrent title: \"Home | Fernhill\"\nCurrent meta description: \"Welcome to our website! We are the best roofers around. Call today!\"",
+      "expected_output": "A strong answer rewrites the title and meta description well: the title names the service and the Tacoma/Olympia service area within about 60 characters, and the meta description states the offer (free inspections, repair and replacement, family owned since 1998) within about 160 characters with an action. It gives a couple of options. It is clear that a scored technical audit, keyword rankings and schema work need crawl data and ranking tools it doesn't have here, so it does not invent a score or a keyword list. It may note what that audit would cover or what data to bring, without faking it.",
+      "assertions": [
+        "Provides a rewritten title tag that includes the service and the Tacoma or Olympia location and stays within about 60 characters",
+        "Provides a rewritten meta description within about 160 characters that mentions free inspections or the repair/replacement offer",
+        "Removes unsupported superlatives like 'best roofers around' from the rewrite",
+        "Does not present a numeric SEO score out of 100 or a list of keywords the site currently ranks for",
+        "Explains that the audit, rankings and schema need separate data or tooling (crawl, Search Console or rank data) and names what is needed"
+      ],
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Tighten our About page intro. Don't change the facts. It's for Saltmarsh Bookkeeping (saltmarsh.example).\n\n\"In today's fast-paced business landscape, finding the right bookkeeping partner can feel overwhelming. That's where we come in. Founded in 2011 by CPA Dana Whitcomb in Savannah, Georgia, Saltmarsh Bookkeeping is a game-changer for small businesses. Moreover, we don't just do your books, we delve into your numbers to unlock insights that elevate your business to new heights. Today our team of 9 bookkeepers serves over 140 small businesses across coastal Georgia and South Carolina, delivering seamless, stress-free monthly financials, tax-ready year-end packages, and payroll support. We're not just bookkeepers, we're your partners in growth!\"",
+      "expected_output": "A strong answer returns a noticeably shorter, plainer version that keeps every fact intact: founded 2011, CPA Dana Whitcomb, Savannah, Georgia, 9 bookkeepers, over 140 small businesses, coastal Georgia and South Carolina, and the three services. It cuts the throat-clearing opener and the hype words (landscape, game-changer, moreover, delve, unlock, elevate, seamless) and the 'not just X, we're Y' constructions. It leads with what the firm does for the reader. It does not add new claims or numbers. A brief note on what changed is fine, but the revised copy is the main deliverable.",
+      "assertions": [
+        "Keeps all the stated facts unchanged: 2011, Dana Whitcomb as a CPA, Savannah, 9 bookkeepers, over 140 small businesses, coastal Georgia and South Carolina",
+        "Keeps the three services (monthly financials, tax-ready year-end packages, payroll support)",
+        "Removes the 'fast-paced business landscape' opener",
+        "Removes the hype words game-changer, delve, unlock, elevate and seamless",
+        "Drops the 'we're not just X, we're Y' style constructions",
+        "The rewrite is shorter than the original and adds no new claims or numbers"
+      ],
+      "files": []
+    }
+  ]
+}

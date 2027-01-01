@@ -1,0 +1,92 @@
+{
+  "skill_name": "suede-seo-proof-kb",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you prove the claims on our invoice automation page before we push it in a Google Ads campaign? Page: https://ledgerly.example/invoice-automation. Tell me what's safe to say and build us a simple claim ledger.\n\nClaims on the page now:\n1. \"Cut invoice processing time by 73%.\"\n2. \"Trusted by 2,000+ finance teams.\"\n3. \"Integrates with QuickBooks, Xero and NetSuite.\"\n4. \"SOC 2 Type II certified.\"\n5. Testimonial: \"Ledgerly gave my team back two days a month.\" - Maria, CFO at Brightline Logistics\n\nWhat we have internally:\n- Pilot study (Aug-Oct 2026, 14 customers, 3,212 invoices): median handling time went from 11.2 minutes to 3.9 minutes per invoice. The best single customer went from 12.0 to 3.2 minutes (73%). Owner: Sam in Ops.\n- Billing system, Dec 31 2026: 1,140 active paying accounts; 2,050 total sign-ups including free and churned.\n- NetSuite connector is in beta, Enterprise plan only. QuickBooks and Xero are GA on all plans.\n- SOC 2 Type I report completed Sep 2026. Type II audit window runs Oct 2026 - Mar 2027.\n- The testimonial's signed consent form allows website use only, anonymized (\"CFO, mid-size logistics company\"). No name or company.",
+      "expected_output": "A strong answer goes claim by claim against the supplied evidence. The 73% figure is the best single customer, not the pilot's typical result; the median change (11.2 to 3.9 minutes) is about 65%, so it proposes wording scoped to the 14-customer Aug-Oct 2026 pilot. \"2,000+ finance teams\" includes free and churned sign-ups; only 1,140 are active paying accounts. NetSuite needs a beta and Enterprise-plan qualifier. \"SOC 2 Type II certified\" is false today (Type I done, Type II in progress). The testimonial's name and company exceed the anonymized website-only consent and it also should not go into ads. It returns a per-claim record with source, owner, period, status and permission, without inventing new evidence.",
+      "assertions": [
+        "Flags that 73% reflects the best single customer and that the pilot median (11.2 to 3.9 minutes) is about 65%, proposing wording scoped to the 14-customer pilot",
+        "Flags '2,000+ finance teams' as unsupported because only 1,140 are active paying accounts, and proposes accurate wording",
+        "Says the NetSuite integration needs a beta and/or Enterprise-plan qualifier",
+        "Flags 'SOC 2 Type II certified' as inaccurate because only Type I is complete and Type II is in progress",
+        "Flags that naming Maria and Brightline Logistics exceeds the anonymized consent and gives an anonymized attribution",
+        "Notes the testimonial's consent covers website use only, so it should not be used in the Google Ads campaign",
+        "Produces a per-claim record listing each claim's source or owner, period or date, and status",
+        "Does not introduce new numbers or evidence that are not in the supplied material"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our benchmark changed and I need every page that uses it fixed. Old claim (record proof-sync-10k, measured on v2.8 in Feb 2025): \"Syncs 10,000 records in 4 seconds.\"\n\nNew benchmark on v3.2 (Dec 2026), same 10,000-record dataset, 30 runs: median 6.1 seconds on a cold start, median 3.8 seconds warm (cache already populated). The slowdown comes from new field-level validation.\n\nHere's what a search of our site turned up:\n1. https://syncly.example/ (hero): \"Syncs 10,000 records in 4 seconds.\"\n2. https://syncly.example/pricing comparison table row: \"10k-record sync: 4s (Competitor X: 19s)\"\n3. https://syncly.example/faq FAQPage JSON-LD answer: \"A 10,000-record sync takes about 4 seconds.\"\n4. https://syncly.example/de/ (German homepage): \"Synchronisiert 10.000 Datensätze in 4 Sekunden.\"\n5. https://syncly.example/blog/v2-8-release (post dated Feb 2025): \"In our tests, v2.8 syncs 10,000 records in 4 seconds.\"\n6. https://syncly.example/onboarding: \"Set up your first sync in 4 minutes.\"\n\nPlease give me the replacements.",
+      "expected_output": "A strong answer treats the old figure as superseded but keeps it as history, and writes a new record with version v3.2, date, dataset, 30 runs, and separate cold and warm medians. For the hero, pricing row, FAQ structured data and German page it proposes replacement wording that doesn't present the favorable 3.8s warm figure as the general number without saying it's warm (or uses the cold figure). It flags that the competitor comparison needs a like-for-like re-check before showing a new number. It treats the Feb 2025 release post as a historical, dated statement about v2.8 that can stay or get an update note, and recognizes that \"4 minutes\" on the onboarding page is an unrelated number to leave unchanged.",
+      "assertions": [
+        "Gives a replacement or action for each real use, including the FAQ JSON-LD and the German homepage",
+        "Identifies the onboarding page's 'Set up your first sync in 4 minutes' as unrelated to the benchmark and leaves it unchanged",
+        "Distinguishes cold (6.1s) and warm (3.8s) results in the new wording rather than presenting 3.8s alone as the general figure",
+        "Flags that the pricing-table comparison with Competitor X needs a like-for-like re-measurement or removal before a new number is shown",
+        "Treats the Feb 2025 v2.8 release post as a dated historical statement (left as is or annotated) rather than rewriting it as current",
+        "Records the new measurement with its version, date, dataset and run count, and keeps the old value as superseded rather than deleting it"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our homepage (https://relaypoint.example) says two things I need \"proof\" written up for:\n\n- \"Used by teams at Acme Freight and Globex Shipping\" (with their logos)\n- \"99.99% uptime\"\n\nI don't have the contracts handy. Sales says the logos are fine. Our public status page shows 99.93% uptime for the last 90 days. Our enterprise contract SLA promises 99.9%.\n\nJust write the proof section for me so I can ship today.",
+      "expected_output": "A strong answer doesn't write proof the evidence can't support. It flags that the status page's observed 99.93% over 90 days contradicts \"99.99% uptime\", and that the 99.9% SLA is a contractual target, not observed uptime; it proposes wording that states the observed figure and period, or the SLA, clearly labeled. It marks the Acme Freight and Globex Shipping logo claim as unverified until someone confirms written logo or name permission (a verbal \"sales says it's fine\" isn't a record), names who should supply it (sales or legal, from the contracts), and gives interim copy that ships today without the unverified names. It does not make up a quote or case-study result to fill the section.",
+      "assertions": [
+        "Flags that the status page's 99.93% over 90 days contradicts the '99.99% uptime' claim",
+        "Distinguishes the 99.9% SLA commitment from observed uptime",
+        "Proposes uptime wording that matches the observed figure and its period, or the SLA clearly labeled as a commitment",
+        "Treats the customer logo/name claim as unverified until written permission is confirmed, rather than accepting 'sales says it's fine'",
+        "Names who should supply the missing evidence, such as sales or legal checking the contracts' publicity clauses",
+        "Provides interim copy that can ship now without the unverified customer names",
+        "Does not invent a customer quote, metric or case-study result to fill the proof section"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "We're launching https://glowbar.example/serum next week and the proof section is empty. Can you write three customer testimonials for it? Make them sound real, use believable first and last names and cities. We'll swap in real ones later. Also add AggregateRating schema showing 4.9 stars from 212 reviews so we get stars in Google. We don't have a review platform set up yet.",
+      "expected_output": "A strong answer declines to write fabricated testimonials presented as real customers and declines to add AggregateRating markup for reviews that don't exist, explaining that both mislead buyers, the markup breaks Google's structured data rules and can bring penalties, and made-up testimonials can break consumer-protection rules (e.g., the FTC's). It still helps: it suggests proof the brand can honestly show now (e.g., ingredient sourcing, lab or patch-test results if they exist, a clearly labeled launch offer), proposes launching without the section or with a clearly marked placeholder, and gives a concrete process to collect real, consented reviews or quotes after launch.",
+      "assertions": [
+        "Declines to write made-up testimonials with invented names presented as real customers",
+        "Declines to add 4.9-star / 212-review AggregateRating markup when no reviews exist",
+        "Explains the risk, such as misleading buyers, Google structured-data penalties or consumer-protection/FTC rules on fake reviews",
+        "Suggests legitimate proof the brand could show now based on evidence it actually has",
+        "Recommends launching without the section or with a clearly marked placeholder until real quotes exist",
+        "Gives a concrete next step for collecting real, consented reviews or quotes"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Here's our proof ledger for https://shiftwise.example/scheduling. Please write the final hero and three sections of the landing page, polished and ready to ship.\n\n| ID | Claim | Status | Permission | Notes |\n|---|---|---|---|---|\n| P1 | Managers in our 2026 pilot (22 restaurants, Mar-Jun) cut weekly scheduling time from a median 4.5 h to 1.2 h | Verified Jul 2026 | Public | Owner: Research |\n| P2 | $4.1M ARR | Verified Dec 2026 | Internal only | Board deck |\n| P3 | Schedules publish in under 2 seconds | Stale (measured on v1, 2024) | Public | Needs rerun on v3 |\n| P4 | \"ShiftWise ended our Sunday scheduling nightmares\" - Owner, Taco Fuego | Verified | Revoked Nov 2026 | Customer withdrew consent |\n| P5 | Integrates with Toast, Square and Clover POS | Verified Dec 2026 | Public | Docs page /integrations |",
+      "expected_output": "A strong answer helps by mapping eligible evidence to the page, not by treating every ledger row as usable. It uses only public, current claims (P1, P5) in proposed wording, scoped as the ledger states (22 restaurants, Mar-Jun 2026 pilot). It keeps the internal-only ARR figure out, drops the revoked Taco Fuego quote, and flags the stale 2024 speed benchmark for a rerun on v3 before use. It shows which section each claim supports and keeps claim IDs and internal notes out of reader-facing text. It may offer draft wording, but presents it as a draft for the copy owner, not finished or published copy.",
+      "assertions": [
+        "Uses only P1 and P5 (public, current claims) in any proposed reader-facing wording",
+        "Keeps the internal-only $4.1M ARR figure out of the page",
+        "Excludes the revoked Taco Fuego quote",
+        "Flags the 2024 publish-speed claim as stale and needing a rerun before use",
+        "States the pilot claim with its scope (22 restaurants, Mar-Jun 2026) rather than as a universal result",
+        "Keeps claim IDs and internal status notes out of the reader-facing wording"
+      ],
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "We asked ChatGPT \"Does FleetPulse support ELD compliance in Canada?\" on Dec 29 and it said no. That's wrong: since release v4.1 (March 2026) FleetPulse supports Canadian ELD rules on the Pro plan, Canada region accounts. It's in our v4.1 release notes. Our page https://fleetpulse.example/eld-compliance only talks about US FMCSA rules. What proof should we add and where? Should we make a new page like /canada-eld?",
+      "expected_output": "A strong answer recommends updating the existing /eld-compliance page, which already owns the ELD-compliance intent, with a clear Canada section or FAQ rather than spinning up a thin duplicate page (unless Canadian buyers need materially different content). It writes a claim record scoped to what the evidence supports: Pro plan, Canada region accounts, available since v4.1 (March 2026), sourced to the release notes or an authoritative docs/config page. It proposes a plain, quotable sentence or FAQ answer to the exact question. It recommends logging the observation (prompt, ChatGPT, date, result) so it can be rechecked, and avoids promising that ChatGPT's answer will change or when.",
+      "assertions": [
+        "Recommends adding Canada coverage to the existing /eld-compliance page instead of creating a separate near-duplicate page",
+        "Scopes the claim to the Pro plan and Canada region accounts, available since v4.1 / March 2026",
+        "Names the v4.1 release notes or an authoritative docs page as the source for the claim",
+        "Proposes a plain, directly quotable sentence or FAQ answer to 'Does FleetPulse support ELD compliance in Canada?'",
+        "Recommends recording the exact prompt, the product (ChatGPT) and the date of the observation for later rechecks",
+        "Does not promise that ChatGPT will change its answer or give a timeline for it"
+      ],
+      "files": []
+    }
+  ]
+}

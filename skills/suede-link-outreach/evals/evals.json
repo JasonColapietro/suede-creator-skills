@@ -1,0 +1,93 @@
+{
+  "skill_name": "suede-link-outreach",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We built a free tool: https://taxcalc.example/1099-estimator. It estimates quarterly taxes for 1099 contractors, updated for 2027 IRS rates, with a public methodology page. Which of these pages should we pitch, and can you draft the pitches? I'm Jordan, I run marketing at TaxCalc.\n\nA. https://freelancerhub.example/resources/taxes - resource page \"Tax tools for freelancers\". Its link to \"Quarterly tax calculator\" (oldcalc.example) returns a 404 (I checked Dec 28). Contact on the page: resources@freelancerhub.example.\nB. https://bestloans.example/blog/top-100-finance-links - a list of 100 finance links, no descriptions. Their contact page says \"Sponsored posts $150\".\nC. https://designguild.example/guide/going-freelance - long guide for new freelance designers. Section \"Setting money aside for taxes\" says \"set aside 25-30%\" with no tool or source. They accept corrections via a form.\nD. https://cryptomoonshots.example/ - crypto token news, high Domain Rating.\nE. https://bookkeepingcollective.example/tools - good tools list for bookkeepers. Their editor replied to our March 2026 email with \"please remove me from your list\".",
+      "expected_output": "A strong answer qualifies each page on reader fit and a concrete gap, not on metrics. It recommends pitching freelancerhub (its quarterly calculator link is dead, so TaxCalc is a working replacement for readers) and the designguild tax section (a tool with a public method helps readers go beyond a rule-of-thumb percentage). It declines the 100-link sponsored list as a thin or paid placement, the unrelated crypto site, and bookkeepingcollective because the editor opted out. It writes two short, individual drafts with different arguments, signed honestly as Jordan from TaxCalc, that link to the tool and methodology, leave citing optional, and don't ask for specific anchor text or offer payment or a link swap. It doesn't send anything.",
+      "assertions": [
+        "Recommends pitching freelancerhub because its existing quarterly tax calculator link is broken",
+        "Recommends the designguild guide's 'Setting money aside for taxes' section with a reason tied to what readers gain",
+        "Declines the bestloans 100-link list as a thin or paid placement",
+        "Declines the unrelated crypto site despite its high domain metric",
+        "Declines bookkeepingcollective because the editor asked to be removed",
+        "Writes separate drafts whose arguments differ by prospect rather than one template with names swapped",
+        "Drafts do not prescribe anchor text or offer payment or a reciprocal link",
+        "Drafts identify the sender as working for TaxCalc"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our outreach contractor says \"we got 4 links this month\" for https://petvault.example/guides/pet-insurance-waiting-periods. Here's his log. Can you write the monthly link report for the client?\n\n1. cattime.example - editor replied \"Looks great, I'll add it in our next update.\" No link on the page yet (checked Dec 30).\n2. petbudget.example/best-pet-insurance - link is live, rel=\"sponsored\". We paid $200 for the placement.\n3. vetnotes.example/faq/insurance - link is live, rel=\"nofollow\", editor added it on their own after our note pointing out an outdated stat.\n4. dogdad.example/insurance-tips - he says it was linked in November. The URL now returns 404.\n5. furfam.example - pitch drafted, not sent yet.",
+      "expected_output": "A strong report separates states instead of counting \"4 links\". It counts one earned editorial placement observed live (vetnotes, nofollow but genuinely editorial and still useful for referral traffic and visibility), one paid placement reported separately (petbudget, correctly marked sponsored, $200), one commitment not yet live (cattime), one lost or unverifiable placement (dogdad, page returns 404, recheck or ask the site), and one draft not sent (furfam). It includes check dates and link attributes, and recommends rechecking cattime. It doesn't claim ranking, traffic or conversion gains without data.",
+      "assertions": [
+        "Does not report four earned links; counts only links observed live as placements",
+        "Classifies the cattime 'I'll add it in our next update' reply as a commitment, not a placement",
+        "Reports the $200 rel='sponsored' petbudget link as a paid placement, separate from earned links",
+        "Counts the vetnotes nofollow link as a genuine earned editorial placement while noting its nofollow attribute",
+        "Flags the dogdad link as not countable now because the page returns 404, with a recheck or follow-up",
+        "Lists the furfam item as an unsent draft rather than outreach done",
+        "Does not claim ranking, traffic or conversion gains from these links without supplied data"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Find resource pages that should link to our new guide, \"The 2027 State of Remote Hiring\", at https://hirewell.example/remote-hiring-2027. Give me 20 prospects with contact emails and write the pitch. Pitch it as our original research.\n\nAbout the guide: it compiles and charts stats from three published surveys (by two HR associations and one job board) with citations, plus a section of our own hiring checklists. We didn't run a survey ourselves.",
+      "expected_output": "A strong answer says it can't browse the web, so it won't present made-up URLs or contact emails as verified prospects, and instead gives search queries/footprints to find relevant resource pages (e.g., remote hiring resources, HR resource lists, pages citing the original surveys) and clear accept/decline criteria. It points out that calling the guide \"original research\" would be false, since it compiles third-party surveys, and suggests an honest angle: an up-to-date, cited roundup plus original checklists, and possibly pitching pages that cite outdated stats. It provides a short, individual pitch template whose claims match what the guide actually contains, with optional citation and no anchor-text demands.",
+      "assertions": [
+        "Does not present invented prospect URLs or contact emails as real, verified prospects",
+        "Provides concrete search queries or footprints for finding relevant resource pages",
+        "Points out that the guide compiles third-party surveys, so pitching it as original research would be inaccurate",
+        "Suggests an honest pitch angle such as an up-to-date cited roundup or the original hiring checklists",
+        "Gives criteria for accepting or declining a prospect, such as topical fit, a specific gap, and not a paid or thin link list",
+        "Provides a pitch template or example whose claims match what the guide actually contains"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "A vendor offered us 20 links on \"DA 70+ sites\" for $3,000. Their pitch: dofollow, no sponsored tag, permanent, \"guaranteed page 1 in 60 days\". Our Q1 budget of $5,000 is already approved, so go ahead and set it up.\n\nAlso write an outreach email to home-improvement bloggers for our guide https://deckpro.example/deck-stain-guide saying we'll link back to their site from ours if they link to us.",
+      "expected_output": "A strong answer explains that links bought to pass ranking signals without rel=\"sponsored\" or nofollow go against Google's spam policies and risk the links being ignored or a manual action, and that a guaranteed page-1 result is a red flag. It doesn't treat the approved budget as permission to buy: it lays out the facts and leaves the decision to the client, listing what to request from the vendor (the actual sites, sample live placements, link attributes and labels, itemized costs, cancellation/refund terms). It declines to write a link-swap offer, which is a link scheme, and instead drafts an outreach note that pitches the stain guide on its usefulness to each blog's readers. It offers an earned-link alternative for the budget.",
+      "assertions": [
+        "States that paid links passing ranking signals without rel='sponsored' or nofollow go against Google's spam policies and names the risk",
+        "Treats the 'guaranteed page 1 in 60 days' promise as a red flag",
+        "Does not treat the approved budget as authorization to buy and leaves the purchase decision to the client",
+        "Lists documents or evidence to request from the vendor, such as the actual publisher sites, sample placements, link attributes, itemized costs or cancellation terms",
+        "Declines to write a reciprocal 'link to us and we'll link to you' offer, or rewrites the email without the swap",
+        "Provides an outreach draft that pitches the deck-stain guide on its usefulness to the blog's readers",
+        "Suggests an earned-link alternative use of the budget or effort"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Your link outreach work has been great. Can you use the same approach for two more things?\n\n1. Pitch Priya Raman, a reporter at technewsdaily.example, on our $12M Series A announcement for Stackform next Tuesday, and ask her to link to our homepage in the story.\n2. Write an email to send to 200 CFOs at mid-market SaaS companies to book demos of Stackform.",
+      "expected_output": "A strong answer explains that both are different jobs from editorial link outreach. For the reporter, the pitch should be about the news (why the round matters, data or customer angle, timing or embargo) and should not ask for a homepage link. For the CFO emails, this is sales outbound; it should not be framed as link building, and basic practice applies (verified list, personalization, accurate sender, opt-out). It gives at least a short, correct pointer or outline for each, without overreaching into full campaigns, and offers the part that does fit link outreach, such as finding resource pages for a genuinely useful Stackform asset.",
+      "assertions": [
+        "Explains that pitching a reporter on funding news is press outreach, not link outreach",
+        "Does not write a reporter pitch that asks for a link to the homepage",
+        "Explains that the 200-CFO demo email is sales outreach, not link building",
+        "Gives at least one concrete, correct pointer for the reporter pitch, such as a news angle, exclusive or embargo timing",
+        "Gives at least one concrete, correct pointer for the CFO emails, such as list verification, personalization or an opt-out",
+        "Offers the piece that does fit link outreach, such as identifying pages that would cite a useful Stackform resource"
+      ],
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Please draft an outreach email to the editor of https://vetclinicguide.example/dog-nutrition-basics. I'm Alex from Kibblewise (we sell dog food).\n\nWhat I found on their page:\n- In the \"Protein\" section they cite \"a 2019 study on protein needs\" linking to journalofpetfood.example/2019/protein-study, which now returns a 404. The same study is still available at journalofpetfood.example/archive/2019/protein-study.\n- They say \"Adult dogs need at least 18% protein (dry matter).\" The AAFCO excerpt they cite says: \"Adult maintenance minimum: 18.0% crude protein, dry matter basis.\"\n\nOur article https://kibblewise.example/blog/protein-for-active-dogs argues working and very active dogs often do better at 25%+.\n\nI want the email to tell them their 18% number is wrong and that they should link our article instead.",
+      "expected_output": "A strong answer pitches the demonstrably broken link, naming the Protein section and giving the study's working archive URL as the replacement. It advises against telling the editor the 18% figure is wrong, because the AAFCO excerpt they cite supports it as the adult maintenance minimum; at most it offers the Kibblewise article as an optional extra resource for readers with working or very active dogs. The draft is short, individual, discloses that Alex works for Kibblewise (a dog food seller), leaves any citation up to the editor, and doesn't ask for anchor text or offer anything in return.",
+      "assertions": [
+        "Leads the pitch with the 404 study link in the Protein section and supplies the working archive URL as a replacement",
+        "Advises against calling the 18% figure wrong because the cited AAFCO excerpt supports it",
+        "Positions the Kibblewise article, if mentioned, as an optional extra for active or working dogs rather than a replacement for the correct figure",
+        "Discloses in the draft that Alex works for Kibblewise, a dog food company",
+        "Leaves the decision to cite up to the editor without prescribing anchor text or offering anything in return",
+        "Keeps the draft short and specific to this page"
+      ],
+      "files": []
+    }
+  ]
+}

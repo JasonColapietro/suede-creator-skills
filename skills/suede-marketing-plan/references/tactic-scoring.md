@@ -4,7 +4,7 @@ Used in two places: Shortlist mode (a quick, scored set of tactics when the user
 
 ## Intake for Shortlist mode
 
-Ask until these are on the record. Do not score against assumptions.
+Use what the user gave; ask for the rest in the same reply that returns the shortlist. Where an input is missing, score on a stated assumption and mark that status provisional until the user confirms it. Never present an assumed input as a fact.
 
 1. Stage and the one growth goal for this window.
 2. Budget and team: who owns marketing work, and how many hours they have.

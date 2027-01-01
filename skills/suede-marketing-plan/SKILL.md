@@ -28,12 +28,15 @@ Read `.agents/product-marketing.md` first if it exists and ask only for what it 
 | "90-day plan," "12-month roadmap," "growth plan," "go-to-market document," "marketing plan for [client]" | **Full plan** |
 
 If unclear, start with Shortlist; it takes one exchange and feeds the plan.
+Name the mode you picked and, in one line, what the other would add, so the user can switch.
+
+**Deliver in the first reply.** When the user gives any facts about the business, return the artifact now, not an intake form: score the shortlist, or draft all 13 plan sections (executive summary included), from what they gave. Label each assumption, mark unsupported rubric rows `Unknown`, name the binding AARRR stage as a hypothesis from the evidence at hand, and put unconfirmed items in open decisions. Keep a thin-fact draft compact. Close with the three to five intake answers that would change it most. Only a request with no facts at all gets the intake first.
 
 ---
 
 ## Shortlist mode
 
-1. Run the intake in [references/tactic-scoring.md](references/tactic-scoring.md): stage and goal, budget and team, what was tried, admired competitor tactics.
+1. Take the intake in [references/tactic-scoring.md](references/tactic-scoring.md) from what the user gave (stage and goal, budget and team, what was tried, admired competitor tactics); assume and label what is missing rather than waiting for it.
 2. Pull at most 8 candidates from [references/tactic-library.md](references/tactic-library.md). Category index:
 
 | Category | Ideas | Examples |
@@ -77,7 +80,7 @@ On invocation, read `.agents/suede-marketing-plans/{client-slug}/progress.md` an
 
 **INIT (research and intake).** Read all client materials and any wired data sources (Search Console, GA4, Stripe, ad accounts, CRM). Run the intake below. Save to `research.md`. Score Section 3 with the 17-section rubric in `references/current-state-rubric.md` (0-5 per section; unsupported rows are `Unknown`). Reuse a prior audit's scores only when its sources, scope, window, and definitions still match.
 
-**REVIEW (section by section).** Present each section's draft; the user approves, adjusts, adds, or asks to go deeper. Persist each confirmed section with the write-intent transaction in `references/methodology.md` (record section number and content hash, promote `sections/NN.md`, reconcile metadata, verify, clear the intent). If interrupted, rerun the command to reconcile before continuing.
+**REVIEW (section by section).** Starting from the first-reply draft, present each section; the user approves, adjusts, adds, or asks to go deeper. Persist each confirmed section with the write-intent transaction in `references/methodology.md` (record section number and content hash, promote `sections/NN.md`, reconcile metadata, verify, clear the intent). If interrupted, rerun the command to reconcile before continuing.
 
 **FINALIZE.** Compile `final_plan.md`. Verify tactic-library numbers against `references/idea-cross-reference.md`, every Suede skill route, and every named integration. Strip machine-specific paths. Check brand voice against Section 2. Offer, but do not perform without approval, publishing to a shared repo.
 

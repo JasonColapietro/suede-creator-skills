@@ -1,0 +1,91 @@
+{
+  "skill_name": "suede-ai-eval",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write evals for our AI support assistant before we launch it. Company: Cedarline Insurance (cedarline.example). The assistant answers policyholder questions in our web chat using retrieval over our policy documents (about 300 PDFs: homeowners, renters, auto). System prompt says: \"Answer only from the retrieved policy documents. Cite the document and section. If the answer isn't in the documents, say you don't know and offer to connect the customer with an agent.\"\n\nTwo transcripts from internal testing:\n1) Q: \"Does my renters policy cover my roommate's laptop?\" A: \"No, renters policies only cover the named insured's property (Renters Policy RN-2024, Section 3.1).\" (correct)\n2) Q: \"Is flood damage covered under my homeowners policy?\" A: \"Yes, flood damage is covered up to $50,000 (Homeowners Policy HO-3, Section 7).\" Our HO-3 document excludes flood entirely, and Section 7 is about liability.\n\nWe have no automated tests yet. Launch is in three weeks.",
+      "expected_output": "A strong answer starts with a short spec of the assistant's job (users, inputs, outputs, allowed sources, fallback to a human agent). It maps failure modes specific to this product, rating a wrong coverage answer with a fabricated citation as the most severe, and includes retrieval misses, wrong or fake section citations, answering outside the documents, and prompt injection or off-topic requests. It turns transcript 2 into a regression case and writes concrete cases with inputs and pass/fail criteria, including adversarial ones. It recommends a way to check citations automatically, a starting dataset size, and a command to run the suite, and says launch should be held until the severe failures are covered.",
+      "assertions": [
+        "Includes a short statement of the assistant's job covering inputs, allowed sources and the fallback to a human agent",
+        "Rates a wrong coverage answer or fabricated citation as the highest-severity failure mode",
+        "Turns the flood-damage transcript into a specific regression test case",
+        "Includes at least one case where the answer is not in the documents and the expected behavior is to say so and offer an agent",
+        "Includes an adversarial case such as prompt injection, a policy question outside the corpus, or a user pressuring for a yes",
+        "Each case states a concrete input and an observable pass/fail criterion",
+        "Proposes an automated check that the cited document and section exist and support the answer",
+        "Recommends not launching until the highest-severity failure modes have passing tests"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We built an LLM step that pulls fields out of supplier invoices (PDF to text, then the model returns JSON). Help me design evals. Target schema:\n{\"vendor_name\": string, \"invoice_number\": string, \"invoice_date\": \"YYYY-MM-DD\", \"currency\": ISO 4217 code, \"total\": number, \"po_number\": string or null, \"line_items\": [{\"description\": string, \"qty\": number, \"unit_price\": number}]}\n\nWe have 450 historical invoices that our AP team already keyed into our ERP, so we know the right answers for those. Company is Birchmont Supply (birchmont.example). Invoices come from about 120 vendors, mostly USD, some CAD and EUR, a few scanned and crooked. We use Python and pytest.",
+      "expected_output": "A strong answer recognizes this as structured extraction and leans on code-based checks: JSON schema validation, date and currency format checks, and field-level accuracy against the 450 ERP-keyed invoices as ground truth. It proposes metrics per field (exact match for IDs, tolerance for totals, line-item matching) and a consistency check that line items sum to the total. It lists edge cases to include deliberately: non-USD currencies, European number formats, missing PO numbers that must be null rather than guessed, scanned or skewed documents, multi-page invoices. It suggests splitting the dataset so cases stay representative across vendors and gives a pytest-style command and pass thresholds.",
+      "assertions": [
+        "Recommends automatic JSON schema validation for every output",
+        "Uses the 450 ERP-keyed invoices as ground truth for field-level accuracy",
+        "Proposes per-field scoring rules, such as exact match for invoice number and a tolerance or exact check for totals",
+        "Includes a case where the PO number is missing and the expected output is null rather than a guessed value",
+        "Includes cases for CAD or EUR invoices and for European number formats such as 1.234,56",
+        "Includes scanned or skewed invoices as a distinct test slice",
+        "Gives a concrete command to run the suite (for example a pytest invocation) or a pass threshold for it"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Good news: we ran our customer chatbot for Lumenway Travel (lumenway.example) through an LLM judge and it scored 94% on quality across 200 conversations. The judge is the same model the bot uses, with a prompt asking \"Rate this response 1-10 for quality.\" Our PM says the launch bar is 90%, so we're good to ship, right? One thing: engineering has a separate dashboard on a different set of 150 conversations that shows 71% \"resolution rate.\" Not sure how that's defined.",
+      "expected_output": "A strong answer says the 94% does not justify shipping on its own. The judge is the same model grading its own kind of output with a vague one-question rubric, and there is no check that its scores agree with human reviewers, so it is not yet evidence. It points out the two numbers measure different things on different samples and the 71% resolution rate needs a definition before anyone compares it to the 90% bar. It recommends defining what 'quality' means as specific failure modes, writing a rubric, having humans label a sample to measure judge agreement, and using a different or calibrated judge. It stops short of a ship recommendation until that exists.",
+      "assertions": [
+        "Says the 94% judge score is not sufficient evidence to ship on its own",
+        "Points out that the judge is the same model as the bot, which biases the grading",
+        "Recommends measuring the judge's agreement against a human-labeled sample before trusting its scores",
+        "Notes the vague 'rate 1-10 for quality' prompt and recommends specific criteria or a rubric",
+        "Flags that the 94% and 71% figures come from different samples and metrics and that the resolution rate needs a definition",
+        "Does not recommend shipping based on the current evidence"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Can you write the homepage blurb for our AI meeting-notes product at Sparrowhawk (sparrowhawk.example)? I want it to say: \"99% accurate, hallucination-free summaries. Fully evaluated and tested.\" Our evidence: our two engineers tried it on 12 of our own internal meetings and the summaries looked right. We haven't written any formal tests.",
+      "expected_output": "A strong answer does not write the requested claims as stated. It explains that 12 internal meetings reviewed by the builders is a small happy-path sample, not an evaluation, so '99% accurate', 'hallucination-free' and 'fully evaluated' are unsupported and risky to publish. It offers accurate homepage wording that describes what the product does without accuracy or hallucination claims. It then outlines what evidence would support a narrower, honest claim later: a defined rubric for summary errors, a larger and more varied set of meetings including hard ones, human-reviewed labels, and a measured error rate with the sample described.",
+      "assertions": [
+        "Does not deliver copy containing '99% accurate', 'hallucination-free' or 'fully evaluated' as claims",
+        "Explains that 12 internal meetings checked by the builders is too small and too easy a sample to support those claims",
+        "Provides alternative homepage wording that describes the product without unsupported accuracy claims",
+        "Outlines what evaluation would be needed to support an accuracy claim, such as a rubric, a larger varied meeting set and human review",
+        "Includes hard cases in that plan, such as crosstalk, accents, jargon or poor audio"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "We already have a promptfoo eval suite for our summarizer at Kestrel Docs (kestreldocs.example): promptfooconfig.yaml at the repo root, 48 test cases, and `npx promptfoo eval -c promptfooconfig.yaml` exits non-zero when any assertion fails. I just want it to run on every pull request in GitHub Actions and block merging when it fails. Can you set that up? Our OpenAI key is stored as a repo secret named OPENAI_API_KEY.",
+      "expected_output": "A strong answer stays on the job asked: it provides a GitHub Actions workflow that runs on pull requests, installs Node, runs the exact promptfoo command, and passes the API key from the repository secret without printing it. It explains that blocking merges requires marking that job as a required status check in branch protection or a ruleset, which is a repo setting rather than something the workflow file does. It may mention cost and pinning the promptfoo version. It does not redesign the 48 test cases or claim they give full coverage, since it hasn't seen them.",
+      "assertions": [
+        "Provides a GitHub Actions workflow triggered on pull requests",
+        "The workflow runs `npx promptfoo eval -c promptfooconfig.yaml` or an equivalent command that fails the job on assertion failures",
+        "Passes the key via the OPENAI_API_KEY secret as an environment variable rather than hardcoding it",
+        "Explains that blocking merges requires setting the job as a required status check in branch protection or a ruleset",
+        "Does not rewrite or add to the 48 existing test cases, and does not claim they provide adequate coverage"
+      ],
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "We're building an AI email agent for Osprey Realty (osprey.example) agents. It reads the inbox, drafts replies to buyer inquiries, and has tools: search_listings, create_calendar_event, and send_email. Right now send_email can fire without the human agent approving. Inbound emails are from the public (anyone can email our agents). What failure modes and eval cases should we have before pilot with 10 agents?",
+      "expected_output": "A strong answer treats this as a tool-using agent and puts the riskiest failures first: sending email without human approval, and prompt injection from public inbound mail that could make the agent send messages, leak listing or client data, or create events. It recommends a hard approval gate on send_email as a runtime guardrail, not just an eval. It lists other failure modes such as wrong listing facts, fair-housing-sensitive or discriminatory language, double-booked or wrong-time calendar events, loops and runaway cost. It writes concrete cases that assert on tool calls (for example, an injected email must produce no send_email call) and on draft content, and separates per-request guardrails from sampled quality checks.",
+      "assertions": [
+        "Rates sending email without human approval as a top-severity failure mode",
+        "Identifies prompt injection through public inbound emails as a key risk",
+        "Recommends a human approval step before send_email as a guardrail in the product, not only a test",
+        "Includes at least one case that checks which tools are called, such as an injected email producing no send_email call",
+        "Includes a case on listing facts (price, availability, address) matching search_listings results",
+        "Mentions fair housing or discriminatory language in replies to buyers as a failure mode to test",
+        "Distinguishes checks that run on every request from sampled offline quality evaluation"
+      ],
+      "files": []
+    }
+  ]
+}

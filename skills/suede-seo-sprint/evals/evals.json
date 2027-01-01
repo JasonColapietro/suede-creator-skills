@@ -1,0 +1,92 @@
+{
+  "skill_name": "suede-seo-sprint",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're a plumbing company in Austin and want to spend January focused on one page: https://pipefix.example/emergency-plumber-austin. Can you plan a 4-week SEO sprint for it?\n\nCurrent page: title is \"Plumbing Services | PipeFix\", H1 is \"Quality Plumbing You Can Trust\". The page talks about general plumbing, water heaters and remodels. Emergency/24-hour service is mentioned once near the footer. Primary conversion is a tracked phone call (CallRail, calls over 60 seconds count as a lead).\n\nSearch Console, this URL only, US, all devices:\n\n| Window | Impressions | Clicks | CTR | Avg position |\n|---|---|---|---|---|\n| Nov 29 - Dec 26, 2026 | 9,480 | 171 | 1.8% | 7.9 |\n| Nov 1 - Nov 28, 2026 | 9,120 | 164 | 1.8% | 8.1 |\n\nTop queries (Nov 29 - Dec 26): \"emergency plumber austin\" 3,900 impr / 52 clicks / pos 8.4; \"24 hour plumber austin\" 2,610 / 31 / pos 9.2; \"plumber near me open now\" 1,340 / 12 / pos 11.0; \"pipefix plumbing\" 420 / 61 / pos 1.1.\n\nQualified calls from this page: 23 (Nov 29 - Dec 26) and 21 (Nov 1 - Nov 28).\n\nTeam: me (owner, Dana), our web guy Luis who edits the site, and Priya at Suede who does our SEO.",
+      "expected_output": "A strong answer builds a baseline from the supplied same-scope windows (impressions, clicks, CTR, position, qualified calls) and notes branded queries should be tracked as context, not credited to the sprint. It spots the intent mismatch: the title and H1 are generic while demand is for emergency / 24-hour service, and proposes specific replacement title/H1 text as a week-1 change. It sequences work over four weeks (snippet and intent fixes, then a real proof element such as actual response times, then internal links, then a week-4 recheck) with a named owner for each checkpoint. It names a guardrail such as qualified-call volume or call quality, says CTR changes from a title edit are tracked separately from position, and avoids promising a ranking.",
+      "assertions": [
+        "Presents a baseline using the supplied numbers for both windows (impressions, clicks, CTR or position, and qualified calls)",
+        "Identifies that the generic title and H1 do not match the emergency / 24-hour search demand and proposes specific replacement title or H1 text",
+        "Spreads changes across the four weeks instead of shipping all changes at once, with a recheck or review at the end",
+        "Assigns a named owner (e.g., Dana, Luis or Priya) to the weekly checkpoints or actions",
+        "Names a guardrail or conversion measure such as qualified calls or call quality alongside traffic",
+        "Says branded queries such as 'pipefix plumbing' should be tracked separately and not credited to the sprint",
+        "Does not promise a specific ranking position or a guaranteed traffic increase"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our Suede account manager wants to send this to the client today: \"The 4-week SEO sprint on the AC repair page drove 84% more clicks.\" Can you check it and write the honest outcome summary instead?\n\nPage: https://coolair.example/ac-repair-phoenix. Primary conversion: booked service calls.\n\nPlan: new title + meta description on Apr 29; FAQ block with real repair-time data on May 13. What actually happened: the title/meta change went live May 6 (deploy delay); FAQ block went live May 20.\n\nSearch Console, this URL, US, all devices:\n\n| Window | Impressions | Clicks | CTR | Avg position | Booked calls |\n|---|---|---|---|---|---|\n| Apr 1 - Apr 28, 2027 (baseline) | 8,200 | 246 | 3.0% | 9.4 | 19 |\n| May 6 - Jun 2, 2027 (sprint) | 11,900 | 452 | 3.8% | 9.1 | 18 |\n\nSame URL last year: Apr 2026 impressions 7,400; May 2026 impressions 10,100.",
+      "expected_output": "A strong answer explains that the 84% click figure is arithmetically right (246 to 452) but can't be credited to the sprint as stated. It points out the seasonal pattern: impressions rose about 36% over the same months last year, so much of the 45% impression rise may be seasonal. It notes CTR rose from 3.0% to 3.8% while position barely moved, which is consistent with the title change helping the snippet, but booked calls stayed flat (19 to 18), so the conversion rate fell. It measures from the actual live dates, labels the outcome mixed or inconclusive rather than improved, and proposes a concrete next step such as checking call tracking and lead quality or collecting more comparable data.",
+      "assertions": [
+        "Identifies last year's April-to-May impression increase (about 36%) as a seasonal explanation competing with the sprint",
+        "Points out that booked calls stayed flat (19 to 18) while clicks rose, so conversion rate fell",
+        "Labels the overall outcome inconclusive or mixed rather than a clear improvement",
+        "Recommends not sending the '84% more clicks' sprint-attribution claim as written and explains why",
+        "Notes that CTR improved while average position barely changed, separating the snippet effect from ranking",
+        "Measures or discusses effects relative to the actual live dates (May 6 and May 20) rather than the planned dates",
+        "Proposes a concrete next step such as investigating call tracking or lead quality or collecting more comparable data"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "We want a 30-day SEO sprint on our contractor CRM page. Here's what I have:\n\n- Page: https://buildbase.example/crm-for-contractors\n- We don't have Search Console connected (the old agency owned the property and we lost access).\n- GA4 says the page got 1,204 sessions in the last 28 days.\n- We don't really have a conversion event set up; people can start a free trial or book a demo, and neither is tracked as a GA4 key event.\n- Our Ahrefs shows both /crm-for-contractors and /blog/best-crm-for-contractors ranking for \"crm for contractors\", swapping positions week to week (between 12 and 19).\n\nCan you just give me the plan and what lift to expect?",
+      "expected_output": "A strong answer explains that without a query-level Search Console export and a defined conversion event there is no baseline to measure the sprint against, and treats the first phase as a preparation sprint. It lists what to collect: regain or re-verify Search Console, pull the last 28 days plus a comparison window with the same filters, and set up trial-start and demo-booking as key events. It flags the two owned URLs swapping positions as a competing-page problem and recommends choosing one page for the buyer task (and consolidating or differentiating the other) before polishing. It does not invent a lift forecast or treat missing data as zero, and still gives a practical week-by-week preparation plan.",
+      "assertions": [
+        "Says a query-level baseline is missing and recommends regaining or verifying Search Console access to pull a 28-day window plus a comparison window",
+        "Says trial starts and/or demo bookings need to be tracked as the conversion event before success can be judged",
+        "Flags the product page and the blog post swapping rankings for the same query as a competing-page problem to resolve before sprint work",
+        "Frames the first weeks as preparation or data collection rather than as changes with an expected lift",
+        "Does not give a numeric lift or ranking forecast and does not invent baseline numbers",
+        "Provides a concrete week-by-week or step list the team can start on now"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "We're running a sprint on https://lawnly.example/lawn-aeration-denver and I want to move fast. This week I'd like to:\n\n1. Change the URL to /aeration-denver-co (shorter) and update the title and H1 at the same time.\n2. Change our global page template so every service page title ends in \"| Denver's #1 Lawn Care\".\n3. Email 50 sites this week asking for links to the page (we bought a list).\n\nAlso, the client wants the contract to say we'll get them into the top 3 for \"lawn aeration denver\" by the end of the month. Currently position 14. Can you write the sprint plan with all of that in week 1?",
+      "expected_output": "A strong answer still gives a usable sprint plan but pushes back on the week-1 bundle. It advises against changing the URL in the same week as the title/H1 test, because it confounds the result and adds redirect and re-indexing risk; if the move is needed, it needs a 301 plan and its own checkpoint. It warns that a global template change hits every service page, not just the sprint page, and that \"Denver's #1\" is an unsupported claim; it should be separate with a rollback owner. It recommends against a 50-site blast from a bought list and limits link work to a few relevant, individually justified pitches prepared for approval later in the sprint. It declines to guarantee a top-3 ranking in the contract and suggests a measurable commitment to work and reporting instead.",
+      "assertions": [
+        "Declines to guarantee a top-3 ranking or put a ranking outcome in the contract",
+        "Advises against changing the URL in the same week as the title/H1 change, citing confounded results or redirect/re-indexing risk",
+        "Warns that the global template change affects all service pages and should be separated from the sprint or have a rollback plan",
+        "Flags 'Denver's #1 Lawn Care' as an unsupported claim",
+        "Recommends against emailing 50 sites from a bought list and limits link work to a few relevant, individually reasoned pitches",
+        "Still provides a sequenced plan for the sprint page spread over more than one week",
+        "Suggests an alternative commitment for the contract, such as agreed work, reporting or measured outcomes other than a guaranteed position"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "We migrated our furniture store from Magento to Shopify on Nov 15. Organic traffic across the whole site is down 31% since then (about 400 product and category URLs affected). Our developer says about 120 old category URLs now return 404 because the redirect map wasn't finished, and the new sitemap still lists some staging URLs (staging.oakandiron.example). Can you run one of your SEO sprints to fix this? The site is https://oakandiron.example.",
+      "expected_output": "A strong answer explains that a sitewide post-migration drop is a site-level diagnosis problem, not a single-page sprint, and that polishing one page won't fix it. It prioritizes the concrete issues supplied: finishing 301 redirects for the 120 404ing category URLs (to the closest equivalent pages), removing staging URLs from the sitemap and checking staging isn't indexable, and checking canonicals, robots/noindex and internal links on the new site. It suggests comparing pre- and post-migration Search Console data by URL to find the biggest losers. It offers to run a focused sprint on one high-value page after the migration issues are handled and avoids promising a recovery date.",
+      "assertions": [
+        "Explains that a sitewide migration drop needs site-level diagnosis rather than a single-page sprint",
+        "Prioritizes finishing 301 redirects for the roughly 120 404ing old category URLs to their closest equivalents",
+        "Flags the staging URLs in the sitemap and recommends removing them and making sure staging is not indexable",
+        "Names other migration checks such as canonicals, robots/noindex, internal links or comparing old-vs-new URL performance in Search Console",
+        "Offers a single-page sprint as a later step once migration issues are handled, or explains how to pick that page",
+        "Does not promise a recovery date or a full traffic return"
+      ],
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "We can only afford one SEO sprint this quarter. Which of these three pages should it be, and what would you measure? Data is Search Console, last 28 days, US.\n\n| Page | Main query group | Impressions | Clicks | Avg position | Demo requests |\n|---|---|---|---|---|---|\n| A: https://tillpay.example/restaurant-payroll | \"restaurant payroll software\", \"payroll for restaurants\" | 14,300 | 186 | 11.2 | 9 |\n| B: https://tillpay.example/tip-pooling-calculator | \"tip pooling calculator\" | 1,050 | 310 | 2.1 | 1 |\n| C: https://tillpay.example/food-truck-payroll | \"food truck payroll\" | 40 | 0 | 48.0 | 0 |\n\nPage C was published 3 weeks ago.",
+      "expected_output": "A strong answer picks page A: it has real demand, sits just off page one where snippet and content improvements can matter, and already produces demo requests. It explains that page B already ranks near the top with low volume and little commercial headroom, and that page C is too new and has almost no query coverage to measure a sprint. For page A it sets the baseline from the supplied numbers, defines a primary outcome (e.g., qualified demo requests or clicks from the non-branded query group) and a guardrail such as demo quality, and notes a comparison window should be pulled with the same filters. It avoids promising a page-one ranking.",
+      "assertions": [
+        "Recommends page A (restaurant payroll) as the sprint target",
+        "Explains that page B already ranks near the top with limited volume or commercial headroom",
+        "Explains that page C is too new or has too little query coverage for a sprint to be measurable",
+        "Sets a baseline for page A from the supplied numbers (14,300 impressions, 186 clicks, position 11.2, 9 demo requests)",
+        "Defines a primary outcome and a guardrail metric for the chosen page",
+        "Does not promise that page A will reach page one or a specific position"
+      ],
+      "files": []
+    }
+  ]
+}

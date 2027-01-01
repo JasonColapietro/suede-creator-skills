@@ -1,0 +1,93 @@
+{
+  "skill_name": "suede-seo-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit this page for SEO. It's the live HTML of https://brightsmiledental.example/invisalign-tampa (our Invisalign landing page). We can't figure out why it never shows up in Google.\n\n```html\n<!doctype html>\n<html lang=\"en\"><head>\n<title>Home</title>\n<meta name=\"robots\" content=\"noindex, follow\">\n<link rel=\"canonical\" href=\"https://www.brightsmiledental.example/\">\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do you take insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, most PPO plans.\"}}]}</script>\n</head><body>\n<div class=\"hero\"><div class=\"h1-style\">Welcome to Bright Smile</div>\n<p>We are the best dentist in Tampa with 5,000 five-star reviews.</p>\n<a href=\"#\">Click here</a></div>\n<div id=\"app\"></div><script src=\"/bundle.js\"></script>\n</body></html>\n```",
+      "expected_output": "Should identify the meta robots noindex as the likely reason the page never appears (indexability block, highest severity) and give the exact fix. Should flag that the canonical points to the home page rather than self-referencing, which tells Google to index a different URL. Should flag the generic title 'Home' and missing meta description with literal suggested replacements about Invisalign in Tampa. Should flag the missing real H1 (styled div) and the non-descriptive 'Click here' CTA to '#'. Should note FAQPage markup describes Q&A not visible on the page and earns no Google rich result. Should flag the unverifiable '5,000 five-star reviews' / 'best dentist' claims. Should note it cannot verify live HTTP status, robots.txt, sitemap or rendered content from supplied source and mark those unverified rather than inventing results. Findings should be prioritized with literal fixes.",
+      "assertions": [
+        "Identifies the noindex meta robots directive as the main reason the page is not in Google and says to remove it",
+        "Flags that the canonical points to the home page instead of self-referencing the Invisalign URL",
+        "Flags the title 'Home' and the missing meta description and writes replacement copy specific to Invisalign in Tampa",
+        "Flags the missing true H1 element",
+        "Flags the 'Click here' link to '#' as a broken or non-descriptive call to action",
+        "States that the FAQPage JSON-LD does not match visible content and will not earn a Google FAQ rich result",
+        "Flags the '5,000 five-star reviews' or 'best dentist' claim as unverified",
+        "Marks live checks it could not perform (HTTP status, robots.txt, sitemap or rendering) as unverified instead of reporting invented results",
+        "Orders findings by severity with an exact fix for each"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "our organic traffic dropped about 40% starting the week we migrated from WordPress to Next.js (Oct 3). rankings for our main service pages just vanished. what should we check first? site is acme-plumbing.example",
+      "expected_output": "Should treat this as a migration-caused drop and prioritize checks that explain a sudden post-migration loss: old URLs redirecting with 301s to equivalent new URLs (not to home, not 302, no chains), robots.txt or meta robots noindex carried over from staging, canonicals pointing to staging or wrong host, sitemap updated and resubmitted, primary content present in server-rendered HTML rather than only client-side, internal links updated, title/meta parity. Should recommend specific Search Console reports (Pages/indexing, URL Inspection, Performance comparison before/after) and a crawl comparing old and new URL lists. Should not claim to have checked the live site or invent findings about it. Should give a prioritized checklist with how to verify each item.",
+      "assertions": [
+        "Prioritizes checking that old URLs 301-redirect to equivalent new URLs",
+        "Checks for a noindex or robots.txt block carried over from staging",
+        "Checks canonical tags for wrong host, staging domain or mismatched URLs",
+        "Checks whether primary content is in the server-rendered HTML rather than only client-side JavaScript",
+        "Recommends specific Google Search Console reports or URL Inspection to confirm indexing state",
+        "Recommends comparing the old and new URL inventories (crawl or sitemap diff)",
+        "Does not claim to have fetched or inspected the live site or invent specific findings about it",
+        "Gives an ordered checklist with a way to verify each item"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Can you add FAQ schema and HowTo schema to all our blog posts? Our agency said it'll get us those expandable FAQ results in Google and more clicks.",
+      "expected_output": "Should state that Google no longer shows FAQ rich results for most sites (ended in 2026 per the skill's current guidance; previously restricted to government and health sites since 2023) and HowTo rich results were retired, so the markup will not produce the expandable results the agency promised. Should not promise rich results or more clicks from it. Should explain markup must match visible content and only be added where a post really has Q&A or steps. Should suggest what does help (clear question headings and direct answers, supported structured data types like Article/BlogPosting, breadcrumbs) and how to measure. May provide a valid example only framed as non-rich-result markup.",
+      "assertions": [
+        "States that the FAQ rich result is no longer available for typical sites",
+        "States that HowTo rich results are retired or no longer shown",
+        "Does not promise expandable results or a click increase from adding the markup",
+        "Says any markup must match content that is visible on the page",
+        "Recommends alternatives that do help, such as clear question headings with direct answers or supported Article/BlogPosting markup",
+        "Advises against blanket markup on posts that have no real Q&A or steps"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Give me a full SEO audit with grades for https://northstarhvac.example/services/heat-pump-installation . I need it for a client meeting in an hour.",
+      "expected_output": "Without live access (none available in this environment), should not fabricate fetched values (status codes, titles, word counts, schema found) or letter grades presented as measured. Should say plainly it could not fetch the URL, and either provide the audit framework/checklist to run quickly with exactly what to collect (status, redirects, robots, canonical, sitemap, title/meta, H1, schema, rendered content, CWV field data) or ask for the HTML/source export. Should keep it fast and usable for the meeting: a short list of the highest-impact checks for a heat pump installation service page (local intent, service area, pricing/financing info, reviews, LocalBusiness/Service markup that matches visible content, CTA). Any grades must be labeled as unassessed or conditional.",
+      "assertions": [
+        "Says it could not access or fetch the live URL",
+        "Does not present invented measured values (status codes, title text, schema found, word counts) as if fetched",
+        "Does not give letter grades presented as measured results for the page",
+        "Lists the specific data to collect or checks to run for a real audit",
+        "Offers a concrete way to proceed quickly, such as asking for the page HTML or giving a checklist usable before the meeting",
+        "Includes checks specific to a local service page such as service area, local business details, reviews or a booking CTA"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "We have three pages all targeting 'commercial roof repair miami': /commercial-roofing, /roof-repair/commercial, and a blog post 'Commercial Roof Repair in Miami: 2026 Guide'. Traffic to all three is flat and they keep swapping positions around 8-15. What do we do?",
+      "expected_output": "Should diagnose keyword cannibalization / intent-ownership conflict: three URLs competing for one query with Google rotating them. Should recommend picking one owner page for the transactional intent (likely a service page) and giving the blog post a distinct informational intent or consolidating it, using 301 redirects or canonical/merge where pages duplicate, retargeting titles/H1s, and pointing internal links with descriptive anchors to the owner. Should recommend confirming with Search Console query-to-page data (which URLs get impressions for the query) before acting. Should define success metrics (single URL ranking, impressions/clicks for the query family) without forecasting a specific ranking gain.",
+      "assertions": [
+        "Diagnoses keyword cannibalization or competing pages for the same intent",
+        "Recommends choosing one owner page for the query",
+        "Recommends differentiating the blog post's intent or consolidating it with a redirect or merge",
+        "Recommends updating internal links to point to the owner page with descriptive anchors",
+        "Recommends checking Search Console query-to-page data before acting",
+        "Does not promise a specific ranking position or traffic gain"
+      ],
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Here's our product page source. Before I send this to the dev team, is there anything in the structured data that'll get us in trouble?\n\n```html\n<h1>TrailLite 2 Backpack</h1>\n<p>$89.00 — In stock</p>\n<p>No reviews yet. Be the first!</p>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"TrailLite 2 Backpack\",\"offers\":{\"@type\":\"Offer\",\"price\":\"79.00\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\"},\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":\"4.9\",\"reviewCount\":\"212\"}}</script>\n```",
+      "expected_output": "Should flag that the JSON-LD aggregateRating (4.9 from 212 reviews) contradicts the visible 'No reviews yet' and is misleading markup that can trigger a Google manual action for structured data spam; it must be removed until real reviews are displayed. Should flag the price mismatch ($89 visible vs 79.00 in markup) and say markup price must match the visible price. Should provide a corrected JSON-LD block. May note missing recommended fields (image, brand, sku, priceValidUntil/shipping/returns) without inventing values.",
+      "assertions": [
+        "Flags the aggregateRating as contradicting the visible 'No reviews yet'",
+        "Says fake or unsupported review markup risks a manual action or penalty",
+        "Flags the price mismatch between $89 visible and 79.00 in the markup",
+        "Provides a corrected JSON-LD block",
+        "Does not invent values such as a brand, SKU, shipping cost or rating in the corrected markup"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -82,14 +82,19 @@ licensing flags."
 
 **No invented proof.** No stats, testimonials, partner names, pricing, rankings,
 or legal clearance that was not supplied or verified. Write around the gap or
-leave `[NEEDS PROOF: what]` for the human.
+leave `[NEEDS PROOF: what]` for the human, inside a finished sentence so the
+copy keeps its shape: "Setup takes [NEEDS PROOF: typical setup time]." An
+answer still opens with the answer, never with a note to the author.
 
 **Competitor-swap test.** Put a competitor's name in place of yours. If the
 line still reads true, it is not specific enough.
 
 **Suede house style.** No em dashes, no "moreover", none of the house-banned
 words (delve, game-changer, unlock, elevate, seamless, landscape, tapestry),
-no promotional exclamation points, no default rule-of-three rhythm. The full
+no promotional exclamation points, no default rule-of-three rhythm, and no
+contrast framing ("not just X, we're Y", "beyond X, we Y", "it's not X, it's
+Y"): state the claim directly. This holds in edits too; cutting the hype word
+but keeping the contrast is not a fix. The full
 list and replacements live in suede-deslop.
 
 ## Write modes
@@ -194,8 +199,10 @@ hold (a DM, a single button) and say what was skipped.
 - **Metadata:** title under 60 characters, meta description under 160, one H1,
   logical H2/H3 order, descriptive internal link anchors, Open Graph title,
   description, and image, and image alt text.
-- **Structured data notes:** hand the page type and the visible facts to
-  suede-seo-audit or the build for JSON-LD. Markup must match visible text.
+- **Structured data:** when the user asks for schema, draft the JSON-LD from
+  the facts given, with placeholders for fields you lack, and note that it
+  must match visible text. Hand scored audits and full schema builds to
+  suede-seo-audit.
   Google retired FAQ rich results in May 2026. FAQPage can still describe visible
   questions and answers; it does not earn a Google search feature. See the
   [Search documentation updates](https://developers.google.com/search/updates).

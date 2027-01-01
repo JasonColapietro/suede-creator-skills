@@ -53,6 +53,7 @@ For when the user sells to non-SaaS B2B: services, agencies, manufacturers, mid-
 
 ### Tier 3: trigger event monitoring
 
+- **LinkedIn job changes** (Sales Navigator alerts, manual review): new leadership hires often show up only here, or weeks before a press release or database update
 - **Google Alerts / Feedly**: trigger keywords ("acquired," "hires," "expansion," "raises," "announces")
 - **PR Newswire / Business Wire**: company-controlled announcements
 - **SEC filings** (public companies): material change disclosures

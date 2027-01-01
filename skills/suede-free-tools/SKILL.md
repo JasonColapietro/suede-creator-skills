@@ -216,6 +216,11 @@ impression, and cite the evidence used:
 
 ## Output Format
 
+When the user asks for ideas rather than a decision on one tool, lead with 5 to 8
+ideas across at least three tool types. Give each a one-line job and a quick
+provisional score (search demand, path to product, build effort, 1-5 each), name
+the top 2 or 3, then run the sections below for the top pick only.
+
 Return exactly these sections:
 
 ### 1. Recommended Tool
@@ -254,6 +259,7 @@ plan itself.
 ## Routing
 
 - Use `suede-lead-magnets` for downloadable assets and `suede-site-alchemy` for the public conversion surface.
+- A request to lift signups or conversion on a tool's landing page is page CRO, owned by `suede-site-alchemy`. Say so, add only the tool-specific pieces (result before the ask, gate placement, a CTA tied to the result), and hand off the rest. If the real problem is that nobody reaches the page, say that too and cover discovery here.
 - Use `suede-seo-audit` for search validation and `suede-analytics` for usage measurement.
 - Use `suede-emails` for the post-capture lifecycle sequence.
 - Use `suede-content-strategy` for the supporting content around the tool page.

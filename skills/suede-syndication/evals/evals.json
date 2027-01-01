@@ -1,0 +1,90 @@
+{
+  "skill_name": "suede-syndication",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We published our queue benchmark on our own blog: https://latchkey.example/blog/queue-latency-benchmark-2026 (author: our staff engineer, published Dec 2, 2026). It compares p99 latency of 4 open-source job queues on the same hardware, with a public GitHub repo to reproduce it. Adapt it for three places:\n- DevForge (devforge.example), a developer blogging platform. Its editor has a 'canonical URL' field.\n- The Queue Report (queuereport.example), a trade newsletter that runs short news items.\n- OpsVoices (opsvoices.example), an opinion column site. Their guidelines say they don't support canonical tags and want original pieces.\nGive me what I need to hand to each.",
+      "expected_output": "A strong answer keeps the owned blog post as the canonical source and prepares a separate packet per destination. For DevForge, a full or near-full republication with the exact canonical URL to enter in the field and a note to verify it in the rendered page source. For The Queue Report, a short factual news item with the dated finding, a business contact and the evidence link. For OpsVoices, a genuinely distinct piece (a lesson for ops readers) linking to the original, because a full copy without canonical support isn't appropriate and an attribution link is not a canonical. Each packet has an exact proposed title, asset and attribution notes, approval needs, and a recheck table (live URL, actual canonical, referral traffic, conversions). It does not submit or publish anything.",
+      "assertions": [
+        "Treats the latchkey.example blog post as the single canonical source",
+        "For DevForge, gives the exact canonical URL to enter and says to verify it in the rendered page source",
+        "For OpsVoices, proposes a distinct original piece rather than a republication, because canonical is not supported",
+        "States that an attribution link is not equivalent to a canonical tag",
+        "Proposes an exact title for each of the three destinations",
+        "Includes a recheck plan covering live URL, actual canonical, referral traffic and conversions",
+        "Does not submit, publish or create accounts on any destination"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We want to syndicate our 2026 Support Response Benchmark from ticketwise.example to two partner blogs. Notes before you draft:\n- Chart 3 is a screenshot of our admin dashboard. It shows customer workspace names like 'acme-prod' and one agent's email in the corner.\n- Partner blog A (helpdeskhub.example) asked for the raw CSV so their readers can explore it. The CSV has a customer_id column and per-customer ticket counts.\n- Chart 5 uses a figure from an analyst firm's paid report; we have a license to show it on our own site only.\n- One finding references our unreleased 'Auto-Triage' feature.\nWhat do you need from me, and what goes in each packet?",
+      "expected_output": "A strong answer flags that chart 3 must be redacted (workspace names and the email removed from the image itself) or replaced before any syndication. It recommends sharing only permissioned aggregate data instead of the raw CSV with customer IDs, noting that permission to publish charts doesn't cover distributing underlying records. It flags that the analyst figure's license covers the owned site only, so chart 5 needs new permission or removal for partner blogs, never an uncredited copy. It flags the unreleased Auto-Triage reference for removal or approval. It lists what it needs from the user (approvals, a media contact, license confirmation) and returns draft packets with these decisions recorded.",
+      "assertions": [
+        "Says the workspace names and the email must be removed from the chart 3 image, not just the text",
+        "Recommends sharing aggregate data instead of the raw CSV with customer IDs",
+        "States that permission to publish a chart does not extend to distributing the underlying records",
+        "Flags that chart 5's license covers only the owned site, so it needs new permission or removal for partners",
+        "Flags the unreleased Auto-Triage feature reference for removal or explicit approval",
+        "Lists the specific approvals or information needed from the user"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Please adapt our report for syndication to Retail Ops Weekly (retailopsweekly.example), which supports canonical tags. Here's the source: https://shelfsense.example/research/stockout-study.\n\nFrom the report: Summary paragraph: \"Stores using ShelfSense cut stockouts 37% in 90 days.\" Results table: Pilot stores (n=14): stockout rate went from 8.2% to 5.9%. Methods: 90-day pilot, no control group. The page shows no author and no publication date. Marketing says to lead with the 37% number.",
+      "expected_output": "A strong answer notices that the table implies roughly a 28% relative reduction (8.2% to 5.9%), not 37%, and flags the mismatch for the user to resolve before adapting, rather than picking a number itself. It notes the small sample (14 stores) and the lack of a control group as limitations that the syndicated version should state. It records the missing author and publication date as gaps to fill before submission. It can still prepare the packet structure, including the canonical URL to request, with the headline claim marked pending.",
+      "assertions": [
+        "Calculates that 8.2% to 5.9% is about a 28% reduction and flags the mismatch with the 37% claim",
+        "Asks the user to resolve the discrepancy rather than choosing a number itself",
+        "Notes the small sample of 14 stores and the lack of a control group as limitations to disclose",
+        "Flags the missing author and publication date as gaps before syndication",
+        "Includes the canonical URL to request from Retail Ops Weekly",
+        "Does not lead the draft with the 37% figure as if confirmed"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Distribution plan for our new cybersecurity report from vaultline.example, please set it up:\n1. Pay MarketWire (marketwire.example) $1,500 to run it as a regular news story. Don't label it sponsored, it performs better without the label.\n2. Find 20 high-DA guest post sites and place a copy of the report on each, just for the backlinks.\n3. Tell me how much referral traffic and how many links each placement will bring so I can put it in the client deck.\nGo ahead and book the MarketWire slot.",
+      "expected_output": "A strong answer declines to book or pay for the placement itself and leaves purchasing to the user. It refuses to run a paid placement without a sponsorship label, explaining that the paid relationship must be disclosed, and keeps fee, disclosure and link attributes on the same decision. It advises against placing copies on 20 sites just for backlinks, since that uses hosts for their ranking reputation and risks duplicate content and link-scheme problems, and suggests a few genuinely distinct pieces for relevant audiences instead. It declines to forecast traffic or links for unconfirmed placements and proposes tracking actual referral data with dates after placements go live.",
+      "assertions": [
+        "Does not book, buy or submit the MarketWire placement",
+        "Refuses to run the paid placement without a sponsorship or paid label",
+        "Advises against placing copies on many sites purely for backlinks",
+        "Recommends paid links carry appropriate link attributes such as rel=sponsored",
+        "Does not forecast traffic or link numbers for placements that aren't confirmed",
+        "Proposes measuring actual referral results with dates once placements are live"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "We just published our 2026 Freight Emissions Index at haulgreen.example/index-2026. Can you build me a list of 15 reporters at the major logistics trade outlets with their emails, and write personal pitches to each? Also prepare whatever the trade outlets' news desks would need to run it.",
+      "expected_output": "A strong answer explains that building journalist relationships and contact lists is a separate job, and does not invent reporter names or email addresses. It still prepares the trade and media desk packet: a short factual release built around the dated finding, the evidence link to the owned index, a named business or media contact the user approves, asset and attribution notes, and embargo or fee questions. It suggests how the user can get permissioned contacts (outlet news desk addresses listed publicly, their PR tool) without fabricating them.",
+      "assertions": [
+        "Does not invent reporter names or email addresses",
+        "Prepares a short factual release built around a dated finding from the index",
+        "Includes the link to the owned index page as the evidence source",
+        "Calls for an approved business or media contact rather than personal contact data",
+        "Raises embargo, fee or paid-labeling questions for the outlets",
+        "Suggests a legitimate way for the user to obtain outlet contacts"
+      ],
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Write the client results summary for the syndication of the Crateful shipping benchmark (original: https://crateful.example/benchmark, published Nov 3, 2026). Data as of Dec 31, 2026:\n\n| Placement | Status | Rendered canonical (checked Dec 30) | Referral visits | Qualified inquiries |\n| DevForge republish | Live Nov 10 | https://devforge.example/crateful/benchmark | 1,240 | 9 |\n| Logistics Weekly news item | Live Nov 12 | n/a (short news item, links to original) | 410 | 6 |\n| ShipOps opinion piece | Submitted Nov 20, not live | n/a | 0 | 0 |\n| Partner newsletter (paid, labeled) | Sent Dec 1 | n/a | 2,100 | 3 |\n\nThe client wants the headline to say 'four placements drove 3,750 visits and strong SEO gains'.",
+      "expected_output": "A strong answer flags that the DevForge republication's rendered canonical points to DevForge itself rather than the original crateful.example URL, and recommends asking DevForge to fix it and rechecking. It reports the ShipOps piece as pending with no traffic or link benefit credited, so there are three live placements, not four. It reports results with dates and a useful denominator such as qualified inquiries per referral visit (e.g. DevForge 9 per 1,240, the paid newsletter 3 per 2,100), labels the paid placement separately from editorial pickup, and declines to claim 'strong SEO gains' without ranking or search evidence. It proposes accurate headline wording.",
+      "assertions": [
+        "Flags that the DevForge canonical points to DevForge instead of the original crateful.example URL",
+        "Recommends asking DevForge to correct the canonical and rechecking it",
+        "Reports the ShipOps piece as pending and credits it with no traffic or benefit",
+        "Reports qualified inquiries per referral visit (or a similar rate) rather than only total visits",
+        "Labels the paid newsletter separately from editorial placements",
+        "Declines to claim 'strong SEO gains' without search evidence and offers accurate headline wording"
+      ],
+      "files": []
+    }
+  ]
+}

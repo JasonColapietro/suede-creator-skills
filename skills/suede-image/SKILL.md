@@ -44,7 +44,10 @@ Do not ask the user to paste API keys or secrets into the conversation.
 
 First discover the current production surface. Inspect callable tools and connected
 accounts; do not assume a named model, provider, API, plugin, or design app is
-available. Then choose among these methods:
+available. State the result near the top of the answer (what is callable here and
+what is not); when nothing fits, ask which design, capture, or resize tools the
+user already has before the workflow, not as a closing afterthought. Then choose
+among these methods:
 
 | Approach | Best For | Candidate surface |
 |----------|----------|-------------------|
@@ -212,8 +215,11 @@ file limits, and format rules.
 | Facebook | 1200x630 | 1.91:1 | Link share image |
 
 **Workflow:**
-1. Create the hero concept at highest resolution needed
-2. Use a verified resize/export feature or manual crop for platform variants
+1. Start from one approved master: the user's owned or licensed source, or a
+   generated concept they have approved, at the largest size any variant needs
+   (never upscale a small source)
+2. Crop each variant to its own safe zone with a verified resize/export feature
+   or manual crop; never stretch one ratio into another
 3. Add text overlays deterministically when accurate text is required
 4. Export at platform-specific dimensions
 
@@ -323,8 +329,12 @@ dimensions. Core Web Vitals and image-indexing audits route to
 
 ### Quick Optimization Commands
 
+Any command you hand over starts with the availability check, so the user sees
+a missing utility before a failed conversion:
+
 ```bash
-# Run only after confirming the named local utility is installed.
+# Check the utilities first; install any that are missing before continuing.
+command -v cwebp mogrify jpegoptim || echo "missing utility: install it first"
 # Convert to WebP (using cwebp)
 cwebp -q 80 input.png -o output.webp
 

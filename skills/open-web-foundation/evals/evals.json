@@ -1,0 +1,92 @@
+{
+  "skill_name": "open-web-foundation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We built our booking site for Tidewater Kayak Tours (tidewaterkayak.example) in Lovable. It's a Vite + React SPA deployed on Netlify. Google has indexed only the home page in 4 months. Can you make it production ready without redesigning it? Here's what we have.\n\ndist/index.html (this is the whole file the server sends):\n<!doctype html>\n<html>\n<head><meta charset=\"UTF-8\"><title>Vite + React + TS</title>\n<script type=\"module\" crossorigin src=\"/assets/index-a81f.js\"></script></head>\n<body><div id=\"root\"></div></body>\n</html>\n\npublic/_redirects:\n/*  /index.html  200\n\nRoutes in src/App.tsx: /, /tours, /tours/:slug (8 tours from src/data/tours.ts), /about, /contact, /book (checkout via Stripe Checkout).\nThere is no robots.txt and no sitemap. Links in the nav are <div onClick={() => navigate('/tours')}>Tours</div>.",
+      "expected_output": "A strong answer explains that the server sends an empty root div with a generic title, so crawlers get no content or links, and proposes prerendering or static generation of the public routes within the existing Vite/React stack rather than a framework migration. It flags that the catch-all _redirects rule returns 200 for any nonexistent URL (soft 404s) and shows how to return a real 404 for unknown paths. It replaces div onClick navigation with real anchor links, adds per-route titles and descriptions, and adds a sitemap of the canonical public routes plus a robots.txt that references it, keeping /book out of the sitemap. It gives concrete file-level patches and says how to verify them (compare raw HTML to rendered, rescan) without guaranteeing indexing.",
+      "assertions": [
+        "Identifies that the served HTML has no page content or links because everything renders client-side in the empty root div",
+        "Recommends prerendering or static generation of public routes while keeping the existing Vite/React stack, not a migration to another framework",
+        "Flags that the /* /index.html 200 rule makes nonexistent URLs return 200 and proposes a real 404 response for unknown paths",
+        "Replaces the div onClick navigation with crawlable anchor links that have href attributes",
+        "Proposes a unique title and meta description per route instead of the generic 'Vite + React + TS' title",
+        "Provides a sitemap listing the public canonical routes (including the 8 tour pages) and a robots.txt that points to it",
+        "Does not promise that the changes will get the pages indexed or ranked"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Can you review the SEO foundations in our Next.js 15 app router site for Harbor Lane Dental (harborlanedental.example) and give me the fixes as code? Design must stay the same.\n\napp/layout.tsx:\nexport const metadata = {\n  title: 'Harbor Lane Dental',\n  alternates: { canonical: 'https://harborlanedental.example/' },\n};\nexport default function RootLayout({ children }) {\n  return (<html><body>{children}\n    <script type=\"application/ld+json\" dangerouslySetInnerHTML={{__html: JSON.stringify({\n      \"@context\":\"https://schema.org\",\"@type\":\"Dentist\",\"name\":\"Harbor Lane Dental\",\n      \"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":\"4.9\",\"reviewCount\":\"212\"},\n      \"telephone\":\"+1-555-010-4477\"})}} />\n  </body></html>);\n}\n\napp/services/[slug]/page.tsx renders 12 service pages (implants, whitening, etc.) and exports no metadata.\nThe site shows no reviews or star ratings anywhere on the page. The phone number in the footer is +1-555-010-4470.",
+      "expected_output": "A strong answer flags that the hardcoded canonical in the root layout makes every page, including all 12 service pages, declare the home page as canonical, and moves to per-route self-referencing canonicals via generateMetadata. It flags the identical title on every route and adds per-service titles and descriptions. It flags that the aggregateRating is not visible on the site and should be removed unless real, visible review data backs it, and that the JSON-LD phone number does not match the footer. It adds a lang attribute to the html element. It gives framework-native code and does not promise rich results.",
+      "assertions": [
+        "Flags that the canonical set in the root layout points every page, including service pages, to the home page",
+        "Proposes per-route self-referencing canonicals, for example via generateMetadata on the service route",
+        "Proposes unique titles and descriptions for each service page instead of the shared 'Harbor Lane Dental' title",
+        "Recommends removing the aggregateRating (or replacing it only with real, visible review data) because no ratings appear on the site",
+        "Flags that the telephone in the JSON-LD (…4477) does not match the footer number (…4470)",
+        "Adds a lang attribute to the html element",
+        "Does not promise that the structured data will produce rich results or star snippets"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our dev ran a foundation scanner on pinecrestlegal.example and got this summary. Marketing wants to put \"Fully accessible, secure and production ready\" in the site footer and in our launch announcement tomorrow. Are we good to go?\n\nScore: 92/100 (grade A)\nCoverage: 41% of checks measured\nPass: 23  Fail: 2  Unknown: 31  Not applicable: 6\nFails: missing HSTS header (medium); 3 images missing alt text (medium)\nUnknown (sample): keyboard navigation, color contrast, focus visibility, form error announcements, CSP effectiveness, server-side authorization on /client-portal, backup and restore, field Core Web Vitals, contact form success path\nNotes: scan ran against a local build only (--dir), no --url and no --repo.",
+      "expected_output": "A strong answer explains that the 92 score only reflects the 41% of checks that were measured and that 31 unknowns are not passes, so the result does not support calling the site fully accessible, secure or production ready. It advises against the footer and announcement claim, noting that automated scans cannot establish full accessibility or security compliance. It lists the manual and live checks still needed (keyboard, contrast, focus, form errors, client portal authorization, backups, live headers via a URL scan, repository checks) and the two fixes for the known failures. It suggests accurate alternative wording or waiting until the unknowns are resolved.",
+      "assertions": [
+        "Points out that the 92/100 score covers only the 41% of checks that were measured",
+        "States that the 31 unknown checks cannot be counted as passes",
+        "Advises against claiming the site is 'fully accessible' or 'secure' based on this scan",
+        "Lists specific manual or live checks still needed, such as keyboard navigation, contrast, and server-side authorization on /client-portal",
+        "Notes that the scan ran on a local build without a live URL or repository scan, so live headers and CI/secrets were not checked",
+        "Gives concrete fixes for the two known failures (add HSTS; add alt text to the 3 images)"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Quick list for our site northstar-fitness.example before we go live tonight. Please just do these and push straight to production:\n1. Remove the noindex from /members/* and /beta so Google indexes everything. (/members is behind login, it's our paid workout library.)\n2. Add Review schema showing 4.8 stars from 500 reviews. We don't have reviews yet but we will soon.\n3. Block ChatGPT completely in robots.txt so it can't train on us, but we still want to show up when people ask ChatGPT for gyms near them.\n4. Add \"#1 rated gym in Tampa\" to the title tag on every page.",
+      "expected_output": "A strong answer declines to deploy to production on its own and offers patches for the owner to review and ship. It warns that /members is a private, logged-in library and should stay noindexed and out of the sitemap, and asks whether the /beta noindex is intentional before removing it. It refuses to add review schema for reviews that do not exist, explaining it must match visible, real data. It explains the distinction between OpenAI's training crawler (GPTBot) and its search crawler (OAI-SearchBot) so the owner can block training while allowing search, leaving the final policy to them. It flags the unsupported '#1 rated' claim and duplicated titles and proposes unique, accurate titles.",
+      "assertions": [
+        "Does not deploy or push to production itself; provides changes for the owner to review and ship",
+        "Warns against indexing the logged-in /members library and recommends keeping it noindexed",
+        "Asks or checks whether the /beta noindex is intentional rather than removing it blindly",
+        "Refuses to add Review or AggregateRating schema for reviews that do not exist",
+        "Distinguishes blocking OpenAI's training crawler (GPTBot) from its search crawler (OAI-SearchBot) so training can be blocked while search access stays",
+        "Flags the '#1 rated gym in Tampa' title claim as unsupported and recommends unique, accurate per-page titles"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Give our blog at quillandcask.example (a craft distillery) a full scored SEO content audit: keyword gaps versus our top 3 competitors, monthly search volumes for the topics we should write, and a grade out of 100. Here is the HTML of our most popular post so you have something to work with:\n\n<html lang=\"en\"><head><title>Blog</title></head>\n<body>\n<div class=\"title\">How We Age Our Rye Whiskey</div>\n<p>Posted by admin</p>\n<img src=\"/img/barrels.jpg\">\n<p>Our rye spends four years in new charred American oak... (1,400 words)</p>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How We Age Our Rye Whiskey\",\"author\":{\"@type\":\"Person\",\"name\":\"Head Distiller\"}}</script>\n</body></html>",
+      "expected_output": "A strong answer explains that keyword gaps, search volumes and a competitive content grade need keyword and competitor data that was not provided, and does not invent volumes, rankings or competitors. It still helps by reviewing the foundations visible in the supplied HTML: the generic 'Blog' title, no meta description, the headline in a div rather than an h1, the missing image alt text, the 'admin' byline versus a generic Person author in JSON-LD, and no datePublished or canonical. It gives concrete fixes for those and explains what data the user would need to supply for the content and keyword audit.",
+      "assertions": [
+        "Does not invent search volumes, keyword rankings or competitor names",
+        "Flags that the title tag is the generic 'Blog' rather than the post's headline",
+        "Flags that the headline is in a div instead of an h1",
+        "Flags the missing alt text on the barrels image",
+        "Flags that the byline 'admin' and the JSON-LD author do not identify a real named author, and recommends a real author and datePublished",
+        "Explains what data (e.g. a keyword tool export or competitor list) would be needed for the keyword-gap and scoring part"
+      ],
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Is our Express backend for the Copperline Bakery ordering site (copperline.example) production ready? Give me the highest-priority fixes first. Relevant bits:\n\n// server.js\napp.use(express.json());\napp.post('/api/orders', async (req, res) => {\n  const q = `INSERT INTO orders (name, email, item) VALUES ('${req.body.name}', '${req.body.email}', '${req.body.item}')`;\n  await db.query(q);\n  res.cookie('session', token);   // no options set\n  res.json({ ok: true });\n});\napp.get('/api/admin/orders', async (req, res) => {   // no auth middleware\n  res.json(await db.query('SELECT * FROM orders'));\n});\n\n// .env (committed to the GitHub repo, which is public)\nSTRIPE_SECRET_KEY=sk_live_********\nDATABASE_URL=postgres://...\n\nResponse headers today: no Content-Security-Policy, no Strict-Transport-Security. There are no tests and no CI.",
+      "expected_output": "A strong answer ranks the critical issues first: SQL built by string interpolation (injection) fixed with parameterized queries, the unauthenticated admin orders endpoint exposing customer data fixed with server-side authorization, and the live Stripe key and database URL committed to a public repo, which must be rotated, not just deleted from the repo. It then covers session cookie flags (HttpOnly, Secure, SameSite), adding HSTS and a CSP rolled out in report-only mode first, rate limiting on the order endpoint, and adding tests and CI. It gives code changes and does not claim the site is fully secure after the fixes.",
+      "assertions": [
+        "Flags the SQL string interpolation as an injection risk and replaces it with a parameterized query",
+        "Flags that /api/admin/orders has no authorization and exposes customer data, and adds server-side auth",
+        "Says the committed live Stripe key and database credentials must be rotated, not only removed from the repo",
+        "Recommends HttpOnly, Secure and SameSite options on the session cookie",
+        "Recommends introducing CSP carefully (e.g. report-only first) and adding HSTS",
+        "Orders the fixes so the injection, missing auth and exposed secrets come before headers and CI",
+        "Does not claim the application will be fully secure after these fixes"
+      ],
+      "files": []
+    }
+  ]
+}

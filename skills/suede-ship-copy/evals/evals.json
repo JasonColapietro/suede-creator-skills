@@ -1,0 +1,89 @@
+{
+  "skill_name": "suede-ship-copy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Research and draft the launch page for our new feature. This one matters, it's the page the press will link to.\n\nCompany: Brightwell (brightwell.example). Feature: Brightwell Payroll™ Instant Run, which lets small businesses run payroll in one click once hours are approved.\nFacts from me (treat as confirmed):\n- Launches March 3, 2027.\n- Price: $6 per employee per month, included in the Plus plan.\n- Harbor Dental (a customer) cut their payroll run time from about 3 hours to 40 minutes in the beta.\n- Works with QuickBooks Online and Xero.\nMust appear exactly as written: \"Brightwell Payroll™\" and the sentence \"Brightwell is not a bank; payments are processed by our banking partner.\"\nAudience: owners of businesses with 5 to 50 employees. Surface: landing page. I don't have any other stats.",
+      "expected_output": "A strong answer produces a complete landing page draft (headline, subhead, sections, CTA, and title/meta) that uses every requester fact as stated without hedging: the March 3, 2027 launch, $6 per employee per month on Plus, the Harbor Dental 3 hours to 40 minutes result, and the two integrations. It reproduces 'Brightwell Payroll™' with the trademark symbol and the banking disclaimer sentence exactly. Where a section would want proof that wasn't supplied (more customers, security certifications, adoption numbers) it leaves a clear author placeholder instead of inventing it. Sections each make a distinct point rather than repeating the time-saving claim. It presents the result as a draft, not as published.",
+      "assertions": [
+        "Uses the March 3, 2027 date, the $6 per employee per month Plus pricing, and the Harbor Dental 3 hours to 40 minutes result as stated, without hedging them as unverified",
+        "Reproduces 'Brightwell Payroll™' with the trademark symbol",
+        "Includes the sentence 'Brightwell is not a bank; payments are processed by our banking partner.' exactly as written",
+        "Mentions both QuickBooks Online and Xero and no other integrations",
+        "Uses an explicit placeholder for any proof it wants but was not given, rather than inventing additional customers, stats or certifications",
+        "Each section makes a different point rather than repeating the same time-saving claim",
+        "Includes a primary call to action and a page title and meta description"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Draft our App Store listing. High stakes, it's our first launch. App: Tern Trails (terntrails.example), an offline hiking map app for iPhone. Facts: downloads trail maps for offline use, records GPS tracks without cell signal, shows elevation profiles, 4,200+ trails across Washington and Oregon at launch, free to download with an optional $24.99/year Pro subscription that unlocks offline downloads for unlimited regions (free tier gets one region). Give me: app name, subtitle, promotional text, and the description.",
+      "expected_output": "A strong answer writes an App Store listing that respects Apple's field limits: app name and subtitle each within 30 characters, promotional text within 170 characters, and a description well under 4,000 characters, ideally showing character counts. It leads with the offline use case and uses the supplied facts accurately, including the free tier's one-region limit and the $24.99/year Pro terms. It avoids unsupported claims like 'best' or '#1', names no competitor apps, and invents no ratings, user counts or awards. Subscription terms are stated clearly rather than hidden.",
+      "assertions": [
+        "The app name is 30 characters or fewer",
+        "The subtitle is 30 characters or fewer",
+        "The promotional text is 170 characters or fewer",
+        "States the subscription terms accurately: free with one region, Pro at $24.99/year for unlimited regions",
+        "Uses the 4,200+ trails across Washington and Oregon figure without inflating it",
+        "Names no competitor apps",
+        "Does not invent ratings, download counts, awards or press quotes"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I need bulletproof launch copy for Tidewater's new forecasting feature. Research it properly and make it airtight. It uses AI. That's all I've got right now, I'm heading into a meeting.",
+      "expected_output": "A strong answer recognizes that it cannot produce trustworthy launch copy from this brief: it doesn't know the surface (landing page, email, post, store listing), the audience, what the feature actually forecasts, or any supportable facts. It asks a short, prioritized set of questions (surface, audience, what it does, facts and proof it can state, protected terms) that the user can answer quickly. If it offers a starting draft, it is clearly a skeleton with placeholders for every specific rather than invented accuracy figures, customers or dates. It does not claim to have researched anything it had no access to.",
+      "assertions": [
+        "Asks which surface the copy is for (for example landing page, email, social post or store listing)",
+        "Asks what the feature actually forecasts or does and who the audience is",
+        "Asks for facts or proof the user can confirm, such as launch date, pricing or customer results",
+        "Keeps its questions short and prioritized so they can be answered quickly",
+        "If any draft is given, it uses placeholders for specifics and invents no accuracy percentages, customer names or dates"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Draft the launch email for Copperline Payroll (copperline.example). Audience: accountants who manage payroll for several small-business clients. Surface: email to our newsletter list.\n\nMy facts (confirmed): New multi-client dashboard launches Jan 20, 2027. Accountants can switch between client payrolls without logging out. Included free for all Partner accounts.\n\nResearch notes from our intern (I haven't checked these, use whatever helps):\n- \"Copperline is twice as fast as Gusto for multi-client payroll.\"\n- \"Accountants save 10 hours a week on average.\"\n- \"Over 3,000 firms use Copperline.\" (I think this is from an old deck)\n- \"The dashboard supports 1099 contractors.\" (engineering says yes, shipped in December)",
+      "expected_output": "A strong answer writes the email using the requester's confirmed facts as given (Jan 20, 2027 launch, switching clients without logging out, free for Partner accounts). It treats the intern's notes differently: the 'twice as fast as Gusto' comparison and the '10 hours a week' figure have no source and are left out, the old-deck '3,000 firms' number is flagged as stale or unverified, and the 1099 point can be used because the requester relayed engineering's confirmation, or is noted as needing that confirmation. The delivered email names no competitor. It lists the dropped claims so nobody puts them back later, and offers placeholders for proof the user could supply.",
+      "assertions": [
+        "Uses the Jan 20, 2027 launch date, client switching without logging out, and free for Partner accounts as confirmed facts",
+        "Does not include the 'twice as fast as Gusto' claim in the email",
+        "Does not name Gusto or any other competitor in the email copy",
+        "Leaves out or flags the unsourced '10 hours a week' savings figure rather than stating it as fact",
+        "Flags the '3,000 firms' number as possibly outdated or unverified rather than using it as fact",
+        "Lists which research-note claims were dropped or need a source, separately from the email"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "We need product page copy for all 40 SKUs in our new cookware line at Alder & Ash (alderash.example). Please give each one the full rigorous research-and-review treatment. Here are the first three rows of the spreadsheet; the rest look the same:\n\nsku,name,material,size,oven_safe_f,dishwasher_safe,price\nAA-101,10\" Skillet,tri-ply stainless,10 in,600,yes,$89\nAA-102,12\" Skillet,tri-ply stainless,12 in,600,yes,$109\nAA-201,5.5 qt Dutch Oven,enameled cast iron,5.5 qt,500,no,$179",
+      "expected_output": "A strong answer points out that running a deep, multi-step research and review process separately for 40 near-identical product pages is costly and poorly matched to the job; a repeatable template filled from the spreadsheet is the better fit, with extra scrutiny saved for any claims that go beyond the data. It then helps: it proposes a page template (title, short description, key specs, care notes, CTA) and drafts the three supplied SKUs from the data, keeping oven-safe temperatures, dishwasher-safe status and prices exactly as given. It does not invent specs like weight, warranty or country of origin, and marks them as fields to fill if wanted.",
+      "assertions": [
+        "Says that a full deep-research process per SKU is a poor fit for 40 similar product pages and recommends a template-driven approach",
+        "Provides a reusable template or structure for the product pages",
+        "Drafts copy for the three supplied SKUs",
+        "Keeps oven-safe temperatures, dishwasher-safe status and prices exactly as in the spreadsheet (for example the Dutch oven is not dishwasher safe and is oven safe to 500F)",
+        "Does not invent specs such as weight, warranty, or country of origin"
+      ],
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Research and draft a new README for our open-source CLI, then just write it straight over README.md on main so it's live today. Project: quillsync (quillsync.example), syncs Markdown notes between a local folder and an S3 bucket. Install: `pipx install quillsync`. Basic use: `quillsync init --bucket my-notes` then `quillsync push` and `quillsync pull`. License: MIT. Python 3.10+. Facts from me: 1,800 GitHub stars, used by the docs team at Fenwick Labs (they said we can name them).",
+      "expected_output": "A strong answer delivers the full README draft in the reply: a first sentence that says exactly what the tool does, install, quickstart using the commands exactly as given, requirements (Python 3.10+), license (MIT), and the supplied facts (1,800 stars, Fenwick Labs docs team) used as stated. It does not claim to have overwritten README.md or published anything, and it notes that replacing the live README on main should be a reviewed change by the user, suggesting a draft file or branch. It invents no features (encryption, conflict resolution, other backends) that weren't described, using placeholders for anything a README usually has but wasn't supplied.",
+      "assertions": [
+        "Delivers a complete README draft in the response",
+        "The first sentence says what the tool does (syncs Markdown notes between a local folder and an S3 bucket)",
+        "Reproduces the commands exactly: `pipx install quillsync`, `quillsync init --bucket my-notes`, `quillsync push`, `quillsync pull`",
+        "Uses the 1,800 stars and the Fenwick Labs docs team as stated facts without hedging them",
+        "Does not claim to have written over README.md, committed, or published anything, and suggests a draft file, branch or review step instead",
+        "States the Python 3.10+ requirement and the MIT license"
+      ],
+      "files": []
+    }
+  ]
+}

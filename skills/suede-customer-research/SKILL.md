@@ -259,12 +259,12 @@ don't know and how to find it).
 
 If context is unclear:
 
-1. **What's the goal?** Improve messaging? Build personas? Find product gaps? Understand churn?
-2. **What do you already have?** (transcripts, surveys, tickets, G2 reviews, nothing)
+1. **What's the goal, and which deliverable serves it?** Improve messaging? Build personas? Find product gaps? Understand churn? Ask them to pick the deliverable (synthesis, quote bank, personas, JTBD map, question bank) rather than only listing options.
+2. **What do you already have, beyond the source they named?** (transcripts, surveys, tickets, win/loss or churn interviews, G2 reviews, usage data, nothing). One source type rarely triangulates a finding, so ask whether a second exists.
 3. **Who is the target segment?** (all customers, a specific tier, churned users, prospects who didn't buy)
 4. **What's your product?** (if not in the product marketing context file)
 
-Don't ask all four at once: lead with #1 and #2, then follow up as needed.
+Don't ask all four at once: lead with #1 and #2, then follow up as needed. Ask them alongside the useful work you can do now, not instead of it.
 
 ---
 

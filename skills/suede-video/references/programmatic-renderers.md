@@ -62,9 +62,13 @@ Then verify fit in the repo:
 |--------|-------------------|----------------|
 | Existing stack | Browser and CSS capability | React and renderer capability |
 | Animation needs | Test required transitions | Test required timeline primitives |
-| Batch rendering | Verify local or hosted path | Verify local or hosted path |
+| Render and hosting path | Local CLI render; own server or CI; check the docs for any hosted option | Local CLI or Node render; own server or CI; the docs describe serverless rendering (Lambda, Cloud Run): verify current packages and cost |
 | Team fit | Inspect maintainability in this repo | Inspect maintainability in this repo |
 | Rights and cost | Verify current license and runtime cost | Verify current license and runtime cost |
 
 Neither column is a default. Pick the renderer the repo can already run, and
 record the evidence for that call in the handoff.
+
+Close the comparison with a renderer-neutral spec the team can start on now:
+scene list with durations, asset manifest, the data fields each render takes,
+and caption timing. Either renderer can implement it once chosen.

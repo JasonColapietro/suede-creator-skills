@@ -216,6 +216,13 @@ When someone wants to audit an existing pricing *page* for **clarity, transparen
 - **Human buyer experience**: value-prop clarity, plan differentiation, cognitive load, trust signals, pricing psychology, and price transparency.
 - **AI-agent readiness**, whether the LLMs and agents that increasingly shortlist and compare tools can actually read and quote your pricing: machine-readable prices (not locked in an image or behind "Contact us"), extractable FAQ/objection coverage, per-tier depth stated in text, and structured data. Buyers now ask ChatGPT/Perplexity/Claude "what's the best X and what does it cost?" *before* visiting, a pricing page an agent can't parse loses deals you never see.
 
+**A conversion-rate ask goes to `suede-site-alchemy`.** When the request is about
+how well the page converts ("our pricing page converts at X%"), say up front that
+page CRO (layout, CTAs, forms, checkout, traffic quality) belongs to
+`suede-site-alchemy` and hand it off. This skill decides what to charge and how
+to package it, so check only whether prices, packaging, or price clarity are
+part of the cause, with this teardown or a decision brief. Do not run a CRO audit.
+
 **Fast check, the "paste test":** give the pricing URL to a browsing-capable AI (Perplexity, ChatGPT with search, Claude with web), or paste the rendered page text, and ask "what are the plans and prices?" A clean miss means agents fetching your page will struggle too (a heuristic, not proof every agent fails).
 
 The AI-readiness fixes are usually high-impact, low-effort (put prices in text, add JSON-LD that matches them). Hand implementation to **suede-seo-audit** (structured data and supported-schema checks), **suede-ai-seo** (extractability and AI-bot access), and **suede-competitors** for "vs" and alternatives pages that cite the same prices.
@@ -273,5 +280,6 @@ structure. Use these headings verbatim; leave a heading in with "not decided,
 
 - Use `suede-paywalls` for in-product upgrade and paywall experiences.
 - Use `suede-offers` for bonuses, guarantees, and offer framing.
+- Use `suede-site-alchemy` for pricing-page conversion work and page layout beyond the prices themselves.
 - Use `suede-ab-testing` to validate pricing-page or packaging hypotheses.
 - Use `suede-revops` for approved deal-desk and pipeline implementation.

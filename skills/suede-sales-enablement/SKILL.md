@@ -25,7 +25,7 @@ audience and version are approved.
 **Check for product marketing context first:**
 If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
-Gather this context (ask if not provided):
+Gather this context (ask if not provided), but never return only an intake form or a blank template. Draft the asset now: write real copy for every section from the user's facts, use clearly labeled example wording where a fact is missing, keep proof bracketed rather than invented, and list the inputs that would sharpen it:
 
 1. **Value Proposition & Differentiators**
    - What do you sell and who is it for?
@@ -137,21 +137,23 @@ Every claim connects to revenue, efficiency, or risk reduction. Features mean no
 | Competition | "We already use X," "What makes you different?" |
 | Authority | "I need to check with my boss," "The committee decides" |
 | Status quo | "What we have works fine," "Not broken, don't fix it" |
+| Need / fit | "We're too small to need this," "Not a problem for us yet" |
 | Technical | "Does it integrate with X?," "Security concerns," "Can it scale?" |
 
 ### Response Framework
 
 For each objection, document:
 
-1. **Objection statement**: Exactly how reps hear it
+1. **Objection statement and category**: Exactly how reps hear it, labeled with a category from the table above
 2. **Why they say it**: The real concern behind the words
-3. **Response approach**: How to acknowledge and redirect
-4. **Proof point**: Specific evidence that addresses the concern
-5. **Follow-up question**: Keep the conversation moving forward
+3. **Response approach**: Acknowledge, reframe, evidence, bridge to value
+4. **Response variations**: 2-3 distinct talk tracks for different contexts (e.g. first call vs late stage, champion vs economic buyer)
+5. **Proof point**: Specific evidence that addresses the concern
+6. **Follow-up question**: Keep the conversation moving forward
 
 ### Two Formats
 
-- **Quick-reference table** for live calls: objection, one-line response, proof point. Fits on one screen.
+- **Quick-reference table** for live calls: objection, category, one-line response, proof point. Fits on one screen.
 - **Detailed doc** for prep and training: full context, talk tracks, role-play scenarios.
 
 **For the full objection library**: See [references/objection-library.md](references/objection-library.md)
@@ -347,7 +349,7 @@ Deliver the right format for each asset type:
 |-------|-------------|
 | Sales deck | Slide-by-slide outline with headline, body copy, and speaker notes |
 | One-pager | Full copy with layout guidance (visual hierarchy, sections) |
-| Objection doc | Table format: objection, response, proof point, follow-up |
+| Objection doc | Table format: objection, category, response variations, proof point, follow-up |
 | Demo script | Scene-by-scene with timing, talk track, and interaction points |
 | ROI calculator | Input fields, formulas, output display with sample data |
 | Playbook | Structured document with table of contents and sections |

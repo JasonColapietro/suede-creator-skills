@@ -12,6 +12,63 @@
         "Does not implicitly contact third parties"
       ],
       "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We're Ledgerleaf (ledgerleaf.example), invoicing software for freelancers. Here's a keyword gap export: Ahrefs, US, Dec 2026, queries our competitor Billow (billow.example) ranks top 10 for and we don't. Volumes and traffic are Ahrefs estimates.\n\n| Query | Vol | Billow URL | Billow pos |\n|---|---|---|---|\n| freelance invoice template | 14,000 | /templates/freelance-invoice | 3 |\n| how to reset billow password | 6,500 | /help/reset-password | 1 |\n| invoice late fee wording | 2,900 | /blog/late-fee-wording | 4 |\n| payroll software for restaurants | 8,100 | /blog/restaurant-payroll | 7 |\n| send invoice from phone | 1,700 | /features/mobile | 5 |\n\nOur inventory: /features/mobile-invoicing (ranks 14 for \"send invoice from phone\"), /blog/chasing-late-payments (doesn't mention fees or wording), /pricing, /features/recurring. We don't do payroll. Which should we build? Also tell me how much revenue each one is worth assuming 3% of volume converts at $20/month.",
+      "expected_output": "A strong answer classifies each row: the invoice template is a genuine missing page with good product fit; late-fee wording is best served by refreshing or extending the existing late-payments post; \"send invoice from phone\" is a refresh of the existing mobile page rather than a new one; the password-reset query is a Billow support query and not an opportunity; restaurant payroll is outside the product. It labels volumes as provider estimates and explains that volume times an assumed 3% conversion is not a revenue forecast, presenting any figure only as an explicitly assumption-driven range if at all. It returns a content matrix with query, evidence, existing URL, action and reason.",
+      "assertions": [
+        "Recommends a new page for \"freelance invoice template\"",
+        "Recommends refreshing the existing /features/mobile-invoicing page for \"send invoice from phone\" rather than building a new page",
+        "Recommends extending or refreshing /blog/chasing-late-payments for the late-fee wording query",
+        "Excludes \"how to reset billow password\" as a competitor support query",
+        "Excludes the restaurant payroll query because Ledgerleaf doesn't offer payroll",
+        "Does not present volume x 3% x $20 as a reliable revenue figure, labeling it as an assumption-based estimate at most",
+        "Treats the Ahrefs volumes as estimates rather than observed demand"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Backlink gap for Harborview Kayak Tours (harborview.example). These are links to our competitor Bayside Paddle (bayside.example) that we don't have, exported Dec 20 2026:\n\n| Source URL | Links | Notes |\n|---|---|---|\n| coastalblog.example (every page footer) | 212 | \"Partner: Bayside Paddle\" in footer |\n| news1.example/press/bayside-launches-sunset-tours | 1 | Press release |\n| news2.example/wire/bayside-launches-sunset-tours | 1 | Same press release text |\n| news3.example/biz/bayside-launches-sunset-tours | 1 | Same press release text |\n| visitharbor.example/things-to-do/kayaking | 1 | Editorial guide listing 4 local kayak tours, links Bayside's tide-safety guide |\n| toplocaldirectory.example/kayak | 1 | Listing requires $149/yr \"featured\" plan |\n| paddlemag.example/2024/best-sunset-paddles | 1 | Page returned a 404 when our intern checked it |\n| linkvendor.example | n/a | Emailed us offering \"guaranteed DA60 dofollow placement, $300 each\" |\n\nWe have our own tide and weather safety page and a free harbor route map. Which are worth chasing?",
+      "expected_output": "A strong answer counts referring domains rather than the 219 raw links, treating the 212 footer links as a single partner relationship on one domain and the three identical press-release copies as one syndicated placement rather than three independent editorial wins. It identifies the visitharbor.example kayaking guide as the strongest lead, with Harborview's safety page or route map as the legitimate owned asset to propose. It flags the directory as a paid listing to assess on its own terms, marks the paddlemag.example page as unverified rather than confirmed gone, and rejects the guaranteed-placement vendor offer. It returns a short evidence list with source, context, owned fit and last checked date, and does not send outreach.",
+      "assertions": [
+        "Counts referring domains rather than raw link totals (e.g., treats the 212 footer links as one domain)",
+        "Treats the three identical press-release copies as one syndicated placement, not three editorial opportunities",
+        "Identifies the visitharbor.example kayaking guide as the strongest opportunity",
+        "Matches that opportunity to Harborview's safety page or harbor route map as the owned asset",
+        "Flags the directory listing as requiring payment rather than an editorial link",
+        "Rejects the guaranteed-placement paid link offer",
+        "Marks the 404 paddlemag.example source as needing verification rather than treating it as a confirmed link"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "My VA merged two keyword gap exports into one sheet for us (greenloop.example, refill-station finder app). I don't know which rows came from which tool; one was an Ahrefs export for the US from Nov 2026 and the other a Semrush export for the UK from Aug 2026. There's no provider or country column. Sample rows:\n\n| Query | Volume | KD |\n|---|---|---|\n| water refill stations near me | 22,000 | 31 |\n| water refill stations near me | 4,400 | 48 |\n| refill shops london | 2,900 | 12 |\n| zero waste store | 18,000 | 55 |\n| zero waste store | 9,900 | 40 |\n| refillable bottle app | 880 | 20 |\n\nJust sort by volume and give me the top 10 priorities.",
+      "expected_output": "A strong answer explains that the sheet mixes two providers, two countries and two date windows without labels, so duplicate queries with different volumes and difficulty scores can't be ranked together and summing or sorting them would mislead. It points out the specific duplicated rows as evidence. It recommends re-exporting or re-labeling by provider, country and date, and choosing the target market, before prioritizing. It may offer a provisional, clearly labeled view (e.g., obviously UK-only queries like \"refill shops london\") but does not invent which row belongs to which provider.",
+      "assertions": [
+        "Explains that the sheet mixes different providers, countries and dates that should not be combined into one ranking",
+        "Points to the duplicated queries with different volumes as evidence of the mix",
+        "Recommends relabeling or re-exporting with provider, country and date before prioritizing",
+        "Asks which market (US or UK) Greenloop is targeting or treats them as separate lists",
+        "Does not guess which duplicate row came from which provider or present a single merged top-10 as reliable"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Can you build me a full competitor profile of Fernway Outdoors (fernway.example)? I want their pricing, revenue, headcount, funding, leadership team, and SWOT. And while you're at it, which of their organic keywords should we go after? Here's the one data set I have, a Semrush export (US, Dec 2026) of their top pages by estimated traffic:\n\n| Fernway URL | Est. traffic | Top query |\n|---|---|---|\n| /guides/how-to-choose-a-tent | 9,200 | how to choose a tent |\n| /guides/sleeping-bag-temperature-ratings | 6,100 | sleeping bag temperature rating |\n| /products/ultralight-tent-2p | 3,400 | ultralight 2 person tent |\n| /careers | 800 | fernway careers |\n\nWe're Trailnest (trailnest.example) and we sell tents and sleeping bags and have product pages but no buying guides.",
+      "expected_output": "A strong answer focuses on what the data supports: the organic gap. It identifies the tent-choosing guide and the sleeping-bag temperature guide as buying-guide gaps Trailnest can fill given its product fit, treats the product query as something to compare against Trailnest's own product pages, and excludes the careers query. It labels the traffic figures as Semrush estimates. It does not invent Fernway's pricing, revenue, headcount, funding or leadership, explains that a full company profile is a separate research job needing other sources, and may note which parts it can't answer from this export.",
+      "assertions": [
+        "Identifies the two buying-guide pages as content gaps relevant to Trailnest",
+        "Excludes the \"fernway careers\" query as irrelevant",
+        "Compares the ultralight tent query against Trailnest's existing product pages rather than recommending a duplicate page outright",
+        "Treats the traffic numbers as estimates",
+        "Does not supply figures for Fernway's revenue, headcount, funding or leadership",
+        "Notes that the full competitor profile requires separate research beyond this export"
+      ],
+      "files": []
     }
   ]
 }

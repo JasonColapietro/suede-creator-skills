@@ -237,6 +237,7 @@ The report must include:
 - Flag platform-specific differences (Apple vs Google) when relevant
 - Note what CANNOT be assessed without paid tools (search volume, exact rankings)
 - When suggesting keyword changes, explain WHY each keyword matters
+- When advice puts search words in screenshot captions, say Apple has not confirmed caption indexing: captions earn conversion, and any ranking effect is unverified
 
 ---
 
@@ -292,7 +293,8 @@ in screenshots, the description body, and promo text.
    commas in the keyword field, keep one of singular or plural, and front-load
    the highest-value terms.
 3. Plan screenshots outcome first: screenshot 1 sells the result, screenshot 2
-   sells the differentiator, captions use the searcher's words.
+   sells the differentiator, captions use the searcher's words (for conversion;
+   Apple has not confirmed caption indexing).
 4. Run every claim through a feature-truth check. Never advertise a feature the
    build does not have.
 5. Set a 2 to 4 week measurement plan for rankings, impressions, product page

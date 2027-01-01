@@ -18,6 +18,8 @@ Any agent with the product brief and audience evidence. Current search or compet
 
 Read `.agents/product-marketing.md` first if it exists and ask only for what it does not cover; see `suede-product-marketing` for path fallbacks.
 
+**Asked to write one piece?** That is a drafting task, not a strategy. Say so, give the strategic brief (angle, target query and stage, where it sits in a cluster, proof needed, KPI) and an H2 outline, then hand the full draft to `suede-copy` or offer to; don't write the whole piece here.
+
 Gather this context (ask if not provided):
 
 ### 1. Business Context
@@ -130,7 +132,7 @@ Content pillars are the 3-5 core topics your brand will own; each pillar spawns 
 3. **Search-led**: What topics have volume in your space?
 4. **Competitor-led**: What are competitors ranking for?
 
-Structure is pillar (hub) → subtopic clusters → articles, each article linking to its siblings and up to the hub. The Topic cluster map in Output Format is the shape to emit.
+Structure is pillar (hub) → subtopic clusters → articles, each article linking to its siblings and up to the hub. Scope a first build at one hub plus roughly 8-15 spokes; list further ideas as a backlog so the build order stays finishable. Give every piece a content type (guide, how-to, template, comparison, data study, case study) and a seed query. The Topic cluster map in Output Format is the shape to emit.
 
 ### Pillar Criteria
 
@@ -187,6 +189,8 @@ If user provides keyword exports (Ahrefs, SEMrush, GSC), analyze for:
 
 Output as prioritized table:
 | Keyword | Volume | Difficulty | Buyer Stage | Content Type | Priority |
+
+Without an export, still do the keyword work you can: a seed query and its likely intent per planned piece, grouped by stage, with Volume and Difficulty marked `unvalidated`, plus the exact tool steps that would fill them in.
 
 ### 2. Call Transcripts
 
@@ -320,6 +324,8 @@ A portfolio compounds only if something leaves it. Every strategy must name what
 
 Decision rule, in order: duplicated intent → Consolidate; else topic still maps to a live pillar → Refresh; else → Kill. Never refresh a piece whose pillar was retired: that is sunk cost wearing an editorial hat. Every row names the evidence that triggered it (metric, window, source) and the accountable owner; recommending is the whole job, since publishing, deleting, redirecting, and de-indexing all need explicit authorization.
 
+Rank the Refresh and Consolidate queue with the four-factor score in "Prioritizing Content Ideas" (show the arithmetic), so work order is explicit rather than implied by the decision rule.
+
 Hand the recurring cadence that keeps this audit running, decay watch, ranking-drop watch, refresh queue, to `suede-marketing-loops`. This skill decides what gets refreshed or killed; that one decides how often the check runs.
 
 ---
@@ -369,10 +375,10 @@ Emit the strategy in exactly this shape:
 ## Topic cluster map
 [Pillar]
 ├── [Cluster]
-│   ├── [Article] → links to [Article]
-│   └── [Article]
+│   ├── [Article] [type; seed query; stage] → links to [Article]
+│   └── [Article] [type; seed query; stage]
 └── [Cluster]
-    └── [Article]
+    └── [Article] [type; seed query; stage]
 
 ## Stop-doing
 | Existing asset | Outcome | Evidence | Owner |

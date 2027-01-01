@@ -113,7 +113,10 @@ when the repo already uses React, or when the choice between the HTML/CSS and
 React paths has to be justified: it carries the React component sample and the
 renderer selection table. Neither framework is the more powerful one. Both
 render web pages to video in a headless browser; the difference is what the
-team writes.
+team writes. When asked to choose, also compare the render and hosting paths
+(local CLI, the team's own server or CI, vendor-hosted or serverless rendering)
+and close with a renderer-neutral spec (scenes, durations, assets, data fields,
+captions) that ports to either, so production can start before the choice.
 
 ---
 
@@ -187,7 +190,11 @@ vendor-neutral workflow: approved script, consent record, user-operated upload,
 export checklist, and a real-camera or voiceover fallback.
 
 **Possible fit to test:** product explainers, feature announcements,
-multilingual versions, and approved personalized outreach.
+multilingual versions, and approved personalized outreach. A recurring format
+where nobody wants to be on camera is the clearest fit: recommend the avatar as
+a first-class option beside voiceover plus screen capture, and name the
+authenticity tradeoff (viewers may trust a synthetic presenter less, so disclose
+it, keep product footage real, and compare response against the voiceover cut).
 
 ### Avatar vs. Other-Approach Test
 
@@ -425,6 +432,9 @@ If a relevant owned page exists, draft the embed and validate its visible video 
    preview the actual composer before choosing ratio, resolution, or duration
 6. **Unsupported production-style claim**: compare polished and informal
    treatments on the current account instead of claiming one universally wins
+7. **Hook timing stated as law**: treat "the first N seconds decide" as a
+   hypothesis; pick a starting hook length and check it against the account's
+   retention data per platform
 
 ---
 

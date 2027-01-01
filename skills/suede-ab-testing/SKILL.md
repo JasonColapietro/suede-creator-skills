@@ -41,6 +41,8 @@ Check for `.agents/product-marketing.md` (or `.claude/product-marketing.md`, or 
 
 Then work the intake list under Task-Specific Questions below; ask only what the context file did not already answer.
 
+If the request is mainly another job that a test will follow (writing the variant copy, instrumenting events), say so first and route it per Routing; keep this skill's part to the hypothesis, metric, sizing and decision rule.
+
 ---
 
 ## Hypothesis Framework
@@ -71,6 +73,8 @@ We'll know this is true when [metrics].
 | A/B/n | Multiple variants | Higher |
 | MVT | Multiple changes in combinations | Very high |
 | Split URL | Different URLs for variants | Moderate |
+
+**MVT:** cells = the product of versions per element (2 × 2 × 2 = 8), and each cell needs its own sample, so size the total before agreeing to run it. Write one hypothesis per element, plus any interaction you expect. If traffic cannot fill the cells within about 8 weeks, recommend sequential A/B tests (biggest lever first) or one bundled A/B.
 
 ---
 

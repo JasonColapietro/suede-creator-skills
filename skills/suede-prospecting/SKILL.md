@@ -49,6 +49,8 @@ authenticated, authorized, and permitted by its terms. If no research connector
 or browser is available, give the user a manual source checklist and work from
 URLs, exports, screenshots, or source text they provide.
 
+State the branch you picked and why in one line of the reply (for example, "non-SaaS B2B: manufacturers, so trigger events beat funding signals"), so the user can correct the assumption before sourcing starts.
+
 If the user describes a hybrid motion (e.g., "SMBs that are also SaaS"), pick the dominant branch and pull in qualification signals from the other. If the user is early-stage and needs their *first* customers or design partners (evidence of demand over list coverage), use the **Demand-signal** branch.
 
 For the branch-specific deep dives:
@@ -77,14 +79,18 @@ Output the ICP as a one-paragraph statement plus a checklist of pass/fail criter
 
 ### Phase 2: Build the candidate list (discovery)
 
-Start at 2-3x the requested output count, adjusted down for thin source access or
-review capacity. Expand only when the observed disqualification rate shows another
+Size the candidate pool from the expected disqualification rate and how many rows
+the user (or you) can actually review, and say which drove the number. With no
+observed rate yet, 2-3x the requested count is a starting assumption, not a rule.
+Expand only when the observed disqualification rate shows another
 batch is needed, and cap expansion at 3 rounds. At the cap, stop sourcing: report
 the disqualification rate you observed and hand back a narrower ICP proposal
 rather than grinding through more sources.
 
-- **SaaS / B2B**: cross-check material claims across available first-party,
-  public, or licensed sources. Named vendors are candidates only after access,
+- **SaaS / B2B**: cross-check material claims (size, ownership, HQ, the trigger)
+  against the company's own website plus LinkedIn, a registry, or a licensed
+  source; niche and private-company segments are often thin or stale in
+  databases. Named vendors are candidates only after access,
   freshness, terms, and cost checks.
 - **Local SMB**: use an authorized research connector or manual public-source
   review, then cross-check listing claims against the business's own site or
@@ -145,9 +151,11 @@ use it to gather personal data.
 - **Medium**: one credible source plus consistent search evidence
 - **Low**: incomplete or ambiguous evidence: flag what remains uncertain
 
-For email contacts, discover whether an authorized validator is callable and
-read its current result semantics before use. If none is available, label the
-address `unverified`, keep it out of send-ready exports, and provide a
+Every email must be validated before it enters a send-ready list: sender
+reputation is slow to rebuild once bounces damage it. Discover whether an
+authorized validator is callable (in chat, ask which validator the user already
+has) and read its current result semantics before use. If none is available,
+label the address `unverified`, keep it out of send-ready exports, and provide a
 user-operated validation checklist. Never claim that validation guarantees
 delivery. Don't move to scoring until every candidate carries a confidence level.
 
@@ -180,7 +188,7 @@ on what was verified and what still needs review.
 Columns vary by branch (see reference files), but every lead sheet includes:
 - score, business/company name, contact (where applicable), why-it's-a-prospect, source(s), confidence, last verified date
 
-The sheet is not deliverable until it also carries the search parameters used and the open questions left unresolved.
+The sheet is not deliverable until it also carries the search parameters used, the open questions left unresolved, and one line naming the outreach rules that apply to the target geography (CAN-SPAM, CASL, GDPR/PECR).
 
 ---
 
@@ -220,7 +228,9 @@ If missing, ask once, then infer reasonable defaults and continue:
 ## Tool Selection
 
 Treat every named product below as a candidate, not an available capability. These
-are selection examples, not guaranteed integrations: discover what is currently
+are selection examples, not guaranteed integrations. Still recommend the
+best-fit sources for the branch by name; the checks govern using a source, not
+naming it. Discover what is currently
 callable and verify the user's authenticated access, license, source terms, data
 freshness, export rights, and cost before using one. Full breakdown in
 [references/data-sources.md](references/data-sources.md).

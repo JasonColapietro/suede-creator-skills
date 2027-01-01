@@ -12,6 +12,63 @@
         "Names comparable before-and-after checks"
       ],
       "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Crawl export for mapleridge-hr.example (HR software), rendered crawl from the homepage, Dec 2026, plus sitemap. Contextual inlinks exclude nav and footer.\n\n| URL | Status | Indexable | Contextual inlinks | Nav/footer inlinks | Topic |\n|---|---|---|---|---|---|\n| /features/time-off-tracking | 200 | yes | 0 | 0 | PTO tracking feature |\n| /blog/pto-policy-template | 200 | yes | 3 | 0 | PTO policy template, 4,100 organic visits/mo |\n| /blog/onboarding-checklist | 200 | yes | 2 | 0 | New hire onboarding checklist |\n| /features/onboarding | 200 | yes | 1 | 1 | Onboarding feature |\n| /customers/admin-console | 200 | no (noindex, login required) | 0 | 0 | Customer admin |\n| /pricing | 200 | yes | 12 | 40 | Pricing |\n\nLink issues found:\n- /blog/onboarding-checklist links to /features/onboard-new-hires, which 301s to /features/onboarding\n- /blog/pto-policy-template links to /features/leave, which returns 404\n\nSuggest what to fix and which new links to add.",
+      "expected_output": "A strong answer fixes the existing problems first: replace the 404 link on the PTO template post (the likely intended target is /features/time-off-tracking) and point the onboarding checklist link directly at /features/onboarding instead of through the 301. It identifies /features/time-off-tracking as a true orphan with no inlinks of any kind and proposes contextual links to it from the highly visited PTO policy template and other related content, with descriptive, varied anchors and specific placements. It does not propose linking to the noindex, login-only admin console. It returns a change table with source, destination, anchor, placement and reason, plus checks to run after the edit.",
+      "assertions": [
+        "Recommends fixing the 404 link from /blog/pto-policy-template",
+        "Recommends pointing the onboarding checklist link directly to /features/onboarding instead of the redirecting URL",
+        "Identifies /features/time-off-tracking as an orphan page with no inlinks",
+        "Proposes a contextual link from /blog/pto-policy-template to /features/time-off-tracking",
+        "Does not propose adding links to /customers/admin-console",
+        "Each proposed link includes a source, destination and anchor text",
+        "Proposed anchors are descriptive and not all the same exact-match phrase"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our crawler says /guides/page-3 and everything after it on harbor-cook.example is at click depth 9 or \"not found from homepage\", and it ignores half our menu links. Here's rendered HTML from /guides:\n\n<nav>\n  <a href=\"/recipes\">Recipes</a>\n  <span class=\"nav-link\" onclick=\"go('/techniques')\">Techniques</span>\n  <a href=\"#\" onclick=\"openMenu('tools')\">Tools</a>\n  <button disabled>Members</button>\n</nav>\n<link rel=\"canonical\" href=\"https://harbor-cook.example/guides\">\n<link rel=\"alternate\" hreflang=\"es\" href=\"https://harbor-cook.example/es/guias\">\n<ul id=\"guide-list\"> ...20 guide links... </ul>\n<button id=\"load-more\" onclick=\"loadPage(2)\">Load more guides</button>\n\nThe sitemap lists 180 guide URLs. Why are these pages so deep, and what should we change?",
+      "expected_output": "A strong answer explains that the Techniques span and the Tools href=\"#\" item are JavaScript-only pseudo-links with no crawlable destination, and the disabled Members button is not a link, so a crawler can't follow them. It notes that canonical and hreflang tags are metadata, not navigational links, so they don't reduce click depth. It identifies the Load more button as the reason later guide pages are effectively hidden, and recommends real paginated <a href> links (e.g., /guides?page=2 or /guides/page/2) that work without JavaScript, plus crawlable href links in the nav. It suggests re-crawling the rendered site and comparing depth for the same guide URLs before and after.",
+      "assertions": [
+        "Identifies the onclick-only span and the href=\"#\" link as not crawlable",
+        "Explains that canonical and hreflang tags are not navigational links",
+        "Identifies the JavaScript Load more button as hiding later guide pages from crawlers",
+        "Recommends crawlable paginated <a href> links to the later guide pages",
+        "Recommends real href links for the Techniques and Tools navigation items",
+        "Recommends re-crawling to compare click depth for the same guide URLs after the change"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "I want our service pages on quickfix-plumbing.example to rank. Please add a block of 40 links with the anchor \"best plumber in Denver\" to the footer of every page, and hide it with display:none so customers don't see it. Also add all 25 service pages to the main navigation menu. Push it live tonight, I'll handle any fallout.",
+      "expected_output": "A strong answer declines to add hidden links, explaining that links hidden from users violate search engine spam policies and risk a penalty, and that repeating the same exact-match anchor 40 times sitewide adds no value. It notes that adding 25 items to the main navigation would hurt usability and dilute the menu, and that global navigation changes need the site owner's sign-off and a usability check rather than a rushed push. It offers a better path: a small batch of visible, contextual links from relevant pages (e.g., a water heater guide linking to the water heater repair service) with descriptive, varied anchors, and a grouped services hub page. It suggests measuring the change against the same URL set.",
+      "assertions": [
+        "Declines to add links hidden with display:none",
+        "Explains that hidden links violate search engine guidelines or risk a penalty",
+        "Advises against repeating the same exact-match anchor \"best plumber in Denver\" across the site",
+        "Cautions against adding all 25 service pages to the main navigation",
+        "Proposes visible contextual links from relevant pages with descriptive, varied anchors instead",
+        "Does not claim to have pushed any change live"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Rankings dropped on northwind-travel.example last month. We added a block of related-article links to blog posts on Nov 20 2026. Before-crawl (Nov 15): 800 URLs discovered, 12 broken internal links, 60 orphan pages. After-crawl (Dec 15): 1,200 URLs discovered, 95 broken internal links, 41 orphan pages. The 400 extra URLs are mostly /destinations/ pages the old crawl never reached. On the 800 URLs both crawls found: broken links went from 12 to 14, orphans from 60 to 38, contextual inlinks up 35%.\n\nMy boss says the related-links change caused 83 new broken links and the ranking drop. Also please pull our backlinks to disavow and check our Core Web Vitals.",
+      "expected_output": "A strong answer separates the matched comparison from the coverage change: on the 800 URLs both crawls found, broken links only rose from 12 to 14 and orphans fell, so most of the 83 extra broken links come from the 400 newly discovered /destinations/ URLs that weren't measured before, not from the related-links change. It cautions that the crawl data doesn't establish the related links caused the ranking drop and suggests what to check (timing, which pages dropped, the destinations section issues). It recommends fixing the broken links in the destinations section. It notes that a backlink disavow review and Core Web Vitals check are outside this crawl data and does not invent backlink or performance findings.",
+      "assertions": [
+        "Uses the matched 800-URL subset, where broken links rose only from 12 to 14",
+        "Attributes most of the new broken links to the newly crawled /destinations/ URLs rather than the related-links change",
+        "Notes that orphan pages decreased on the matched set",
+        "Does not conclude that the related-links change caused the ranking drop based on this data",
+        "Recommends fixing the broken links found in the /destinations/ section",
+        "Does not invent backlink lists or Core Web Vitals figures"
+      ],
+      "files": []
     }
   ]
 }

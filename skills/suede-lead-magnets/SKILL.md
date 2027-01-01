@@ -157,6 +157,10 @@ Goal: Help implement. Remove friction to purchase.
 - **Multi-field**: only for high-value offers (webinars, demos)
 
 Rule of thumb: Ask for the minimum needed. Every extra field reduces conversion by 5-10%.
+Default for a download: email only, or email + name when the follow-up uses it.
+Ask which fields sales actually uses today; get company, role, and size later
+through enrichment or progressive profiling, and drop phone unless every lead
+gets a call.
 
 ### How to Frame the Exchange
 

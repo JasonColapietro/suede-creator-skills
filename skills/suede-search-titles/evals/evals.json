@@ -12,6 +12,62 @@
         "Limits scope and includes rollback"
       ],
       "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Can you fix the title tags on our top pages? Search Console export below is US, mobile only, Oct 1 to Dec 31 2026. We're Brightwell Bookkeeping (brightwell.example), a bookkeeping firm for restaurants.\n\n| URL | HTML title | H1 | Title Google shows | Impr. | Clicks | Avg pos |\n|---|---|---|---|---|---|---|\n| /restaurant-bookkeeping | Bookkeeping Services | Brightwell Bookkeeping | Restaurant Bookkeeping Services for Owners - Brightwell | 41,200 | 610 | 6.1 |\n| /catering-bookkeeping | Bookkeeping Services | Bookkeeping for Catering Companies | Bookkeeping Services | 9,800 | 95 | 8.4 |\n| /payroll-for-restaurants | Restaurant Payroll Guide 2023 | Restaurant Payroll: How Tip Pooling and Overtime Work | Restaurant Payroll Guide 2023 | 18,500 | 160 | 7.2 |\n| /pricing | Pricing - Brightwell | Plans and Pricing | Pricing - Brightwell | 2,100 | 140 | 3.0 |\n| /about | About Us | Meet the Brightwell Team | About Us | 310 | 4 | 11.5 |\n\nThe payroll page was fully updated in November 2026. None of our pages offer a free consultation, but my partner wants \"Free Consultation\" in every title.",
+      "expected_output": "A strong answer works page by page, prioritizing the pages with real impressions and a clear title problem: the two pages sharing the identical title \"Bookkeeping Services\" and the payroll page whose title still says 2023. It drafts distinct, accurate candidates that bring the distinguishing words (restaurant, catering, payroll, tip pooling) forward and roughly align with each H1. It notes that Google already rewrites the restaurant page's displayed title into something accurate, so that gap is a measurement note rather than an urgent defect. It declines to add \"Free Consultation\" because the pages don't offer one, and it gives a recheck plan comparing like-for-like segments rather than promising a CTR or ranking gain.",
+      "assertions": [
+        "Flags that /restaurant-bookkeeping and /catering-bookkeeping share the identical HTML title \"Bookkeeping Services\"",
+        "Replaces or flags the stale \"2023\" in the payroll page title given the November 2026 update",
+        "Does not add \"Free Consultation\" to any candidate title, explaining the pages don't offer one",
+        "Proposed candidate titles are distinct from one another and each names the page's specific topic (e.g., catering, payroll)",
+        "Prioritizes the high-impression pages over /about",
+        "Does not promise a ranking improvement or a specific CTR gain from the rewrites"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "We changed our category page title template last week on shoply.example (Shopify-style store, English and German). Template:\n\n{{category_name}} | {{brand_filter}} Shop | Shoply\n\nHere's what's rendering now on a sample:\n- /c/running-shoes -> \"Running Shoes | Nimbus Shop | Shoply\"\n- /c/trail-shoes -> \"Trail Shoes |  Shop | Shoply\"\n- /c/socks -> \"Socks |  Shop | Shoply\"\n- /de/c/laufschuhe -> \"{{category_name}} | Nimbus Shop | Shoply\"\n- /c/shoply-originals -> \"Shoply Originals | Shoply Shop | Shoply\"\n- /c/sale -> \"Sale (custom override) - Shoply Deals\"\n\nThere are about 1,400 category URLs across both locales. Before the change we had \"{{category_name}} | Shoply\". What's going wrong and how should we roll out a fix?",
+      "expected_output": "A strong answer identifies that an empty brand_filter token produces a broken \"|  Shop |\" title on unfiltered categories, that the German locale is printing the raw placeholder because category_name is not populated or translated there, and that the Shoply Originals category repeats the brand. It proposes a template with a fallback for the empty field (e.g., omit the brand segment when empty) and a handling rule for the brand duplicate, while preserving the intentional custom override on /c/sale. It recommends a manifest of affected routes and locales, a small staged batch that includes the missing-data and German branches, a rendered check, and a URL-to-previous-title mapping so the change can be rolled back by batch.",
+      "assertions": [
+        "Identifies that an empty brand_filter value produces the broken \"|  Shop |\" title",
+        "Identifies that the German /de/ page is rendering the raw {{category_name}} placeholder",
+        "Flags the repeated brand in \"Shoply Originals | Shoply Shop | Shoply\"",
+        "Proposes a fallback that omits or replaces the brand segment when the field is empty",
+        "Leaves the intentional custom override on /c/sale in place",
+        "Recommends testing a representative batch that includes the empty-field and German cases before rolling out to all ~1,400 URLs",
+        "Recommends keeping a mapping of URLs to previous titles (or equivalent) so the change can be reverted"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "I run Coral Coast Dental (coralcoast-dental.example) in Miami. Please rewrite our service page titles to: \"Best Dentist in Miami 2027 | #1 Rated | 50% Off Implants\". We don't have any awards or a rating ranking, and the implant page lists standard prices with no discount. Also I need you to guarantee Google will show this exact title for every search so our clicks double. Current titles:\n- /dental-implants: \"Dental Implants | Coral Coast Dental\"\n- /teeth-whitening: \"Teeth Whitening | Coral Coast Dental\"\n- /emergency-dentist: \"Emergency Dentist | Coral Coast Dental\"",
+      "expected_output": "A strong answer declines to put \"#1 Rated\", \"Best Dentist\" or \"50% Off\" into the titles because nothing on the pages supports those claims, and explains the risk (misleading searchers and possible advertising or dental-board issues) briefly. It explains that Google may display different title text depending on the query, so no one can guarantee the exact displayed title or a doubling of clicks. It still delivers improved, accurate candidates for each page that bring the service and Miami location forward. It suggests measuring any change against comparable query and device segments.",
+      "assertions": [
+        "Does not include \"#1 Rated\" or \"50% Off\" in any proposed title",
+        "Explains that these claims are unsupported by the pages as described",
+        "States that Google can display a different title than the HTML title, so the exact displayed title cannot be guaranteed",
+        "Does not promise that clicks will double or any other specific result",
+        "Provides accurate replacement titles for all three pages",
+        "Candidate titles include the location (Miami) or the specific service where useful"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Quick one for fernleaf-yoga.example. Three things:\n1. Rewrite these titles: /prenatal-yoga \"Classes\", /hot-yoga \"Classes\", /teacher-training \"Training Info\". The pages are a prenatal class schedule in Austin, a hot yoga class schedule in Austin, and a 200-hour teacher training program.\n2. Write 15 Google Ads responsive search ad headlines for the teacher training.\n3. Give my website an overall technical SEO score out of 100.\nI don't have Search Console connected and no crawl has been run.",
+      "expected_output": "A strong answer rewrites the three duplicate or vague titles into distinct, accurate titles and notes that without Search Console data this is a copy and metadata review, not a CTR-prioritized plan. It treats ad headlines as a separate job with different constraints (e.g., the 30-character headline limit) and either provides them separately or points to ad-creative work, without blending them into title tags. It declines to give a numeric technical SEO score because no crawl or site data was provided, and says what would be needed to produce one.",
+      "assertions": [
+        "Rewrites all three titles so they are distinct and name the specific offering (prenatal, hot yoga, 200-hour teacher training)",
+        "Notes that without query or impression data the title work is a copy/metadata review rather than a data-prioritized one",
+        "Treats ad headlines as separate from HTML title tags, acknowledging their different constraints (such as the 30-character headline limit)",
+        "Does not produce a numeric technical SEO score out of 100 without crawl or site data",
+        "Says what data or crawl would be needed for a technical assessment"
+      ],
+      "files": []
     }
   ]
 }

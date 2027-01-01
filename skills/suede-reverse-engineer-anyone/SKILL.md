@@ -165,6 +165,8 @@ Each play includes:
 
 Also list **plays to skip**: ones the evidence does not support, or that worked because of something the user lacks (a large round, an existing audience, a famous founder, a label budget). End with **the one play to start this week**. The output template is in [references/playbook-template.md](references/playbook-template.md).
 
+**Before the data is in.** When the first reply has to wait on intake or collection, do not end on questions and a stage plan alone. Give a provisional first read: three to five candidate plays, each with its Suede skill and a short paste-ready prompt (brackets for numbers still to collect), the plays likely to skip, and one provisional play to start this week that does not depend on the teardown. Label all of it a hypothesis, then ask only for what the next stage needs.
+
 ---
 
 ## Watch Mode
