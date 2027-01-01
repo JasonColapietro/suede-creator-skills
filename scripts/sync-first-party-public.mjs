@@ -12,11 +12,20 @@ const esc = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').repl
 const packBrand = value => value.replaceAll('Suede Creator Skills', 'Suede Skills');
 const pattern = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-function skillPage(html, displayName) {
+// The task people search for, on pages whose product name does not say it. It goes
+// in the search and share title after the product name.
+const SEARCH_TASKS = {
+  'suede-code': 'Code Review',
+  'suede-copy': 'Copywriting',
+  'suede-deslop': 'AI Humanizer',
+};
+
+function skillPage(html, displayName, searchTask) {
   // The heading keeps the product name. Search previews name the available installers.
   const installers = ['Claude Code', 'Codex'].filter(tool =>
     html.includes(`<span class="install-label">${tool}</span>`));
-  const headline = installers.length ? displayName + ' for ' + installers.join(' & ') : displayName;
+  const subject = searchTask ? displayName + ': ' + searchTask : displayName;
+  const headline = installers.length ? subject + ' for ' + installers.join(' & ') : subject;
   const title = esc(headline);
   if (!/<h1\b[^>]*>[\s\S]*?<span class="h1-task">/.test(html)) throw new Error(`Missing public H1 task span: ${displayName}`);
   html = html.replace(/(<h1\b[^>]*>[\s\S]*?<span class="h1-task">)[\s\S]*?(<\/span>)/, (_, open, close) => open + esc(displayName) + close);
@@ -60,6 +69,8 @@ export function syncFirstPartyPublic(root = ROOT, { check = false } = {}) {
     if (fm.name !== skill.name) throw new Error(`Source/catalog identity mismatch: ${skill.name}`);
     const validDisplayName = skill.name === 'suede-graph-flo-xr'
       ? displayName === 'Suede Graph Flo XR'
+      : skill.name === 'open-web-foundation'
+      ? displayName === 'The Open Web Foundation by Suede'
       : typeof displayName === 'string' && /^Suede(?! AI\b| Labs\b)(?: .+)? Skills$/.test(displayName);
     if (!validDisplayName) throw new Error(`Invalid first-party display name: ${skill.name}`);
     if (typeof fm.description !== 'string' || !fm.description.trim()) throw new Error(`Missing description: ${skill.name}`);
@@ -77,7 +88,7 @@ export function syncFirstPartyPublic(root = ROOT, { check = false } = {}) {
   for (const skill of catalog.skills) Object.assign(skill, sources.get(skill.name));
   changes.set('mcp/catalog.json', packBrand(JSON.stringify(catalog, null, 2) + '\n'));
   for (const [name, { displayName }] of sources) {
-    changes.set(`docs/skills/${name}.html`, skillPage(read(`docs/skills/${name}.html`), displayName));
+    changes.set(`docs/skills/${name}.html`, skillPage(read(`docs/skills/${name}.html`), displayName, SEARCH_TASKS[name]));
     const relative = `skills/${name}/agents/openai.yaml`;
     if (fs.existsSync(path.join(root, relative))) {
       const config = read(relative);

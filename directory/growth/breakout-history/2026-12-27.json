@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-27",
+  "since": "2026-12-20",
+  "source": "https://api.github.com/search/repositories",
+  "repos": [
+    {
+      "repo": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "stars": 6254,
+      "created": "2026-12-24",
+      "language": "Go",
+      "license": "MIT",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+    },
+    {
+      "repo": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "stars": 1392,
+      "created": "2026-12-21",
+      "language": "Python",
+      "license": "MIT",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."
+    },
+    {
+      "repo": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "stars": 1221,
+      "created": "2026-12-24",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+    },
+    {
+      "repo": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "stars": 1098,
+      "created": "2026-12-20",
+      "language": "Python",
+      "license": "MIT",
+      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a l"
+    },
+    {
+      "repo": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "stars": 884,
+      "created": "2026-12-25",
+      "language": "Swift",
+      "license": null,
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
+    },
+    {
+      "repo": "aimrdy/dotta-experiments",
+      "url": "https://github.com/aimrdy/dotta-experiments",
+      "stars": 369,
+      "created": "2026-12-24",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js."
+    },
+    {
+      "repo": "Ajian-Motion/ajian-motion",
+      "url": "https://github.com/Ajian-Motion/ajian-motion",
+      "stars": 342,
+      "created": "2026-12-24",
+      "language": "HTML",
+      "license": "MIT",
+      "description": "Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill."
+    },
+    {
+      "repo": "Hajimi0721owo/HachiMic",
+      "url": "https://github.com/Hajimi0721owo/HachiMic",
+      "stars": 341,
+      "created": "2026-12-20",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice"
+    },
+    {
+      "repo": "Motionsites-AI/walk-in-skill",
+      "url": "https://github.com/Motionsites-AI/walk-in-skill",
+      "stars": 312,
+      "created": "2026-12-21",
+      "language": null,
+      "license": "MIT",
+      "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus seven open-source walk-in sites with their build prompts. By MotionSites."
+    },
+    {
+      "repo": "Motionsites-AI/cinematic-scroll",
+      "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+      "stars": 304,
+      "created": "2026-12-25",
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites."
+    },
+    {
+      "repo": "atharvamhaske/viral-hook-launch",
+      "url": "https://github.com/atharvamhaske/viral-hook-launch",
+      "stars": 282,
+      "created": "2026-12-23",
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion."
+    },
+    {
+      "repo": "hawerjamon/ai-character",
+      "url": "https://github.com/hawerjamon/ai-character",
+      "stars": 274,
+      "created": "2026-12-20",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export."
+    }
+  ]
+}

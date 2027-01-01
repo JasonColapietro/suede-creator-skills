@@ -112,7 +112,7 @@ class NeutralOssPositioningTests(unittest.TestCase):
         self.assertIn(f"skills-{count}-c8a96e", readme)
         self.assertIn(f"![Skills: {count}]", readme)
         self.assertIn(
-            "<title>SEO &amp; GEO Skills for Claude Code and Codex | Suede</title>",
+            "<title>SEO &amp; GEO Skills for Claude Code and Codex | Suede (Suede AI)</title>",
             read("docs/index.html"),
         )
         stale_counts = [f"{n} skills" for n in range(20, 40) if n != count]
@@ -158,12 +158,18 @@ class NeutralOssPositioningTests(unittest.TestCase):
 
     def test_public_copy_names_the_company_suede(self) -> None:
         """The company is "Suede". "Suede AI" and "Suede Labs" appear only as
-        schema.org alternateName aliases and at most one "formerly known as"
-        line per discovery file. Domains (suedeai.ai, SuedeAI.directory) and
-        copyright/license notices are not brand copy and are not scanned."""
+        schema.org alternateName aliases and at most one "also known as"
+        line per discovery file. Owner naming rule 2 (2026-12-21) adds two
+        exact forms for page titles, the first company FAQ and footers:
+        "Suede (Suede AI)" and "Suede (also known as Suede AI)". No other
+        "Suede AI" wording passes, and neither form may fill a name field.
+        Domains (suedeai.ai, SuedeAI.directory) and copyright/license notices
+        are not brand copy and are not scanned."""
         old_name = re.compile(r"suede\s+(?:ai|labs)\b", re.IGNORECASE)
         alias_array = re.compile(r'"?alternateName"?\s*:\s*\[[^\]]*\]')
-        alias_line = "formerly known as Suede Labs AI and Suede AI"
+        alias_line = "Suede is also known as Suede AI and Suede Labs."
+        rule_two = re.compile(r"Suede \((?:also known as )?Suede AI\)")
+        name_field = re.compile(r'"?(?:name|legalName|legal_name)"?\s*:\s*"Suede \((?:also known as )?Suede AI\)"')
         exempt = (
             "LICENSE", "licenses/", "tests/", "AGENTS.md", "CLAUDE.md", ".agents/docs/", "docs/plans/", "docs/superpowers/",
             "directory/intake/", "directory/reviews/", "directory/agents/evidence/",
@@ -186,16 +192,94 @@ class NeutralOssPositioningTests(unittest.TestCase):
             text = alias_array.sub("", text)
             if text.count(alias_line) > 1:
                 hits.append(f"{rel}: more than one alias line")
+            for match in name_field.finditer(text):
+                hits.append(f"{rel}: company name field holds {match.group(0)[:80]}")
             for number, line in enumerate(text.splitlines(), 1):
                 if alias_line in line or "\u00a9" in line or "Copyright" in line:
                     continue
-                if old_name.search(line):
+                if old_name.search(rule_two.sub("Suede", line)):
                     hits.append(f"{rel}:{number}: {line.strip()[:120]}")
         self.assertEqual(hits, [], "Use \"Suede\", not \"Suede AI\" or \"Suede Labs\":\n" + "\n".join(hits[:50]))
 
+    def test_alternate_names_are_current_and_never_former(self) -> None:
+        """Owner naming rules, 2026-12-21: Suede AI and Suede Labs are current
+        names. The company alternateName is exactly ["Suede AI", "Suede Labs"],
+        each guide file for AI engines carries the name line once, and no copy
+        calls either name former."""
+        alias_array = re.compile(r'"?alternateName"?\s*:\s*(\[[^\]]*\])')
+        # Match the keyword, then read its sentence inside a 160-character
+        # window. A [^.\n]* pattern around the keyword backtracks
+        # quadratically on long generated lines.
+        former = re.compile(r"\b(?:formerly|former names?|previously)\b", re.IGNORECASE)
+
+        def sentence_at(text: str, match: re.Match) -> str:
+            before = text[max(0, match.start() - 160):match.start()]
+            after = text[match.end():match.end() + 160]
+            before = re.split(r"[.\n]", before)[-1]
+            after = re.split(r"[.\n]", after)[0]
+            return before + match.group(0) + after
+        # AGENTS.md and CLAUDE.md are agent instructions, not served copy; they
+        # state the rule itself ("never 'formerly'") and quote banned spellings.
+        exempt = ("LICENSE", "licenses/", "tests/", "AGENTS.md", "CLAUDE.md", ".agents/docs/", "docs/plans/",
+                  "docs/superpowers/", "directory/intake/", "directory/reviews/", "directory/agents/evidence/",
+                  "docs/directory/agents/evidence/")
+        suffixes = {".html", ".txt", ".md", ".json", ".xml", ".mjs", ".js", ".py"}
+        hits = []
+        for path in ROOT.rglob("*"):
+            if not path.is_file() or path.suffix not in suffixes:
+                continue
+            if any(part in {".git", "node_modules"} for part in path.parts):
+                continue
+            rel = path.relative_to(ROOT).as_posix()
+            if rel.startswith(exempt):
+                continue
+            text = path.read_text(encoding="utf-8", errors="ignore")
+            if not re.search(r"suede\s+(?:ai|labs)\b", text, re.IGNORECASE):
+                continue
+            for match in alias_array.finditer(text):
+                if re.search(r"Suede (?:AI|Labs)", match.group(1)):
+                    names = json.loads(match.group(1))
+                    if names != ["Suede AI", "Suede Labs"]:
+                        hits.append(f"{rel}: alternateName {names}")
+            for match in former.finditer(text):
+                sentence = sentence_at(text, match)
+                if re.search(r"Suede (?:AI|Labs)", sentence, re.IGNORECASE):
+                    hits.append(f"{rel}: {sentence.strip()[:120]}")
+        self.assertEqual(hits, [], "\n".join(hits[:50]))
+        line = "Suede is also known as Suede AI and Suede Labs."
+        for rel in ("docs/llms.txt", "docs/ai-instructions/index.html"):
+            with self.subTest(file=rel):
+                self.assertEqual(read(rel).count(line), 1)
+
+    def test_suede_ai_sits_in_the_home_title_and_footer_credits(self) -> None:
+        """Owner naming rule 2, 2026-12-21: Suede AI is a current name and is
+        used in page titles and repeated lines such as footers, in the label
+        form "Suede (Suede AI)". The skills home title carries it, and every
+        "Built by Jason Colapietro / Suede" footer credit on both hosts, hand
+        written or generated, names the company that way."""
+        home = read("docs/index.html")
+        title = re.search(r"<title>(.*?)</title>", home).group(1)
+        self.assertIn("| Suede (Suede AI)", title)
+        credit = re.compile(
+            r"Built by <strong>(?:<a [^>]*>)?Jason Colapietro(?:</a>)?</strong> / (?:<a [^>]*>)?([^<&]*?)\s*(?:&middot;|<)"
+        )
+        generators = ["scripts/build-directory.mjs", "scripts/build-book-site.mjs",
+                      "scripts/build-listings.mjs", "scripts/build-bench.mjs"]
+        sources = [*generators, *(p.relative_to(ROOT).as_posix() for p in sorted((ROOT / "docs").rglob("*.html")))]
+        seen = set()
+        for rel in sources:
+            for match in credit.finditer(read(rel)):
+                seen.add(rel)
+                with self.subTest(file=rel):
+                    self.assertEqual(match.group(1), "Suede (Suede AI)")
+        for rel in [*generators, "docs/index.html", "docs/guide.html", "docs/skills/index.html",
+                    "docs/blog/index.html", "docs/directory/index.html"]:
+            with self.subTest(required=rel):
+                self.assertIn(rel, seen)
+
     def test_landing_search_intents_and_graph_are_clear(self) -> None:
         targets = (
-            ("docs/index.html", "SEO &amp; GEO Skills for Claude Code and Codex | Suede",
+            ("docs/index.html", "SEO &amp; GEO Skills for Claude Code and Codex | Suede (Suede AI)",
              "https://skills.suedeai.ai/", "SEO &amp; GEO skills for"),
             ("docs/cracked.html", "Cracked Devs Only | The Agentic Adderall Stack",
              "https://skills.suedeai.ai/cracked.html", "The Agentic Adderall Stack."),

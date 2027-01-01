@@ -28,7 +28,7 @@ support is a description of an action rather than an observation of a state.
 "The build should pass now." Should is not a verb that belongs in a status
 report.
 
-`suede-agent-teams` handles this with a status vocabulary that has no shortcuts:
+A coordinator handles this with a status vocabulary that has no shortcuts:
 `scoped`, `planned`, `executing`, `changed locally`, `verified locally`,
 `reviewed`, `committed`, `pushed`, `deployed`, `verified live`, `released`. The
 two adjacent pairs are where every optimistic report dies. Changed locally is not
@@ -70,7 +70,7 @@ Does not count:
 - A worker's self-assessment. `suede-codex-fleet` puts this precisely: worker
   self-checks are evidence, not verdicts. The reviewer still reads the file.
 
-The handoff checklist in `suede-agent-teams` encodes the same line. Verification
+The handoff checklist in multi-agent coordination encodes the same line. Verification
 means a screenshot URL, test output, curl response, or build log. It explicitly
 does not mean "it works." Commands are recorded with actual output or exit code,
 in order. A handoff missing a field is status `held`, not done, and the writer

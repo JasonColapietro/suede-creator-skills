@@ -21,6 +21,7 @@ import "./test_workflow_builder.mjs";
 import "./test_workflow_builder_client.mjs";
 import "./test_directory_publishers.mjs";
 import "./test_directory_consolidation.mjs";
+import "./test_directory_ranking.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -368,7 +369,7 @@ test("robots.txt allows search, answer and user-triggered AI fetchers", () => {
 test("llms.txt points answer engines at every category directory", () => {
   const llms = fs.readFileSync(path.join(docs, "llms.txt"), "utf8");
   for (const c of categories) assert.ok(llms.includes(`](${BASE}/directory/${c.slug}/)`), `llms.txt lacks ${c.slug}`);
-  assert.doesNotMatch(llms.replace("Suede was formerly known as Suede Labs AI and Suede AI.", ""), /Suede Labs|Suede AI\b/);
+  assert.doesNotMatch(llms.replace("Suede is also known as Suede AI and Suede Labs.", ""), /Suede Labs|Suede AI\b/);
 });
 
 test("the 404 page stays out of the index", () => {

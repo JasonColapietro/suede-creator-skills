@@ -19,7 +19,6 @@
       "skills": [
         "./suede-graph-flo-xr",
         "./suede-ship-copy",
-        "./suede-agent-teams",
         "./suede-workflow-skills",
         "./suede-ai-eval"
       ],
@@ -31,7 +30,7 @@
         "./suede-graph-flo-xr/agents/suede-graph-flo-xr-applier.md",
         "./suede-graph-flo-xr/agents/suede-graph-flo-xr-verifier.md"
       ],
-      "description": "Multi-agent orchestration subset: search competing plans and ship one selected repo change through the Suede Thought Graph DAG (suede-graph-flo-xr), coordinate build lanes with quality gates and a signed handoff (suede-agent-teams), route cross-surface work end to end (suede-workflow-skills), and turn AI features into eval specs and acceptance gates (suede-ai-eval)."
+      "description": "Multi-agent orchestration subset: search competing plans and ship one selected repo change through the Suede Thought Graph DAG (suede-graph-flo-xr), route cross-surface work end to end (suede-workflow-skills), and turn AI features into eval specs and acceptance gates (suede-ai-eval)."
     },
     {
       "name": "suede-code",
@@ -56,7 +55,6 @@
         "./suede-analytics",
         "./suede-aso",
         "./suede-attribution",
-        "./suede-churn-prevention",
         "./suede-clip-to-guide",
         "./suede-co-marketing",
         "./suede-cold-email",
@@ -74,6 +72,7 @@
         "./suede-internal-linking",
         "./suede-lead-magnets",
         "./suede-link-outreach",
+        "./suede-gtm-roadmap",
         "./suede-marketing-council",
         "./suede-marketing-loops",
         "./suede-marketing-plan",
@@ -98,6 +97,10 @@
         "./suede-seo-proof-kb",
         "./suede-seo-sprint",
         "./suede-serp-research",
+        "./suede-patient-reviews",
+        "./suede-rea-healthcare",
+        "./suede-rea-practice",
+        "./open-web-foundation",
         "./suede-sms",
         "./suede-social",
         "./suede-syndication",

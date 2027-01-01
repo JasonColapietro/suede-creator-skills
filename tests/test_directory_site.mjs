@@ -6,6 +6,7 @@ import './test_maker_runtime_v2.mjs';
 import './test_maker_store_v2.mjs';
 import './test_maker_frontend_v2.mjs';
 import './test_maker_build_v2.mjs';
+import './test_maker_alerts_v2.mjs';
 import './test_agents_model.mjs';
 import './test_agents_site.mjs';
 import './test_agents_ungraded.mjs';
@@ -17,7 +18,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { build, rewriteUrl, rewriteText, rehomeWebsite, retagUtmSource, rehomeSocialImages, SITE_NODE, OLD, NEW } from "../scripts/build-directory-site.mjs";
+import { build, rewriteUrl, rewriteText, rehomeWebsite, retagUtmSource, rehomeSocialImages, crawlHints, SITE_NODE, OLD, NEW } from "../scripts/build-directory-site.mjs";
 
 const page = `${OLD}/directory/obra/superpowers/index.html`;
 
@@ -61,10 +62,13 @@ test("the built site has no old directory URLs and no broken internal links", ()
   try {
     build(out);
     checkListingMetadata(out);
+    checkCrawlPaths(out);
+    checkFirstPartyListings(out);
     const { skills } = JSON.parse(fs.readFileSync(new URL("../directory/skills.json", import.meta.url), "utf8"));
     const repoCount = new Set(skills.map(skill => skill.repo)).size;
     const guide = fs.readFileSync(path.join(out, "llms.txt"), "utf8");
     assert.ok(guide.includes(`from ${repoCount} GitHub repositories`), "the repository total includes Suede's own pack");
+    assert.equal(guide.split("Suede is also known as Suede AI and Suede Labs.").length - 1, 1, "the directory llms.txt carries the name line once");
     for (const f of ["index.html", "robots.txt", "sitemap.xml", "llms.txt", "404.html", "assets/site.css", "search-index.json"]) {
       assert.ok(fs.existsSync(path.join(out, f)), `missing ${f}`);
     }
@@ -155,6 +159,53 @@ test("the built site has no old directory URLs and no broken internal links", ()
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
   }
+});
+
+// Every indexable page links both guide entry points, and no page passes
+// crawlers a followed link to a noindex report.
+function checkCrawlPaths(out) {
+  const locs = [...fs.readFileSync(path.join(out, "sitemap.xml"), "utf8").matchAll(/<loc>https:\/\/suedeai\.directory([^<]*)<\/loc>/g)].map(m => m[1]);
+  assert.ok(locs.includes("/guides/") && locs.includes("/guides/best-claude-skills/"));
+  let reports = 0;
+  for (const loc of locs) {
+    const html = fs.readFileSync(path.join(out, loc, "index.html"), "utf8");
+    const footer = html.slice(html.lastIndexOf('<div class="footer-links">'));
+    assert.ok(footer.includes('<a href="/guides/">Guides</a>'), `${loc} footer links the guides`);
+    assert.ok(footer.includes('<a href="/guides/best-claude-skills/">Best Claude skills</a>'), `${loc} footer links the best-skills guide`);
+    for (const [tag] of html.matchAll(/<a [^>]*href="[^"]*report\.json"[^>]*>/g)) {
+      reports++;
+      assert.match(tag, / rel="nofollow"/, `${loc} ${tag}`);
+    }
+  }
+  assert.ok(reports > 0);
+}
+
+// skills.suedeai.ai owns the names of Suede's own skills. Their listings here
+// title themselves by what the directory adds, with the current score.
+function checkFirstPartyListings(out) {
+  const rows = JSON.parse(fs.readFileSync(path.join(out, "search-index.json"), "utf8")).filter(r => r.slug && r.full);
+  assert.ok(rows.length > 0);
+  for (const row of rows) {
+    const html = fs.readFileSync(path.join(out, row.id, "index.html"), "utf8");
+    const title = html.match(/<title>([^<]*)<\/title>/)[1];
+    const description = html.match(/<meta name="description" content="([^"]*)"/)[1];
+    assert.equal(title, `${row.name} | Grade, Source and Install`);
+    assert.ok(title.length <= 60, title);
+    assert.ok(description.startsWith(`See how ${row.name} scored ${row.score}/100 (${row.grade})`), description);
+    assert.ok(description.length <= 155, description);
+    const page = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    assert.deepEqual([page.name, page.description], [title, description]);
+  }
+}
+
+test("claim and report links carry a crawl hint, and every other link is untouched", () => {
+  const claim = '<a class="button" href="/maker/?id=skill-x" data-maker-claim>';
+  const report = '<a href="x/report.json" download="x.json">';
+  assert.equal(crawlHints(claim), '<a class="button" href="/maker/?id=skill-x" data-maker-claim rel="nofollow">');
+  assert.equal(crawlHints(report), '<a href="x/report.json" download="x.json" rel="nofollow">');
+  assert.equal(crawlHints(crawlHints(claim + report)), crawlHints(claim + report), "applied once");
+  for (const other of ['<a href="/maker/">', '<a href="/maker/guide/">', '<a href="skill/">', '<a href="/api/#report.json">', '<a href="https://example.com/a" rel="noopener">'])
+    assert.equal(crawlHints(other), other);
 });
 
 test("standalone reports verify independently and match their displayed versions", async () => {
@@ -334,3 +385,22 @@ function checkListingMetadata(out) {
   assert.ok(plan.includes('<title>Prioritized Action Plan Skill for Claude Code | PM Skills</title>'));
   assert.match(plan, /<a href="https:\/\/github\.com\/product-on-purpose\/pm-skills\/blob\/[0-9a-f]{40}\/skills\/foundation-prioritized-action-plan\/references\/EXAMPLE\.md"><code>references\/EXAMPLE\.md<\/code><\/a>/);
 }
+
+// Nothing globs tests/test_maker*.mjs, so a maker test file runs only if one of these hosts imports it.
+test("every maker test file is imported by a test file that runs", () => {
+  const dir = path.dirname(fileURLToPath(import.meta.url));
+  const hosts = ["test_directory_site.mjs", "test_directory_browser.mjs"].map(file => fs.readFileSync(path.join(dir, file), "utf8")).join("\n");
+  const orphans = fs.readdirSync(dir).filter(file => /^test_maker.*\.mjs$/.test(file)
+    && !new RegExp(`^import\\b.*['"]\\./${file.replaceAll(".", "\\.")}['"]`, "m").test(hosts));
+  assert.deepEqual(orphans, []);
+});
+
+test("adds one cookieless analytics tag, limited to the production host", async () => {
+  const { injectAnalytics, ANALYTICS_ID } = await import("../scripts/build-directory-site.mjs");
+  const once = injectAnalytics("<html><head></head><body></body></html>");
+  assert.equal(once.split('data-analytics="ga4"').length, 2);
+  assert.ok(once.includes(ANALYTICS_ID) && once.includes('client_storage:"none"'));
+  assert.ok(once.includes('location.hostname!=="suedeai.directory"'));
+  assert.equal(injectAnalytics(once), once);
+  assert.equal(injectAnalytics("<p>x</p>"), "<p>x</p>");
+});

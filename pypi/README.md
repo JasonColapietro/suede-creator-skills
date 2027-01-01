@@ -48,7 +48,7 @@ Python 3.9 or newer. Zero dependencies: the package is the standard library plus
 
 ## Other install routes
 
-The same pack installs as a Claude Code plugin (`/plugin marketplace add JasonColapietro/suede-creator-skills`), a Codex plugin, a Hermes Agent skills tap, and through `npx skills add JasonColapietro/suede-creator-skills`. Every route is on the [install page](https://skills.suedeai.ai/plugins.html).
+The same pack installs as a Claude Code plugin (`/plugin marketplace add JasonColapietro/suede-creator-skills`), a Codex plugin, a Hermes Agent skills tap, and through `npx skills add JasonColapietro/suede-creator-skills --all`. Every route is on the [install page](https://skills.suedeai.ai/plugins.html).
 
 ## Links
 

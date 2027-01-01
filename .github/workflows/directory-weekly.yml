@@ -69,6 +69,7 @@ jobs:
       - name: Rebuild the directory and draft the newsletter
         run: |
           npm run build:directory
+          node scripts/build-bench.mjs
           node scripts/directory/newsletter-issue.mjs
 
       - name: Check the refreshed data

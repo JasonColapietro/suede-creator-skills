@@ -34,9 +34,9 @@
   "keywords": "verification before completion, ai agent verification, release evidence, S-Tier builder's book",
   "url": "https://skills.suedeai.ai/book/evidence-or-it-did-not-ship.html",
   "position": 7,
-  "wordCount": 1702,
+  "wordCount": 1704,
   "datePublished": "2026-08-10",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-31",
   "inLanguage": "en",
   "isPartOf": {
     "@type": "Book",
@@ -50,9 +50,8 @@
   },
   "publisher": {
     "alternateName": [
-      "Suede Labs AI",
-      "Suede Labs",
-      "Suede AI"
+      "Suede AI",
+      "Suede Labs"
     ],
     "parentOrganization": {
       "@type": "Organization",
@@ -118,7 +117,7 @@
       <p class="eyebrow">Part II &middot; Chapter 6</p>
       <h1>Evidence or It Did Not Ship</h1>
       <p class="post-meta">The verification discipline the rest of the book rests on, built from three real failures: a truncated test log, a page that passed a colour check while rendering unreadable, and a test file serving traffic in production.</p>
-      <div class="book-meta"><span>1,702 words</span><span>7 min read</span><span><a href="./">S-Tier: contents</a></span></div>
+      <div class="book-meta"><span>1,704 words</span><span>7 min read</span><span><a href="./">S-Tier: contents</a></span></div>
 
       <p>An agent finishes a task and reports: "Fixed the failing test. The suite is green." It ran the suite. It read the output. It is not lying. What it did was pipe the run through <code>head</code>, see a wall of passing lines, and stop reading before the line that said FAILED.</p>
       <p>That happened in this repo. It is in the memory file, under <code>never-truncate-test-output-before-claiming-green</code>. The claim was confident, the work looked like the work, and the conclusion was wrong by one scrolled screen.</p>
@@ -128,7 +127,7 @@
       <p>"Updated the config so the redirect works." Did you request the URL?</p>
       <p>"Added error handling for the webhook." Did you replay a webhook?</p>
       <p>"The build should pass now." Should is not a verb that belongs in a status report.</p>
-      <p><code>suede-agent-teams</code> handles this with a status vocabulary that has no shortcuts: <code>scoped</code>, <code>planned</code>, <code>executing</code>, <code>changed locally</code>, <code>verified locally</code>, <code>reviewed</code>, <code>committed</code>, <code>pushed</code>, <code>deployed</code>, <code>verified live</code>, <code>released</code>. The two adjacent pairs are where every optimistic report dies. Changed locally is not verified locally. Deployed is not verified live. The vocabulary exists because the gap between those states is invisible in a transcript and expensive in production. Its Red Flags section names the sentence that skips them: "Mark it done, the code is written."</p>
+      <p>A coordinator handles this with a status vocabulary that has no shortcuts: <code>scoped</code>, <code>planned</code>, <code>executing</code>, <code>changed locally</code>, <code>verified locally</code>, <code>reviewed</code>, <code>committed</code>, <code>pushed</code>, <code>deployed</code>, <code>verified live</code>, <code>released</code>. The two adjacent pairs are where every optimistic report dies. Changed locally is not verified locally. Deployed is not verified live. The vocabulary exists because the gap between those states is invisible in a transcript and expensive in production. Its Red Flags section names the sentence that skips them: "Mark it done, the code is written."</p>
       <p><code>suede-graph-flo-xr</code> enforces the same boundary on itself. Its Suede Thought Graph search generates competing plans, scores and prunes them, refutes and improves the survivors, aggregates compatible lanes, and permits only the selected plan to mutate. Light, standard, and deep runs stop at 55, 110, and 200 calls. It reads production and never deploys, so its instructions forbid it from claiming <code>deployed</code>, <code>verified live</code>, or <code>released</code> under any circumstances. Those states require a deploy that has not happened. A skill that will not overclaim on its own behalf is the only kind whose reports are worth anything.</p>
       <h2 id="what-counts">What counts</h2>
       <p>Evidence is an artifact produced by the system, not by you, that would have looked different if the work had failed. That is the whole definition, and it disqualifies most of what gets pasted into status updates.</p>
@@ -136,7 +135,7 @@
       <ul><li>Untruncated command output, read to the end.</li><li>An HTTP status code from a request against the live URL.</li><li>A diff, showing what actually changed rather than what was intended.</li><li>A screenshot of the rendered surface.</li><li>A test run you read to the last line, including the summary.</li><li>Row counts before and after a migration.</li></ul>
       <p>Does not count:</p>
       <ul><li>A plan. A plan is a prediction.</li><li>A description of a change. That is a restatement of intent.</li><li>A partial log, or anything downstream of <code>head</code>, <code>grep -v</code>, or <code>2&gt;/dev/null</code>.</li><li>A build that "succeeded locally" for a claim about production.</li><li>A worker's self-assessment. <code>suede-codex-fleet</code> puts this precisely: worker self-checks are evidence, not verdicts. The reviewer still reads the file.</li></ul>
-      <p>The handoff checklist in <code>suede-agent-teams</code> encodes the same line. Verification means a screenshot URL, test output, curl response, or build log. It explicitly does not mean "it works." Commands are recorded with actual output or exit code, in order. A handoff missing a field is status <code>held</code>, not done, and the writer signs off on each item.</p>
+      <p>The handoff checklist in multi-agent coordination encodes the same line. Verification means a screenshot URL, test output, curl response, or build log. It explicitly does not mean "it works." Commands are recorded with actual output or exit code, in order. A handoff missing a field is status <code>held</code>, not done, and the writer signs off on each item.</p>
       <h2 id="three-traps-that-survive-careful-people">Three traps that survive careful people</h2>
       <p>The general rule is easy. The specific failures are the ones that keep landing, because each looks like verification while measuring the wrong thing.</p>
       <p><strong>Truncation.</strong> <code>npm test | head -50</code> looks like reading the output. It is reading the beginning of the output, which for most test runners is the part where everything is fine. Failures cluster at the end, in the summary, after the stack traces. If you are going to filter, filter toward the failure: read the tail, or grep for the failure token and the exit code, and check <code>$?</code>. A pipeline that ends in <code>head</code> cannot produce a green verdict, only a green-looking prefix.</p>
@@ -170,20 +169,20 @@
     <section class="ship-strip" aria-label="Install the pack">
       <div class="ship-strip-shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
           <a href="../plugins.html">All install paths</a>
         </div>
       </div>
     </section>
     <footer>
       <div class="footer-shell">
-        <p class="footer-note">Suede Skills is a 81-skill, open-source pack for Claude Code and OpenAI Codex: outcome-bound orchestration, code review with an A-F ship grade, AI evals, design and copy, SEO/AEO/AI EO, iOS and Android app shipping, and a creator toolkit for music rights and release prep. Original work is MIT licensed; adapted components retain their upstream notices.</p>
+        <p class="footer-note">Suede Skills is a 87-skill, open-source pack for Claude Code and OpenAI Codex: outcome-bound orchestration, code review with an A-F ship grade, AI evals, design and copy, SEO/AEO/AI EO, iOS and Android app shipping, and a creator toolkit for music rights and release prep. Original work is MIT licensed; adapted components retain their upstream notices.</p>
         <div class="footer-inner">
           <div class="footer-brand">
             <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" width="24" height="24" onerror="this.style.display='none'">
-            <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+            <span>Built by <strong>Jason Colapietro</strong> / Suede (Suede AI)</span>
           </div>
           <div class="footer-links">
             <a href="https://x.com/johnnysuede" target="_blank" rel="noopener">@johnnysuede</a>

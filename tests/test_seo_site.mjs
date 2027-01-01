@@ -1,5 +1,6 @@
 // Follow the repository's existing isolated headless-browser QA convention.
 import assert from 'node:assert/strict';
+import { commandIssues } from '../scripts/lib/pack-preview.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
@@ -23,6 +24,13 @@ const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try {
  const base='http://127.0.0.1:'+server.address().port;
  await page.route('**/*', route => new URL(route.request().url()).origin===base ? route.continue() : route.abort());
+ // Reproduce clipped text inside a card on a page with no horizontal scroll.
+ await page.setViewportSize({width:320,height:850});
+ await page.setContent('<code style="display:block;width:160px;overflow:hidden;white-space:nowrap">JasonColapietro/suede-creator-skills</code>');
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0);
+ assert.match((await commandIssues(page,'code'))[0], /exceeds bounds/);
+ await page.addStyleTag({content:'code { white-space:normal!important; overflow-wrap:anywhere }'});
+ assert.deepEqual(await commandIssues(page,'code'),[]);
  const failures=[];
  for(const width of [320,390,1280]) {
   await page.setViewportSize({width,height:900});
@@ -43,6 +51,8 @@ try {
    const excess=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
    if(excess>0) failures.push({path,width,excess});
    if(path.startsWith('/skills/')) {
+    const commands=await commandIssues(page,'pre.install-code');
+    assert.deepEqual(commands,[],path+' at '+width+'px: '+commands.join(', '));
     const image=page.locator('.hero-grid > img');
     await image.evaluate(el=>el.decode());
     const dimensions=await image.evaluate(el=>['width','height'].map(key=>Number(el.getAttribute(key))));
@@ -60,7 +70,16 @@ try {
    ['skill','/skills/suede-seo-audit.html','.seo-toolkit-gallery',6],
    ['changelog','/#changelog','.clog-item:has(img[src*="seo-toolkit/"])',1]]) {
    await page.goto(`http://127.0.0.1:${server.address().port}${url}`);
-   const section=page.locator(selector);await section.scrollIntoViewIfNeeded();
+   const section=page.locator(selector);
+   // New releases push the illustrated entry below the four initially shown.
+   if(name==='changelog' && await section.getAttribute('hidden')!==null) {
+    const toggle=page.locator('#clog-toggle');
+    assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+    await toggle.click();
+    assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+    assert.ok(await section.isVisible(),'Show all must reveal the illustrated entry');
+   }
+   await section.scrollIntoViewIfNeeded();
    await page.evaluate(()=>document.fonts.ready);
    const images=section.locator('img[src*="seo-toolkit/"]');assert.equal(await images.count(),count);
    for(const image of await images.all()) {

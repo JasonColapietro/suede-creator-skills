@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { currentReceipt } from '../scripts/lib/pack-ship.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,9 +23,20 @@ const edgeReceipt = read('directory/intake/2026-12-15-suede-skills.json');
 const linksReceipt = read('directory/intake/2026-12-15-links-suede-skills.json');
 const agentsReceipt = read('directory/intake/2026-12-18-suede-skills.json');
 const redirectsReceipt = read('directory/intake/2026-12-18-redirects-suede-skills.json');
-const marketingReceipt = read('directory/intake/2026-12-19-suede-skills.json');
-const receiptText = read('directory/intake/2026-12-20-suede-skills.json');
-const receipt = JSON.parse(receiptText);
+const refreshReceipt = read('directory/intake/2026-12-19-suede-skills.json');
+const evidenceReceipt = read('directory/intake/2026-12-19-evidence-suede-skills.json');
+const influencerReceipt = read('directory/intake/2026-12-20-suede-skills.json');
+const healthcareReceipt = read('directory/intake/2026-12-22-suede-skills.json');
+const namingReceipt = read('directory/intake/2026-12-23-suede-skills.json');
+const foundationReceipt = read('directory/intake/2026-12-25-suede-skills.json');
+const unslopReceipt = read('directory/intake/2026-12-25-unslop-suede-skills.json');
+const layoutReceipt = read('directory/intake/2026-12-25-layout-suede-skills.json');
+const guidesReceipt = read('directory/intake/2026-12-25-guides-suede-skills.json');
+const retiredReceipt = read('directory/intake/2026-12-26-retired-suede-skills.json');
+const installReceipt = read('directory/intake/2026-12-26-install-suede-skills.json');
+const seoReceipt = read('directory/intake/2026-12-28-seo-suede-skills.json');
+const upskillReceipt = read('directory/intake/2026-12-29-upskill-suede-skills.json');
+const receipt = currentReceipt(root, data);
 const updatePath = 'directory/intake/first-party-listing-updates.json';
 const updates = fs.existsSync(path.join(root, updatePath)) ? JSON.parse(read(updatePath)) : [];
 const updated = new Map(updates.map(update => [update.listing.slug, update]));
@@ -51,6 +63,8 @@ test('every maintained first-party package has an actual directory score above 9
     assert.equal(skill.checks, '11111111', skill.name);
     if (skill.slug === 'suede-graph-flo-xr') {
       assert.equal(skill.display_name, 'Suede Graph Flo XR');
+    } else if (skill.slug === 'open-web-foundation') {
+      assert.equal(skill.display_name, 'The Open Web Foundation by Suede');
     } else {
       assert.match(skill.display_name, /^Suede(?! AI\b| Labs\b)(?: .+)? Skills$/);
     }
@@ -67,9 +81,22 @@ test('first-party reports and retained source inventories describe the exact rev
   assert.equal(sha256(linksReceipt), '95b728ffaf96969ab2b6448e5d33b4af7562fde8ef5ccd2f89faa74d69287093');
   assert.equal(sha256(agentsReceipt), 'c68524650e561acfe38eebf9d79ef95d084d77027f3d66fa727610bf760fcf02');
   assert.equal(sha256(redirectsReceipt), '5c98ed7233f943c5f31fa2214be9ac136c451259459841064c7107d38caa589e');
-  assert.equal(sha256(marketingReceipt), '04fa49b33622722308e8200f8a70620a18a0fc8abc8c6c228afa164775543f4a');
+  assert.equal(sha256(refreshReceipt), '04fa49b33622722308e8200f8a70620a18a0fc8abc8c6c228afa164775543f4a');
+  assert.equal(sha256(evidenceReceipt), 'de972f86e258214e007bc228ea2c6306d523ed6b0b5e38bcce14fd9d651468f0');
+  assert.equal(sha256(influencerReceipt), '436ea94e6caac3596aea8b36d33cc81c079bbe8be67a4121bcc650d750a14ddf');
+  assert.equal(sha256(healthcareReceipt), 'cd2cfa90e489db89a664d2a80d34cd654467eee97406cccbfd93344a72b7cbfe');
+  assert.equal(sha256(namingReceipt), 'e07f4dc50158a9ed9b966bc0676d8aa2c521d238a5e7827334ba7b9955d8f98b');
+  assert.equal(sha256(foundationReceipt), 'cf64fb84b3f9c7f401ea345026f995670b89ff93c91deb1720abc1b1675d952c');
+  assert.equal(sha256(unslopReceipt), '0f9db321474f7940be1fdb96a94ad4bd9d5ad44238b92c6d2c25c155bf9a4c4f');
+  assert.equal(sha256(layoutReceipt), '3417501de3c4548afb161901ae8d5075a49b0165d0e1437305d0c4d8487a0c1c');
+  assert.equal(sha256(guidesReceipt), '782af705a350e6375af68223f58aafa493421656d5bde4c3c5db89a06bced71c');
   assert.equal(sha256(decemberIntegration), '135ec8bcb98bf103d01f5961e7bcc64079a5a1b1a6078971ca8f5cf92f2575d8');
   assert.equal(sha256(simplifierReceipt), 'a0fa67eaf0592ae971c36e688affd1589bf065c4ed907ad88b2d926a6722e99b');
+  assert.equal(sha256(read('directory/intake/2026-12-25-animation-suede-skills.json')), '57db0df74102e3d06ee582529063d7f656bc7642c508b154818c7764dd242894');
+  assert.equal(sha256(retiredReceipt), '6ec1b437feb05bcaa220510cffe8da35933baaee8ffd342924c9736f1841900d');
+  assert.equal(sha256(installReceipt), 'df0571f20b1d3389e35f979317139bb47ca31ead881dedd65f040c6fd39b15c8');
+  assert.equal(sha256(seoReceipt), 'ada05e6611d75b99436723db4898ed000b3b8e5c5e7ee79eab88caa0a75e7398');
+  assert.equal(sha256(upskillReceipt), '5179837ecdb7bcbf70a0a66ba4e1d17f8ba5f841dcfb7998a435f1060ff0cd07');
   assert.equal(receipt.external_before_sha256, receipt.external_after_sha256);
   assert.deepEqual(receipt.scope, active);
   assert.equal(git(['rev-parse', '--verify', receipt.source_revision + '^{commit}']).toString().trim(), receipt.source_revision);
@@ -127,6 +154,17 @@ test('first-party reports and retained source inventories describe the exact rev
   }
 });
 
+test('the Upskill intake retains the five reviewed listings it absorbs', () => {
+  const archive = read('directory/intake/2026-12-29-reconciled-listing-updates.json');
+  assert.equal(archive, git(['show', JSON.parse(upskillReceipt).source_revision + ':' + updatePath]).toString());
+  const reviews = JSON.parse(archive);
+  assert.equal(reviews.length, 5);
+  for (const review of reviews) {
+    assert.equal(review.previous_source_revision, JSON.parse(seoReceipt).source_revision);
+    assert.deepEqual(own.find(s => s.slug === review.listing.slug), review.listing);
+  }
+});
+
 test('the integrated intake preserves the reviewed SEO audit package and score', () => {
   const archive = read('directory/intake/2026-12-03-reconciled-listing-updates.json');
   const integration = JSON.parse(decemberIntegration);
@@ -140,7 +178,14 @@ test('the integrated intake preserves the reviewed SEO audit package and score',
   const { score: _score, grade: _grade, ...reviewed } = review.listing;
   const current = own.find(s => s.slug === review.listing.slug);
   const { score, grade, ...listed } = current;
-  assert.deepEqual(listed, reviewed);
+  // Retiring the launch handoff replaced a single skill ID with two words.
+  const [lines, words, files] = reviewed.size;
+  const additions = ['references/discovery.md', 'scripts/fixtures/maps.json',
+    'scripts/fixtures/sitemap.json', 'scripts/lib/discovery.mjs', 'scripts/tests/discovery.test.mjs'];
+  const added = Object.keys(receipt.source_files)
+    .filter(key => key.startsWith(current.dir + '/') && !Object.hasOwn(review.source_files, key));
+  assert.deepEqual(added.sort(), additions.map(file => current.dir + '/' + file));
+  assert.deepEqual(listed, { ...reviewed, size: [lines, words + 1, files + additions.length] });
   assert.equal(review.listing.score, 96);
   assert.equal(score, qualityScore(current, data.repos[repo], data.generated));
   assert.equal(grade, 'A');
@@ -159,8 +204,13 @@ test('the December 15 intake absorbs the Simplifier reassessment it retires', ()
   const [review] = JSON.parse(archive);
   assert.deepEqual(review.scope, ['suede-v2-simplifier']);
   assert.equal(review.previous_source_revision, JSON.parse(simplifierReceipt).source_revision);
-  // Every reviewed byte is in the new inventory, so the catalog row is unchanged.
-  for (const [relative, digest] of Object.entries(review.source_files)) assert.equal(receipt.source_files[relative], digest, relative);
+  // The December 15 intake holds every reviewed byte, so the catalog row is unchanged.
+  // Later releases restamp the generated CARD.md; the current receipt pins that on its own.
+  const absorbed = JSON.parse(edgeReceipt).source_files;
+  for (const [relative, digest] of Object.entries(review.source_files)) {
+    assert.equal(absorbed[relative], digest, relative);
+    if (!relative.endsWith('/CARD.md')) assert.equal(receipt.source_files[relative], digest, relative);
+  }
   assert.deepEqual(own.find(s => s.slug === review.listing.slug), review.listing);
 });
 

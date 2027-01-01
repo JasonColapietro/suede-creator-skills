@@ -42,7 +42,17 @@
   "aistudio12/socialmediascraper-skills",
   "taskade/skills",
   "oleenwang/docsmith-skills",
-  "thedesignproject/agent-skills"
+  "thedesignproject/agent-skills",
+  "Mary4Beauty/mary4beauty-skills",
+  "cherry-nft/shuffle-social-calendar",
+  "realjaymes/marketingagentskills",
+  "jeffreymooiweer/account-cleanup-skill",
+  "designdetails-io/design-details-skill",
+  "remtion/agent-universe-mcp",
+  "popiliadam/platinum-seo-engine",
+  "samber/cc-skills",
+  "naorsabag/openhop",
+  "buildermethods/bm-skills"
  ],
  "skills": {
   "appierun/appie-mcp": [
@@ -916,11 +926,10 @@
   ],
   "JasonColapietro/suede-creator-skills": [
    "android-app-factory",
-   "site-to-ios-app",
+   "open-web-foundation",
    "suede-ab-testing",
    "suede-ad-creative",
    "suede-ads",
-   "suede-agent-teams",
    "suede-ai-eval",
    "suede-ai-seo",
    "suede-analytics",
@@ -928,7 +937,6 @@
    "suede-aso",
    "suede-attribution",
    "suede-campaign-in-a-box",
-   "suede-churn-prevention",
    "suede-ci-gate",
    "suede-clip-to-guide",
    "suede-co-marketing",
@@ -952,9 +960,9 @@
    "suede-influencer-outreach",
    "suede-interface-explain",
    "suede-internal-linking",
-   "suede-launch-packaging",
    "suede-lead-magnets",
    "suede-link-outreach",
+   "suede-gtm-roadmap",
    "suede-marketing-council",
    "suede-marketing-loops",
    "suede-marketing-plan",
@@ -965,7 +973,13 @@
    "suede-ops-architecture",
    "suede-ops-assessment",
    "suede-organic-gap-research",
+   "suede-patient-reviews",
    "suede-parity-contract",
+   "suede-design-guides",
+   "suede-unslop-ui",
+   "suede-animation-tools",
+   "suede-pack-ship",
+   "suede-upskill",
    "suede-v2-simplifier",
    "suede-paywalls",
    "suede-play-release",
@@ -974,6 +988,8 @@
    "suede-programmatic-seo",
    "suede-prospecting",
    "suede-public-relations",
+   "suede-rea-healthcare",
+   "suede-rea-practice",
    "suede-reddit-serp",
    "suede-referrals",
    "suede-release-linter",
@@ -1137,6 +1153,34 @@
    "reveal-pdf-check",
    "setup-chromatic",
    "ux-audit"
+  ],
+  "Mary4Beauty/mary4beauty-skills": [
+   "mary4beauty"
+  ],
+  "cherry-nft/shuffle-social-calendar": [
+   "shuffle-social-calendar"
+  ],
+  "jeffreymooiweer/account-cleanup-skill": [
+   "account-cleanup"
+  ],
+  "designdetails-io/design-details-skill": [
+   "design-details"
+  ],
+  "remtion/agent-universe-mcp": [
+   "agent-universe"
+  ],
+  "popiliadam/platinum-seo-engine": [
+   "brand-onboarding",
+   "cannibalization",
+   "content-decay",
+   "geo-analysis",
+   "gsc-pull",
+   "init-project",
+   "portfolio-weekly-brief",
+   "quick-wins",
+   "sf-import",
+   "weekly-summary",
+   "whats-next"
   ]
  },
  "skill_roots": {
@@ -1284,6 +1328,9 @@
    "skills/x-brand-conversation-research",
    "skills/youtube-sponsor-research",
    "skills/youtube-video-evidence-brief"
+  ],
+  "popiliadam/platinum-seo-engine": [
+   "skills"
   ]
  },
  "citations": {
@@ -1402,6 +1449,21 @@
    "skills/reveal-pdf-check",
    "skills/setup-chromatic",
    "skills/ux-audit"
+  ],
+  "Mary4Beauty/mary4beauty-skills": [
+   "skills/mary4beauty"
+  ],
+  "cherry-nft/shuffle-social-calendar": [
+   "."
+  ],
+  "jeffreymooiweer/account-cleanup-skill": [
+   "account-cleanup"
+  ],
+  "designdetails-io/design-details-skill": [
+   "."
+  ],
+  "remtion/agent-universe-mcp": [
+   "."
   ]
  },
  "install_contexts": {

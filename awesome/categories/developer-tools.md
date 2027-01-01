@@ -6,7 +6,7 @@
 
 Framework, language, SDK and CLI skills that teach an agent the conventions of a specific stack, from Flutter, Angular and Expo to GraphQL, Go and mobile builds. Install the ones that match your codebase and the agent follows that stack's rules without a long prompt.
 
-**552 accepted skills · 67 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**582 accepted skills · 74 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=developer-tools&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -51,11 +51,13 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - [JasonColapietro/suede-creator-skills](#jasoncolapietro--suede-creator-skills)
 - [jeffallan/claude-skills](#jeffallan--claude-skills)
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
+- [kochetkov-ma/brewpage-publish-plugins](#kochetkov-ma--brewpage-publish-plugins)
 - [LambdaTest/agent-skills](#lambdatest--agent-skills)
 - [langchain-ai/langchain-skills](#langchain-ai--langchain-skills)
 - [mailtrap/mailtrap-skills](#mailtrap--mailtrap-skills)
 - [makenotion/notion-cookbook](#makenotion--notion-cookbook)
 - [makenotion/skills](#makenotion--skills)
+- [Mary4Beauty/mary4beauty-skills](#mary4beauty--mary4beauty-skills)
 - [mattpocock/skills](#mattpocock--skills)
 - [mblode/agent-skills](#mblode--agent-skills)
 - [mcollina/skills](#mcollina--skills)
@@ -68,13 +70,18 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - [NVIDIA/skills](#nvidia--skills)
 - [obra/superpowers](#obra--superpowers)
 - [obra/superpowers-lab](#obra--superpowers-lab)
+- [oleenwang/docsmith-skills](#oleenwang--docsmith-skills)
 - [openai/skills](#openai--skills)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
+- [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [resend/resend-skills](#resend--resend-skills)
+- [samber/cc-skills](#samber--cc-skills)
 - [sanity-io/agent-toolkit](#sanity-io--agent-toolkit)
 - [SawyerHood/dev-browser](#sawyerhood--dev-browser)
 - [stripe/ai](#stripe--ai)
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
+- [taskade/skills](#taskade--skills)
+- [thedesignproject/agent-skills](#thedesignproject--agent-skills)
 - [trailofbits/skills](#trailofbits--skills)
 - [trycourier/courier-skills](#trycourier--courier-skills)
 - [veniceai/skills](#veniceai--skills)
@@ -586,9 +593,9 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - **98/100 · A** · [Suede Google Play Release Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-play-release/SKILL.md): Suede Google Play Release Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-play-release)
 - **98/100 · A** · [Suede V2 Simplifier Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-v2-simplifier/SKILL.md): Suede V2 Simplifier Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-v2-simplifier)
 - **97/100 · A** · [Suede Android App Factory Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/android-app-factory/SKILL.md): Suede Android App Factory Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#android-app-factory)
-- **97/100 · A** · [Suede Site to iOS App Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/site-to-ios-app/SKILL.md): Suede Site to iOS App Skills. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#site-to-ios-app)
 - **97/100 · A** · [Suede App REA Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-app-rea/SKILL.md): Inspect local Android APKs and iOS IPAs to identify packaged components, permissions and privacy declarations, and trace a feature to its owning code. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-app-rea)
 - **97/100 · A** · [Suede Organic Gap Research Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-organic-gap-research/SKILL.md): Use when asked "find competitor keyword or backlink gaps" or to turn comparable organic search data into content and editorial citation opportunities. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-organic-gap-research)
+- **97/100 · A** · [Suede Pack Ship Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-pack-ship/SKILL.md): Use when asked to "ship a Suede skill", add a skill to Suede Skills or refresh a first-party listing after a pack change. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-pack-ship)
 - **97/100 · A** · [Suede Parity Contract Skills](https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-parity-contract/SKILL.md): Suede Parity Contract Skills. cross-surface parity contracts generated from live reference constants and asserted through follower behavior. [Suede](https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/#suede-parity-contract)
 
 <a id="jeffallan--claude-skills"></a>
@@ -641,6 +648,14 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - **95/100 · A** · [matlab](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/matlab/SKILL.md): Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#matlab)
 - **94/100 · A** · [get-available-resources](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/get-available-resources/SKILL.md): Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning or before a clearly resource-sensitive local workload. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#get-available-resources)
 - **93/100 · A** · [optimize-for-gpu](https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/optimize-for-gpu/SKILL.md): GPU-accelerates scientific Python on NVIDIA hardware and verifies that the result is correct and faster. [Suede](https://skills.suedeai.ai/directory/k-dense-ai/claude-scientific-skills/#optimize-for-gpu)
+
+<a id="kochetkov-ma--brewpage-publish-plugins"></a>
+
+## kochetkov-ma/brewpage-publish-plugins
+
+[Repository](https://github.com/kochetkov-ma/brewpage-publish-plugins) · Publisher: [kochetkov-ma](https://github.com/kochetkov-ma) · [Suede listing](https://skills.suedeai.ai/directory/kochetkov-ma/brewpage-publish-plugins/)
+
+- **94/100 · A** · [brewpage-publish](https://github.com/kochetkov-ma/brewpage-publish-plugins/blob/main/skills/brewpage-publish/SKILL.md): Prepare BrewPage drafts, publish supplied content or a new page, and update a specific BrewPage publication. [Suede](https://skills.suedeai.ai/directory/kochetkov-ma/brewpage-publish-plugins/#brewpage-publish)
 
 <a id="lambdatest--agent-skills"></a>
 
@@ -710,6 +725,14 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 
 - **93/100 · A** · [notion-cli](https://github.com/makenotion/skills/blob/main/skills/notion-cli/SKILL.md): Uses the Notion CLI (ntn) to call the Notion API, manage workers, upload files, create pages, and query databases. [Suede](https://skills.suedeai.ai/directory/makenotion/skills/notion-cli/)
 - **91/100 · A** · [notion-apps](https://github.com/makenotion/skills/blob/main/skills/notion-apps/SKILL.md): Sets up and scaffolds Notion Apps using the Notion Apps SDK and the ntn CLI when starting a new Notion App project. [Suede](https://skills.suedeai.ai/directory/makenotion/skills/notion-apps/)
+
+<a id="mary4beauty--mary4beauty-skills"></a>
+
+## Mary4Beauty/mary4beauty-skills
+
+[Repository](https://github.com/Mary4Beauty/mary4beauty-skills) · Publisher: [Mary4Beauty](https://github.com/Mary4Beauty) · [Suede listing](https://skills.suedeai.ai/directory/mary4beauty/mary4beauty-skills/)
+
+- **91/100 · A** · [mary4beauty](https://github.com/Mary4Beauty/mary4beauty-skills/blob/main/skills/mary4beauty/SKILL.md): Help customers of Mary4Beauty in Fellbach find current treatments, prices, first-visit information, directions, skincare articles and official booking links. [Suede](https://skills.suedeai.ai/directory/mary4beauty/mary4beauty-skills/#mary4beauty)
 
 <a id="mattpocock--skills"></a>
 
@@ -963,6 +986,15 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 
 - **89/100 · B** · [using-tmux-for-interactive-commands](https://github.com/obra/superpowers-lab/blob/main/skills/using-tmux-for-interactive-commands/SKILL.md): Guides running interactive CLI tools such as vim, git rebase -i, and Python REPLs by controlling detached tmux sessions with send-keys. [Suede](https://skills.suedeai.ai/directory/obra/superpowers-lab/using-tmux-for-interactive-commands/)
 
+<a id="oleenwang--docsmith-skills"></a>
+
+## oleenwang/docsmith-skills
+
+[Repository](https://github.com/oleenwang/docsmith-skills) · Publisher: [oleenwang](https://github.com/oleenwang) · [Suede listing](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/)
+
+- **86/100 · B** · [csv-column-type-checker](https://github.com/oleenwang/docsmith-skills/blob/main/skills/csv-column-type-checker/SKILL.md): Check what a delimited file's columns actually hold before you compute with them. [Suede](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/#csv-column-type-checker)
+- **86/100 · B** · [dataset-reconciler](https://github.com/oleenwang/docsmith-skills/blob/main/skills/dataset-reconciler/SKILL.md): Find what really changed between two versions of the same table. [Suede](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/#dataset-reconciler)
+
 <a id="openai--skills"></a>
 
 ## openai/skills
@@ -984,6 +1016,23 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - **92/100 · A** · [develop-adr](https://github.com/product-on-purpose/pm-skills/blob/main/skills/develop-adr/SKILL.md): Creates an Architecture Decision Record following the Nygard format to document significant technical decisions, their context, and consequences. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#develop-adr)
 - **92/100 · A** · [utility-pm-changelog-curator](https://github.com/product-on-purpose/pm-skills/blob/main/skills/utility-pm-changelog-curator/SKILL.md): Draft CHANGELOG entries from git log via the pm-changelog-curator sub-agent, applying the repo hygiene rules (describe what changed, public paths only, no attribution trailers). [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#utility-pm-changelog-curator)
 
+<a id="realjaymes--marketingagentskills"></a>
+
+## realjaymes/marketingagentskills
+
+[Repository](https://github.com/realjaymes/marketingagentskills) · Publisher: [realjaymes](https://github.com/realjaymes) · [Suede listing](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/)
+
+- **94/100 · A** · [icp-persona](https://github.com/realjaymes/marketingagentskills/blob/main/skills/icp-persona/SKILL.md): Generates ICP and persona documents. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#icp-persona)
+- **94/100 · A** · [landing-page](https://github.com/realjaymes/marketingagentskills/blob/main/skills/landing-page/SKILL.md): Creates landing page copy using modular section templates. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#landing-page)
+- **94/100 · A** · [portfolio-positioning](https://github.com/realjaymes/marketingagentskills/blob/main/skills/portfolio-positioning/SKILL.md): Creates positioning, messaging, and brand architecture frameworks for multi-product companies. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#portfolio-positioning)
+- **94/100 · A** · [press-release](https://github.com/realjaymes/marketingagentskills/blob/main/skills/press-release/SKILL.md): Creates complete press release packages with newsworthiness evaluation. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#press-release)
+- **94/100 · A** · [product-launch-gtm](https://github.com/realjaymes/marketingagentskills/blob/main/skills/product-launch-gtm/SKILL.md): Guides end-to-end product and feature launches with launch sizing, GTM channel selection, cross-team alignment, and post-launch review. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#product-launch-gtm)
+- **94/100 · A** · [product-messaging](https://github.com/realjaymes/marketingagentskills/blob/main/skills/product-messaging/SKILL.md): Creates complete messaging frameworks for products. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#product-messaging)
+- **94/100 · A** · [product-positioning](https://github.com/realjaymes/marketingagentskills/blob/main/skills/product-positioning/SKILL.md): Creates complete positioning frameworks for products. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#product-positioning)
+- **94/100 · A** · [saas-landing-pages](https://github.com/realjaymes/marketingagentskills/blob/main/skills/saas-landing-pages/SKILL.md): Creates complete SaaS landing page drafts using 7 framework templates. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#saas-landing-pages)
+- **93/100 · A** · [copy-anatomy](https://github.com/realjaymes/marketingagentskills/blob/main/skills/copy-anatomy/SKILL.md): Reverse-engineers copy into reusable templates. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#copy-anatomy)
+- **93/100 · A** · [customer-segments](https://github.com/realjaymes/marketingagentskills/blob/main/skills/customer-segments/SKILL.md): Creates customer and user segment documents. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#customer-segments)
+
 <a id="resend--resend-skills"></a>
 
 ## resend/resend-skills
@@ -994,6 +1043,16 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - **92/100 · A** · [email-best-practices](https://github.com/resend/resend-skills/blob/main/skills/email-best-practices/SKILL.md): Guides email feature work, including spam and bounce problems, SPF/DKIM/DMARC setup, compliance, webhooks, retry logic, accessibility, and transactional versus marketing email. [Suede](https://skills.suedeai.ai/directory/resend/resend-skills/email-best-practices/)
 - **92/100 · A** · [react-email](https://github.com/resend/resend-skills/blob/main/skills/react-email/SKILL.md): Guides building HTML email templates with React components, rendering them to HTML, adding the visual email editor, and sending with Resend. [Suede](https://skills.suedeai.ai/directory/resend/resend-skills/react-email/)
 - **92/100 · A** · [resend-cli](https://github.com/resend/resend-skills/blob/main/skills/resend-cli/SKILL.md): Operates the Resend platform from the terminal with the resend CLI, covering sending emails, domains, contacts, broadcasts, templates, webhooks, API keys, automations, and events. [Suede](https://skills.suedeai.ai/directory/resend/resend-skills/resend-cli/)
+
+<a id="samber--cc-skills"></a>
+
+## samber/cc-skills
+
+[Repository](https://github.com/samber/cc-skills) · Publisher: [samber](https://github.com/samber) · [Suede listing](https://skills.suedeai.ai/directory/samber/cc-skills/)
+
+- **97/100 · A** · [chrome-extension](https://github.com/samber/cc-skills/blob/main/skills/chrome-extension/SKILL.md): Builds Chrome extensions on Manifest V3, from choosing the right context for each job to messaging, storage, permissions and Web Store publishing. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/chrome-extension/)
+- **95/100 · A** · [crxjs](https://github.com/samber/cc-skills/blob/main/skills/crxjs/SKILL.md): CRXJS Chrome extension development — true HMR for popup, options, content scripts, side panels, manifest-driven builds, dynamic content script imports (\`?script\`, \`?script&amp;module\`), and \`defineManifest\` for type-safe manifests. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#crxjs)
+- **93/100 · A** · [conventional-git](https://github.com/samber/cc-skills/blob/main/skills/conventional-git/SKILL.md): Conventional Commits v1.0.0 branch naming, worktree naming, and commit message standards for GitHub and GitLab projects. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#conventional-git)
 
 <a id="sanity-io--agent-toolkit"></a>
 
@@ -1027,6 +1086,33 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 [Repository](https://github.com/swarmclawai/swarmclaw) · Publisher: [swarmclawai](https://github.com/swarmclawai) · [Suede listing](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/)
 
 - **92/100 · A** · [github](https://github.com/swarmclawai/swarmclaw/blob/main/skills/github/SKILL.md): Performs GitHub operations with the gh CLI, including checking PR status and CI, creating and commenting on issues, listing PRs, and viewing run logs. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/github/)
+
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **97/100 · A** · [taskade-clone-kit](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-clone-kit/SKILL.md): Copy a Taskade app kit into the user's workspace and make it theirs (name and look, data, automations on), and check each step. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-clone-kit)
+- **97/100 · A** · [taskade-fix-first-screen](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-fix-first-screen/SKILL.md): Make the first screen of a Taskade Genesis app show its result on a phone, and prove it with screenshots. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-fix-first-screen)
+- **97/100 · A** · [taskade-markdown](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-markdown/SKILL.md): Write a Markdown or CSV file that Taskade reads as a clean project. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-markdown)
+- **96/100 · A** · [taskade-check-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-check-app/SKILL.md): Check the health of Taskade Genesis apps and get one table of pages, lists and automations, with the most urgent fix first. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-check-app)
+- **96/100 · A** · [taskade-launch-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-launch-app/SKILL.md): Launch a Taskade Genesis app from one sentence and give its live link in one go. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-launch-app)
+- **96/100 · A** · [taskade-publish-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-publish-app/SKILL.md): Release a Taskade Genesis app or a new kit version safely, with a backup first and a named way back. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-publish-app)
+- **96/100 · A** · [taskade-secure-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-secure-app/SKILL.md): Make a Taskade Genesis app safe to share, so that private lists stay private and only the right people can sign up. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-secure-app)
+- **93/100 · A** · [taskade-fix-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-fix-app/SKILL.md): Find and fix a problem in a Taskade Genesis app, one checked change at a time, and prove the fix in the files and in the app. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-fix-app)
+- **93/100 · A** · [taskade-report](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-report/SKILL.md): Write a one-screen status report of Taskade projects (leads, invoices, tasks) and automations, with counts, what is overdue and what failed. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-report)
+
+<a id="thedesignproject--agent-skills"></a>
+
+## thedesignproject/agent-skills
+
+[Repository](https://github.com/thedesignproject/agent-skills) · Publisher: [thedesignproject](https://github.com/thedesignproject) · [Suede listing](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/)
+
+- **94/100 · A** · [pr-branch-naming](https://github.com/thedesignproject/agent-skills/blob/main/skills/pr-branch-naming/SKILL.md): Generate a conventionally-named branch and PR title from a feature description. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#pr-branch-naming)
+- **84/100 · B** · [performance-review-360-peer](https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-360-peer/SKILL.md): Help someone give peer feedback for a colleague using the Non-Violent Communication framework [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#performance-review-360-peer)
+- **84/100 · B** · [performance-review-manager](https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-manager/SKILL.md): Walk a manager through a full quarterly performance review for a direct report, including peer feedback synthesis, performance/potential ratings, leadership principles assessment, and development planning [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#performance-review-manager)
+- **84/100 · B** · [performance-review-self-assessment](https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-self-assessment/SKILL.md): Help an employee write their own self-assessment for a quarterly performance review — accomplishments, challenges, leadership-principles self-rating, and development-plan progress [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#performance-review-self-assessment)
 
 <a id="trailofbits--skills"></a>
 

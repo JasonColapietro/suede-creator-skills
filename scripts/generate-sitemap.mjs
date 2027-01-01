@@ -57,6 +57,7 @@ const FIXED_PAGES = [
   { file: "skills/index.html", loc: "/skills/", priority: "0.9", changefreq: "weekly" },
   { file: "copy.html", loc: "/copy.html", priority: "0.8", changefreq: "weekly" },
   { file: "plugins.html", loc: "/plugins.html", priority: "0.8", changefreq: "weekly" },
+  { file: "marketing.html", loc: "/marketing.html", priority: "0.8", changefreq: "weekly" },
   // Indexable, self-canonical, linked from the global nav as "Cracked Devs"
   // and from llms.txt, but was never in the sitemap.
   { file: "cracked.html", loc: "/cracked.html", priority: "0.7", changefreq: "weekly" },
@@ -76,7 +77,6 @@ const FLAGSHIP_SKILLS = [
   "suede-design",
   "suede-visibility-grader",
   "suede-ai-eval",
-  "suede-agent-teams",
   "suede-rights-passport",
   "suede-release-linter",
   "suede-code",
@@ -153,10 +153,15 @@ const committedLastmod = new Map(
 const locFor = (relPath) =>
   `${BASE_URL}/${relPath.split(path.sep).join("/").replace(/^docs\//, "").replace(/(^|\/)index\.html$/, "$1")}`;
 
+const declaredDirectoryDates = new Set();
+
 function lastCommitDate(relPath) {
   const loc = locFor(relPath);
   const declared = declaredDate(relPath);
-  if (declared) return declared;
+  if (declared) {
+    if (loc.startsWith(BASE_URL + "/directory/")) declaredDirectoryDates.add(loc);
+    return declared;
+  }
   if (!hasOwnGitHistory) {
     return localToday();
   }
@@ -391,6 +396,11 @@ function compareSitemaps(currentXml, expectedEntries) {
       continue;
     }
     if (found.lastmod === entry.lastmod) continue;
+    // A merge can change Git history, but never the date printed on a page.
+    if (declaredDirectoryDates.has(entry.loc)) {
+      structural.push(`${entry.loc}: sitemap lastmod ${found.lastmod} differs from dateModified ${entry.lastmod}`);
+      continue;
+    }
     const lag = daysBetween(found.lastmod, entry.lastmod);
     if (lag < 0 || !Number.isFinite(lag)) {
       // Committed date is newer than Git, or unparseable — a hand edit, not lag.

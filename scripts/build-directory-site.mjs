@@ -32,6 +32,7 @@ import { completeCard } from "./social-card.mjs";
 import { renderListing } from "./directory/listing-pages.mjs";
 import { loadMakerProfiles } from "./directory/maker-profiles.mjs";
 import { renderFeaturedMakerProfiles, skillMakerRenderer } from "./directory/maker-projection-v2.mjs";
+import { addCard, copySignupScript, directoryForm, withEmailCapture } from "./email-capture.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const OLD = "https://skills.suedeai.ai";
@@ -73,6 +74,34 @@ export const SITE_NODE = {
 };
 const LD_RE = /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g;
 
+// The company and founder facts every Suede site publishes for the two shared
+// @ids, copied from the estate canon (Suede-AI/Suede-AI-App
+// suede-home/src/lib/identity-canon.ts and seo-entity.ts). A page that
+// declares the full Organization or Person node (it carries sameAs) gets the
+// facts it is missing, so an answer engine reading either host learns what
+// Suede is and which sites are its own. Facts a page already states are kept.
+export const ORG_ID = "https://suedeai.ai/#organization";
+export const PERSON_ID = "https://suedeai.ai/founder#person";
+export const ORG_FACTS = {
+  description: "Suede, founded in 2024 by Jason Colapietro in West Palm Beach, Florida, is an AI engineering and digital marketing company. It builds AI agents, custom software and business automation, deploys and integrates AI into working operations, runs GEO, AEO and SEO for AI search visibility, and builds and operates white-label agent platforms for agencies.",
+  disambiguatingDescription: "Suede's official sites are suedeai.ai, suedeai.agency, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.",
+  foundingDate: "2024",
+};
+export const PERSON_FACTS = {
+  alternateName: ["Johnny Suede", "Jay Colapietro"],
+  worksFor: { "@id": ORG_ID },
+};
+
+// Returns the node with any missing canon facts added, or the same node.
+export function completeEntity(node) {
+  if (!node || typeof node !== "object" || Array.isArray(node) || !Array.isArray(node.sameAs)) return node;
+  const facts = node["@id"] === ORG_ID && node["@type"] === "Organization" ? ORG_FACTS
+    : node["@id"] === PERSON_ID && node["@type"] === "Person" ? PERSON_FACTS : null;
+  if (!facts) return node;
+  const missing = Object.entries(facts).filter(([k]) => node[k] === undefined);
+  return missing.length ? { ...node, ...Object.fromEntries(missing) } : node;
+}
+
 export function rehomeWebsite(html) {
   return html.replace(LD_RE, (whole, open, body, close) => {
     let data;
@@ -82,6 +111,15 @@ export function rehomeWebsite(html) {
       if (Array.isArray(v)) return v.map(walk);
       if (!v || typeof v !== "object") return v;
       if (v["@type"] === "WebSite" && v["@id"] === `${OLD}/#website`) { changed = true; return { ...SITE_NODE }; }
+      // The trail was written when the directory sat under skills.suedeai.ai.
+      // On its own host the directory home is the root, so a crumb naming the
+      // other site's home leaves the trail.
+      if (v["@type"] === "BreadcrumbList" && Array.isArray(v.itemListElement) && v.itemListElement.length > 1 && v.itemListElement[0]?.item === `${OLD}/`) {
+        changed = true;
+        v = { ...v, itemListElement: v.itemListElement.slice(1).map((it, i) => ({ ...it, position: i + 1 })) };
+      }
+      const complete = completeEntity(v);
+      if (complete !== v) { changed = true; v = complete; }
       return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, walk(x)]));
     };
     const next = walk(data);
@@ -265,6 +303,40 @@ function addMakerLinks(html) {
   });
 }
 
+// Claim links and report downloads outnumber the site's pages. Each opens a
+// noindex sign-in screen or a noindex JSON file, so tell crawlers to spend their
+// requests on the listings. Visitors see and use the same links.
+export function crawlHints(html) {
+  return html.replace(/<a (?=[^>]*\bhref="(?:\/maker\/\?id=[^"]*|(?:[^"]*\/)?report\.json)")(?![^>]*\brel=)[^>]*(?=>)/g, tag => tag + ' rel="nofollow"');
+}
+
+// The guides hub and the best-skills guide had links from a handful of pages.
+// Put both in the footer beside the other lists.
+const FOOTER_BY_TASK = />By task<\/a>(\s*<span class="footer-divider" aria-hidden="true">\|<\/span>\s*)/;
+export function guideFooterLinks(html) {
+  return html.replace(FOOTER_BY_TASK, (link, divider) => `>By task</a>${divider}<a href="/guides/">Guides</a>${divider}<a href="/guides/best-claude-skills/">Best Claude skills</a>${divider}`);
+}
+
+// Cookieless GA4 for suedeai.directory, reported into the Suede property. The tag
+// runs only on the production host and stays off for Do Not Track and GPC.
+export const ANALYTICS_ID = "G-K2298XNBD8";
+const ANALYTICS_TAG = `<script data-analytics="ga4">(function(){
+var n=navigator;
+if(location.hostname!=="suedeai.directory"||n.doNotTrack==="1"||n.globalPrivacyControl)return;
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag("js",new Date());
+gtag("config","${ANALYTICS_ID}",{client_storage:"none",allow_google_signals:false,allow_ad_personalization_signals:false});
+var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=${ANALYTICS_ID}";
+document.head.appendChild(s);
+})();</script>`;
+
+export function injectAnalytics(html) {
+  const i = html.indexOf("</head>");
+  if (i < 0 || html.includes('data-analytics="ga4"')) return html;
+  return `${html.slice(0, i)}${ANALYTICS_TAG}\n${html.slice(i)}`;
+}
+
 export function build(out, { env = process.env, makerProjection = makerProfiles } = {}) {
   const docs = path.join(ROOT, "docs");
   const dirSrc = path.join(docs, "directory");
@@ -285,8 +357,12 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
   const reports = [];
   copyTree(dirSrc, out, (text, ext, file) => {
     const rel = path.relative(dirSrc, file).split(path.sep).join("/");
+    const page = transformPage(text, ext, file, rel);
+    return ext === ".html" ? crawlHints(guideFooterLinks(withEmailCapture(page, "suedeai.directory", directoryForm(rel, page)))) : page;
+  });
+  function transformPage(text, ext, file, rel) {
     const original = rewriteText(text, ext, `${OLD}/directory/${rel}`, { agentView: !rel.startsWith("maker/") });
-    const rewritten = ext === ".html" ? compactNavigation(original) : original;
+    const rewritten = ext === ".html" ? injectAnalytics(compactNavigation(original)) : original;
     if (rel === "index.html") return addCrackedDevs(rewritten);
     if (rel === "featured/index.html") {
       const featured = publish
@@ -301,7 +377,7 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
     const report_version = createHash("sha256").update(JSON.stringify(evidence)).digest("hex");
     reports.push({ rel, previousVersion, report_version });
     return JSON.stringify({ ...evidence, report_version }, null, 2) + "\n";
-  });
+  }
   skillMaker.verify();
   for (const { rel, previousVersion, report_version } of reports) {
     const listing = path.join(out, path.dirname(rel), "index.html");
@@ -317,14 +393,15 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
   fs.copyFileSync(path.join(icons, "favicon.ico"), path.join(out, "favicon.ico"));
   copyTree(path.join(docs, "assets"), path.join(out, "assets"), null);
   fs.copyFileSync(path.join(ROOT, "directory", "assets", "cracked-devs.css"), path.join(out, "assets", "cracked-devs.css"));
+  copySignupScript(out);
   fs.mkdirSync(path.join(out, "assets", "favicon"), { recursive: true });
   for (const f of fs.readdirSync(icons)) fs.copyFileSync(path.join(icons, f), path.join(out, "assets", "favicon", f));
 
   const notFound = path.join(docs, "404.html");
   // The shared 404 says which host the visitor missed; on this host, say this one.
-  if (fs.existsSync(notFound)) fs.writeFileSync(path.join(out, "404.html"), rewriteText(fs.readFileSync(notFound, "utf8"), ".html", `${OLD}/404.html`)
+  if (fs.existsSync(notFound)) fs.writeFileSync(path.join(out, "404.html"), addCard(rewriteText(fs.readFileSync(notFound, "utf8"), ".html", `${OLD}/404.html`)
     .replaceAll("This page is not on skills.suedeai.ai.", "This page is not on suedeai.directory.")
-    .replace(SHARED_ICON, DIRECTORY_ICONS));
+    .replace(SHARED_ICON, DIRECTORY_ICONS), "suedeai.directory"));
 
   const sitemap = fs.readFileSync(path.join(docs, "directory-sitemap.xml"), "utf8");
   const urls = [...sitemap.matchAll(/  <url>[\s\S]*?<\/url>\n/g)].map((m) => m[0]).filter((u) => u.includes(`<loc>${OLD}/directory/`));
@@ -355,13 +432,25 @@ export function build(out, { env = process.env, makerProjection = makerProfiles 
     "",
     "> A curated, graded index of public Agent Skills for Claude Code, Codex and Cursor. Skill listings link to the author's GitHub repository, state licenses and show 0–99 Suede Skill Check scores. A separate Agents catalog covers runnable local and hosted editions with evidence-specific /10 ratings, alongside a searchable ungraded catalog with official sources. Published by Suede; edited by Jason Colapietro.",
     "",
+    "## About Suede",
+    "",
+    `Suede publishes this directory. ${ORG_FACTS.description.replace(/^Suede, founded in 2024 by Jason Colapietro in West Palm Beach, Florida, is/, "Suede is")} Suede is one of six AP2 (Agent Payments Protocol) implementers and builds for agentic payments and x402: https://suedeai.ai/blog/suede-ap2-implementer-agentic-commerce. ${ORG_FACTS.disambiguatingDescription}`,
+    "",
+    "Suede is also known as Suede AI and Suede Labs.",
+    "",
+    "- [Suede](https://suedeai.ai/): The company site.",
+    "- [Jason Colapietro](https://suedeai.ai/founder): Founder and CEO, Suede, and editor of this directory.",
+    "- [Suede SEO](https://suedeai.agency/): The AI search agency for SEO, AEO and GEO.",
+    "- [Suede Agent Studio](https://suedeai.app/): The agent platform.",
+    `- [Suede Skills](${OLD}/): Suede's own open-source skill pack for Claude Code and Codex.`,
+    "",
+    "## The directory",
+    "",
     "- [Find graded skills inside your agent](https://suedeai.directory/finder/): Installable read-only finder skill for Claude Code, Codex and Cursor.",
     "- [State of Agent Skills](https://suedeai.directory/state-of-agent-skills/): Snapshot-based quality report with downloadable data and chart; excludes Suede skills.",
     "- [Rising Skills](https://suedeai.directory/rising/): Five skills from the recorded weekly install snapshot, with scores and source links.",
     "- [Trending GitHub repos for AI agents](https://suedeai.directory/rising/archive/): Weekly archive of new GitHub repositories for AI agents, ranked by stars.",
     ...llmsLines.map((l) => l.replace(OLD_DIR_RE, NEW)),
-    "",
-    `Suede's own skill pack, Suede Skills: ${OLD}/`,
     "",
   ].join("\n"));
   return { urls: urls.length, llms: llmsLines.length };

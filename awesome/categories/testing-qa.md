@@ -6,7 +6,7 @@
 
 Skills for writing and running tests, browser automation, visual regression and systematic debugging. They help an agent prove a change works before anyone merges it.
 
-**192 accepted skills · 35 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**194 accepted skills · 36 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=testing-qa&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -46,6 +46,7 @@ Skills for writing and running tests, browser automation, visual regression and 
 - [obra/superpowers](#obra--superpowers)
 - [openai/skills](#openai--skills)
 - [phuryn/pm-skills](#phuryn--pm-skills)
+- [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [testdino-hq/playwright-skill](#testdino-hq--playwright-skill)
 - [trailofbits/skills](#trailofbits--skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
@@ -437,6 +438,15 @@ Skills for writing and running tests, browser automation, visual regression and 
 [Repository](https://github.com/phuryn/pm-skills) · Publisher: [phuryn](https://github.com/phuryn) · [Suede listing](https://skills.suedeai.ai/directory/phuryn/pm-skills/)
 
 - **91/100 · A** · [test-scenarios](https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/test-scenarios/SKILL.md): Create comprehensive test scenarios from user stories with test objectives, starting conditions, user roles, step-by-step actions, and expected outcomes. [Suede](https://skills.suedeai.ai/directory/phuryn/pm-skills/#test-scenarios)
+
+<a id="realjaymes--marketingagentskills"></a>
+
+## realjaymes/marketingagentskills
+
+[Repository](https://github.com/realjaymes/marketingagentskills) · Publisher: [realjaymes](https://github.com/realjaymes) · [Suede listing](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/)
+
+- **94/100 · A** · [clay-gtm-outbound](https://github.com/realjaymes/marketingagentskills/blob/main/skills/clay-gtm-outbound/SKILL.md): Designs, audits and debugs Clay-powered go-to-market workflows: prospecting, signals, enrichment waterfalls, credit control, Functions, Audiences, Workflows, outbound email sequences and sequencer handoff. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#clay-gtm-outbound)
+- **94/100 · A** · [experimentation](https://github.com/realjaymes/marketingagentskills/blob/main/skills/experimentation/SKILL.md): Designs, prioritizes, executes, and reviews growth experiments using the ICEEE framework, structured hypothesis formation, A/B testing methodology, and statistical significance validation. [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#experimentation)
 
 <a id="testdino-hq--playwright-skill"></a>
 

@@ -79,7 +79,7 @@
     </header>
     <main id="main" tabindex="-1" class="shell">
       <div class="eyebrow">/suede-release-to-marketing &middot; Marketing &amp; growth</div>
-      <h1><span class="h1-task">Suede Release to Marketing Skills</span></h1>
+      <h1><span class="h1-task">Suede Release to Marketing Skills</span> Announce what went live this week, and only that.</h1>
       <p class="lead">Turn changes that users can actually access into accurate channel-ready drafts.</p>
       <p><a class="button" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-release-to-marketing">View skill folder</a> <a class="button secondary" href="../plugins.html">Install options</a></p>
       <section>
@@ -98,17 +98,17 @@
       <section aria-labelledby="related-skills-title">
         <h2 id="related-skills-title">Related skills</h2>
         <ul>
-          <li><a href="suede-launch-packaging.html">Suede Launch Packaging Skills</a>: Launch packaging that runs the exact install command from a clean temporary directory before anything is called live, and strips local-only paths.</li>
           <li><a href="suede-newsroom.html">Suede Newsroom Skills</a>: AI content pipeline of six roles with written contracts and one inspectable campaign record, so each asset carries its own argument, not a shorter draft.</li>
-          <li><a href="suede-ab-testing.html">Suede A/B Testing Skills</a>: A/B testing that fixes sample size, duration and the decision rule before launch, so no one calls a winner on day two. Includes an experiment backlog.</li>
-          <li><a href="suede-ad-creative.html">Suede Ad Creative Skills</a>: Ad creative written to each platform's limits: hooks, headlines and primary text, delivered as test-ready batches with a review page and a testing cadence.</li>
-          <li><a href="suede-ads.html">Suede Ads Skills</a>: Paid ads management that makes a kill-or-scale call on every ad against a break-even ceiling, plus campaign structure, audiences, bids and budget pacing.</li>
+          <li><a href="suede-media-transcript.html">Suede Media Transcript Skills</a>: Produce a timecoded transcript and usable captions from media you can access and use.</li>
+          <li><a href="suede-clip-to-guide.html">Suede Clip to Guide Skills</a>: Clip to guide: a short video scores 8 of 10 on the moment gate, then gets exact bridge copy to the long-form piece and a verified publishing sequence.</li>
+          <li><a href="suede-image.html">Suede Image Skills</a>: Marketing image creation through export sizing, compression and Open Graph previews, for hero graphics, social graphics and product mockups.</li>
+          <li><a href="suede-video.html">Suede Video Skills</a>: Marketing video pipeline: hook structure, pacing and a repurposing plan that turn one source into a run of cuts, with scripting, storyboarding and editing.</li>
         </ul>
       </section>
       <!-- related-skills:end -->
       <section class="install-block" aria-labelledby="install-block-title">
         <h2 id="install-block-title">Install this skill</h2>
-        <p class="install-lede">It ships inside the Suede Skills pack, so one install brings the whole pack and this skill with it. Claude Code takes two commands the first time and one after that; Codex installs the same pack natively.</p>
+        <p class="install-lede">It ships inside the Suede Skills pack, so one install brings the whole pack and this skill with it. Choose Claude Code or Codex. Copy both lines into your terminal for your first install.</p>
         <div class="install-term">
           <div class="install-term-bar">
             <span class="install-term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -117,17 +117,18 @@
           <div class="install-row">
             <div class="install-cmd">
               <span class="install-label">Claude Code</span>
-              <pre class="install-code"><span class="install-prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills
-<span class="install-prompt">$</span> /plugin install suede-skills@suede</pre>
+              <pre class="install-code"><span class="install-prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;
+  claude plugin install suede-skills@suede</pre>
             </div>
             <button class="install-copy" type="button" data-install-copy aria-label="Copy the Claude Code install commands">Copy</button>
           </div>
           <div class="install-row">
             <div class="install-cmd">
               <span class="install-label">Codex</span>
-              <pre class="install-code"><span class="install-prompt">$</span> codex plugin add suede-skills@suede-codex</pre>
+              <pre class="install-code"><span class="install-prompt">$</span> codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main
+<span class="install-prompt">$</span> codex plugin add suede-skills@suede-codex</pre>
             </div>
-            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Codex install command">Copy</button>
+            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Codex install commands">Copy</button>
           </div>
         </div>
         <p class="install-status" role="status" aria-live="polite" data-install-status></p>
@@ -137,9 +138,9 @@
     <section class="ship-strip" aria-label="Install the pack">
       <div class="shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
           <a href="../plugins.html">All install paths</a>
         </div>
       </div>
@@ -150,7 +151,7 @@
         <div class="footer-inner">
           <div class="footer-brand">
             <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" width="24" height="24" onerror="this.style.display='none'">
-            <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+            <span>Built by <strong>Jason Colapietro</strong> / Suede (Suede AI)</span>
           </div>
           <div class="footer-links">
             <a href="https://x.com/johnnysuede" target="_blank" rel="noopener">@johnnysuede</a>

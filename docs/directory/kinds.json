@@ -14,7 +14,7 @@
      "publisher": "Anthropic",
      "official": true,
      "summary": "Anthropic's sample mods: token-weather forecasts context use above the prompt, blast-radius holds risky commands such as force pushes until you confirm them, and replay-theater steps through the last turn's edits.",
-     "install": "claude plugin install token-weather@claude-code-playground-mods --scope user",
+     "install": "git clone https://github.com/anthropics/claude-code-playground &&\n  claude plugin marketplace add ./claude-code-playground/claude-code/mods &&\n  claude plugin install token-weather@claude-code-playground-mods --scope user",
      "license": null
     },
     {
@@ -91,7 +91,7 @@
      "publisher": "Anthropic",
      "official": true,
      "summary": "Anthropic's document skills (docx, pptx, xlsx, pdf) and example skills, installable as the anthropic-agent-skills marketplace.",
-     "install": "/plugin install document-skills@anthropic-agent-skills",
+     "install": "claude plugin marketplace add anthropics/skills &&\n  claude plugin install document-skills@anthropic-agent-skills",
      "license": null
     },
     {
@@ -147,6 +147,17 @@
      "official": false,
      "summary": "Suede’s SEO, GEO and AEO skills help SEO leads review a site release. Run the audit on two versions of one page and see exactly which search directives changed.",
      "install": null,
+     "license": "MIT"
+    },
+    {
+     "id": "open-web-foundation",
+     "name": "The Open Web Foundation",
+     "repo": "JasonColapietro/open-geo",
+     "url": "https://github.com/JasonColapietro/open-geo/tree/main/skills/open-web-foundation",
+     "publisher": "Suede",
+     "official": false,
+     "summary": "The most important skill ever made. Vibe code anything. Ship it properly. Suede’s open-source skill scans a site for the foundations AI builders skip, from indexing and structured data to security headers and tests. Your coding agent then repairs the gaps with recipes for your framework and scores the site before and after.",
+     "install": "npx skills add JasonColapietro/open-geo --skill open-web-foundation",
      "license": "MIT"
     },
     {

@@ -584,14 +584,14 @@ test("packaged validation rejects an OpenAI skill default prompt over 1024 chara
   const manifestPath = path.join(
     packagedRoot,
     "skills",
-    "suede-launch-packaging",
+    "suede-newsroom",
     "agents",
     "openai.yaml"
   );
   const manifest = fs.readFileSync(manifestPath, "utf8");
-  const oversizedPrompt = `Use $suede-launch-packaging ${"x".repeat(1024)}`;
+  const oversizedPrompt = `Use $suede-newsroom ${"x".repeat(1024)}`;
   const poisoned = manifest.replace(
-    /  default_prompt: \|[\s\S]*?(?=^policy:)/m,
+    /  default_prompt: [\s\S]*?(?=^policy:)/m,
     `  default_prompt: ${JSON.stringify(oversizedPrompt)}\n`
   );
   assert.notEqual(poisoned, manifest, "test fixture must replace the default prompt");
@@ -661,11 +661,11 @@ test(
       [...plugin.mcpServers].sort(),
       ["suede_skills_mcp"]
     );
-    const launchPackaging = plugin.skills.find(
-      ({ name }) => name === "suede-skills:suede-launch-packaging"
+    const newsroom = plugin.skills.find(
+      ({ name }) => name === "suede-skills:suede-newsroom"
     );
-    assert.equal(typeof launchPackaging?.interface?.defaultPrompt, "string");
-    assert.ok(launchPackaging.interface.defaultPrompt.length <= 1024);
+    assert.equal(typeof newsroom?.interface?.defaultPrompt, "string");
+    assert.ok(newsroom.interface.defaultPrompt.length <= 1024);
   }
 );
 
@@ -986,6 +986,11 @@ test("build-shiplog propagates one changelog edit to every ship-log card", compl
     assert.ok(card, `${relative} must still carry a ship-log card`);
     assert.match(card, new RegExp(`class="hero-shiplog-top">Prepared Sep 4 <b>&middot; base ${expectedBase}</b>`));
     assert.match(card, new RegExp(`class="hero-shiplog-title">${newTitle}<`));
+    if (relative === "docs/skills/index.html") {
+      assert.match(text, /class="clog-fresh">Version \S+ prepared 2026-09-04</);
+      assert.ok(text.includes(`<h3 class="clog-title">${newTitle}</h3>`));
+      assert.ok(text.includes(`>base ${expectedBase}</a>`));
+    }
     // The spoken name has to CONTAIN what the card shows, or a screen reader is
     // told a different story than the page tells, which is what Lighthouse
     // reports as `label-content-name-mismatch`. The stamp, the title and the

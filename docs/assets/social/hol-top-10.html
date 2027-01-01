@@ -1,0 +1,39 @@
+<!doctype html><meta charset="utf-8">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Fr;src:url(../fonts/fraunces-var.woff2);font-weight:100 900}
+@font-face{font-family:Fr;src:url(../fonts/fraunces-var-italic.woff2);font-weight:100 900;font-style:italic}
+@font-face{font-family:Ge;src:url(../fonts/geist-var-latin.woff2);font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#0c141a;color:#e8f3ee;font-family:Ge;position:relative}
+.glow{position:absolute;inset:0;background:radial-gradient(620px 560px at 650px 480px,#1c3a3a 0%,rgba(28,58,58,0) 100%)}
+.name{position:absolute;left:84px;top:76px;font-size:42px;font-weight:600;letter-spacing:-.01em}
+svg{position:absolute;left:0;top:0}
+.mark{position:absolute}
+h1{position:absolute;left:80px;top:890px;font-family:Fr;font-weight:700;font-size:97px;line-height:1.03;letter-spacing:-.022em;word-spacing:.05em}
+h1 em{color:#b4ff45;display:block}
+.sub{position:absolute;left:84px;right:84px;top:1122px;font-size:37px;line-height:1.35;color:#b9cdc8}
+.foot{position:absolute;left:84px;right:84px;top:1218px;border-top:2px solid #2c4246;padding-top:26px;font-size:37px;font-weight:600;color:#e8f3ee}
+</style><body><div class="glow"></div>
+<div class="name">Suede Skills</div>
+<svg width="1080" height="1350" fill="none" stroke-linecap="round"><defs>
+<linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="90" y1="200" x2="380" y2="830"><stop stop-color="#7fe6cf"/><stop offset="1" stop-color="#2f8f86"/></linearGradient>
+<linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="460" y1="830" x2="990" y2="200"><stop stop-color="#7fc62a"/><stop offset=".55" stop-color="#b4ff45"/><stop offset="1" stop-color="#7fe6cf"/></linearGradient>
+</defs><g id="one" stroke="url(#g1)"/><g id="zero" stroke="url(#g2)"/></svg>
+<img class="mark" src="../suede-ai-logo-transparent.png" alt="">
+<script>
+const N=11,W=120,SW=5.4,top0=212,bot=822,R=372;
+const a=.74,b=Math.sqrt(1-a*a),turn=Math.acos(-b),tn=Math.tan(turn/2),r0=W+10,T=top0-(r0*tn-r0),L=r0*tn+96;
+let s='';
+for(let i=0;i<N;i++){const d=i*W/(N-1),r=r0-d,cx=R-d,cy=T+d*(1+b)/a,t=r*tn;
+ const ex=R-L*a+d*b,ey=T+L*b+d*a;
+ s+=`<path stroke-width="${SW}" d="M${cx} ${bot}L${cx} ${cy+t}A${r} ${r} 0 0 0 ${cx-t*a} ${cy+t*b}L${ex} ${ey}"/>`}
+one.innerHTML=s;s='';
+const X=716,Y=(top0+bot)/2,rx=280,ry=(bot-top0)/2;
+for(let i=0;i<N;i++){const d=i*W/(N-1);s+=`<ellipse stroke-width="${SW}" cx="${X}" cy="${Y}" rx="${rx-d}" ry="${ry-d}"/>`}
+zero.innerHTML=s;
+const m=document.querySelector('.mark'),sz=352;m.style.cssText=`width:${sz}px;height:${sz}px;left:${X-sz/2}px;top:${Y-sz/2}px`;
+</script>
+<h1>HOL.org’s top 10<em>Codex plugins of 2026</em></h1>
+<div class="sub">Free, open-source skills for SEO and marketing.</div>
+<div class="foot">skills.suedeai.ai</div>

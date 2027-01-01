@@ -56,14 +56,19 @@ jobs:
         run: >-
           python3 -m pip install --require-hashes --only-binary=:all: -r .github/test-requirements.txt
 
-      - name: Guard copy-bank wording and clipboard parity
-        run: python3 -m unittest discover -s tests -p 'test_public_copy.py' -v
+      - name: Install practice workflow test dependencies
+        run: |
+          python3 -m pip install --only-binary=:all: aiohttp==3.14.4 duckdb==1.4.4
+          python3 tests/test_healthcare_skill_scripts.py LocalPractices.test_listing_reads_parquet_with_bound_values
 
       - name: Install locked dependencies
         run: npm ci --ignore-scripts
 
-      - name: Verify directory maker claims and publishing
-        run: node --test tests/test_maker*.mjs
+      - name: Warn about missing or duplicate test runners
+        run: python3 scripts/ci_test_coverage.py
+
+      - name: Check pack inventory, sitemap dates and changelog headroom
+        run: node scripts/pack-ship.mjs check
 
       - name: Validate and test the public pack
         run: npm run ci
@@ -117,6 +122,10 @@ jobs:
         run: npm run test:directory:browser
         env:
           DIRECTORY_SCREENSHOTS: ${{ runner.temp }}/directory-screenshots
+      - name: Verify the production Skills theme over HTTP
+        run: node scripts/pack-ship.mjs preview --all
+        env:
+          SUEDE_PREVIEW_DIR: ${{ runner.temp }}/directory-screenshots/pack
       - name: Verify SEO toolkit artwork on desktop and mobile
         run: npm run test:seo:browser
         env:

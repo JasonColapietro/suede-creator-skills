@@ -1,6 +1,6 @@
 # Suede Open GEO
 
-Audit a site change, inspect what AI answers cite, and plan improvements to search visibility. This pack selects 23 skills from the Suede Skills repository, following the published [Open GEO membership](https://github.com/JasonColapietro/open-geo/blob/12aad09c2cb6643d53ad4d67750527fc0da2271b/SOURCE.lock).
+Audit a site change, inspect what AI answers cite, and plan improvements to search visibility. This pack selects 22 skills from the Suede Skills repository, based on the original [Open GEO membership](https://github.com/JasonColapietro/open-geo/blob/12aad09c2cb6643d53ad4d67750527fc0da2271b/SOURCE.lock).
 
 [Install this pack](#install) · [Star Suede Skills on GitHub](https://github.com/JasonColapietro/suede-creator-skills)
 
@@ -16,7 +16,7 @@ npx --yes skills@1.9.1 add JasonColapietro/suede-creator-skills --agent codex -y
   --skill suede-copy --skill suede-site-alchemy --skill suede-free-tools \
   --skill suede-public-relations --skill suede-aso --skill suede-image \
   --skill suede-marketing-loops --skill suede-video --skill suede-social \
-  --skill suede-launch-packaging --skill suede-newsroom --skill suede-lead-magnets \
+  --skill suede-newsroom --skill suede-lead-magnets \
   --skill suede-product-marketing --skill suede-ship-copy
 ```
 

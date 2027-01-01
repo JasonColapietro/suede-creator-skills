@@ -34,9 +34,9 @@
   "keywords": "git worktree isolation, agent file ownership, parallel agents, S-Tier builder's book",
   "url": "https://skills.suedeai.ai/book/lanes-fleets-and-collisions.html",
   "position": 6,
-  "wordCount": 2228,
+  "wordCount": 2214,
   "datePublished": "2026-08-10",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-31",
   "inLanguage": "en",
   "isPartOf": {
     "@type": "Book",
@@ -50,9 +50,8 @@
   },
   "publisher": {
     "alternateName": [
-      "Suede Labs AI",
-      "Suede Labs",
-      "Suede AI"
+      "Suede AI",
+      "Suede Labs"
     ],
     "parentOrganization": {
       "@type": "Organization",
@@ -118,23 +117,23 @@
       <p class="eyebrow">Part II &middot; Chapter 5</p>
       <h1>Lanes, Fleets, and Collisions</h1>
       <p class="post-meta">Multi-agent work that is not theater: disjoint file ownership, isolated worktrees, atomic leases, and the measured cost of a fan-out that should have been one agent.</p>
-      <div class="book-meta"><span>2,228 words</span><span>10 min read</span><span><a href="./">S-Tier: contents</a></span></div>
+      <div class="book-meta"><span>2,214 words</span><span>10 min read</span><span><a href="./">S-Tier: contents</a></span></div>
 
       <p>Three agents, one repo, one afternoon. Agent A refactors the auth middleware. Agent B is told to "clean up the route handlers," which happens to include the file A is holding. Agent C runs a formatter across the tree. You come back to a branch that compiles, passes nothing, and contains two half-applied versions of the same idea. Nobody lied to you. Every agent did the work it was given.</p>
       <p>That is the failure mode of parallel agent work, and it is not exotic. It is the default outcome when the only coordination mechanism is that the tasks sounded different when you wrote them.</p>
       <h2 id="what-actually-breaks">What actually breaks</h2>
       <p>Four things, and they are boring, which is why they keep happening.</p>
-      <p><strong>Two agents editing the same file.</strong> The second write wins, or the merge produces a file that satisfies neither intent. The tell in a plan is the phrase "the lanes probably won't touch the same files." <code>suede-agent-teams</code> lists that sentence in its Red Flags section, with the correct response: probably is not a lane map.</p>
+      <p><strong>Two agents editing the same file.</strong> The second write wins, or the merge produces a file that satisfies neither intent. The tell in a plan is the phrase "the lanes probably won't touch the same files." The lane checklist flags that sentence in its Red Flags section, with the correct response: probably is not a lane map.</p>
       <p><strong>A stale mirror.</strong> Your local <code>main</code> is four days behind <code>origin/main</code>. An agent cuts a branch from it, builds cleanly against a version of the codebase that no longer exists, and opens a PR full of conflicts against code it never read. Nothing in the agent's transcript will reveal this. It fetched nothing, so it saw nothing wrong.</p>
-      <p><strong>Someone's uncommitted WIP, destroyed.</strong> A shared checkout usually has dirty files in it. An agent that runs a checkout, a stash, a reset, or a formatter across a dirty tree can remove work that exists nowhere else. This is the one irreversible item on the list. <code>suede-agent-teams</code> puts collision detection before any lane opens: run <code>git -C &lt;repo&gt; diff --name-only HEAD</code> for dirty files, <code>git -C &lt;repo&gt; status --short</code> for untracked ones, then flag a collision if any path appears in two lane scopes, or in the dirty list plus any lane scope.</p>
+      <p><strong>Someone's uncommitted WIP, destroyed.</strong> A shared checkout usually has dirty files in it. An agent that runs a checkout, a stash, a reset, or a formatter across a dirty tree can remove work that exists nowhere else. This is the one irreversible item on the list. The lane plan puts collision detection before any lane opens: run <code>git -C &lt;repo&gt; diff --name-only HEAD</code> for dirty files, <code>git -C &lt;repo&gt; status --short</code> for untracked ones, then flag a collision if any path appears in two lane scopes, or in the dirty list plus any lane scope.</p>
       <p><strong>Merged-looking branches that read as unmerged.</strong> Squash merges rewrite history. After a squash, <code>git log origin/main..HEAD</code> still shows your commits ahead and <code>git diff</code> still shows changed files, because the content landed under a different hash and <code>main</code> moved on. An agent doing cleanup by ancestry will conclude the branch is unmerged and either keep a dead worktree forever or, worse, "restore" work that is already live. <code>git cherry origin/main</code> answers the real question: a leading <code>-</code> means an equivalent patch is upstream.</p>
       <h2 id="the-fix-is-ownership-not-politeness">The fix is ownership, not politeness</h2>
       <p>Coordination between agents does not work by asking them to be careful. It works by making the collision impossible to express.</p>
-      <p>File ownership is the primitive. Every lane gets an explicit list of files it may touch, written before any builder starts, and no builder opens a file outside its list. When two lanes want the same file, <code>suede-agent-teams</code> gives you three resolutions and no fourth: independent changes get sequenced, with the second lane rebasing on the first lane's commit; overlapping changes get merged into one lane with one owner; a dirty file in a lane scope goes to the orchestrator, who either stashes and restores or makes that lane the only one allowed near it.</p>
+      <p>File ownership is the primitive. Every lane gets an explicit list of files it may touch, written before any builder starts, and no builder opens a file outside its list. When two lanes want the same file, the lane plan gives you three resolutions and no fourth: independent changes get sequenced, with the second lane rebasing on the first lane's commit; overlapping changes get merged into one lane with one owner; a dirty file in a lane scope goes to the orchestrator, who either stashes and restores or makes that lane the only one allowed near it.</p>
       <p>Notice what is missing. There is no "both lanes edit carefully" option. Splitting responsibility for a single file across two concurrent builders is not a coordination problem to solve, it is a thing you do not do.</p>
       <p>Isolated worktrees make ownership physical rather than advisory. A worktree per lane, cut from <code>origin/main</code> rather than from your local mirror, means an agent cannot reach another lane's files even by accident, and cannot touch your dirty main checkout at all. <code>suede-graph-flo-xr</code> treats a violation of this as a halt condition: it stops on a lane collision or on a file held by a live sibling worktree, and its own documentation says the fix is a re-plan, not a retry. An orchestrator that retries a collision is just rolling the dice again.</p>
-      <p>The third mechanism matters when the work is a queue rather than a plan. In the public contribution program that ships with <code>suede-agent-teams</code>, tasks come from repository issues, and the duplicate-work gate is an atomic lease taken before any worktree exists:</p>
-      <pre><code>node skills/suede-agent-teams/scripts/contribution-ledger.mjs claim \
+      <p>The third mechanism matters when the work is a queue rather than a plan. In the public contribution example, tasks come from repository issues, and the duplicate-work gate is an atomic lease taken before any worktree exists:</p>
+      <pre><code>node scripts/contribution-ledger.mjs claim \
   --ledger &lt;control-dir&gt;/contributions.json \
   --id &lt;task-id&gt; --worker &lt;lane-id&gt; --lease-minutes 45</code></pre>
       <p>Leases expire and return to the queue, long work heartbeats, abandoned work gets released. The ledger's lock has no force option. If a writer crashed, recovery requires the exact recorded token, a locally verifiable dead process, and a minimum stale age, because the alternative is two workers convinced they both own issue 123. Hard-linked ledgers fail closed, for the same reason: two names for one file can split an atomic rename into two divergent queues.</p>
@@ -150,7 +149,7 @@
       <h2 id="when-not-to-fan-out">When not to fan out</h2>
       <p>Fan-out has a fixed cost you pay before any work happens: decomposition, briefs, lane maps, collision detection, and a review pass over every output. That overhead is worth it only under specific conditions.</p>
       <p>Do not fan out judgment-dense work. The core principle in <code>suede-codex-fleet</code> is that Claude tokens buy judgment and Codex tokens buy volume. Clear spec plus high volume goes to the fleet. Fuzzy spec, or expensive-if-wrong, stays with the model doing the thinking. Ten landing page headlines where the whole difficulty is taste is not a fleet job, it is one writer with context.</p>
-      <p>Do not fan out one complex change across coupled files. If the files move together, they cannot be disjoint lanes, and forcing a split produces exactly the collision the lane map was supposed to prevent. That is the boundary between the two skills: <code>suede-agent-teams</code> coordinates multiple lanes on one complex change with gates and handoffs; the fleet exists for genuinely independent units. Anything with a shared manifest, a generated index, or a lockfile keeps one owner regardless of how many workers are running.</p>
+      <p>Do not fan out one complex change across coupled files. If the files move together, they cannot be disjoint lanes, and forcing a split produces exactly the collision the lane map was supposed to prevent. That is the boundary between the two approaches. A coordinator manages one complex change with gates and handoffs; the fleet exists for genuinely independent units. Anything with a shared manifest, a generated index, or a lockfile keeps one owner regardless of how many workers are running.</p>
       <p>Do not fan out under a handful of items. Three briefs, three spawns, and three review passes cost more of your attention than doing three things in sequence. The overhead is real and it is front-loaded.</p>
       <p>And do not fan out to feel productive. Twelve workers running is not twelve units of progress, it is twelve outputs you now have to read.</p>
       <h2 id="the-actual-test">The actual test</h2>
@@ -159,7 +158,7 @@
       <p>If no, if you cannot say what "good" looks like before the output arrives, you have not decomposed a job. You have distributed a vague feeling to twelve processes and committed yourself to reading whatever comes back. The volume will be impressive. The reviewer will be you, at midnight, deciding whether things look about right.</p>
       <p>Acceptance criteria are not paperwork. They are the only thing standing between a fleet and a very expensive way to generate material nobody will check.</p>
       <h2 id="the-stack-formally">The stack, formally</h2>
-      <p>Three of the skills this chapter and the last keep circling, <code>suede-graph-flo-xr</code>, <code>suede-agent-teams</code>, and <code>suede-workflow-skills</code>, ship as a named group: the Agentic Adderall Stack, sold with a straight face at <code>/cracked.html</code> on the docs site. The label is a joke. The contract underneath is not, and it is worth stating precisely because it demonstrates the pack's own discipline applied to itself.</p>
+      <p>Two skills, <code>suede-graph-flo-xr</code> and <code>suede-workflow-skills</code>, form the Agentic Adderall Stack, sold with a straight face at <code>/cracked.html</code> on the docs site. The label is a joke. The contract underneath is not, and it is worth stating precisely because it demonstrates the pack's own discipline applied to itself.</p>
       <p>In the catalog, a stack is a cross-cutting overlay, not a seventh specialty. The six specialties remain a strict partition — every skill carries exactly one, and the validator fails the build if the per-specialty counts stop summing to the pack size. A <code>stacks</code> entry references members by name across that partition, and it is held to the same drift rules as every count surface: each member must resolve to a real catalog skill, the claimed count must equal the membership, and the page selling the stack must list exactly its members, row for row, or CI goes red. The MCP server scopes the stack per profile, so a narrowed profile only advertises the members it can actually serve. Nothing about the branding is load-bearing; everything about the membership is checked.</p>
       <p>The two "formulations" are execution modes with different scheduling semantics. Instant release is one continuous pass: a single controller decomposes the outcome, fans every disjoint lane out at once, and the run has no intervals because nothing ever waits on a timer — work is event-driven off lane completion, adversarial refutation runs inside the pass rather than as a follow-up session, and the close is an evidence gate, not a summary. Its cost model is the one this chapter already priced: subagents inherit the session model unless told otherwise, and <code>suede-graph-flo-xr</code> states its exact light, standard, and deep ceilings of 55, 110, and 200 total calls before launch. It generates competing plans, scores and prunes them, refutes and improves the survivors, aggregates compatible lanes, and lets only the selected plan mutate. The fleet skill exists precisely so well-specified volume can leave the Anthropic meter. Extended release is the other scheduling regime: between passes, the Next move section of <code>suede-workflow-skills</code> scores candidate moves on goal fit, unblocking, evidence, urgency, and leverage, and emits the winner as a runnable prompt, so the idle state between runs is a queued next action instead of a blank prompt box.</p>
       <div class="panel move"><p class="move-label">The move</p>
@@ -174,20 +173,20 @@
     <section class="ship-strip" aria-label="Install the pack">
       <div class="ship-strip-shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
           <a href="../plugins.html">All install paths</a>
         </div>
       </div>
     </section>
     <footer>
       <div class="footer-shell">
-        <p class="footer-note">Suede Skills is a 81-skill, open-source pack for Claude Code and OpenAI Codex: outcome-bound orchestration, code review with an A-F ship grade, AI evals, design and copy, SEO/AEO/AI EO, iOS and Android app shipping, and a creator toolkit for music rights and release prep. Original work is MIT licensed; adapted components retain their upstream notices.</p>
+        <p class="footer-note">Suede Skills is a 87-skill, open-source pack for Claude Code and OpenAI Codex: outcome-bound orchestration, code review with an A-F ship grade, AI evals, design and copy, SEO/AEO/AI EO, iOS and Android app shipping, and a creator toolkit for music rights and release prep. Original work is MIT licensed; adapted components retain their upstream notices.</p>
         <div class="footer-inner">
           <div class="footer-brand">
             <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" width="24" height="24" onerror="this.style.display='none'">
-            <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+            <span>Built by <strong>Jason Colapietro</strong> / Suede (Suede AI)</span>
           </div>
           <div class="footer-links">
             <a href="https://x.com/johnnysuede" target="_blank" rel="noopener">@johnnysuede</a>

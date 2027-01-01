@@ -2,22 +2,22 @@
 
 By [Jason Colapietro](https://suedeai.ai/founder), Founder and CEO of Suede. Author of *Stake Your Claim*, *Proof as Infrastructure* and *The Human Authenticity Layer*, holder of the VoicePrint patent, and a builder of companies for two decades.
 
-Reviewed November 2, 2026.
+Reviewed December 30, 2026.
 
-**Short answer:** install [auteur](https://skills.suedeai.ai/directory/agiwhitelist/auteur/auteur/) from agiwhitelist/auteur (89/100) to design and build the page, [analytics](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/analytics/) from coreyhaines31/marketingskills (88/100) to set up conversion tracking before launch, and [impeccable](https://skills.suedeai.ai/directory/pbakaus/impeccable/impeccable/) from pbakaus/impeccable (86/100) to fix hierarchy, typography and UX copy. Add seo for search demand and a content brief, ui-design for a defect audit, and data-scientist to check the A/B test once traffic arrives. A landing page is a measurement problem as much as a design problem, and this stack covers both ends.
+**Short answer:** install [auteur](https://skills.suedeai.ai/directory/agiwhitelist/auteur/auteur/) from agiwhitelist/auteur ({{score:agiwhitelist/auteur/auteur}}/100) to design and build the page, [analytics](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/analytics/) from coreyhaines31/marketingskills ({{score:coreyhaines31/marketingskills/analytics}}/100) to set up conversion tracking before launch, and [impeccable](https://skills.suedeai.ai/directory/pbakaus/impeccable/impeccable/) from pbakaus/impeccable ({{score:pbakaus/impeccable/impeccable}}/100) to fix hierarchy, typography and UX copy. Add seo for search demand and a content brief, ui-design for a defect audit, and data-scientist to check the A/B test once traffic arrives. A landing page is a measurement problem as much as a design problem, and this stack covers both ends.
 
 ## The stack
 
-Six skills, in score order. Scores come from the directory snapshot of October 22, 2026, and install counts are the figures the Vercel Skills CLI published on November 2, 2026.
+Six skills, in score order. Scores come from the directory snapshot of {{snapshot}}, and install counts are the figures the Vercel Skills CLI published on November 2, 2026.
 
 | Skill | Repository | Score | What it does |
 | --- | --- | --- | --- |
-| [auteur](https://skills.suedeai.ai/directory/agiwhitelist/auteur/auteur/) | [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur) | 89/100 | Designs and builds complete web experiences, including landing pages and cinematic scroll-directed sites, as one consistent design system with generated assets. |
-| [analytics](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/analytics/) | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 88/100 | Sets up, improves and audits analytics tracking, including GA4, conversion and event tracking, UTM parameters and tag manager implementation. |
-| [seo](https://skills.suedeai.ai/directory/mblode/agent-skills/#seo) | [mblode/agent-skills](https://github.com/mblode/agent-skills) | 87/100 | Audits and fixes technical SEO, researches search demand, creates content briefs, and measures SEO, AEO and GEO performance. |
-| [impeccable](https://skills.suedeai.ai/directory/pbakaus/impeccable/impeccable/) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 86/100 | Guides frontend and native interface design through focused playbooks for hierarchy, typography, accessibility, responsive layouts, motion and UX copy. |
-| [data-scientist](https://skills.suedeai.ai/directory/tronghieu/agent-skills/data-scientist/) | [tronghieu/agent-skills](https://github.com/tronghieu/agent-skills) | 86/100 | Turns business questions into data analysis, validated models and decision-ready reports, including dataset profiling, A/B test checks and predictive modeling. |
-| [ui-design](https://skills.suedeai.ai/directory/mblode/agent-skills/ui-design/) | [mblode/agent-skills](https://github.com/mblode/agent-skills) | 84/100 | Designs and builds React, Next and Tailwind UI, audits visual and interaction defects, and stress-tests components with worst-case data. |
+| [auteur](https://skills.suedeai.ai/directory/agiwhitelist/auteur/auteur/) | [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur) | {{score:agiwhitelist/auteur/auteur}}/100 | Designs and builds complete web experiences, including landing pages and cinematic scroll-directed sites, as one consistent design system with generated assets. |
+| [data-scientist](https://skills.suedeai.ai/directory/tronghieu/agent-skills/data-scientist/) | [tronghieu/agent-skills](https://github.com/tronghieu/agent-skills) | {{score:tronghieu/agent-skills/data-scientist}}/100 | Turns business questions into data analysis, validated models and decision-ready reports, including dataset profiling, A/B test checks and predictive modeling. |
+| [analytics](https://skills.suedeai.ai/directory/coreyhaines31/marketingskills/analytics/) | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | {{score:coreyhaines31/marketingskills/analytics}}/100 | Sets up, improves and audits analytics tracking, including GA4, conversion and event tracking, UTM parameters and tag manager implementation. |
+| [seo](https://skills.suedeai.ai/directory/mblode/agent-skills/#seo) | [mblode/agent-skills](https://github.com/mblode/agent-skills) | {{score:mblode/agent-skills/seo}}/100 | Audits and fixes technical SEO, researches search demand, creates content briefs, and measures SEO, AEO and GEO performance. |
+| [impeccable](https://skills.suedeai.ai/directory/pbakaus/impeccable/impeccable/) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | {{score:pbakaus/impeccable/impeccable}}/100 | Guides frontend and native interface design through focused playbooks for hierarchy, typography, accessibility, responsive layouts, motion and UX copy. |
+| [ui-design](https://skills.suedeai.ai/directory/mblode/agent-skills/ui-design/) | [mblode/agent-skills](https://github.com/mblode/agent-skills) | {{score:mblode/agent-skills/ui-design}}/100 | Designs and builds React, Next and Tailwind UI, audits visual and interaction defects, and stress-tests components with worst-case data. |
 
 ## How to use it
 
@@ -59,4 +59,4 @@ Yes. All six use the [Agent Skills](https://agentskills.io/) format, so the same
 
 ### Which one should I install first if I only install one?
 
-auteur, because it produces the page and it is the highest-scoring pick here at 89/100. impeccable is the most installed of the six, with about 379,000 installs recorded by the Vercel Skills CLI, and it is the one I would add second: a built page with a weak hierarchy still loses the visitor. analytics, at about 88,000 installs, is the one to add before you buy traffic.
+auteur, because it produces the page and it is the highest-scoring pick here at {{top:agiwhitelist/auteur/auteur}}/100. impeccable is the most installed of the six, with about 379,000 installs recorded by the Vercel Skills CLI, and it is the one I would add second: a built page with a weak hierarchy still loses the visitor. analytics, at about 88,000 installs, is the one to add before you buy traffic.

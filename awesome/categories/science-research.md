@@ -6,7 +6,7 @@
 
 Skills for scientific and academic work: bioinformatics, chemistry, materials, literature search and research statistics. They give an agent the domain procedures and library knowledge a lab or research team would otherwise explain in every prompt.
 
-**210 accepted skills · 8 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**211 accepted skills · 9 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **83–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=science-research&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -22,6 +22,7 @@ Skills for scientific and academic work: bioinformatics, chemistry, materials, l
 - [K-Dense-AI/claude-scientific-skills](#k-dense-ai--claude-scientific-skills)
 - [NVIDIA/skills](#nvidia--skills)
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
+- [samber/cc-skills](#samber--cc-skills)
 - [trailofbits/skills](#trailofbits--skills)
 
 </details>
@@ -283,6 +284,14 @@ Skills for scientific and academic work: bioinformatics, chemistry, materials, l
 - **86/100 · B** · [ml-paper-writing](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/20-ml-paper-writing/ml-paper-writing/SKILL.md): Write publication-ready ML/AI papers for NeurIPS, ICML, ICLR, ACL, AAAI, COLM. [Suede](https://skills.suedeai.ai/directory/orchestra-research/ai-research-skills/#ml-paper-writing)
 - **83/100 · B** · [ara-compiler](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/22-agent-native-research-artifact/compiler/SKILL.md): Compiles any research input — PDF papers, GitHub repositories, experiment logs, code directories, or raw notes — into a complete Agent-Native Research Artifact (ARA) with cognitive layer (claims, concepts, heuristics), physical layer… [Suede](https://skills.suedeai.ai/directory/orchestra-research/ai-research-skills/#ara-compiler)
 - **83/100 · B** · [autoresearch](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/0-autoresearch-skill/SKILL.md): Orchestrates end-to-end autonomous AI research projects using a two-loop architecture. [Suede](https://skills.suedeai.ai/directory/orchestra-research/ai-research-skills/#autoresearch)
+
+<a id="samber--cc-skills"></a>
+
+## samber/cc-skills
+
+[Repository](https://github.com/samber/cc-skills) · Publisher: [samber](https://github.com/samber) · [Suede listing](https://skills.suedeai.ai/directory/samber/cc-skills/)
+
+- **90/100 · A** · [deep-research](https://github.com/samber/cc-skills/blob/main/skills/deep-research/SKILL.md): Deep research on any topic — broad parallel web searches, multi-source validation, confidence tracking, and a cited Markdown report. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#deep-research)
 
 <a id="trailofbits--skills"></a>
 

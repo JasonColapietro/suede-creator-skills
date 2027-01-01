@@ -7,6 +7,7 @@ no build step and see exactly what a release would ship.
 
 import contextlib
 import io
+import json
 import os
 import re
 import shutil
@@ -59,6 +60,12 @@ class ListAndShowTests(unittest.TestCase):
             self.assertGreater(len(row.split(None, 1)), 1, f"no summary on: {row}")
         self.assertIn(f"{len(SKILL_NAMES)} skills.", out)
 
+    def test_list_prints_the_catalog_line_for_each_skill(self):
+        _, out, _ = run("list")
+        shown = dict(row.split(None, 1) for row in out.splitlines() if row.split(" ")[0] in SKILL_NAMES)
+        catalog = json.loads((ROOT / "mcp" / "catalog.json").read_text(encoding="utf-8"))
+        self.assertEqual(shown, {skill["name"]: skill["line"] for skill in catalog["skills"]})
+
     def test_list_filters_by_specialty_key_or_label(self):
         catalog = repo_bundle().catalog()
         expected = sorted(s["name"] for s in catalog["skills"] if s["specialty"] == "found")
@@ -66,7 +73,7 @@ class ListAndShowTests(unittest.TestCase):
             with self.subTest(specialty=value):
                 code, out, _ = run("list", "--specialty", value)
                 self.assertEqual(code, 0)
-                listed = [line.split()[0] for line in out.splitlines() if line.startswith(("suede-", "johnny-"))]
+                listed = [line.split()[0] for line in out.splitlines() if line.split(" ")[0] in SKILL_NAMES]
                 self.assertEqual(listed, expected)
 
     def test_list_exits_quietly_when_the_reader_closes_the_pipe(self):

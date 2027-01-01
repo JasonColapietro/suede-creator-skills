@@ -6,6 +6,8 @@ Last activity: 2026-10-28. The initial audit in PR #297 used web search only and
 
 Ground truth on the audit date, from the 2026-10-22 snapshot in [skills.json](skills.json): 3,868 scored skills from 161 repositories in 16 categories; 1,765 skills score 80–99; scores run 53–95 with a median of 79; grades A 184, B 1,581, C 1,379, D 724; 3,762 skills (97.3%) carry an open license; 739 skills with a full page of their own, which is where the "before you install" panel appears; 6 featured projects; 4 guides; the free Skill AI-visibility check at `/check/`. Figures here are not maintained by the validator and go stale at the next refresh; the ready-to-send copy in [PUBLICITY.md](PUBLICITY.md) keeps a count-free variant for that reason.
 
+For the installable pack, see [plugin distribution and the OpenAI submission process](plugin-distribution.md).
+
 ## Refresh 2026-12-19
 
 Checked from the cloud session; nothing was sent.

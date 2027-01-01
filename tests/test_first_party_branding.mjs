@@ -1,5 +1,8 @@
+import './test_openai_plugin.mjs';
 import './test_visibility_scope.mjs';
+import './test_pack_ship.mjs';
 import './test_founder_recognition.mjs';
+import './test_creator_site_schema.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -144,6 +147,7 @@ test('all active first-party sources, catalog entries, and public titles share t
     const fm = load(source.match(/^---\n([\s\S]*?)\n---/)[1]);
     assert.equal(fm.name, skill.name);
     if (skill.name === 'suede-graph-flo-xr') assert.equal(fm.metadata['display-name'], 'Suede Graph Flo XR');
+    else if (skill.name === 'open-web-foundation') assert.equal(fm.metadata['display-name'], 'The Open Web Foundation by Suede');
     else assert.match(fm.metadata['display-name'], /^Suede(?! AI\b| Labs\b)(?: .+)? Skills$/);
     assert.equal(skill.displayName, fm.metadata['display-name']);
     assert.equal(skill.description, fm.description);

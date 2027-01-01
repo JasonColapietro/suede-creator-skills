@@ -268,5 +268,29 @@
     "height": 627,
     "smallWidth": 440,
     "smallHeight": 440
+  },
+  "platinum-seo-engine": {
+    "width": 880,
+    "height": 880,
+    "smallWidth": 440,
+    "smallHeight": 440
+  },
+  "cc-skills": {
+    "width": 880,
+    "height": 880,
+    "smallWidth": 440,
+    "smallHeight": 440
+  },
+  "openhop": {
+    "width": 880,
+    "height": 880,
+    "smallWidth": 440,
+    "smallHeight": 440
+  },
+  "bm-skills": {
+    "width": 880,
+    "height": 880,
+    "smallWidth": 440,
+    "smallHeight": 440
   }
 }

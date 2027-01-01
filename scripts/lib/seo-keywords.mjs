@@ -50,6 +50,13 @@ export const SEO_KEYWORDS = {
     "claude code plugin",
     "Suede Skills",
   ],
+  "marketing.html": [
+    "claude marketing skills",
+    "claude skills for marketing",
+    "claude code marketing skills",
+    "marketing skills for claude",
+    "Suede Skills",
+  ],
   "copy.html": [
     "launch copy bank",
     "CTA copy",
@@ -260,15 +267,6 @@ export const SEO_KEYWORDS = {
     "android app development with ai",
     "Suede Skills",
   ],
-  "skills/site-to-ios-app.html": [
-    "site to ios app",
-    "convert a website to an ios app",
-    "convert website to ios app",
-    "app store guideline 4.2",
-    "capacitor ios app",
-    "swiftui",
-    "Suede Skills",
-  ],
   "skills/suede-ab-testing.html": [
     "a/b testing",
     "a/b test sample size",
@@ -290,13 +288,6 @@ export const SEO_KEYWORDS = {
     "negative keywords",
     "ad budget pacing",
     "break-even roas",
-    "Suede Skills",
-  ],
-  "skills/suede-agent-teams.html": [
-    "agent teams",
-    "agent quality gates",
-    "rollback plan",
-    "feature flags",
     "Suede Skills",
   ],
   "skills/suede-ai-eval.html": [
@@ -357,14 +348,6 @@ export const SEO_KEYWORDS = {
     "fan engagement",
     "Suede Skills",
   ],
-  "skills/suede-churn-prevention.html": [
-    "churn prevention",
-    "dunning emails",
-    "failed payment recovery",
-    "cancel flow",
-    "subscription retention",
-    "Suede Skills",
-  ],
   "skills/suede-ci-gate.html": [
     "ci gate",
     "ci merge gate",
@@ -387,11 +370,11 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-code.html": [
-    "code",
+    "code review",
+    "claude code review skill",
     "code review and ship grade",
     "ai code review",
     "A-F code grade",
-    "code ship grade",
     "findings-only review",
     "OWASP review",
     "deploy readiness",
@@ -457,6 +440,49 @@ export const SEO_KEYWORDS = {
     "read-only interface analysis",
     "Suede Skills",
   ],
+  "skills/suede-pack-ship.html": [
+    "pack ship",
+    "skill registration",
+    "directory inventory",
+    "changelog",
+    "production preview",
+    "Suede Skills",
+  ],
+  "skills/suede-upskill.html": [
+    "upskill skills",
+    "repeated corrections",
+    "agent skills",
+    "CI failures",
+    "automation opportunities",
+    "project history",
+    "Suede Skills",
+  ],
+  "skills/suede-design-guides.html": [
+    "design guides",
+    "spacing scale",
+    "layout grid",
+    "responsive breakpoints",
+    "Material 3 spacing",
+    "Carbon grid",
+    "Suede Skills",
+  ],
+  "skills/suede-animation-tools.html": [
+    "animation tools",
+    "UI animation library",
+    "Motion vs Anime.js",
+    "Lottie player",
+    "reduced motion",
+    "CSS animation",
+    "Suede Skills",
+  ],
+  "skills/suede-unslop-ui.html": [
+    "unslop UI",
+    "AI-generated UI",
+    "vibe-coded interface cleanup",
+    "UI declutter",
+    "interface design rules",
+    "Suede Skills",
+  ],
   "skills/suede-copy.html": [
     "copy",
     "conversion copy",
@@ -489,7 +515,9 @@ export const SEO_KEYWORDS = {
     "visual QA",
   ],
   "skills/suede-deslop.html": [
-    "slop stop",
+    "ai humanizer",
+    "claude humanizer skill",
+    "deslop skill",
     "ai writing cleanup",
     "remove ai writing patterns",
     "ai prose cleanup",
@@ -545,14 +573,6 @@ export const SEO_KEYWORDS = {
     "collab proposal",
     "Suede Skills",
   ],
-  "skills/suede-launch-packaging.html": [
-    "launch packaging",
-    "install verification",
-    "README launch",
-    "MCP setup",
-    "public release QA",
-    "Suede Skills",
-  ],
   "skills/suede-lead-magnets.html": [
     "lead magnet",
     "lead magnets",
@@ -575,6 +595,15 @@ export const SEO_KEYWORDS = {
     "ad fatigue",
     "ranking drop alerts",
     "marketing operations",
+    "Suede Skills",
+  ],
+  "skills/suede-gtm-roadmap.html": [
+    "GTM roadmap",
+    "go to market roadmap",
+    "go to market strategy",
+    "marketing channel order",
+    "which marketing channel first",
+    "small business marketing",
     "Suede Skills",
   ],
   "skills/suede-marketing-plan.html": [
@@ -855,3 +884,10 @@ export function keywordsContent(page) {
   const list = keywordsFor(page);
   return list ? list.join(", ") : null;
 }
+
+Object.assign(SEO_KEYWORDS, { "skills/suede-patient-reviews.html": ["patient reviews skills", "healthcare content strategy", "patient review analysis", "medical practice SEO", "Suede Skills"] });
+
+Object.assign(SEO_KEYWORDS, { "skills/suede-rea-healthcare.html": ["rea healthcare skills", "healthcare SEO", "reverse engineer healthcare SEO", "medical SEO", "clinical content review", "AI search healthcare", "Suede Skills"] });
+
+Object.assign(SEO_KEYWORDS, { "skills/suede-rea-practice.html": ["rea practice skills", "local practice SEO", "dental SEO", "medical practice marketing", "healthcare local SEO", "online booking", "Suede Skills"] });
+Object.assign(SEO_KEYWORDS, { "skills/open-web-foundation.html": ["open web foundation", "vibe coding SEO", "vibe coded website audit", "production ready website", "technical SEO", "website security headers", "Suede Skills"] });

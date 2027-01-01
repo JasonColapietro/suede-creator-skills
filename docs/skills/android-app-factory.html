@@ -39,9 +39,8 @@
     "name": "Suede",
     "url": "https://suedeai.ai",
     "alternateName": [
-      "Suede Labs AI",
-      "Suede Labs",
-      "Suede AI"
+      "Suede AI",
+      "Suede Labs"
     ],
     "parentOrganization": {
       "@type": "Organization",
@@ -121,7 +120,7 @@
       </nav>
     </header>
     <main id="main" tabindex="-1" class="shell">
-      <div class="eyebrow">/android-app-factory &middot; iOS &amp; Android app shipping; the public Play Store counterpart to site-to-ios-app</div>
+      <div class="eyebrow">/android-app-factory &middot; Android app development and Play Store delivery</div>
       <h1><span class="h1-task">Suede Android App Factory Skills</span> One prompt to a signed Android build. It will not press publish.</h1>
       <p class="lead">Give it a product idea or a target keyword and it runs the native pipeline: Kotlin and Jetpack Compose scaffolding, a working core loop before any polish, Play Billing, the Data Safety disclosure, signing, and the Play Console release. Every rollout starts on a testing track, internal or closed, and stops for your confirmation. Nothing reaches production on its own.</p>
       <p><a class="button" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/android-app-factory">View skill folder</a> <a class="button secondary" href="../plugins.html">Install options</a></p>
@@ -178,7 +177,7 @@ cp -R /tmp/suede-creator-skills/skills/android-app-factory .claude/skills/</code
             <li>The user wants to plan, build, or ship a native Android app from an idea, keyword, or existing spec.</li>
             <li>The user asks something like "build an Android app for X" or "get this ready for the Play Store."</li>
             <li>Preparing a Play Store listing, screenshots, Data Safety disclosure, or a signed release build.</li>
-            <li>NOT for iOS work; use <a href="site-to-ios-app.html">site-to-ios-app</a> for converting an existing site into an iOS app.</li>
+            <li>Use a separate iOS build process for Apple devices.</li>
             <li>NOT for reviewing or grading an existing app's code; use <a href="suede-code.html">suede-code</a> instead of building something new.</li>
           </ul>
         </article>
@@ -191,11 +190,11 @@ cp -R /tmp/suede-creator-skills/skills/android-app-factory .claude/skills/</code
 
       <section class="panel">
         <h2>Related skills</h2>
-        <p>Pairs with <a href="./site-to-ios-app.html">site-to-ios-app</a>, the public iOS counterpart that wraps an existing site instead of scaffolding a new native app. Both end in the same discipline every lane in this pack shares: no release without an explicit ship gate and an owner's confirmation.</p>
+        <p>Use <a href="suede-play-release.html">Suede Play Release Skills</a> to prepare a staged Play Store rollout.</p>
       </section>
       <section class="install-block" aria-labelledby="install-block-title">
         <h2 id="install-block-title">Install this skill</h2>
-        <p class="install-lede">It ships inside the Suede Skills pack, so one install brings the whole pack and this skill with it. Claude Code takes two commands the first time and one after that; Codex installs the same pack natively.</p>
+        <p class="install-lede">It ships inside the Suede Skills pack, so one install brings the whole pack and this skill with it. Choose Claude Code or Codex. Copy both lines into your terminal for your first install.</p>
         <div class="install-term">
           <div class="install-term-bar">
             <span class="install-term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -204,17 +203,18 @@ cp -R /tmp/suede-creator-skills/skills/android-app-factory .claude/skills/</code
           <div class="install-row">
             <div class="install-cmd">
               <span class="install-label">Claude Code</span>
-              <pre class="install-code"><span class="install-prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills
-<span class="install-prompt">$</span> /plugin install suede-skills@suede</pre>
+              <pre class="install-code"><span class="install-prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;
+  claude plugin install suede-skills@suede</pre>
             </div>
             <button class="install-copy" type="button" data-install-copy aria-label="Copy the Claude Code install commands">Copy</button>
           </div>
           <div class="install-row">
             <div class="install-cmd">
               <span class="install-label">Codex</span>
-              <pre class="install-code"><span class="install-prompt">$</span> codex plugin add suede-skills@suede-codex</pre>
+              <pre class="install-code"><span class="install-prompt">$</span> codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main
+<span class="install-prompt">$</span> codex plugin add suede-skills@suede-codex</pre>
             </div>
-            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Codex install command">Copy</button>
+            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Codex install commands">Copy</button>
           </div>
         </div>
         <p class="install-status" role="status" aria-live="polite" data-install-status></p>
@@ -224,9 +224,9 @@ cp -R /tmp/suede-creator-skills/skills/android-app-factory .claude/skills/</code
     <section class="ship-strip" aria-label="Install the pack">
       <div class="shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
           <a href="../plugins.html">All install paths</a>
         </div>
       </div>
@@ -237,7 +237,7 @@ cp -R /tmp/suede-creator-skills/skills/android-app-factory .claude/skills/</code
         <div class="footer-inner">
           <div class="footer-brand">
             <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" width="24" height="24" onerror="this.style.display='none'">
-            <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+            <span>Built by <strong>Jason Colapietro</strong> / Suede (Suede AI)</span>
           </div>
           <div class="footer-links">
             <a href="https://x.com/johnnysuede" target="_blank" rel="noopener">@johnnysuede</a>

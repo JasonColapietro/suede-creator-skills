@@ -1,7 +1,89 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-27",
   "applications": [
+    {
+      "issue": 587,
+      "applicant": "remtion",
+      "repo": "remtion/agent-universe-mcp",
+      "scope_version": "0875e0ecad7a2182ae1dfd99797cf58f13d12f9535a04e4cd8ca6cb77d0c388f",
+      "kind": "skill",
+      "scope": [
+        "agent-universe"
+      ],
+      "applied_at": "2026-12-20T20:43:10Z",
+      "issue_state": "open"
+    },
+    {
+      "issue": 586,
+      "applicant": "designdetails-io",
+      "repo": "designdetails-io/design-details-skill",
+      "scope_version": "d0448ea75a3f52a263ec5b0da270daa62d76fc97788e93ee722d5c7ba274c82a",
+      "kind": "skill",
+      "scope": [
+        "design-details"
+      ],
+      "applied_at": "2026-12-20T11:29:35Z",
+      "issue_state": "open"
+    },
+    {
+      "issue": 578,
+      "applicant": "jeffreymooiweer",
+      "repo": "jeffreymooiweer/account-cleanup-skill",
+      "scope_version": "c1cb54eff8532d96e525205e97414da3dd3858432a0478e237a9c2eb7d3de304",
+      "kind": "skill",
+      "scope": [
+        "account-cleanup"
+      ],
+      "applied_at": "2026-12-19T23:46:43Z",
+      "issue_state": "open"
+    },
+    {
+      "issue": 577,
+      "applicant": "realjaymes",
+      "repo": "realjaymes/marketingagentskills",
+      "scope_version": "64d3cc86a6be13c621eb80f892bf2c200bf31dd01b8d3f76bbbc68a1ff600000",
+      "kind": "skill",
+      "scope": "all",
+      "applied_at": "2026-12-19T21:59:32Z",
+      "issue_state": "open"
+    },
+    {
+      "issue": 570,
+      "applicant": "cherry-nft",
+      "repo": "cherry-nft/shuffle-social-calendar",
+      "scope_version": "2fad66c48c4ddce46848e7ef3ce2fa065b85315f58b9fe10f38e4ad632bfe1de",
+      "kind": "skill",
+      "scope": [
+        "shuffle-social-calendar"
+      ],
+      "applied_at": "2026-12-18T01:08:57Z",
+      "issue_state": "open"
+    },
+    {
+      "issue": 567,
+      "applicant": "thijnperd",
+      "repo": "thijnperd/zerg-it",
+      "scope_version": "d77c69c11a0302ea764d6f4b6839f31e379a8e5e79a09000557a4d937bba59c7",
+      "kind": "skill",
+      "scope": [
+        "zerg-it"
+      ],
+      "applied_at": "2026-12-17T00:22:54Z",
+      "issue_state": "closed"
+    },
+    {
+      "issue": 566,
+      "applicant": "pnetcloud",
+      "repo": "Mary4Beauty/mary4beauty-skills",
+      "scope_version": "6d1e368889e98712bf1a3db331ba5c06f8d9141b9a1ed045331694c9fd6ba4b6",
+      "kind": "skill",
+      "scope": [
+        "mary4beauty"
+      ],
+      "applied_at": "2026-12-16T21:00:13Z",
+      "issue_state": "open"
+    },
     {
       "issue": 553,
       "applicant": "pili-code",
@@ -35,7 +117,7 @@
       "kind": "skill",
       "scope": "all",
       "applied_at": "2026-12-12T14:21:54Z",
-      "issue_state": "open"
+      "issue_state": "closed"
     },
     {
       "issue": 537,

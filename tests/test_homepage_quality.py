@@ -35,13 +35,13 @@ class HomepageQualityTests(unittest.TestCase):
         self.assertNotIn("<path", mark_group.group(1))
 
     def test_social_renderer_locks_approved_mark_hash(self):
-        renderer = (ROOT / "scripts/render-social-card.py").read_text()
+        renderer = (ROOT / "scripts/render-social-card.mjs").read_text()
         self.assertIn(
             "83a7ee0317e4debe2e7b076c20ba067feb76a587f9e829dc6310ae4be4b44dfa",
             renderer,
         )
         self.assertIn(
-            'APPROVED_MARK = ROOT / "docs/assets/suede-ai-logo-transparent.png"',
+            'const logo = "suede-ai-logo-transparent.png";',
             renderer,
         )
 

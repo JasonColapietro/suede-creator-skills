@@ -1,5 +1,5 @@
 // The skills-only upload for the OpenAI plugin directory, and the Claude
-// directory icon. See scripts/build-openai-plugin.mjs and DISTRIBUTION.md.
+// directory icon. See scripts/build-openai-plugin.mjs and directory/plugin-distribution.md.
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -54,4 +54,26 @@ test("the Claude plugin manifest names a square icon of 512 to 2048 px under 2 M
   assert.equal(width, height);
   assert.ok(width >= 512 && width <= 2048, `icon is ${width}px`);
   assert.ok(bytes.length < 2 * 1024 * 1024);
+});
+
+test("the public subtitle fits the directory and rejects overlong replacements", () => {
+  const manifest = buildManifest(codex);
+  assert.ok(manifest.interface.shortDescription.length <= 30);
+  manifest.interface.shortDescription = "a".repeat(31);
+  assert.ok(verifyManifest(manifest).some(p => p.includes("shortDescription")));
+});
+
+test("rejects invalid YAML, empty instructions and oversized skill descriptions", () => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), "suede-invalid-"));
+  try {
+    const target = path.join(temp, "package");
+    stage(target);
+    const file = path.join(target, "skills", "suede-seo-audit", "SKILL.md");
+    for (const [description, body] of [["[invalid", "Audit"], ["short", ""], ["x".repeat(1025), "Audit"]]) {
+      fs.writeFileSync(file, `---\nname: suede-seo-audit\ndescription: ${description}\n---\n${body}`);
+      assert.ok(verifyStage(target).some(p => p.includes("suede-seo-audit")));
+    }
+  } finally {
+    fs.rmSync(temp, { recursive: true, force: true });
+  }
 });

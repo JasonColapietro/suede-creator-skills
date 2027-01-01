@@ -12,7 +12,8 @@ describing the work in the words its description was written to catch.
 | Skill | Use it when |
 |---|---|
 | `suede-graph-flo-xr` | A multi-file repo change needs competing plans searched, scored, pruned, refuted, improved, and aggregated before only one selected plan mutates; light/standard/deep stop at 55/110/200 calls and production stays read-only |
-| `suede-agent-teams` | Complex work needs coordinated lanes with file ownership, collision checks, rollback plans, and an evidence-backed handoff |
+| `suede-upskill` | Find repeated agent corrections in one project and rank skills, hooks or tests that could prevent them |
+| `suede-pack-ship` | Rebuild a Suede skill change, verify the directory inventory and check the current site design |
 | `suede-workflow-skills` | You want the umbrella that loads the pack, or you are stalled and want one scored next move with a runnable prompt, not a menu |
 
 These three are also indexed together in the catalog as the Agentic Adderall
@@ -46,6 +47,9 @@ match, and the page must list exactly these three.
 | `suede-design` | You want a read-only whole-flow or UI diff review, or an authorized design build using existing brand, tokens, hierarchy, accessibility and rendered visual QA |
 | `suede-component-lab` | You need a dev-only workbench importing real components with synthetic states, stress fixtures and live variants, isolated from production data and routes |
 | `suede-interface-explain` | You want to understand an existing interface mechanism through a read-only explanation tied to source locations and observed behavior |
+| `suede-design-guides` | A layout is cramped or misaligned and the project has no spacing, grid or breakpoint rules: pick one official guide, build to its numbers, measure the render |
+| `suede-unslop-ui` | A screen looks generated and you want the ten common tells found and fixed: decoration, filler text, needless badges, nested modals, layout shift and staged loading |
+| `suede-animation-tools` | An interface needs motion and you want the smallest tool for each effect, with its license, download size and reduced-motion behavior checked |
 | `suede-copy` | You want the full writing lane: conversion and SEO copy, sections, email, microcopy, headlines, variants, persuasion, anti-slop gate, copy score |
 | `suede-ship-copy` | One high-stakes public surface has to be true, and you want research lenses, a claim audit, and a publish-readiness gate |
 | `suede-deslop` | Prose is finished and about to go public, and it still sounds generated |
@@ -72,6 +76,10 @@ match, and the page must list exactly these three.
 | `suede-seo-proof-kb` | Track the source, permission, and expiry behind every published statement. |
 | `suede-search-titles` | Use Search Console and live page evidence to test better search titles. |
 | `suede-organic-gap-research` | Find organic content and editorial backlink gaps that are worth pursuing. |
+| `suede-patient-reviews` | You want public app reviews in a healthcare specialty sorted into patient concerns, with a cited page brief for each |
+| `suede-rea-healthcare` | You want to know how a healthcare site earns search and AI visibility, with a count behind every move in the playbook |
+| `suede-rea-practice` | You want to compare how dental, chiropractic, medspa, physical therapy or dermatology practices in one area get found and booked |
+| `open-web-foundation` | You want an AI-built site scanned for missing production foundations, repaired in its own framework and scored before and after |
 | `suede-internal-linking` | Find orphaned pages and add useful contextual links without turning navigation into clutter. |
 | `suede-domain-migration` | Plan a domain move with a verified redirect map and rollback triggers. |
 | `suede-free-tools` | You want engineering-as-marketing: calculators, graders, generators, scored and scoped |
@@ -81,8 +89,6 @@ match, and the page must list exactly these three.
 
 | Skill | Use it when |
 |---|---|
-| `suede-launch-packaging` | Finished work needs a README, docs, install commands, proof links, QA, and release copy |
-| `site-to-ios-app` | A website, PWA, dashboard, or marketplace should become an App Store app, past the 4.2 wrapper gate |
 | `android-app-factory` | You want a native Kotlin and Compose app taken from idea to a signed staged Play rollout |
 | `suede-play-release` | You are uploading or promoting an Android build and want proof of what production is actually serving |
 | `suede-aso` | You need store keyword fields, titles, subtitles, descriptions, screenshots, and competitor listings |
@@ -100,16 +106,17 @@ Acquisition and outbound: `suede-ads`, `suede-ad-creative`, `suede-cold-email`,
 `suede-referrals`, `suede-influencer-outreach`.
 
 Monetization: `suede-pricing`, `suede-offers` (persuasion mechanics included),
-`suede-paywalls`, `suede-onboarding` (signup included), `suede-churn-prevention`,
+`suede-paywalls`, `suede-onboarding` (signup included),
 `suede-emails`.
 
 Measurement and operations: `suede-analytics`, `suede-attribution`,
 `suede-ab-testing`, `suede-revops`, `suede-sales-enablement`,
-`suede-marketing-plan` (tactic shortlists included), `suede-marketing-loops`,
+`suede-gtm-roadmap` (which channel to add next), `suede-marketing-plan`
+(tactic shortlists included), `suede-marketing-loops`,
 `suede-marketing-council`, `suede-product-marketing`, `suede-customer-research`,
 `suede-competitor-profiling`, `suede-reverse-engineer-anyone`.
 
-Thirty-eight skills in the pack, most of them listed here, are adapted from MIT-licensed
+Thirty-seven skills in the pack, most of them listed here, are adapted from MIT-licensed
 source material, and `suede-influencer-outreach` adapts an MIT-licensed skill from
 partnerships-skills. The copyright and license notices are in `NOTICE.md`.
 

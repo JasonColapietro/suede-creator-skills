@@ -134,3 +134,5 @@ The catalog at `/skills/` shares the [directory design system](directory/DESIGN.
 Each colored tile represents one skill in the pack. Colors group the six specialties. Each legend link leads to its matching section. Without JavaScript, the static specialty chart and all skill links remain available.
 
 The catalog links to Open GEO and REA as installable selections in `packs/`. Each selection points to the same Suede Skills GitHub repository for stars. The directory's collection of third-party repositories is available through the Directory navigation link.
+
+Every skill page shares that design: the masthead, `docs/assets/skills-theme.css` and the colored grid with the skill's own tile marked. `scripts/build-vercel.mjs` adds them when the site is built and stops the build if any skill in `skills/` would publish without them. Preview a page from the built site in `dist/out/`, never from `docs/`, where it still shows the older gold and serif styles.

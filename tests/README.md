@@ -27,10 +27,10 @@ Files that currently host imports:
 | Host file | Runs in | Imports tests for |
 | --- | --- | --- |
 | `test_directory_seo.mjs` | `test:directory` | directory page templates, browse pages, applications, Q&A pages, kind bar, rebuild, publisher routes, repository utility, workflow builder and recommender, publisher profiles, compact listings and saved comparisons |
-| `test_directory_site.mjs` | `test:directory` | agents catalog, ungraded agents, share pages |
+| `test_directory_site.mjs` | `test:directory` | directory maker claims, publishing and alerts, agents catalog, ungraded agents, share pages |
 | `test_directory_reports.mjs` | `test:directory` | editorial ratings, GoVisit publisher intake and the dataset receipt chain |
 | `test_featured_projects.mjs` | `test:directory` | featured projects, application acceptances, SEO Skill Bench |
-| `test_first_party_branding.mjs` | `npm test` | founder recognition, visibility scope |
+| `test_first_party_branding.mjs` | `npm test` | founder recognition, visibility scope, skills-site structured data and blog images |
 | `test_directory_browser.mjs` | `test:directory:browser` (a separate CI job, not `npm test`) | Playwright checks, from the `*_browser.mjs` and `*_client.mjs` helpers |
 
 Python tests (`tests/test_*.py`) need no wiring: `npm run test:python` discovers every file matching
@@ -38,12 +38,21 @@ that pattern.
 
 ## Checking that a file runs
 
+Run `python3 scripts/ci_test_coverage.py` with the CI parser dependencies installed.
+It warns about top-level `tests/test_*.mjs` and `tests/test_*.py` files with zero or
+multiple runners. It follows the pack workflow's npm scripts, Node entry points,
+literal local imports, browser helpers and Python discovery patterns. An individual
+Python smoke method is separate from a full-file run. Each Node entry has its own
+import cache. If the workflow adopts a different runner or dynamic paths, extend
+the checker and its fixtures to recognize them. Warnings are advisory.
+
 ```bash
 grep -n "test_example.mjs" package.json .github/workflows/*.yml tests/*.mjs
 ```
 
 A file that appears nowhere in that output runs in neither `npm test` nor CI, unless a pattern picks
-it up: CI runs `tests/test_maker*.mjs` by glob, and `npm run test:python` discovers `tests/test_*.py`.
+it up: `npm run test:python` discovers `tests/test_*.py`. A new `tests/test_maker*.mjs` file needs an
+import like any other; a test in `test_directory_site.mjs` fails until it has one.
 
 ## When a new npm script is unavoidable
 

@@ -1,6 +1,10 @@
 {
   "_comment": "Skill pages under docs/skills/ whose skill left the public pack. scripts/build-retired-skill-pages.mjs writes each one as a noindex redirect stub to its successor (null target means the /skills/ catalog). Keep entries forever: search engines and old links still request these URLs.",
   "pages": {
+    "site-to-ios-app": { "target": null, "reason": "was retired from the public pack" },
+    "suede-agent-teams": { "target": null, "reason": "was retired from the public pack" },
+    "suede-churn-prevention": { "target": null, "reason": "was retired from the public pack" },
+    "suede-launch-packaging": { "target": null, "reason": "was retired from the public pack" },
     "suede-ship": { "target": "suede-graph-flo-xr", "reason": "was renamed to" },
     "suede-codex-fleet": { "target": null, "reason": "was retired from the public pack" },
     "suede-full-send": { "target": null, "reason": "was retired from the public pack" },

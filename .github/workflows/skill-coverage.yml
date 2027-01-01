@@ -1,0 +1,49 @@
+name: Skill scan coverage
+on:
+  # Generated directory reports can push the first skill past GitHub's
+  # 3,000-file path filter. Always run on PRs and on the landed revision.
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: skill-coverage-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Check out the published 0.20.4 comparison tree
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          ref: 05b5b1a10ae544d9f7e5c7091c89405b3c69263d
+          path: comparison
+          sparse-checkout: |
+            skills
+            mcp
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install HOL's locked Cisco runtime and scanner adapter
+        run: |
+          python -m venv "$RUNNER_TEMP/scan"
+          source "$RUNNER_TEMP/scan/bin/activate"
+          curl -fsSL https://raw.githubusercontent.com/hashgraph-online/hol-guard/724e8a7dea9ce7f8ee9f05111e7b82ce42772e13/action/scanner-cisco-runtime-requirements.txt -o "$RUNNER_TEMP/runtime.txt"
+          python -m pip install --only-binary=:all: --require-hashes --no-deps -r "$RUNNER_TEMP/runtime.txt"
+          python -m pip install --no-deps --only-binary=:all: hol-guard==3.64.0a42
+      - name: Require a complete Cisco report for the whole catalog
+        run: |
+          git -C comparison rev-parse HEAD
+          git rev-parse HEAD
+          "$RUNNER_TEMP/scan/bin/python" -I scripts/check-skill-coverage.py comparison

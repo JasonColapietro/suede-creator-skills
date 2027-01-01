@@ -39,9 +39,8 @@
     "name": "Suede",
     "url": "https://suedeai.ai",
     "alternateName": [
-      "Suede Labs AI",
-      "Suede Labs",
-      "Suede AI"
+      "Suede AI",
+      "Suede Labs"
     ],
     "parentOrganization": {
       "@type": "Organization",
@@ -187,6 +186,7 @@ cp -R /tmp/suede-creator-skills/skills/suede-design .claude/skills/</code></pre>
       <section class="panel">
         <h2>Use references deliberately</h2>
         <p>An optional visual kit can guide an explicitly selected direction. Record its source and reuse rights, then translate its useful principles through the product's existing brand. Keep approved marks, protected assets and factual claims intact.</p>
+        <p>When a project has no spacing, grid or breakpoint rules yet, the skill picks one lead from six official design guides: Apple Human Interface Guidelines, Material 3, Fluent 2, Carbon, Atlassian and Ant Design. It maps that guide's numbers onto your tokens, records the choice, and measures edges and gaps after each render.</p>
         <p>Inspect local components before considering a third-party source. Review the actual source, license and proposed dependency change before adoption. Availability in a registry alone does not establish suitability.</p>
       </section>
 
@@ -202,12 +202,17 @@ cp -R /tmp/suede-creator-skills/skills/suede-design .claude/skills/</code></pre>
       </section>
 
       <section class="panel">
+        <h2>Starting without a design system</h2>
+        <p>If the product has no tokens or component rules yet, build those first. The <a href="https://suedeai.directory/nextlevelbuilder/ui-ux-pro-max-skill/">ui-ux-pro-max skills</a> include a design-system skill for three-layer tokens, spacing and type scales and component specs, which this skill can then review against.</p>
+      </section>
+
+      <section class="panel">
         <h2>Related skills</h2>
         <p><a href="suede-component-lab.html">Suede Component Lab Skills</a> builds state workbenches. <a href="suede-interface-explain.html">Suede Interface Explain Skills</a> explains mechanisms. <a href="suede-copy.html">Suede Copy Skills</a> handles copy without layout. <a href="suede-visibility-grader.html">Suede Visibility Grader Skills</a> grades public-page findability and promotion readiness.</p>
       </section>
       <section class="install-block" aria-labelledby="install-block-title">
         <h2 id="install-block-title">Install this skill</h2>
-        <p class="install-lede">It ships inside the Suede Skills pack, so one install brings the whole pack and this skill with it. Claude Code takes two commands the first time and one after that; Codex installs the same pack natively.</p>
+        <p class="install-lede">It ships inside the Suede Skills pack, so one install brings the whole pack and this skill with it. Choose Claude Code or Codex. Copy both lines into your terminal for your first install.</p>
         <div class="install-term">
           <div class="install-term-bar">
             <span class="install-term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -216,17 +221,18 @@ cp -R /tmp/suede-creator-skills/skills/suede-design .claude/skills/</code></pre>
           <div class="install-row">
             <div class="install-cmd">
               <span class="install-label">Claude Code</span>
-              <pre class="install-code"><span class="install-prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills
-<span class="install-prompt">$</span> /plugin install suede-skills@suede</pre>
+              <pre class="install-code"><span class="install-prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;
+  claude plugin install suede-skills@suede</pre>
             </div>
             <button class="install-copy" type="button" data-install-copy aria-label="Copy the Claude Code install commands">Copy</button>
           </div>
           <div class="install-row">
             <div class="install-cmd">
               <span class="install-label">Codex</span>
-              <pre class="install-code"><span class="install-prompt">$</span> codex plugin add suede-skills@suede-codex</pre>
+              <pre class="install-code"><span class="install-prompt">$</span> codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main
+<span class="install-prompt">$</span> codex plugin add suede-skills@suede-codex</pre>
             </div>
-            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Codex install command">Copy</button>
+            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Codex install commands">Copy</button>
           </div>
         </div>
         <p class="install-status" role="status" aria-live="polite" data-install-status></p>
@@ -236,9 +242,9 @@ cp -R /tmp/suede-creator-skills/skills/suede-design .claude/skills/</code></pre>
     <section class="ship-strip" aria-label="Install the pack">
       <div class="shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
           <a href="../plugins.html">All install paths</a>
         </div>
       </div>
@@ -249,7 +255,7 @@ cp -R /tmp/suede-creator-skills/skills/suede-design .claude/skills/</code></pre>
         <div class="footer-inner">
           <div class="footer-brand">
             <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" width="24" height="24" onerror="this.style.display='none'">
-            <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+            <span>Built by <strong>Jason Colapietro</strong> / Suede (Suede AI)</span>
           </div>
           <div class="footer-links">
             <a href="https://x.com/johnnysuede" target="_blank" rel="noopener">@johnnysuede</a>

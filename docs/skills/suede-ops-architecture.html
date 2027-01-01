@@ -39,9 +39,8 @@
     "name": "Suede",
     "url": "https://suedeai.ai",
     "alternateName": [
-      "Suede Labs AI",
-      "Suede Labs",
-      "Suede AI"
+      "Suede AI",
+      "Suede Labs"
     ],
     "parentOrganization": {
       "@type": "Organization",
@@ -152,14 +151,14 @@
           <li><a href="suede-ops-assessment.html">Suede Operations Assessment Skills</a>: Operations assessment that interviews the people doing the work, inventories every silo, prices each bottleneck and ranks opportunities by annual value.</li>
           <li><a href="suede-customer-research.html">Suede Customer Research Skills</a>: Customer research that ranks themes by frequency times intensity from your interviews, transcripts and tickets, or from mined reviews, with a quote bank.</li>
           <li><a href="suede-graph-flo-xr.html">Suede Graph Flo XR</a>: Compare designs, build one, and prove the result with independent QA. Choose Light, Standard, or Deep.</li>
-          <li><a href="suede-agent-teams.html">Suede Agent Teams Skills</a>: Agent teams that split complex changes into coordinated lanes with WIP collision detection, RFC mode, rollback trees and a handoff that needs evidence.</li>
           <li><a href="suede-revops.html">Suede Revenue Operations Skills</a>: RevOps that writes down what qualified means first, then builds lead scoring, routing rules and pipeline stages from that definition, with CRM hygiene.</li>
+          <li><a href="suede-ai-eval.html">Suede Eval Skills</a>: AI evals built from a one-paragraph AI-SPEC: mapped failure modes, a severity-scored rubric, pass and fail cases, acceptance gates a release can fail on.</li>
         </ul>
       </section>
       <!-- related-skills:end -->
       <section class="install-block" aria-labelledby="install-block-title">
         <h2 id="install-block-title">Install this skill</h2>
-        <p class="install-lede">It ships inside the Suede Skills pack, so one install brings the whole pack and this skill with it. Claude Code takes two commands the first time and one after that; Codex installs the same pack natively.</p>
+        <p class="install-lede">It ships inside the Suede Skills pack, so one install brings the whole pack and this skill with it. Choose Claude Code or Codex. Copy both lines into your terminal for your first install.</p>
         <div class="install-term">
           <div class="install-term-bar">
             <span class="install-term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -168,17 +167,18 @@
           <div class="install-row">
             <div class="install-cmd">
               <span class="install-label">Claude Code</span>
-              <pre class="install-code"><span class="install-prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills
-<span class="install-prompt">$</span> /plugin install suede-skills@suede</pre>
+              <pre class="install-code"><span class="install-prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp;
+  claude plugin install suede-skills@suede</pre>
             </div>
             <button class="install-copy" type="button" data-install-copy aria-label="Copy the Claude Code install commands">Copy</button>
           </div>
           <div class="install-row">
             <div class="install-cmd">
               <span class="install-label">Codex</span>
-              <pre class="install-code"><span class="install-prompt">$</span> codex plugin add suede-skills@suede-codex</pre>
+              <pre class="install-code"><span class="install-prompt">$</span> codex plugin marketplace add JasonColapietro/suede-creator-skills --ref main
+<span class="install-prompt">$</span> codex plugin add suede-skills@suede-codex</pre>
             </div>
-            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Codex install command">Copy</button>
+            <button class="install-copy" type="button" data-install-copy aria-label="Copy the Codex install commands">Copy</button>
           </div>
         </div>
         <p class="install-status" role="status" aria-live="polite" data-install-status></p>
@@ -188,9 +188,9 @@
     <section class="ship-strip" aria-label="Install the pack">
       <div class="shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
           <a href="../plugins.html">All install paths</a>
         </div>
       </div>
@@ -201,7 +201,7 @@
         <div class="footer-inner">
           <div class="footer-brand">
             <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" width="24" height="24" onerror="this.style.display='none'">
-            <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+            <span>Built by <strong>Jason Colapietro</strong> / Suede (Suede AI)</span>
           </div>
           <div class="footer-links">
             <a href="https://x.com/johnnysuede" target="_blank" rel="noopener">@johnnysuede</a>

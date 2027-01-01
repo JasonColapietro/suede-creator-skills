@@ -17,15 +17,15 @@ The [Suede Awesome Everything catalog](../awesome/README.md) is the GitHub Markd
 | `applications.json` | Sanitized public GitHub applications: source issue, requested repository/scope, submission date and issue state; public applicant handles, no private contacts | `node scripts/directory/sync-applications.mjs` |
 | `application-decisions.json` | Explicit links from an application issue to its reviewed feature/member entry or standalone review; independent of GitHub issue state | Reviewed by hand or by an agent |
 | `inclusions.json` | Repositories (`owner/repo`) added from accepted listing requests, with optional per-repository skill-name allowlists; read on the next refresh even when no curated list cites them | Hand-written |
-| `source-routes.json` | Checked publisher moves, discontinued folders, documented replacements and unreachable repositories for specific reviewed commits | Manual source checks |
+| `source-routes.json` | Checked publisher moves, discontinued folders, documented replacements, unreachable repositories and license changes for specific reviewed commits | Manual source checks |
 | `editorial/task-choices.json` | Task examples and links between similar listings with a source URL pinned to the reviewed commit | Editorial review |
-| `notes.json` | Publisher install routes for restricted-license skills, and required service setup for other skills, shown in the installation section with a link to the source | Hand-written |
+| `notes.json` | Publisher install routes, and required service setup, shown in the installation section with a link to the source | Hand-written |
 | `exclusions.json` | Repositories (`owner/repo`) and skills (`owner/repo/skill-name`) kept out of the directory, each with a recorded reason: author removal requests, and skills whose text trips the pack's public-source guards (`npm run validate` names the file) | Hand-written |
 | `listed-since.json` | Ledger of the snapshot date that first listed each skill, keyed by skill id. It feeds the "Listed since" row on skill pages and the `/new/` page | `scripts/build-directory.mjs`, which adds new skills at the snapshot date and drops skills that left the dataset |
 | `installs.json` | Snapshot of install counts from skills.sh, keyed by `owner/repo/skill`: the all-time count and, where skills.sh publishes one, the weekly series, with the fetch date and source URL. It feeds the most-installed and rising boards, the Installs row on skill pages, the `installs` sort in search and the Top 100 install chart. Every surface that shows a count names skills.sh and the date | `scripts/directory/installs.mjs` |
 | `kinds.json` | The non-skill kinds (`/plugins/`, `/grok/`, `/mcp-servers/`, `/rules/`): docs links, install commands, sections of entries with verified repositories, and an FAQ. Entries are listed, not graded | Hand-written |
 | `editorial/best-claude-skills.md` | Generated, not hand-written: `scripts/build-directory.mjs` rewrites it from `skills.json` on every build, using `scripts/directory/best-claude-skills.mjs` (`pages.json` names it as the guide's `generator`). Edit the generator, not this file | `scripts/build-directory.mjs` |
-| `editorial/stacks.json`, `editorial/stacks/*.md` | Jason's recommended stacks at `/stacks/`: one article per task. Each entry names the Suede skill that covers the task above the article; the article body recommends third-party skills only, and the build refuses a body that names Suede | Hand-written |
+| `editorial/stacks.json`, `editorial/stacks/*.md` | Jason's recommended stacks at `/stacks/`: one article per task. Each entry names the Suede skill that covers the task above the article; the article body recommends third-party skills only, and the build refuses a body that names Suede. Scores are tokens such as `{{score:owner/repo/skill}}`, which the build fills from the published listings; it refuses a typed score and a "highest score" that no longer holds. `scripts/directory/editorial.mjs` lists the tokens | Hand-written, with scores filled in by the build |
 
 [DESIGN.md](DESIGN.md) describes the directory's own design system (palette, type, the generated focal graphics) and the font licenses.
 
@@ -46,6 +46,13 @@ Recheck the publisher when refreshing an assessment. Check multi-line commands
 in `editorial/stacks/` as well as the generated listings, collection downloads
 and search index. Run `node --test tests/test_publisher_routes.mjs` after
 rebuilding the directory.
+
+When a publisher changes a license after the review, read each skill's license
+file and the commit that changed it, then add `relicensed` to the repository's
+entry with the skills, the new license, the change date, the commit and the
+date you checked. Listings then state the current license with both dates. The
+score and `skills.json` stay as reviewed, and the entry stops applying when the
+repository is assessed again.
 
 ## Featured publication order
 
@@ -148,6 +155,8 @@ The build writes these pages beside the category directories:
 - `/api/`: every file the directory publishes (`search-index.json`, `installs.json`, `kinds.json`, per-skill `report.json`, badges, feeds) with its shape and refresh cadence.
 - `/saved/`: the reader's save list. It lives in the browser's local storage, needs no account, and never leaves the browser.
 - `/feed.xml`: an RSS feed of new listings for readers who follow the directory.
+
+Every ranked list for a job follows one rule (`scripts/directory/named-first.mjs`): skills whose name or title matches the job come first, then the other matches, and each group keeps its score order and tie-break. A name match that starts partway through a word ("arize" in `summarize`) counts only when the skill's summary matches the job too. The rule covers a topic page's summary, meta description, FAQ and tile, the task shortlists and their `llms.txt` lines. A topic page that carries a shortlist takes its summary from it, so one page names one leader. The full table on a topic page keeps its own order: full pages first, then by name. Alternatives pages, category pages, cost lanes, capability pages and `/top/` stay in score order. The rule never looks at the publisher, and Suede's own skills stay out of every ranked list.
 
 When editing `topics.json`, run `node scripts/directory/topics-count.mjs`. It prints every topic's match count and whether it publishes. Give it a topic id to list that topic's matches with the reason each one matched, or `--unmatched` to list the skills no published topic claims.
 

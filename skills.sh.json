@@ -6,12 +6,13 @@
       "title": "Orchestration & routing",
       "description": "Ship: Get the change built, reviewed, and merged.",
       "skills": [
-        "suede-agent-teams",
         "suede-graph-flo-xr",
         "suede-ops-architecture",
         "suede-ops-assessment",
         "suede-ship-copy",
-        "suede-workflow-skills"
+        "suede-workflow-skills",
+        "suede-upskill",
+        "suede-pack-ship"
       ]
     },
     {
@@ -30,7 +31,6 @@
       "description": "Ship: Get the change built, reviewed, and merged.",
       "skills": [
         "android-app-factory",
-        "site-to-ios-app",
         "suede-app-rea",
         "suede-play-release"
       ]
@@ -43,7 +43,10 @@
         "suede-copy",
         "suede-design",
         "suede-deslop",
-        "suede-interface-explain"
+        "suede-interface-explain",
+        "suede-unslop-ui",
+        "suede-design-guides",
+        "suede-animation-tools"
       ]
     },
     {
@@ -74,7 +77,11 @@
         "suede-search-titles",
         "suede-seo-proof-kb",
         "suede-seo-sprint",
-        "suede-serp-research"
+        "suede-serp-research",
+        "suede-patient-reviews",
+        "suede-rea-healthcare",
+        "suede-rea-practice",
+        "open-web-foundation"
       ]
     },
     {
@@ -123,8 +130,6 @@
       "title": "Money & funnel",
       "description": "Revenue & retention: Convert the attention, then keep what it earned.",
       "skills": [
-        "suede-churn-prevention",
-        "suede-launch-packaging",
         "suede-offers",
         "suede-onboarding",
         "suede-paywalls",
@@ -150,6 +155,7 @@
         "suede-competitor-profiling",
         "suede-competitors",
         "suede-customer-research",
+        "suede-gtm-roadmap",
         "suede-marketing-council",
         "suede-marketing-loops",
         "suede-marketing-plan",

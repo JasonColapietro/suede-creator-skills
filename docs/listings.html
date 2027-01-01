@@ -27,7 +27,7 @@
         "name": "Suede Skills listings: directories, registries and lists",
         "description": "Every directory, registry and curated list that carries Suede Skills: skills.sh, SkillsMP, the official MCP Registry, npm, PyPI, MCP Market and more. 36 listings.",
         "url": "https://skills.suedeai.ai/listings.html",
-        "dateModified": "2026-12-19",
+        "dateModified": "2026-12-30",
         "isPartOf": {
           "@id": "https://skills.suedeai.ai/#website"
         },
@@ -44,6 +44,7 @@
           "sameAs": [
             "https://www.skills.sh/jasoncolapietro/suede-creator-skills",
             "https://skillsmp.com/creators/jasoncolapietro/suede-creator-skills",
+            "https://hol.org/registry/plugins/suede%2Fsuede-skills",
             "https://skillsllm.com/skill/suede-creator-skills",
             "https://awesomeclaudeplugins.com/JasonColapietro/suede-creator-skills",
             "https://pypi.org/project/suede-creator-skills/",
@@ -56,6 +57,7 @@
     <link rel="preload" href="assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/site.css">
     <link rel="stylesheet" href="assets/prose.css">
+    <link rel="stylesheet" href="assets/recognition.css">
 </head>
   <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -86,11 +88,20 @@
       </nav>
     </header>
     <main id="main" tabindex="-1" class="shell">
-      <p class="eyebrow">Listings &middot; Updated December 19, 2026</p>
+      <p class="eyebrow">Listings &middot; Updated December 30, 2026</p>
       <h1>Where to find Suede Skills</h1>
       <p class="post-meta">36 third-party pages carry the pack.</p>
 
       <p class="lead">Suede Skills is listed in the skill directories that grade and count installs, the official MCP Registry, npm and PyPI, the community awesome lists, and the open-source trackers. Pick the directory you already use, or install from <a href="plugins.html">GitHub</a> or <a href="plugins.html#python">PyPI</a>.</p>
+
+      <section class="hol-recognition" aria-labelledby="hol-title">
+        <img src="assets/social/hol-top-10.webp" width="720" height="900" alt="Large number 10 with the Suede S logo inside the zero, above the words HOL.org’s top 10 Codex plugins of 2026" loading="lazy" decoding="async">
+        <div>
+          <h2 id="hol-title">Suede Skills made HOL’s top 10 Codex plugins of 2026</h2>
+          <p>HOL looked at the 583 Codex plugins in its catalog and picked ten. Suede is #10, chosen for search visibility. The pack is free and open source.</p>
+          <a href="https://hol.org/blog/best-codex-plugins-2026" target="_blank" rel="noopener">Read HOL’s list <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
 
       <section id="directories" aria-labelledby="directories-heading">
         <h2 id="directories-heading">Skill directories and registries</h2>
@@ -98,6 +109,7 @@
         <ul>
         <li><a href="https://www.skills.sh/jasoncolapietro/suede-creator-skills" rel="noopener">skills.sh</a>: Pack page on the Vercel skills directory, grouped by lane</li>
         <li><a href="https://skillsmp.com/creators/jasoncolapietro/suede-creator-skills" rel="noopener">SkillsMP</a>: Pack page with every skill collected</li>
+        <li><a href="https://hol.org/registry/plugins/suede%2Fsuede-skills" rel="noopener">HOL Plugin Registry</a>: Claude Code and Codex install steps, scanned revision and findings</li>
         <li><a href="https://skillsllm.com/skill/suede-creator-skills" rel="noopener">SkillsLLM</a>: Verified pack listing</li>
         <li><a href="https://www.skillsdirectory.com/authors/jasoncolapietro" rel="noopener">Skills Directory</a>: Author page with a graded page for each skill</li>
         <li><a href="https://claudskills.com/author/jasoncolapietro/" rel="noopener">ClaudSkills</a>: Author page in the ClaudSkills registry</li>
@@ -143,9 +155,8 @@
         <li><a href="https://github.com/GetBindu/awesome-claude-code-and-skills" rel="noopener">GetBindu/awesome-claude-code-and-skills</a>: Comprehensive skill collections</li>
         <li><a href="https://github.com/BehiSecc/awesome-claude-skills" rel="noopener">BehiSecc/awesome-claude-skills</a>: Development and code tools</li>
         <li><a href="https://github.com/karanb192/awesome-claude-skills" rel="noopener">karanb192/awesome-claude-skills</a>: Skill collections</li>
+        <li><a href="https://github.com/hashgraph-online/awesome-codex-plugins" rel="noopener">hashgraph-online/awesome-codex-plugins</a>: Development and workflow</li>
         <li><a href="https://github.com/hashgraph-online/awesome-ai-plugins" rel="noopener">hashgraph-online/awesome-ai-plugins</a>: Development and workflow</li>
-        <li><a href="https://github.com/hashgraph-online/awesome-codex-plugins" rel="noopener">hashgraph-online/awesome-codex-plugins</a>: Codex plugins, development and workflow</li>
-        <li><a href="https://github.com/heilcheng/awesome-agent-skills" rel="noopener">heilcheng/awesome-agent-skills</a>: Skill collections</li>
         <li><a href="https://github.com/gmh5225/awesome-skills" rel="noopener">gmh5225/awesome-skills</a>: Skill collections</li>
         <li><a href="https://github.com/JackyST0/awesome-agent-skills" rel="noopener">JackyST0/awesome-agent-skills</a>: Skills collections</li>
         <li><a href="https://github.com/Chat2AnyLLM/awesome-claude-skills" rel="noopener">Chat2AnyLLM/awesome-claude-skills</a>: Source catalog</li>
@@ -170,9 +181,9 @@
     <section class="ship-strip" aria-label="Install the pack">
       <div class="ship-strip-shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
           <a href="plugins.html">All install paths</a>
         </div>
       </div>
@@ -183,7 +194,7 @@
         <div class="footer-inner">
           <div class="footer-brand">
             <img src="assets/suede-ai-logo-transparent.webp" alt="Suede" onerror="this.style.display='none'">
-            <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+            <span>Built by <strong>Jason Colapietro</strong> / Suede (Suede AI)</span>
           </div>
           <div class="footer-links">
             <a href="https://x.com/johnnysuede" target="_blank" rel="noopener">@johnnysuede</a>

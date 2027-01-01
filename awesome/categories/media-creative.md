@@ -6,7 +6,7 @@
 
 Skills for making and editing media: video production, image generation and editing, music, audio, diagrams and generative art. They pair an agent with the prompts, tools and file formats each medium needs.
 
-**240 accepted skills · 41 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**242 accepted skills · 42 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **80–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=media-creative&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -49,6 +49,7 @@ Skills for making and editing media: video production, image generation and edit
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
 - [Orkas-AI/Orkas-VideoStudio](#orkas-ai--orkas-videostudio)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
+- [realjaymes/marketingagentskills](#realjaymes--marketingagentskills)
 - [renezander030/capcut-cli](#renezander030--capcut-cli)
 - [replicate/skills](#replicate--skills)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
@@ -519,6 +520,15 @@ Skills for making and editing media: video production, image generation and edit
 [Repository](https://github.com/product-on-purpose/pm-skills) · Publisher: [product-on-purpose](https://github.com/product-on-purpose) · [Suede listing](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/)
 
 - **85/100 · B** · [utility-mermaid-diagrams](https://github.com/product-on-purpose/pm-skills/blob/main/skills/utility-mermaid-diagrams/SKILL.md): Teaches PMs to create syntactically valid mermaid diagrams by selecting the right diagram type for their communication need, following syntax validity rules, and validating before shipping. [Suede](https://skills.suedeai.ai/directory/product-on-purpose/pm-skills/#utility-mermaid-diagrams)
+
+<a id="realjaymes--marketingagentskills"></a>
+
+## realjaymes/marketingagentskills
+
+[Repository](https://github.com/realjaymes/marketingagentskills) · Publisher: [realjaymes](https://github.com/realjaymes) · [Suede listing](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/)
+
+- **94/100 · A** · [ai-content-generation](https://github.com/realjaymes/marketingagentskills/blob/main/skills/ai-content-generation/SKILL.md): When the user wants to create AI-generated video or image content: a faceless influencer or persona, an AI clone or talking head, AI ad creative and AI UGC, a faceless YouTube channel, a product or launch video with motion graphics… [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#ai-content-generation)
+- **85/100 · B** · [remotion](https://github.com/realjaymes/marketingagentskills/blob/main/skills/remotion/SKILL.md): Remotion video creation in React - dynamic concept catalog for video briefs, cold audience optimization, and technical best practices [Suede](https://skills.suedeai.ai/directory/realjaymes/marketingagentskills/#remotion)
 
 <a id="renezander030--capcut-cli"></a>
 

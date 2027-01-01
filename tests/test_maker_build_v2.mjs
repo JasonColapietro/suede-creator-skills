@@ -40,6 +40,8 @@ test('configured rollout links every skill and eligible featured project without
     const linked = [...html.matchAll(/href="\/maker\/\?id=([a-z0-9-]+)" data-maker-claim/g)].map(match => match[1]).sort();
     const claimable = [...catalog.projects, ...catalog.members].filter(entry => entry.claims !== false && (entry.canonical_repo || entry.repo));
     assert.deepEqual(linked, claimable.map(entry => entry.id).sort());
+    // The claim screen is noindex, and one link per listing outnumbers the pages.
+    for (const [tag] of html.matchAll(/<a\b[^>]*data-maker-claim[^>]*>/g)) assert.match(tag, / rel="nofollow"/);
     for (const id of ['bulkpublish', 'inkroom', 'lfr', 'lava', 'arcmira']) assert.ok(linked.includes(id), id + ' in review or member is claimable');
     for (const id of ['berlin-job-search', 'empacer', 'scrapeatlas']) assert.ok(!linked.includes(id), id + ' has no claim link');
     for (const [, id, card] of html.matchAll(/<article class="featured-project" id="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)) {

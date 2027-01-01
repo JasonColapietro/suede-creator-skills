@@ -23,17 +23,28 @@ if [ -e "$TARGET/.git" ]; then
     || echo "Note: could not fast-forward $TARGET (offline, dirty, or diverged) — syncing pack skills anyway"
 fi
 
+# rsync keeps an up-to-date folder's files in place. Many Linux machines and
+# containers ship without it, so fall back to replacing the pack's own folder.
+sync_skill() {
+  if command -v rsync >/dev/null 2>&1; then
+    rsync -a --delete "$1/" "$2/"
+  else
+    rm -rf "${2:?}"
+    cp -R "$1" "$2"
+  fi
+}
+
 count=0
 for dir in "$SKILLS_DIR"/*/; do
   name="$(basename "$dir")"
-  rsync -a --delete "$dir" "$TARGET/$name/"
+  sync_skill "${dir%/}" "$TARGET/$name"
   count=$((count + 1))
 done
 echo "Installed $count skills to $TARGET (non-pack skills left untouched)"
 
 agent_count=0
 for agent_file in "$AGENTS_DIR"/suede-graph-flo-xr-*.md; do
-  rsync -a "$agent_file" "$AGENT_TARGET/$(basename "$agent_file")"
+  cp -p "$agent_file" "$AGENT_TARGET/$(basename "$agent_file")"
   agent_count=$((agent_count + 1))
 done
 echo "Installed $agent_count Suede Graph Flo XR agent profiles to $AGENT_TARGET (other agents left untouched)"

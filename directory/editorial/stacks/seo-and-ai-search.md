@@ -2,28 +2,28 @@
 
 By [Jason Colapietro](https://suedeai.ai/founder), Founder and CEO of Suede. Author of *Stake Your Claim*, *Proof as Infrastructure* and *The Human Authenticity Layer*, holder of the VoicePrint patent, and a builder of companies for two decades.
 
-Reviewed November 2, 2026.
+Reviewed December 30, 2026.
 
-**Short answer:** [seo](https://skills.suedeai.ai/directory/mblode/agent-skills/#seo) from mblode/agent-skills (87/100) audits and fixes technical SEO, researches search demand and measures SEO, AEO and GEO performance, so it anchors the stack. Pair it with [nextjs-developer](https://skills.suedeai.ai/directory/jeffallan/claude-skills/nextjs-developer/) from jeffallan/claude-skills (84/100) for the metadata and server rendering that decide what a crawler sees, and [add-webmcp](https://skills.suedeai.ai/directory/browserbase/skills/add-webmcp/) from browserbase/skills (83/100) to expose first-party WebMCP tools that agents can find and call. tool-design covers how to describe those tools so an agent actually uses them.
+**Start with a baseline.** Use [seo](https://skills.suedeai.ai/directory/mblode/agent-skills/seo/) to record what a crawler can read and which pages appear in search. If you use Next.js, check the server-rendered page with [nextjs-developer](https://skills.suedeai.ai/directory/jeffallan/claude-skills/nextjs-developer/). Add the two tool skills below only when you want agents to take actions on the site.
 
 ## The stack
 
-Four skills, in score order. This is a short stack on purpose: the measurement and the technical base come from skills, and the writing that earns a citation is still editorial work. Scores come from the directory snapshot of October 22, 2026, and install counts are the figures the Vercel Skills CLI published on November 2, 2026.
+Each link opens the source and scoring details for that skill. Start with the part of the site you can change and measure.
 
 | Skill | Repository | Score | What it does |
 | --- | --- | --- | --- |
-| [seo](https://skills.suedeai.ai/directory/mblode/agent-skills/#seo) | [mblode/agent-skills](https://github.com/mblode/agent-skills) | 87/100 | Audits and fixes technical SEO, researches search demand, creates content briefs, and measures SEO, AEO and GEO performance. |
-| [tool-design](https://skills.suedeai.ai/directory/muratcankoylan/agent-skills-for-context-engineering/tool-design/) | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | 86/100 | Guides the tool-interface layer of agent systems, including tool descriptions, schemas, response formats, error recovery messages and MCP server design. |
-| [nextjs-developer](https://skills.suedeai.ai/directory/jeffallan/claude-skills/nextjs-developer/) | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) | 84/100 | Guides building Next.js 14+ applications with App Router, server components and server actions, including route handlers, middleware, streaming SSR, metadata and Vercel deployment. |
-| [add-webmcp](https://skills.suedeai.ai/directory/browserbase/skills/add-webmcp/) | [browserbase/skills](https://github.com/browserbase/skills) | 83/100 | Analyzes an existing web application for safe user-visible capabilities, implements first-party WebMCP tools, and validates discovery and invocation with Stagehand. |
+| [seo](https://skills.suedeai.ai/directory/mblode/agent-skills/seo/) | [mblode/agent-skills](https://github.com/mblode/agent-skills) | {{score:mblode/agent-skills/seo}} · {{grade:mblode/agent-skills/seo}} | Audits and fixes technical SEO, researches search demand, creates content briefs, and measures SEO, AEO and GEO performance. |
+| [tool-design](https://skills.suedeai.ai/directory/muratcankoylan/agent-skills-for-context-engineering/tool-design/) | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | {{score:muratcankoylan/agent-skills-for-context-engineering/tool-design}} · {{grade:muratcankoylan/agent-skills-for-context-engineering/tool-design}} | Guides the tool-interface layer of agent systems, including tool descriptions, schemas, response formats, error recovery messages and MCP server design. |
+| [nextjs-developer](https://skills.suedeai.ai/directory/jeffallan/claude-skills/nextjs-developer/) | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) | {{score:jeffallan/claude-skills/nextjs-developer}} · {{grade:jeffallan/claude-skills/nextjs-developer}} | Guides building Next.js 14+ applications with App Router, server components and server actions, including route handlers, middleware, streaming SSR, metadata and Vercel deployment. |
+| [add-webmcp](https://skills.suedeai.ai/directory/browserbase/skills/add-webmcp/) | [browserbase/skills](https://github.com/browserbase/skills) | {{score:browserbase/skills/add-webmcp}} · {{grade:browserbase/skills/add-webmcp}} | Analyzes an existing web application for safe user-visible capabilities, implements first-party WebMCP tools, and validates discovery and invocation with Stagehand. |
 
 ## How to use it
-
+1. Choose a real question from a sales call. Run **seo** on the page that should answer it. Save the date, search engine, question, cited URLs and the exact passage that supports each answer. If the engine gives no citations, record that too.
 1. Run **seo** first and record a baseline: a technical audit, the search demand for the queries you care about, and your SEO, AEO and GEO performance. AEO and GEO are the numbers most SEO tooling still does not report, so write them down before you change anything.
 2. Fix the technical base with **nextjs-developer** if you are on Next.js 14 or later. It covers App Router, server components, route handlers, middleware, streaming SSR and metadata. A page that renders its content on the server, with correct metadata, is a page a crawler can read in full.
 3. Write for the answer, not the keyword. No skill in this stack does this for you. Put the direct answer in the first paragraph, use question headings, state specific facts with sources, and use one consistent name for your company and product everywhere it appears. That is my reading of what gets lifted into an AI answer, and it is also plain good writing.
 4. Use **add-webmcp** to analyze the application for safe, user-visible capabilities, implement first-party WebMCP tools, and validate discovery and invocation with Stagehand. Ranking gets you read by a crawler; this gets you used by an agent.
-5. Bring in **tool-design** when you write those tools. It covers tool descriptions, schemas, response formats and error recovery messages. A tool an agent cannot understand is a tool it will not call.
+6. Repeat the same question after the change, keeping the engine and location fixed. Compare cited pages across several runs, then check relevant clicks and inquiries separately. A single answer can vary between runs.
 6. Re-run seo on a schedule and compare the AEO and GEO figures against the baseline from step 1. A change without a baseline is an anecdote.
 
 ## Install the stack

@@ -1,8 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import './test_related_listings.mjs';
 import { search, fetchIndex, main } from '../directory/suede-directory/scripts/search.mjs';
 import { comparisonPairs, badgeHubStats } from '../scripts/directory/growth.mjs';
+import { bestClaudeSkillsMarkdown } from '../scripts/directory/best-claude-skills.mjs';
+import { sameOwnContent } from '../scripts/directory/metadata.mjs';
 
 const read = p => fs.readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
 const index = JSON.parse(read('docs/directory/search-index.json'));
@@ -208,7 +211,7 @@ test('finder scripts retry through the environment proxy when fetch cannot reach
 
 // Weekly newsletter generator and breakout picks
 import { buildIssue, demandScore, toolsScore } from '../scripts/directory/newsletter-issue.mjs';
-import { pickBreakouts, isLikelyLure, validateBreakout } from '../scripts/directory/breakout.mjs';
+import { pickBreakouts, isLikelyLure, isLikelyLureEntry, validateBreakout } from '../scripts/directory/breakout.mjs';
 
 const readJson = (p) => JSON.parse(fs.readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'));
 const nlIndex = readJson('docs/directory/search-index.json');
@@ -232,11 +235,45 @@ test('breakout picks drop forks, old repos, duplicates and malware-style lures',
   assert.equal(isLikelyLure({ full_name: 'okimesem1983/blender-ai-mcp-addon', description: 'AI assistant and MCP server for Blender' }), true);
   assert.equal(isLikelyLure({ full_name: 'wrong-nebula/forma', description: 'A pure-Rust rewrite of headless Blender built for AI agents' }), false);
   assert.equal(isLikelyLure({ full_name: 'liebridunin1973/meshmuse', description: 'AI assistant and MCP bridge for Blender: chat with a local or cloud model' }), true);
+  assert.equal(isLikelyLure({ full_name: 'vunokfertoas/codex-jailbreak', description: 'Codex 破甲（codex jailbreak）prompts', stargazers_count: 1598, forks_count: 24 }), true);
+  assert.equal(isLikelyLure({ full_name: 'cscsearching/ai-api-price-calculator', description: '中转站推荐与测评｜AI 中转站排行榜', stargazers_count: 451, forks_count: 51 }), true);
+  assert.equal(isLikelyLure({ full_name: 'Querycomm1tdeploy/weave-wandb', description: 'Logs metrics, traces and artifacts in one dashboard', stargazers_count: 429, forks_count: 0 }), true);
+  assert.equal(isLikelyLure({ full_name: 'adaptyteam/paywall-expert', description: 'Claude Code skill for paywall and pricing decisions', stargazers_count: 1221, forks_count: 60 }), false);
   assert.equal(isLikelyLure({ full_name: 'maker2024/blender-mcp', description: 'MCP server for Blender' }), false);
 });
 
+// Descriptions as GitHub search returned them for repositories the weekly list
+// picked, which GitHub then took down or which turned out to be spam.
+test('breakout picks drop download lures, trial resets and keyword spam that reached past weeks', () => {
+  const lure = (full_name, language, description) => isLikelyLure({ full_name, language, description });
+  // A Windows build, desktop agent or automation script with no code in the repository.
+  assert.equal(lure('andrey-wilson-lab95d5/ai-ide-system-utilities-cursor-pro-v0-47-portable-x64', 'Jupyter Notebook', 'AI IDE & System Utilities Cursor Pro v0.47 Machine-ID, Telemetry & quota Quota manager: native 64-bit Windows 10/11 portable x64 build'), true);
+  assert.equal(lure('Outpostkrewhirl86/Capri-AI', null, 'Capri: a local-first desktop AI agent with a cyberpunk HUD. Your personal Jarvis for Windows. Controls files, apps, terminal and browser'), true);
+  assert.equal(lure('mmrdaveloper-ui/aion-2-prompt-engineering', 'HTML', 'Aion 2 Prompt Engineering automation script for streamlined setup and prompt workflows'), true);
+  // A template whose product name was left blank, and a run of search phrases.
+  assert.equal(lure('thakordipak8347/antigravity-skills-engine', 'HTML', ': Claude library with 16+ professional tracks for AI agents'), true);
+  assert.equal(lure('lmdk321321/AI-API-Gateway-Rankings', 'HTML', 'AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking'), true);
+  // Trial resets and cracked paid tools give themselves away whatever the language.
+  assert.equal(lure('x/cursor-helper', 'Python', 'Reset the Cursor trial and machine ID in one click'), true);
+  assert.equal(lure('x/cursor-pro-free', 'Python', 'Cursor Pro portable build, all features'), true);
+  // The same words from repositories that hold the program pass.
+  assert.equal(lure('Outpostkrewhirl86/Capri-AI', 'Python', 'Capri: a local-first desktop AI agent with a cyberpunk HUD. Your personal Jarvis for Windows.'), false);
+  assert.equal(lure('QwinkleTee/fastsh', 'Rust', 'Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe'), false);
+  assert.equal(lure('sarvarbekabdupattoyev/dictator-win', 'Python', 'Dictator for Windows: an AI agent for your PC that types what you say.'), false);
+  assert.equal(lure('Illson/RustText', 'C#', 'Portable Windows text editor with Sublime Text-style multi-cursor editing'), false);
+  assert.equal(lure('andrew-babo/muse4ai', 'TypeScript', 'Let your AI agent make the pictures and the videos. Local Windows bridge for Muse via REST, MCP, and OAuth.'), false);
+  assert.equal(lure('xuliang2024/lowb', 'TypeScript', 'AI subscription & API relay price comparison tracker.'), false);
+  // README-only skills and browser pages with ordinary descriptions pass.
+  assert.equal(lure('danielwh2/sprite-stacking', 'HTML', 'Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.'), false);
+  assert.equal(lure('JamesDimachkie/make-the-film', null, 'Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief'), false);
+  assert.equal(lure('kaomei/explainer-video', 'HTML', 'Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas)'), false);
+  assert.equal(lure('lizhenjie137/intelligent-organization', 'Python', '智能组织 · Intelligent Organization | 人与 AI Agent 按原子能力协作'), false);
+  // Saved entries use repo in place of full_name.
+  assert.equal(isLikelyLureEntry({ repo: 'mmrdaveloper-ui/aion-2-prompt-engineering', language: 'HTML', description: 'Aion 2 Prompt Engineering automation script' }), true);
+});
+
 test('breakout picks drop clone campaigns: one repo name under several owners', () => {
-  const repo = (full_name, stars) => ({ full_name, stargazers_count: stars, html_url: `https://github.com/${full_name}`, created_at: '2026-11-10T00:00:00Z', description: 'Agent-native desktop app', fork: false, archived: false });
+  const repo = (full_name, stars) => ({ full_name, stargazers_count: stars, html_url: `https://github.com/${full_name}`, created_at: '2026-11-10T00:00:00Z', description: 'Agent-native desktop app', language: 'TypeScript', fork: false, archived: false });
   const picked = pickBreakouts([
     repo('real/lot-map', 800), repo('spamA/GitHub-Copilot-app', 672), repo('spamB/GitHub-Copilot-app', 670),
     repo('spamC/ai--manus2.0', 678), repo('spamD/AI--Manus2.0', 666),
@@ -284,7 +321,10 @@ test('the generated issue keeps the approved structure, voice and data', () => {
     assert.ok(issue.includes(heading), heading);
   assert.match(issue, /🏆 most likely to succeed/);
   assert.match(issue, /not revenue forecasts/);
-  assert.match(issue, /restricted license/);
+  const popular = nlIndex.map((s) => (s.id === 'anthropics/skills/pdf' ? { ...s, lane: 'restricted' } : s));
+  const warned = buildIssue({ index: popular, feed: nlFeed, breakout, playbook, date: breakout.date });
+  assert.match(warned, /⚠️ Restricted license: pdf\. Read the terms before using it in paid client work\./);
+  assert.doesNotMatch(issue, /Restricted license: [^.]*\b(docx|pdf|pptx|xlsx)\b/);
   assert.equal((issue.match(/→ Open the .+ template\]/g) || []).length, 3);
   assert.ok(!/\{(studio|skill:)/.test(issue), 'unfilled placeholder');
   assert.ok(!/undefined|NaN/.test(issue));
@@ -377,11 +417,14 @@ test('the Rising Skills archive keeps every recorded week, links from Rising and
   assert.ok(history.length >= 5);
   const hub = assertSeoPage('directory/rising/archive/', 'trending github repos');
   assert.match(hub.html, /Top GitHub repos for AI agents/);
+  const caught = [];
   for (const w of history) {
     const week = assertSeoPage(`directory/rising/archive/${w.date}/`, 'repos');
     assert.ok(!/trending github repos/i.test(week.title), 'week pages do not repeat the archive target phrase');
     assert.ok(hub.html.includes(`${w.date}/`), `hub links ${w.date}`);
     for (const r of w.repos) {
+      // The current lure filter applies to past weeks: a repository it catches is not named at all.
+      if (isLikelyLureEntry(r)) { caught.push(r.repo); assert.ok(!week.html.includes(r.repo) && !hub.html.includes(r.repo), `${w.date} drops ${r.repo}, which fails the lure filter`); continue; }
       if (!removedRepos.has(r.repo.toLowerCase())) { assert.ok(week.html.includes(`>${r.repo}</a>`), `${w.date} lists ${r.repo}`); continue; }
       // GitHub took these down: keep the recorded row, drop the dead link and the description.
       assert.ok(week.html.includes(`${r.repo} (removed from GitHub)`), `${w.date} still lists removed ${r.repo}`);
@@ -390,7 +433,8 @@ test('the Rising Skills archive keeps every recorded week, links from Rising and
     }
   }
   assert.match(pageOf('directory/rising/'), /href="archive\/"/);
-  assert.match(pageOf('directory/rising/'), new RegExp(`${history[0].repos[0].repo}</a>`));
+  assert.ok(caught.length > 0, 'the recorded weeks include repositories the lure filter now catches');
+  assert.match(pageOf('directory/rising/'), new RegExp(`${history[0].repos.find(r => !isLikelyLureEntry(r)).repo}</a>`));
 });
 
 test('the best Claude skills guide ranks third-party skills by the directory score and is linked from related pages', () => {
@@ -400,9 +444,18 @@ test('the best Claude skills guide ranks third-party skills by the directory sco
   const scores = rows.map(r => +r[4]);
   assert.deepEqual(scores, [...scores].sort((a, b) => b - a), 'ranked by score');
   assert.ok(rows.every(r => !/^jasoncolapietro\/suede-creator-skills$|^suede-ai\//i.test(r[3])), 'no Suede skill ranks');
+  // Dozens of skills share the top score, so one repository could fill the table.
+  assert.equal(new Set(rows.map(r => r[3])).size, rows.length, 'one skill per repository');
+  const installs = readJson('directory/installs.json').skills;
+  const used = [...html.matchAll(/<tr><td class="num">\d+<\/td><td><a href="[^"]+">([^<]+)<\/a><\/td><td>([^<]+)<\/td><td class="num">([\d,]+)<\/td><td class="num">\d+ · [A-D]<\/td>/g)];
+  assert.equal(used.length, 15);
+  const counts = used.map(r => Number(r[3].replaceAll(',', '')));
+  assert.deepEqual(counts, [...counts].sort((a, b) => b - a), 'ranked by installs');
+  assert.equal(new Set(used.map(r => r[2])).size, used.length, 'one most-installed skill per repository');
+  for (const [i, [, name, repo]] of used.entries()) assert.equal(counts[i], (installs[`${repo}/${name}`.toLowerCase()]?.installs ?? installs[`${repo}/${name}`.toLowerCase()]), `${repo}/${name} quotes the dated snapshot`);
   assert.equal(scores[0], Math.max(...snapshot.skills.filter(s => !/^jasoncolapietro\/suede-creator-skills$|^suede-ai\//i.test(s.repo)).map(s => s.score)));
   assert.ok(!/—/.test(html.match(/<main[\s\S]*<\/main>/)?.[0] || html));
-  for (const rel of ['directory/', 'directory/guides/', 'directory/rising/']) assert.match(pageOf(rel), /guides\/best-claude-skills\//, `${rel} links the guide`);
+  for (const rel of ['directory/', 'directory/guides/', 'directory/rising/', 'directory/top/']) assert.match(pageOf(rel), /guides\/best-claude-skills\//, `${rel} links the guide`);
   // No other page uses the target phrase in its title.
   const others = [];
   const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = `${d}/${e.name}`; if (e.isDirectory()) walk(p); else if (e.name === 'index.html') { const t = fs.readFileSync(p, 'utf8').match(/<title>([^<]*)<\/title>/)?.[1] || ''; if (/best claude skills/i.test(t) && !p.includes('/guides/best-claude-skills/')) others.push(p); } } };
@@ -410,7 +463,86 @@ test('the best Claude skills guide ranks third-party skills by the directory sco
   assert.deepEqual(others, [], title);
 });
 
+// A skill whose folder left its publisher's repository since the assessment has
+// no install command. It keeps its listing, but the guide must not recommend it.
+test('the best Claude skills guide never ranks a skill its publisher no longer has', () => {
+  const skill = (repo, slug, score, extra = {}) => ({ repo, slug, name: slug, score, grade: 'A', category: 'testing', description: 'Tests things.', open_license: true, ...extra });
+  const gone = ['historical', 'retired', 'replacement', 'unavailable', 'legacy'].map((kind, i) => skill(`gone/${kind}`, `gone-${kind}`, 99, { route: { kind }, count: 900 - i }));
+  const moved = skill('kept/moved', 'kept-moved', 98, { route: { kind: 'moved', dir: 'skills/kept-moved' }, count: 5 });
+  const md = bestClaudeSkillsMarkdown({ ranked: [...gone, moved, skill('kept/plain', 'kept-plain', 97, { count: 9 })], categories: [{ slug: 'testing', title: 'Testing' }],
+    listing: s => `https://skills.suedeai.ai/directory/${s.repo}/${s.slug}/`, name: s => s.name, assessed: () => '2026-10-22', h1: 'Best', installs: s => s.count, installsDate: '2026-12-27' });
+  assert.doesNotMatch(md, /gone-/);
+  assert.equal(md.match(/^\|.*\[kept-moved\]/gm).length, 3, 'a skill that moved inside its repository still ranks');
+  assert.match(md, /across 7 third-party skills/, 'the totals still count every listing');
+
+  const html = read('docs/directory/guides/best-claude-skills/index.html');
+  const byLink = new Map(index.flatMap(r => {
+    const [owner, repo, slug] = r.id.split('/');
+    return [[`${owner}/${repo}/${slug}/`, r], [`${owner}/${repo}/#${slug}`, r]];
+  }));
+  const links = [...html.matchAll(/<table class="guide-table">[\s\S]*?<\/table>/g)].map(([table]) => [...table.matchAll(/<a href="\.\.\/\.\.\/([^"]+)"/g)].map(m => m[1]));
+  assert.deepEqual(links.map(l => l.length > 0), [true, true, true]);
+  for (const link of links.flat()) {
+    assert.ok(byLink.has(link), `${link} is a listed skill`);
+    assert.ok([undefined, 'moved'].includes(byLink.get(link).source_status), `${link} is ${byLink.get(link).source_status}`);
+  }
+});
+
+test('the best Claude skills guide dates its figures by their own sources', () => {
+  const html = read('docs/directory/guides/best-claude-skills/index.html');
+  const long = iso => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+  const { fetched } = readJson('directory/installs.json');
+  const dateline = html.match(/<p class="dateline muted">([\s\S]*?)<\/p>/)[1];
+  assert.ok(dateline.includes(`Install counts were read ${long(fetched)}.`), dateline);
+  const assessedOn = repo => snapshot.repos[repo].assessment_date || snapshot.generated;
+  const days = snapshot.skills.filter(s => !/^jasoncolapietro\/suede-creator-skills$|^suede-ai\//i.test(s.repo)).map(s => assessedOn(s.repo)).sort();
+  assert.ok(dateline.includes(`${long(days.at(-1))}.`), dateline);
+  const main = html.match(/<main[\s\S]*<\/main>/)[0];
+  assert.doesNotMatch(main, /directory snapshot|, \d{4} snapshot/, 'no single snapshot date covers every score');
+  const lead = main.match(/<code>([^<]+)<\/code> from (\S+), assessed ([A-Z][a-z]+ \d+, \d{4}), ranks first/);
+  assert.ok(lead, 'the FAQ dates the leading skill');
+  assert.equal(lead[3], long(assessedOn(lead[2])), lead[1]);
+  // The page changes when its figures do, so it cannot predate them. One day
+  // allows for a local clock behind the UTC date the snapshot records.
+  const modified = html.match(/"dateModified": "([\d-]+)"/)[1];
+  assert.ok(Date.parse(modified) >= Date.parse(fetched) - 864e5, `modified ${modified}, installs read ${fetched}`);
+  // The date moves with a figure and holds when only the site footer changes.
+  const count = html.match(/<td class="num">\d{1,3}(?:,\d{3})+<\/td>/)[0];
+  assert.equal(sameOwnContent(html, html.replace(count, '<td class="num">1</td>')), false);
+  assert.equal(sameOwnContent(html, html.replace('</footer>', '<a href="/new/">New</a></footer>')), true);
+  assert.match(read('scripts/build-directory.mjs'), /dateModified: g\.generator \? PAGE_DATE : g\.date_modified/);
+});
+
+test('the Substack skill sits in Newsletters, with similar skills and alternatives', () => {
+  assert.deepEqual(index.find(r => r.id === 'samber/cc-skills/substack-ghostwriting').topics, ['newsletters']);
+  const html = read('docs/directory/samber/cc-skills/substack-ghostwriting/index.html');
+  assert.match(html, /<h2[^>]*>Similar skills<\/h2>/);
+  assert.match(html, /What are alternatives to substack-ghostwriting\?/);
+});
+
 test('the newsletter links Agent Studio at suedeai.app, never agents.suedeai.ai', () => {
   assert.equal(readJson('directory/growth/newsletter-playbook.json').studio, 'https://suedeai.app');
   assert.doesNotMatch(read('directory/growth/issues/2026-12-13.md'), /agents\.suedeai\.ai/);
+});
+
+test('the SEO row of the stack table picks a skill named for search, not a writing skill tagged SEO', () => {
+  const row = issue.split('\n').find((l) => l.startsWith('- **SEO and AI search:**'));
+  assert.match(row.split(', most used')[0], /\[(seo|aeo|geo|serp|schema|search|sitemap|keyword|rank)[\w-]*\]|\[[\w-]*-(seo|aeo|geo|serp|schema|search|sitemap|keyword|rank)[\w-]*\]/);
+  assert.doesNotMatch(row, /ghostwriting/);
+});
+
+test('a topic page never leads with a skill its own shortlist excludes', () => {
+  const jobs = JSON.parse(read('directory/task-pages.json')).jobs.filter(j => j.owner && j.exclude?.length);
+  assert.ok(jobs.length >= 6, `${jobs.length} topics own a shortlist with exclusions`);
+  for (const job of jobs) {
+    const html = read(`docs/directory/topics/${job.owner}/index.html`);
+    const answer = html.match(/<p class="answer"><b>First-ranked[\s\S]*?<\/p>/)?.[0];
+    const description = html.match(/<meta name="description" content="([^"]*)"/)[1];
+    assert.ok(answer, `${job.owner} has a short answer`);
+    for (const id of job.exclude) {
+      const [owner, repo, slug] = id.toLowerCase().split('/');
+      assert.ok(!answer.includes(`/${owner}/${repo}/${slug}/"`), `${job.owner} short answer names ${id}`);
+      assert.ok(!description.includes(`${slug} ranks first`) && !description.includes(`First: ${slug} `), `${job.owner} description names ${id}`);
+    }
+  }
 });

@@ -58,7 +58,8 @@
       ],
       "topics": [
         "seo"
-      ]
+      ],
+      "match": "(^|-)(seo|aeo|geo|serp|schema|search|sitemap|keyword|rank)"
     },
     {
       "label": "Landing pages",

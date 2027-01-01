@@ -22,6 +22,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { SEO_KEYWORDS } from "./lib/seo-keywords.mjs";
+import { stripCommand, stripText } from "./lib/pack-ship.mjs";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const checkOnly = process.argv.includes("--check");
@@ -171,6 +172,7 @@ ${jsonLdText}
     <link rel="preload" href="assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/site.css">
     <link rel="stylesheet" href="assets/prose.css">
+    <link rel="stylesheet" href="assets/recognition.css">
 </head>
   <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -207,6 +209,15 @@ ${jsonLdText}
 
       <p class="lead">Suede Skills is listed in the skill directories that grade and count installs, the official MCP Registry, npm and PyPI, the community awesome lists, and the open-source trackers. Pick the directory you already use, or install from <a href="plugins.html">GitHub</a> or <a href="plugins.html#python">PyPI</a>.</p>
 
+      <section class="hol-recognition" aria-labelledby="hol-title">
+        <img src="assets/social/hol-top-10.webp" width="720" height="900" alt="Large number 10 with the Suede S logo inside the zero, above the words HOL.org’s top 10 Codex plugins of 2026" loading="lazy" decoding="async">
+        <div>
+          <h2 id="hol-title">Suede Skills made HOL’s top 10 Codex plugins of 2026</h2>
+          <p>HOL looked at the 583 Codex plugins in its catalog and picked ten. Suede is #10, chosen for search visibility. The pack is free and open source.</p>
+          <a href="https://hol.org/blog/best-codex-plugins-2026" target="_blank" rel="noopener">Read HOL’s list <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
 ${sections}
 
       <div class="divider"></div>
@@ -216,9 +227,9 @@ ${sections}
     <section class="ship-strip" aria-label="Install the pack">
       <div class="ship-strip-shell">
         <p class="ship-strip-head">Proof is part of the release.</p>
-        <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+        <p class="ship-strip-sub">${stripText}</p>
         <div class="ship-strip-row">
-          <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+          ${stripCommand()}
           <a href="plugins.html">All install paths</a>
         </div>
       </div>
@@ -229,7 +240,7 @@ ${sections}
         <div class="footer-inner">
           <div class="footer-brand">
             <img src="assets/suede-ai-logo-transparent.webp" alt="Suede" onerror="this.style.display='none'">
-            <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+            <span>Built by <strong>Jason Colapietro</strong> / Suede (Suede AI)</span>
           </div>
           <div class="footer-links">
             <a href="https://x.com/johnnysuede" target="_blank" rel="noopener">@johnnysuede</a>

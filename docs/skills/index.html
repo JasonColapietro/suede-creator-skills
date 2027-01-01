@@ -35,6 +35,24 @@
       "hasPart": [
         {
           "@type": "TechArticle",
+          "headline": "Suede Upskill Skills docs",
+          "name": "Suede Upskill Skills docs",
+          "url": "https://skills.suedeai.ai/skills/suede-upskill.html"
+        },
+        {
+          "@type": "TechArticle",
+          "headline": "Suede Pack Ship Skills docs",
+          "name": "Suede Pack Ship Skills docs",
+          "url": "https://skills.suedeai.ai/skills/suede-pack-ship.html"
+        },
+        {
+          "@type": "TechArticle",
+          "headline": "Suede GTM Roadmap Skills docs",
+          "name": "Suede GTM Roadmap Skills docs",
+          "url": "https://skills.suedeai.ai/skills/suede-gtm-roadmap.html"
+        },
+        {
+          "@type": "TechArticle",
           "headline": "Suede Workflow Skills docs",
           "name": "Suede Workflow Skills docs",
           "url": "https://skills.suedeai.ai/skills/suede-workflow-skills.html"
@@ -360,6 +378,7 @@
     .clog-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; margin-top: 8px; align-items: start; }
     .clog-rail { position: sticky; top: 96px; }
     .clog-rail .section-sub { margin-bottom: 20px; }
+    .clog-rail .clog-more { display: block; width: fit-content; }
     .clog-fresh {
       display: inline-flex; align-items: center; gap: 8px;
       font-family: var(--mono); font-size: 12.5px; color: var(--gold);
@@ -808,6 +827,7 @@
   <link rel="stylesheet" href="../assets/directory.css">
   <link rel="stylesheet" href="../assets/workflow-builder.css">
   <link rel="stylesheet" href="../assets/pack-catalog.css">
+  <link rel="stylesheet" href="../assets/recognition.css">
   <link rel="stylesheet" href="../assets/pack-masthead.css">
   <script src="../assets/pack-matrix.js" defer></script>
 </head>
@@ -849,8 +869,8 @@
       <div>
         <h1><span class="home-wordmark">Suede</span> <span class="home-directory-name">Skills Catalog</span></h1>
         <p class="home-headline">Find your next skill. <span>Choose your pack.</span></p>
-        <p class="lead">Browse Suede’s open-source skills for Claude Code, Codex and other agents. Install a single workflow or get a focused pack for search visibility or reverse engineering.</p>
-        <div class="home-actions"><a class="button" href="#catalog">Browse skills</a><a href="#packs">Explore packs</a></div>
+        <p class="lead">Browse Suede’s open-source skills for Claude Code, Codex and other agents. Install the whole set with one command, or take a single skill.</p>
+        <div class="home-actions"><a class="button" href="#install-all">Install all 87 skills</a><a href="#catalog">Browse skills</a></div>
       </div>
       <figure class="hero-figure home-snapshot pack-snapshot">
         <figcaption><strong data-pack-total></strong> skills by specialty</figcaption>
@@ -858,7 +878,7 @@
         <div class="pack-fallback">
       <div class="lanemap-scroll"><svg class="lanemap-svg" viewBox="0 0 1000 228" role="img" aria-labelledby="lanemap-t lanemap-d" xmlns="http://www.w3.org/2000/svg">
         <title id="lanemap-t">Skills per specialty</title>
-        <desc id="lanemap-d">Ship 15, Craft 11, Get found 22, Demand channels 9, Revenue and retention 12, Strategy and rights 12.</desc>
+        <desc id="lanemap-d">Ship 15, Craft 14, Get found 26, Demand channels 9, Revenue and retention 10, Strategy and rights 13.</desc>
         <g font-family="system-ui, -apple-system, sans-serif">
           <line x1="264" y1="6" x2="264" y2="222" stroke="#222222" stroke-width="1"/>
           <a class="lanemap-row" href="#spec-ship" tabindex="-1" focusable="false">
@@ -870,14 +890,14 @@
           <a class="lanemap-row" href="#spec-craft" tabindex="-1" focusable="false">
             <rect class="lanemap-hit" x="0" y="44" width="1000" height="36" fill="#000" fill-opacity="0"/>
             <text class="lanemap-label" x="250" y="66" text-anchor="end" fill="#f0ece4" font-size="14.5" font-weight="600">Craft</text>
-            <rect class="lanemap-bar" x="264" y="53" width="286" height="18" rx="4" fill="#c8a96e"/>
-            <text class="lanemap-count" x="564" y="67" fill="#c8a96e" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">11</text>
+            <rect class="lanemap-bar" x="264" y="53" width="364" height="18" rx="4" fill="#c8a96e"/>
+            <text class="lanemap-count" x="642" y="67" fill="#c8a96e" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">14</text>
           </a>
           <a class="lanemap-row" href="#spec-found" tabindex="-1" focusable="false">
             <rect class="lanemap-hit" x="0" y="80" width="1000" height="36" fill="#000" fill-opacity="0"/>
             <text class="lanemap-label" x="250" y="102" text-anchor="end" fill="#f0ece4" font-size="14.5" font-weight="600">Get found</text>
-            <rect class="lanemap-bar" x="264" y="89" width="572" height="18" rx="4" fill="#c8a96e"/>
-            <text class="lanemap-count" x="850" y="103" fill="#c8a96e" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">22</text>
+            <rect class="lanemap-bar" x="264" y="89" width="676" height="18" rx="4" fill="#c8a96e"/>
+            <text class="lanemap-count" x="954" y="103" fill="#c8a96e" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">26</text>
           </a>
           <a class="lanemap-row" href="#spec-demand" tabindex="-1" focusable="false">
             <rect class="lanemap-hit" x="0" y="116" width="1000" height="36" fill="#000" fill-opacity="0"/>
@@ -888,14 +908,14 @@
           <a class="lanemap-row" href="#spec-revenue" tabindex="-1" focusable="false">
             <rect class="lanemap-hit" x="0" y="152" width="1000" height="36" fill="#000" fill-opacity="0"/>
             <text class="lanemap-label" x="250" y="174" text-anchor="end" fill="#f0ece4" font-size="14.5" font-weight="600">Revenue &amp; retention</text>
-            <rect class="lanemap-bar" x="264" y="161" width="312" height="18" rx="4" fill="#c8a96e"/>
-            <text class="lanemap-count" x="590" y="175" fill="#c8a96e" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">12</text>
+            <rect class="lanemap-bar" x="264" y="161" width="260" height="18" rx="4" fill="#c8a96e"/>
+            <text class="lanemap-count" x="538" y="175" fill="#c8a96e" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">10</text>
           </a>
           <a class="lanemap-row" href="#spec-position" tabindex="-1" focusable="false">
             <rect class="lanemap-hit" x="0" y="188" width="1000" height="36" fill="#000" fill-opacity="0"/>
             <text class="lanemap-label" x="250" y="210" text-anchor="end" fill="#f0ece4" font-size="14.5" font-weight="600">Strategy &amp; rights</text>
-            <rect class="lanemap-bar" x="264" y="197" width="312" height="18" rx="4" fill="#c8a96e"/>
-            <text class="lanemap-count" x="590" y="211" fill="#c8a96e" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">12</text>
+            <rect class="lanemap-bar" x="264" y="197" width="338" height="18" rx="4" fill="#c8a96e"/>
+            <text class="lanemap-count" x="616" y="211" fill="#c8a96e" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">13</text>
           </a>
         </g>
       </svg></div>
@@ -911,6 +931,38 @@
       </figure>
     </header>
   </div>
+
+  <section class="shell install-all" id="install-all" aria-labelledby="install-all-heading">
+    <h2 id="install-all-heading">Install all 87 skills at once</h2>
+    <p>Copy the line for your agent, paste it into a terminal, then restart the agent. You get every skill on this page.</p>
+    <ul>
+      <li>
+        <h3>Claude Code</h3>
+        <code><span>claude plugin marketplace add <span class="nb">JasonColapietro/suede-creator-skills</span> &amp;&amp; </span><span>claude plugin install <span class="nb">suede-skills@suede</span></span></code>
+        <button class="term-copy" type="button" data-copy aria-label="Copy the Claude Code install command">Copy</button>
+      </li>
+      <li>
+        <h3>Codex</h3>
+        <code><span>codex plugin marketplace add <span class="nb">JasonColapietro/suede-creator-skills</span> <span class="nb">--ref main</span> &amp;&amp; </span><span>codex plugin add <span class="nb">suede-skills@suede-codex</span></span></code>
+        <button class="term-copy" type="button" data-copy aria-label="Copy the Codex install command">Copy</button>
+      </li>
+      <li>
+        <h3>Cursor, Copilot, Windsurf and more</h3>
+        <code><span>npx skills add <span class="nb">JasonColapietro/suede-creator-skills</span> <span class="nb">--all</span></span></code>
+        <button class="term-copy" type="button" data-copy aria-label="Copy the skills CLI install command">Copy</button>
+      </li>
+    </ul>
+    <p class="term-note">The last line installs into the project folder you run it from. Python, git and MCP routes are on the <a href="../plugins.html">install page</a>.</p>
+  </section>
+
+  <section class="hol-recognition" aria-labelledby="hol-title">
+    <img src="../assets/social/hol-top-10.webp" width="720" height="900" alt="Large number 10 with the Suede S logo inside the zero, above the words HOL.org’s top 10 Codex plugins of 2026" loading="lazy" decoding="async">
+    <div>
+      <h2 id="hol-title">Suede Skills made HOL’s top 10 Codex plugins of 2026</h2>
+      <p>HOL looked at the 583 Codex plugins in its catalog and picked ten. Suede is #10, chosen for search visibility. The pack is free and open source.</p>
+      <a href="https://hol.org/blog/best-codex-plugins-2026" target="_blank" rel="noopener">Read HOL’s list <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
 
   <section class="shell" aria-labelledby="catalog">
     <div class="catalog-filter directory-start">
@@ -935,28 +987,15 @@
       <section id="packs" class="home-topics pack-list" aria-labelledby="pack-heading">
         <h3 id="pack-heading">Browse by pack</h3>
         <ul>
-          <li><a href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/packs/open-geo#install"><span><strong>Open GEO</strong><small>Technical SEO, AI search and answer visibility</small></span><span class="pack-skill-count">23 skills ↗</span></a></li>
+          <li><a href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/packs/open-geo#install"><span><strong>Open GEO</strong><small>Technical SEO, AI search and answer visibility</small></span><span class="pack-skill-count">22 skills ↗</span></a></li>
           <li><a href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/packs/rea#install"><span><strong>REA</strong><small>Growth research and mobile app analysis</small></span><span class="pack-skill-count">2 skills ↗</span></a></li>
+          <li><a href="../marketing.html"><span><strong>Suede Marketing Skills</strong><small>SEO, ads, outbound, pricing and lifecycle</small></span><span class="pack-skill-count">57 skills</span></a></li>
         </ul>
       </section>
     </div>
     <div class="catalog-tools">
-      <details class="premium-install"><summary>Install the pack</summary>
-    <div class="term">
-      <div class="term-bar">
-        <span class="term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-        <b>claude code &middot; install the pack</b>
-      </div>
-      <div class="term-body">
-        <pre class="term-code" id="install-code"><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills
-<span class="prompt">$</span> /plugin install suede-skills@suede<span class="term-cursor" aria-hidden="true"></span></pre>
-        <button class="term-copy" type="button" data-copy aria-label="Copy install commands">Copy</button>
-      </div>
-    </div>
-    <p class="term-note">Codex installs the same pack natively with <code>codex plugin add suede-skills@suede-codex</code>; Cursor, Copilot, and Windsurf install through the skills CLI. Every path is on the <a href="../plugins.html">install page</a>, and every folder is readable first on <a href="https://github.com/JasonColapietro/suede-creator-skills" target="_blank" rel="noopener">★ Star Suede Skills on GitHub</a>.</p>
-      </details>
     <details class="premium-catalog-notes"><summary>About the pack and its six specialties</summary>
-    <p class="lead">Choose a workflow for search visibility, customer acquisition, conversion, or business operations. Each skill is a plain-Markdown <code>SKILL.md</code> file you can inspect before your agent runs it. <strong>Six specialities:</strong> ship (15), craft (11), get found (22), demand channels (9), revenue &amp; retention (12), and strategy &amp; rights (12). Each splits into sub-lanes, and every row links to its deep docs and its source folder on GitHub. Bring your own page, product, or business brief.</p>
+    <p class="lead">Choose a workflow for search visibility, customer acquisition, conversion, or business operations. Each skill is a plain-Markdown <code>SKILL.md</code> file you can inspect before your agent runs it. <strong>Six specialities:</strong> ship (15), craft (14), get found (26), demand channels (9), revenue &amp; retention (10), and strategy &amp; rights (13). Each splits into sub-lanes, and every row links to its deep docs and its source folder on GitHub. Bring your own page, product, or business brief.</p>
     <p class="section-sub">Six specialities, each split into lanes. A row opens the skill's docs page; the folder link beside it opens the source on GitHub, so you can read the workflow before you install it.</p>
     </details>
     </div>
@@ -977,81 +1016,88 @@
       <div class="spec-head"><h3 id="spec-ship-h">Ship</h3><span class="spec-count">15</span></div>
       <p class="spec-sub">Build the change, then let a letter decide whether it merges. The weakest of seven lanes caps the grade.</p>
       <div class="lane" id="lane-orchestration">
-        <div class="lane-head"><h4>Orchestration &amp; routing</h4><span class="lane-count">6</span></div>
-        <div class="row-wrap"><a class="row" href="suede-agent-teams.html"><b>Suede Agent Teams Skills</b><span>Coordinate complex changes across agent lanes with collision detection, quality gates, and a signed handoff.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-agent-teams" target="_blank" rel="noopener" aria-label="suede-agent-teams source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="suede-ops-architecture.html"><b>Suede Operations Architecture Skills</b><span>Fix the shape of a system before anyone builds it: entity schema, one write path per entity, and every unit of work routed to an automation, an agent, or a human.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ops-architecture" target="_blank" rel="noopener" aria-label="suede-ops-architecture source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="suede-ops-assessment.html"><b>Suede Operations Assessment Skills</b><span>Map how work actually happens before anyone designs a system: floor-level interviews, an inventory of every silo, and friction quantified in the operation's own numbers.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ops-assessment" target="_blank" rel="noopener" aria-label="suede-ops-assessment source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="suede-graph-flo-xr.html"><b>Suede Graph Flo XR</b><span>Compare designs, build one, and prove the result with independent QA. Choose Light, Standard, or Deep.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-graph-flo-xr" target="_blank" rel="noopener" aria-label="suede-graph-flo-xr source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="suede-ship-copy.html"><b>Suede Ship Copy Skills</b><span>A separate copy-only DAG: blind research lenses, an audit of every agent-generated claim, one message per section, adversarial review, and a deslop pass. Never audits what you supplied.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ship-copy" target="_blank" rel="noopener" aria-label="suede-ship-copy source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="suede-workflow-skills.html"><b>Suede Workflow Skills</b><span>Umbrella router for the full public pack, plus one scored next move with a runnable prompt.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-workflow-skills" target="_blank" rel="noopener" aria-label="suede-workflow-skills source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="lane-head"><h4>Orchestration &amp; routing</h4><span class="lane-count">7</span></div>
+        <div class="row-wrap"><a class="row" href="suede-ops-architecture.html"><b>Suede Operations Architecture Skills</b><span>Settle what gets automated and who owns each step before anyone builds the system.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ops-architecture" target="_blank" rel="noopener" aria-label="suede-ops-architecture source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="suede-ops-assessment.html"><b>Suede Operations Assessment Skills</b><span>See where your team loses hours, and what those hours cost, before you automate anything.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ops-assessment" target="_blank" rel="noopener" aria-label="suede-ops-assessment source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="suede-graph-flo-xr.html"><b>Suede Graph Flo XR</b><span>Make competing fixes fight it out, build only the winner, and see the tests that proved it.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-graph-flo-xr" target="_blank" rel="noopener" aria-label="suede-graph-flo-xr source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="suede-ship-copy.html"><b>Suede Ship Copy Skills</b><span>Run your most important page past research agents, a fact check, and a tough editor.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ship-copy" target="_blank" rel="noopener" aria-label="suede-ship-copy source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="suede-upskill.html"><b>Suede Upskill Skills</b><span>Find the corrections you keep making and choose a test, hook or skill to prevent them.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-upskill" target="_blank" rel="noopener" aria-label="suede-upskill source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="suede-pack-ship.html"><b>Suede Pack Ship Skills</b><span>Ship a Suede skill with updated docs, a verified directory listing and a preview of the live theme.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-pack-ship" target="_blank" rel="noopener" aria-label="suede-pack-ship source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="suede-workflow-skills.html"><b>Suede Workflow Skills</b><span>Not sure which skill you need? Describe the job and this one picks for you.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-workflow-skills" target="_blank" rel="noopener" aria-label="suede-workflow-skills source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
       <div class="lane" id="lane-code">
         <div class="lane-head"><h4>Code review &amp; CI</h4><span class="lane-count">5</span></div>
-        <div class="row-wrap"><a class="row" href="suede-ai-eval.html"><b>Suede Eval Skills</b><span>AI-SPECs, failure-mode rubrics, eval cases, acceptance gates, and coverage audits for AI-powered product surfaces.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ai-eval" target="_blank" rel="noopener" aria-label="suede-ai-eval source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-code.html"><b>Suede Code Skills</b><span>Code review and A-F ship grade in one pass, with findings-only and grade-only modes.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-code" target="_blank" rel="noopener" aria-label="suede-code source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-ci-gate.html"><b>Suede CI Gate Skills</b><span>Any-repo CI gate that blocks a merge when required checks fail. Prompted only, plugs into any CI or workflow system.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ci-gate" target="_blank" rel="noopener" aria-label="suede-ci-gate source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-parity-contract.html"><b>Suede Parity Contract Skills</b><span>One domain on many surfaces: generate the contract from the reference's live constants, assert on every follower, pin the divergences.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-parity-contract" target="_blank" rel="noopener" aria-label="suede-parity-contract source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-v2-simplifier.html"><b>Suede V2 Simplifier Skills</b><span>Find duplicate logic, test the smaller design against the same cases and see which changes are worth keeping.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-v2-simplifier" target="_blank" rel="noopener" aria-label="suede-v2-simplifier source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="suede-ai-eval.html"><b>Suede Eval Skills</b><span>Write the tests that tell you when your AI feature gets an answer wrong.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ai-eval" target="_blank" rel="noopener" aria-label="suede-ai-eval source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-code.html"><b>Suede Code Skills</b><span>Get a pull request reviewed and graded A to F, with the file and line behind each finding.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-code" target="_blank" rel="noopener" aria-label="suede-code source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-ci-gate.html"><b>Suede CI Gate Skills</b><span>Stop broken code from merging, and unstick the checks that hang on pending.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ci-gate" target="_blank" rel="noopener" aria-label="suede-ci-gate source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-parity-contract.html"><b>Suede Parity Contract Skills</b><span>Keep one rule identical on your site, app, and docs, with a test that fails when they drift.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-parity-contract" target="_blank" rel="noopener" aria-label="suede-parity-contract source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-v2-simplifier.html"><b>Suede V2 Simplifier Skills</b><span>Cut duplicate code, then run the same cases on old and new to see what's worth keeping.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-v2-simplifier" target="_blank" rel="noopener" aria-label="suede-v2-simplifier source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
       <div class="lane" id="lane-apps">
-        <div class="lane-head"><h4>Apps: iOS &amp; Android</h4><span class="lane-count">4</span></div>
-        <div class="row-wrap"><a class="row" href="./android-app-factory.html"><b>Suede Android App Factory Skills</b><span>One prompt to a Play Store-ready native Android app: Kotlin + Jetpack Compose scaffold, Play Billing, ASO listing, signed release.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/android-app-factory" target="_blank" rel="noopener" aria-label="android-app-factory source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./site-to-ios-app.html"><b>Suede Site to iOS App Skills</b><span>Website to App Store-ready iOS app: URL audit, 4.2 wrapper-risk gate, shell strategy, and release gate.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/site-to-ios-app" target="_blank" rel="noopener" aria-label="site-to-ios-app source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-play-release.html"><b>Suede Google Play Release Skills</b><span>Google Play delivery: credential preflight, AAB verification, promote instead of re-upload, staged rollout, and a track readback that proves what shipped.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-play-release" target="_blank" rel="noopener" aria-label="suede-play-release source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-app-rea.html"><b>Suede App REA Skills</b><span>Trace a feature in an Android APK or iOS IPA to its owning component and code.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-app-rea" target="_blank" rel="noopener" aria-label="suede-app-rea source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="lane-head"><h4>Apps: iOS &amp; Android</h4><span class="lane-count">3</span></div>
+        <div class="row-wrap"><a class="row" href="./android-app-factory.html"><b>Suede Android App Factory Skills</b><span>Take an Android app from an idea to a signed build and a Google Play listing.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/android-app-factory" target="_blank" rel="noopener" aria-label="android-app-factory source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-play-release.html"><b>Suede Google Play Release Skills</b><span>Promote your tested Android build on Google Play, then confirm which version is live.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-play-release" target="_blank" rel="noopener" aria-label="suede-play-release source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-app-rea.html"><b>Suede App REA Skills</b><span>Open an Android or iPhone app file and trace a feature to the code that runs it.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-app-rea" target="_blank" rel="noopener" aria-label="suede-app-rea source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
     </section>
     <section class="spec" id="spec-craft" aria-labelledby="spec-craft-h">
-      <div class="spec-head"><h3 id="spec-craft-h">Craft</h3><span class="spec-count">11</span></div>
+      <div class="spec-head"><h3 id="spec-craft-h">Craft</h3><span class="spec-count">14</span></div>
       <p class="spec-sub">Make the thing look and read like someone built it on purpose.</p>
       <div class="lane" id="lane-design">
-        <div class="lane-head"><h4>Design &amp; copy</h4><span class="lane-count">5</span></div>
-        <div class="row-wrap"><a class="row" href="./suede-copy.html"><b>Suede Copy Skills</b><span>Conversion and SEO copy with headline formulas, persuasion frameworks, A/B variants, an anti-slop gate, and a copy score.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-copy" target="_blank" rel="noopener" aria-label="suede-copy source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-design.html"><b>Suede Design Skills</b><span>Read-only whole-flow and UI diff reviews, plus authorized builds using existing brand, tokens, accessibility and rendered visual QA.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-design" target="_blank" rel="noopener" aria-label="suede-design source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-component-lab.html"><b>Suede Component Lab Skills</b><span>Build a dev-only component workbench with real imports, synthetic stress fixtures and live variants. Check states before changing production UI.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-component-lab" target="_blank" rel="noopener" aria-label="suede-component-lab source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-interface-explain.html"><b>Suede Interface Explain Skills</b><span>Trace an interface mechanism through source, events, state and layout. Get a read-only explanation with source facts and rendered observations separated.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-interface-explain" target="_blank" rel="noopener" aria-label="suede-interface-explain source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-deslop.html"><b>Suede Slop Stop Skills</b><span>Context-aware anti-slop cleanup or findings-only audit that preserves facts, voice, house style, and intentional phrasing.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-deslop" target="_blank" rel="noopener" aria-label="suede-deslop source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="lane-head"><h4>Design &amp; copy</h4><span class="lane-count">8</span></div>
+        <div class="row-wrap"><a class="row" href="./suede-copy.html"><b>Suede Copy Skills</b><span>Write a page that sells, with three headlines to choose from and a score out of 70.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-copy" target="_blank" rel="noopener" aria-label="suede-copy source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-design.html"><b>Suede Design Skills</b><span>Have a screen reviewed or rebuilt in your own colors and type, on desktop and phone.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-design" target="_blank" rel="noopener" aria-label="suede-design source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-component-lab.html"><b>Suede Component Lab Skills</b><span>See a component loading, empty, broken, and disabled before your users do.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-component-lab" target="_blank" rel="noopener" aria-label="suede-component-lab source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-interface-explain.html"><b>Suede Interface Explain Skills</b><span>Point at an effect on a website and learn how it was built, layer by layer.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-interface-explain" target="_blank" rel="noopener" aria-label="suede-interface-explain source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-design-guides.html"><b>Suede Design Guides Skills</b><span>Fix a cramped layout with the actual spacing rules from Apple, Google, IBM, or Microsoft.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-design-guides" target="_blank" rel="noopener" aria-label="suede-design-guides source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-unslop-ui.html"><b>Suede Unslop UI Skills</b><span>Clear out ten giveaways of an AI-made screen, from nested popups to badges on every row.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-unslop-ui" target="_blank" rel="noopener" aria-label="suede-unslop-ui source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-animation-tools.html"><b>Suede Animation Tools Skills</b><span>Animate your interface with the lightest tool that works, often plain CSS alone.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-animation-tools" target="_blank" rel="noopener" aria-label="suede-animation-tools source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-deslop.html"><b>Suede Slop Stop Skills</b><span>Take the AI sound out of your writing and keep your voice and facts intact.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-deslop" target="_blank" rel="noopener" aria-label="suede-deslop source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
       <div class="lane" id="lane-creative">
         <div class="lane-head"><h4>Creative assets</h4><span class="lane-count">6</span></div>
-        <div class="row-wrap"><a class="row" href="./suede-ad-creative.html"><b>Suede Ad Creative Skills</b><span>Produce ad creative at volume.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ad-creative" target="_blank" rel="noopener" aria-label="suede-ad-creative source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-image.html"><b>Suede Image Skills</b><span>Create and optimise marketing imagery.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-image" target="_blank" rel="noopener" aria-label="suede-image source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-clip-to-guide.html"><b>Suede Clip to Guide Skills</b><span>Turn a clip, talk moment, or transcript into a repeatable clip-to-guide funnel package with rights routing and an evidence gate.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-clip-to-guide" target="_blank" rel="noopener" aria-label="suede-clip-to-guide source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-video.html"><b>Suede Video Skills</b><span>Plan and produce marketing video.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-video" target="_blank" rel="noopener" aria-label="suede-video source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-media-transcript.html"><b>Suede Media Transcript Skills</b><span>Produce a timecoded transcript and usable captions from media you can access and use.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-media-transcript">Source</a></div>
-        <div class="row-wrap"><a class="row" href="./suede-release-to-marketing.html"><b>Suede Release to Marketing Skills</b><span>Turn changes that users can actually access into accurate channel-ready drafts.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-release-to-marketing">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-ad-creative.html"><b>Suede Ad Creative Skills</b><span>Fill your ad account with fresh headlines that already fit each platform's limits.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ad-creative" target="_blank" rel="noopener" aria-label="suede-ad-creative source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-image.html"><b>Suede Image Skills</b><span>Make share images and banners at the right size for the place they'll run.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-image" target="_blank" rel="noopener" aria-label="suede-image source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-clip-to-guide.html"><b>Suede Clip to Guide Skills</b><span>Pull the strongest moment from a video and use it to send people to your full guide.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-clip-to-guide" target="_blank" rel="noopener" aria-label="suede-clip-to-guide source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-video.html"><b>Suede Video Skills</b><span>Go from a rough idea to a script and storyboard for your next marketing video.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-video" target="_blank" rel="noopener" aria-label="suede-video source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-media-transcript.html"><b>Suede Media Transcript Skills</b><span>Turn a recording into a timed transcript and captions you can publish.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-media-transcript">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-release-to-marketing.html"><b>Suede Release to Marketing Skills</b><span>Announce what went live this week, and only that, written up for each channel.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-release-to-marketing">Source</a></div>
       </div>
     </section>
     <section class="spec" id="spec-found" aria-labelledby="spec-found-h">
-      <div class="spec-head"><h3 id="spec-found-h">Get found</h3><span class="spec-count">22</span></div>
+      <div class="spec-head"><h3 id="spec-found-h">Get found</h3><span class="spec-count">26</span></div>
       <p class="spec-sub">Get cited by search and by AI answers. suede-visibility-grader ends the pass with an A to F page grade, so findability stops being an opinion.</p>
       <div class="lane" id="lane-seo">
-        <div class="lane-head"><h4>Search &amp; AI visibility</h4><span class="lane-count">13</span></div>
-        <div class="row-wrap"><a class="row" href="./suede-ai-seo.html"><b>Suede Answer Engine Optimization Skills</b><span>Get cited in AI-generated answers.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ai-seo" target="_blank" rel="noopener" aria-label="suede-ai-seo source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-aso.html"><b>Suede App Store Optimization Skills</b><span>Optimise an App Store or Play listing.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-aso" target="_blank" rel="noopener" aria-label="suede-aso source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-directory-submissions.html"><b>Suede Directory Submissions Skills</b><span>Work the directory layer deliberately.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-directory-submissions" target="_blank" rel="noopener" aria-label="suede-directory-submissions source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-domain-migration.html"><b>Suede Domain Migration Skills</b><span>Plan a domain move with a verified redirect map and rollback triggers.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-domain-migration">Source</a></div>
-        <div class="row-wrap"><a class="row" href="./suede-internal-linking.html"><b>Suede Internal Linking Skills</b><span>Find orphaned pages and add useful contextual links without turning navigation into clutter.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-internal-linking">Source</a></div>
-        <div class="row-wrap"><a class="row" href="./suede-organic-gap-research.html"><b>Suede Organic Gap Research Skills</b><span>Find organic content and editorial backlink gaps that are worth pursuing.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-organic-gap-research">Source</a></div>
-        <div class="row-wrap"><a class="row" href="./suede-search-titles.html"><b>Suede Search Titles Skills</b><span>Use Search Console and live page evidence to test better search titles.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-search-titles">Source</a></div>
-        <div class="row-wrap"><a class="row" href="./suede-seo-proof-kb.html"><b>Suede SEO Proof Library Skills</b><span>Track the source, permission, and expiry behind every published statement.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-seo-proof-kb">Source</a></div>
-        <div class="row-wrap"><a class="row" href="./suede-seo-sprint.html"><b>Suede SEO Sprint Skills</b><span>Run a bounded SEO sprint around one page, one query cluster, and one conversion.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-seo-sprint">Source</a></div>
-        <div class="row-wrap"><a class="row" href="./suede-serp-research.html"><b>Suede SERP Research Skills</b><span>Compare matched search results and decide which queries need one page or separate pages.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-serp-research">Source</a></div>
-        <div class="row-wrap"><a class="row" href="./suede-programmatic-seo.html"><b>Suede Programmatic SEO Skills</b><span>Build search pages at scale without building junk.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-programmatic-seo" target="_blank" rel="noopener" aria-label="suede-programmatic-seo source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-seo-audit.html"><b>Suede SEO Audit Skills</b><span>Search intent, answer intent, metadata, schema, links, and trust checks.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-seo-audit" target="_blank" rel="noopener" aria-label="suede-seo-audit source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="suede-visibility-grader.html"><b>Suede Visibility Grader Skills</b><span>A-F grading for findability, first-screen clarity, CTA pull, proof, AI readability, rendered design signal, evidence, grade caps, and Google and Gemini result surfaces.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-visibility-grader" target="_blank" rel="noopener" aria-label="suede-visibility-grader source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="lane-head"><h4>Search &amp; AI visibility</h4><span class="lane-count">17</span></div>
+        <div class="row-wrap"><a class="row" href="./suede-ai-seo.html"><b>Suede Answer Engine Optimization Skills</b><span>Give ChatGPT and Perplexity a reason to cite your pages, then measure how often they do.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ai-seo" target="_blank" rel="noopener" aria-label="suede-ai-seo source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-aso.html"><b>Suede App Store Optimization Skills</b><span>Write the title, keywords, and screenshots that help people find your app in the store.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-aso" target="_blank" rel="noopener" aria-label="suede-aso source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-directory-submissions.html"><b>Suede Directory Submissions Skills</b><span>Choose the directories worth your time and track which of your links go live.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-directory-submissions" target="_blank" rel="noopener" aria-label="suede-directory-submissions source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-domain-migration.html"><b>Suede Domain Migration Skills</b><span>Move to a new domain with your old URLs mapped and a way back if something breaks.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-domain-migration">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-internal-linking.html"><b>Suede Internal Linking Skills</b><span>Track down pages nothing links to and connect them to the ones that sell.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-internal-linking">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-organic-gap-research.html"><b>Suede Organic Gap Research Skills</b><span>Spot the searches and links your competitors win and you don't.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-organic-gap-research">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-search-titles.html"><b>Suede Search Titles Skills</b><span>Rewrite the page titles searchers skip, using your own Search Console data.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-search-titles">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-seo-proof-kb.html"><b>Suede SEO Proof Library Skills</b><span>Keep the source behind every claim on your site, and know which pages to fix when one changes.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-seo-proof-kb">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-seo-sprint.html"><b>Suede SEO Sprint Skills</b><span>Spend one month on one page that matters, and measure what changed.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-seo-sprint">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-serp-research.html"><b>Suede SERP Research Skills</b><span>Learn whether two keywords need one page or two by comparing real search results.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-serp-research">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-programmatic-seo.html"><b>Suede Programmatic SEO Skills</b><span>Build location and comparison pages at scale, each with something worth reading.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-programmatic-seo" target="_blank" rel="noopener" aria-label="suede-programmatic-seo source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-patient-reviews.html"><b>Suede Patient Reviews Skills</b><span>Learn what patients complain about, then draft a page on each worry for a clinician to approve.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-patient-reviews">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-rea-healthcare.html"><b>Suede REA Healthcare Skills</b><span>Take apart a health brand's article library and leave with a search plan of your own.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-rea-healthcare">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-rea-practice.html"><b>Suede REA Practice Skills</b><span>Compare how local clinics get found and booked, and see where your site falls behind.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-rea-practice">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./open-web-foundation.html"><b>The Open Web Foundation by Suede</b><span>Fix what AI site builders skip, and see your site's score before and after.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/open-web-foundation">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-seo-audit.html"><b>Suede SEO Audit Skills</b><span>Audit your site for search and get a letter grade in each area, with exact fixes.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-seo-audit" target="_blank" rel="noopener" aria-label="suede-seo-audit source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="suede-visibility-grader.html"><b>Suede Visibility Grader Skills</b><span>Grade a page A to F before you promote it, with up to five fixes in order of impact.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-visibility-grader" target="_blank" rel="noopener" aria-label="suede-visibility-grader source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
       <div class="lane" id="lane-content">
         <div class="lane-head"><h4>Content &amp; audience</h4><span class="lane-count">9</span></div>
-        <div class="row-wrap"><a class="row" href="./suede-co-marketing.html"><b>Suede Co-Marketing Skills</b><span>Find and run partner campaigns.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-co-marketing" target="_blank" rel="noopener" aria-label="suede-co-marketing source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-community-marketing.html"><b>Suede Community Marketing Skills</b><span>Build a community that compounds.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-community-marketing" target="_blank" rel="noopener" aria-label="suede-community-marketing source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-content-strategy.html"><b>Suede Content Strategy Skills</b><span>Decide what to publish and why.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-content-strategy" target="_blank" rel="noopener" aria-label="suede-content-strategy source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-newsroom.html"><b>Suede Newsroom Skills</b><span>Run one idea through a six-role content pipeline.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-newsroom" target="_blank" rel="noopener" aria-label="suede-newsroom source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-public-relations.html"><b>Suede Public Relations Skills</b><span>Earn coverage without a retainer.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-public-relations" target="_blank" rel="noopener" aria-label="suede-public-relations source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-link-outreach.html"><b>Suede Link Outreach Skills</b><span>Find an editorial reason to pitch a specific source a useful, verifiable resource.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-link-outreach">Source</a></div>
-        <div class="row-wrap"><a class="row" href="./suede-reddit-serp.html"><b>Suede Reddit SERP Skills</b><span>Study real Reddit threads that surface in search without treating communities as link inventory.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-reddit-serp">Source</a></div>
-        <div class="row-wrap"><a class="row" href="./suede-syndication.html"><b>Suede Syndication Skills</b><span>Adapt one verified story for distinct audiences without blurring canonicals or permissions.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-syndication">Source</a></div>
-        <div class="row-wrap"><a class="row" href="./suede-social.html"><b>Suede Social Skills</b><span>Run social as a channel rather than a chore, Instagram account audits, Reels, and carousels included.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-social" target="_blank" rel="noopener" aria-label="suede-social source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-co-marketing.html"><b>Suede Co-Marketing Skills</b><span>Team up with a brand that reaches your buyers, on a campaign that pays off for both.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-co-marketing" target="_blank" rel="noopener" aria-label="suede-co-marketing source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-community-marketing.html"><b>Suede Community Marketing Skills</b><span>Launch a community knowing who joins first and why they'll come back.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-community-marketing" target="_blank" rel="noopener" aria-label="suede-community-marketing source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-content-strategy.html"><b>Suede Content Strategy Skills</b><span>Decide what to publish next, and which old posts to refresh or drop.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-content-strategy" target="_blank" rel="noopener" aria-label="suede-content-strategy source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-newsroom.html"><b>Suede Newsroom Skills</b><span>Run each idea through six editorial roles, so your AI content stops repeating itself.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-newsroom" target="_blank" rel="noopener" aria-label="suede-newsroom source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-public-relations.html"><b>Suede Public Relations Skills</b><span>Pitch the right journalist an angle they can use, with a press kit behind it.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-public-relations" target="_blank" rel="noopener" aria-label="suede-public-relations source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-link-outreach.html"><b>Suede Link Outreach Skills</b><span>Pick the pages that should link to your guide and write each editor a personal note.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-link-outreach">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-reddit-serp.html"><b>Suede Reddit SERP Skills</b><span>Read the Reddit threads your buyers land on, and know when to stay out of them.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-reddit-serp">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-syndication.html"><b>Suede Syndication Skills</b><span>Adapt one report or launch for several publications, with the rights and links sorted out.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-syndication">Source</a></div>
+        <div class="row-wrap"><a class="row" href="./suede-social.html"><b>Suede Social Skills</b><span>Learn what worked in your last 30 posts, then plan the next month around it.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-social" target="_blank" rel="noopener" aria-label="suede-social source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
     </section>
     <section class="spec" id="spec-demand" aria-labelledby="spec-demand-h">
@@ -1059,65 +1105,64 @@
       <p class="spec-sub">Reach people who have not heard of you yet. Paid, outbound, and lifecycle messaging, each with a budget, a consent check, or a cadence limit before anything sends.</p>
       <div class="lane" id="lane-paid">
         <div class="lane-head"><h4>Paid &amp; outbound</h4><span class="lane-count">4</span></div>
-        <div class="row-wrap"><a class="row" href="./suede-ads.html"><b>Suede Ads Skills</b><span>Run paid acquisition that pays back.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ads" target="_blank" rel="noopener" aria-label="suede-ads source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-cold-email.html"><b>Suede Cold Email Skills</b><span>Write B2B cold outreach that gets replies.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-cold-email" target="_blank" rel="noopener" aria-label="suede-cold-email source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-influencer-outreach.html"><b>Suede Influencer Outreach Skills</b><span>Pitch creators with messages they answer.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-influencer-outreach" target="_blank" rel="noopener" aria-label="suede-influencer-outreach source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-prospecting.html"><b>Suede Prospecting Skills</b><span>Build and qualify a target list before you write a word.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-prospecting" target="_blank" rel="noopener" aria-label="suede-prospecting source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-ads.html"><b>Suede Ads Skills</b><span>Know where to spend on ads, and when to cut a campaign or scale it.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ads" target="_blank" rel="noopener" aria-label="suede-ads source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-cold-email.html"><b>Suede Cold Email Skills</b><span>Send cold emails under 75 words that give a stranger a real reason to reply.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-cold-email" target="_blank" rel="noopener" aria-label="suede-cold-email source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-influencer-outreach.html"><b>Suede Influencer Outreach Skills</b><span>Pitch a creator with one specific message that says what you'll pay.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-influencer-outreach" target="_blank" rel="noopener" aria-label="suede-influencer-outreach source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-prospecting.html"><b>Suede Prospecting Skills</b><span>Build a scored list of people to sell to, with a dated source for every name.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-prospecting" target="_blank" rel="noopener" aria-label="suede-prospecting source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
       <div class="lane" id="lane-lifecycle">
         <div class="lane-head"><h4>Lifecycle messaging</h4><span class="lane-count">2</span></div>
-        <div class="row-wrap"><a class="row" href="./suede-emails.html"><b>Suede Lifecycle Email Skills</b><span>Design lifecycle email that runs itself.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-emails" target="_blank" rel="noopener" aria-label="suede-emails source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-sms.html"><b>Suede SMS Skills</b><span>Run SMS without getting blocked or resented.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-sms" target="_blank" rel="noopener" aria-label="suede-sms source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-emails.html"><b>Suede Lifecycle Email Skills</b><span>Write the welcome, follow-up, and win-back emails that send themselves.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-emails" target="_blank" rel="noopener" aria-label="suede-emails source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-sms.html"><b>Suede SMS Skills</b><span>Text customers who said yes, with the wording, timing, and opt-outs worked out.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-sms" target="_blank" rel="noopener" aria-label="suede-sms source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
       <div class="lane" id="lane-assets">
         <div class="lane-head"><h4>Acquisition assets</h4><span class="lane-count">3</span></div>
-        <div class="row-wrap"><a class="row" href="./suede-free-tools.html"><b>Suede Free Tools Skills</b><span>Engineering as marketing.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-free-tools" target="_blank" rel="noopener" aria-label="suede-free-tools source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-lead-magnets.html"><b>Suede Lead Magnet Skills</b><span>Decide what to give away for an email.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-lead-magnets" target="_blank" rel="noopener" aria-label="suede-lead-magnets source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-referrals.html"><b>Suede Referral Skills</b><span>Turn customers into a channel.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-referrals" target="_blank" rel="noopener" aria-label="suede-referrals source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-free-tools.html"><b>Suede Free Tools Skills</b><span>Pick a free calculator or grader worth building, one that leads to your paid product.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-free-tools" target="_blank" rel="noopener" aria-label="suede-free-tools source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-lead-magnets.html"><b>Suede Lead Magnet Skills</b><span>Offer a free download your best buyers want, and plan what happens after they get it.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-lead-magnets" target="_blank" rel="noopener" aria-label="suede-lead-magnets source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-referrals.html"><b>Suede Referral Skills</b><span>Reward customers for bringing in customers, with payouts you can afford and fraud checks.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-referrals" target="_blank" rel="noopener" aria-label="suede-referrals source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
     </section>
     <section class="spec" id="spec-revenue" aria-labelledby="spec-revenue-h">
-      <div class="spec-head"><h3 id="spec-revenue-h">Revenue &amp; retention</h3><span class="spec-count">12</span></div>
+      <div class="spec-head"><h3 id="spec-revenue-h">Revenue &amp; retention</h3><span class="spec-count">10</span></div>
       <p class="spec-sub">Convert the attention, then keep what it earned. The same specialty holds the pricing skill and the account-owner-approved Amazon refund workflow.</p>
       <div class="lane" id="lane-funnel">
-        <div class="lane-head"><h4>Money &amp; funnel</h4><span class="lane-count">7</span></div>
-        <div class="row-wrap"><a class="row" href="./suede-churn-prevention.html"><b>Suede Churn Prevention Skills</b><span>Keep subscribers who are leaving and recover the ones you lose to billing.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-churn-prevention" target="_blank" rel="noopener" aria-label="suede-churn-prevention source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-launch-packaging.html"><b>Suede Launch Packaging Skills</b><span>Public launch copy, proof links, install paths, QA, and handoff.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-launch-packaging" target="_blank" rel="noopener" aria-label="suede-launch-packaging source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-offers.html"><b>Suede Offer Design Skills</b><span>Construct the thing you actually sell, and the persuasion mechanics that make the page carry it.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-offers" target="_blank" rel="noopener" aria-label="suede-offers source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-onboarding.html"><b>Suede Onboarding Skills</b><span>Get a new user from the signup form to first value fast.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-onboarding" target="_blank" rel="noopener" aria-label="suede-onboarding source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-paywalls.html"><b>Suede Paywall Skills</b><span>Design in-app upgrade moments that convert without resentment.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-paywalls" target="_blank" rel="noopener" aria-label="suede-paywalls source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-pricing.html"><b>Suede Pricing Skills</b><span>Decide what to charge and how to package it.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-pricing" target="_blank" rel="noopener" aria-label="suede-pricing source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-site-alchemy.html"><b>Suede Site Alchemy Skills</b><span>Landing page, CTA routing, conversion, and site polish workflow.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-site-alchemy" target="_blank" rel="noopener" aria-label="suede-site-alchemy source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="lane-head"><h4>Money &amp; funnel</h4><span class="lane-count">5</span></div>
+        <div class="row-wrap"><a class="row" href="./suede-offers.html"><b>Suede Offer Design Skills</b><span>Rebuild your offer so the scope, proof, and guarantee answer the buyer's doubts.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-offers" target="_blank" rel="noopener" aria-label="suede-offers source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-onboarding.html"><b>Suede Onboarding Skills</b><span>Get new users to their first win sooner by cutting the steps that lose them.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-onboarding" target="_blank" rel="noopener" aria-label="suede-onboarding source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-paywalls.html"><b>Suede Paywall Skills</b><span>Ask for the upgrade right after people see the value, with the screen copy written.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-paywalls" target="_blank" rel="noopener" aria-label="suede-paywalls source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-pricing.html"><b>Suede Pricing Skills</b><span>Set prices and tiers around what buyers value and what each customer costs you.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-pricing" target="_blank" rel="noopener" aria-label="suede-pricing source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-site-alchemy.html"><b>Suede Site Alchemy Skills</b><span>Work out why visitors leave without signing up, then fix the page.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-site-alchemy" target="_blank" rel="noopener" aria-label="suede-site-alchemy source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
       <div class="lane" id="lane-measure">
         <div class="lane-head"><h4>Measure &amp; operate</h4><span class="lane-count">5</span></div>
-        <div class="row-wrap"><a class="row" href="./suede-ab-testing.html"><b>Suede A/B Testing Skills</b><span>Test so the result means something.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ab-testing" target="_blank" rel="noopener" aria-label="suede-ab-testing source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-analytics.html"><b>Suede Analytics Skills</b><span>Know whether any of it worked.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-analytics" target="_blank" rel="noopener" aria-label="suede-analytics source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-attribution.html"><b>Suede Attribution Skills</b><span>Know which marketing actually drove revenue.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-attribution" target="_blank" rel="noopener" aria-label="suede-attribution source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-revops.html"><b>Suede Revenue Operations Skills</b><span>Wire marketing to revenue.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-revops" target="_blank" rel="noopener" aria-label="suede-revops source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-sales-enablement.html"><b>Suede Sales Enablement Skills</b><span>Arm the people doing the selling.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-sales-enablement" target="_blank" rel="noopener" aria-label="suede-sales-enablement source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-ab-testing.html"><b>Suede A/B Testing Skills</b><span>Know how long to run a test, and what counts as a win, before you start it.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ab-testing" target="_blank" rel="noopener" aria-label="suede-ab-testing source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-analytics.html"><b>Suede Analytics Skills</b><span>Repair broken tracking in Google Analytics and confirm every event arrives.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-analytics" target="_blank" rel="noopener" aria-label="suede-analytics source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-attribution.html"><b>Suede Attribution Skills</b><span>Figure out which marketing brought in the money when your dashboards disagree.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-attribution" target="_blank" rel="noopener" aria-label="suede-attribution source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-revops.html"><b>Suede Revenue Operations Skills</b><span>Get every lead to the right rep on time, with clear rules for scoring and handoff.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-revops" target="_blank" rel="noopener" aria-label="suede-revops source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-sales-enablement.html"><b>Suede Sales Enablement Skills</b><span>Hand your reps the battle cards, demo scripts, and objection answers they keep asking for.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-sales-enablement" target="_blank" rel="noopener" aria-label="suede-sales-enablement source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
     </section>
     <section class="spec" id="spec-position" aria-labelledby="spec-position-h">
-      <div class="spec-head"><h3 id="spec-position-h">Strategy &amp; rights</h3><span class="spec-count">12</span></div>
+      <div class="spec-head"><h3 id="spec-position-h">Strategy &amp; rights</h3><span class="spec-count">13</span></div>
       <p class="spec-sub">Own what you make: provenance, credits, splits, and samples audited on your own machine, with nothing uploaded. Then know the market you are shipping into.</p>
       <div class="lane" id="lane-strategy">
-        <div class="lane-head"><h4>Strategy &amp; research</h4><span class="lane-count">8</span></div>
-        <div class="row-wrap"><a class="row" href="./suede-competitor-profiling.html"><b>Suede Competitor Profiling Skills</b><span>Research competitors from their public surfaces and turn the findings into structured profiles.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-competitor-profiling" target="_blank" rel="noopener" aria-label="suede-competitor-profiling source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-competitors.html"><b>Suede Competitor Comparison Skills</b><span>Write comparison and alternative pages that rank and convert without misrepresenting anyone.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-competitors" target="_blank" rel="noopener" aria-label="suede-competitors source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-customer-research.html"><b>Suede Customer Research Skills</b><span>Find out what customers actually think.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-customer-research" target="_blank" rel="noopener" aria-label="suede-customer-research source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-marketing-council.html"><b>Suede Marketing Council Skills</b><span>Put one marketing decision to a panel of role-based advisors, map where they disagree, and synthesize a recommendation from the strongest arguments.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-marketing-council" target="_blank" rel="noopener" aria-label="suede-marketing-council source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-marketing-loops.html"><b>Suede Marketing Loop Skills</b><span>Turn marketing into a recurring loop an agent runs on a cadence.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-marketing-loops" target="_blank" rel="noopener" aria-label="suede-marketing-loops source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-marketing-plan.html"><b>Suede Marketing Planning Skills</b><span>Produce a full marketing plan, or a ranked shortlist of tactics, sized to the current budget, team, and stage.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-marketing-plan" target="_blank" rel="noopener" aria-label="suede-marketing-plan source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-product-marketing.html"><b>Suede Product Marketing Skills</b><span>Establish the product context every other marketing lane reads from.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-product-marketing" target="_blank" rel="noopener" aria-label="suede-product-marketing source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-reverse-engineer-anyone.html"><b>Suede Reverse Engineer Anyone Skills</b><span>Work out how anyone grew, in date order, and which of their moves to copy.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-reverse-engineer-anyone" target="_blank" rel="noopener" aria-label="suede-reverse-engineer-anyone source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="lane-head"><h4>Strategy &amp; research</h4><span class="lane-count">9</span></div>
+        <div class="row-wrap"><a class="row" href="./suede-competitor-profiling.html"><b>Suede Competitor Profiling Skills</b><span>Keep a sourced file on what each rival charges, ships, and gets praised for.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-competitor-profiling" target="_blank" rel="noopener" aria-label="suede-competitor-profiling source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-competitors.html"><b>Suede Competitor Comparison Skills</b><span>Write a fair comparison page that helps buyers choose you and switch.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-competitors" target="_blank" rel="noopener" aria-label="suede-competitors source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-customer-research.html"><b>Suede Customer Research Skills</b><span>Turn interviews, tickets, and reviews into customer quotes you can trace and use.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-customer-research" target="_blank" rel="noopener" aria-label="suede-customer-research source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-gtm-roadmap.html"><b>Suede GTM Roadmap Skills</b><span>Decide which marketing channel to add next, and what has to work before you add another.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-gtm-roadmap" target="_blank" rel="noopener" aria-label="suede-gtm-roadmap source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-marketing-council.html"><b>Suede Marketing Council Skills</b><span>Put one hard marketing call to a panel of simulated advisors and hear where they split.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-marketing-council" target="_blank" rel="noopener" aria-label="suede-marketing-council source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-marketing-loops.html"><b>Suede Marketing Loop Skills</b><span>Hand a weekly marketing chore to an agent, with rules for when to act and when to stop.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-marketing-loops" target="_blank" rel="noopener" aria-label="suede-marketing-loops source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-marketing-plan.html"><b>Suede Marketing Planning Skills</b><span>Plan your next 90 days of marketing around the budget and people you have.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-marketing-plan" target="_blank" rel="noopener" aria-label="suede-marketing-plan source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-product-marketing.html"><b>Suede Product Marketing Skills</b><span>Write down who you sell to and why they buy, so every other marketing skill starts there.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-product-marketing" target="_blank" rel="noopener" aria-label="suede-product-marketing source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-reverse-engineer-anyone.html"><b>Suede Reverse Engineer Anyone Skills</b><span>Trace how a company or creator grew, move by move, and choose which moves to copy.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-reverse-engineer-anyone" target="_blank" rel="noopener" aria-label="suede-reverse-engineer-anyone source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
       <div class="lane" id="lane-creator">
         <div class="lane-head"><h4>Creator toolkit</h4><span class="lane-count">4</span></div>
-        <div class="row-wrap"><a class="row" href="./suede-campaign-in-a-box.html"><b>Suede Campaign in a Box Skills</b><span>Packages rollout phases, copy, content calendar, fan actions, page sections, and next moves.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-campaign-in-a-box" target="_blank" rel="noopener" aria-label="suede-campaign-in-a-box source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="suede-release-linter.html"><b>Suede Release Linter Skills</b><span>Release metadata, files, credits, splits, samples, provenance, and readiness audit.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-release-linter" target="_blank" rel="noopener" aria-label="suede-release-linter source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="suede-rights-passport.html"><b>Suede Rights Passport Skills</b><span>Audit ownership, splits, samples, and provenance, then build the local rights package with credits, license notes, and structured metadata.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-rights-passport" target="_blank" rel="noopener" aria-label="suede-rights-passport source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
-        <div class="row-wrap"><a class="row" href="./suede-sync-packaging.html"><b>Suede Sync Packaging Skills</b><span>Prepares sync-style review packages with asset checks, lyric flags, rights status, and clearance questions.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-sync-packaging" target="_blank" rel="noopener" aria-label="suede-sync-packaging source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-campaign-in-a-box.html"><b>Suede Campaign in a Box Skills</b><span>Roll out a song, show, or catalog from first tease to follow-up, with the posts drafted.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-campaign-in-a-box" target="_blank" rel="noopener" aria-label="suede-campaign-in-a-box source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="suede-release-linter.html"><b>Suede Release Linter Skills</b><span>Catch missing files, bad artwork, and split gaps before you send a release out.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-release-linter" target="_blank" rel="noopener" aria-label="suede-release-linter source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="suede-rights-passport.html"><b>Suede Rights Passport Skills</b><span>Gather who owns what on a track, from splits to samples, in one package you can hand over.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-rights-passport" target="_blank" rel="noopener" aria-label="suede-rights-passport source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
+        <div class="row-wrap"><a class="row" href="./suede-sync-packaging.html"><b>Suede Sync Packaging Skills</b><span>Get a song ready to pitch for film, TV, and games, with open clearances listed up front.</span></a><a class="row-src" href="https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-sync-packaging" target="_blank" rel="noopener" aria-label="suede-sync-packaging source folder on GitHub"><span>src</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5"/><path d="M9.5 2.5 2.5 9.5"/></svg></a></div>
       </div>
     </section>
   </section>
@@ -1178,7 +1223,7 @@
 
   <section class="shell" aria-labelledby="field-notes">
     <h2 id="field-notes">Field notes</h2>
-    <p class="section-sub">Why the pack is shaped this way: how 81 skills stay cheap to carry, how they route without colliding, and what the Suede Thought Graph shipping search is doing.</p>
+    <p class="section-sub">Why the pack is shaped this way: how 87 skills stay cheap to carry, how they route without colliding, and what the Suede Thought Graph shipping search is doing.</p>
     <div class="notes reveal">
       <a class="note-row" href="../blog/progressive-disclosure-ship-dag-and-mcp.html">
         <span class="note-date">Aug 2026</span>
@@ -1224,339 +1269,69 @@
   </section>
 
   <section class="shell" id="changelog" aria-labelledby="changelog-headline">
-    <a id="hero-shiplog" data-status="prepared" href="#changelog" aria-label="Ship log. Prepared Nov 14 &middot; base 8567ff7 Public page audits with bounded network requests 777 commits &middot; 30 weeks &middot; read the full ship log -&gt;. Jump to the changelog.">
+    <a id="hero-shiplog" data-status="released" href="../#changelog" aria-label="Ship log. Released Dec 31 &middot; efcfdc0 Suede GTM Roadmap works from your channels, whatever they are 1022 commits &middot; 32 weeks &middot; read the full ship log -&gt;. Read the full changelog on the homepage.">
       <span class="hero-spark" aria-hidden="true">
-        <span style="height:8%"></span>
-        <span style="height:2%"></span>
-        <span style="height:2%"></span>
-        <span style="height:45%"></span>
-        <span style="height:80%"></span>
-        <span style="height:32%"></span>
-        <span style="height:38%"></span>
-        <span style="height:33%"></span>
-        <span style="height:52%"></span>
-        <span style="height:30%"></span>
-        <span style="height:52%"></span>
-        <span style="height:38%"></span>
-        <span style="height:39%"></span>
-        <span style="height:45%"></span>
-        <span style="height:41%"></span>
-        <span style="height:38%"></span>
-        <span style="height:21%"></span>
+        <span style="height:3%"></span>
         <span style="height:0%"></span>
-        <span style="height:12%"></span>
+        <span style="height:1%"></span>
+        <span style="height:4%"></span>
+        <span style="height:31%"></span>
         <span style="height:17%"></span>
-        <span style="height:6%"></span>
-        <span style="height:100%"></span>
-        <span style="height:70%"></span>
-        <span style="height:52%"></span>
-        <span style="height:58%"></span>
-        <span style="height:38%"></span>
-        <span style="height:62%"></span>
-        <span style="height:100%"></span>
+        <span style="height:16%"></span>
+        <span style="height:12%"></span>
+        <span style="height:18%"></span>
+        <span style="height:11%"></span>
         <span style="height:15%"></span>
-        <span style="height:53%"></span>
+        <span style="height:16%"></span>
+        <span style="height:14%"></span>
+        <span style="height:15%"></span>
+        <span style="height:7%"></span>
+        <span style="height:19%"></span>
+        <span style="height:10%"></span>
+        <span style="height:1%"></span>
+        <span style="height:2%"></span>
+        <span style="height:5%"></span>
+        <span style="height:4%"></span>
+        <span style="height:32%"></span>
+        <span style="height:26%"></span>
+        <span style="height:20%"></span>
+        <span style="height:20%"></span>
+        <span style="height:12%"></span>
+        <span style="height:20%"></span>
+        <span style="height:38%"></span>
+        <span style="height:8%"></span>
+        <span style="height:18%"></span>
+        <span style="height:29%"></span>
+        <span style="height:100%"></span>
       </span>
       <span class="hero-shiplog-text">
-        <span class="hero-shiplog-top">Prepared Nov 14 <b>&middot; base 8567ff7</b></span>
-        <span class="hero-shiplog-title">Public page audits with bounded network requests</span>
-        <span class="hero-shiplog-more">777 commits &middot; 30 weeks &middot; read the full ship log -&gt;</span>
+        <span class="hero-shiplog-top">Released Dec 31 <b>&middot; efcfdc0</b></span>
+        <span class="hero-shiplog-title">Suede GTM Roadmap works from your channels, whatever they are</span>
+        <span class="hero-shiplog-more">1022 commits &middot; 32 weeks &middot; read the full ship log -&gt;</span>
       </span>
     </a>
     <div class="clog-grid">
       <div class="clog-rail reveal">
-        <h2 id="changelog-headline">Changelog. Straight from main.</h2>
-        <p class="section-sub">Every entry is a real commit: what changed, when it landed, and the hash that proves it. No "various improvements."</p>
-        <p class="clog-fresh">Version 0.18.0 released 2026-09-06</p>
-        <a class="clog-more" href="https://github.com/JasonColapietro/suede-creator-skills/commits/main" target="_blank" rel="noopener">Full history on GitHub -&gt;</a>
+        <h2 id="changelog-headline">Latest changes</h2>
+        <p class="section-sub">See the three most recent updates to Suede Skills.</p>
+        <p class="clog-fresh">Version 0.20.8 released 2026-12-31</p>
+        <a class="clog-more" href="../#changelog">View the full changelog &rarr;</a>
       </div>
       <ol class="clog reveal">
         <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-09-06</span>
-            <span class="clog-tag">New skills</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/317f6d5" target="_blank" rel="noopener" aria-label="View commit 317f6d5 on GitHub">317f6d5</a>
-          </p>
-          <h3>Google Play delivery and cross-surface parity join the pack</h3>
-          <p class="clog-detail">Version 0.18.0 adds two skills. <code>suede-play-release</code> takes an Android build from credential preflight through AAB upload, track promotion, and a staged rollout, then reads back from the Play Developer API what production is actually serving. <code>suede-parity-contract</code> generates a machine-readable contract from one surface's live constants and makes every other surface assert against it, so a threshold that drifts between web, iOS, and Android fails a test instead of reaching a user. Both ship in the full plugin; the pack now counts 76 skills.</p>
+          <p class="clog-meta"><span class="clog-date">2026-12-31</span><span class="clog-tag">Skill update</span><a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/efcfdc089905412c445aa8fdbebcc52446baf59f" target="_blank" rel="noopener" aria-label="View commit efcfdc0 on GitHub">efcfdc0</a></p>
+          <h3 class="clog-title">Suede GTM Roadmap works from your channels, whatever they are</h3>
+          <p class="clog-detail">Version 0.20.8 landed on main. The skill, its worked example and its test prompts now talk about kinds of channels, such as short videos and search ads, instead of naming platforms.</p>
         </li>
         <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-09-05</span>
-            <span class="clog-tag clog-tag--fix">Fix</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/d8ba14d" target="_blank" rel="noopener" aria-label="View commit d8ba14d on GitHub">d8ba14d</a>
-          </p>
-          <h3>The marketplace loads again, and the 74 skills pass an audit</h3>
-          <p class="clog-detail">Version 0.17.0 fixes the plugin manifests so the four marketplace entries load in Claude Code 2.1: the full pack is a strict manifest, the three subsets root at <code>skills/</code>, and the Graph Flo XR agent profiles ship inside their skill folder. A read-through of the 74 skills repaired 19 defects, among them two truncated Codex descriptions, two stale Suede Ship Gate names, a dead slash-tool reference, an advisory-gate contradiction, two <code>NOT FOR</code> clauses the validator could not see, and nine catalog descriptions resynced to their skills. <code>DISTRIBUTION.md</code> records where the pack is listed and where it is not, the homepage proof tape says 74 and is now guarded, and a vendorable <code>frontend-design-review</code> copy gives single-skill directories a stable link.</p>
+          <p class="clog-meta"><span class="clog-date">2026-12-31</span><span class="clog-tag">New skill</span><a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/a68d6119bb04c3c4c5403b7b575b1b2b862ad568" target="_blank" rel="noopener" aria-label="View commit a68d611 on GitHub">a68d611</a></p>
+          <h3 class="clog-title">Suede GTM Roadmap puts your marketing channels in order</h3>
+          <p class="clog-detail">Version 0.20.7 landed on main for Claude Code and Codex. The new skill checks that every inquiry gets an answer, matches channels to how your buyers buy, and names the one step to take now. Each step has a dated test that opens the next one.</p>
         </li>
         <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-26</span>
-            <span class="clog-tag">Design</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/ae08836" target="_blank" rel="noopener" aria-label="View commit ae08836 on GitHub">ae08836</a>
-          </p>
-          <h3>Both design skills get a vetted component source</h3>
-          <p class="clog-detail">Version 0.16.0 gives <code>suede-design</code> and <code>johnny-suede-design</code> one vetted UI component-source reference each, listing only sources that cleared a live load, a license read, and a threat-reputation scan, each pinned to its source repository. A seven-check adoption checklist governs every import, one evaluated source is held as not-yet-vetted with its promotion conditions stated, and the reference loads only during component imports.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-21</span>
-            <span class="clog-tag">Orchestration</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/d8a6ae8" target="_blank" rel="noopener" aria-label="View commit d8a6ae8 on GitHub">d8a6ae8</a>
-          </p>
-          <h3>Graph search replaces the fixed shipping DAG</h3>
-          <p class="clog-detail">Version 0.15.0 replaces <code>suede-graph-flo-xr</code>'s fixed single-plan DAG with a bounded Graph-of-Thoughts search. It generates competing plans, scores and prunes them, adversarially refutes and improves survivors, aggregates compatible lanes, then builds, reviews, and gates only the selected plan. Light, standard, and deep stop at 55, 110, and 200 total agent calls. Production access remains read-only; the skill never deploys.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag">MCP</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/1e2d70e" target="_blank" rel="noopener" aria-label="View commit 1e2d70e on GitHub">1e2d70e</a>
-          </p>
-          <h3>Six specialities, and an MCP that navigates them</h3>
-          <p class="clog-detail">Version 0.14.0 splits the lopsided specialty and gives the MCP a way through the whole pack. The five-way cut shipped hours earlier left <em>Convert &amp; earn</em> at 23 while every other bucket sat between 9 and 15, so it splits on its real seam: Demand channels 8 and Revenue &amp; retention 15, alongside Ship 15, Craft 9, Get found 12, and Strategy &amp; rights 14. Largest bucket 23 to 15. The MCP could previously only be pointed at the three bundle areas; it now ships <code>list_suede_specialties</code> and a <code>suede://specialties</code> resource so a client picks a group before asking for skills, accepts <code>--profile</code> for any one specialty, and advertises only the specialities a given profile can serve. Closes a real hole on the way: <code>amazon-returns-recovery</code> and <code>subscription-recovery</code> sat in the catalog and on the site behind no registered server, unreachable by any MCP client. <code>consumer</code> was a valid profile that <code>.mcp.json</code> did not register.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag clog-tag--fix">Rework</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/67c4c7f" target="_blank" rel="noopener" aria-label="View commit 67c4c7f on GitHub">67c4c7f</a>
-          </p>
-          <h3>The pack gets five specialities</h3>
-          <p class="clog-detail">Version 0.13.0 re-cuts how the pack is browsed. The 73 skills were grouped four ways by <code>area</code> (marketing 41, workflow 25, creator 5, consumer 2) and separately eight ways on the catalog page, with two more inconsistent cuts on the homepage. Marketing was a 41-name wall in every one of them. There are now five specialities, each with named sub-lanes: Ship 15, Craft 9, Get found 12, Convert &amp; earn 23, Strategy &amp; rights 14. The largest bucket goes 41 to 23. <code>area</code> is deliberately unchanged. It still decides which plugin bundle and MCP profile ships a skill, so nothing moved between install surfaces. <code>list_suede_skills</code> and <code>search_suede_skills</code> take a <code>specialty</code> filter, and the per-specialty counts on all three site surfaces are generated guards, not hand-typed numbers.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag clog-tag--guard">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/687d7b9" target="_blank" rel="noopener" aria-label="View commit 687d7b9 on GitHub">687d7b9</a>
-          </p>
-          <h3>Every page in the estate shares one mobile nav</h3>
-          <p class="clog-detail">The last page still carrying its own navigation markup moves onto the shared no-JS-safe <code>&lt;details&gt;</code> disclosure, and a drift guard now covers all 101 pages, so a page added later cannot ship a nav that behaves differently from the rest of the estate.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag clog-tag--guard">Perf</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/51bcfd0" target="_blank" rel="noopener" aria-label="View commit 51bcfd0 on GitHub">51bcfd0</a>
-          </p>
-          <h3>Interior pages stop re-downloading their stylesheet</h3>
-          <p class="clog-detail">The interior-page CSS was inlined into every page, so a reader moving between skill pages paid for the same bytes on every navigation. It is now one extracted stylesheet the browser caches once and reuses across the estate.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag clog-tag--guard">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/f7ca90b" target="_blank" rel="noopener" aria-label="View commit f7ca90b on GitHub">f7ca90b</a>
-          </p>
-          <h3>All 73 skill pages get the same install block</h3>
-          <p class="clog-detail">Install instructions differed page to page in wording and placement. Every skill page now carries an identical install block with a copy button, so the path from reading a skill to running it is the same everywhere.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-16</span>
-            <span class="clog-tag clog-tag--guard">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/86f7c99" target="_blank" rel="noopener" aria-label="View commit 86f7c99 on GitHub">86f7c99</a>
-          </p>
-          <h3>The estate gets a display face and a truth sweep</h3>
-          <p class="clog-detail">Fraunces lands as the display face, the hero gains contrast, and every stated pack figure is re-measured against the real count after the pack moved 71 to 73 — the growth had left stale numbers on pages the existing guards did not cover. Ships with a set of mobile P0 fixes found in the same pass.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-15</span>
-            <span class="clog-tag">Rework</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/1163506" target="_blank" rel="noopener" aria-label="View commit 1163506 on GitHub">1163506</a>
-          </p>
-          <h3>The entire skill pack gets its first major redesign</h3>
-          <p class="clog-detail">Version 0.12.0 gives all 73 skills clearer routing, 1,149 fewer hot-path instruction lines, progressive-disclosure references, and bounded orchestration. The portable <code>SKILL.md</code> format gives Grok and other skills-compatible agents a leaner signal without changing Claude Code, Codex, or MCP installs.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-10</span>
-            <span class="clog-tag clog-tag--fix">MCP</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/a49a998" target="_blank" rel="noopener" aria-label="View commit a49a998 on GitHub">a49a998</a>
-          </p>
-          <h3>Skill search stops needing your exact wording</h3>
-          <p class="clog-detail">A shared four-character stem now counts toward a match in <code>search_suede_skills</code>, and a stopword list replaces the length floor that dropped <code>ai</code> and <code>qa</code>. A 15-case routing eval runs in CI.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-09</span>
-            <span class="clog-tag clog-tag--fix">MCP</span>
-          <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/15de94d" target="_blank" rel="noopener" aria-label="View commit 15de94d on GitHub">15de94d</a>
-          </p>
-          <h3>41 skills come out from behind the MCP</h3>
-          <p class="clog-detail">Version 0.11.0 gives the marketing and consumer lanes a profile that can reach them. Adds a <code>suede_marketing_mcp</code> registration, a <code>search_suede_skills</code> tool that ranks skills against a task description, and <code>includeBody</code> on <code>get_suede_skill</code>.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-04</span>
-            <span class="clog-tag">New skill</span>
-          </p>
-          <h3>The shipping DAG gets a copy twin</h3>
-          <p class="clog-detail"><code>suede-ship-copy</code> runs the same graph over a piece of writing: five blind research lenses, an audit that opens every agent-generated claim against its source, three independent angles, one message per section, adversarial review, and a deslop pass. Facts you supply yourself are given and never audited. The pack moves 69 -&gt; 70.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-04</span>
-            <span class="clog-tag">New skill</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/a086a81" target="_blank" rel="noopener" aria-label="View commit a086a81 on GitHub">a086a81</a>
-          </p>
-          <h3>Instagram growth gets an evidence system</h3>
-          <p class="clog-detail">Version 0.10.0 adds <code>suede-instagram-growth</code>: authorized account audits, attention-versus-conversion mapping, Reels, carousels, Stories, experiment cards, and an approval-gated daily loop. The pack moves 68 -&gt; 70 and the marketing lane moves 38 -&gt; 39.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-04</span>
-            <span class="clog-tag clog-tag--fix">Route fix</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/831214b" target="_blank" rel="noopener" aria-label="View commit 831214b on GitHub">831214b</a>
-          </p>
-          <h3>Shipping and CI stop sharing one name</h3>
-          <p class="clog-detail"><code>suede-ci-gate</code> now unambiguously owns CI and branch protection, while <code>suede-graph-flo-xr</code> owns the full shipping DAG. Public catalog, install, routing, documentation, and sitemap references match.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-03</span>
-            <span class="clog-tag">New skill</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/e51c635" target="_blank" rel="noopener" aria-label="View commit e51c635 on GitHub">e51c635</a>
-          </p>
-          <h3>The canonical shipping DAG joins the pack</h3>
-          <p class="clog-detail"><code>suede-graph-flo-xr</code> adds scout, multi-lens research, gap criticism, collision-free lanes, parallel build, dual review, adversarial refutation, integration gates, and release verification. The pack moves 67 -&gt; 68.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-01</span>
-            <span class="clog-tag clog-tag--fix">Fix</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/67a2b51" target="_blank" rel="noopener" aria-label="View commit 67a2b51 on GitHub">67a2b51</a>
-          </p>
-          <h3>Reserved MCP metadata no longer breaks startup</h3>
-          <p class="clog-detail">Version 0.9.2 accepts the protocol-reserved <code>_meta</code> object sent by current Codex clients while continuing to reject unrelated parameters. Both Suede MCP profiles now complete discovery.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-01</span>
-            <span class="clog-tag clog-tag--fix">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/f7cd12e" target="_blank" rel="noopener" aria-label="View commit f7cd12e on GitHub">f7cd12e</a>
-          </p>
-          <h3>The thirty-eight marketing skills stop being invisible</h3>
-          <p class="clog-detail">The marketing and growth lane opened inside the gold install band instead of the catalog, rendering gold on gold at a contrast ratio of 1.0. The same thirty-eight were missing from <code>llms.txt</code> and their plugin was advertised nowhere. Counts on this page still read 28. Every fix ships with a validator guard.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-08-01</span>
-            <span class="clog-tag clog-tag--guard">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/8e30eca" target="_blank" rel="noopener" aria-label="View commit 8e30eca on GitHub">8e30eca</a>
-          </p>
-          <h3>Seventy-two pages become keyboard passable</h3>
-          <p class="clog-detail">All 68 skill pages plus the catalog, install, copy bank and both blog pages now ship a skip link targeting a focusable <code>&lt;main&gt;</code>, per WCAG 2.4.1. Four homepage labels also stopped using the fill-only red as text, clearing 4.5:1 against every composited background.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-28</span>
-            <span class="clog-tag clog-tag--fix">Rework</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/189ae51" target="_blank" rel="noopener" aria-label="View commit 189ae51 on GitHub">189ae51</a>
-          </p>
-          <h3>The marketing stack becomes Suede-native</h3>
-          <p class="clog-detail">Version 0.9.1 rewrites thirty-eight marketing and growth skills around Suede contracts, evidence and authority boundaries, interruption-safe state, deterministic routing, and aligned metadata, evals, references, and docs.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-27</span>
-            <span class="clog-tag">New skill</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/f0c3751" target="_blank" rel="noopener" aria-label="View commit f0c3751 on GitHub">f0c3751</a>
-          </p>
-          <h3>The anti-slop pass joins the pack</h3>
-          <p class="clog-detail">suede-deslop strips AI writing patterns from finished prose: a merged kill list, structure fixes, active voice, varied rhythm, and a 50-point score gate. The pack goes 28 -&gt; 29.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-27</span>
-            <span class="clog-tag clog-tag--fix">Fix</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/6cc4e3f" target="_blank" rel="noopener" aria-label="View commit 6cc4e3f on GitHub">6cc4e3f</a>
-          </p>
-          <h3>Fleet runs survive a sleeping Mac</h3>
-          <p class="clog-detail">suede-codex-fleet now spawns every worker under caffeinate -i: the machine holds awake for exactly as long as workers run, releases the moment the fleet drains, and the slept-mid-run failure signature gets its own troubleshooting entry.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-25</span>
-            <span class="clog-tag">New skill</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/7cc263a" target="_blank" rel="noopener" aria-label="View commit 7cc263a on GitHub">7cc263a</a>
-          </p>
-          <h3>Full Send joins the public pack</h3>
-          <p class="clog-detail">Version 0.7.0 adds the outcome router, one honest Codex marketplace entry, Codex-native plugin metadata, workflow MCP discovery, deterministic triggers, and synchronized full-pack docs.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-20</span>
-            <span class="clog-tag clog-tag--guard">Guard</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/aeaa416" target="_blank" rel="noopener" aria-label="View commit aeaa416 on GitHub">aeaa416</a>
-          </p>
-          <h3>The validator now polices what the public copy is allowed to say</h3>
-          <p class="clog-detail">Reserved internal names can never appear in a public file again: every public text file is scanned against hashed sequences, so a slip fails the build instead of shipping.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-19</span>
-            <span class="clog-tag clog-tag--guard">Guard</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/7be1d7c" target="_blank" rel="noopener" aria-label="View commit 7be1d7c on GitHub">7be1d7c</a>
-          </p>
-          <h3>Plugin packaging gets a semver contract</h3>
-          <p class="clog-detail">The packaged plugin must version like it means it. Tests cover shallow and versioned installs, and <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/e1adeff" target="_blank" rel="noopener">e1adeff</a> makes packaged-plugin history validate safely on the same day.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-19</span>
-            <span class="clog-tag">Quality</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/678f796" target="_blank" rel="noopener" aria-label="View commit 678f796 on GitHub">678f796</a>
-          </p>
-          <h3>The creator lane gets industry-benchmark upgrades</h3>
-          <p class="clog-detail">Rights Passport, MCP lifecycle, deterministic routing, and immutable CI, validated against current main and passed through an independent adversarial review.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-19</span>
-            <span class="clog-tag clog-tag--guard">Guard</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/406a1d5" target="_blank" rel="noopener" aria-label="View commit 406a1d5 on GitHub">406a1d5</a>
-          </p>
-          <h3>The changelog audits itself</h3>
-          <p class="clog-detail">The build fails if a cited hash doesn't resolve to a real commit, entries fall out of date order, or the versioned release pill disagrees with the release entry. This page can't quietly lie.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-19</span>
-            <span class="clog-tag">New skills</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/6acc19f" target="_blank" rel="noopener" aria-label="View commit 6acc19f on GitHub">6acc19f</a>
-          </p>
-          <h3>Android lane opens: android-app-factory + suede-recommend-next-action</h3>
-          <p class="clog-detail">One prompt to a Play-Store-ready Kotlin/Compose build, plus a skill that reads repo state and names the single next move. The pack goes 25 -&gt; 27.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-18</span>
-            <span class="clog-tag clog-tag--fix">Fix</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/df4c925" target="_blank" rel="noopener" aria-label="View commit df4c925 on GitHub">df4c925</a>
-          </p>
-          <h3>MCP server finds its skills from any install path</h3>
-          <p class="clog-detail"><code>suede_creator_mcp</code> now resolves its catalog through <code>CLAUDE_PLUGIN_ROOT</code> instead of assuming a fixed layout, so marketplace-cache installs stop coming up empty.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-13</span>
-            <span class="clog-tag">Site</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/7cdb9df" target="_blank" rel="noopener" aria-label="View commit 7cdb9df on GitHub">7cdb9df</a>
-          </p>
-          <h3>Homepage v2: the hero terminal rotates all six lanes</h3>
-          <p class="clog-detail">Ten commits in one sitting: a live sample session that cycles disciplines, a lane index, and copy with an actual hook.</p>
-        </li>
-        <li>
-          <p class="clog-meta">
-            <span class="clog-date">2026-07-12</span>
-            <span class="clog-tag">New skills</span>
-            <a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/a2db2a8" target="_blank" rel="noopener" aria-label="View commit a2db2a8 on GitHub">a2db2a8</a>
-          </p>
-          <h3>Consumer-recovery lane: the negotiator points at your bills</h3>
-          <p class="clog-detail">amazon-returns-recovery runs fee discovery and live-chat disputes; subscription-recovery generalizes it to any recurring charge.</p>
+          <p class="clog-meta"><span class="clog-date">2026-12-30</span><span class="clog-tag">Plugin update</span><a class="clog-hash" href="https://github.com/JasonColapietro/suede-creator-skills/commit/4c091407dd283c43c1bd8b32ff9ae965247c25b7" target="_blank" rel="noopener" aria-label="View commit 4c09140 on GitHub">4c09140</a></p>
+          <h3 class="clog-title">Pack Ship checks every README graphic against the catalog</h3>
+          <p class="clog-detail">Version 0.20.6 landed on main for Claude Code and Codex. Pack Ship now catches missing tiles, outdated labels and stale alt text before a release. The README shows all 86 skills, including Upskill and Pack Ship. Shared links use the catalog’s six-color grid.</p>
         </li>
       </ol>
     </div>
@@ -1566,9 +1341,9 @@
 <section class="ship-strip" aria-label="Install the pack">
   <div class="shell">
     <p class="ship-strip-head">Proof is part of the release.</p>
-    <p class="ship-strip-sub">First install takes two commands. After the marketplace is added, install is one. Every skill is plain Markdown.</p>
+    <p class="ship-strip-sub">First install takes two commands in your terminal. After the marketplace is added, install is one. Every skill’s instructions are plain Markdown.</p>
     <div class="ship-strip-row">
-      <code><span class="prompt">$</span> /plugin marketplace add JasonColapietro/suede-creator-skills &rarr; /plugin install suede-skills@suede</code>
+      <code><span class="prompt">$</span> claude plugin marketplace add JasonColapietro/suede-creator-skills &amp;&amp; claude plugin install suede-skills@suede</code>
       <a href="../plugins.html">All install paths</a>
     </div>
   </div>
@@ -1580,7 +1355,7 @@
   <div class="shell footer-inner">
     <div class="footer-brand">
       <img src="../assets/suede-ai-logo-transparent.webp" alt="Suede" width="24" height="24" onerror="this.style.display='none'">
-      <span>Built by <strong>Jason Colapietro</strong> / Suede</span>
+      <span>Built by <strong>Jason Colapietro</strong> / Suede (Suede AI)</span>
     </div>
     <div class="footer-links">
       <a href="#changelog">Changelog</a>
@@ -1619,13 +1394,14 @@
 <script>
   // Progressive enhancement only: the commands are plain selectable text without JS.
   document.querySelectorAll("[data-copy]").forEach(function (btn) {
+    var label = btn.getAttribute("aria-label");
     btn.addEventListener("click", function () {
-      var code = document.getElementById("install-code");
+      var code = btn.parentElement.querySelector("code");
       if (!code || !navigator.clipboard) return;
-      navigator.clipboard.writeText(code.textContent.replace(/^\$ /gm, "")).then(function () {
+      navigator.clipboard.writeText(code.textContent).then(function () {
         btn.textContent = "Copied";
-        btn.setAttribute("aria-label", "Copied install commands");
-        setTimeout(function () { btn.textContent = "Copy"; btn.setAttribute("aria-label", "Copy install commands"); }, 1600);
+        btn.setAttribute("aria-label", label.replace("Copy", "Copied"));
+        setTimeout(function () { btn.textContent = "Copy"; btn.setAttribute("aria-label", label); }, 1600);
       });
     });
   });

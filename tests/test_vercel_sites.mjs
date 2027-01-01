@@ -1,11 +1,16 @@
 // skills.suedeai.ai on Vercel: the pack site without /directory/, linking to suedeai.directory.
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { checkSocialCard } from "../scripts/social-card.mjs";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { buildSkills, toDirectoryHost, skillsText, enrichStructuredData, sitemapLastmods } from "../scripts/build-vercel.mjs";
+import { buildSkills, leadWithInstall, packSkills, toDirectoryHost, skillsText, enrichStructuredData, sitemapLastmods } from "../scripts/build-vercel.mjs";
 import { build as buildDirectory } from "../scripts/build-directory-site.mjs";
+import { addCard, addInline, inlineForm, signupTag, SIGNUP_SCRIPT } from "../scripts/email-capture.mjs";
+import { VISIT_SCRIPT, withVisitCount } from "../scripts/visit-count.mjs";
+import vm from "node:vm";
 
 const OLD = "https://skills.suedeai.ai";
 const NEW = "https://suedeai.directory";
@@ -101,6 +106,42 @@ test("the built skills site has no directory pages, no old directory URLs and no
   } finally { fs.rmSync(out, { recursive: true, force: true }); }
 });
 
+test("Skills share artwork matches the catalog grid and the approved logo", () => {
+  const read = file => fs.readFileSync(new URL("../" + file, import.meta.url), "utf8");
+  const svg = read("docs/assets/og-image-v2.svg");
+  checkSocialCard();
+  const { skills, specialties } = JSON.parse(read("mcp/catalog.json"));
+  const css = read("docs/assets/pack-masthead.css");
+  assert.ok(!svg.includes("cipher-knot"), "Retired knot artwork");
+  assert.match(svg, /<rect width="1200" height="630" fill="#000000"/);
+  assert.match(svg, /data-approved-suede-mark="true" href="suede-ai-logo-transparent.png"/);
+  assert.ok(svg.includes('id="skill-count">' + skills.length + '</text>'));
+  const groups = [...svg.matchAll(/<g data-specialty="([^"]+)" fill="(#[a-f0-9]{6})">([\s\S]*?)<\/g>/g)];
+  assert.equal(groups.length, 6);
+  assert.deepEqual(groups.map(m => m[1]), specialties.map(s => s.key));
+  for (const [, key, color, tiles] of groups) {
+    assert.ok(css.includes('[data-specialty="' + key + '"] { --tile: ' + color + ';'), key);
+    assert.equal((tiles.match(/<rect /g) || []).length, skills.filter(s => s.specialty === key).length, key);
+  }
+});
+
+test("Skills share previews use the current rendered card and a content-based cache key", () => {
+  const docs = new URL("../docs/", import.meta.url);
+  const receipt = JSON.parse(fs.readFileSync(new URL("../scripts/social-card-digests.json", import.meta.url)));
+  const digest = file => createHash("sha256").update(fs.readFileSync(new URL(file, docs))).digest("hex");
+  for (const [file, hash] of Object.entries(receipt)) assert.equal(digest(file), hash, file);
+  const png = digest("assets/og-image-v2.png");
+  assert.equal(digest("assets/og-image-cypherpunk.png"), png);
+  for (const rel of ["index.html", "skills/index.html", "guide.html", "skills/suede-code.html"]) {
+    const html = skillsText(fs.readFileSync(new URL(rel, docs), "utf8"), ".html", OLD + "/" + rel);
+    const og = new URL(html.match(/property="og:image" content="([^"]+)"/)[1]);
+    assert.match(html, /property="og:image:alt" content="[^"]*one square per skill/);
+    assert.equal(og.searchParams.get("v"), png.slice(0, 12), rel);
+    assert.equal(html.match(/name="twitter:image" content="([^"]+)"/)[1], og.href);
+    assert.equal(digest(og.pathname.slice(1)), png);
+  }
+});
+
 test("both websites describe their social cards and use the shipped PNG dimensions", async () => {
   const { rewriteText } = await import("../scripts/build-directory-site.mjs");
   const docs = new URL("../docs/", import.meta.url);
@@ -178,6 +219,18 @@ test("directory index.html aliases permanently consolidate without changing pack
   assert.ok(!matches("skills.suedeai.ai", "/index.html"));
 });
 
+test("a skill page's first hero button opens the install commands and keeps every other link", () => {
+  const page = (buttons) => `<p class="lead">Lead.</p>\n      <p>${buttons}</p><h2 id="install-block-title">Install this skill</h2>`;
+  const install = '<a class="button" href="#install-block-title">Install this skill</a>';
+  const folder = '<a class="button secondary" href="https://github.com/o/r">View skill folder</a>';
+  const other = '<a class="button secondary" href="b.html">Pair</a>';
+  assert.equal(leadWithInstall(page('<a class="button" href="https://github.com/o/r">View skill folder</a> <a class="button secondary" href="../plugins.html">Install options</a>')), page(`${install} ${folder}`));
+  assert.equal(leadWithInstall(page('<a class="button" href="../plugins.html">Install the skill</a> ' + folder)), page(`${install} ${folder}`));
+  assert.equal(leadWithInstall(page('<a class="button" href="https://github.com/o/r">View skill folder</a> ' + other)), page(`${install} ${folder} ${other}`));
+  const noBlock = '<p class="lead">Lead.</p>\n<p><a class="button" href="x.html">X</a></p>';
+  assert.equal(leadWithInstall(noBlock), noBlock);
+});
+
 test("each project's vercel.app alias 308s every path to its own domain", () => {
   const aliases = { "suedeai-skills.vercel.app": "https://skills.suedeai.ai", "suedeai-directory.vercel.app": NEW };
   for (const [host, origin] of Object.entries(aliases)) {
@@ -215,6 +268,47 @@ test("public Skills pages share the directory theme and each skill highlights it
       assert.deepEqual(tiles.flatMap((m, i) => m[1] ? [i] : []), [index], file);
     }
   } finally { fs.rmSync(out, { recursive: true, force: true }); }
+});
+
+test("the skills build stops when any skill would publish without the live page design", () => {
+  const repo = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "skills-guard-"));
+  const root = path.join(tmp, "repo"), out = path.join(tmp, "out");
+  const at = (...p) => path.join(root, ...p);
+  const page = at("docs/skills/suede-design-guides.html");
+  const swap = (file, from, to) => {
+    const text = fs.readFileSync(file, "utf8");
+    assert.ok(text.includes(from), `${path.basename(file)} no longer contains ${from}`);
+    fs.writeFileSync(file, text.replace(from, to));
+  };
+  const reset = () => {
+    fs.rmSync(root, { recursive: true, force: true });
+    fs.cpSync(path.join(repo, "docs/skills"), at("docs/skills"), { recursive: true });
+    fs.mkdirSync(at("docs/assets"));
+    for (const css of ["site", "skill", "pack-masthead", "skills-theme"]) fs.copyFileSync(path.join(repo, `docs/assets/${css}.css`), at(`docs/assets/${css}.css`));
+    fs.copyFileSync(path.join(repo, "docs/sitemap.xml"), at("docs/sitemap.xml"));
+    for (const name of packSkills(repo)) {
+      fs.mkdirSync(at("skills", name), { recursive: true });
+      fs.writeFileSync(at("skills", name, "SKILL.md"), "");
+    }
+  };
+  const breaks = {
+    "a skill folder with no page": [() => { fs.mkdirSync(at("skills/suede-new")); fs.writeFileSync(at("skills/suede-new/SKILL.md"), ""); }, /suede-new\.html: page is missing/],
+    "a deleted page": [() => fs.rmSync(page), /suede-design-guides\.html: page is missing/],
+    "a page the catalog does not list": [() => swap(at("docs/skills/index.html"), 'class="row" href="./suede-design-guides.html"', 'class="row" href="./"'), /suede-design-guides\.html: listed 0 times/],
+    "a page without a title": [() => fs.writeFileSync(page, fs.readFileSync(page, "utf8").replace(/<h1>[\s\S]*?<\/h1>/, "")), /suede-design-guides\.html: needs \/assets\/skills-theme\.css exactly once/],
+    "a hand-made hero": [() => swap(page, '<div class="eyebrow">', '<div class="tag">'), /suede-design-guides\.html: masthead is missing/],
+    "an emptied theme": [() => fs.writeFileSync(at("docs/assets/skills-theme.css"), ""), /skills-theme\.css: missing \.skill-masthead/],
+  };
+  try {
+    reset();
+    assert.doesNotThrow(() => buildSkills(out, root), "the current pages must build");
+    for (const [name, [damage, message]] of Object.entries(breaks)) {
+      reset();
+      damage();
+      assert.throws(() => buildSkills(out, root), message, name);
+    }
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 });
 
 test("every retired skill stub on the skills host is backed by a real 301 to its own meta-refresh target", () => {
@@ -401,4 +495,226 @@ test("/agents.md and /AGENTS.md rewrite to each site's own llms.txt as noindex m
       fs.rmSync(out, { recursive: true, force: true });
     }
   }
+});
+
+test("both hosts state who Suede is: canon company and founder facts, official sites, and a same-host breadcrumb", async () => {
+  const { rehomeWebsite, ORG_FACTS } = await import("../scripts/build-directory-site.mjs");
+  const ld = (data) => `<script type="application/ld+json">\n${JSON.stringify(data)}\n</script>`;
+  const parse = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+  const org = { "@type": "Organization", "@id": "https://suedeai.ai/#organization", name: "Suede", url: "https://suedeai.ai", sameAs: ["https://suedeai.org"] };
+  const person = { "@type": "Person", "@id": "https://suedeai.ai/founder#person", name: "Jason Colapietro", sameAs: ["https://jasoncolapietro.com"] };
+  const crumbs = { "@type": "BreadcrumbList", itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${OLD}/` },
+    { "@type": "ListItem", position: 2, name: "Directory", item: `${NEW}/` },
+  ] };
+  const [page] = parse(rehomeWebsite(ld({ "@context": "https://schema.org", "@graph": [org, person, crumbs, { "@type": "Organization", "@id": org["@id"], name: "Suede" }] })));
+  const [o, p, b, ref] = page["@graph"];
+  assert.equal(o.disambiguatingDescription, "Suede's official sites are suedeai.ai, suedeai.agency, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.");
+  assert.equal(o.foundingDate, "2024");
+  assert.match(o.description, /AI engineering and digital marketing company/);
+  assert.deepEqual(p.alternateName, ["Johnny Suede", "Jay Colapietro"]);
+  assert.deepEqual(p.worksFor, { "@id": org["@id"] });
+  assert.deepEqual(b.itemListElement, [{ "@type": "ListItem", position: 1, name: "Directory", item: `${NEW}/` }], "the directory trail stays on its own host");
+  assert.deepEqual(ref, { "@type": "Organization", "@id": org["@id"], name: "Suede" }, "a bare @id reference stays a reference");
+  // A fact a page already states is kept.
+  const [kept] = parse(rehomeWebsite(ld({ ...org, foundingDate: "2025" })));
+  assert.equal(kept.foundingDate, "2025");
+
+  const pageUrl = `${OLD}/index.html`;
+  const html = `<link rel="canonical" href="${OLD}/">\n${ld({ "@context": "https://schema.org", "@graph": [org, person] })}\n</head>`;
+  const [skills] = parse(enrichStructuredData(html, pageUrl, new Map()));
+  assert.equal(skills["@graph"][0].disambiguatingDescription, ORG_FACTS.disambiguatingDescription);
+  assert.deepEqual(skills["@graph"][1].alternateName, ["Johnny Suede", "Jay Colapietro"]);
+
+  const official = ORG_FACTS.disambiguatingDescription;
+  const pack = fs.readFileSync(new URL("../docs/llms.txt", import.meta.url), "utf8");
+  assert.ok(pack.includes(official), "skills.suedeai.ai/llms.txt names Suede's official sites");
+  const founderRecord = pack.slice(pack.indexOf("## Founder record and coverage"));
+  assert.ok(!founderRecord.includes(`${OLD}/skills/`), "skill links belong in the skill sections, not the founder record");
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), "entity-directory-"));
+  try {
+    buildDirectory(out);
+    const guide = fs.readFileSync(path.join(out, "llms.txt"), "utf8");
+    assert.ok(guide.includes(official), "suedeai.directory/llms.txt names Suede's official sites");
+    assert.ok(guide.includes("https://suedeai.ai/blog/suede-ap2-implementer-agentic-commerce"));
+    const home = parse(fs.readFileSync(path.join(out, "index.html"), "utf8"));
+    const trail = home.flatMap((d) => d["@graph"] || [d]).find((n) => n["@type"] === "BreadcrumbList");
+    assert.ok(trail.itemListElement.every((it) => !it.item || it.item.startsWith(`${NEW}/`)), "the directory home trail names no other host");
+  } finally {
+    fs.rmSync(out, { recursive: true, force: true });
+  }
+});
+
+// The visit counter runs in a stand-in browser. No request leaves the test.
+function runVisitCount({ hostname = "skills.suedeai.ai", nav = {}, copyFails = false, referrer = "" } = {}) {
+  const loaded = [], written = [];
+  let referrerAtLoad;
+  const clipboard = { writeText: text => { written.push(text); return copyFails ? Promise.reject(new Error("denied")) : Promise.resolve(); } };
+  const context = vm.createContext({
+    URL, URLSearchParams, location: { hostname }, navigator: { clipboard, ...nav },
+    document: { referrer, createElement: () => ({}), head: { appendChild: el => { loaded.push(el.src); referrerAtLoad = context.document.referrer; } } },
+  });
+  context.window = context;
+  vm.runInContext(fs.readFileSync(VISIT_SCRIPT, "utf8"), context);
+  const queue = () => [...(context.vaq || [])].map(args => [...args]);
+  return { clipboard, loaded, written, referrerAtLoad, events: () => queue().filter(([type]) => type === "event").map(([, data]) => JSON.parse(JSON.stringify(data))),
+    beforeSend: event => queue().find(([type]) => type === "beforeSend")[1](event), counting: () => "va" in context };
+}
+
+test("visit counting stays off outside the live site and for visitors who opt out", async () => {
+  assert.deepEqual(runVisitCount().loaded, ["/_vercel/insights/script.js"]);
+  for (const off of [{ hostname: "localhost" }, { hostname: "suedeai.directory" }, { hostname: "suedeai-skills-git-x.vercel.app" },
+    { nav: { doNotTrack: "1" } }, { nav: { globalPrivacyControl: true } }]) {
+    const page = runVisitCount(off);
+    await page.clipboard.writeText("/plugin install suede-skills@suede");
+    assert.deepEqual([page.loaded, page.counting(), page.written.length], [[], false, 1], JSON.stringify(off));
+  }
+});
+
+test("a visit keeps plain campaign tags only, and an event keeps the path only", () => {
+  const { beforeSend } = runVisitCount();
+  const page = "https://skills.suedeai.ai/plugins.html";
+  const tags = "?utm_source=news.letter&utm_medium=email&utm_campaign=jan-2027&utm_term=ci_gate&utm_content=v2";
+  assert.equal(beforeSend({ type: "pageview", url: `${page}${tags}&email=a%40b.c&token=1#codex` }).url, page + tags);
+  assert.equal(beforeSend({ type: "event", url: page + tags }).url, page);
+  for (const value of ["jane%40example.com", "jane@example.com", "jane%2540example.com", "Jane+Doe", "Jane%20Doe", "x".repeat(65)]) {
+    assert.equal(beforeSend({ type: "pageview", url: `${page}?utm_source=x&utm_content=${value}` }).url, `${page}?utm_source=x`, value);
+  }
+  assert.equal(beforeSend({ type: "pageview", url: `${page}?utm_email=jane&utm_id=7` }).url, page, "only the five standard tags");
+});
+
+test("a page path that holds an email address is not counted", () => {
+  const { beforeSend } = runVisitCount();
+  for (const type of ["pageview", "event"]) for (const name of ["jane@example.com", "jane%40example.com", "jane%2540example.com"]) {
+    assert.equal(beforeSend({ type, url: `https://skills.suedeai.ai/u/${name}` }), null, `${type} ${name}`);
+  }
+});
+
+test("Vercel's script finds the referring site, never the page there or its query", () => {
+  for (const [referrer, sent] of [["https://ref.example/account?email=jane@example.com#x", "https://ref.example/"],
+    ["android-app://com.example.reader/open?q=jane", "android-app://com.example.reader/"], ["", ""]]) {
+    assert.equal(runVisitCount({ referrer }).referrerAtLoad, sent, referrer);
+  }
+});
+
+test("copying an install command records the pack name and nothing else", async () => {
+  const page = runVisitCount();
+  const { installCommands } = await import("../scripts/lib/pack-ship.mjs");
+  const plugins = JSON.parse(fs.readFileSync(new URL("../.claude-plugin/marketplace.json", import.meta.url), "utf8")).plugins.map(p => p.name);
+  const counted = [
+    ...Object.values(installCommands).map(text => [text, "suede-skills"]),
+    ...plugins.flatMap(name => [[`/plugin install ${name}@suede`, name], [`claude plugin install ${name}@suede`, name]]),
+    ["npx skills add JasonColapietro/suede-creator-skills --all", "suede-skills"],
+    ["pipx install suede-creator-skills\nsuede-skills install", "suede-skills"],
+    ["git clone https://github.com/JasonColapietro/suede-creator-skills.git && bash suede-creator-skills/install.sh", "suede-skills"],
+  ];
+  const ignored = ["my private text", "/plugin marketplace add JasonColapietro/suede-creator-skills", "claude plugin install other@market",
+    "npx skills add JasonColapietro/suede-creator-skills --skill suede-ads", "Use suede-code to review my staged diff"];
+  for (const text of [...counted.map(([text]) => text), ...ignored]) await page.clipboard.writeText(text);
+  assert.deepEqual(page.events(), counted.map(([, pack]) => ({ name: "install_command_copied", data: { pack } })));
+  assert.equal(page.written.length, counted.length + ignored.length, "every copy still happens");
+
+  const denied = runVisitCount({ copyFails: true });
+  await assert.rejects(denied.clipboard.writeText(counted[0][0]), /denied/);
+  assert.deepEqual(denied.events(), [], "a failed copy is not counted");
+});
+
+test("the privacy note sits in the footer, once, and a page with nowhere to put it fails", () => {
+  const page = "<html><head></head><body><main><p>x</p></main><footer><p>y</p></footer></body></html>";
+  const once = withVisitCount(page);
+  assert.ok(once.indexOf("<p data-visit-note") > once.indexOf("<footer>") && once.indexOf("<p data-visit-note") < once.indexOf("</footer>"));
+  assert.equal(withVisitCount(once), once);
+  assert.throws(() => withVisitCount("<html><head></head><body><p>x</p></body></html>"), /privacy note/);
+});
+
+// Email sign-up: the shared Suede script served from each site's own origin,
+// the card on every page, inline forms on content pages, and the existing free
+// downloads as lead magnets.
+const readOut = (dir, rel) => fs.readFileSync(path.join(dir, rel), "utf8");
+const tmpDir = name => fs.mkdtempSync(path.join(os.tmpdir(), name));
+const CARD = '<script src="/email-signup.js" defer';
+
+function htmlFiles(dir, base = dir) {
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap(e => {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) return htmlFiles(p, base);
+    return e.name.endsWith(".html") ? [path.relative(base, p).split(path.sep).join("/")] : [];
+  });
+}
+
+test("the card tag names the site, the brand and the privacy policy, and is added once", () => {
+  for (const site of ["suedeai.directory", "skills.suedeai.ai"]) {
+    const tag = signupTag(site);
+    assert.match(tag, new RegExp(`data-site="${site.replace(/\./g, "\\.")}"`));
+    assert.match(tag, /data-name="Suede Skills/);
+    assert.match(tag, /data-privacy="https:\/\/suedeai\.ai\/privacy"/);
+    assert.doesNotMatch(tag, /Suede AI/);
+  }
+  const page = "<html><head><title>x</title></head><body><main><p>x</p></main></body></html>";
+  const once = addCard(page, "suedeai.directory");
+  assert.equal(once.split(CARD).length, 2);
+  assert.equal(addCard(once, "suedeai.directory"), once);
+  assert.equal(addCard('<meta http-equiv="refresh" content="0; url=/"></head><body>', "suedeai.directory").includes(CARD), false);
+  const inline = addInline(page, { source: "home" });
+  assert.ok(inline.indexOf("data-email-signup-inline") < inline.indexOf("</main>"));
+  assert.equal(addInline(inline, { source: "home" }), inline);
+  assert.match(inlineForm({ source: "x", rewardUrl: "/a.pdf", rewardLabel: "A" }), /data-reward-url="\/a\.pdf" data-reward-label="A"/);
+});
+
+test("the directory build ships the script byte for byte and puts the card on every page", () => {
+  const out = tmpDir("dir-signup-");
+  buildDirectory(out);
+  assert.deepEqual(fs.readFileSync(path.join(out, "email-signup.js")), fs.readFileSync(SIGNUP_SCRIPT));
+  const missing = htmlFiles(out).filter(rel => {
+    const html = readOut(out, rel);
+    if (/http-equiv="refresh"/i.test(html) || !/<body\b/i.test(html) || rel.startsWith("assets/")) return false;
+    return html.split(CARD).length !== 2;
+  });
+  assert.deepEqual(missing, []);
+  assert.match(readOut(out, "index.html"), /data-email-signup-inline data-source="home"/);
+  assert.match(readOut(out, "rising/index.html"), /data-email-signup-inline data-source="rising"/);
+  assert.match(readOut(out, "resend/resend-skills/react-email/index.html"), /data-email-signup-inline data-source="skill-detail"/);
+  assert.match(readOut(out, "developer-tools/index.html"), /data-email-signup-inline data-source="listing"/);
+  const state = readOut(out, "state-of-agent-skills/index.html");
+  assert.match(state, /data-reward-url="\/state-of-agent-skills\/grades\.csv"/);
+  assert.ok(fs.existsSync(path.join(out, "state-of-agent-skills/grades.csv")));
+  assert.ok(state.indexOf("data-email-signup-inline") < state.indexOf('href="grades.csv" download'), "form sits above the existing download");
+  // Visit counting belongs to skills.suedeai.ai. The directory has its own.
+  assert.ok(!fs.existsSync(path.join(out, "visit-count.js")));
+  assert.deepEqual(htmlFiles(out).filter(rel => /visit-count|_vercel\/insights/.test(readOut(out, rel))), []);
+  // Listing owners' sign-in pages keep the card away and get no inline form.
+  assert.match(readOut(out, "maker/index.html"), /data-skip="[^"]*\/maker\/\*"/);
+  assert.doesNotMatch(readOut(out, "maker/index.html"), /data-email-signup-inline/);
+});
+
+test("the skills build puts the card on every page and gives the S-Tier PDF to book readers", () => {
+  const out = tmpDir("skills-signup-");
+  buildSkills(out);
+  assert.deepEqual(fs.readFileSync(path.join(out, "email-signup.js")), fs.readFileSync(SIGNUP_SCRIPT));
+  const missing = htmlFiles(out).filter(rel => {
+    const html = readOut(out, rel);
+    if (/http-equiv="refresh"/i.test(html) || !/<body\b/i.test(html) || rel.startsWith("assets/")) return false;
+    return html.split(CARD).length !== 2;
+  });
+  assert.deepEqual(missing, []);
+  // Every reader page counts the visit once and says so on the page.
+  assert.deepEqual(fs.readFileSync(path.join(out, "visit-count.js")), fs.readFileSync(VISIT_SCRIPT));
+  assert.deepEqual(htmlFiles(out).filter(rel => {
+    const html = readOut(out, rel);
+    const reader = !/http-equiv="refresh"/i.test(html) && /<body\b/i.test(html) && !rel.startsWith("assets/");
+    const count = part => html.split(part).length - 1;
+    return count('<script src="/visit-count.js" defer></script>') !== Number(reader) || count("<p data-visit-note") !== Number(reader);
+  }), []);
+  assert.match(readOut(out, "index.html"), /data-email-signup-inline data-source="home"/);
+  // The lower copy button says where its commands go.
+  const band = readOut(out, "index.html").match(/<section id="ship-band"[\s\S]*?<\/section>/)[0];
+  assert.match(band.replace(/<[^>]*>/g, " "), /\bterminal\b/);
+  assert.match(readOut(out, "open-geo/index.html"), /data-email-signup-inline data-source="open-geo"/);
+  assert.match(readOut(out, "skills/suede-seo-audit.html"), /data-email-signup-inline data-source="skill-page"/);
+  assert.match(readOut(out, "blog/why-breadth-is-free.html"), /data-email-signup-inline data-source="article-end"/);
+  const book = readOut(out, "book/index.html");
+  assert.match(book, /data-source="free-book"[^>]*data-reward-url="\/book\/s-tier\.pdf"/);
+  assert.ok(book.indexOf("data-email-signup-inline") < book.indexOf('href="s-tier.pdf" download'), "form sits above the existing download");
+  assert.match(readOut(out, "book/the-rules.html"), /data-source="free-chapter"[^>]*data-reward-url="\/book\/s-tier\.pdf"/);
+  assert.ok(fs.existsSync(path.join(out, "book/s-tier.pdf")));
 });

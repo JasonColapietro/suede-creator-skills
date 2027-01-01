@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
-import { createHash } from "node:crypto";
+import { hash } from "node:crypto";
 import { spawnSync } from "node:child_process";
 import { measureBookFacts, measureSkillFile } from "./lib/book-facts.mjs";
 import { PDF_PROVENANCE_RELATIVE, bookPdfDigest, bookPdfInputDigest } from "./lib/book-pdf-provenance.mjs";
@@ -182,11 +182,10 @@ function normalizedTokens(value) {
 }
 
 function digestText(value) {
-  return createHash("sha256").update(value).digest("hex");
+  return hash("sha256", value, "hex");
 }
 
-function containsReservedSequence(value) {
-  const tokens = normalizedTokens(value);
+function containsReservedSequence(tokens) {
   for (const [length, digests] of RESERVED_SEQUENCE_DIGESTS) {
     for (let index = 0; index <= tokens.length - length; index += 1) {
       const candidate = tokens.slice(index, index + length).join(" ");
@@ -197,9 +196,9 @@ function containsReservedSequence(value) {
   return false;
 }
 
-function containsReservedBodySignature(value) {
+function containsReservedBodySignature(value, allTokens) {
   const body = value.replace(/^---\r?\n[\s\S]*?\r?\n---(?:\r?\n|$)/, "");
-  const tokens = normalizedTokens(body);
+  const tokens = body === value ? allTokens : normalizedTokens(body);
   if (RESERVED_BODY_DIGESTS.has(digestText(tokens.join(" ")))) return true;
 
   const matches = new Set();
@@ -225,7 +224,7 @@ function runReservedSequencePreflight(files) {
   const findings = [];
   for (const file of files) {
     const relative = path.relative(repoRoot, file);
-    if (containsReservedSequence(relative)) {
+    if (containsReservedSequence(normalizedTokens(relative))) {
       findings.push(digestText(relative).slice(0, 12));
       continue;
     }
@@ -238,7 +237,9 @@ function runReservedSequencePreflight(files) {
       if (error?.code === "ENOENT") continue;
       throw error;
     }
-    if (containsReservedSequence(text) || containsReservedBodySignature(text)) {
+    // Most files have no frontmatter. Normalize their text only once.
+    const tokens = normalizedTokens(text);
+    if (containsReservedSequence(tokens) || containsReservedBodySignature(text, tokens)) {
       findings.push(digestText(relative).slice(0, 12));
     }
   }
@@ -681,7 +682,6 @@ const requiredDocsPages = new Set([
   "suede-design",
   "suede-copy",
   "suede-release-linter",
-  "suede-agent-teams",
   "suede-code",
   "suede-rights-passport",
   "suede-visibility-grader",
@@ -1049,6 +1049,13 @@ const countChecks = [
   { file: "docs/index.html", label: "JSON-LD numberOfItems", re: /"numberOfItems":\s*(\d+)/, expected: totalSkillCount },
   { file: "docs/index.html", label: "stat counter data-count", re: /<span class="count" data-count="(\d+)">/, expected: totalSkillCount },
   { file: "docs/index.html", label: "stat counter no-JS text", re: /<span class="count" data-count="\d+">(\d+)<\/span>/, expected: totalSkillCount },
+  // "Install all N skills" is the promise each install surface opens with.
+  { file: "README.md", label: "install-all count", re: /Install all (\d+) skills/, expected: totalSkillCount, every: true },
+  { file: "README.md", label: "install-all anchor", re: /#install-all-(\d+)-skills/, expected: totalSkillCount },
+  { file: "README.md", label: "pack map alt text", re: /The pack at a glance: (\d+) skills/, expected: totalSkillCount },
+  { file: "docs/index.html", label: "install-all count", re: /Install all (\d+) skills/, expected: totalSkillCount, every: true },
+  { file: "docs/skills/index.html", label: "install-all count", re: /Install all (\d+) skills/, expected: totalSkillCount, every: true },
+  { file: "docs/plugins.html", label: "install-all count", re: /[Ii]nstalls? all (\d+) (?:Suede )?skills/, expected: totalSkillCount, every: true },
   { file: "docs/plugins.html", label: "install pack-table skill count", re: /<strong class="pack-total">(\d+)<\/strong>/, expected: totalSkillCount },
   // The shields.io badge is the first thing a visitor sees on the GitHub
   // landing page, and its URL value once drifted to 29 while every other
@@ -1064,7 +1071,7 @@ const countChecks = [
     re: /<text\b[^>]*\bid="catalog-total"[^>]*>(\d+)<\/text>/,
     expected: totalSkillCount,
   })),
-  { file: "docs/assets/og-image-v2.svg", label: "social card headline number", re: /letter-spacing="-18">(\d+)<\/text>/, expected: totalSkillCount },
+  { file: "docs/assets/og-image-v2.svg", label: "social card headline number", re: /id="skill-count">(\d+)<\/text>/, expected: totalSkillCount },
 ];
 
 // The homepage title, and its og and twitter twins. The pack size used to ride
@@ -1074,7 +1081,7 @@ const countChecks = [
 // stay byte-identical to each other, which is how the two social copies drifted
 // from the <title> before.
 // Stored HTML-escaped, exactly as the three tags carry it.
-const HOMEPAGE_TITLE = "SEO &amp; GEO Skills for Claude Code and Codex | Suede";
+const HOMEPAGE_TITLE = "SEO &amp; GEO Skills for Claude Code and Codex | Suede (Suede AI)";
 const homepageTitlePath = path.join(repoRoot, "docs", "index.html");
 if (!fs.existsSync(homepageTitlePath)) {
   fail.push("docs/index.html is missing — the homepage title guard cannot run");
@@ -1264,6 +1271,12 @@ for (const spec of specialtyIndex) {
       file: "docs/skills/index.html",
       label: `catalog lead: ${spec.key}`,
       re: new RegExp(`${escapeRegExp(spec.label.toLowerCase().replace(/&/g, "&amp;"))} \\((\\d+)\\)`),
+      expected: spec.count
+    },
+    {
+      file: "docs/plugins.html",
+      label: `install page lane: ${spec.key}`,
+      re: new RegExp(`<h3>${escapeRegExp(label)}</h3>\\s*<span class="lane-count">(\\d+) skills</span>`),
       expected: spec.count
     },
     {
@@ -1594,6 +1607,7 @@ for (const check of countChecks) {
   const laneSets = [
     { file: "docs/index.html", label: "lanes overview", re: /class="lane-count">(\d+) skills/g, text: docsRootText },
     { file: "docs/index.html", label: "catalog lane heads", re: /class="catalog-lane-count">(\d+) skills/g, text: docsRootText },
+    { file: "docs/plugins.html", label: "lane cards", re: /class="lane-count">(\d+) skills/g, text: readText(path.join(repoRoot, "docs", "plugins.html")) },
     // The catalog page's lane badges are bare numbers, not "N skills".
     { file: "docs/skills/index.html", label: "lane heads", re: /<span class="lane-count">(\d+)<\/span>/g, text: catalogPageText },
   ];
@@ -2258,9 +2272,6 @@ if (clogItems.length === 0) {
 // failure-reason-aware. Three is a ceiling for distinct fixes, not permission to
 // repeat the same failed strategy three times.
 const correctionPolicyChecks = [
-  { file: "skills/suede-agent-teams/SKILL.md", label: "Agent Teams spec" },
-  { file: "skills/suede-agent-teams/agents/openai.yaml", label: "Agent Teams picker prompt" },
-  { file: "docs/skills/suede-agent-teams.html", label: "Agent Teams public docs and example" },
   { file: "skills/suede-workflow-skills/SKILL.md", label: "umbrella agent-team workflow" },
   { file: "skills/suede-workflow-skills/references/no-missed-quality-gates.md", label: "agent-team quality gate" },
   { file: "docs/skills/suede-workflow-skills.html", label: "umbrella public docs and example" },

@@ -6,6 +6,7 @@ import http from "node:http";
 import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
+import Ajv from "ajv";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SERVER = path.join(ROOT, "mcp", "suede-skills-mcp.mjs");
@@ -329,7 +330,7 @@ test("search ranks skills by task intent and refuses to guess", async () => {
     const matches = churn.result.structuredContent.matches;
     assert.ok(matches.length <= 3);
     assert.ok(
-      matches.some((match) => match.name === "suede-churn-prevention"),
+      matches.every((match) => match.name !== "suede-churn-prevention"),
       `churn query routed to ${matches.map((match) => match.name).join(", ")}`
     );
     assert.ok(matches.every((match) => typeof match.score === "number" && match.score > 0));
@@ -361,7 +362,6 @@ test("search ranks skills by task intent and refuses to guess", async () => {
 // collapse is not.
 const ROUTING_EVAL = [
   ["my landing page is not converting", "suede-site-alchemy"],
-  ["reduce churn when subscribers cancel", "suede-churn-prevention"],
   ["review a pull request diff for security bugs", "suede-code"],
   ["write a cold outbound email sequence", "suede-cold-email"],
   ["my app store listing needs better keywords", "suede-aso"],
@@ -371,7 +371,6 @@ const ROUTING_EVAL = [
   ["plan an A/B test on the signup flow", "suede-ab-testing"],
   ["audit my site for search visibility", "suede-seo-audit"],
   ["package a song for sync licensing pitches", "suede-sync-packaging"],
-  ["build an iOS app from my website", "site-to-ios-app"],
   ["find the rights gaps before I hand off a release", "suede-rights-passport"],
   ["design evals that catch model regressions", "suede-ai-eval"],
   ["grow my instagram account", "suede-social"],
@@ -382,6 +381,23 @@ const ROUTING_EVAL = [
   ["show up in perplexity answers", "suede-ai-seo"],
   ["write copy for my homepage hero", "suede-copy"]
 ];
+
+test("pack maintenance routes to Pack Ship and preserves external directory submissions", async () => {
+  await withSession(async (session) => {
+    await session.initialize();
+    for (const [query, expected] of [
+      ["ship a Suede skill", "suede-pack-ship"],
+      ["add a skill to Suede Skills", "suede-pack-ship"],
+      ["check the Suede pack directory inventory and changelog", "suede-pack-ship"],
+      ["submit to directories", "suede-directory-submissions"]
+    ]) {
+      const response = await session.request("tools/call", {
+        name: "search_suede_skills", arguments: { query, limit: 1 }
+      });
+      assert.equal(response.result.structuredContent.matches[0]?.name, expected, query);
+    }
+  });
+});
 
 test("search routes real task phrasings to the owning skill", async () => {
   await withSession(async (session) => {
@@ -730,6 +746,42 @@ test("live page audit refuses private hosts, bad schemes and offline mode as too
   }, "all", { SUEDE_MCP_OFFLINE: "1" });
 });
 
+test("every tool's structured content matches its published output schema", async () => {
+  // Clients built on the MCP SDK validate structuredContent against the
+  // outputSchema from tools/list and reject the whole call on a mismatch.
+  const ajv = new Ajv({ allErrors: true, strict: false });
+  await withSite(async (base) => {
+    await withSession(async (session) => {
+      await session.initialize();
+      const { tools } = (await session.request("tools/list", {})).result;
+      const validators = Object.fromEntries(tools.map((tool) => [tool.name, ajv.compile(tool.outputSchema)]));
+      const calls = [
+        ["list_suede_specialties", {}],
+        ["list_suede_skills", {}],
+        ["search_suede_skills", { query: "get cited by ChatGPT" }],
+        ["get_suede_skill", { name: "suede-copy" }],
+        ["get_suede_skill", { name: "suede-copy", includeBody: true }],
+        ["get_suede_skill", { name: "no-such-skill" }],
+        ["suede_install_options", {}],
+        ["suede_copy_seo_audit", { url: "https://example.com" }],
+        ["suede_visibility_grade", { url: "https://example.com" }],
+        ["suede_code_grade", { target: "a diff" }],
+        ["suede_qa_checklist", { target: "a change" }],
+        ["suede_live_page_audit", { url: `${base}/`, primaryAction: "free audit" }],
+        ["suede_live_page_audit", { url: "file:///etc/passwd" }],
+        ["suede_copy_check", { copy: "Run your free audit now." }],
+        ["plan_suede_workflow", { goal: "launch my app" }]
+      ];
+      assert.deepEqual([...new Set(calls.map(([name]) => name))].sort(), tools.map((tool) => tool.name).sort());
+      for (const [name, args] of calls) {
+        const response = await session.request("tools/call", { name, arguments: args });
+        const validate = validators[name];
+        assert.ok(validate(response.result.structuredContent), `${name} ${JSON.stringify(args)}: ${ajv.errorsText(validate.errors)}`);
+      }
+    }, "all", ALLOW_LOCAL);
+  });
+});
+
 test("copy check scores copy against the house rules", async () => {
   await withSession(async (session) => {
     await session.initialize();
@@ -799,7 +851,7 @@ test("workflow planner orders matching skills by phase", async () => {
 
     const ios = await session.request("tools/call", { name: "plan_suede_workflow", arguments: { goal: "launch my iOS app and get downloads" } });
     const iosNames = ios.result.structuredContent.steps.map((step) => step.name);
-    assert.ok(iosNames.includes("site-to-ios-app") && iosNames.includes("suede-aso"), iosNames.join(", "));
+    assert.ok(!iosNames.includes("site-to-ios-app") && iosNames.includes("suede-aso"), iosNames.join(", "));
     assert.ok(!iosNames.includes("android-app-factory"), `iOS plan pulled in Android: ${iosNames.join(", ")}`);
 
     const nothing = await session.request("tools/call", { name: "plan_suede_workflow", arguments: { goal: "zzzqqq" } });

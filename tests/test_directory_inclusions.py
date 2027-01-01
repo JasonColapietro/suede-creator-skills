@@ -57,7 +57,7 @@ class DirectoryInclusionTests(unittest.TestCase):
             work = Path(tmp)
             for name in ("scripts/build-directory.mjs", "scripts/directory/source-routes.mjs", "directory/source-routes.json", "directory/assets/featured.svg", "scripts/directory/installs.mjs", "scripts/directory/applications.mjs", "scripts/directory/pixel-icons.mjs", "scripts/directory/badges.mjs",
                          "scripts/directory/featured.mjs", "scripts/directory/editorial.mjs", "scripts/directory/editorial-ratings.mjs", "scripts/directory/metadata.mjs", "scripts/directory/check-client.js", "directory/featured-projects.json",
-                         "scripts/directory/task-pages.mjs", "scripts/directory/versus.mjs", "directory/task-pages.json", "scripts/directory/topics.mjs", "scripts/directory/facets.mjs", "scripts/directory/listed-since.mjs", "scripts/directory/best-claude-skills.mjs", "scripts/directory/rising-archive.mjs", "scripts/directory/breakout.mjs", "directory/topics.json",
+                         "scripts/directory/task-pages.mjs", "scripts/directory/versus.mjs", "directory/task-pages.json", "scripts/directory/topics.mjs", "scripts/directory/named-first.mjs", "scripts/directory/related-listings.mjs", "scripts/directory/facets.mjs", "scripts/directory/listed-since.mjs", "scripts/directory/best-claude-skills.mjs", "scripts/directory/rising-archive.mjs", "scripts/directory/breakout.mjs", "directory/topics.json",
                          "directory/categories.json", "directory/notes.json",
                          "directory/promotion.json", "directory/services-cta.json", "docs/llms.txt"):
                 target = work / name

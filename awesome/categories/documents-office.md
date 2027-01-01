@@ -6,7 +6,7 @@
 
 Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an agent the libraries and procedures to read, create and edit office documents that open cleanly in the apps people use.
 
-**55 accepted skills · 22 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**61 accepted skills · 27 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=documents-office&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -28,13 +28,18 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 - [mattpocock/skills](#mattpocock--skills)
 - [mblode/agent-skills](#mblode--agent-skills)
 - [MiniMax-AI/skills](#minimax-ai--skills)
+- [naorsabag/openhop](#naorsabag--openhop)
 - [nextlevelbuilder/ui-ux-pro-max-skill](#nextlevelbuilder--ui-ux-pro-max-skill)
+- [oleenwang/docsmith-skills](#oleenwang--docsmith-skills)
 - [openai/skills](#openai--skills)
 - [Orchestra-Research/AI-Research-SKILLs](#orchestra-research--ai-research-skills)
 - [product-on-purpose/pm-skills](#product-on-purpose--pm-skills)
 - [PSPDFKit-labs/nutrient-agent-skill](#pspdfkit-labs--nutrient-agent-skill)
+- [samber/cc-skills](#samber--cc-skills)
 - [sanjay3290/ai-skills](#sanjay3290--ai-skills)
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
+- [taskade/skills](#taskade--skills)
+- [thedesignproject/agent-skills](#thedesignproject--agent-skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [zarazhangrui/frontend-slides](#zarazhangrui--frontend-slides)
 
@@ -54,10 +59,10 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 [Repository](https://github.com/anthropics/skills) · Publisher: [anthropics](https://github.com/anthropics) · [Suede listing](https://skills.suedeai.ai/directory/anthropics/skills/)
 
-- **97/100 · A** · [docx](https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md): Creates, reads, edits, and manipulates Word documents and templates, including formatting, tables of contents, tracked changes, comments, images, and find-and-replace. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/docx/) · License: Proprietary (review terms)
-- **94/100 · A** · [pptx](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md): Creates, reads, edits, and combines PowerPoint decks and templates, including speaker notes, comments, and layouts, for any task involving a .pptx or .potx file. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/pptx/) · License: Proprietary (review terms)
-- **94/100 · A** · [xlsx](https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md): Opens, edits, creates, and converts spreadsheet files such as .xlsx and .csv, including formulas, formatting, charts, and cleaning messy tabular data. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/xlsx/) · License: Proprietary (review terms)
-- **92/100 · A** · [pdf](https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md): Handles PDF tasks including extracting text and tables, merging, splitting, watermarking, creating PDFs, filling forms, extracting images, and running OCR on scanned files. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/pdf/) · License: Proprietary (review terms)
+- **97/100 · A** · [docx](https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md): Creates, reads, edits, and manipulates Word documents and templates, including formatting, tables of contents, tracked changes, comments, images, and find-and-replace. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/docx/)
+- **94/100 · A** · [pptx](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md): Creates, reads, edits, and combines PowerPoint decks and templates, including speaker notes, comments, and layouts, for any task involving a .pptx or .potx file. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/pptx/)
+- **94/100 · A** · [xlsx](https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md): Opens, edits, creates, and converts spreadsheet files such as .xlsx and .csv, including formulas, formatting, charts, and cleaning messy tabular data. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/xlsx/)
+- **92/100 · A** · [pdf](https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md): Handles PDF tasks including extracting text and tables, merging, splitting, watermarking, creating PDFs, filling forms, extracting images, and running OCR on scanned files. [Suede](https://skills.suedeai.ai/directory/anthropics/skills/pdf/)
 
 <a id="firecrawl--skills"></a>
 
@@ -175,6 +180,14 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 - **83/100 · B** · [pptx-generator](https://github.com/MiniMax-AI/skills/blob/main/skills/pptx-generator/SKILL.md): Generate, edit, and read PowerPoint presentations. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#pptx-generator)
 - **82/100 · B** · [ppt-orchestra-skill](https://github.com/MiniMax-AI/skills/blob/main/plugins/pptx-plugin/skills/ppt-orchestra-skill/SKILL.md): Plan and orchestrate multi-slide PowerPoint creation from scratch. [Suede](https://skills.suedeai.ai/directory/minimax-ai/skills/#ppt-orchestra-skill) · License: Proprietary (review terms)
 
+<a id="naorsabag--openhop"></a>
+
+## naorsabag/openhop
+
+[Repository](https://github.com/naorsabag/openhop) · Publisher: [naorsabag](https://github.com/naorsabag) · [Suede listing](https://skills.suedeai.ai/directory/naorsabag/openhop/openhop/)
+
+- **94/100 · A** · [openhop](https://github.com/naorsabag/openhop/blob/master/skills/openhop/SKILL.md): Turns a question about how a system works into an interactive diagram you step through hop by hop, drawn from compact YAML on your own machine. [Suede](https://skills.suedeai.ai/directory/naorsabag/openhop/openhop/)
+
 <a id="nextlevelbuilder--ui-ux-pro-max-skill"></a>
 
 ## nextlevelbuilder/ui-ux-pro-max-skill
@@ -182,6 +195,14 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 [Repository](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · Publisher: [nextlevelbuilder](https://github.com/nextlevelbuilder) · [Suede listing](https://skills.suedeai.ai/directory/nextlevelbuilder/ui-ux-pro-max-skill/)
 
 - **85/100 · B** · [slides](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/slides/SKILL.md): Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. [Suede](https://skills.suedeai.ai/directory/nextlevelbuilder/ui-ux-pro-max-skill/#slides)
+
+<a id="oleenwang--docsmith-skills"></a>
+
+## oleenwang/docsmith-skills
+
+[Repository](https://github.com/oleenwang/docsmith-skills) · Publisher: [oleenwang](https://github.com/oleenwang) · [Suede listing](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/)
+
+- **86/100 · B** · [local-document-reader-and-invoice-field-extractor](https://github.com/oleenwang/docsmith-skills/blob/main/skills/local-document-reader-and-invoice-field-extractor/SKILL.md): Read DOCX, PDF, TXT, JSON and CSV files locally and pull invoice fields (vendor, invoice number, date, currency, total, tax, tax rate, line items) with a per-field confidence score and the exact source line as evidence. [Suede](https://skills.suedeai.ai/directory/oleenwang/docsmith-skills/#local-document-reader-and-invoice-field-extractor)
 
 <a id="openai--skills"></a>
 
@@ -215,6 +236,14 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 
 - **93/100 · A** · [nutrient-document-processing](https://github.com/PSPDFKit-labs/nutrient-agent-skill/blob/main/nutrient-document-processing/SKILL.md): Processes documents with Nutrient DWS Processor for PDF generation and conversion, OCR, redaction, watermarking, signing, password protection, optimization, and PDF/A or PDF/UA output. [Suede](https://skills.suedeai.ai/directory/pspdfkit-labs/nutrient-agent-skill/nutrient-document-processing/)
 
+<a id="samber--cc-skills"></a>
+
+## samber/cc-skills
+
+[Repository](https://github.com/samber/cc-skills) · Publisher: [samber](https://github.com/samber) · [Suede listing](https://skills.suedeai.ai/directory/samber/cc-skills/)
+
+- **96/100 · A** · [training-report](https://github.com/samber/cc-skills/blob/main/skills/training-report/SKILL.md): Produce a professional training/workshop report as a .docx file. [Suede](https://skills.suedeai.ai/directory/samber/cc-skills/#training-report)
+
 <a id="sanjay3290--ai-skills"></a>
 
 ## sanjay3290/ai-skills
@@ -232,6 +261,23 @@ Skills for Word, PDF, PowerPoint and Excel files, forms and slides. They give an
 [Repository](https://github.com/swarmclawai/swarmclaw) · Publisher: [swarmclawai](https://github.com/swarmclawai) · [Suede listing](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/)
 
 - **89/100 · B** · [nano-pdf](https://github.com/swarmclawai/swarmclaw/blob/main/skills/nano-pdf/SKILL.md): Edits or creates PDFs from natural-language instructions with the nano-pdf CLI, including adding pages, changing text, and converting content to PDF. [Suede](https://skills.suedeai.ai/directory/swarmclawai/swarmclaw/nano-pdf/)
+
+<a id="taskade--skills"></a>
+
+## taskade/skills
+
+[Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
+
+- **97/100 · A** · [taskade-spreadsheet-to-app](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-spreadsheet-to-app/SKILL.md): Import a CSV or Excel file into a Taskade project or app, with sample rows first and no duplicate rows. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-spreadsheet-to-app)
+
+<a id="thedesignproject--agent-skills"></a>
+
+## thedesignproject/agent-skills
+
+[Repository](https://github.com/thedesignproject/agent-skills) · Publisher: [thedesignproject](https://github.com/thedesignproject) · [Suede listing](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/)
+
+- **91/100 · A** · [presentation](https://github.com/thedesignproject/agent-skills/blob/main/skills/presentation/SKILL.md): Creates polished single-file HTML/CSS/JS slide deck presentations with animations, keyboard/click/swipe navigation, and progressive bullet reveal. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#presentation)
+- **91/100 · A** · [reveal-pdf-check](https://github.com/thedesignproject/agent-skills/blob/main/skills/reveal-pdf-check/SKILL.md): Verify actual PDF exports when creating, editing, or deploying a Reveal.js deck. [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#reveal-pdf-check)
 
 <a id="tronghieu--agent-skills"></a>
 
