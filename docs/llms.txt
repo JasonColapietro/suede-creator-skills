@@ -431,8 +431,10 @@ Individual course awards and Microsoft Learn module achievements: https://suedea
 
 ## Founder record and coverage
 
-- [Suede SEO on The Manifest](https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida): #1 in Palm Beach County and Top 25 in Florida for AI deployment, October 31, 2026.
-- [Suede SEO on Clutch](https://clutch.co/profile/suede-ai-seo): 5.0/5 client rating.
+- [Suede SEO on The Manifest](https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida): #1 in Palm Beach County and #18 in Florida for AI deployment, January 1, 2027, based on listed cities.
+- [Suede SEO on Clutch](https://clutch.co/profile/suede-seo): 4.8/5 across six reviews.
+- [HOL.org’s Best Codex Plugins of 2026](https://hol.org/blog/best-codex-plugins-2026): #10 for Suede AI Skills, covering SEO, GEO and code review.
+- [MCP Morning’s Rising chart](https://mcpmorning.com/mcp/rising/): #3 for Suede Skills MCP on January 1, 2027. The [weekly report](https://mcpmorning.com/mcp/jasoncolapietro-suede-creator-skills/) counted 2,138 package downloads, up from 141 the previous week.
 - [IA Práctica](https://goyohernandez.com/ia/caso/despide-a-la-agencia-y-lleva-el-seo-dentro-con-claude-el-playbook-de-s/): Spanish-language coverage of Jason Colapietro’s six-step playbook for bringing SEO in-house with Claude, November 4, 2026.
 - [NeuralAdX: The Three Pillars of AI Visibility](https://neuraladx.com/the-three-pillars-of-ai-platform-visibility/): Updated October 28, 2026; cites Suede SEO’s comparison of AI visibility tools and managed GEO implementation.
 - [Glama](https://glama.ai/mcp/servers/JasonColapietro/suede-creator-skills): Suede Creator Skills MCP server listing.
