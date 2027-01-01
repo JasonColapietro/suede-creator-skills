@@ -301,6 +301,8 @@ Exposes 12 tools (`list_suede_skills`, `list_suede_specialties`, `search_suede_s
 
 ## Find it on skills marketplaces and MCP registries
 
+On January 1, 2027, Suede Skills MCP ranked **[#3 on MCP Morning’s Rising chart](https://mcpmorning.com/mcp/rising/)**. The [package report](https://mcpmorning.com/mcp/jasoncolapietro-suede-creator-skills/) counted 2,138 downloads in seven days, up from 141 the week before. [Serverdex has setup instructions for Claude Code, Codex and VS Code](https://serverdex.io/server/io-github-jasoncolapietro-suede-skills-mcp).
+
 <!-- listings:start -->
 Listed on [skills.sh](https://www.skills.sh/jasoncolapietro/suede-creator-skills) · [SkillsMP](https://skillsmp.com/creators/jasoncolapietro/suede-creator-skills) · [SkillsLLM](https://skillsllm.com/skill/suede-creator-skills) · [Skills Directory](https://www.skillsdirectory.com/authors/jasoncolapietro) · [ClaudSkills](https://claudskills.com/author/jasoncolapietro/) · [Awesome Claude Plugins](https://awesomeclaudeplugins.com/JasonColapietro/suede-creator-skills) · [PyPI](https://pypi.org/project/suede-creator-skills/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.JasonColapietro%2Fsuede-skills-mcp/versions/latest) · [npm](https://www.npmjs.com/package/suede-skills-mcp) · [Glama](https://glama.ai/mcp/servers/JasonColapietro/suede-creator-skills) · [MCP Market](https://mcpmarket.com/server/suede-creator-skills) · [Ext Ops Panel](https://extops.dev/plugins/mcp/io.github.JasonColapietro/suede-skills-mcp) · [Awesome Claude Skills (awesomeclaude.ai)](https://awesomeclaude.ai/awesome-claude-skills) · [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) · [Trendshift](https://trendshift.io/repositories/82031).
 
@@ -368,10 +370,10 @@ These are **public, broadly reusable, open-source skill folders**, installable f
 
 ## Recognition and discovery
 
-[![The Manifest: Suede SEO #25 for Florida AI deployment, October 30, 2026](https://img.shields.io/badge/The_Manifest-%2325_Florida_AI_deployment-c8a96e?labelColor=080808)](https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida)
+[![The Manifest: Suede SEO #18 for Florida AI deployment, January 1, 2027](https://img.shields.io/badge/The_Manifest-%2318_Florida_AI_deployment-c8a96e?labelColor=080808)](https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida)
 [![Gigawatt Group: Suede vs. Profound](https://img.shields.io/badge/Gigawatt_Group-Suede_AI_vs_Profound-c8a96e?labelColor=080808)](https://gigawattgroup.com/generative-engine-optimization/suede-ai-vs-profound-trade-associations/)
 
-Suede SEO, the company’s AI search visibility practice, is **#1 among Palm Beach County-based companies listed in The Manifest’s Florida AI Deployment directory, and #25 statewide**, as of October 30, 2026. The county position is derived from the directory’s listed company locations. [View the ranking](https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida). Gigawatt Group also [compares Suede’s managed GEO practice with Profound](https://gigawattgroup.com/generative-engine-optimization/suede-ai-vs-profound-trade-associations/).
+Suede SEO, the company’s AI search visibility practice, is **#1 among Palm Beach County-based companies listed in The Manifest’s Florida AI Deployment directory, and #18 statewide**, as of January 1, 2027. The county position is derived from the directory’s listed company locations. [View the ranking](https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida). Gigawatt Group also [compares Suede’s managed GEO practice with Profound](https://gigawattgroup.com/generative-engine-optimization/suede-ai-vs-profound-trade-associations/).
 
 The SEO skill is [listed on seoskills.sh](https://seoskills.sh/jasoncolapietro/suede-creator-skills/suede-ai-seo), updated October 24, 2026. The project’s Hysen Labs, Skills Directory and Trendshift badges link directly to their reports below.
 
