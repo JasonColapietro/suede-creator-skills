@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: 96f6e6c72cb826036ebd3a15226d6d6801354c18
+          ref: 0cd27aaddfa29dff613b1722c14ed5c1c4bb33b4
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
           node-version: '22'
@@ -25,12 +25,19 @@ jobs:
           npm ci --ignore-scripts
           python3 -m pip install --require-hashes --only-binary=:all: -r .github/test-requirements.txt
           test "$(python3 scripts/directory/ingest-accepted.py --dry-run)" = "Accepted repositories waiting for a listing: thejobsapi/skills"
+          git clone -q --no-checkout https://github.com/thejobsapi/skills.git "$RUNNER_TEMP/jobs-668"
+          git -C "$RUNNER_TEMP/jobs-668" checkout -q --detach 5e427e2b98518e30bdd84de6dedf7dfdaa38d28c
+          git -C "$RUNNER_TEMP/jobs-668" switch -q -C main 5e427e2b98518e30bdd84de6dedf7dfdaa38d28c
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0="url.file://$RUNNER_TEMP/jobs-668.insteadOf"
+          export GIT_CONFIG_VALUE_0=https://github.com/thejobsapi/skills.git
           python3 scripts/directory/ingest-accepted.py --assessed 2027-01-02
+          unset GIT_CONFIG_COUNT GIT_CONFIG_KEY_0 GIT_CONFIG_VALUE_0
           python3 - <<'PY'
           import json
           repo = "thejobsapi/skills"
           receipt = json.load(open('directory/reviews/2027-01-02-accepted-applicants/scoped-ingestion.json'))
-          assert receipt['source_revisions'] == {repo:'b50a6247dea4c27b841c9cacbab67b7cb6c33aa2'}
+          assert receipt['source_revisions'] == {repo:'5e427e2b98518e30bdd84de6dedf7dfdaa38d28c'}, receipt['source_revisions']
           assert receipt['existing_before_sha256'] == receipt['existing_after_sha256']
           rows = [r for r in json.load(open('directory/skills.json'))['skills'] if r['repo']==repo]
           assert len(rows)==16
