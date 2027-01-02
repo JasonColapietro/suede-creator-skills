@@ -64,7 +64,7 @@ class LicenseEvidenceTests(unittest.TestCase):
             work = Path(tmp)
             for name in ('scripts/build-directory.mjs', "directory/assets/featured.svg", 'directory/featured-projects.json',
                          'directory/categories.json', 'directory/notes.json', 'directory/source-routes.json',
-                         'directory/promotion.json', 'directory/services-cta.json', 'directory/task-pages.json', 'directory/topics.json', 'docs/llms.txt'):
+                         'directory/promotion.json', 'directory/services-cta.json', 'directory/task-pages.json', 'directory/editorial/alternative-page-policy.json', 'directory/topics.json', 'docs/llms.txt'):
                 target = work / name
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(ROOT / name, target)
