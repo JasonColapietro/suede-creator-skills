@@ -4,7 +4,7 @@
   "test": "sheet: slow short pull returns",
   "pass": true,
   "got": {
-   "held": 40,
+   "held": 42,
    "end": 0,
    "closed": 0
   }
@@ -36,9 +36,9 @@
  {
   "engine": "webkit",
   "test": "sheet: far, rest, release goes by distance",
-  "pass": false,
+  "pass": true,
   "got": {
-   "far": 0,
+   "far": 1,
    "near": 0
   }
  },
@@ -47,10 +47,10 @@
   "test": "sheet: caught mid-move doesn't jump",
   "pass": true,
   "got": {
-   "before": 10.991973,
-   "mid": 9.00221,
-   "after": 7.574785,
-   "held": 7.574785
+   "before": 56.81945,
+   "mid": 51.442432,
+   "after": 47.727734,
+   "held": 47.727734
   }
  },
  {
@@ -77,7 +77,7 @@
    "focusAtOnce": "j",
    "under": "page",
    "midVisible": "visible",
-   "midOpacity": 0.001375,
+   "midOpacity": 0.084066,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -92,7 +92,7 @@
    "focusAtOnce": "j",
    "under": "page",
    "midVisible": "visible",
-   "midOpacity": 0.001375,
+   "midOpacity": 0.084066,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -133,7 +133,7 @@
   "engine": "webkit",
   "test": "turned-around transition is shorter, and its end event fires on release",
   "pass": true,
-  "got": 303
+  "got": 314
  },
  {
   "engine": "webkit",
@@ -141,7 +141,7 @@
   "pass": true,
   "got": [
    33,
-   105
+   104
   ]
  },
  {
@@ -156,9 +156,9 @@
  {
   "engine": "webkit",
   "test": "starting-style fades a new element in",
-  "pass": false,
+  "pass": true,
   "got": [
-   0,
+   0.266856,
    1
   ]
  },
@@ -271,7 +271,7 @@
     "toasts": 3,
     "behind": "dialog",
     "held": true,
-    "at75ms": 0.17
+    "at75ms": 0.09
    },
    "after": {
     "help": 0,
@@ -280,7 +280,7 @@
     "toasts": 1,
     "behind": "save",
     "held": true,
-    "at75ms": 1
+    "at75ms": 0.98
    }
   }
  }

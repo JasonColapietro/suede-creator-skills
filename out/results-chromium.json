@@ -4,7 +4,7 @@
   "test": "sheet: slow short pull returns",
   "pass": true,
   "got": {
-   "held": 40,
+   "held": 42,
    "end": 0,
    "closed": 0
   }
@@ -36,9 +36,9 @@
  {
   "engine": "chromium",
   "test": "sheet: far, rest, release goes by distance",
-  "pass": false,
+  "pass": true,
   "got": {
-   "far": 0,
+   "far": 1,
    "near": 0
   }
  },
@@ -47,10 +47,10 @@
   "test": "sheet: caught mid-move doesn't jump",
   "pass": true,
   "got": {
-   "before": 12.6291,
-   "mid": 8.34341,
-   "after": 8.34341,
-   "held": 8.34341
+   "before": 59.1157,
+   "mid": 39.0549,
+   "after": 39.0549,
+   "held": 39.0549
   }
  },
  {
@@ -68,7 +68,7 @@
     "y": 0,
     "closed": 0
    },
-   "second": 30,
+   "second": 32,
    "cancelled": {
     "y": 0,
     "closed": 0
@@ -97,7 +97,7 @@
    "focusAtOnce": "j",
    "under": "page",
    "midVisible": "visible",
-   "midOpacity": 0.42409,
+   "midOpacity": 0.779016,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -112,7 +112,7 @@
    "focusAtOnce": "j",
    "under": "page",
    "midVisible": "visible",
-   "midOpacity": 0.42409,
+   "midOpacity": 0.779016,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -153,7 +153,7 @@
   "engine": "chromium",
   "test": "turned-around transition is shorter, and its end event fires on release",
   "pass": true,
-  "got": 303
+  "got": 294
  },
  {
   "engine": "chromium",
@@ -178,7 +178,7 @@
   "test": "starting-style fades a new element in",
   "pass": true,
   "got": [
-   0.313987,
+   0.100387,
    1
   ]
  },
@@ -248,7 +248,7 @@
   "got": [
    {
     "part": "button #pay big",
-    "ms": 726,
+    "ms": 718,
     "right": 0,
     "down": 120,
     "justAfterInput": false
@@ -305,7 +305,7 @@
     "toasts": 3,
     "behind": "dialog",
     "held": true,
-    "at75ms": 0.1
+    "at75ms": 0.08
    },
    "after": {
     "help": 0,
@@ -314,7 +314,7 @@
     "toasts": 1,
     "behind": "save",
     "held": true,
-    "at75ms": 0.98
+    "at75ms": 0.96
    }
   }
  }
