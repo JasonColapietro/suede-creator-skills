@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
+import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -187,7 +188,8 @@ test('dashboard pass is reachable, keeps its limits and ships a console snippet 
     /compare every number/i, /a restyle and belongs to suede-design/i]) assert.match(flat, pattern);
   const snippet = pass.match(/```js\n([\s\S]*?)```/)?.[1];
   assert.ok(snippet, 'console snippet');
-  assert.doesNotThrow(() => new Function(snippet));
+  const syntax = spawnSync(process.execPath, ['--check', '-'], { input: snippet, encoding: 'utf8' });
+  assert.equal(syntax.status, 0, syntax.stderr);
   assert.doesNotMatch(snippet, /fetch|XMLHttpRequest|innerHTML|\.remove\(|localStorage/, 'the snippet only reads');
   // The two skills must agree on who owns a dashboard.
   assert.match(read('skills/suede-design/SKILL.md'), /NOT FOR: cleaning up a cluttered screen or dashboard that keeps its look \(use suede-unslop-ui\)/);
