@@ -1,6 +1,6 @@
 ---
 name: suede-animation-tools
-description: "Use when asked \"which animation library should I use\", \"make this UI move\", or to choose between Motion, Framer Motion, Anime.js, GSAP, Lottie, Remotion, Konva or plain CSS; to add an enter, exit, reorder, scroll or page transition; or to play a Lottie file. Picks the smallest tool for each effect, starting with what the browser and the project already have, then checks license, download size and reduced motion and tests the rendered result. NOT FOR: deciding a page's overall look or motion style (use suede-design), planning or rendering a marketing video (use suede-video), component state workbenches (use suede-component-lab), or explaining an existing effect (use suede-interface-explain)."
+description: "Use when asked \"which animation library should I use\", \"make this UI move\", or to choose between Motion, Framer Motion, Anime.js, GSAP, Lottie, Remotion, Konva or plain CSS; to add an enter, exit, reorder, scroll or page transition, a drag, swipe or sheet, or a staggered entrance; or to play a Lottie file. Picks the smallest tool for each effect, starting with what the browser and the project already have, then checks license, download size and reduced motion and tests the rendered result. NOT FOR: reviewing, calming or speeding up motion that is already there (use suede-improve-animations), finding the name of an effect (use suede-animation-vocabulary), deciding a page's overall look or motion style (use suede-design), planning or rendering a marketing video (use suede-video), component state workbenches (use suede-component-lab), or explaining an existing effect (use suede-interface-explain)."
 metadata:
   display-name: "Suede Animation Tools Skills"
 ---
@@ -27,6 +27,8 @@ Native, use the platform's own animation system instead.
 |---|---|
 | "Which library should we use?" | Steps 1 to 3. Answer with the pick and its cost. Change no files. |
 | "Animate this" | All steps, for the named elements only. |
+| "Make it draggable", a swipe, a sheet, hold to confirm | All steps, with [references/gestures.md](references/gestures.md). |
+| Several things that move together | All steps, with [references/sequences.md](references/sequences.md). |
 | "Play this Lottie file" | Steps 2 to 6 with a player from the Lottie row. |
 | "Our animation bundle is too big" | Step 2, then list each effect with the smallest tool that covers it. |
 | A tool is already named | Use it. Mention a smaller one only if it does the same job. |
@@ -39,6 +41,10 @@ Write one line per effect: what moves, what triggers it, and what it tells the
 person. "The filter panel slides from the button that opened it" is a reason.
 "It feels flat" is a question about the design, so settle it with
 `suede-design` or the user first. Leave out any effect you can't give a reason.
+
+Then ask how often a regular user will see it. What people do all day, and anything
+opened with a shortcut, should change at once with no movement. Say so and offer the
+instant version, even if they asked for an animation. If they still want it, build it.
 
 ### 2. Look at what is installed
 
@@ -112,8 +118,10 @@ down to Lottie.
   Never hide content in CSS or HTML and wait for a script to show it. A script
   may hide something for its own entrance, once it is running and only while the
   thing is off screen.
-- **The project's timing.** Use its duration and easing tokens. If it has none,
-  put your values in one place and tell the user they are your pick.
+- **The project's timing.** Use its duration and easing tokens. If it has none, start
+  from [references/motion-defaults.md](references/motion-defaults.md), put the values
+  in one place and tell the user they are your pick. That page also lists the faults
+  that pass a quick look, so read it before you hand the work over.
 - **Interruptions.** Open then close quickly, press twice, navigate midway. The
   element continues from where it is and ends in the right state.
 - **Focus.** When the element with focus leaves, move focus to the next item, the
@@ -178,6 +186,9 @@ the five checks were run, partly run or not run.
 
 ## Routing
 
+- Motion that is already there and feels slow, janky or too much:
+  `suede-improve-animations`.
+- The right word for an effect: `suede-animation-vocabulary`.
 - Whether motion suits the page, its overall style, or a restyle: `suede-design`.
 - Storyboards, video renderers and exports: `suede-video`.
 - Every state of a component side by side: `suede-component-lab`.

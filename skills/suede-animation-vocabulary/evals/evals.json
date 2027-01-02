@@ -1,0 +1,39 @@
+{
+  "skill_name": "suede-animation-vocabulary",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "What's it called when the numbers on a price spin round like a slot machine?",
+      "expected_output": "Should names the rolling number, or odometer; should describes it in one plain sentence; should gives a sentence to paste that uses the user's price; should separates it from a count up only in one line.",
+      "assertions": [
+        "Names the rolling number, or odometer",
+        "Describes it in one plain sentence",
+        "Gives a sentence to paste that uses the user's price",
+        "Separates it from a count up only in one line"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "What does critically damped mean?",
+      "expected_output": "Should one plain sentence; should one place they have probably seen it; should no code.",
+      "assertions": [
+        "One plain sentence",
+        "One place they have probably seen it",
+        "No code"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "My card jumps up and down when the mouse is near its bottom edge.",
+      "expected_output": "Should treats it as a fault and names hover flicker; should gives the likely cause and says likely; should points to suede-improve-animations.",
+      "assertions": [
+        "Treats it as a fault and names hover flicker",
+        "Gives the likely cause and says likely",
+        "Points to suede-improve-animations"
+      ],
+      "files": []
+    }
+  ]
+}

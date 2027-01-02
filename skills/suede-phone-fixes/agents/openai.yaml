@@ -1,0 +1,6 @@
+interface:
+  display_name: "Suede Phone Fixes Skills"
+  short_description: "Fix the taps, zooms and covered buttons phones show"
+  default_prompt: "Use $suede-phone-fixes on [screen or folder]. Scan for what feels wrong on a phone, fix the cause in the smallest place, and tell me which results still need a real phone, with a two-minute check I can do."
+policy:
+  allow_implicit_invocation: true

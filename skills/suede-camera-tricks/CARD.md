@@ -9,7 +9,7 @@ Release record for the `suede-camera-tricks` skill. It tells a reviewer what the
 
 Use when asked \"make this AI shot look filmed\", \"my AI video looks flat\", \"which camera angle should this be\", or to write or fix the camera part of an AI video or image prompt, a shot list or a storyboard.
 
-Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.10; loads as an agent skill from this directory's [SKILL.md](./SKILL.md).
+Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.11; loads as an agent skill from this directory's [SKILL.md](./SKILL.md).
 
 ## Owner
 
@@ -62,7 +62,7 @@ Markdown analysis and recommendations returned in the agent's response. The skil
 
 ## Skill Version
 
-0.20.10 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
+0.20.11 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
 
 ## Ethical Considerations
 

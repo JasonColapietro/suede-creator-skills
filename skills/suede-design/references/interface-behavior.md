@@ -24,6 +24,10 @@ local fixture principles and explicitly verify production exclusion.
   through another input method.
 - A state change leaves a usable static cue; motion alone is insufficient.
   Reduced-motion users retain the information and action path.
+- A closed menu, dialog or panel can't be tabbed to, read aloud or clicked. Zero
+  opacity alone doesn't achieve that. Check it with the keyboard.
+- A fixed button or bar stays put after its parent has animated. A leftover
+  transform or filter on a parent ties it to that parent instead of the screen.
 - Hover-only cues have a keyboard/touch equivalent. Test touch behavior rather
   than assuming a desktop hover selector handles it.
 - Overlays preserve a usable keyboard path, return focus appropriately, and
@@ -38,7 +42,8 @@ local fixture principles and explicitly verify production exclusion.
 
 ## Motion and optical choices are contextual
 
-Preserve the local motion language. Press scaling is optional; there is no
+Preserve the local motion language. A project with no timings of its own can start
+from the defaults in `suede-animation-tools`. Press scaling is optional; there is no
 mandatory `0.96`, easing curve, duration or stagger. Choose motion only when it
 clarifies state, continuity or an authorized expressive moment. Avoid delaying
 frequent tasks or animating essential content from permanently hidden defaults.

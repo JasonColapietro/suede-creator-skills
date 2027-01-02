@@ -1,0 +1,29 @@
+{
+  "skill_name": "suede-find-me-a-prompt",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Find me a prompt.",
+      "expected_output": "Should looks at the project before suggesting; should gives proof from this project for each suggestion; should shows the full prompt with blanks filled in; should offers three at most and asks one question; should changes no files.",
+      "assertions": [
+        "Looks at the project before suggesting",
+        "Gives proof from this project for each suggestion",
+        "Shows the full prompt with blanks filled in",
+        "Offers three at most and asks one question",
+        "Changes no files"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Run everything that fits.",
+      "expected_output": "Should runs the parts that only read first; should collects the questions and asks once; should changes one thing at a time after the user marks what to change.",
+      "assertions": [
+        "Runs the parts that only read first",
+        "Collects the questions and asks once",
+        "Changes one thing at a time after the user marks what to change"
+      ],
+      "files": []
+    }
+  ]
+}

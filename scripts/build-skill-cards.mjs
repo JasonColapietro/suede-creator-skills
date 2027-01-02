@@ -135,7 +135,7 @@ function notFor(description) {
 
 // Skills whose own files name nobody but Suede. Their cards leave out the template
 // credit and the owner's personal name, and call the host "agent" instead of naming one.
-const SUEDE_ONLY = new Set(["suede-gtm-roadmap", "suede-camera-tricks", "suede-storytelling", "suede-viral-formats", "suede-content-factory", "suede-ugc"]);
+const SUEDE_ONLY = new Set(["suede-gtm-roadmap", "suede-camera-tricks", "suede-storytelling", "suede-viral-formats", "suede-content-factory", "suede-ugc", "suede-phone-fixes", "suede-improve-animations", "suede-animation-vocabulary", "suede-ui-research", "suede-pick-a-ui-library", "suede-learn-my-taste", "suede-find-me-a-prompt"]);
 
 function buildCard(name) {
   const suedeOnly = SUEDE_ONLY.has(name);

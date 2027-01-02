@@ -1,6 +1,6 @@
 ---
 name: suede-design
-description: "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, debug UI motion or verify a visual build. NOT FOR: cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code)."
+description: "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, trace a page that jumps as it loads, debug UI motion or verify a visual build. NOT FOR: stuck hover, field zoom and other phone-only faults (use suede-phone-fixes), motion that feels slow or janky (use suede-improve-animations), cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code)."
 metadata:
   display-name: "Suede Design Skills"
 ---
@@ -60,6 +60,7 @@ exactly as the brand system defines them; never invent new ones.
 | Audit a screen or complete flow | **Review:** read-only; read `references/interface-review.md`, then inspect the relevant domains. |
 | Review a branch, PR, commit range or working changes | **UI diff:** read-only; resolve exact base/head/scope, compare both sides and affected consumers. |
 | Viewport audit or breakpoint regression | **Responsive QA:** follow [viewport audit](references/viewport-audit.md) to sweep scoped routes and capture annotated evidence. |
+| Content jumps while the page loads or after a press | **Layout shift:** follow [layout shift](references/layout-shift.md) to record it on a slow connection, find the cause and compare again. |
 | A transition jumps, clips or misbehaves when interrupted | **Motion QA:** use [motion debugging](references/motion-qa.md) for slow replay, drag and reduced motion. |
 | A clear, small visual fix | **Fix:** reproduce, make the named edit, render, inspect again. |
 | New surface or ambiguous redesign | **Design:** use the brief and existing authorization; resolve material missing choices, then build within scope. |
@@ -155,6 +156,10 @@ spacing steps, grid and breakpoints, and lists what to measure after each
 render. Project tokens and an installed component library always come first.
 Then use `references/interface-layout.md` for real content, long strings and
 states. `suede-design-guides` carries the same reference alone; load one of them.
+
+**Finishing touches:** for an authorized build or polish pass, once structure, words
+and states are right, read [interface details](references/interface-details.md): text,
+numbers, pressed states, edges and depth.
 
 **Components the local system lacks:** consult
 `references/ui-component-sources.md` only for an authorized import. Existing
@@ -370,6 +375,10 @@ replace findings with praise or narrate internal routing steps.
   look, controls and figures → suede-unslop-ui
 - Stress fixtures, state workbenches and live component variants →
   suede-component-lab
+- Touch, keyboard and notch faults on a phone → suede-phone-fixes
+- Motion that is slow, janky or too much → suede-improve-animations
+- How other products solve the same screen → suede-ui-research
+- Saving the user's design corrections as rules → suede-learn-my-taste
 - Read-only source-backed explanation of an effect or interaction mechanism →
   suede-interface-explain
 - Build from a screenshot/design → this skill for local implementation and

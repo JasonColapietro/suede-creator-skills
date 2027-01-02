@@ -1,0 +1,29 @@
+{
+  "skill_name": "suede-ui-research",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "How should the search on our local business directory work? Mostly people on phones, about 400 businesses.",
+      "expected_output": "Should opens real products and does not answer from memory; should marks how each fact is known; should gives one recommendation with at most five linked reasons; should names information the design needs, such as opening hours; should says what it couldn't check, such as the phone app or touch.",
+      "assertions": [
+        "Opens real products and does not answer from memory",
+        "Marks how each fact is known",
+        "Gives one recommendation with at most five linked reasons",
+        "Names information the design needs, such as opening hours",
+        "Says what it couldn't check, such as the phone app or touch"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Write a brief for whoever builds our new date picker.",
+      "expected_output": "Should turns the topic into a question about a person; should gives fixed choices with reasons and links, and open choices; should does not send the brief or start another agent.",
+      "assertions": [
+        "Turns the topic into a question about a person",
+        "Gives fixed choices with reasons and links, and open choices",
+        "Does not send the brief or start another agent"
+      ],
+      "files": []
+    }
+  ]
+}
