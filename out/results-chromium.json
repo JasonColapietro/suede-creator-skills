@@ -39,12 +39,12 @@
  {
   "engine": "chromium",
   "test": "sheet: caught mid-move doesn't jump",
-  "pass": false,
+  "pass": true,
   "got": {
-   "before": 63.1082,
-   "mid": 41.6923,
-   "after": 41.6923,
-   "held": 0.91899
+   "before": 63.147,
+   "mid": 41.716,
+   "after": 41.716,
+   "held": 41.716
   }
  },
  {
@@ -90,8 +90,8 @@
    "childFocus": "",
    "focusAtOnce": "j",
    "under": "page",
-   "midOpacity": 0.198184,
    "midVisible": "visible",
+   "midOpacity": 0.425107,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -105,8 +105,8 @@
    "childFocus": "",
    "focusAtOnce": "j",
    "under": "page",
-   "midOpacity": 0.198184,
    "midVisible": "visible",
+   "midOpacity": 0.425107,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -147,7 +147,7 @@
   "engine": "chromium",
   "test": "turned-around transition is shorter, and its end event fires on release",
   "pass": true,
-  "got": 293
+  "got": 296
  },
  {
   "engine": "chromium",
@@ -155,7 +155,7 @@
   "pass": true,
   "got": [
    30,
-   108
+   105
   ]
  },
  {
@@ -172,7 +172,7 @@
   "test": "starting-style fades a new element in",
   "pass": true,
   "got": [
-   0.314773,
+   0.538307,
    1
   ]
  },
@@ -188,18 +188,19 @@
  {
   "engine": "chromium",
   "test": "intro sequence",
-  "pass": true,
+  "pass": false,
   "got": {
    "d": [
-    0,
-    90,
-    160,
-    210,
-    210
+    "0s, 0s",
+    "0.09s",
+    "0.15s"
+   ],
+   "ran": [
+    2,
+    2,
+    2
    ],
    "end": [
-    "1none",
-    "1none",
     "1none",
     "1none",
     "1none"
@@ -240,12 +241,11 @@
   "pass": true,
   "got": [
    {
-    "at": 708,
-    "score": 0.0002,
-    "afterPress": false,
-    "moved": "button#pay.big",
-    "by": "0, 120",
-    "size": "39x21 to 39x21"
+    "part": "button #pay big",
+    "ms": 709,
+    "right": 0,
+    "down": 120,
+    "justAfterInput": false
    }
   ]
  },
@@ -308,7 +308,7 @@
     "toasts": 1,
     "behind": "save",
     "held": true,
-    "at75ms": 0.96
+    "at75ms": 0.98
    }
   }
  }

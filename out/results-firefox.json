@@ -39,12 +39,12 @@
  {
   "engine": "firefox",
   "test": "sheet: caught mid-move doesn't jump",
-  "pass": false,
+  "pass": true,
   "got": {
-   "before": 69.70339965820312,
-   "mid": 45.662899017333984,
-   "after": 45.662899017333984,
-   "held": 1.0557899475097656
+   "before": 69.39080047607422,
+   "mid": 45.431400299072266,
+   "after": 45.431400299072266,
+   "held": 45.431400299072266
   }
  },
  {
@@ -70,8 +70,8 @@
    "childFocus": "",
    "focusAtOnce": "j",
    "under": "page",
-   "midOpacity": 0.204945,
    "midVisible": "visible",
+   "midOpacity": 0.779326,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -85,8 +85,8 @@
    "childFocus": "",
    "focusAtOnce": "j",
    "under": "page",
-   "midOpacity": 0.204945,
    "midVisible": "visible",
+   "midOpacity": 0.779326,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -127,7 +127,7 @@
   "engine": "firefox",
   "test": "turned-around transition is shorter, and its end event fires on release",
   "pass": true,
-  "got": 328
+  "got": 317
  },
  {
   "engine": "firefox",
@@ -135,7 +135,7 @@
   "pass": true,
   "got": [
    30,
-   108
+   105
   ]
  },
  {
@@ -152,7 +152,7 @@
   "test": "starting-style fades a new element in",
   "pass": true,
   "got": [
-   0.301987,
+   0.540853,
    1
   ]
  },
@@ -168,18 +168,19 @@
  {
   "engine": "firefox",
   "test": "intro sequence",
-  "pass": true,
+  "pass": false,
   "got": {
    "d": [
-    0,
-    90,
-    160,
-    210,
-    210
+    "0s, 0s",
+    "0.09s",
+    "0.15s"
+   ],
+   "ran": [
+    2,
+    2,
+    2
    ],
    "end": [
-    "1none",
-    "1none",
     "1none",
     "1none",
     "1none"
@@ -264,7 +265,7 @@
     "toasts": 3,
     "behind": "dialog",
     "held": true,
-    "at75ms": 0.08
+    "at75ms": 0.1
    },
    "after": {
     "help": 0,
@@ -273,7 +274,7 @@
     "toasts": 1,
     "behind": "save",
     "held": true,
-    "at75ms": 0.99
+    "at75ms": 0.98
    }
   }
  }
