@@ -41,10 +41,10 @@
   "test": "sheet: caught mid-move doesn't jump",
   "pass": true,
   "got": {
-   "before": 65.346237,
-   "mid": 54.959862,
-   "after": 43.906624,
-   "held": 43.906624
+   "before": 68.591675,
+   "mid": 65.346237,
+   "after": 63.768116,
+   "held": 63.768116
   }
  },
  {
@@ -127,7 +127,7 @@
   "engine": "webkit",
   "test": "turned-around transition is shorter, and its end event fires on release",
   "pass": true,
-  "got": 309
+  "got": 316
  },
  {
   "engine": "webkit",
@@ -152,7 +152,7 @@
   "test": "starting-style fades a new element in",
   "pass": true,
   "got": [
-   0.654929,
+   0.664333,
    1
   ]
  },
@@ -168,7 +168,7 @@
  {
   "engine": "webkit",
   "test": "intro sequence",
-  "pass": false,
+  "pass": true,
   "got": {
    "d": [
     "0s, 0s",
