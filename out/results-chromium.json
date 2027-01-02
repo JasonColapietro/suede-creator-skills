@@ -2,38 +2,38 @@
  {
   "engine": "chromium",
   "test": "sheet: slow short pull returns",
-  "pass": false,
+  "pass": true,
   "got": {
    "held": 50,
    "end": 0,
-   "closed": false
+   "closed": 0
   }
  },
  {
   "engine": "chromium",
   "test": "sheet: quick flick closes",
-  "pass": false,
+  "pass": true,
   "got": {
    "end": 400,
-   "closed": false
+   "closed": 1
   }
  },
  {
   "engine": "chromium",
   "test": "sheet: far then back returns",
-  "pass": false,
+  "pass": true,
   "got": {
    "end": 0,
-   "closed": false
+   "closed": 0
   }
  },
  {
   "engine": "chromium",
   "test": "sheet: far, rest, release goes by distance",
-  "pass": false,
+  "pass": true,
   "got": {
-   "far": false,
-   "near": false
+   "far": 1,
+   "near": 0
   }
  },
  {
@@ -41,9 +41,10 @@
   "test": "sheet: caught mid-move doesn't jump",
   "pass": false,
   "got": {
-   "before": 26.8197,
-   "after": 26.8197,
-   "held": 0.422765
+   "before": 63.1082,
+   "mid": 41.6923,
+   "after": 41.6923,
+   "held": 0.91899
   }
  },
  {
@@ -55,20 +56,20 @@
  {
   "engine": "chromium",
   "test": "sheet: touch slow, second finger, cancel, flick",
-  "pass": false,
+  "pass": true,
   "got": {
    "slow": {
     "y": 0,
-    "closed": false
+    "closed": 0
    },
-   "second": 0,
+   "second": 40,
    "cancelled": {
     "y": 0,
-    "closed": false
+    "closed": 0
    },
    "flick": {
-    "y": 0,
-    "closed": false
+    "y": 400,
+    "closed": 1
    }
   }
  },
@@ -84,11 +85,12 @@
  {
   "engine": "chromium",
   "test": "closed menu: focus at once, clicks pass, fade shows, then gone",
-  "pass": false,
+  "pass": true,
   "got": {
-   "focusAtOnce": "",
+   "childFocus": "",
+   "focusAtOnce": "j",
    "under": "page",
-   "midOpacity": 0.424304,
+   "midOpacity": 0.198184,
    "midVisible": "visible",
    "endVisible": "hidden",
    "childLater": "visible",
@@ -100,9 +102,10 @@
   "test": "child with transition: all outlives its parent",
   "pass": true,
   "got": {
-   "focusAtOnce": "",
+   "childFocus": "",
+   "focusAtOnce": "j",
    "under": "page",
-   "midOpacity": 0.424304,
+   "midOpacity": 0.198184,
    "midVisible": "visible",
    "endVisible": "hidden",
    "childLater": "visible",
@@ -144,7 +147,7 @@
   "engine": "chromium",
   "test": "turned-around transition is shorter, and its end event fires on release",
   "pass": true,
-  "got": 295
+  "got": 293
  },
  {
   "engine": "chromium",
@@ -169,7 +172,7 @@
   "test": "starting-style fades a new element in",
   "pass": true,
   "got": [
-   0.314959,
+   0.314773,
    1
   ]
  },
@@ -237,7 +240,7 @@
   "pass": true,
   "got": [
    {
-    "at": 709,
+    "at": 708,
     "score": 0.0002,
     "afterPress": false,
     "moved": "button#pay.big",
@@ -296,7 +299,7 @@
     "toasts": 3,
     "behind": "dialog",
     "held": true,
-    "at75ms": 0.05
+    "at75ms": 0.08
    },
    "after": {
     "help": 0,
@@ -305,7 +308,7 @@
     "toasts": 1,
     "behind": "save",
     "held": true,
-    "at75ms": 0.93
+    "at75ms": 0.96
    }
   }
  }

@@ -2,38 +2,38 @@
  {
   "engine": "webkit",
   "test": "sheet: slow short pull returns",
-  "pass": false,
+  "pass": true,
   "got": {
    "held": 50,
    "end": 0,
-   "closed": false
+   "closed": 0
   }
  },
  {
   "engine": "webkit",
   "test": "sheet: quick flick closes",
-  "pass": false,
+  "pass": true,
   "got": {
    "end": 400,
-   "closed": false
+   "closed": 1
   }
  },
  {
   "engine": "webkit",
   "test": "sheet: far then back returns",
-  "pass": false,
+  "pass": true,
   "got": {
    "end": 0,
-   "closed": false
+   "closed": 0
   }
  },
  {
   "engine": "webkit",
   "test": "sheet: far, rest, release goes by distance",
-  "pass": false,
+  "pass": true,
   "got": {
-   "far": false,
-   "near": false
+   "far": 1,
+   "near": 0
   }
  },
  {
@@ -41,9 +41,10 @@
   "test": "sheet: caught mid-move doesn't jump",
   "pass": false,
   "got": {
-   "before": 29.980854,
-   "after": 28.592464,
-   "held": 0.416626
+   "before": 66.954353,
+   "mid": 62.220718,
+   "after": 59.220078,
+   "held": 1.417375
   }
  },
  {
@@ -66,7 +67,8 @@
   "test": "closed menu: focus at once, clicks pass, fade shows, then gone",
   "pass": false,
   "got": {
-   "focusAtOnce": "",
+   "childFocus": "",
+   "focusAtOnce": "j",
    "under": "page",
    "midOpacity": 1,
    "midVisible": "visible",
@@ -80,7 +82,8 @@
   "test": "child with transition: all outlives its parent",
   "pass": true,
   "got": {
-   "focusAtOnce": "",
+   "childFocus": "",
+   "focusAtOnce": "j",
    "under": "page",
    "midOpacity": 1,
    "midVisible": "visible",
@@ -124,7 +127,7 @@
   "engine": "webkit",
   "test": "turned-around transition is shorter, and its end event fires on release",
   "pass": true,
-  "got": 311
+  "got": 305
  },
  {
   "engine": "webkit",
@@ -149,7 +152,7 @@
   "test": "starting-style fades a new element in",
   "pass": true,
   "got": [
-   0.654929,
+   0.645321,
    1
   ]
  },
@@ -214,7 +217,7 @@
  {
   "engine": "webkit",
   "test": "phone sample before and after",
-  "pass": false,
+  "pass": true,
   "got": {
    "before": {
     "coarse": true,
@@ -261,7 +264,7 @@
     "toasts": 3,
     "behind": "dialog",
     "held": true,
-    "at75ms": 0.08
+    "at75ms": 0.07
    },
    "after": {
     "help": 0,
@@ -270,7 +273,7 @@
     "toasts": 1,
     "behind": "save",
     "held": true,
-    "at75ms": 0.99
+    "at75ms": 0.98
    }
   }
  }

@@ -1,22 +1,22 @@
-FAIL firefox sheet: slow short pull returns {"held":50,"end":0,"closed":false}
-FAIL firefox sheet: quick flick closes {"end":400,"closed":false}
-FAIL firefox sheet: far then back returns {"end":0,"closed":false}
-FAIL firefox sheet: far, rest, release goes by distance {"far":false,"near":false}
-FAIL firefox sheet: caught mid-move doesn't jump {"before":29.657899856567383,"after":29.657899856567383,"held":0.5161120295524597}
+ok   firefox sheet: slow short pull returns {"held":50,"end":0,"closed":0}
+ok   firefox sheet: quick flick closes {"end":400,"closed":1}
+ok   firefox sheet: far then back returns {"end":0,"closed":0}
+ok   firefox sheet: far, rest, release goes by distance {"far":1,"near":0}
+FAIL firefox sheet: caught mid-move doesn't jump {"before":69.70339965820312,"mid":45.662899017333984,"after":45.662899017333984,"held":1.0557899475097656}
 ok   firefox sheet: pulls past the top with resistance -37.5
 ok   firefox undefined variable turns it off, fallback works ["0s","0.2s"]
-FAIL firefox closed menu: focus at once, clicks pass, fade shows, then gone {"focusAtOnce":"","under":"page","midOpacity":0.426559,"midVisible":"visible","endVisible":"hidden","childLater":"visible","childEnd":"hidden"}
-ok   firefox child with transition: all outlives its parent {"focusAtOnce":"","under":"page","midOpacity":0.426559,"midVisible":"visible","endVisible":"hidden","childLater":"visible","childEnd":"hidden"}
+ok   firefox closed menu: focus at once, clicks pass, fade shows, then gone {"childFocus":"","focusAtOnce":"j","under":"page","midOpacity":0.204945,"midVisible":"visible","endVisible":"hidden","childLater":"visible","childEnd":"hidden"}
+ok   firefox child with transition: all outlives its parent {"childFocus":"","focusAtOnce":"j","under":"page","midOpacity":0.204945,"midVisible":"visible","endVisible":"hidden","childLater":"visible","childEnd":"hidden"}
 ok   firefox fixed child: which parents unfix it {"moved":["translateY0","translate","scale","rotate","filter","backdrop","perspective","containLayout","containPaint","willChange","forwardsNone","bothFromOnly"],"stayed":["plain","backwards"]}
 ok   firefox showModal dialog escapes a transformed parent 10
-ok   firefox turned-around transition is shorter, and its end event fires on release 320
+ok   firefox turned-around transition is shorter, and its end event fires on release 328
 ok   firefox keyframes jump when reversed [30,108]
 ok   firefox transform does nothing on an inline span [8,58]
-ok   firefox starting-style fades a new element in [0.316139,1]
+ok   firefox starting-style fades a new element in [0.301987,1]
 ok   firefox reduced-motion block wins ["none",0]
 ok   firefox intro sequence {"d":[0,90,160,210,210],"end":["1none","1none","1none","1none","1none"]}
 ok   firefox measuring snippet reads a part {"size":"342 x 60","text":"15px / normal, weight 400","padding":"20px","gap":"normal","corners":"12px","border":"1px rgb(255, 0, 0)","shadow":"none","background":"rgb(255, 255, 255)","transition":"all 0s ease"}
 ok   firefox movement snippet lists what ran {"part":"div[menu]","what":"opacity","ms":180,"delay":0,"easing":"linear"}
-FAIL firefox phone sample before and after {"before":{"coarse":false,"hover":false,"field":"14px","iconHit":false,"select":"auto","rowScrolls":false,"card":240,"wide":true},"after":{"coarse":false,"hover":false,"field":"14px","iconHit":true,"select":"auto","rowScrolls":true,"card":240,"wide":true,"payShown":true}}
+ok   firefox phone sample before and after {"before":{"coarse":false,"hover":false,"field":"14px","iconHit":false,"select":"auto","rowScrolls":false,"card":240,"wide":true},"after":{"coarse":false,"hover":false,"field":"14px","iconHit":true,"select":"auto","rowScrolls":true,"card":240,"wide":true,"payShown":true}}
 ok   firefox keyboard bar script ["0px","300px",[]]
-ok   firefox motion sample before and after {"before":{"help":-400,"twoPresses":true,"tabGoesTo":"Profile","toasts":3,"behind":"dialog","held":true,"at75ms":0.08},"after":{"help":0,"twoPresses":false,"tabGoesTo":"Save","toasts":1,"behind":"save","held":true,"at75ms":0.98}}
+ok   firefox motion sample before and after {"before":{"help":-400,"twoPresses":true,"tabGoesTo":"Profile","toasts":3,"behind":"dialog","held":true,"at75ms":0.08},"after":{"help":0,"twoPresses":false,"tabGoesTo":"Save","toasts":1,"behind":"save","held":true,"at75ms":0.99}}
