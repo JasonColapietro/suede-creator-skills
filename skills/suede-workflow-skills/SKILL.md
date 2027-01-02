@@ -105,6 +105,7 @@ cap.
 | Add or update a skill in the Suede Skills pack, rebuild docs and verify directory evidence and live styling | `suede-pack-ship` |
 | Eval cases and acceptance gates for LLM, RAG, or agent behavior | `suede-ai-eval` |
 | Simplify existing code or a user flow and verify behavior before and after | `suede-v2-simplifier` |
+| Check an AI-built app for 20 common security holes on a test copy | `suede-v2-simplifier` |
 | Keep one canonical value identical across web, app, docs, services | `suede-parity-contract` |
 
 **Code and release quality**
