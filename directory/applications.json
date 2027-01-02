@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27",
+  "updated": "2027-01-02",
   "applications": [
+    {
+      "issue": 668,
+      "applicant": "codeser",
+      "repo": "thejobsapi/skills",
+      "scope_version": "60e1a4490ababc38150535d032192e104d100c9f8cd190bc483e4b8c0b143c10",
+      "kind": "skill",
+      "scope": "all",
+      "applied_at": "2027-01-01T23:04:42Z",
+      "issue_state": "open"
+    },
     {
       "issue": 587,
       "applicant": "remtion",

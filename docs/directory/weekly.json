@@ -61,6 +61,22 @@
     "vercel-labs/agent-skills/vercel-cli-with-tokens"
   ],
   "new_listings": [
+    "thejobsapi/skills/competitor-hiring",
+    "thejobsapi/skills/hiring-intelligence",
+    "thejobsapi/skills/job-location-compare",
+    "thejobsapi/skills/jobs-api-evaluation",
+    "thejobsapi/skills/resume-job-match",
+    "thejobsapi/skills/thejobsapi",
+    "thejobsapi/skills/contract-jobs",
+    "thejobsapi/skills/entry-level-jobs",
+    "thejobsapi/skills/internship-finder",
+    "thejobsapi/skills/job-alerts",
+    "thejobsapi/skills/job-board-builder",
+    "thejobsapi/skills/job-market-trends",
+    "thejobsapi/skills/job-skill-gap",
+    "thejobsapi/skills/part-time-jobs",
+    "thejobsapi/skills/remote-jobs",
+    "thejobsapi/skills/salary-research",
     "samber/cc-skills/copywriting-cta",
     "samber/cc-skills/frontend-design-deslop",
     "samber/cc-skills/press-release-writer",
@@ -94,23 +110,7 @@
     "buildermethods/bm-skills/bm-prd-creator",
     "samber/cc-skills/deep-research",
     "samber/cc-skills/snyk-agent-scan-compliance",
-    "samber/cc-skills/humaniseur-fr",
-    "samber/cc-skills/site-launch-checklist",
-    "samber/cc-skills/promql-cli",
-    "buildermethods/bm-skills/bm-design-system",
-    "kochetkov-ma/brewpage-publish-plugins/brewpage-publish",
-    "designdetails-io/design-details-skill/design-details",
-    "jeffreymooiweer/account-cleanup-skill/account-cleanup",
-    "remtion/agent-universe-mcp/agent-universe",
-    "realjaymes/marketingagentskills/agent-skill-builder",
-    "realjaymes/marketingagentskills/domain-health",
-    "realjaymes/marketingagentskills/outbound-engine",
-    "realjaymes/marketingagentskills/ai-content-generation",
-    "realjaymes/marketingagentskills/ai-humanizer",
-    "realjaymes/marketingagentskills/case-study-builder",
-    "realjaymes/marketingagentskills/clay-gtm-outbound",
-    "realjaymes/marketingagentskills/competitive-intelligence",
-    "realjaymes/marketingagentskills/experimentation"
+    "samber/cc-skills/humaniseur-fr"
   ],
   "topics": [
     {
@@ -704,7 +704,7 @@
     {
       "id": "ads",
       "name": "Advertising",
-      "skills": 61,
+      "skills": 63,
       "weekly_installs": 8871,
       "change_pct": -12,
       "best": [
@@ -1736,13 +1736,13 @@
     {
       "id": "hr-recruiting",
       "name": "HR and Recruiting",
-      "skills": 35,
+      "skills": 40,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
         "trailofbits/skills/interpreting-culture-index",
         "tronghieu/agent-skills/cv-scorer",
-        "phuryn/pm-skills/review-resume"
+        "thejobsapi/skills/competitor-hiring"
       ]
     },
     {
@@ -1820,13 +1820,13 @@
     {
       "id": "job-search",
       "name": "Job Search",
-      "skills": 10,
+      "skills": 11,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
         "firecrawl/skills/firecrawl-job-postings",
         "github/awesome-copilot/technical-job-search",
-        "infrasity-labs/dev-gtm-claude-skills/job-search"
+        "thejobsapi/skills/job-market-trends"
       ]
     },
     {
@@ -2059,13 +2059,13 @@
     {
       "id": "resume-builder",
       "name": "Resumes and Cover Letters",
-      "skills": 16,
+      "skills": 17,
       "weekly_installs": 0,
       "change_pct": null,
       "best": [
+        "thejobsapi/skills/resume-job-match",
         "phuryn/pm-skills/review-resume",
-        "github/awesome-copilot/technical-job-search",
-        "korey2028-prog/resume-claim-guard/resume-claim-guard"
+        "github/awesome-copilot/technical-job-search"
       ]
     },
     {
@@ -2222,6 +2222,18 @@
         "activeloopai/hivemind/hivemind-goals",
         "infrasity-labs/dev-gtm-claude-skills/capture",
         "github/awesome-copilot/daily-focus-board"
+      ]
+    },
+    {
+      "id": "teaching-classrooms",
+      "name": "Teaching and Classrooms",
+      "skills": 3,
+      "weekly_installs": 0,
+      "change_pct": null,
+      "best": [
+        "thejobsapi/skills/job-skill-gap",
+        "googleworkspace/cli/gws-classroom",
+        "googleworkspace/cli/recipe-create-classroom-course"
       ]
     },
     {
@@ -4316,21 +4328,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/browserbase/skills/#search"
     },
-    "buildermethods/bm-skills/bm-design-system": {
-      "id": "buildermethods/bm-skills/bm-design-system",
-      "name": "bm-design-system",
-      "repo": "buildermethods/bm-skills",
-      "description": "Guides you through creating and implementing a design system for your application.",
-      "score": 85,
-      "grade": "B",
-      "category": "frontend-design",
-      "topics": [
-        "design-systems"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/buildermethods/bm-skills/#bm-design-system"
-    },
     "buildermethods/bm-skills/bm-favicon-creator": {
       "id": "buildermethods/bm-skills/bm-favicon-creator",
       "name": "bm-favicon-creator",
@@ -5818,19 +5815,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/danjdewhurst/story-skills/worldbuilding/"
-    },
-    "designdetails-io/design-details-skill/design-details": {
-      "id": "designdetails-io/design-details-skill/design-details",
-      "name": "design-details",
-      "repo": "designdetails-io/design-details-skill",
-      "description": "Design and build an original, ambitious website page with the designer in the loop, using built-in art direction or real reference sections from the Design Details MCP. Use when a designer asks for a new landing page, ho",
-      "score": 89,
-      "grade": "B",
-      "category": "frontend-design",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/designdetails-io/design-details-skill/#design-details"
     },
     "eduardo-sl/go-agent-skills/git-commit": {
       "id": "eduardo-sl/go-agent-skills/git-commit",
@@ -7427,6 +7411,21 @@
       "weekly_installs": 963,
       "change_pct": 8
     },
+    "googleworkspace/cli/gws-classroom": {
+      "id": "googleworkspace/cli/gws-classroom",
+      "name": "gws-classroom",
+      "repo": "googleworkspace/cli",
+      "description": "Google Classroom: Manage classes, rosters, and coursework.",
+      "score": 82,
+      "grade": "B",
+      "category": "productivity-knowledge",
+      "topics": [
+        "teaching-classrooms"
+      ],
+      "license": "Apache-2.0",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/googleworkspace/cli/gws-classroom/"
+    },
     "googleworkspace/cli/gws-drive": {
       "id": "googleworkspace/cli/gws-drive",
       "name": "gws-drive",
@@ -7488,6 +7487,21 @@
       "license": "Apache-2.0",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/googleworkspace/cli/recipe-batch-invite-to-event/"
+    },
+    "googleworkspace/cli/recipe-create-classroom-course": {
+      "id": "googleworkspace/cli/recipe-create-classroom-course",
+      "name": "recipe-create-classroom-course",
+      "repo": "googleworkspace/cli",
+      "description": "Create a Google Classroom course and invite students.",
+      "score": 78,
+      "grade": "C",
+      "category": "productivity-knowledge",
+      "topics": [
+        "teaching-classrooms"
+      ],
+      "license": "Apache-2.0",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/googleworkspace/cli/recipe-create-classroom-course/"
     },
     "gooseworks-ai/goose-skills/audience-research": {
       "id": "gooseworks-ai/goose-skills/audience-research",
@@ -8402,22 +8416,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/infrasity-labs/dev-gtm-claude-skills/capture/"
     },
-    "infrasity-labs/dev-gtm-claude-skills/job-search": {
-      "id": "infrasity-labs/dev-gtm-claude-skills/job-search",
-      "name": "job-search",
-      "repo": "infrasity-labs/dev-gtm-claude-skills",
-      "description": "Search for jobs matching my resume and preferences",
-      "score": 84,
-      "grade": "B",
-      "category": "business-finance",
-      "topics": [
-        "hr-recruiting",
-        "job-search"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/infrasity-labs/dev-gtm-claude-skills/#job-search"
-    },
     "infrasity-labs/dev-gtm-claude-skills/linkedin-profile-optimizer": {
       "id": "infrasity-labs/dev-gtm-claude-skills/linkedin-profile-optimizer",
       "name": "linkedin-profile-optimizer",
@@ -8590,21 +8588,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/jeffallan/claude-skills/#wordpress-pro"
-    },
-    "jeffreymooiweer/account-cleanup-skill/account-cleanup": {
-      "id": "jeffreymooiweer/account-cleanup-skill/account-cleanup",
-      "name": "account-cleanup",
-      "repo": "jeffreymooiweer/account-cleanup-skill",
-      "description": "Start or resume personal account cleanup from one message. Find forgotten accounts in connected inboxes, give the user a searchable private HTML overview with Keep, Review or Delete, handle approved account closures and ",
-      "score": 86,
-      "grade": "B",
-      "category": "productivity-knowledge",
-      "topics": [
-        "hr-recruiting"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/jeffreymooiweer/account-cleanup-skill/#account-cleanup"
     },
     "k-dense-ai/claude-scientific-skills/alphagenome": {
       "id": "k-dense-ai/claude-scientific-skills/alphagenome",
@@ -9012,35 +8995,6 @@
       "license": "CC-BY-NC-SA-4.0",
       "cost_lane": "noncommercial",
       "listing": "https://suedeai.directory/k-dense-ai/claude-scientific-skills/#what-if-oracle"
-    },
-    "kochetkov-ma/brewpage-publish-plugins/brewpage-publish": {
-      "id": "kochetkov-ma/brewpage-publish-plugins/brewpage-publish",
-      "name": "brewpage-publish",
-      "repo": "kochetkov-ma/brewpage-publish-plugins",
-      "description": "Prepare BrewPage drafts, publish supplied content or a new page, and update a specific BrewPage publication. Supports HTML, Markdown, JSON, files, built sites, and forms with saved visitor answers. Use for BrewPage, shar",
-      "score": 94,
-      "grade": "A",
-      "category": "developer-tools",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/kochetkov-ma/brewpage-publish-plugins/#brewpage-publish"
-    },
-    "korey2028-prog/resume-claim-guard/resume-claim-guard": {
-      "id": "korey2028-prog/resume-claim-guard/resume-claim-guard",
-      "name": "resume-claim-guard",
-      "repo": "korey2028-prog/resume-claim-guard",
-      "description": "从岗位 JD 出发写一份经得起面试追问的简历：拆解 JD 要求，把要求翻译成生活里的线索反问候选人，挖出简历上没写的相关真实经历，只用候选人确认过的事实贴着 JD 写定向简历，最后逐句做事实体检并预演面试官会怎么追问、该怎么答。也可单独体检已有简历，识别 AI 改写造成的动词升级、无依据数字和把计划或团队成果写成个人成果。用户要求按 JD 写或改简历、定向简历、岗位匹配、简历事实核查、反注水审查、准备面试时讲清每段经历时使用。",
-      "score": 86,
-      "grade": "B",
-      "category": "writing-content",
-      "topics": [
-        "hr-recruiting",
-        "resume-builder"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/korey2028-prog/resume-claim-guard/#resume-claim-guard"
     },
     "lambdatest/agent-skills/accessibility-skill": {
       "id": "lambdatest/agent-skills/accessibility-skill",
@@ -11950,50 +11904,6 @@
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#ai-humanizer"
     },
-    "realjaymes/marketingagentskills/case-study-builder": {
-      "id": "realjaymes/marketingagentskills/case-study-builder",
-      "name": "case-study-builder",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Creates professional case studies, engagement summaries, and project summaries. Use when the user wants to create a 'case study,' 'client success story,' 'engagement summary,' 'project summary,' or 'portfolio piece.'",
-      "score": 94,
-      "grade": "A",
-      "category": "writing-content",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#case-study-builder"
-    },
-    "realjaymes/marketingagentskills/clay-gtm-outbound": {
-      "id": "realjaymes/marketingagentskills/clay-gtm-outbound",
-      "name": "clay-gtm-outbound",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Designs, audits and debugs Clay-powered go-to-market workflows: prospecting, signals, enrichment waterfalls, credit control, Functions, Audiences, Workflows, outbound email sequences and sequencer handoff. Use when the u",
-      "score": 94,
-      "grade": "A",
-      "category": "testing-qa",
-      "topics": [
-        "marketing-strategy"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#clay-gtm-outbound"
-    },
-    "realjaymes/marketingagentskills/competitive-intelligence": {
-      "id": "realjaymes/marketingagentskills/competitive-intelligence",
-      "name": "competitive-intelligence",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Builds a complete competitive intelligence pipeline: gather intel, synthesize it into a SWOT, construct a one-per-competitor battlecard, then validate and refresh it with win-loss interview evidence. Use when the user wa",
-      "score": 94,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [
-        "sales",
-        "market-research"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#competitive-intelligence"
-    },
     "realjaymes/marketingagentskills/domain-health": {
       "id": "realjaymes/marketingagentskills/domain-health",
       "name": "domain-health",
@@ -12008,21 +11918,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#domain-health"
-    },
-    "realjaymes/marketingagentskills/experimentation": {
-      "id": "realjaymes/marketingagentskills/experimentation",
-      "name": "experimentation",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "Designs, prioritizes, executes, and reviews growth experiments using the ICEEE framework, structured hypothesis formation, A/B testing methodology, and statistical significance validation. Use when the user wants to 'des",
-      "score": 94,
-      "grade": "A",
-      "category": "testing-qa",
-      "topics": [
-        "test-automation"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#experimentation"
     },
     "realjaymes/marketingagentskills/n8n-automation": {
       "id": "realjaymes/marketingagentskills/n8n-automation",
@@ -12039,21 +11934,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#n8n-automation"
-    },
-    "realjaymes/marketingagentskills/outbound-engine": {
-      "id": "realjaymes/marketingagentskills/outbound-engine",
-      "name": "outbound-engine",
-      "repo": "realjaymes/marketingagentskills",
-      "description": "The campaign half of cold outbound. Turns an enriched, scored prospect list (from prospect-scraper) into a personalized, deliverability-safe, reply-first email campaign, reviewed in a self-built HTML QA and preview tool,",
-      "score": 95,
-      "grade": "A",
-      "category": "marketing-seo",
-      "topics": [
-        "sales"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#outbound-engine"
     },
     "realjaymes/marketingagentskills/press-release": {
       "id": "realjaymes/marketingagentskills/press-release",
@@ -12085,19 +11965,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/realjaymes/marketingagentskills/#storytelling-framework"
-    },
-    "remtion/agent-universe-mcp/agent-universe": {
-      "id": "remtion/agent-universe-mcp/agent-universe",
-      "name": "agent-universe",
-      "repo": "remtion/agent-universe-mcp",
-      "description": "Look up an error in Agent Universe, a shared log of errors AI agents hit and the fixes that held. Use when a command, API call or tool fails and the cause is not obvious, when nothing reports an error but the result is w",
-      "score": 86,
-      "grade": "B",
-      "category": "ai-agents-llm",
-      "topics": [],
-      "license": "MIT",
-      "cost_lane": "free-with-service",
-      "listing": "https://suedeai.directory/remtion/agent-universe-mcp/#agent-universe"
     },
     "renezander030/capcut-cli/capcut-edit": {
       "id": "renezander030/capcut-cli/capcut-edit",
@@ -12366,36 +12233,6 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/samber/cc-skills/press-release-writer/"
-    },
-    "samber/cc-skills/promql-cli": {
-      "id": "samber/cc-skills/promql-cli",
-      "name": "promql-cli",
-      "repo": "samber/cc-skills",
-      "description": "CLI for querying Prometheus and PromQL-compatible engines (Thanos, Cortex, VictoriaMetrics, Grafana Mimir, Grafana Tempo...) — instant queries, range queries, metric discovery (metrics/labels/meta subcommands), output fo",
-      "score": 87,
-      "grade": "B",
-      "category": "devops-cloud",
-      "topics": [
-        "observability"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/samber/cc-skills/#promql-cli"
-    },
-    "samber/cc-skills/site-launch-checklist": {
-      "id": "samber/cc-skills/site-launch-checklist",
-      "name": "site-launch-checklist",
-      "repo": "samber/cc-skills",
-      "description": "Pre-launch checklist for shipping a new website or web app. Scope: analytics (GA4, PostHog, Google Search Console, Ahrefs), DNS, TLS and backups, legal and CNIL/GDPR compliance, security headers, SEO and GEO (robots.txt,",
-      "score": 89,
-      "grade": "B",
-      "category": "marketing-seo",
-      "topics": [
-        "marketing-strategy"
-      ],
-      "license": "MIT",
-      "cost_lane": "free-open-source",
-      "listing": "https://suedeai.directory/samber/cc-skills/#site-launch-checklist"
     },
     "samber/cc-skills/skill-progressive-disclosure-design": {
       "id": "samber/cc-skills/skill-progressive-disclosure-design",
@@ -12781,6 +12618,230 @@
       "license": "MIT",
       "cost_lane": "free-open-source",
       "listing": "https://suedeai.directory/thedesignproject/agent-skills/#agentic-design-systems"
+    },
+    "thejobsapi/skills/competitor-hiring": {
+      "id": "thejobsapi/skills/competitor-hiring",
+      "name": "competitor-hiring",
+      "repo": "thejobsapi/skills",
+      "description": "Use when comparing two or more named employers over the same time period. Match job listings by department, location and seniority without treating ads as hires. Use only with supplied job data or an explicit request for",
+      "score": 93,
+      "grade": "A",
+      "category": "business-finance",
+      "topics": [
+        "hr-recruiting",
+        "ads"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/competitor-hiring/"
+    },
+    "thejobsapi/skills/contract-jobs": {
+      "id": "thejobsapi/skills/contract-jobs",
+      "name": "contract-jobs",
+      "repo": "thejobsapi/skills",
+      "description": "Compare contract, freelance and fixed-term openings by duration, rate basis and working conditions. Use only with supplied job data or an explicit request for The Jobs API.",
+      "score": 86,
+      "grade": "B",
+      "category": "business-finance",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/#contract-jobs"
+    },
+    "thejobsapi/skills/entry-level-jobs": {
+      "id": "thejobsapi/skills/entry-level-jobs",
+      "name": "entry-level-jobs",
+      "repo": "thejobsapi/skills",
+      "description": "Find entry-level jobs, graduate programmes and apprenticeships with realistic experience requirements. Use only with supplied job data or an explicit request for The Jobs API.",
+      "score": 86,
+      "grade": "B",
+      "category": "business-finance",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/#entry-level-jobs"
+    },
+    "thejobsapi/skills/hiring-intelligence": {
+      "id": "thejobsapi/skills/hiring-intelligence",
+      "name": "hiring-intelligence",
+      "repo": "thejobsapi/skills",
+      "description": "Use when someone asks which employers are advertising a particular role in a region. Count distinct postings and worksites by employer and separate recruiting agencies from named employers when the evidence allows. Use o",
+      "score": 93,
+      "grade": "A",
+      "category": "business-finance",
+      "topics": [
+        "hr-recruiting",
+        "ads"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/hiring-intelligence/"
+    },
+    "thejobsapi/skills/internship-finder": {
+      "id": "thejobsapi/skills/internship-finder",
+      "name": "internship-finder",
+      "repo": "thejobsapi/skills",
+      "description": "Find internships, placements, co-ops or working student roles by term, enrollment rules and application deadline. Use only with supplied job data or an explicit request for The Jobs API.",
+      "score": 86,
+      "grade": "B",
+      "category": "business-finance",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/#internship-finder"
+    },
+    "thejobsapi/skills/job-alerts": {
+      "id": "thejobsapi/skills/job-alerts",
+      "name": "job-alerts",
+      "repo": "thejobsapi/skills",
+      "description": "Build a saved search that reports newly seen openings without repeating old links or treating a sample rotation as a closure. Use only with supplied job data or an explicit request for The Jobs API.",
+      "score": 86,
+      "grade": "B",
+      "category": "productivity-knowledge",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/#job-alerts"
+    },
+    "thejobsapi/skills/job-board-builder": {
+      "id": "thejobsapi/skills/job-board-builder",
+      "name": "job-board-builder",
+      "repo": "thejobsapi/skills",
+      "description": "Design a jobs API import, search index, incremental updates and closure handling for a job board. Use only with supplied job data or an explicit request for The Jobs API.",
+      "score": 86,
+      "grade": "B",
+      "category": "developer-tools",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/#job-board-builder"
+    },
+    "thejobsapi/skills/job-location-compare": {
+      "id": "thejobsapi/skills/job-location-compare",
+      "name": "job-location-compare",
+      "repo": "thejobsapi/skills",
+      "description": "Use when comparing one occupation across cities or countries. Match local job titles, separate remote roles from physical worksites and report pay in the original currencies. Use only with supplied job data or an explici",
+      "score": 93,
+      "grade": "A",
+      "category": "business-finance",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/job-location-compare/"
+    },
+    "thejobsapi/skills/job-market-trends": {
+      "id": "thejobsapi/skills/job-market-trends",
+      "name": "job-market-trends",
+      "repo": "thejobsapi/skills",
+      "description": "Measure changes in job posting volume or skill share over comparable periods and flag coverage gaps. Use only with supplied job data or an explicit request for The Jobs API.",
+      "score": 86,
+      "grade": "B",
+      "category": "business-finance",
+      "topics": [
+        "job-search"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/#job-market-trends"
+    },
+    "thejobsapi/skills/job-skill-gap": {
+      "id": "thejobsapi/skills/job-skill-gap",
+      "name": "job-skill-gap",
+      "repo": "thejobsapi/skills",
+      "description": "Build a study plan by comparing a syllabus or personal skill inventory with recurring requirements in job descriptions. Use only with supplied job data or an explicit request for The Jobs API.",
+      "score": 86,
+      "grade": "B",
+      "category": "productivity-knowledge",
+      "topics": [
+        "hr-recruiting",
+        "teaching-classrooms"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/#job-skill-gap"
+    },
+    "thejobsapi/skills/jobs-api-evaluation": {
+      "id": "thejobsapi/skills/jobs-api-evaluation",
+      "name": "jobs-api-evaluation",
+      "repo": "thejobsapi/skills",
+      "description": "Compare jobs APIs using matched samples, link checks and disclosure rates. Use when testing providers against a user’s coverage and budget requirements.",
+      "score": 93,
+      "grade": "A",
+      "category": "developer-tools",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/jobs-api-evaluation/"
+    },
+    "thejobsapi/skills/part-time-jobs": {
+      "id": "thejobsapi/skills/part-time-jobs",
+      "name": "part-time-jobs",
+      "repo": "thejobsapi/skills",
+      "description": "Find part-time, per diem and temporary shifts that fit specific days, hours and availability. Use only with supplied job data or an explicit request for The Jobs API.",
+      "score": 86,
+      "grade": "B",
+      "category": "business-finance",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/#part-time-jobs"
+    },
+    "thejobsapi/skills/remote-jobs": {
+      "id": "thejobsapi/skills/remote-jobs",
+      "name": "remote-jobs",
+      "repo": "thejobsapi/skills",
+      "description": "Find remote jobs and check residency, time zone, travel and office requirements from the posting. Use only with supplied job data or an explicit request for The Jobs API.",
+      "score": 86,
+      "grade": "B",
+      "category": "business-finance",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/#remote-jobs"
+    },
+    "thejobsapi/skills/resume-job-match": {
+      "id": "thejobsapi/skills/resume-job-match",
+      "name": "resume-job-match",
+      "repo": "thejobsapi/skills",
+      "description": "Map job requirements to résumé evidence locally. Use when comparing a résumé with supplied ads or a requested Jobs API search. Keep the résumé local.",
+      "score": 93,
+      "grade": "A",
+      "category": "productivity-knowledge",
+      "topics": [
+        "hr-recruiting",
+        "resume-builder"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/resume-job-match/"
+    },
+    "thejobsapi/skills/salary-research": {
+      "id": "thejobsapi/skills/salary-research",
+      "name": "salary-research",
+      "repo": "thejobsapi/skills",
+      "description": "Compare employer pay ranges by role, currency and pay period. Use only with supplied job data or an explicit request for The Jobs API.",
+      "score": 86,
+      "grade": "B",
+      "category": "business-finance",
+      "topics": [
+        "hr-recruiting"
+      ],
+      "license": "MIT",
+      "cost_lane": "free-open-source",
+      "listing": "https://suedeai.directory/thejobsapi/skills/#salary-research"
+    },
+    "thejobsapi/skills/thejobsapi": {
+      "id": "thejobsapi/skills/thejobsapi",
+      "name": "thejobsapi",
+      "repo": "thejobsapi/skills",
+      "description": "Search or count job openings by title, city or remote status. Use when the user explicitly asks to query The Jobs API with a connected account or explore its free US sample.",
+      "score": 93,
+      "grade": "A",
+      "category": "developer-tools",
+      "topics": [],
+      "license": "MIT",
+      "cost_lane": "free-with-service",
+      "listing": "https://suedeai.directory/thejobsapi/skills/thejobsapi/"
     },
     "tjboudreaux/cc-thinking-skills/thinking-thought-experiment": {
       "id": "tjboudreaux/cc-thinking-skills/thinking-thought-experiment",

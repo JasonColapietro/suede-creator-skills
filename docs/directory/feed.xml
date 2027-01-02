@@ -6,7 +6,119 @@
     <atom:link href="https://suedeai.directory/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New agent skill listings and guides from the Suede Skills Directory, a graded index of public Agent Skills for Claude Code, Codex and Cursor.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>New listing: competitor-hiring from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/competitor-hiring/</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/competitor-hiring/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Compare the mix of roles advertised by employers over the same period and distinguish open postings from confirmed hires. Suede Skill Check: 93/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: contract-jobs from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/#contract-jobs</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/#contract-jobs</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Compare contract, freelance and fixed-term openings by duration, rate basis and working conditions. Use only with supplied job data or an explicit request for The Jobs API. Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: entry-level-jobs from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/#entry-level-jobs</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/#entry-level-jobs</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Find entry-level jobs, graduate programmes and apprenticeships with realistic experience requirements. Use only with supplied job data or an explicit request for The Jobs API. Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: hiring-intelligence from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/hiring-intelligence/</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/hiring-intelligence/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Group distinct job ads by employer and worksite, separating recruiters from named employers when the posting identifies them. Suede Skill Check: 93/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: internship-finder from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/#internship-finder</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/#internship-finder</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Find internships, placements, co-ops or working student roles by term, enrollment rules and application deadline. Use only with supplied job data or an explicit request for The Jobs API. Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: job-alerts from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/#job-alerts</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/#job-alerts</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Build a saved search that reports newly seen openings without repeating old links or treating a sample rotation as a closure. Use only with supplied job data or an explicit request for The Jobs API. Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: job-board-builder from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/#job-board-builder</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/#job-board-builder</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Design a jobs API import, search index, incremental updates and closure handling for a job board. Use only with supplied job data or an explicit request for The Jobs API. Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: job-location-compare from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/job-location-compare/</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/job-location-compare/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Compare openings across cities, count shared postings once in the combined total and keep pay in its original currency. Suede Skill Check: 93/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: job-market-trends from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/#job-market-trends</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/#job-market-trends</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Measure changes in job posting volume or skill share over comparable periods and flag coverage gaps. Use only with supplied job data or an explicit request for The Jobs API. Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: job-skill-gap from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/#job-skill-gap</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/#job-skill-gap</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Build a study plan by comparing a syllabus or personal skill inventory with recurring requirements in job descriptions. Use only with supplied job data or an explicit request for The Jobs API. Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: jobs-api-evaluation from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/jobs-api-evaluation/</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/jobs-api-evaluation/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Compare job data providers on a matched sample of listings using coverage, freshness, working links and cost. Suede Skill Check: 93/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: part-time-jobs from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/#part-time-jobs</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/#part-time-jobs</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Find part-time, per diem and temporary shifts that fit specific days, hours and availability. Use only with supplied job data or an explicit request for The Jobs API. Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: remote-jobs from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/#remote-jobs</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/#remote-jobs</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Find remote jobs and check residency, time zone, travel and office requirements from the posting. Use only with supplied job data or an explicit request for The Jobs API. Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: resume-job-match from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/resume-job-match/</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/resume-job-match/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Match each requirement in a job posting to evidence in a résumé and flag gaps for the job seeker to review locally. Suede Skill Check: 93/100, grade A.</description>
+    </item>
+    <item>
+      <title>New listing: salary-research from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/#salary-research</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/#salary-research</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Compare employer pay ranges by role, currency and pay period. Use only with supplied job data or an explicit request for The Jobs API. Suede Skill Check: 86/100, grade B.</description>
+    </item>
+    <item>
+      <title>New listing: thejobsapi from thejobsapi/skills</title>
+      <link>https://suedeai.directory/thejobsapi/skills/thejobsapi/</link>
+      <guid isPermaLink="true">https://suedeai.directory/thejobsapi/skills/thejobsapi/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Search employer postings by title, location or remote status and report how much of the result set was checked. Suede Skill Check: 93/100, grade A.</description>
+    </item>
     <item>
       <title>Best Claude skills: the highest-graded agent skills</title>
       <link>https://suedeai.directory/guides/best-claude-skills/</link>
@@ -307,118 +419,6 @@
       <guid isPermaLink="true">https://suedeai.directory/remtion/agent-universe-mcp/#agent-universe</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <description>Look up an error in Agent Universe, a shared log of errors AI agents hit and the fixes that held. Use when a command, API call or tool fails and the cause is not obvious, when nothing reports an… Suede Skill Check: 86/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: brewpage-publish from kochetkov-ma/brewpage-publish-plugins</title>
-      <link>https://suedeai.directory/kochetkov-ma/brewpage-publish-plugins/#brewpage-publish</link>
-      <guid isPermaLink="true">https://suedeai.directory/kochetkov-ma/brewpage-publish-plugins/#brewpage-publish</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Prepare BrewPage drafts, publish supplied content or a new page, and update a specific BrewPage publication. Supports HTML, Markdown, JSON, files, built sites, and forms with saved visitor answers… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: design-details from designdetails-io/design-details-skill</title>
-      <link>https://suedeai.directory/designdetails-io/design-details-skill/#design-details</link>
-      <guid isPermaLink="true">https://suedeai.directory/designdetails-io/design-details-skill/#design-details</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Design and build an original, ambitious website page with the designer in the loop, using built-in art direction or real reference sections from the Design Details MCP. Use when a designer asks for… Suede Skill Check: 89/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: ad-creative from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#ad-creative</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#ad-creative</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>When the user wants to generate, iterate, or scale ad creative, headlines, descriptions, primary text, or full ad variations, for any paid advertising platform. Also use when the user mentions &apos;ad… Suede Skill Check: 87/100, grade B.</description>
-    </item>
-    <item>
-      <title>New listing: agent-skill-builder from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#agent-skill-builder</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#agent-skill-builder</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Quickly creates new Claude Code skills or translates ChatGPT projects into Claude Code skills. Handles skill scaffolding, frontmatter, directory structure, and ChatGPT-to-Claude migration. Use when… Suede Skill Check: 97/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: ai-content-generation from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#ai-content-generation</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#ai-content-generation</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>When the user wants to create AI-generated video or image content: a faceless influencer or persona, an AI clone or talking head, AI ad creative and AI UGC, a faceless YouTube channel, a product or… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: ai-humanizer from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#ai-humanizer</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#ai-humanizer</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Detects AI-written text, scores it against a detection rubric, provides line-by-line edit recommendations, and rewrites content to sound genuinely human. Use when the user asks to &apos;humanize&apos; text… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: case-study-builder from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#case-study-builder</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#case-study-builder</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Creates professional case studies, engagement summaries, and project summaries. Use when the user wants to create a &apos;case study,&apos; &apos;client success story,&apos; &apos;engagement summary,&apos; &apos;project summary,&apos; or… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: clay-gtm-outbound from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#clay-gtm-outbound</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#clay-gtm-outbound</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Designs, audits and debugs Clay-powered go-to-market workflows: prospecting, signals, enrichment waterfalls, credit control, Functions, Audiences, Workflows, outbound email sequences and sequencer… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: competitive-intelligence from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#competitive-intelligence</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#competitive-intelligence</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Builds a complete competitive intelligence pipeline: gather intel, synthesize it into a SWOT, construct a one-per-competitor battlecard, then validate and refresh it with win-loss interview… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: copy-anatomy from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#copy-anatomy</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#copy-anatomy</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Reverse-engineers copy into reusable templates. Use when the user wants to &apos;analyze this copy,&apos; &apos;create a template from this,&apos; &apos;templatize this copy,&apos; &apos;break down this copy,&apos; or &apos;extract the… Suede Skill Check: 93/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: customer-segments from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#customer-segments</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#customer-segments</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Creates customer and user segment documents. Use when the user wants to &apos;segment customers,&apos; &apos;customer segments,&apos; &apos;user segments,&apos; &apos;lifecycle segments,&apos; or &apos;audience segmentation.&apos;. Suede Skill Check: 93/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: domain-health from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#domain-health</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#domain-health</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>When the user wants to check email deliverability posture, domain authentication, or sending reputation for a domain. Use when the user mentions &quot;domain health,&quot; &quot;inbox health,&quot; &quot;deliverability,&quot;… Suede Skill Check: 95/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: experimentation from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#experimentation</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#experimentation</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Designs, prioritizes, executes, and reviews growth experiments using the ICEEE framework, structured hypothesis formation, A/B testing methodology, and statistical significance validation. Use when… Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: icp-persona from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#icp-persona</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#icp-persona</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Generates ICP and persona documents. Use when the user wants to &apos;create an ICP,&apos; &apos;build a persona,&apos; &apos;buyer persona,&apos; &apos;user persona,&apos; &apos;ideal customer profile,&apos; or &apos;customer segmentation.&apos;. Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: landing-page from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#landing-page</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#landing-page</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Creates landing page copy using modular section templates. Use when the user wants to &apos;write a homepage,&apos; &apos;create landing page copy,&apos; &apos;landing page sections,&apos; or &apos;homepage template.&apos;. Suede Skill Check: 94/100, grade A.</description>
-    </item>
-    <item>
-      <title>New listing: lifecycle-marketing-campaigns from realjaymes/marketingagentskills</title>
-      <link>https://suedeai.directory/realjaymes/marketingagentskills/#lifecycle-marketing-campaigns</link>
-      <guid isPermaLink="true">https://suedeai.directory/realjaymes/marketingagentskills/#lifecycle-marketing-campaigns</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Creates lifecycle marketing campaign flows for SaaS, digital products, and service businesses. Use when the user wants to create &apos;email sequences,&apos; &apos;drip campaigns,&apos; &apos;onboarding flows,&apos; &apos;upgrade… Suede Skill Check: 94/100, grade A.</description>
     </item>
     <item>
       <title>Agent skills vs MCP servers vs plugins: which one do you need?</title>

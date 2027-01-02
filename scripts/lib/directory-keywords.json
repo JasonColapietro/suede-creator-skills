@@ -11121,6 +11121,13 @@
   "thedesignproject claude code skills",
   "agent skill publishers"
  ],
+ "directory/publishers/thejobsapi/index.html": [
+  "thejobsapi agent skills by score",
+  "thejobsapi agent skills",
+  "thejobsapi skills",
+  "thejobsapi claude code skills",
+  "agent skill publishers"
+ ],
  "directory/publishers/tjboudreaux/index.html": [
   "tjboudreaux agent skills by score",
   "tjboudreaux agent skills",
@@ -12616,6 +12623,68 @@
   "agent-skills claude skills",
   "frontend and design agent skills",
   "agent skills directory"
+ ],
+ "directory/thejobsapi/skills/competitor-hiring/index.html": [
+  "competitor-hiring skill by thejobsapi",
+  "competitor-hiring skill",
+  "competitor-hiring agent skill",
+  "competitor-hiring claude skill",
+  "thejobsapi skills",
+  "business and finance agent skills",
+  "SKILL.md"
+ ],
+ "directory/thejobsapi/skills/hiring-intelligence/index.html": [
+  "hiring-intelligence skill by thejobsapi",
+  "hiring-intelligence skill",
+  "hiring-intelligence agent skill",
+  "hiring-intelligence claude skill",
+  "thejobsapi skills",
+  "business and finance agent skills",
+  "SKILL.md"
+ ],
+ "directory/thejobsapi/skills/index.html": [
+  "thejobsapi/skills skills",
+  "skills skills",
+  "thejobsapi agent skills",
+  "skills claude skills",
+  "business and finance agent skills",
+  "agent skills directory"
+ ],
+ "directory/thejobsapi/skills/job-location-compare/index.html": [
+  "job-location-compare skill by thejobsapi",
+  "job-location-compare skill",
+  "job-location-compare agent skill",
+  "job-location-compare claude skill",
+  "thejobsapi skills",
+  "business and finance agent skills",
+  "SKILL.md"
+ ],
+ "directory/thejobsapi/skills/jobs-api-evaluation/index.html": [
+  "jobs-api-evaluation skill by thejobsapi",
+  "jobs-api-evaluation skill",
+  "jobs-api-evaluation agent skill",
+  "jobs-api-evaluation claude skill",
+  "thejobsapi skills",
+  "developer tools agent skills",
+  "SKILL.md"
+ ],
+ "directory/thejobsapi/skills/resume-job-match/index.html": [
+  "resume-job-match skill by thejobsapi",
+  "resume-job-match skill",
+  "resume-job-match agent skill",
+  "resume-job-match claude skill",
+  "thejobsapi skills",
+  "productivity agent skills",
+  "SKILL.md"
+ ],
+ "directory/thejobsapi/skills/thejobsapi/index.html": [
+  "thejobsapi skill by thejobsapi",
+  "thejobsapi skill",
+  "thejobsapi agent skill",
+  "thejobsapi claude skill",
+  "thejobsapi skills",
+  "developer tools agent skills",
+  "SKILL.md"
  ],
  "directory/tjboudreaux/cc-thinking-skills/index.html": [
   "tjboudreaux/cc-thinking-skills skills",

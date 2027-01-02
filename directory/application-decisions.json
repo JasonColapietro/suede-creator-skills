@@ -212,5 +212,9 @@
   "587": {
     "review": "directory/reviews/2026-12-21-agent-universe.md",
     "scope_version": "0875e0ecad7a2182ae1dfd99797cf58f13d12f9535a04e4cd8ca6cb77d0c388f"
+  },
+  "668": {
+    "review": "directory/reviews/2027-01-02-the-jobs-api.md",
+    "scope_version": "60e1a4490ababc38150535d032192e104d100c9f8cd190bc483e4b8c0b143c10"
   }
 }

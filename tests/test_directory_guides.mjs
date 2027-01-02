@@ -91,7 +91,20 @@ test("every guide page has a unique title, a self canonical and Article JSON-LD 
     assert.equal(article.publisher.name, "Suede");
     assert.equal(article.headline, g.h1);
     assert.equal(article.datePublished, g.date_published);
-    assert.equal(article.dateModified, g.date_modified);
+    // Generated figures change between editorial reviews. Keep checking the
+    // visible Reviewed date against the manifest below for every guide.
+    if (g.generator === "best-claude-skills") {
+      const catalog = JSON.parse(read("directory/skills.json"));
+      const latest = Object.values(catalog.repos)
+        .map(r => r.assessment_date || catalog.generated).sort().at(-1);
+      const modified = article.dateModified;
+      assert.match(modified, /^\d{4}-\d{2}-\d{2}$/);
+      assert.equal(new Date(modified).toISOString().slice(0, 10), modified);
+      assert.ok(modified >= g.date_modified && modified >= latest, `${g.id}: generated figures must be current`);
+      assert.ok(Date.parse(modified) <= Date.now() + 14 * 3600000, `${g.id}: future modification date`);
+    } else {
+      assert.equal(article.dateModified, g.date_modified, `${g.id}: editorial modification date`);
+    }
     assert.ok(blocks.some((b) => b["@type"] === "BreadcrumbList" && b.itemListElement.at(-1).item === `${BASE}/${g.path}`), `${g.id}: breadcrumb`);
     // Google limits FAQ rich results and the site does not mark FAQs up
     // consistently, so the FAQ stays visible and unmarked.

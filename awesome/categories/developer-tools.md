@@ -6,7 +6,7 @@
 
 Framework, language, SDK and CLI skills that teach an agent the conventions of a specific stack, from Flutter, Angular and Expo to GraphQL, Go and mobile builds. Install the ones that match your codebase and the agent follows that stack's rules without a long prompt.
 
-**582 accepted skills · 74 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**585 accepted skills · 75 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–99 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=developer-tools&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -82,6 +82,7 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
 - [taskade/skills](#taskade--skills)
 - [thedesignproject/agent-skills](#thedesignproject--agent-skills)
+- [thejobsapi/skills](#thejobsapi--skills)
 - [trailofbits/skills](#trailofbits--skills)
 - [trycourier/courier-skills](#trycourier--courier-skills)
 - [veniceai/skills](#veniceai--skills)
@@ -1113,6 +1114,16 @@ Framework, language, SDK and CLI skills that teach an agent the conventions of a
 - **84/100 · B** · [performance-review-360-peer](https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-360-peer/SKILL.md): Help someone give peer feedback for a colleague using the Non-Violent Communication framework [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#performance-review-360-peer)
 - **84/100 · B** · [performance-review-manager](https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-manager/SKILL.md): Walk a manager through a full quarterly performance review for a direct report, including peer feedback synthesis, performance/potential ratings, leadership principles assessment, and development planning [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#performance-review-manager)
 - **84/100 · B** · [performance-review-self-assessment](https://github.com/thedesignproject/agent-skills/blob/main/skills/performance-review-self-assessment/SKILL.md): Help an employee write their own self-assessment for a quarterly performance review — accomplishments, challenges, leadership-principles self-rating, and development-plan progress [Suede](https://skills.suedeai.ai/directory/thedesignproject/agent-skills/#performance-review-self-assessment)
+
+<a id="thejobsapi--skills"></a>
+
+## thejobsapi/skills
+
+[Repository](https://github.com/thejobsapi/skills) · Publisher: [The Jobs API](https://github.com/thejobsapi) · [Suede listing](https://skills.suedeai.ai/directory/thejobsapi/skills/)
+
+- **93/100 · A** · [jobs-api-evaluation](https://github.com/thejobsapi/skills/blob/main/skills/jobs-api-evaluation/SKILL.md): Compare job data providers on a matched sample of listings using coverage, freshness, working links and cost. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/jobs-api-evaluation/)
+- **93/100 · A** · [thejobsapi](https://github.com/thejobsapi/skills/blob/main/skills/thejobsapi/SKILL.md): Search employer postings by title, location or remote status and report how much of the result set was checked. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/thejobsapi/)
+- **86/100 · B** · [job-board-builder](https://github.com/thejobsapi/skills/blob/main/skills/job-board-builder/SKILL.md): Design a jobs API import, search index, incremental updates and closure handling for a job board. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/#job-board-builder)
 
 <a id="trailofbits--skills"></a>
 

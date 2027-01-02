@@ -6,7 +6,7 @@
 
 Skills for sales outreach, finance, legal review, e-commerce, payments and careers. They give an agent the playbooks and checklists that business work depends on, so drafts arrive structured and reviewable.
 
-**177 accepted skills · 30 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**187 accepted skills · 31 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=business-finance&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -40,6 +40,7 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 - [StalkC/stalkchain-plugin](#stalkc--stalkchain-plugin)
 - [stripe/ai](#stripe--ai)
 - [takechanman1228/claude-ecom](#takechanman1228--claude-ecom)
+- [thejobsapi/skills](#thejobsapi--skills)
 - [trailofbits/skills](#trailofbits--skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [veniceai/skills](#veniceai--skills)
@@ -386,6 +387,23 @@ Skills for sales outreach, finance, legal review, e-commerce, payments and caree
 [Repository](https://github.com/takechanman1228/claude-ecom) · Publisher: [takechanman1228](https://github.com/takechanman1228) · [Suede listing](https://skills.suedeai.ai/directory/takechanman1228/claude-ecom/)
 
 - **84/100 · B** · [ecom](https://github.com/takechanman1228/claude-ecom/blob/main/skills/ecom/SKILL.md): Ecommerce business review for D2C stores from order transaction CSVs. [Suede](https://skills.suedeai.ai/directory/takechanman1228/claude-ecom/#ecom)
+
+<a id="thejobsapi--skills"></a>
+
+## thejobsapi/skills
+
+[Repository](https://github.com/thejobsapi/skills) · Publisher: [The Jobs API](https://github.com/thejobsapi) · [Suede listing](https://skills.suedeai.ai/directory/thejobsapi/skills/)
+
+- **93/100 · A** · [competitor-hiring](https://github.com/thejobsapi/skills/blob/main/skills/competitor-hiring/SKILL.md): Compare the mix of roles advertised by employers over the same period and distinguish open postings from confirmed hires. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/competitor-hiring/)
+- **93/100 · A** · [hiring-intelligence](https://github.com/thejobsapi/skills/blob/main/skills/hiring-intelligence/SKILL.md): Group distinct job ads by employer and worksite, separating recruiters from named employers when the posting identifies them. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/hiring-intelligence/)
+- **93/100 · A** · [job-location-compare](https://github.com/thejobsapi/skills/blob/main/skills/job-location-compare/SKILL.md): Compare openings across cities, count shared postings once in the combined total and keep pay in its original currency. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/job-location-compare/)
+- **86/100 · B** · [contract-jobs](https://github.com/thejobsapi/skills/blob/main/skills/contract-jobs/SKILL.md): Compare contract, freelance and fixed-term openings by duration, rate basis and working conditions. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/#contract-jobs)
+- **86/100 · B** · [entry-level-jobs](https://github.com/thejobsapi/skills/blob/main/skills/entry-level-jobs/SKILL.md): Find entry-level jobs, graduate programmes and apprenticeships with realistic experience requirements. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/#entry-level-jobs)
+- **86/100 · B** · [internship-finder](https://github.com/thejobsapi/skills/blob/main/skills/internship-finder/SKILL.md): Find internships, placements, co-ops or working student roles by term, enrollment rules and application deadline. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/#internship-finder)
+- **86/100 · B** · [job-market-trends](https://github.com/thejobsapi/skills/blob/main/skills/job-market-trends/SKILL.md): Measure changes in job posting volume or skill share over comparable periods and flag coverage gaps. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/#job-market-trends)
+- **86/100 · B** · [part-time-jobs](https://github.com/thejobsapi/skills/blob/main/skills/part-time-jobs/SKILL.md): Find part-time, per diem and temporary shifts that fit specific days, hours and availability. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/#part-time-jobs)
+- **86/100 · B** · [remote-jobs](https://github.com/thejobsapi/skills/blob/main/skills/remote-jobs/SKILL.md): Find remote jobs and check residency, time zone, travel and office requirements from the posting. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/#remote-jobs)
+- **86/100 · B** · [salary-research](https://github.com/thejobsapi/skills/blob/main/skills/salary-research/SKILL.md): Compare employer pay ranges by role, currency and pay period. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/#salary-research)
 
 <a id="trailofbits--skills"></a>
 
