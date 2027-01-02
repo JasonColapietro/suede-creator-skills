@@ -92,13 +92,13 @@ Every drag needs another way to do the same thing: move up and down buttons, or 
 | Job | Pick | Size | License, last release | Choose something else when |
 |---|---|---|---|---|
 | Data from a server, with loading and refresh | TanStack Query, `@tanstack/react-query` | 10 KB | MIT, Dec 2026 | The framework loads it on the server already |
-| State shared by distant parts | Zustand, `zustand` | Under 1 KB | MIT, Dec 2026 | Two neighbors share it. Move it to their parent |
 | Filters and tabs that survive a reload | The address bar. `nuqs` adds types | 5 KB | MIT, Nov 2026 | The value is private. Don't put it in an address |
-| Conditional class names | `clsx` | Under 1 KB | MIT, 2024, small and finished | You use CSS modules with one class |
+| Date arithmetic | `date-fns` | By function | MIT, May 2026 | Your browsers have `Temporal`, new in Safari 27.3 |
+| Dark mode button in React | `next-themes` | 2 KB | MIT, Mar 2025 | You only follow the system setting. CSS does it |
 | Variants of a component in Tailwind | `class-variance-authority` | Under 1 KB | Apache-2.0, 2024, small and finished | A component has one look |
 | Let a later Tailwind class win | `tailwind-merge` | 9 KB | MIT, Dec 2026 | You control every class. Don't pass overrides |
-| Theme switch with no flash | `next-themes` | 2 KB | MIT, Mar 2025 | You only follow the system setting. CSS does it |
-| Date arithmetic | `date-fns` | By function | MIT, May 2026 | Your browsers have `Temporal`, new in Safari 27.3 |
+| Turn class names on and off | `clsx` | Under 1 KB | MIT, 2024, small and finished | You use CSS modules with one class |
+| State shared by distant parts | Zustand, `zustand` | Under 1 KB | MIT, Dec 2026 | Two neighbors share it. Move it to their parent |
 
 ## Vue and Svelte
 

@@ -1,43 +1,33 @@
 # The sheet, and how to measure
 
-Copy the sheet once for each reference. Leave a line blank rather than guess, and put a
-mark after each fact: measured, seen, read or pictured. For code and published patterns,
-fill only the lines they speak to.
+Copy the sheet once for each product. Leave a line blank rather than guess, and put a mark
+after each fact: checked, watched or told. The lines follow a visit, from finding the thing
+to closing it.
 
 ## The sheet
 
 ```markdown
-### [Product], [screen], [link], looked at on [date], [phone or desktop, width]
-Why it is here:
+### [Product], [screen], [link], seen on [date], [phone or desktop, width, signed in or out]
 
-Before anything is typed or pressed:
-Loading:
-Empty, and no results:
-Error, and the way back:
-One item, and very many:
-Long text:
+Finding it: where it sits, what it is called, how many presses away
+First look: size, spacing and text size of the main part, what comes first
+The words: title, button, placeholder, help, message
+Using it with a mouse, with keys, with a finger:
+Changing your mind:
+Waiting: what shows, and for how long
+When it goes wrong: the message, and the way back
+A very full one, and an empty one:
+Closing it: what is kept, and where you land
+What moves, how far and how long, and what never does:
 
-Opens with (mouse, key, gesture):
-Keys that work (arrows, Enter, Escape, Tab, typing ahead):
-Focus goes to, on open and on close:
-On touch:
-
-Size and spacing of the main part:
-Text sizes:
-What moves, how far, how long:
-What happens if you change your mind halfway:
-What doesn't move at all:
-
-Exact words (title, button, placeholder, empty text, error):
 For search and lists: what it matches, when suggestions start and how many, misspellings,
 order of results, filters, what each row shows, paid placement:
 
-What is missing that you expected:
-The reason it is built this way, in one sentence:
+What you expected and didn't find:
+Why it is built this way, as far as you can tell:
 ```
 
-The last two lines are the ones worth most. A missing feature is often the longest
-argument the team had.
+If you can't fill the last line, you aren't ready to copy the thing.
 
 ## Measure a part that is on screen
 
@@ -84,13 +74,13 @@ Paste this, then open the menu or dialog by hand within ten seconds. It lists wh
 ```
 
 It can't see motion drawn frame by frame by a script or on a canvas. If the table is
-empty and something moved, write "seen" and describe it. If nothing moved, that is a
-finding too: some of the best tools don't animate what people open all day.
+empty and something moved, mark it "watched" and describe it. If nothing moved, write that
+down too, because leaving motion out is a choice.
 
 ## Compare counts fairly
 
-- Same width for every reference. Use 1280 and 390 unless the product has a reason to
-  differ. If your browser won't go that narrow, use the narrowest it has and write it down.
+- Same width for every reference. 1280 and 412 suit most. If your browser won't go that narrow, use the
+  narrowest it has and write it down.
 - A narrow window isn't a phone. Mark touch, the on-screen keyboard and the phone app as
   not checked. If people use the app, say that you saw the website.
 - Same browser zoom, 100%.

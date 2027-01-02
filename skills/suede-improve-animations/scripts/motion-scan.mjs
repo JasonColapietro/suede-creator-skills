@@ -127,7 +127,7 @@ export function scan(target) {
         if (part.easing === "ease-in") add("slow-start", rule.file, item.line, `${selector} { ${item.prop}: ${item.value} }`);
         if (kind === "transition" && part.ms > 0 && LAYOUT.test(part.name ?? "")) add("moves-the-page", rule.file, item.line, `${selector} animates ${part.name}`);
         if (kind === "transition" && part.ms > 0 && PAINT.test(part.name ?? "")) add("repaints", rule.file, item.line, `${selector} animates ${part.name}`);
-        if (part.ms > 300 && !part.infinite) add("long", rule.file, item.line, `${selector} ${part.name ?? "all"} ${part.ms}ms`);
+        if (part.ms > 320 && !part.infinite) add("long", rule.file, item.line, `${selector} ${part.name ?? "all"} ${part.ms}ms`);
         const changes = looks.flatMap((frame) => frame.declarations.map((change) => change.prop));
         if (changes.some((prop) => LAYOUT.test(prop))) add("moves-the-page", rule.file, item.line, `${selector} runs ${part.name}, which animates ${changes.find((prop) => LAYOUT.test(prop))}`);
         if (part.fill && changes.some((prop) => /^(transform|translate|scale|rotate|filter|perspective)$/.test(prop))) add("kept-transform", rule.file, item.line, `${selector} keeps ${part.name} after it ends${fixedOnes.length ? `. Fixed here: ${fixedOnes.slice(0, 3).join(", ")}` : ""}`);
@@ -197,7 +197,7 @@ export const LABELS = {
   "kept-transform": "Still counts as transformed after it ends, which can unfix fixed children",
   "waits-for-the-end": "Waits for an animation event, which may never come",
   "repaints": "Repaints on every frame. Matters on big areas, not on a small button",
-  "long": "Longer than 300ms, which needs a reason",
+  "long": "Longer than 320ms, which needs a reason",
 };
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {

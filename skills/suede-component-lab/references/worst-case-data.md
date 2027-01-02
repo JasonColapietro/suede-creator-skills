@@ -1,62 +1,66 @@
 # Data that breaks a component, and what to do about it
 
-Designs are drawn with "Jane Doe" and "12 members". Real accounts hold other things. Use
-this page to fill the fixtures in the [state matrix](state-and-stress-matrix.md) with
-values that a real person could have, and to name each break and its usual fix.
+A mock-up holds names that its designer made up. A real account holds the ones nobody
+would. Use this page to fill the fixtures in the
+[state matrix](state-and-stress-matrix.md) and to fix what falls over.
 
-A value is fair if someone could plausibly have it, or if the form or database accepts it.
-Two hundred letter A's prove nothing. If the code sets no limit, say so, because that is a
-finding too. Use `example.com` and `.test` addresses, and never a real customer's data.
+Use values that a support agent has seen: copied from an ID card, pasted from Word, typed
+in a hurry. For the longest case, go by the length that the form or the table allows. If
+there is no limit, that is the first bug to report. Keep them invented, with
+`example.com` addresses.
 
-Put one problem in each row, and spread them over the first rows, where people look.
+Put the hardest values near the top of the list, one in each record, so you can tell which
+one did the damage.
 
-## Values to try
+## Values to try, by kind of trouble
 
-| Field | Values | What they find |
-|---|---|---|
-| Name | `Bartholomew Featherstonehaugh-Cholmondeley`, `Jo`, `Nguyễn Thị Ánh Tuyết`, `李雷`, `سارة عبد الله`, `O'Neill-Dupré`, `🌻 Sunny`, only an email | Wrapping, an empty column, clipped marks above letters, one-word names, direction, escaping, broken initials, no fallback |
-| Email, link, ID | `accounts.payable@southeastern-distribution.example.com`, a link with a long query, a 36-character ID | Text with no place to break, pushing buttons off the row |
-| File name | `Lease 2026 signed FINAL (2).pdf` beside `Lease 2026 signed FINAL (3).pdf` | Cutting the end hides the only difference |
-| Label or badge | The longest status, all statuses at once, German or Finnish text, twelve tags | Fixed widths, badges on two lines, a wall of tags |
-| Text someone typed | A line break, `<b>hi</b>`, `&amp;`, 2,000 characters, only spaces | Escaping, double height, a blank title |
-| Number | 0, 1, 1,284, 12,845,900, -42.5, 100%, 140%, missing | "1 items", "NaN", bars past their end, columns too narrow |
-| Date | Now, yesterday at 11:58 PM, in three days, 11 months ago, none | "0 seconds ago", wrong day by time zone, "-3 days ago", 1970 |
-| List | 0, 1, one full page, one more than a page, 1,000 | No empty state, an empty second page, slow scrolling |
-| Picture | None, a broken link, very wide, very tall, a dark logo on dark | Broken icon, stretched faces, a logo nobody can see |
-| Person | The signed-in user in the list, someone with no access, someone deleted | Actions that make no sense on yourself |
-| Place | 320 px wide, 2,560 px wide, a 280 px side panel, 200% zoom, right to left, touch only | Overflow, endless lines, clipped text, actions that only show on hover |
+| Trouble | Try |
+|---|---|
+| Too long | `Philippa Arbuthnot-Cavendish-Rhys`, `reception.desk@lakeside-veterinary-partners.example.com`, 48,210,066, every badge at once |
+| Too short | `Bo`, 0, 1, a title made of spaces |
+| Another script | `Trần Quốc Đạt`, `田中`, `יעל בן-דוד`, then the whole page right to left |
+| Pasted in | `D'Angelo`, `⭐ Lou`, a line break, `<i>hi</i>`, `&lt;` |
+| Past the edge | -17.25, 118%, February 29, a minute from now, last night at 12:04 AM, one full page of rows and then one extra |
+| Missing | No name, no photo, no date, a person whose account is gone |
+| Nearly the same | `Lease 2026 signed FINAL (2).pdf` above `Lease 2026 signed FINAL (3).pdf` |
+| Odd pictures | A broken link, a tall thin photo, a white logo on a white card |
+| Odd places | 344 px wide, a 300 px side panel, 3,440 px wide, 200% zoom, no mouse |
+| Odd readers | The signed-in person in their own list, someone who may look and not edit |
 
-## What you see, and the usual fix
+## Four defaults cause most breaks
 
-| What you see | Why | Usual fix |
-|---|---|---|
-| Round picture squashed into an oval | It is allowed to shrink | `flex-shrink: 0` |
-| Text runs out of its box and won't shorten | A flex or grid child won't go below its content | `min-width: 0`, or `minmax(0, 1fr)` |
-| Long address runs past the edge | Nowhere to break | `overflow-wrap: anywhere` on that text |
-| Last button pushed off the row | The middle took all the space | `min-width: 0` on the middle, `flex-shrink: 0` on the button |
-| Badge on two lines | It shrinks first | `white-space: nowrap; flex-shrink: 0`, then choose what gives way |
-| Words cut in odd places | `word-break: break-all` | `overflow-wrap: anywhere` breaks only when it must |
-| Tops of letters cut off | Tight lines with hidden overflow | More line height, or no clipping |
-| Wrong or broken initials | Code takes the first byte of each word | Whole characters with `Intl.Segmenter`, first and last word, and an icon when there is no name |
-| A dash or a gap where a fact is missing | The line is drawn anyway | Leave the line out, or say "No phone yet" if it can be added |
-| Button text spills in another language | A fixed width | `min-width` and padding |
-| Icon and arrow on the wrong side | Left and right are fixed | Logical properties, `dir="auto"` on typed text |
-| `<b>` or `&amp;` shown as text | Escaped twice, or never decoded | Escape once, when it is shown. Never insert typed text as HTML |
+**Things in a row give way in the wrong order.** Pictures, icons, badges and buttons need
+`flex-shrink: 0`. The text between them needs `min-width: 0`, or `minmax(0, 1fr)` in a grid.
+Set both sides, or the problem moves next door. This is the one behind squashed avatars,
+badges on two lines and a last button that leaves the card.
 
-## Shorten, wrap or show in full
+**A line breaks only at a space.** Give emails, links and IDs `overflow-wrap: anywhere`. Take
+out `word-break: break-all`, which also cuts ordinary words.
 
-Decide for each field:
+**The box was sized for one language.** Use padding and a minimum width on buttons, start and
+end in place of left and right, `dir="auto"` on text that people typed, and enough line
+height for the marks above letters.
 
-- **Wrap** what identifies the thing: names, titles on its own page.
-- **Cut the end** of extra information where the start says enough: a role, a preview. Give
-  a way to read the rest that works by keyboard and touch.
-- **Cut the middle** when the end tells things apart: files, IDs, emails at one company.
-- **Limit to two lines** in cards that should be the same height.
-- **Never cut** amounts, dates, quantities or anything people compare.
+**The code guessed.** Take initials with `Intl.Segmenter`, and use an icon when there is no
+name. Leave out the line for a missing fact. Escape typed text one time, when it is shown,
+and never insert it as HTML.
+
+## What to do when it doesn't fit
+
+Ask two questions of each field.
+
+1. **Where is the difference?** If two rows could look alike once shortened, shorten
+   somewhere else. A serial number keeps its end, and a street keeps its start.
+2. **What is the reader doing?** Someone choosing from a list can live with one line.
+   Someone checking an order can't.
+
+Money and times get the width they need, even if a name gives way. Wherever something is
+cut, people with a keyboard or a touchscreen need a way to the whole text, not only a
+tooltip.
 
 ## Report
 
-For each break: the field and the value, what a person sees, how bad it is (can't do the
-task, looks wrong, or will break soon), the place to fix it, and the fix. List separately
-the choices that belong to the user, such as wrap or shorten, with your pick. Name what
-held up too, so nobody "fixes" it. Keep the fixture, because it is the test for next time.
+Send two lists. **Fix now:** someone is stuck or misinformed. **Tidy:** they would only
+frown. Each entry has the value, what shows, the file and line, and the change. Then ask the
+one or two questions that only the owner can answer. Add the fixture to the tests, so the
+same value is tried next time.

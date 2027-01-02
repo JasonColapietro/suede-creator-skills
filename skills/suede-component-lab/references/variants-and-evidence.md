@@ -27,21 +27,21 @@ not leak into production artifacts.
 
 ## Explore directions
 
-When the piece doesn't exist yet, or the user asks for "a few versions", build two to
-four real directions, three by default.
+When the piece doesn't exist yet, or the user asks for "a few versions", build three that
+disagree with each other.
 
-- **Different ideas, not different colors.** Write down what each one bets on: fewer
-  steps, more on screen, a calmer look, another way to interact. If two differ only in
-  color or wording, they are one. Replace it.
-- **Name them by the idea:** "All on one page", "One question at a time". Not A and B.
-- **Each one works.** Real controls, the project's own parts and tokens, believable text.
-  Nothing says "imagine this part".
-- **One at a time, full size, in its real place,** with an instant switch between them
-  that stays put after a reload. Small pictures side by side hide spacing and scale.
-- **Show the price.** For each: when it is the right choice, and what it costs. Don't
-  mark a favorite in the list. If they ask, pick one and say why.
-- **Then stop.** The user chooses. Build the chosen one properly, and remove the
-  others with the switch unless they want to keep them.
+- **Start from the argument.** Write one sentence for each: "People want it done in one
+  press", "People want to compare first". Two versions with the same sentence are one
+  version in two colors, so replace one.
+- **Name each after its sentence:** "One press", "Compare first".
+- **Make them usable.** Real controls, the project's parts, text that could ship. The user
+  should be able to do the job in all of them.
+- **Show them where they will live,** in the real page at its real size, with a switch that
+  remembers its place after a reload.
+- **Say what each one costs,** and who it suits. Keep your favorite to yourself until they
+  ask, then give it with the reason.
+- **Finish after they choose.** Build that one fully. Offer to delete the other two and the
+  switch.
 
 ## Judge the product question
 

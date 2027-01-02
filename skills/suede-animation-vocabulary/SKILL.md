@@ -1,6 +1,6 @@
 ---
 name: suede-animation-vocabulary
-description: "Use when asked \"what's it called when\" something moves, fades, bounces, snaps or slides on a screen, or when someone describes a motion effect loosely and needs the right word to ask an AI, a designer or a developer for it. Gives the exact term in plain words, how it differs from its look-alikes, and a sentence to paste into a prompt. Also explains a motion term the user has heard. NOT FOR: choosing a tool or building the motion (use suede-animation-tools), judging or fixing motion that exists (use suede-improve-animations), tracing how an effect on a page works (use suede-interface-explain), or camera moves in film and AI video (use suede-camera-tricks)."
+description: "Use when asked \"what's it called when\" something moves, or to put a name to a motion effect that someone can picture or saw somewhere, so that a designer, a developer or an AI tool will understand it. Gives the exact term in plain words, how it differs from its look-alikes, and a sentence to paste into a prompt. Also explains a motion term the user has heard. NOT FOR: choosing a tool or building the motion (use suede-animation-tools), judging or fixing motion that exists (use suede-improve-animations), tracing how an effect on a page works (use suede-interface-explain), or camera moves in film and AI video (use suede-camera-tricks)."
 metadata:
   display-name: "Suede Animation Vocabulary Skills"
 ---
@@ -33,8 +33,8 @@ the difference matters.
 ### 2. Find the word
 
 Look in [references/terms.md](references/terms.md), which is sorted by what people see.
-Match the picture, not the words they used. People say "bounce" for an overshoot, and
-"fade" for nearly everything.
+Go by the picture. The word they used is often the wrong one: people say "fade" for nearly
+everything.
 
 ### 3. Answer in three short parts
 
@@ -49,12 +49,12 @@ into the header image of the detail page, and goes back the same way on close."
 
 - Give one answer. Add the nearest look-alike, in one line, only if they could mean it.
 - Put their own things in the sentence to paste: their card, their menu, their number.
-- If several effects run together, name each part: "a stagger of fades with a short rise".
+- If several effects run together, name each part: "a reveal on the photo, then the caption types out".
 - Movement that repeats or fills the screen needs a way out, so put it in the sentence: "add
   a pause button" for a loop, "and use a plain fade for people who ask for less motion" for
   parallax, page moves and things that chase the pointer.
-- If no term fits, say so, describe it with the closest two, and still give the sentence to
-  paste. Don't make up a word.
+- No exact word? Say so, then use "like X, except Y". The sentence to paste matters more than
+  the label. Don't make up a word.
 
 ### If they ask what a term means
 

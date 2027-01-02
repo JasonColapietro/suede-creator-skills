@@ -7,8 +7,8 @@ metadata:
 
 # Suede Pick a UI Library Skills
 
-Agents get this wrong in two directions. They build a dropdown from `div`s that no
-keyboard can use, or they install a second chart library beside the one that was there.
+Agents reach for a package before they look in the folder, and they trust their memory about
+whether that package still exists.
 
 This skill gives one answer for each job, in this order: a part the project already has,
 what the browser does by itself, then one package that is checked today.
@@ -31,10 +31,9 @@ manager.
 
 ## Steps
 
-### 1. Name the job, not the package
+### 1. Write down the job
 
-"We need Modal X" is usually "people must answer before they go on". Write the job in
-one line with the facts that decide it: how many items, how often data changes, touch or
+One line, with the facts that decide it: how many items, how often data changes, touch or
 mouse, which languages, who has to use it by keyboard.
 
 ### 2. Look at the project
@@ -93,8 +92,8 @@ nothing was released.
 - **Worth it.** Compare its size with the job. Import only the parts you use. If you can't
   measure it, write "size not measured".
 
-If the job isn't in the table, say that this is your own pick, run the same five checks,
-and compare two candidates.
+For a job with no row, find two candidates, run the checks on both, and show the one that lost
+too.
 
 ### 5. Add it
 

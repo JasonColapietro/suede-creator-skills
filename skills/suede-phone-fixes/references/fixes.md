@@ -31,21 +31,16 @@ the same change ([Typing](#typing)), or removing the limit starts the jump it wa
 
 ### The bottom of the screen is cut off
 
-On a phone, `100vh` is the height with the browser bar hidden. When the page opens
-the bar is showing, so a `100vh` box is too tall and its last row sits behind it.
+`100vh` measures the screen as if the browser bar weren't there. It is there when the page
+opens, so the last row ends up behind it.
 
-| The box | Use | Because |
-|---|---|---|
-| App screen, drawer, full-screen menu | `100dvh` | Follows the bar as it shows and hides |
-| Hero or first section of a scrolling page | `100svh` | Always fits, and doesn't change size while someone scrolls |
-
-Both units have worked in every major browser since December 2022. Keep a `100vh`
-line above them only if the project still supports older ones.
+Start with `100svh`. It is the height with the bar showing, so it always fits. Move to
+`100dvh` only where a gap would look wrong once the bar slides away, such as a map, a chat
+or a full-screen menu. If you support browsers from before 2023, put a `100vh` line first.
 
 ### Content hides under the notch or the home bar
 
-Two parts, and either one alone does nothing useful. First let the page fill the
-whole screen, then push the content back in.
+Let the page use the whole screen, then push its content back in.
 
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -57,11 +52,10 @@ whole screen, then push the content back in.
 }
 ```
 
-Without `viewport-fit=cover` the inset is zero. Apply the insets to whatever touches
-an edge: top bars, bottom bars, sheets, toasts and, in landscape, the left and right
-of the page. Two mistakes to check for: a fixed `height` on the bar, which squeezes
-the row when the padding grows, and a page whose last item hides behind the bar
-because the space at the end of the page didn't grow with it.
+If the padding does nothing, look for the missing `viewport-fit=cover`. To find what needs
+it, turn the phone both ways: anything stuck to the edge of the screen does. Then scroll to
+the very end, where the last item must clear the bar. If the bar's icons look crushed,
+change its `height` to `min-height`.
 
 If the app is a fixed-height shell with a box that scrolls inside it, the end padding
 goes on that inner box. Rules about scrolling that you put on `html` don't reach it.
@@ -79,16 +73,16 @@ would show past the bottom of the page when someone pulls.
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#17120e">
 ```
 
-Use the color at the top of the page, which is often not the brand color. If the app
-has its own theme switch, update the tag when it changes.
+Take the value from whatever touches the top of the screen, usually the header. The media
+query knows only the phone's setting, so a site with its own dark mode button must rewrite
+the tag in the same code.
 
 ## Tapping
 
 ### A button stays lit after the finger lifts
 
-There is no hovering on a touchscreen, so the browser applies `:hover` on tap and
-leaves it until the next tap somewhere else. Keep hover styles for devices that can
-hover.
+After a tap, the phone acts as if a mouse were still resting on the button. The hover color
+goes only when something else is touched. So give the style to people who have a mouse.
 
 ```css
 @media (hover: hover) and (pointer: fine) {
@@ -96,38 +90,37 @@ hover.
 }
 ```
 
-Both halves matter: some Android phones claim they can hover. Tailwind 4 already
-wraps `hover:` in the first half. In version 3, set `hoverOnlyWhenSupported` under
-`future`. If something is only reachable on hover, such as row actions, show it all
+`pointer: fine` is there for a few Android phones that pass the hover test. In Tailwind,
+`hover:` adds the hover test by itself from version 4. In version 3 that is a setting,
+`future.hoverOnlyWhenSupported`. If something is only reachable on hover, such as row actions, show it all
 the time on touch.
 
 ### A gray or blue box flashes on tap
 
-The flash is the browser's own sign that the tap landed. Replace it, don't only
-remove it.
+The flash is the browser's own sign that the tap landed, so recolor it before you think of
+removing it:
 
 ```css
-.add { -webkit-tap-highlight-color: transparent; }
-.add:active { background: var(--brand-strong); }
+.add { -webkit-tap-highlight-color: color-mix(in srgb, var(--brand) 20%, transparent); }
 ```
 
-The property passes down to children, so on `html` it silences every control in the
-app. Do that only when they all have an `:active` style. If that style never shows on
+`transparent` takes it away, and then the control needs an `:active` style of its own.
+Children inherit this property. Before you set it high up, search for controls with no
+`:active` style, because those would show nothing when tapped. If that style never shows on
 an older iPhone, add `document.addEventListener("touchstart", () => {}, { passive: true })`.
 
 ### Taps feel late
 
-Look at two things. If feedback waits for `click`, it starts when the finger leaves,
-so put it on `:active`. If the browser is waiting to see a second tap, tell it there
-won't be one:
+Watch the button. Does it change while you are still pressing? If not, move the style from
+`click` to `:active`. If the color is prompt and the action is slow, the wait is usually in
+your own code, so measure that.
 
 ```css
-button, a, label, summary { touch-action: manipulation; }
+.stepper button { touch-action: manipulation; }
 ```
 
-Pinch zoom still works. With a correct viewport tag most browsers have already
-dropped the wait, so don't promise a big change from this line alone. It has a second
-use: two quick taps on a plus button no longer zoom the page.
+Add this line to controls that people tap quickly, such as a plus button. It stops two taps
+from zooming the page, and pinch zoom still works.
 
 ### Holding a button selects its label
 
@@ -140,8 +133,8 @@ button, [role="button"], [role="tab"] {
 }
 ```
 
-Keep the prefixed line, because Safari needed it until version 27.3. Never put this on
-`body`. People copy addresses, order numbers and error messages. For a link or image
+Keep the prefixed line, because Safari needed it until version 27.3. Leave the rest of the page
+selectable, so a customer can still copy a tracking number into another app. For a link or image
 used as a control, `-webkit-touch-callout: none` stops the iPhone preview menu.
 
 ### The target is too small
@@ -169,8 +162,8 @@ button style. Give it `color: inherit; padding: 0`.
 
 ### The page zooms in when a field opens
 
-iPhone zooms to any field whose text is under 16 px, and leaves the page zoomed
-afterward.
+Safari on iPhone enlarges the page until small field text is readable, and doesn't undo it.
+Sixteen pixels is the line.
 
 ```css
 @media (pointer: coarse) {
@@ -235,16 +228,16 @@ The second line keeps the focused field clear of the raised bar. Use the bar's r
 height. With the phone on its side there is hardly any room above the keyboard, so let
 the bar drop back there: wrap the first line in `@media (min-height: 400px)`.
 
-Then test the long version of the task: open the last field, submit with a mistake,
-fix it, submit again. The error must be visible, the field keeps focus, and the
-keyboard shouldn't close and reopen on the way.
+Then leave a required field empty and send the form. Can you see the message, and is the
+cursor in that field? If the keys drop and come back, something moved the focus away. Find
+it before you add a delay.
 
 ## Scrolling and swiping
 
 ### Pulling down reloads the page by accident
 
-On a page people read, pull-to-refresh is a feature. Turn it off only where a downward
-drag means something else, such as a map, a drawing area or a sheet.
+Ask what a downward drag does on this screen. If it only scrolls, leave it, because some
+people reload this way. If it moves a map or closes a sheet, turn the reload off there.
 
 ```css
 html { overscroll-behavior-y: none; }
@@ -266,8 +259,8 @@ still move the page. Chrome changed the same case in version 144. For a modal, u
 `<dialog>` with `showModal()`, stop the page from scrolling while it is open, and check
 the short version on an iPhone.
 
-Don't use a `touchmove` listener that calls `preventDefault()`. It blocks scrolling,
-pinch zoom and text selection together.
+If an old script cancels `touchmove` to hold the page still, take it out once the `<dialog>`
+works. While it runs, nobody can zoom or select text.
 
 ### A sideways swipe drags the page up and down
 
@@ -282,13 +275,9 @@ Keep the width that the items already have. Delete the script that moved the row
 any transform it set. The `contain` keeps a swipe at the end of the row from also
 turning the browser back a page.
 
-If a script moves it, say which directions the browser may keep:
-
-| The element handles | `touch-action` |
-|---|---|
-| Sideways swipes (carousel, swipe to delete) | `pan-y pinch-zoom` |
-| Up and down drags (sheet handle) | `pan-x pinch-zoom` |
-| Every direction (map, slider thumb, drawing) | `none`, on that element only |
+If a script moves it, name the direction that the browser keeps, then add `pinch-zoom`. A row dragged sideways keeps
+`pan-y`. A handle pulled down keeps `pan-x`. A map keeps nothing, so leave a strip beside it
+to scroll past.
 
 First check that some code really handles the drag. `none` on a wide slider with no
 drag code is a strip where nobody can scroll. For a full-width sideways slider,
@@ -315,12 +304,15 @@ An installed app has no browser bar, so check what the bar used to provide.
 ```
 
 ```css
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+:root {
+  --edge-top: env(safe-area-inset-top, 0px);
+  --edge-bottom: env(safe-area-inset-bottom, 0px);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
 input, textarea, select { font-size: max(1rem, 16px); }
-button, a, label, summary { touch-action: manipulation; }
-button, [role="button"] { -webkit-user-select: none; user-select: none; }
 ```
 
-The first rule stops iPhone from enlarging text by itself when the phone turns
-sideways. Add the insets to bars as you build them, and write every `:hover` inside
-`@media (hover: hover) and (pointer: fine)` from the first component on.
+The last two lines of `:root` stop iPhone from enlarging text by itself when the phone turns
+sideways. Use the two edge values in bars as you build them. Add anything else when a screen
+needs it.

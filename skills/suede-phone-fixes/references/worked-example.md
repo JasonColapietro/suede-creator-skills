@@ -1,6 +1,7 @@
 # Worked example: a bakery order page
 
-**Request:** "Our order page works on my laptop but feels cheap on my phone. Fix it."
+**Request:** "Customers keep telling us that the order page is fiddly on a phone. It looks fine to me
+on the computer. Fix it."
 
 **Scan:** 13 leads in 3 files, all worth opening. The scan missed one thing that a look
 at the page found: the keyboard would cover Place order.

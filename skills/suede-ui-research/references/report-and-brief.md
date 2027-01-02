@@ -3,75 +3,59 @@
 ## The one-page answer
 
 ```markdown
-**Build this:** [two to four sentences: what it does, in what order, with the words that
-matter]
-[Up to five short lines for sizes, order and exact wording, if a builder needs them]
+**Build this:** [what it does, in what order, with the words and numbers that matter]
 
-| What we found | Who | How we know | So we |
-|---|---|---|---|
+**Because**
+1. [Fact], [product, with its link] ([checked, watched or told]). So [choice].
 
-**Needs from you:** [information the design depends on, and what to do without it]
-**Leave out:** [what looks good there and doesn't fit here, with the reason]
-**Still open:** [the one thing that only a trial settles, and how to try it]
-**Couldn't check:** [what you didn't see, and why]
+**Decided against:** [what looks good there and doesn't suit you, and why]
+**We need from you:** [information the design depends on, and what to do without it]
+**Not seen:** [what you couldn't look at, and why]
 ```
 
-Put the link on the name in the "Who" column. Six rows at most. Merge rows that lead to the same decision. A finding that changes
-nothing stays in your notes.
+Five reasons at most. Join the ones that lead to the same choice, and drop the ones that
+changed nothing. If a builder needs exact sizes, add them as short lines under "Build this".
 
 ## Filled in
 
 The products and numbers below are made up to show the form. Don't reuse them as facts.
 
-Question: what should the job search in a repair shop's app show before anyone types?
-It is opened at the counter, about 30 times a day, mostly for jobs from this week.
+Question: how should someone cancel a gym class on a phone, usually on the way to work?
 
-**Build this:** Open the search on the slash key and from the bar at the top. Before
-typing, show the eight jobs touched last, newest first, with the customer's name, the
-bike and the status. Typing filters by name, phone or job number at once. Enter opens the
-first result. It appears with no animation.
+**Build this:** Put Cancel on the booking itself, in the list. One press cancels it. The row
+stays for ten seconds and says "Canceled. Undo". Under it, one line says whether the credit
+comes back: "Your credit is back" or "Too late for a credit, class starts in 2 hours."
 
-| What we found | Who | How we know | So we |
-|---|---|---|---|
-| Recent items show before typing | 4 of 5 | Seen | Do it. Most visits are for this week's jobs |
-| Opens with no movement | The two used all day | Measured, 0 ms | Do it. It is opened 30 times a day |
-| A tip row teaches one shortcut | 1 of 5 | Seen | Skip. The staff are trained once |
-| Arrow keys move, focus stays in the field | 5 of 5, and the [ARIA combobox pattern](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/) | Seen, read | Do it |
-| "No results" offers to create the item | 2 of 5 | Seen | Do it: "New job for 'Alvarez'" |
+**Because**
 
-**Needs from you:** each job's last-touched time. Without it, show the newest jobs.
-**Leave out:** grouping by type. The references mix people, files and settings. Ours has
-jobs only.
-**Still open:** whether eight recent jobs are enough. Try it at the counter for a day and
-count how often people still type.
-**Couldn't check:** the phone version of two products, which need an account.
+1. Four of five apps cancel from the list and don't open a second screen (watched). So we do
+   too.
+2. Three say what happens to the money before the press (watched). So the button reads
+   "Cancel, credit back" or "Cancel, no credit".
+3. One asks "Are you sure?" and then offers Undo as well (watched). So we keep only Undo.
+4. The airline app shows the cut-off as a time of day, not as hours left (watched). So we
+   write "Free until 4 PM today".
+5. Ten seconds is our choice. None of them showed a length that we could check.
+
+**Decided against:** asking for a reason. Two apps do, and people on a train won't answer.
+**We need from you:** the cut-off time, and whether late cancels ever get a credit.
+**Not seen:** two phone apps that need a membership.
 
 ## The brief for whoever builds it
 
-Write it for someone skilled who wasn't here. Give them what they can't find out alone,
-and leave the how to them.
+The reader has the skill and the code, but not this conversation. Spend the words on reasons
+and on facts that aren't in the repository. One page.
 
 ```markdown
-# [What to build, as an outcome]
+# [The change, as something a person can now do]
 
-[Who it is for, how often, and why now. Three sentences.]
-
-## Start here
-[The files, parts and tokens in the project that matter, with paths.]
-
-## Decided
-[Each decision, its exact value, and the reason.]
-
-## What we saw
-[The findings behind those decisions, each with a link and how it was checked.]
-
-## Yours to decide
-[What is open, and what a good answer would feel like to the person using it.]
-
-## Done when
-[Two to five things someone can check on the screen.]
+**Who it is for, and when they need it:**
+**True when it ships:** [three things that someone can check on the screen]
+**Fixed choices:** [each with its value and its reason, and the link behind it]
+**Open choices:** [what is theirs to settle, and how it should feel]
+**Careful with:** [what is easy to break, and who would notice]
+**In the repo:** [paths of the files, parts and tokens that matter]
 ```
 
-Full paths and links, no "as discussed", under 500 words. Leave out an empty section.
-Put it in the format the user asked for. Hand it to the user; don't send it or start the
-next agent unless they ask.
+Write full paths and links, since "as we said" means nothing to them. Give it to the user in
+the format they asked for. Don't send it or start the next agent unless they ask.

@@ -1,70 +1,68 @@
 # Motion that follows a hand
 
-Dragging, swiping, sheets, sliders and hold-to-confirm. While the finger is down, the
-thing is the finger. When it lifts, the thing finishes the move by itself. Nearly every
-gesture that feels wrong has mixed those two up.
+Dragging, swiping, sheets, sliders and hold to confirm. A drag has an owner. Until the
+finger lifts, the person owns the position and the code only copies it. After that the code
+owns it, and has to guess what they meant. Bad gestures come from code that takes over too
+early or too late.
 
 ## Contents
 
-- [Build it or borrow it](#build-it-or-borrow-it)
-- [While the finger is down](#while-the-finger-is-down)
-- [When it lifts](#when-it-lifts)
+- [Another way to do it](#another-way-to-do-it)
+- [Look for a ready one](#look-for-a-ready-one)
+- [The person owns it](#the-person-owns-it)
+- [The code owns it](#the-code-owns-it)
 - [A sheet you can pull down](#a-sheet-you-can-pull-down)
 - [Hold to confirm](#hold-to-confirm)
 - [Check it](#check-it)
 
-## Build it or borrow it
+## Another way to do it
 
-A good sheet needs focus handling, Escape, scrolling inside it, a dimmed page, and a
-release that reads speed. If the project's component library has a drawer or a slider,
-use it and only style its motion. Build your own when no library has the gesture, such as
-a card to swipe or a custom timeline.
+Some people can't drag, so build the plain way first: a close button, move up and move down
+in a menu, arrow keys on a slider. The gesture is a shortcut for it.
 
-Every gesture has a plain alternative: a close button, move up and down buttons, arrow
-keys on a slider. Some people can't drag.
+## Look for a ready one
 
-## While the finger is down
+Try the one in the project's component library on your phone for a minute. Pull halfway and
+let go, flick it, scroll inside it, leave with Escape. If it passes, style it and stop. Write
+your own for something special to your product, such as trimming a clip on a timeline.
 
-- **One to one.** No easing, no spring, no transition. Turn the transition off on press,
-  or the thing trails behind.
-- **Hold it where it was grabbed.** Remember the gap between the finger and the thing, so
-  it doesn't jump to its center.
-- **Wait for a direction.** Ignore the first 8 to 10 pixels, then decide whether this is
-  a drag or a scroll, and keep to it.
-- **Keep the pointer.** `setPointerCapture` once the drag starts, so it continues when the
-  finger leaves the box. Ignore a second finger.
-- **Tell the browser what it may keep.** `touch-action: pan-x` on a handle that moves up
-  and down, `pan-y` on a row that moves sideways.
-- **Write the style straight to the element.** App state on each move drops frames. So
-  does a variable on a parent that many children read.
-- **Resist past the end.** Move less the further it goes. A hard stop feels broken.
-- **Tie the rest to it.** The dimmed page takes its opacity from how far the sheet has
-  moved. Two separate animations drift apart.
+## The person owns it
 
-## When it lifts
+- **Copy, don't chase.** If it lags behind, look for a transition that is still on.
+- **Hold it where they took it.** Keep the distance between the finger and the thing's own
+  edge. Without that it jumps on the first move.
+- **Wait to see which way.** Under 8 to 10 pixels it could still be a tap or a scroll.
+- **Follow one pointer,** by its id. Call `setPointerCapture` as soon as you know it's a
+  drag. Without it, a fast finger outruns the handle.
+- **Share with the browser.** `touch-action: pan-x` on a handle that goes up and down,
+  `pan-y` on a row that goes sideways.
+- **Skip the framework.** Write the position straight to the element on each move.
+- **Past the end, give way, then give less.** In the code below, 60 px of pull shows as 30.
+- **Work out the dimming from the sheet's position,** in the same function.
 
-- **Distance or speed.** Past about a third of its size, it goes. A quick flick in the
-  right direction also goes, however short.
-- **The last direction wins.** If the finger was on its way back, it returns, even from
-  far away.
-- **Resting means zero.** If the finger stopped for about 80 ms before it lifted, the
-  speed is zero. Otherwise use the last few moves, not the average of the whole drag.
-- **Keep the speed.** Hand the release speed to the spring, so there is no seam.
-- **With several stops,** work out where the throw would have ended, and go to the
-  nearest stop from there.
-- **A cancel isn't a release.** `pointercancel` means that the browser took over, so go
-  back to rest.
-- **Go all the way off.** Past the edge of the screen, not one width of the thing.
-- **Let people catch it.** On the next press, read where it is now from
-  `getComputedStyle(el).transform` and start from there.
+## The code owns it
 
-Bounce belongs here and only here, after a throw. A sheet closed by a button has no
-bounce.
+Decide in this order.
+
+1. Did the browser end it (`pointercancel`)? Put it back.
+2. Was the finger moving back, even slowly? Put it back.
+3. Was it a quick push toward closed, over 0.4 px in a millisecond? Close it.
+4. Otherwise only the position counts. Past a third closes it.
+
+Measure the speed over the last 80 ms, so a finger that rested has none. With a spring, start
+it at that speed. Aim for a point off the screen, because a card that stops at its own width
+can leave an edge showing. With several stops, add the distance the throw would still have
+covered, and take the nearest stop to that.
+
+If someone grabs it on the way, start from where it is drawn now.
+
+A thrown card may overshoot a little, if that suits the product. The Close button threw
+nothing, so there it lands flat.
 
 ## A sheet you can pull down
 
-No library. Tested with touch and mouse input in Chromium, Firefox and WebKit on January
-2, 2027. Change the names and times to the project's.
+No library. Tested with a mouse in Chromium, Firefox and WebKit, and with touch in Chromium,
+on January 2, 2027. Change the names and times to the project's.
 
 ```css
 .sheet {
@@ -130,15 +128,14 @@ millisecond.
 
 ## Hold to confirm
 
-For an action that is easy to press by mistake and hard to undo.
+For an action that is easy to hit by mistake and hard to undo.
 
-- The fill is `linear`, because it shows time passing.
-- A timer runs the action, and the fill only shows it.
-- Lifting, sliding off, `pointercancel`, Escape and losing focus all stop it, and the fill
-  empties quickly.
-- It works by keyboard too: holding Space or Enter repeats `keydown`, so start once and
-  ignore the repeats.
-- It needs a plain way as well, such as a confirm dialog, for people who can't hold.
+- Fill at a steady rate, so half full means that half the wait is over.
+- A clock runs the action, and the bar only draws it.
+- Lifting, sliding off, `pointercancel`, Escape and losing focus all stop the clock. Clear the
+  bar in about 100 ms.
+- Holding Space or Enter repeats `keydown`. Start on the first one and ignore the rest.
+- Keep another route to the same action, such as a dialog, for people who can't hold.
 
 ## Check it
 

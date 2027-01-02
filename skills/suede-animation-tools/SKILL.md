@@ -43,7 +43,7 @@ person. "The filter panel slides from the button that opened it" is a reason.
 `suede-design` or the user first. Leave out any effect you can't give a reason.
 
 Then ask how often a regular user will see it. What people do all day, and anything
-started from the keyboard, should change at once with no movement. Say so and offer the
+opened with a shortcut, should change at once with no movement. Say so and offer the
 instant version, even if they asked for an animation. If they still want it, build it.
 
 ### 2. Look at what is installed

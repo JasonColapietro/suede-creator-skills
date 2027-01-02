@@ -7,31 +7,32 @@ metadata:
 
 # Suede Improve Animations Skills
 
-Every animation in a product was somebody's good idea. Together they can make it feel
-slow, and nobody can say which one is to blame.
+People rarely complain about an animation. They say that the app is slow, or that it ignored
+them.
 
-This skill lists them all, asks the same five questions of each, and fixes the ones
-that fail. Often the best fix is to take one out.
+This skill lists everything that moves, asks the same five questions of each, and fixes what
+fails. Often the best fix is to take one out.
 
 ## Compatibility
 
 Any agent that can read the project's web code. Edits need write access. Node 22 or
 newer runs the optional scanner, which only reads files. A browser is needed to see
 motion, test interruptions and measure frames. React Native and native apps follow
-their own rules, so only questions 1 and 5 carry over.
+their own rules, so only questions 1 and 3 carry over.
 
 ## What each request gets
 
-| They say | Do this | Files change? |
+| What they bring | Start at | Ends with |
 |---|---|---|
-| "Review the motion" in a diff or component | List it, ask all five, give a verdict | No |
-| "Look at the whole app" | List it, ask all five, rank the fixes | No, until they choose |
-| "Too much is moving", "tone it down" | Question 1 for everything, then remove or shrink | Yes |
-| "It feels slow" | Questions 1 and 2 | Yes, if they asked for a fix |
-| "It jumps", "clicks don't register" | Question 3 | Yes, if they asked for a fix |
-| "It's janky", "should I add `will-change`?" | Question 4 | Find the cause first, then fix if asked |
-| "It feels flat", "what should animate?" | The gaps pass, below | No |
-| "Improve the animations" | List it, ask all five, fix the clear faults, ask about the rest | Yes |
+| A change to check before it ships | The list, then all five | A verdict |
+| A whole product to look over | The list, then all five | The fixes worth doing first |
+| A product that tires people | Question 1 | Things removed |
+| Lost or ignored clicks | Question 2 | A fix they can replay |
+| Something that feels slow to open | Questions 1 and 4 | Less of it, or a shorter one |
+| Stutter on one screen | Question 5 | The cause, then a fix |
+| Nothing moves and they wish it did | The gaps pass | Up to three ideas |
+
+Edit only when they asked for a change. "Check this" and "what do you think" are questions.
 
 ## Start with the list
 
@@ -44,9 +45,9 @@ Open each one before you believe it. It can't follow styles built in JavaScript,
 search for the project's animation library too: `animate=`, `transition=`, `layout`,
 `useSpring`, `gsap`, `.animate(`.
 
-Then write one line for each effect: what moves, what sets it off, how often a regular
-user sees it, and what it tells them. Read the design notes. A time or a curve that is
-explained there is a decision, not a fault.
+Then write one line for each effect: what moves, what sets it off, how often one person sees
+it, and what it tells them. Before you call an odd value odd, look for a note that explains
+it.
 
 ## The five questions
 
@@ -55,129 +56,110 @@ it.
 
 ### 1. Should it move at all?
 
-How often it is seen decides. The table in
-[references/motion-defaults.md](references/motion-defaults.md) has four levels, from all
-day to once.
+Do the sum: how long it runs, times how often one person sees it in a day. A 400 ms menu that
+is opened 60 times takes 24 seconds of someone's day. The limit, with examples, is in
+[references/motion-defaults.md](references/motion-defaults.md#what-it-costs-in-a-day).
 
-- Seen all day, or opened with a shortcut: take the movement out.
-- On numbers people are reading: take it out, unless it shows the change itself.
-- No one can say what it tells the user, and it isn't a once-only moment: take it out.
-- Useful, and seen many times a day: keep the color change or a small fade, and drop the
-  travel.
-- It was switched off by accident, such as by a missing variable: people already live
-  without it, so the default is to delete it, not to bring it back.
+Then ask what people would miss. If the answer is nothing, remove it. If it is "where the
+panel came from", keep that one cue and cut the rest. An effect that was switched off by
+accident, such as by a missing variable, already has its answer: nobody missed it, so delete
+it.
 
-**Take it out safely.** Delete the hidden starting state with the animation, or the thing
-stays invisible. Find what waited for it: animation events, timers set to its length,
-focus moves, tests. Look for the jump it was hiding.
+**After you remove one, use the screen.** Load it fresh and check that everything shows, then
+open, close and submit. If something hangs, it was waiting for an event that no longer comes,
+so search for the effect's class, its time and its end event. If something now jumps, the
+animation was covering a layout fault.
 
-### 2. Does it answer at once?
+### 2. Can you change your mind?
 
-The first frame after a press should already look different. Check for a slow start
-(`ease-in`), a delay, a time that is long for its size, and feedback that waits for the
-finger to lift. Use the project's own times, or the defaults if it has none. "Its own"
-means named tokens and choices that are written down. A one-off number typed into one
-rule can move to the nearest token. Menus come
-from their button. Dialogs come from their own middle. Nothing grows from zero.
+Be impatient for a minute. Open it and change your mind at once. Press three or four times,
+and say what you expect before you look. Leave with the keyboard. Hold the shortcut down.
+Press something else while it goes away.
 
-### 3. Can you change your mind?
+Each time: does it show the last thing you asked for, is the cursor somewhere sensible, and
+did every press count?
 
-Play each one and interrupt it at about a third of the way, then near the end:
+Then look for the cause in the code.
 
-- Close it while it opens. Open it while it closes.
-- Press five times quickly. It ends where the last press said.
-- Press Escape halfway. Focus goes back to the button.
-- Click the page behind it as it closes. The click counts.
-- Hold the shortcut down. It doesn't flicker.
+- **Anything that says no:** a disabled button, or a `return` behind a busy flag. Remove it
+  and change the state at once. Never cure a jump by making people wait.
+- **Anything that happens later:** `setTimeout`, `animationend`, an exit that has to finish
+  before the next view may enter. The next press must cancel it.
+- **Anything on top:** a fading layer takes presses until it gets `pointer-events: none`.
+- **Anything with a fixed first frame:** `@keyframes` can't turn around. A transition can, and
+  so can a spring.
 
 Without a browser, pull the click logic into a small script, send it the same presses, and
 report that you did it that way.
 
-| You see | Usual cause | Fix |
-|---|---|---|
-| It jumps to open, then closes | Keyframes start over from their first frame | A transition between two states, or a spring |
-| Presses do nothing until it stops | A "busy" flag or a disabled button | Change the state at once and let the motion catch up |
-| The page stays blocked | The dimmed layer still takes clicks as it fades | Turn off its pointer events the moment it starts to close |
-| It sticks, or vanishes | An old timer or end event fires late | Cancel it on each change, and check the state before removing |
-| The new view waits for the old | Exit first, then enter | Run both at once, with the old one out of the flow |
-
-Never fix a jump by making people wait.
-
-### 4. Does every frame arrive in time?
-
-A 60 Hz screen gives 16.7 ms for each frame, and a 120 Hz screen gives 8.3. Find the cause
-before you change anything. Check in this order:
-
-1. **It changes size or position.** `width`, `height`, `top`, `margin` and `padding` make
-   the browser lay out the page again. Use `transform` and `opacity`.
-2. **The page is busy.** A route change or a big render blocks script-driven motion.
-   CSS transitions and `element.animate()` on `transform` and `opacity` usually keep
-   going.
-3. **The app re-renders each frame.** State is set in a scroll, pointer or frame handler.
-   Write the style straight to the element.
-4. **A variable on a parent moves its children.** Each change restyles everything inside.
-   Set the transform on the element itself.
-5. **It repaints something big.** Large blurs, moving shadows, filters. Make them smaller,
-   or cross-fade two still versions.
-
-`will-change` comes last, on the one element that needs it, and only if a recording shows
-that it helps. Record with the browser's performance panel, on a slowed processor, and say
-that a real mid-range phone is the final test.
-
-### 5. Does everyone get it?
+### 3. Does everyone get it?
 
 - With reduced motion on, nothing travels, nothing loops, and no information is lost.
-- Nothing flashes more than three times a second.
-- Anything that keeps moving for more than five seconds can be paused or stopped. A loading
-  sign is fine.
+- Nothing flashes more than three times in a second.
+- Whatever keeps going past five seconds can be paused or stopped. A loading sign is fine.
 - Closed things can't be tabbed to or read aloud.
 - Hover effects don't run on touch.
 
-The defaults page lists [the faults that are easy to
-miss](references/motion-defaults.md#faults-that-are-easy-to-miss). Check each fix against
-it before you hand it over.
+### 4. Does it answer at once?
+
+Something should look different in the first frame after a press. Look for a slow start
+(`ease-in`), a delay, a time that is long for the thing's size, and feedback that waits for
+the finger to lift. Use the times that the project has named. A one-off number typed into one
+rule can move to the nearest of those. If there are none, take the defaults.
+
+### 5. Does every frame arrive?
+
+A 60 Hz screen gives 16.7 ms for each frame, and a 120 Hz screen gives 8.3. Record it in the
+browser's performance panel with the processor slowed, and see which job is late.
+
+- **Layout:** something changes size or position. Use `transform`.
+- **Script:** app state is set on every move, or a page is loading at the same moment. Write
+  the style directly, or hand the motion to CSS.
+- **Style or paint:** a parent's variable that many children read, a wide blur, a moving
+  shadow. Make it smaller, or set it on the one element.
+
+Leave `will-change` out until recordings with and without it show a difference. A real
+mid-range phone has the last word.
+
+Before you hand over a fix, check it against [the faults that are easy to
+miss](references/motion-defaults.md#faults-that-are-easy-to-miss).
 
 ## The gaps pass
 
-For "what should animate?", look for these and suggest three to five at most:
+Do the main task once, and note each moment when your eyes had to search. Where did it go? Did
+that work? What changed? A word, a color or leaving the thing in place is often the better
+cure.
 
-- Something vanishes or appears and leaves people looking for it.
-- A panel opens and nothing shows where it came from.
-- A press with no sign that it landed.
-- Something removed while its neighbors jump to fill the space.
-- A rare moment that matters, such as the first success, that passes in silence.
-
-Each suggestion must pass questions 1 to 5 on paper. List what you considered and turned
-down too, since that is half the value. To build one, use `suede-animation-tools`.
+Suggest at most three, and say why a still fix wasn't enough. To build one, use
+`suede-animation-tools`.
 
 ## Prove it
 
-For each fix, repeat what failed: the same interruption, the same recording, the same
-scan. Compare before and after at normal speed and slowed to a tenth. A still picture
-can't prove motion, so say "read in the code" when that is all you did.
+Repeat what failed: the same presses, the same recording, the same scan. Compare at normal
+speed and slowed to a tenth. A still picture can't prove motion, so say "read in the code"
+when that is all you did.
 
 ## Reporting back
 
-- **Review:** one line first: good to ship, or not until these are fixed. Then faults in
-  order of how many people feel them, each with the place, what a person notices, and
-  the fix as real code. Then what is right and should stay.
-- **Whole app:** the count of effects, the five fixes worth doing first, and the ones to
-  remove. Group repeats under one shared cause. Ask which to do.
+- **A verdict:** ship it, or not yet. Then each fault with its place, what a person notices,
+  and the fix as real code, the most felt first. If nothing fails, say so in one line and
+  stop.
+- **A whole product:** how many effects there are, the five fixes worth doing first, and what
+  to remove. Put repeats under their shared cause. Ask which to do.
 - **Fixes:** answer their complaint first. Then what was removed and why, what was kept and
   retimed, how each was checked, and what still needs eyes or a phone. End with anything
   you noticed and left alone.
 
-A fault is clear enough to fix without asking when a person loses a click, waits, or can't
-use something, and the fix keeps the look. Ask about the rest.
+Fix without asking when a person loses a click, waits, or can't use something, and the look
+stays. Ask about the rest.
 
 [references/worked-example.md](references/worked-example.md) shows a small app before and
-after. "The motion here is already right" is a good result.
+after.
 
 ## Boundaries
 
 - A review or an audit changes nothing.
-- Keep the project's named times and curves. Add to its tokens, and don't start a second
-  set.
+- New times go where the old ones live, under the same naming.
 - Don't add, swap or remove an animation library without a yes.
 - Don't take out an effect that the user or the design notes asked for. Say what it costs.
 - Use local test data. Don't press anything that sends, pays or deletes for real.

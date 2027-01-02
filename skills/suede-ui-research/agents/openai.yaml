@@ -1,6 +1,6 @@
 interface:
   display_name: "Suede UI Research Skills"
   short_description: "See how real products do it before you build it"
-  default_prompt: "Use $suede-ui-research for [screen or component]. Turn it into the one decision we need to make, look at four to six real products, label how you know each fact, and end with one recommendation with exact values."
+  default_prompt: "Use $suede-ui-research for [screen or component]. Look at about five real products, tell me how you know each fact, and finish with what we should build."
 policy:
   allow_implicit_invocation: true

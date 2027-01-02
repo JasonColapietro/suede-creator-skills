@@ -1,77 +1,70 @@
 # Several things moving at once
 
-One effect is a choice of tool and time. Several at once are a question of order. Most
-groups get better when fewer parts move and the rest move together.
+One moving part is easy to get right. Trouble starts when a panel, its title, four rows
+and a button all want to arrive.
 
-## Give each part a job
+## Say what they should see
 
-| Job | How many | What it does |
-|---|---|---|
-| **Lead** | One | The thing to notice. Moves first and furthest |
-| **Follow** | A few | Supports it. Shorter, smaller, slightly later |
-| **Fade** | Any | Small extras. They fade in place |
-| **Still** | Everything else | Doesn't move, including what sits inside a moving box |
+Finish this sentence before you set a time: "They should see the ___."
 
-If two parts both want to lead, the screen has a question to settle first. Motion can't
-settle it.
+- That one thing moves. Every other part starts out still.
+- Try the screen. If people would lose their bearings when a part simply appears, give
+  that part a plain fade in the same moment.
+- If the blank needs two things, the layout is asking for attention twice. Fix that first.
 
-## Choose the order
+## Start together, then look
 
-- **Together** is the default. Use it when the parts belong to one object or one moment:
-  the panel and what is in it, the gap closing as an item leaves.
-- **Overlapping** when order helps reading: title, then text, then buttons. The next
-  starts while the last one is moving.
-- **One after another** only when both at once would look broken, or when one causes the
-  other: the box draws, then the tick.
+Run everything at the same time first. Add a wait only for a problem you can point at, such
+as two lines of text that cross, or a result that shows before its cause. A receipt line
+should appear after the total has stopped counting, for example.
 
-## Numbers to start from
+## Share out the time
 
-- 30 to 60 ms between items in a working screen, and about 300 ms for the whole group.
-  After the fifth item, the rest arrive with it.
-- 80 to 140 ms between items on a landing page that is seen once.
-- Uneven gaps look natural. Let them shrink as the group goes on, and let the lead travel
-  twice as far as the rest.
-- No stagger in menus, command bars, tabs or lists that are opened all day.
-- Everything can be clicked as soon as it can be seen.
+Choose the total and divide it, in place of choosing a gap and letting it add up.
+
+| Screen | Total for the group |
+|---|---|
+| People work in it | A quarter of a second |
+| People visit it once | Up to half a second |
+| Opened every few minutes, such as a menu or a tab | No waits at all |
+
+Three parts inside 250 ms can start at 0, 90 and 150. Ten parts are three groups, not ten
+waits. Buttons take a press from their first frame, even while they are still arriving.
 
 ```css
-.intro > * {
-  animation: arrive 420ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
-  animation-delay: var(--wait, 0ms);
-}
-.intro > :nth-child(2) { --wait: 90ms; }
-.intro > :nth-child(3) { --wait: 160ms; }
-.intro > :nth-child(n + 4) { --wait: 210ms; }
-@keyframes arrive {
-  from { opacity: 0; transform: translateY(8px); }
+.intro > * { transition: opacity 300ms ease-out, translate 300ms ease-out; }
+.intro > .second { transition-delay: 90ms; }
+.intro > .third { transition-delay: 150ms; }
+@starting-style {
+  .intro > * { opacity: 0; translate: 0 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .intro > * { animation: none; }
+  .intro > * { transition: none; }
 }
 ```
 
-`backwards` holds the first frame during the wait and leaves nothing behind afterward.
+An older browser skips the `@starting-style` block and shows the finished screen, which is
+the right thing to lose.
 
-## When something leaves
+## Closing
 
-- Take it out of the flow the moment it goes, so its neighbors close the gap while it
-  fades. Otherwise everybody waits. In Motion, that is `AnimatePresence` with
-  `mode="popLayout"`.
-- Everything that closes goes at once. Nobody wants a staggered goodbye.
-- Next and Back go opposite ways. The view that leaves must use the new direction, not the
-  one it came in with.
-- One component, one family of times. If its height takes 200 ms, its content doesn't
-  take 500.
+Closing is one move, with no waits and no order.
 
-## Small accents
+- Lift a removed row out of the flow before it fades, so the rows below can start at once.
+  In Motion for React, `AnimatePresence` with `mode="popLayout"` does that.
+- In a wizard, press Back and watch the page that leaves. If it goes the way Next goes, it
+  kept an old direction.
+- Time a box and its contents from the same variable, so neither is left waiting.
 
-Tie an accent to the moment it belongs to: the ring spreads when the tick lands, not when
-the button was pressed. If someone repeats the action, skip the build-up. An attention
-loop waits a few seconds, runs rarely, and stops when the person starts.
+## Small extras
+
+Play an extra once, and only when the result is true. Confetti belongs on "Paid", after the
+server has answered. A hint that waves for attention stops for good after the first use.
 
 ## Check it
 
-- Start it, then interrupt it halfway, twice. The old run stops before the new one starts.
-- Record it and step through. A wave and a queue feel the same in the code.
-- Imagine the fiftieth time today. If you would skip it, take it out.
-- With reduced motion on, the group appears together, with no waits.
+- Interrupt it halfway, two times in a row. Only the newest run is left.
+- Pause a recording in the middle. One glance tells you where to look.
+- Do ten minutes of real work in the screen. If you catch yourself noticing it twice, that
+  is once too many.
+- Turn reduced motion on. Everything is there, with no waiting.

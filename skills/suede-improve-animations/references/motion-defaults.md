@@ -7,29 +7,28 @@ change them by eye.
 
 ## Contents
 
-- [How often is it seen?](#how-often-is-it-seen)
+- [What it costs in a day](#what-it-costs-in-a-day)
 - [Starting values](#starting-values)
 - [The way in and the way out](#the-way-in-and-the-way-out)
 - [Faults that are easy to miss](#faults-that-are-easy-to-miss)
 - [Ready to paste](#ready-to-paste)
 
-## How often is it seen?
+## What it costs in a day
 
-Ask this before choosing a time. An effect that is charming once is a delay by lunch.
+Multiply the length by how many times one person sees it in a day. Suede's limit for one
+effect is about five seconds a day.
 
-| Seen | Examples | Movement |
-|---|---|---|
-| **All day,** or opened with a shortcut | Command bar, typing results, switching tabs, moving down a list | None. Change at once |
-| **Many times a day** | Hover, press, menus, small toggles | Color, a tiny press, or a fade with a 2 to 5% scale |
-| **Now and then** | Dialogs, sheets, opening a section | A short move that shows where it came from |
-| **Once** | First run, a big success, a landing page | Room for a longer moment |
+| Effect | Length | Times a day | Cost |
+|---|---|---|---|
+| Switching tabs | 250 ms | 150 | 37.5 s. Remove it |
+| A row's menu at a front desk | 200 ms | 40 | 8 s. Shorten it, or drop it |
+| "Saved", on every save | 220 ms | 60 | 13 s. Only fade it, and let clicks through |
+| Cancel-booking dialog | 220 ms | 6 | 1.3 s. Fine |
+| Welcome screen | 900 ms | Once ever | Fine |
 
-Count how often this one fires, not what kind of thing it is. A "Saved" message on every
-save belongs in the second row, and a menu one person opens fifty times a day belongs in
-the first.
-
-Data that people are reading, such as a chart or a table, changes at once or shows the
-change itself. It doesn't perform on each load.
+Anything opened with a shortcut gets none, and neither do numbers that people are reading,
+unless the movement shows what changed. A color change under the pointer costs nobody
+anything, so leave it out of the sum.
 
 ## Starting values
 
@@ -60,27 +59,25 @@ change itself. It doesn't perform on each load.
 
 - **Size and distance.** Bigger things and longer trips take longer. A small floating
   sheet uses the dialog's time, not the full-width one's.
-- **Past 300ms** in a working screen needs a reason you can say out loud.
-- **`ease-in` on something that arrives** hides the first moment, which is the one people
-  are watching. Use it for nothing in an interface unless a designer asked.
-- **Springs** suit what a hand can grab or reverse. Start with no bounce. Add a little
-  only after a throw: `bounce: 0.15` where the library has that setting, or damping just
-  under the point where it stops overshooting.
+- **Slower than the full-width sheet** needs a note in the code that says why.
+- **`ease-in`** holds still at first and rushes at the end, so a menu seems to hesitate.
+- **Springs** are for things that can be caught halfway. Tune one with a real drag: raise the
+  damping until the wobble stops.
 
 ## The way in and the way out
 
 - **Start almost there.** Scale from 95 to 98%, not from zero, and pair it with a fade. A
   menu at zero size can't be clicked, and one at 97% can, so hide the closed state
   properly in the same change ([below](#a-closed-menu-can-still-be-reached)).
-- **Come from the cause.** A menu grows from its button: set `transform-origin` to that
-  side. A dialog belongs to the whole page, so it grows from its own middle.
-- **Leave the way it came,** a little faster. Something that came from the right goes back
-  to the right.
-- **One entrance per box.** If the panel slides in, its contents are already inside.
-- **Next to each other, skip the wait.** After the first tooltip in a toolbar, the others
-  open at once until the pointer leaves.
-- **Slow where people decide, quick where the screen answers.** A hold-to-delete fills
-  slowly and evenly. Letting go empties it at once.
+- **Point at the button.** Set a menu's `transform-origin` to the corner that touches its
+  button. A dialog has no button beside it, so leave its origin in the middle.
+- **Go back the same way,** a little faster.
+- **Contents ride along.** Don't give rows their own entrance inside a panel that is already
+  moving.
+- **Tooltips in a row share one wait.** Once one label shows, the rest appear with no delay
+  while the pointer stays in the row.
+- **Two speeds in one control.** A hold-to-delete bar fills over the whole hold, so people can
+  stop. Once they let go, clear it in 100 ms.
 
 ## Faults that are easy to miss
 
@@ -98,8 +95,8 @@ define the variable beside the rule or give a fallback: `var(--ease-arrive, ease
 
 ### A closed menu can still be reached
 
-`opacity: 0` hides a thing from the eye only. It can still be tabbed to, read aloud and
-clicked. Take it out at the end of the fade:
+A faded-out menu is still a menu. A screen reader reads it, Tab stops in it, and its links
+work if someone presses the spot. Take it out at the end of the fade:
 
 ```css
 .menu {
@@ -114,11 +111,12 @@ clicked. Take it out at the end of the fade:
 ```
 
 Opening shows it at once, so focus can move in. Closing keeps it visible until the fade
-ends, but clicks go through to the page from the first moment. `pointer-events: none`
-alone leaves it in the tab order.
+ends, but clicks go through to the page from the first moment. Turning off pointer events
+deals with the mouse and nothing else, so both lines are needed.
 
-If a child has `transition: all`, it runs its own `visibility` change after the parent's,
-and stays clickable after the menu has gone. Name that child's properties.
+If a child has `transition: all`, it runs its own `visibility` change after the parent's. It
+can't take focus at first, and it is still there after the menu has gone. Name that child's
+properties.
 
 Removing it from the page also works. So does `hidden`, if no rule such as
 `.menu { display: flex }` beats it. Both skip the closing fade. `inert` stops clicks and
@@ -135,8 +133,8 @@ one-way entrances.
 
 `position: fixed` is fixed to the screen only while no parent has a `transform`,
 `translate`, `rotate`, `scale`, `filter`, `backdrop-filter`, `perspective`, `contain`
-with layout or paint, or a `will-change` that names one of them. Even
-`transform: translateY(0)` counts.
+with layout or paint, or a `will-change` that names one of them. A transform that does
+nothing counts too, because the browser checks that it is set and not what it does.
 
 An entrance on the whole page is the usual culprit. With `animation-fill-mode: forwards`
 or `both` it counts as transformed forever, even if it ends at `transform: none`, so a
@@ -147,27 +145,27 @@ page and aren't affected.
 
 ### Faster isn't calmer
 
-Cutting a loop to 1ms for people who ask for less motion makes it flicker, unless the same
-rule also limits it to one run. Stop it: `animation: none`. Then look for code that waits
+A loop cut to 1ms spins, it doesn't rest, unless the same rule also limits it to one run. For
+people who ask for less motion, stop it: `animation: none`. Then look for code that waits
 for `animationend` or `transitionend`. With the motion off, that event never comes, and
 whatever waited is stuck.
 
-Keep a short fade or a color change where it carries meaning, and check
-that your reduced rule wins. Movement often sits in a longer selector, such as
-`.menu[data-closed]`, that beats a plain `.menu`.
+Keep a short fade or a color change where it carries meaning. Then switch the setting on and
+open the menu. If it still grows, another rule is beating yours. Copy that rule's selector
+into the reduced block.
 
 ### `all` animates things you didn't choose
 
-`transition: all`, or a transition with no property such as `transition: 200ms`, also
-animates size, spacing and color when a later change touches them. Name the properties.
+Leave the property name out, as in `transition: 200ms`, and the browser fills in `all`. Then
+size, spacing and color animate too, the day someone changes them on hover. Name the
+properties.
 
 ### The delete button that fires early
 
-If hold-to-confirm acts on `transitionend`, letting go can set it off too, because the
-emptying bar also ends a transition. And a second press can finish sooner, because
-browsers shorten a transition that turns around. Use a timer that starts on press and
-clears on release, and check that the finger is still on the button. From the keyboard,
-ask for a second press to confirm instead.
+Let a clock decide, and let the bar only draw it. The clock starts on press, and lifting or
+sliding off stops it. If the bar's own end event ran the delete, an emptying bar could fire
+it. So could a quick second press, because a half-empty bar has less far to go. From the
+keyboard, ask for a second press to confirm.
 
 ### Hover that moves the thing away
 

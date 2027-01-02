@@ -1,6 +1,6 @@
 ---
 name: suede-phone-fixes
-description: "Use when a web app \"works on my laptop but feels wrong on my phone\", or to fix a hover that sticks after a tap, a page that zooms when you tap a field, a keyboard or browser bar covering the button, content under the notch, a dead-feeling tap, a swipe that scrolls the page, or pull-to-refresh firing by accident. Also use to get a site ready to install on a home screen. Scans the code, makes the smallest fix for each fault, and says which results still need a real phone. NOT FOR: responsive layout, breakpoints or a viewport sweep (use suede-design), choosing a spacing guide (use suede-design-guides), adding or tuning motion (use suede-animation-tools or suede-improve-animations), or native iOS and Android apps."
+description: "Use when people complain about a site on their phone even though it looks fine on a computer, or to fix a hover that sticks after a tap, a page that zooms when you tap a field, a keyboard or browser bar covering the button, content under the notch, a dead-feeling tap, a swipe that scrolls the page, or pull-to-refresh firing by accident. Also use to get a site ready to install on a home screen. Scans the code, makes the smallest fix for each fault, and says which results still need a real phone. NOT FOR: responsive layout, breakpoints or a viewport sweep (use suede-design), choosing a spacing guide (use suede-design-guides), adding or tuning motion (use suede-animation-tools or suede-improve-animations), or native iOS and Android apps."
 metadata:
   display-name: "Suede Phone Fixes Skills"
 ---
@@ -64,14 +64,14 @@ it, don't build it.
 
 ### 3. Fix the cause in the smallest place
 
-- **Ask the browser what it can do.** Use `@media (hover: hover)` and
-  `(pointer: coarse)`. Don't guess from screen width or the browser's name. A tablet
-  with a trackpad and a laptop with a touchscreen are both real.
-- **Prefer a line of CSS to a script.** If you are writing a touch listener to undo
-  something the browser does, look for the property that turns it off.
-- **Stay as narrow as the complaint.** For one field, change that field. A rule on
-  `html` or `*` changes every screen, so use it only for a whole-app pass and say
-  that you did.
+- **Test for the ability, not the device.** `(hover: hover)` and `(pointer: coarse)` say how
+  someone points. Width only says how much room there is: a narrow desktop window still has
+  a mouse.
+- **Delete before you add.** Many of these faults come from an old script that fights the
+  browser. Remove it, see what is left, and add a style only for that.
+- **Match the fix to the request.** A complaint about checkout ends in checkout's styles.
+  Touch shared styles only when they asked for the whole app, and list the other screens
+  that change.
 - **Never buy polish with access.** Keep pinch zoom, keep text selectable, keep a
   visible pressed state, and keep controls at least 24 by 24 CSS pixels with 44 as
   the aim.

@@ -9,8 +9,8 @@ every value here.
 - **Line length.** About 45 to 75 characters for reading text. `max-width: 65ch` is a fair
   start. It depends on the font.
 - **Headings.** Large type often needs tighter lines (1.05 to 1.2) and slightly tighter
-  letters (-0.01 to -0.03em). Small text needs neither. One value for every size is wrong
-  somewhere.
+  letters (-0.01 to -0.03em). Set it size by size, until the letters look evenly packed, and leave
+  reading text as the font was drawn.
 - **Capitals.** Short labels in capitals read better with a little more letter spacing,
   such as 0.04em.
 - **Line breaks.** `text-wrap: balance` stops one lonely word on the last line of a heading.
@@ -25,8 +25,8 @@ every value here.
 
 - Columns and changing numbers: `font-variant-numeric: tabular-nums`, and align right.
 - Large numbers, money and percentages: `Intl.NumberFormat` with the person's locale.
-- Counts: `Intl.PluralRules`, so there is never "1 members".
-- Time: "just now", then minutes, hours and days, and a real date after about a week. Put
+- Counts: `Intl.PluralRules`, so nobody reads "1 reviews".
+- Time: relative words while they help ("4 minutes ago"), then the weekday, then the date. Put
   the full date in a `<time>` element.
 - Initials: take whole characters with `Intl.Segmenter`, from the first and last word.
 
@@ -46,18 +46,18 @@ every value here.
   white, so their edge shows.
 - **Shadows.** Two soft ones usually look more natural than one dark one. Check dark mode,
   where a lighter surface shows height better than a shadow.
-- **Fades.** A gradient between two stops can show a hard edge. Add a few stops along a
-  curve, or use a mask.
+- **Fades.** If a fade shows a line where it starts, give it more than two stops, or use a
+  mask.
 - **See-through bars.** Use them only when content scrolls beneath. Check contrast over the
-  worst background, never stack two, and give a solid version for
-  `prefers-reduced-transparency` and `prefers-contrast: more`.
+  worst background. One see-through layer at a time, because two together turn to fog. Give a
+  solid version for `prefers-reduced-transparency` and `prefers-contrast: more`.
 
 ## Finding the way
 
-On each screen a person can tell where they are, what they can do next and how to get
-out. Put a control beside what it changes. Use the name of the thing, such as "Invoices",
-before a vague one, such as "Manage". Prefer undo to "Are you sure?", and keep the
-confirmation for what can't be undone.
+Cover the page title. Would someone who came from a link in an email know where they are, and
+which way is back? Then read the menu aloud. A word that could hold anything, such as "Tools",
+needs splitting or renaming. When something can be restored, act at once and offer Undo. Ask
+first only when it can't.
 
 ## Motion
 
