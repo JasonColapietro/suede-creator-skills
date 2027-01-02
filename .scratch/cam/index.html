@@ -1,0 +1,28 @@
+<!doctype html><meta charset=utf-8><body style="margin:0"><script type="module">
+import * as T from '/node_modules/three/build/three.module.js';
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(960,540);document.body.append(R.domElement);R.shadowMap.enabled=true;
+const S=new T.Scene();S.background=new T.Color('#b9d0e6');
+S.add(new T.HemisphereLight('#fff','#776',1.4));const L=new T.DirectionalLight('#fff3da',2.4);S.add(L);S.add(L.target);L.castShadow=true;L.shadow.mapSize.set(2048,2048);Object.assign(L.shadow.camera,{left:-12,right:12,top:12,bottom:-12});
+const m=c=>new T.MeshStandardMaterial({color:c,roughness:.85});
+const box=(w,h,d,x,y,z,c,g=S)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),m(c));o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;g.add(o);return o};
+const sph=(r,x,y,z,c,g)=>{const o=new T.Mesh(new T.SphereGeometry(r,32,24),m(c));o.position.set(x,y,z);o.castShadow=true;g.add(o);return o};
+function person(x,z,ry,c){const g=new T.Group();box(.16,.8,.18,-.1,.44,0,'#2e3b57',g);box(.16,.8,.18,.1,.44,0,'#2e3b57',g);box(.17,.08,.28,-.1,.04,.05,'#3a2a1e',g);box(.17,.08,.28,.1,.04,.05,'#3a2a1e',g);box(.44,.6,.24,0,1.13,0,c,g);box(.1,.5,.12,-.28,1.15,.02,c,g);box(.1,.5,.12,.28,1.15,.02,c,g);sph(.06,-.28,.86,.04,'#d9a27c',g);sph(.06,.28,.86,.04,'#d9a27c',g);const h=sph(.115,0,1.57,0,'#d9a27c',g);h.scale.y=1.15;sph(.12,0,1.62,-.03,'#3b2415',g);sph(.016,-.04,1.58,.11,'#111',g);sph(.016,.04,1.58,.11,'#111',g);g.position.set(x,0,z);g.rotation.y=ry;S.add(g);return g}
+const Q=new URLSearchParams(location.search).get('s');
+const inside=()=>{L.position.set(-3,5,4);box(5,.02,4,0,-.01,0,'#b08a5e');for(let i=-2;i<3;i++)box(.02,.022,4,i,-.008,0,'#8d6c47');box(5,2.5,.05,0,1.25,-2,'#e7e2d6');box(.05,2.5,4,-2.5,1.25,0,'#ddd7c8');box(1.2,1.1,.06,.9,1.5,-1.98,'#cfe6ff')};
+const C=(mm,p,l,roll=0)=>{const c=new T.PerspectiveCamera(2*Math.atan(12/mm)*180/Math.PI,16/9,.05,400);c.position.set(...p);if(p[0]==l[0]&&p[2]==l[2])c.up.set(0,0,-1);c.lookAt(...l);return c};
+let cam;
+const street=()=>{L.position.set(5,8,5);box(80,.02,120,0,-.01,-40,'#9aa383');box(4,.03,120,0,-.005,-40,'#8b8b8b');for(let i=0;i<9;i++){box(4,4+i%3*1.2,5,-6,2+i%3*.6,-4-i*7,['#a45a44','#c9b18a','#7d8b99'][i%3]);box(4,5-i%2,5,6,2.5-i%2*.5,-7-i*7,['#c9b18a','#87684f'][i%2])}box(3,22,3,0,11,-70,'#6d7f92')};
+const machine=()=>{const g=new T.Group();const d=new T.Mesh(new T.CylinderGeometry(.5,.5,1,40),m('#8a2f22'));d.rotation.x=Math.PI/2;d.position.set(0,1.1,0);d.castShadow=true;g.add(d);box(.9,.5,.9,0,.35,0,'#2b2b2b',g);box(.3,.5,.3,0,1.8,0,'#444',g);S.add(g)};
+const shots={
+plain:()=>{inside();person(.2,-.6,0,'#4d7a6a');cam=C(50,[0.2,1.6,3.4],[.2,1.0,-.6])},
+trusted:()=>{inside();person(.2,-.2,0,'#4d7a6a');box(1,.9,.5,-1.2,.45,-1.6,'#7c5a3a');cam=C(85,[.2,1.55,4],[.2,1.3,-.2])},
+heavy:()=>{inside();machine();const p=person(1.0,-.9,-.5,'#4d7a6a');box(.35,.3,.35,-.65,.15,.9,'#556');cam=C(18,[.1,.2,1.75],[0,.95,0])},
+room:()=>{inside();box(2,.9,.6,.4,.45,-1.65,'#f4f1ea');box(2,.04,.64,.4,.92,-1.65,'#333');box(.12,2.5,.9,-.95,1.25,2.6,'#222');box(.12,2.5,.9,1.6,1.25,2.6,'#222');cam=C(24,[.3,1.3,3.9],[.1,1.05,-1])},
+table:()=>{inside();box(1.6,.05,.9,0,.75,0,'#c79a63');for(let i=0;i<12;i++)box(.14,.04,.14,-.6+(i%6)*.24,.8,-.2+(i>5)*.35,['#e8c46b','#c1543c','#6b8f5a'][i%3]);person(0,-.62,0,'#4d7a6a');person(-.5,.66,3.14,'#a0522d');cam=C(24,[0,2.45,0],[0,0,0])},
+skilled:()=>{inside();const p=person(0,0,0,'#4d7a6a');box(.15,.02,.15,0.28,.8,.1,'#f0ead8');cam=C(85,[.28,.88,1.6],[.28,.85,.05])},
+alone:()=>{street();person(0,-20,0,'#c1543c');box(.3,1.2,.3,-1.6,.6,-3,'#444');cam=C(28,[0,1.6,.2],[0,1.5,-20])},
+home:()=>{street();person(.3,-10,0,'#c1543c');cam=C(190,[.3,1.6,6],[.3,.95,-10])},
+near:()=>{street();person(.3,-10,0,'#c1543c');cam=C(35,[.3,1.6,-7],[.3,.95,-10])},
+noticed:()=>{inside();person(0,0,.35,'#4d7a6a');box(.03,.9,.03,-.32,1.5,.5,'#553');cam=C(85,[0,1.6,1.3],[0,1.6,0])}};
+shots[Q]();L.target.position.copy(new T.Vector3(0,0,cam.position.z-3));R.render(S,cam);document.title='ready';
+</script>
