@@ -476,7 +476,7 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-phone-fixes.html": [
-    "mobile web fixes",
+    "phone fixes",
     "sticky hover on mobile",
     "iPhone input zoom",
     "100vh mobile",
@@ -494,7 +494,7 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-animation-vocabulary.html": [
-    "animation terms",
+    "animation vocabulary",
     "UI animation glossary",
     "what is this animation called",
     "motion design vocabulary",
@@ -512,7 +512,7 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-pick-a-ui-library.html": [
-    "React UI library",
+    "pick a UI library",
     "which component library",
     "React toast library",
     "React table library",
@@ -521,7 +521,7 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-learn-my-taste.html": [
-    "teach AI your design taste",
+    "learn my taste",
     "DESIGN.md rules",
     "AI design preferences",
     "agent memory for design",
@@ -530,7 +530,7 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-find-me-a-prompt.html": [
-    "AI coding prompts",
+    "find me a prompt",
     "prompts for Claude Code",
     "prompts for Codex",
     "what to ask an AI agent",

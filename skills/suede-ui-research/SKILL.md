@@ -17,9 +17,9 @@ user can build.
 
 Any agent that can open web pages. A browser it controls lets it click, type and press
 keys, and measure if it can also run a script in the page. Without scripts, read sizes off
-your own full-size screenshot, write "about", and skip motion. With page text only, it can
-still compare wording and layout, and it must mark motion, keyboard and exact sizes as not
-checked.
+your own full-size screenshot, write "about", and describe motion without timings. With page
+text only, it can still compare wording and order, and it must mark layout, motion, keyboard
+and sizes as not checked.
 
 ## What each request gets
 
@@ -95,7 +95,7 @@ how to test it cheaply, for example on paper with two people.
 
 ## Reporting back
 
-Lead with what to build, in words that a busy owner can act on. Back it with the few facts that
+After the question, lead with what to build, in words that a busy owner can act on. Back it with the few facts that
 decided it, five at most, each with a link and how you know. Then what you decided against, what
 you need from them and what you didn't see. The form and a filled-in example are in
 [references/report-and-brief.md](references/report-and-brief.md).

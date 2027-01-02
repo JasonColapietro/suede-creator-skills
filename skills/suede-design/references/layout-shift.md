@@ -17,8 +17,8 @@ and 1280. Film the load as well.
 
 Put this in before the page's own scripts, through the browser tooling that the project
 already has. It needs a Chromium browser, since the others don't report shifts. It draws
-the old place dashed and the new one solid, and numbers both, so one screenshot shows each
-move.
+the old place dashed and the new one solid with a number. The browser names up to five parts
+of each shift.
 
 ```js
 (() => {
@@ -56,8 +56,8 @@ then with a window open over the page. Sweep the pointer along the menu and watc
 
 ## Find what pushed
 
-Start with the highest thing on the list. Whatever sits just before it pushed it. Fix that
-one and record again, because one logo with no height can move a whole page.
+Start with the earliest jump, and in it the part nearest the top of the page. Whatever sits
+just before that part pushed it. Fix that one and record again, because one logo with no height can move a whole page.
 
 ## Four ways to stop a push
 
@@ -76,7 +76,8 @@ Choose by what you know before the content arrives.
    the work, or behind a button that says how many there are.
 
 If older chat messages load above what someone is reading, measure the height before and
-after, and move the scroll by the difference.
+after, and move the scroll by the difference. Set `overflow-anchor: none` on the list first,
+because some browsers already make that correction.
 
 ## Prove it
 

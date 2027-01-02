@@ -3,6 +3,8 @@
 ## The one-page answer
 
 ```markdown
+**Question:** [the question about a person, from step 1]
+
 **Build this:** [what it does, in what order, with the words and numbers that matter]
 
 **Because**
@@ -20,11 +22,11 @@ changed nothing. If a builder needs exact sizes, add them as short lines under "
 
 The products and numbers below are made up to show the form. Don't reuse them as facts.
 
-Question: how should someone cancel a gym class on a phone, usually on the way to work?
+**Question:** how should someone cancel a gym class on a phone, usually on the way to work?
 
-**Build this:** Put Cancel on the booking itself, in the list. One press cancels it. The row
-stays for ten seconds and says "Canceled. Undo". Under it, one line says whether the credit
-comes back: "Your credit is back" or "Too late for a credit, class starts in 2 hours."
+**Build this:** Put the button on the booking itself, in the list. It reads "Cancel, credit
+back" or "Cancel, no credit", with "Free until 4 PM today" under it. One press cancels. The row
+stays for ten seconds and says "Canceled. Undo".
 
 **Because**
 

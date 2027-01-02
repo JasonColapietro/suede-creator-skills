@@ -3,13 +3,14 @@
 **Request:** "Customers keep telling us that the order page is fiddly on a phone. It looks fine to me
 on the computer. Fix it."
 
-**Scan:** 13 leads in 3 files, all worth opening. The scan missed one thing that a look
-at the page found: the keyboard would cover Place order.
+**Scan:** 13 leads in 3 files, all worth opening. A look at the page found two
+more: the keyboard would cover Place order, and a wide slider with no code behind it blocked
+scrolling.
 
 ## The report
 
 Your order page now scrolls, zooms and lets people copy text, and its fields and buttons
-are set up for a phone. I checked sizes and taps in a browser at 390 wide. Nobody has held
+are set up for a phone. I checked sizes in a browser at 412 wide. Nobody has held
 it in a hand yet.
 
 **Your call:** on touch screens the total and Place order now come after the form, so the
@@ -37,8 +38,8 @@ again if you prefer.
   `styles.css:15-22`
 - **The address couldn't be copied.** `styles.css:2`
 
-**Left alone:** the Loaves slider does nothing yet, on a laptop or a phone. Its code isn't
-in this project.
+**Left alone:** the Loaves slider does nothing yet, on a laptop or a phone, because its code
+isn't in this project. I only removed the line that stopped people from scrolling there.
 
 **Two-minute phone check,** on an iPhone in Safari, then Android in Chrome
 

@@ -28,8 +28,10 @@ Choose the total and divide it, in place of choosing a gap and letting it add up
 | People visit it once | Up to half a second |
 | Opened every few minutes, such as a menu or a tab | No waits at all |
 
-Three parts inside 250 ms can start at 0, 90 and 150. Ten parts are three groups, not ten
+Three parts inside 250 ms can start at 0, 75 and 150, if each fade lasts 100 ms. Ten parts are three groups, not ten
 waits. Buttons take a press from their first frame, even while they are still arriving.
+
+This one takes 450 ms, for a screen that people visit once:
 
 ```css
 .intro > * { transition: opacity 300ms ease-out, translate 300ms ease-out; }
