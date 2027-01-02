@@ -1,0 +1,50 @@
+name: Render the reviewed listings for issue 668
+on:
+  push:
+    branches: ['codex/directory-jobs-api-668-render']
+permissions:
+  contents: write
+jobs:
+  render:
+    if: github.repository == 'JasonColapietro/suede-creator-skills'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 96f6e6c72cb826036ebd3a15226d6d6801354c18
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Build the reviewed snapshot and verify scope
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts
+          python3 -m pip install --require-hashes --only-binary=:all: -r .github/test-requirements.txt
+          test "$(python3 scripts/directory/ingest-accepted.py --dry-run)" = "Accepted repositories waiting for a listing: thejobsapi/skills"
+          python3 scripts/directory/ingest-accepted.py --assessed 2027-01-02
+          python3 - <<'PY'
+          import json
+          repo = "thejobsapi/skills"
+          receipt = json.load(open('directory/reviews/2027-01-02-accepted-applicants/scoped-ingestion.json'))
+          assert receipt['source_revisions'] == {repo:'b50a6247dea4c27b841c9cacbab67b7cb6c33aa2'}
+          assert receipt['existing_before_sha256'] == receipt['existing_after_sha256']
+          rows = [r for r in json.load(open('directory/skills.json'))['skills'] if r['repo']==repo]
+          assert len(rows)==16
+          assert sorted(r['name'] for r in rows)==json.load(open('directory/inclusions.json'))['skills'][repo]
+          for row in rows:
+              print(row['name'], row['score'],row['grade'])
+          PY
+          npm run build:directory
+          npm run build:related
+          test -s docs/directory/thejobsapi/skills/index.html
+          test -s docs/directory/thejobsapi/skills/thejobsapi/badge.svg
+          test -s docs/directory/thejobsapi/skills/thejobsapi/score.svg
+          git add directory/skills.json directory/listed-since.json directory/reviews/2027-01-02-accepted-applicants/scoped-ingestion.json docs awesome
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Build The Jobs API directory listings and per-skill badges (#668)"
+          git push origin HEAD:refs/heads/codex/directory-jobs-api-668
