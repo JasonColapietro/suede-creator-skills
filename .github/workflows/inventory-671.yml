@@ -1,0 +1,76 @@
+name: Prepare the reviewed source inventory for PR 671
+on:
+  push:
+    branches: ['codex/prepare-671-inventory']
+permissions:
+  contents: write
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: d9ab2c213dde6056fdacca043d93757815858c5a
+          fetch-depth: 0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Verify citation inputs and re-index the approved source
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts
+          python3 -m pip install --require-hashes --only-binary=:all: -r .github/test-requirements.txt
+          export RECEIPT=directory/intake/2027-01-02-d9ab2c213d-suede-skills.json
+          export CITES="$RUNNER_TEMP/671-cites.json"
+          python3 - <<'PY'
+          import hashlib,json,os,subprocess
+          rows=[]
+          for repo,rev,digest,blob in json.loads('[["BehiSecc/awesome-claude-skills","adf99015a0ad4dac11711c261f0f9b433e4215e7","78f4ef90464fc29fbf1d31ca9bef572f4920afe8d2b4e8dd9b768c99be0c463d","55d020b927bf00f4f242b58fe4c196feea596c08"],["ComposioHQ/awesome-claude-skills","be2a406907dbc61b73e6827ded415c96139d13a2",null,"d28b9c3515147fba1242461eb2c11155ffca5bbf"],["VoltAgent/awesome-agent-skills","e299ea59dfc94372b4d779c1de4fe98424a27782","7eaf3d09a13d74cad62b62a1835d7caba077a221acb3b618824eed9386c26635","98aedc9c3fc79e0155c702858f03dc71d243a9fc"],["heilcheng/awesome-agent-skills","e683b1a8632cf7b30642161528c27d74ef63c973","da0d578ff12af7d71c43fc18baa56ba52587fc050752b106e521f517dbb76346","c15bac003c9a1115c1d96b94882d5b67d3c2ca24"],["hesreallyhim/awesome-claude-code","c1818461e68c922406f2d4eec3c6a2743971e502",null,"5ef8f620e42cf724fef1c8bc581ddbc12008076e"],["karanb192/awesome-claude-skills","4debdae27862d809e84f8e01a7e997b59201c664","f112e0d168b32709061d3817e2cdeb8411958dcc09d96250024fb30ed6e77386","d986ccdf173639ec92ab1837b66062428b2e9eeb"],["skillmatic-ai/awesome-agent-skills","cdf5ae3ff506e6f3737122bb9d24ac7d727cb6a0",null,"b6d37764ca604af7ef05f34c182d5732e83df093"],["travisvn/awesome-claude-skills","1da55aa810f206d3fe2005e7e3989b15a275d942",null,"63064b36d5153e1342590651d1e7f62093450040"]]'):
+              raw=subprocess.check_output(['curl','--fail','--retry','3','--silent','--show-error',f'https://raw.githubusercontent.com/{repo}/{rev}/README.md'])
+              if digest: assert hashlib.sha256(raw).hexdigest()==digest, repo
+              rows.append(dict(repo=repo,commit=rev,blob=blob,path='README.md',content=raw.decode()))
+          json.dump(rows,open(os.environ['CITES'],'w'))
+          PY
+          python3 scripts/directory/first_party.py --source "$PWD" --revision d9ab2c213dde6056fdacca043d93757815858c5a --assessment-date 2027-01-02 --citations "$CITES" --receipt "$RECEIPT"
+          python3 - <<'PY'
+          import json,subprocess,os
+          load=lambda path: json.load(open(path))
+          old=load('directory/intake/2026-12-31-f076eb9926-suede-skills.json')
+          new=load(os.environ['RECEIPT'])
+          updates=load('directory/intake/first-party-listing-updates.json')
+          assert [x['listing']['slug'] for x in updates]==['suede-seo-audit']
+          expected={**old['source_files'],**updates[0]['source_files']}
+          diff=[p for p in set(expected)|set(new['source_files']) if expected.get(p)!=new['source_files'].get(p)]
+          print('Changed sources',diff)
+          assert diff==['AGENTS.md']
+          assert new['external_before_sha256']==new['external_after_sha256']
+          repo=new['repository']
+          before=json.loads(subprocess.check_output(['git','show','HEAD:directory/skills.json']))
+          after=load('directory/skills.json')
+          def scores(d): return {s['slug']:(s['grade'],s['score']) for s in d['skills'] if s['repo']==repo}
+          oldscores=scores(before)
+          for u in updates:
+              x=u['listing']
+              oldscores[x['slug']]=(x['grade'],x['score'])
+          assert oldscores==scores(after), set(oldscores.items())^set(scores(after).items())
+          print(len(oldscores),'scores retained')
+          PY
+          cp directory/intake/first-party-listing-updates.json directory/intake/2027-01-02-reconciled-listing-updates.json
+          echo '[]' > directory/intake/first-party-listing-updates.json
+          npm run build:directory
+          node scripts/build-bench.mjs
+          node scripts/generate-sitemap.mjs
+          npm run build:related
+          node scripts/pack-ship.mjs check
+          node --test tests/test_first_party_scores.mjs tests/test_govisit_directory.mjs tests/test_directory_guides.mjs
+          npm run validate
+          git add directory docs awesome scripts/lib/directory-keywords.json
+          git diff --exit-code --stat
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm "Refresh reviewed source inventory for the new AGENTS.md instructions"
+          git push origin HEAD:refs/heads/codex/directory-approval-inventory
