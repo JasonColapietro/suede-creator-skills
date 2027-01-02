@@ -1,0 +1,60 @@
+- book/02-anatomy-of-a-skill.md (description key count): 87 -> 92
+- book/02-anatomy-of-a-skill.md (metadata block count): Eighty-seven -> Ninety-two
+- book/02-anatomy-of-a-skill.md (corpus file count): 87 -> 92
+- book/02-anatomy-of-a-skill.md (corpus byte total): 1,054,015 -> 1,106,201
+- book/02-anatomy-of-a-skill.md (resident description count): 87 -> 92
+- book/02-anatomy-of-a-skill.md (resident description bytes): 38,403 -> 42,350
+- book/02-anatomy-of-a-skill.md (NOT FOR: description count): Eighty-seven -> Ninety-two
+- book/02-anatomy-of-a-skill.md (NOT FOR: denominator): 87 -> 92
+- book/03-the-description-contract.md (namespace collision skill count): Eighty-seven -> Ninety-two
+- book/14-the-first-ninety-days.md (anti-goal skill count): 87 -> 92
+- book/README.md (skill index appendix count): 87 -> 92
+- book/00-front-matter.md (progressive-disclosure pack size): eighty-seven -> ninety-two
+- book/STYLE.md (skill folder count): 87 -> 92
+- docs/skills/index.html (lanemap bar value: craft): 14 -> 17
+- docs/skills/index.html (lanemap bar width: craft): 364 -> 442
+- docs/skills/index.html (lanemap count position: craft): 642 -> 720
+- docs/skills/index.html (lanemap desc: craft): 14 -> 17
+- docs/skills/index.html (catalog specialty badge: craft): 14 -> 17
+- docs/skills/index.html (catalog lead: craft): 14 -> 17
+- docs/plugins.html (install page lane: craft): 14 -> 17
+- docs/index.html (homepage lane index: craft): 14 -> 17
+- docs/index.html (homepage catalog badge: craft): 14 -> 17
+- docs/skills/index.html (catalog sub-lane badge: craft/Design & copy): 8 -> 9
+- docs/skills/index.html (catalog sub-lane badge: craft/Creative assets): 6 -> 8
+- docs/skills/index.html (lanemap bar value: found): 26 -> 28
+- docs/skills/index.html (lanemap bar width: found): 676 -> 728
+- docs/skills/index.html (lanemap count position: found): 954 -> 1006
+- docs/skills/index.html (lanemap desc: found): 26 -> 28
+- docs/skills/index.html (catalog specialty badge: found): 26 -> 28
+- docs/skills/index.html (catalog lead: found): 26 -> 28
+- docs/plugins.html (install page lane: found): 26 -> 28
+- docs/index.html (homepage lane index: found): 26 -> 28
+- docs/index.html (homepage catalog badge: found): 26 -> 28
+- docs/skills/index.html (catalog sub-lane badge: found/Content & audience): 9 -> 11
+Run `npm run build:book` to regenerate BOOK.md, the PDF and docs/book from these sources.
+Failures:
+- Book PDF input digest is stale; run `node scripts/build-book-pdf.mjs`
+- docs/index.html lanes overview counts sum to 87 (26+15+14+9+10+13), not 92
+- docs/index.html catalog lane heads counts sum to 87 (26+15+14+9+10+13), not 92
+- docs/plugins.html says suede-marketing bundles 57 skills; the manifest lists 62
+- docs/sitemap.xml is out of date — run `node scripts/generate-sitemap.mjs` and commit the result
+
+> suede-creator-skills@0.20.10 build:book
+> node scripts/build-book.mjs && node scripts/build-book-pdf.mjs && node scripts/build-book-site.mjs
+
+book/BOOK.md written — 17 files, 30,358 words
+docs/book/s-tier.pdf written — 836 KB, 30,342 words.
+docs/book written — 18 pages (18 changed), 30,342 words.
+Wrote docs/bench/index.html: 134 ranked skills from 15 publishers, 16 Suede reference skills.
+Wrote docs/sitemap.xml with 131 URLs.
+Wrote docs/directory-sitemap.xml with 2097 URLs.
+
+> suede-creator-skills@0.20.10 build:listings
+> node scripts/build-listings.mjs
+
+Listings written: 36 listings, 15 featured (no changes).
+Failures:
+- docs/plugins.html says suede-marketing bundles 57 skills; the manifest lists 62
+Command failed: node scripts/validate-skill-pack.mjs --strict
++ true

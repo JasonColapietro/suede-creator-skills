@@ -1,0 +1,4 @@
++ node scripts/validate-skill-pack.mjs --strict
+Failures:
+- docs/plugins.html says suede-marketing bundles 57 skills; the manifest lists 62
++ true
