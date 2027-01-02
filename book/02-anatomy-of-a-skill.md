@@ -34,8 +34,8 @@ you.
 ## The description carries the routing burden
 
 The description is the only part of a skill that stays in the agent's context
-when the skill is not running. In this repo the 92 files total 1,106,201 bytes;
-the 92 descriptions together are 42,350. The agent holds the small number and
+when the skill is not running. In this repo the 92 files total 1,106,406 bytes;
+the 92 descriptions together are 42,360. The agent holds the small number and
 reaches for the large one only when a description matches.
 
 That makes the description a router, not a summary. It has to answer two

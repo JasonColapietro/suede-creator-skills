@@ -7,7 +7,7 @@ Release record for the `suede-viral-formats` skill. It tells a reviewer what the
 
 ## Description
 
-Use when asked \"what format should this post be\", \"give me a post people will save\", \"why does nobody share our posts\", or to turn one idea into a post for X, LinkedIn or Instagram.
+Use when asked \"what format should this post be\", \"give me a post people will save\", \"why does nobody share our posts\", or to turn one idea into a post for X, LinkedIn, Facebook or Instagram.
 
 Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.10; loads as an agent skill from this directory's [SKILL.md](./SKILL.md).
 
@@ -23,7 +23,7 @@ MIT ([LICENSE](../../LICENSE)). The pack's combined license expression is `MIT A
 
 Target users: developers and creators running the skill inside a coding agent session.
 
-Use when asked \"what format should this post be\", \"give me a post people will save\", \"why does nobody share our posts\", or to turn one idea into a post for X, LinkedIn or Instagram. Starts from why a reader would pass it on, picks one of twelve formats, checks that the material for it exists, and builds the text and the picture layout.
+Use when asked \"what format should this post be\", \"give me a post people will save\", \"why does nobody share our posts\", or to turn one idea into a post for X, LinkedIn, Facebook or Instagram. Starts from why a reader would pass it on, picks one of twelve formats, checks that the material for it exists, and builds the text and the picture layout.
 
 Out of scope — a content calendar, account audit or platform mix (use suede-social), writing a story (use suede-storytelling), a repeatable line of short videos (use suede-content-factory), paid ad variants (use suede-ad-creative), or drawing finished graphics (use suede-image).
 

@@ -1,0 +1,2 @@
++ node scripts/validate-skill-pack.mjs --strict
+Validated 92 skills against 92 catalog entries.
