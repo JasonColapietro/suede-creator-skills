@@ -102,8 +102,9 @@ export function pullToClose(sheet, handle, { onClose, onMove = () => {} }) {
   handle.addEventListener("pointermove", (event) => {
     if (event.pointerId !== drag?.id) return;
     if (!drag.on) {
-      if (Math.abs(event.clientY - drag.start) < 8) return;
-      drag.from = event.clientY;
+      const moved = event.clientY - drag.start;
+      if (Math.abs(moved) < 8) return;
+      drag.from += Math.sign(moved) * 8;
       take(event);
     }
     drag.y = event.clientY - drag.from;
