@@ -129,7 +129,7 @@ test("saved comparisons carry FAQ and ItemList markup and are linked from both s
 
 test("alternatives titles name the skill, not the product it is named after", () => {
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? (e.name === "alternatives" ? [path.join(d, e.name)] : walk(path.join(d, e.name))) : []));
-  const pages = walk(dir).filter((d) => !d.includes(`${path.sep}compare${path.sep}`));
+  const pages = walk(dir).filter((d) => !d.includes(`${path.sep}compare${path.sep}`) && !/name="robots" content="noindex, follow"/.test(fs.readFileSync(path.join(d, "index.html"), "utf8")));
   assert.ok(pages.length > 50);
   for (const d of pages) {
     const t = title(fs.readFileSync(path.join(d, "index.html"), "utf8"));

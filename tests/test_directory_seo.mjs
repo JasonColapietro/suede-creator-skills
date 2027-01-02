@@ -21,6 +21,7 @@ import "./test_workflow_builder.mjs";
 import "./test_workflow_builder_client.mjs";
 import "./test_directory_publishers.mjs";
 import "./test_directory_consolidation.mjs";
+import "./test_directory_alternatives_consolidation.mjs";
 import "./test_directory_ranking.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";

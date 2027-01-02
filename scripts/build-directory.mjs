@@ -562,9 +562,16 @@ const TASKS_PATH = "directory/for/";
 const TASK_CONFIG = loadTaskConfig(path.join(repoRoot, "directory", "task-pages.json"), new Set(categories.map((c) => c.slug)));
 const TASK_PLAN = planTasks(TASK_CONFIG, data.skills);
 const TASKS = TASK_PLAN.filter((t) => t.published);
-const ALTERNATIVES = planAlternatives(TASK_PLAN);
+const ALTERNATIVE_PLAN = planAlternatives(TASK_PLAN);
+// Retain reviewed indexable comparisons; new comparisons belong to the listing.
+const ALT_POLICY = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory/editorial/alternative-page-policy.json"), "utf8"));
+const STANDALONE_ALTS = new Set(ALT_POLICY.standalone);
+const RETIRED_ALTS = new Set(ALT_POLICY.retired);
+if (STANDALONE_ALTS.size !== ALT_POLICY.standalone.length || RETIRED_ALTS.size !== ALT_POLICY.retired.length ||
+    [...RETIRED_ALTS].some((id) => STANDALONE_ALTS.has(id))) throw new Error("alternative-page-policy: duplicate or conflicting IDs");
+const ALTERNATIVES = ALTERNATIVE_PLAN.filter((a) => STANDALONE_ALTS.has(a.s.id));
 for (const t of TASKS) if (t.rows.some(isFirstParty)) throw new Error(`task ${t.job.id}: a Suede skill reached a ranking`);
-for (const a of ALTERNATIVES) if (isFirstParty(a.s) || a.peers.some(isFirstParty)) throw new Error(`alternatives for ${a.s.id}: a Suede skill reached a ranking`);
+for (const a of ALTERNATIVE_PLAN) if (isFirstParty(a.s) || a.peers.some(isFirstParty)) throw new Error(`alternatives for ${a.s.id}: a Suede skill reached a ranking`);
 // One page per search intent: a task whose skills a topic page already lists
 // is consolidated into that topic (the `owner` field in task-pages.json; the
 // rule is TASK_OWNER_RULE in scripts/directory/task-pages.mjs). Its ranked
@@ -580,13 +587,15 @@ const taskPath = (t) => (taskOwner(t) ? `${TOPICS_PATH}${taskOwner(t).topic.id}/
 // A link to a task's shortlist: the task page, or the section on its owner.
 const taskHref = (here, t) => `${rel(here, taskPath(t))}${taskOwner(t) ? `#${SHORTLIST_ID}` : ""}`;
 const altPath = (s) => `${skillPath(s)}alternatives/`;
+const altHref = (here, s) => STANDALONE_ALTS.has(s.id)
+  ? rel(here, altPath(s)) : `${rel(here, skillPath(s))}#alternatives`;
 // The task pages whose table lists a skill, and the alternatives page for it.
 const tasksBySkill = new Map();
 for (const t of TASKS) for (const s of t.rows) tasksBySkill.set(s.id, [...(tasksBySkill.get(s.id) || []), t]);
-const altBySkill = new Map(ALTERNATIVES.map((a) => [a.s.id, a]));
+const altBySkill = new Map(ALTERNATIVE_PLAN.map((a) => [a.s.id, a]));
 // Two alternatives pages for skills that share a name lead with the owner.
 const altNameCount = new Map();
-for (const a of ALTERNATIVES) altNameCount.set(a.s.name.toLowerCase(), (altNameCount.get(a.s.name.toLowerCase()) || 0) + 1);
+for (const a of ALTERNATIVE_PLAN) altNameCount.set(a.s.name.toLowerCase(), (altNameCount.get(a.s.name.toLowerCase()) || 0) + 1);
 const altName = (s) => (altNameCount.get(s.name.toLowerCase()) > 1 ? `${displayName(s)} by ${s.owner}` : displayName(s));
 
 // ------------------------------------------------------------------ browse plan
@@ -1781,7 +1790,7 @@ function directorySummary(here, s) {
   const alt = altBySkill.get(s.id);
   const links = [
     tasks.length ? `<p class="also-ranked">Also ranked in: ${tasks.map((t) => `<a href="${taskHref(here, t)}">Best Claude Code skills for ${esc(t.job.topic)}</a>`).join(" &middot; ")}</p>` : "",
-    alt ? `<p><a href="${rel(here, altPath(s))}">Compare ${plural(alt.peers.length, "alternative")} to ${esc(displayName(s))}</a></p>` : "",
+    alt ? `<p><a href="${altHref(here, s)}">Compare ${plural(alt.peers.length, "alternative")} to ${esc(displayName(s))}</a></p>` : "",
     comparisonLinks(here, s),
   ].filter(Boolean).join("\n        ");
   return `      <section class="panel" id="summary" aria-labelledby="summary-title">
@@ -1943,7 +1952,7 @@ ${pointRows}
 ${strengthsPanel(s)}
 ${reviewsPanel(here, s)}
 ${skillFaq.html}
-${similarPanel(here, s)}
+${inlineAlternativePanel(here, s) ? inlineAlternativePanel(here, s) + "\n" : ""}${similarPanel(here, s)}
 ${guideLinksPanel(here, skillGuides(s), "Read next")}
 ${related.length ? `      <section class="panel" aria-labelledby="related-title">
         <h2 id="related-title">More ${esc(cat.short)} skills</h2>
@@ -2581,7 +2590,7 @@ ${faq.html}
 ${alts.length ? `      <section class="panel" aria-labelledby="alts-title">
         <h2 id="alts-title">Compare alternatives</h2>
         <div class="links">
-${alts.map((a) => `          <a class="link-row" href="${rel(here, altPath(a.s))}"><b>${esc(altName(a.s))} alternatives</b><span>${plural(a.peers.length, "similar skill")} from other publishers</span></a>`).join("\n")}
+${alts.map((a) => `          <a class="link-row" href="${altHref(here, a.s)}"><b>${esc(altName(a.s))} alternatives</b><span>${plural(a.peers.length, "similar skill")} from other publishers</span></a>`).join("\n")}
         </div>
       </section>` : ""}
 ${servicesCta("task", cats[0], here)}
@@ -2677,7 +2686,7 @@ function shortlistSection(here, k) {
 ${compareTable(here, k.rows, { id: "task-skills" })}
 ${alts.length ? `        <h3>Compare alternatives</h3>
         <div class="links">
-${alts.map((a) => `          <a class="link-row" href="${rel(here, altPath(a.s))}"><b>${esc(altName(a.s))} alternatives</b><span>${plural(a.peers.length, "similar skill")} from other publishers</span></a>`).join("\n")}
+${alts.map((a) => `          <a class="link-row" href="${altHref(here, a.s)}"><b>${esc(altName(a.s))} alternatives</b><span>${plural(a.peers.length, "similar skill")} from other publishers</span></a>`).join("\n")}
         </div>` : ""}
       </section>`;
 }
@@ -2798,6 +2807,48 @@ function altFaq(a) {
   ];
 }
 
+function inlineAlternativePanel(here, s) {
+  const a = altBySkill.get(s.id);
+  if (!a || STANDALONE_ALTS.has(s.id)) return "";
+  const name = altName(s);
+  const more = a.peers.map((o) => altBySkill.get(o.id)).filter(Boolean);
+  return `      <section class="panel" id="alternatives" aria-labelledby="compare-title">
+        <h2 id="compare-title">${esc(name)} and ${plural(a.peers.length, "alternative")}</h2>
+        <p>${esc(altDirectAnswer(a))}</p>
+        <p class="muted">Alternatives share ${esc(name)}'s category and task, come from other publishers and each have a full directory page. Ranked by Suede Skill Check score.</p>
+${compareTable(here, a.peers, { id: "alternatives-table", subject: s })}
+        <p><a href="${taskHref(here, a.task)}">Best Claude Code skills for ${esc(a.task.job.topic)}</a></p>
+${more.length ? `        <div class="links">
+${more.map((o) => `          <a class="link-row" href="${altHref(here, o.s)}"><b>${esc(altName(o.s))} alternatives</b><span>${plural(o.peers.length, "similar skill")}</span></a>`).join("\n")}
+        </div>` : ""}
+      </section>`;
+}
+
+// Static-host fallback for the permanent, host-scoped Vercel redirect.
+function renderAlternativeRedirect(a) {
+  const s = a.s;
+  const here = altPath(s);
+  const target = movedUrl(url(skillPath(s)));
+  files.set(`${here}index.html`, `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>${esc(displayName(s))} alternatives moved to the skill listing</title>
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="${target}">
+    <meta http-equiv="refresh" content="0; url=${target}#alternatives">
+  </head>
+  <body>
+    <main>
+      <h1>${esc(displayName(s))} alternatives</h1>
+      <p>The comparison is now part of the skill listing. <a href="${target}#alternatives">Compare alternatives and review the original skill</a>.</p>
+    </main>
+  </body>
+</html>
+`);
+}
+
 function renderAlternatives(a) {
   const s = a.s;
   const here = altPath(s);
@@ -2820,7 +2871,7 @@ ${faq.html}
         <div class="links">
           <a class="link-row" href="${rel(here, skillPath(s))}"><b>${esc(displayName(s))}</b><span>Install steps, score breakdown and README badge</span></a>
           <a class="link-row" href="${taskHref(here, a.task)}"><b>Best Claude Code skills for ${esc(a.task.job.topic)}</b><span>${plural(a.task.rows.length, "skill")} compared</span></a>
-${more.map((o) => `          <a class="link-row" href="${rel(here, altPath(o.s))}"><b>${esc(altName(o.s))} alternatives</b><span>${plural(o.peers.length, "similar skill")}</span></a>`).join("\n")}
+${more.map((o) => `          <a class="link-row" href="${altHref(here, o.s)}"><b>${esc(altName(o.s))} alternatives</b><span>${plural(o.peers.length, "similar skill")}</span></a>`).join("\n")}
         </div>
       </section>`;
   const title = altTitle(a);
@@ -3989,7 +4040,10 @@ function skillFaqItems(s) {
   ].filter(Boolean);
   const alt = altBySkill.get(s.id);
   const similar = similarSkills(s, 3);
-  if (!isFirstParty(s) && alt) faq.push([`What are alternatives to ${name}?`, `${listPhrase(alt.peers.slice(0, 3).map((o) => `${displayName(o)} from ${o.repo}`))} do similar work. Its alternatives page compares ${plural(alt.peers.length, "skill")} from other publishers.`]);
+  if (!isFirstParty(s) && alt) {
+    faq.push([`What are alternatives to ${name}?`, `${listPhrase(alt.peers.slice(0, 3).map((o) => `${displayName(o)} from ${o.repo}`))} do similar work. ${STANDALONE_ALTS.has(s.id) ? "Its alternatives page" : "The comparison on this page"} compares ${plural(alt.peers.length, "skill")} from other publishers.`]);
+    if (!STANDALONE_ALTS.has(s.id)) faq.push(...altFaq(alt));
+  }
   else if (!isFirstParty(s) && similar.length) faq.push([`What are alternatives to ${name}?`, `Skills that share its topics include ${listPhrase(similar.map((o) => `${displayName(o)} from ${o.repo}`))}.`]);
   return faq;
 }
@@ -4935,7 +4989,7 @@ ${relatedRows(here, list)}
   repoLink: (here, s) => { const r = repos.get(s.repo_slug); return r.hasPage ? `<a href="${rel(here, r.target)}">${esc(s.repo)}</a>` : `<a href="https://github.com/${esc(s.repo)}" target="_blank" rel="noopener">${esc(s.repo)}</a>`; },
   topicLinks: (here, s) => (TOPICS_BY_SKILL.get(s.id) || []).slice(0, 6).map((x) => `<a href="${rel(here, topicPath(x))}">${esc(x.topic.name)}</a>`).join(", "),
   topicRow: (here, topic) => { const x = TOPICS.find((y) => y.topic.id === topic.id); return x ? `<a class="link-row" href="${rel(here, topicPath(x))}"><b>${esc(x.topic.name)} skills</b><span>${plural(x.rows.length, "listed skill")}</span></a>` : ""; },
-  altLink: (here, s) => { const alt = altBySkill.get(s.id); return alt ? `<a class="link-row" href="${rel(here, altPath(s))}"><b>${esc(altName(s))} skill alternatives</b><span>${plural(alt.peers.length, "similar skill")}</span></a>` : ""; },
+  altLink: (here, s) => { const alt = altBySkill.get(s.id); return alt ? `<a class="link-row" href="${altHref(here, s)}"><b>${esc(altName(s))} skill alternatives</b><span>${plural(alt.peers.length, "similar skill")}</span></a>` : ""; },
   flagLabel: (f) => flagById.get(f).label,
   laneLabel: (id) => laneById.get(id).label,
   listPhrase, plural, longDate, publisherName, installCommand,
@@ -5580,6 +5634,7 @@ if (TASKS.length) {
   for (const t of TASKS) (taskOwner(t) ? renderTaskRedirect(t) : renderTask(t));
 }
 for (const a of ALTERNATIVES) renderAlternatives(a);
+for (const a of ALTERNATIVE_PLAN.filter((a) => RETIRED_ALTS.has(a.s.id))) renderAlternativeRedirect(a);
 if (TOPICS.length) renderTopicsHub();
 for (const t of TOPICS) renderTopic(t);
 renderPricingHub();
