@@ -7,9 +7,9 @@ Release record for the `suede-design` skill, following the NVIDIA skill-card tem
 
 ## Description
 
-Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; audit responsive viewports, debug UI motion or verify a visual build.
+Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, debug UI motion or verify a visual build.
 
-Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.8; loads as a Claude Code / Codex agent skill from this directory's [SKILL.md](./SKILL.md).
+Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.10; loads as a Claude Code / Codex agent skill from this directory's [SKILL.md](./SKILL.md).
 
 ## Owner
 
@@ -23,9 +23,9 @@ Pack license: MIT ([LICENSE](../../LICENSE)). This skill additionally bundles th
 
 Target users: developers and creators running the skill inside a Claude Code or Codex CLI session.
 
-Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; audit responsive viewports, debug UI motion or verify a visual build.
+Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, debug UI motion or verify a visual build.
 
-Out of scope — only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).
+Out of scope — cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).
 
 ## Deployment Geography
 
@@ -64,7 +64,7 @@ Structured Markdown returned in the agent's response, shaped by the output contr
 
 ## Skill Version
 
-0.20.8 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
+0.20.10 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
 
 ## Ethical Considerations
 

@@ -147,7 +147,9 @@
             "review this interface",
             "build this interface",
             "selected design",
-            "supplied screenshot"
+            "supplied screenshot",
+            "restyle",
+            "new look"
           ],
           "negative": [
             "grade this public page",
@@ -164,7 +166,9 @@
             "tokens",
             "hierarchy",
             "whole-flow review",
-            "UI diff"
+            "UI diff",
+            "restyle a dashboard",
+            "new look"
           ]
         },
         {
@@ -252,7 +256,10 @@
             "vibe-coded",
             "declutter",
             "left borders",
-            "nested modals"
+            "nested modals",
+            "cluttered dashboard",
+            "clean up this dashboard",
+            "without redesigning"
           ],
           "negative": [
             "whole-flow review",
@@ -260,12 +267,16 @@
             "component workbench",
             "stress fixtures",
             "explain this interface",
-            "design tokens"
+            "design tokens",
+            "restyle",
+            "new look"
           ],
           "metadataMustContain": [
             "unslop this UI",
             "looks AI-generated",
-            "nested modals"
+            "nested modals",
+            "cluttered dashboard",
+            "without redesigning"
           ]
         },
         {
@@ -453,6 +464,32 @@
             "suede-design",
             "suede-component-lab",
             "suede-interface-explain"
+          ]
+        },
+        {
+          "id": "unslop-ui-dashboard-positive",
+          "mode": "positive",
+          "prompt": "Clean up this dashboard without redesigning it. The cards, charts and tables are a mess, but every filter has to keep working.",
+          "expected": "suede-unslop-ui"
+        },
+        {
+          "id": "unslop-ui-dashboard-negative-design",
+          "mode": "negative",
+          "prompt": "Tidy our cluttered dashboard. Same brand, same features, same numbers.",
+          "expected": "suede-unslop-ui",
+          "forbidden": [
+            "suede-design",
+            "suede-component-lab",
+            "suede-design-guides"
+          ]
+        },
+        {
+          "id": "design-restyle-dashboard-negative-unslop",
+          "mode": "negative",
+          "prompt": "Restyle our cluttered dashboard to match this reference. We want a new look.",
+          "expected": "suede-design",
+          "forbidden": [
+            "suede-unslop-ui"
           ]
         },
         {

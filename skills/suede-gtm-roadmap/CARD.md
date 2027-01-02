@@ -9,7 +9,7 @@ Release record for the `suede-gtm-roadmap` skill. It tells a reviewer what the s
 
 Use when asked \"which channel should we add next\", \"should we start a podcast\" (or ads, or short videos), \"what order should we do our marketing in\", for a GTM roadmap or go-to-market sequence, or \"is this channel working well enough to add another\".
 
-Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.8; loads as an agent skill from this directory's [SKILL.md](./SKILL.md).
+Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.10; loads as an agent skill from this directory's [SKILL.md](./SKILL.md).
 
 ## Owner
 
@@ -62,7 +62,7 @@ Markdown analysis and recommendations returned in the agent's response. The skil
 
 ## Skill Version
 
-0.20.8 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
+0.20.10 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
 
 ## Ethical Considerations
 

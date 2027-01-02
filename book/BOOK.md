@@ -206,11 +206,11 @@ Tuesday afternoon as it does at midnight.
 ## Progressive disclosure, or why 87 skills fit
 
 Here is the objection that arrives immediately. The 87 `SKILL.md` files in this
-repo total 1,052,092 bytes. Loading all of them into every conversation would
+repo total 1,053,092 bytes. Loading all of them into every conversation would
 crowd out the thing you actually came to do.
 
 They are not all loaded. Only the frontmatter descriptions stay resident, and
-all 87 descriptions together come to 38,318 bytes. That is roughly a
+all 87 descriptions together come to 38,604 bytes. That is roughly a
 twenty-seventh of the corpus. The agent holds a catalog of what exists and reads
 a body only when a description matches the task in front of it.
 
@@ -342,8 +342,8 @@ you.
 ## The description carries the routing burden
 
 The description is the only part of a skill that stays in the agent's context
-when the skill is not running. In this repo the 87 files total 1,052,092 bytes;
-the 87 descriptions together are 38,318. The agent holds the small number and
+when the skill is not running. In this repo the 87 files total 1,053,092 bytes;
+the 87 descriptions together are 38,604. The agent holds the small number and
 reaches for the large one only when a description matches.
 
 That makes the description a router, not a summary. It has to answer two
@@ -3187,7 +3187,7 @@ match, and the page must list exactly these three.
 | `suede-component-lab` | You need a dev-only workbench importing real components with synthetic states, stress fixtures and live variants, isolated from production data and routes |
 | `suede-interface-explain` | You want to understand an existing interface mechanism through a read-only explanation tied to source locations and observed behavior |
 | `suede-design-guides` | A layout is cramped or misaligned and the project has no spacing, grid or breakpoint rules: pick one official guide, build to its numbers, measure the render |
-| `suede-unslop-ui` | A screen looks generated and you want the ten common tells found and fixed: decoration, filler text, needless badges, nested modals, layout shift and staged loading |
+| `suede-unslop-ui` | A screen looks generated and you want the ten common tells found and fixed: decoration, filler text, needless badges, nested modals, layout shift and staged loading. Also a cluttered dashboard that should keep its look, controls and figures |
 | `suede-animation-tools` | An interface needs motion and you want the smallest tool for each effect, with its license, download size and reduced-motion behavior checked |
 | `suede-copy` | You want the full writing lane: conversion and SEO copy, sections, email, microcopy, headlines, variants, persuasion, anti-slop gate, copy score |
 | `suede-ship-copy` | One high-stakes public surface has to be true, and you want research lenses, a claim audit, and a publish-readiness gate |
