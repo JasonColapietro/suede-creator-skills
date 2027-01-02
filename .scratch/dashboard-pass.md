@@ -12,16 +12,26 @@ suede-design.
 
 - Nothing functional goes without the user's yes: no route, menu item, filter,
   sort, page control, export, action, permission or metric. List it as a
-  suggested cut and leave it working.
-- No number changes and none is added. Display formatting may change. Values,
-  calculations, date ranges and sort results may not.
+  suggested cut and leave it working. Merging two copies of the same control is
+  the one exception (section 4).
+- No number changes and no new metric appears. Display formatting may change, and
+  a value that was only in a tooltip may move into view. Values, calculations,
+  date ranges and sort results may not change.
+
+**What to fix and what to report.** Fix what the screen shows wrongly: "NaN%", a
+missing value shown as 0, orders labeled in dollars. Report problems in the data,
+the calculations or the flow, and leave them.
+
+**No browser?** Work from the code and any screenshots. Count how many elements
+each style rule reaches, not how often a value is written. Run the old and new
+scripts side by side, against a stand-in page if they write straight to it, and
+compare every figure and sort. Tell the user that nobody has seen the result.
 
 ## 1. Before any edit
 
 **See the real screen.** Render it, or ask for a screenshot or recording.
 Without one you will tidy a dashboard you imagined. In a recording, ignore
-cursors, editor outlines and half-finished animation frames. If code is all you
-have, go on from the code and say the layout is unseen.
+cursors, editor outlines and half-finished animation frames.
 
 **Name its job.** In one or two sentences: who opens it, what they decide from
 it and what they do next. Then trace each number to its source, the calculation
@@ -38,6 +48,7 @@ product's files.
 | Numbers | Every metric, total and chart value with default filters, then again with one filter changed |
 | States | Loading, empty, no matches, error, no permission |
 | Memory | Filters kept in the address, saved views and preferences |
+| Hooks | Attributes and IDs that tests or scripts read, and the columns of each export |
 
 ## 2. Count the inconsistencies
 
@@ -63,12 +74,14 @@ Measure them. This snippet runs in the browser console and changes nothing:
 ```
 
 - Cut each list to the few values the project's tokens already define. With no
-  tokens, keep the value used most.
+  tokens, keep the value used most. A shape the brand uses everywhere, such as
+  pill buttons, isn't an inconsistency.
 - Fix the shared component or token that causes the difference, not each place
-  it shows.
-- Open the other screens that use that component. They must still look right. If
-  the shared fix would visibly change a screen the user didn't ask about, scope
-  it to this one and say so.
+  it shows. Two versions of one card or menu are worse than the fault, so let
+  the fix reach every screen that uses it.
+- Open those screens, check that they still look right, and name them in the
+  report. Ask first only when one of them would lose something or look clearly
+  different. Other faults on those screens are outside the request: list them.
 - A difference with a reason stays, such as a tight table beside a roomier form.
 
 ## 3. Line things up
@@ -76,24 +89,30 @@ Measure them. This snippet runs in the browser console and changes nothing:
 - The page heading, filters, cards, charts and tables share one left edge and one
   right edge. Inside a card, the title, value and chart controls share the inner
   one.
-- The content sets the number of columns. Let cards wrap at a sensible minimum
-  width; don't force three or four. No card should be left alone in a row or
-  stretched to fill one.
+- The content sets the number of columns; don't force three or four. When cards
+  wrap, avoid one left alone in the last row: five cards fit as five, or as
+  three and two. A phone can have one or two columns.
 - Cards in a row are the same height, with their values on one line.
-- No spacing rules in the project? Use suede-design-guides.
+- No spacing rules in the project? Use suede-design-guides if it is installed. If
+  not, pick one small set of steps, such as 4, 8, 16 and 24, and say so.
 
 ## 4. Menu and header
 
-- Group destinations by what people come to do. Keep every one, and keep who can
-  see it.
+- Keep every destination and who can see it. Group them by what people come to do
+  when there are too many to scan, roughly more than ten; a short menu in a
+  sensible order needs no headings.
 - Show clearly where the user is, in more than color, with `aria-current="page"`.
 - One main action per screen looks like the main action. The rest are quieter,
   still visible and still in reach.
+- On a phone the menu must not take width from the numbers. Put it above the
+  content or behind a labeled button.
 - A filter sits beside what it changes: page-wide filters under the heading, a
   chart's own controls in that chart's header.
 - Two controls that do the same thing can become one, after you check that they
-  really have the same scope. A date range for the page and one for a single
-  table are two filters.
+  really have the same scope. Say so in the report. A date range for the page and
+  one for a single table are two filters.
+- A selected switch, tab or sort looks selected. A disabled button looks
+  disabled.
 - Make a side panel collapsible only when it takes room from the main task, and
   keep a labeled way to bring it back.
 
@@ -101,14 +120,16 @@ Measure them. This snippet runs in the browser console and changes nothing:
 
 - Each card has a clear label and one prominent value with its unit. Nothing
   else is required.
-- Add a comparison, target or period only when the data already has it, and say
-  what it compares with. "+12%" alone is a question; "+12% vs last month" is an
-  answer. A period shared by every card is stated once, by the date control.
+- A comparison or target says what it compares with. "+12%" alone is a question;
+  "+12% vs previous 30 days" is an answer. If a card has none and the data could
+  supply one, suggest it; don't add it. The period the cards cover is stated once,
+  by the date control.
 - Related cards use the same order, sizes and number format.
 - Good and bad are not the same as up and down. Rising refunds are bad news.
   Color the meaning, and leave it neutral when you don't know.
 - Remove the sentence that restates the label, the decorative icon tile, the
-  sparkline nobody can read and the small cards inside a card.
+  sparkline nobody can read and the small cards inside a card. Keep a definition
+  people could get wrong, in a few words: "After refunds" under "Net sales".
 
 ## 6. Charts
 
@@ -125,12 +146,15 @@ Start from the question, then check that the data can answer it.
 - The title, axis, unit, legend, date range and tooltip all describe the metric
   that is selected. When the metric switches, all of them switch.
 - Bars start at zero. A line may start higher if its axis is labeled.
-- Missing data is a gap, not a zero and not a line drawn across. Mark a period
-  that isn't finished yet.
+- Missing data is a gap that says so, not a zero and not a line drawn across. A
+  month outside the chosen range isn't missing: leave it out, or mark it as
+  outside if tests or scripts read its element. Mark periods the range or today's date cuts short.
 - A series keeps its color in every chart and can be told apart without color.
   With four or fewer, label the lines directly.
-- A chart too small for readable labels becomes a number or a table.
-- Remove 3D, gradient fills, heavy gridlines and a value on every point.
+- Draw the chart to the width it has. A picture scaled down to a phone shrinks its
+  labels too. If they still can't be read, use a number or a table.
+- Remove 3D, gradient fills, heavy gridlines and a value on every point of a time
+  chart. Amounts beside sorted bars are useful and can replace the axis.
 - Changing the chart type is fine when the data and the question stay the same.
   Say that you did it.
 - Never invent, smooth or extend points to fill space.
@@ -143,21 +167,27 @@ Start from the question, then check that the data can answer it.
 - Format where the value is shown. Sorting, totals and exports keep using the raw
   value: text sorts "$1,200" before "$90".
 - Don't round away a difference people act on.
-- The column that names the row is the strongest. IDs and other details are
-  quieter, not gone.
-- Write the status in words, and save badges for exceptions (rule 6).
+- The column people look a row up by is the strongest, such as the customer or the
+  order number. Other details are quieter, not gone.
+- Write the status in words, and save badges for exceptions (rule 6). When it
+  isn't clear which statuses need attention, choose and say which.
 - Zero, missing and not applicable look different: "0", "–" and "Not set", for
   example.
 - Row actions share one column. Keep a destructive one apart from the one people
   use most.
 - On a phone, either stack each row with its labels or let the table scroll
-  inside its own box with the naming column pinned. Never drop a column silently.
+  inside its own box with that column pinned and a visible sign, such as a cut-off
+  column or a soft edge, that there is more to the side. Never drop a column
+  silently.
+- A pinned first cell traps the stretched link from rule 8. Put a real link or
+  button in that cell, and let a click elsewhere on the row open it too, except on
+  another control or while text is being selected.
 
 ## 8. Icons and color
 
-- One existing icon library, one size and one line weight for each role. An icon
-  next to a word that already says it can go. An icon that stands alone needs an
-  accessible name.
+- One existing icon library, one size and one line weight for each role. Emoji used
+  as icons go. So can an icon beside a word that already says it. An icon that
+  stands alone needs an accessible name.
 - Color is for state, change and the selected series. If every card has its own
   accent, none of them means anything.
 - Each section has one thing that stands out.
@@ -167,8 +197,9 @@ Start from the question, then check that the data can answer it.
 Use test data outside the product's files, then take it out. Try the longest
 real label, 1,234,567.89, a negative, a zero, a missing value, one row, no rows
 and a full page of rows. Look at desktop, tablet and phone widths and at 200%
-zoom. The page never scrolls sideways, and no control is cut off. For a full set
-of component states, use suede-component-lab.
+zoom. The page never scrolls sideways, and no control is cut off outside a table
+that scrolls in its own box. For a full set of component states, use
+suede-component-lab.
 
 ## 10. Prove nothing was lost
 
@@ -182,8 +213,9 @@ of component states, use suede-component-lab.
 5. Take the before and after pictures at the same width, in the same state, with
    the same data.
 
-In the report, give the result of the number check, the suggested cuts and
-anything you could not see or run.
+Report in this order and leave out what is empty: what changed, the number check,
+controls merged and chart types changed, other screens affected, problems found
+and left alone, suggested cuts, what you could not see or run.
 
 ## Looks wrong, may be right
 
