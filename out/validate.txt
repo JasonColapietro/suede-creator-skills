@@ -1,0 +1,5 @@
++ node scripts/generate-sitemap.mjs
+Wrote docs/sitemap.xml with 138 URLs.
+Wrote docs/directory-sitemap.xml with 2097 URLs.
++ node scripts/validate-skill-pack.mjs --strict
+Validated 99 skills against 99 catalog entries.

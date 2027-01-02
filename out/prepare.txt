@@ -1,0 +1,60 @@
+> node scripts/build-shiplog.mjs
+
+Ship-log stamp already current: Prepared Jan 2 · base 534855e.
+Verified membership, counts and install commands for 12 MCP profiles.
+Changelog ok | main 1055, advertised 1055, prepared base lag 0, pending 5, worst 5/40.
+Plugin version 0.20.11 advances 0.20.10 at 74a063fa7f.
+
+> suede-creator-skills@0.20.11 sync:collectors
+> node scripts/sync-collectors.mjs
+
+Motion QA copies already current.
+Motion defaults copies already current.
+CSS reader copies already current.
+Collector copies already current.
+Layout systems copies already current.
+
+> suede-creator-skills@0.20.11 build:lines
+> node scripts/build-skill-lines.mjs
+
+99 skill lines in place
+
+> suede-creator-skills@0.20.11 build:cards
+> node scripts/build-skill-cards.mjs
+
+skill cards built — 99 cards + index at release 0.20.11
+
+> suede-creator-skills@0.20.11 build:skills-sh
+> node scripts/build-skills-sh-json.mjs
+
+skills.sh.json written — 14 groupings covering 99 skills.
+
+> suede-creator-skills@0.20.11 build:related
+> node scripts/build-related-skills.mjs
+
+Wrote related sections on 0 of 99 pages.
+Synchronized first-party public identities (0 files updated).
+Wrote docs/marketing.html.
+
+> suede-creator-skills@0.20.11 fix:counts
+> node scripts/validate-skill-pack.mjs --fix
+
+Failures:
+- Book PDF input digest is stale; run `node scripts/build-book-pdf.mjs`
+- docs/sitemap.xml is out of date — run `node scripts/generate-sitemap.mjs` and commit the result
+
+> suede-creator-skills@0.20.11 build:book
+> node scripts/build-book.mjs && node scripts/build-book-pdf.mjs && node scripts/build-book-site.mjs
+
+book/BOOK.md written — 17 files, 30,517 words
+docs/book/s-tier.pdf written — 843 KB, 30,501 words.
+docs/book written — 18 pages (18 changed), 30,501 words.
+Wrote docs/bench/index.html: 134 ranked skills from 15 publishers, 16 Suede reference skills.
+Wrote docs/sitemap.xml with 138 URLs.
+Wrote docs/directory-sitemap.xml with 2097 URLs.
+
+> suede-creator-skills@0.20.11 build:listings
+> node scripts/build-listings.mjs
+
+Listings written: 36 listings, 15 featured (no changes).
+Validated 99 skills against 99 catalog entries.
