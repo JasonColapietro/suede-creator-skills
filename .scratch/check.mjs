@@ -17,7 +17,7 @@ const shown = async id => (await p.locator(`[data-testid="${id}"]`).first().inne
 const seen = {};
 async function cards(tag, f) { const { s } = await raw(f); for (const k of ['gross', 'net', 'refundRate', 'orders', 'fax']) { const t = await shown(k), v = k === 'refundRate' ? (s[k] ?? NaN) * 100 : s[k]; seen[`${tag} ${k}`] = t; ok(`${tag}: ${k}`, s[k] === null ? !/NaN/.test(t) : close(t, v), `${t} vs ${v}`); } }
 const ids = () => p.locator('[data-testid="orders"] [data-id]').evaluateAll(x => x.map(e => e.dataset.id));
-async function allIds() { const a = [...await ids()]; for (let i = 0; i < 10; i++) { const n = p.locator('[data-page="1"]'); if (!await n.count() || await n.isDisabled()) break; await n.click(); a.push(...await ids()); } return a; }
+async function allIds() { for (let i = 0; i < 10; i++) { const b = p.locator('[data-page="-1"]'); if (!await b.count() || await b.isDisabled()) break; await b.click(); } const a = [...await ids()]; for (let i = 0; i < 10; i++) { const n = p.locator('[data-page="1"]'); if (!await n.count() || await n.isDisabled()) break; await n.click(); a.push(...await ids()); } return a; }
 await p.goto(base + 'index.html'); await cards('all', {});
 const full = await allIds(); ok('paging reaches all 43 orders', new Set(full).size === 43, full.length);
 // row values
