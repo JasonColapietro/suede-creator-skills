@@ -1,0 +1,277 @@
+[
+ {
+  "engine": "firefox",
+  "test": "sheet: slow short pull returns",
+  "pass": false,
+  "got": {
+   "held": 50,
+   "end": 0,
+   "closed": false
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "sheet: quick flick closes",
+  "pass": false,
+  "got": {
+   "end": 400,
+   "closed": false
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "sheet: far then back returns",
+  "pass": false,
+  "got": {
+   "end": 0,
+   "closed": false
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "sheet: far, rest, release goes by distance",
+  "pass": false,
+  "got": {
+   "far": false,
+   "near": false
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "sheet: caught mid-move doesn't jump",
+  "pass": false,
+  "got": {
+   "before": 29.657899856567383,
+   "after": 29.657899856567383,
+   "held": 0.5161120295524597
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "sheet: pulls past the top with resistance",
+  "pass": true,
+  "got": -37.5
+ },
+ {
+  "engine": "firefox",
+  "test": "undefined variable turns it off, fallback works",
+  "pass": true,
+  "got": [
+   "0s",
+   "0.2s"
+  ]
+ },
+ {
+  "engine": "firefox",
+  "test": "closed menu: focus at once, clicks pass, fade shows, then gone",
+  "pass": false,
+  "got": {
+   "focusAtOnce": "",
+   "under": "page",
+   "midOpacity": 0.426559,
+   "midVisible": "visible",
+   "endVisible": "hidden",
+   "childLater": "visible",
+   "childEnd": "hidden"
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "child with transition: all outlives its parent",
+  "pass": true,
+  "got": {
+   "focusAtOnce": "",
+   "under": "page",
+   "midOpacity": 0.426559,
+   "midVisible": "visible",
+   "endVisible": "hidden",
+   "childLater": "visible",
+   "childEnd": "hidden"
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "fixed child: which parents unfix it",
+  "pass": true,
+  "got": {
+   "moved": [
+    "translateY0",
+    "translate",
+    "scale",
+    "rotate",
+    "filter",
+    "backdrop",
+    "perspective",
+    "containLayout",
+    "containPaint",
+    "willChange",
+    "forwardsNone",
+    "bothFromOnly"
+   ],
+   "stayed": [
+    "plain",
+    "backwards"
+   ]
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "showModal dialog escapes a transformed parent",
+  "pass": true,
+  "got": 10
+ },
+ {
+  "engine": "firefox",
+  "test": "turned-around transition is shorter, and its end event fires on release",
+  "pass": true,
+  "got": 320
+ },
+ {
+  "engine": "firefox",
+  "test": "keyframes jump when reversed",
+  "pass": true,
+  "got": [
+   30,
+   108
+  ]
+ },
+ {
+  "engine": "firefox",
+  "test": "transform does nothing on an inline span",
+  "pass": true,
+  "got": [
+   8,
+   58
+  ]
+ },
+ {
+  "engine": "firefox",
+  "test": "starting-style fades a new element in",
+  "pass": true,
+  "got": [
+   0.316139,
+   1
+  ]
+ },
+ {
+  "engine": "firefox",
+  "test": "reduced-motion block wins",
+  "pass": true,
+  "got": [
+   "none",
+   0
+  ]
+ },
+ {
+  "engine": "firefox",
+  "test": "intro sequence",
+  "pass": true,
+  "got": {
+   "d": [
+    0,
+    90,
+    160,
+    210,
+    210
+   ],
+   "end": [
+    "1none",
+    "1none",
+    "1none",
+    "1none",
+    "1none"
+   ]
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "measuring snippet reads a part",
+  "pass": true,
+  "got": {
+   "size": "342 x 60",
+   "text": "15px / normal, weight 400",
+   "padding": "20px",
+   "gap": "normal",
+   "corners": "12px",
+   "border": "1px rgb(255, 0, 0)",
+   "shadow": "none",
+   "background": "rgb(255, 255, 255)",
+   "transition": "all 0s ease"
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "movement snippet lists what ran",
+  "pass": true,
+  "got": {
+   "part": "div[menu]",
+   "what": "opacity",
+   "ms": 180,
+   "delay": 0,
+   "easing": "linear"
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "phone sample before and after",
+  "pass": false,
+  "got": {
+   "before": {
+    "coarse": false,
+    "hover": false,
+    "field": "14px",
+    "iconHit": false,
+    "select": "auto",
+    "rowScrolls": false,
+    "card": 240,
+    "wide": true
+   },
+   "after": {
+    "coarse": false,
+    "hover": false,
+    "field": "14px",
+    "iconHit": true,
+    "select": "auto",
+    "rowScrolls": true,
+    "card": 240,
+    "wide": true,
+    "payShown": true
+   }
+  }
+ },
+ {
+  "engine": "firefox",
+  "test": "keyboard bar script",
+  "pass": true,
+  "got": [
+   "0px",
+   "300px",
+   []
+  ]
+ },
+ {
+  "engine": "firefox",
+  "test": "motion sample before and after",
+  "pass": true,
+  "got": {
+   "before": {
+    "help": -400,
+    "twoPresses": true,
+    "tabGoesTo": "Profile",
+    "toasts": 3,
+    "behind": "dialog",
+    "held": true,
+    "at75ms": 0.08
+   },
+   "after": {
+    "help": 0,
+    "twoPresses": false,
+    "tabGoesTo": "Save",
+    "toasts": 1,
+    "behind": "save",
+    "held": true,
+    "at75ms": 0.98
+   }
+  }
+ }
+]

@@ -1,0 +1,22 @@
+FAIL webkit sheet: slow short pull returns {"held":50,"end":0,"closed":false}
+FAIL webkit sheet: quick flick closes {"end":400,"closed":false}
+FAIL webkit sheet: far then back returns {"end":0,"closed":false}
+FAIL webkit sheet: far, rest, release goes by distance {"far":false,"near":false}
+FAIL webkit sheet: caught mid-move doesn't jump {"before":29.980854,"after":28.592464,"held":0.416626}
+ok   webkit sheet: pulls past the top with resistance -37.5
+ok   webkit undefined variable turns it off, fallback works ["0s","0.2s"]
+FAIL webkit closed menu: focus at once, clicks pass, fade shows, then gone {"focusAtOnce":"","under":"page","midOpacity":1,"midVisible":"visible","endVisible":"hidden","childLater":"visible","childEnd":"hidden"}
+ok   webkit child with transition: all outlives its parent {"focusAtOnce":"","under":"page","midOpacity":1,"midVisible":"visible","endVisible":"hidden","childLater":"visible","childEnd":"hidden"}
+ok   webkit fixed child: which parents unfix it {"moved":["translateY0","translate","scale","rotate","filter","backdrop","perspective","containLayout","containPaint","willChange","forwardsNone","bothFromOnly"],"stayed":["plain","backwards"]}
+ok   webkit showModal dialog escapes a transformed parent 10
+ok   webkit turned-around transition is shorter, and its end event fires on release 311
+ok   webkit keyframes jump when reversed [33,105]
+ok   webkit transform does nothing on an inline span [8,58]
+ok   webkit starting-style fades a new element in [0.654929,1]
+ok   webkit reduced-motion block wins ["none",0]
+ok   webkit intro sequence {"d":[0,90,160,210,210],"end":["1none","1none","1none","1none","1none"]}
+ok   webkit measuring snippet reads a part {"size":"342 x 60","text":"15px / normal, weight 400","padding":"20px","gap":"normal","corners":"12px","border":"1px rgb(255, 0, 0)","shadow":"none","background":"rgb(255, 255, 255)","transition":"all 0s ease"}
+ok   webkit movement snippet lists what ran {"part":"div[menu]","what":"opacity","ms":180,"delay":0,"easing":"linear"}
+FAIL webkit phone sample before and after {"before":{"coarse":true,"hover":false,"field":"14px","iconHit":false,"select":"text","rowScrolls":false,"card":240,"wide":true},"after":{"coarse":true,"hover":false,"field":"16px","iconHit":true,"select":"text","rowScrolls":true,"card":240,"wide":true,"payShown":true}}
+ok   webkit keyboard bar script ["0px","300px",[]]
+ok   webkit motion sample before and after {"before":{"help":-400,"twoPresses":true,"tabGoesTo":"Profile","toasts":3,"behind":"dialog","held":true,"at75ms":0.08},"after":{"help":0,"twoPresses":false,"tabGoesTo":"Save","toasts":1,"behind":"save","held":true,"at75ms":0.99}}

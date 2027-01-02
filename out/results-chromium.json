@@ -1,0 +1,312 @@
+[
+ {
+  "engine": "chromium",
+  "test": "sheet: slow short pull returns",
+  "pass": false,
+  "got": {
+   "held": 50,
+   "end": 0,
+   "closed": false
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "sheet: quick flick closes",
+  "pass": false,
+  "got": {
+   "end": 400,
+   "closed": false
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "sheet: far then back returns",
+  "pass": false,
+  "got": {
+   "end": 0,
+   "closed": false
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "sheet: far, rest, release goes by distance",
+  "pass": false,
+  "got": {
+   "far": false,
+   "near": false
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "sheet: caught mid-move doesn't jump",
+  "pass": false,
+  "got": {
+   "before": 26.8197,
+   "after": 26.8197,
+   "held": 0.422765
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "sheet: pulls past the top with resistance",
+  "pass": true,
+  "got": -37.5
+ },
+ {
+  "engine": "chromium",
+  "test": "sheet: touch slow, second finger, cancel, flick",
+  "pass": false,
+  "got": {
+   "slow": {
+    "y": 0,
+    "closed": false
+   },
+   "second": 0,
+   "cancelled": {
+    "y": 0,
+    "closed": false
+   },
+   "flick": {
+    "y": 0,
+    "closed": false
+   }
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "undefined variable turns it off, fallback works",
+  "pass": true,
+  "got": [
+   "0s",
+   "0.2s"
+  ]
+ },
+ {
+  "engine": "chromium",
+  "test": "closed menu: focus at once, clicks pass, fade shows, then gone",
+  "pass": false,
+  "got": {
+   "focusAtOnce": "",
+   "under": "page",
+   "midOpacity": 0.424304,
+   "midVisible": "visible",
+   "endVisible": "hidden",
+   "childLater": "visible",
+   "childEnd": "hidden"
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "child with transition: all outlives its parent",
+  "pass": true,
+  "got": {
+   "focusAtOnce": "",
+   "under": "page",
+   "midOpacity": 0.424304,
+   "midVisible": "visible",
+   "endVisible": "hidden",
+   "childLater": "visible",
+   "childEnd": "hidden"
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "fixed child: which parents unfix it",
+  "pass": true,
+  "got": {
+   "moved": [
+    "translateY0",
+    "translate",
+    "scale",
+    "rotate",
+    "filter",
+    "backdrop",
+    "perspective",
+    "containLayout",
+    "containPaint",
+    "willChange",
+    "forwardsNone",
+    "bothFromOnly"
+   ],
+   "stayed": [
+    "plain",
+    "backwards"
+   ]
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "showModal dialog escapes a transformed parent",
+  "pass": true,
+  "got": 10
+ },
+ {
+  "engine": "chromium",
+  "test": "turned-around transition is shorter, and its end event fires on release",
+  "pass": true,
+  "got": 295
+ },
+ {
+  "engine": "chromium",
+  "test": "keyframes jump when reversed",
+  "pass": true,
+  "got": [
+   30,
+   108
+  ]
+ },
+ {
+  "engine": "chromium",
+  "test": "transform does nothing on an inline span",
+  "pass": true,
+  "got": [
+   8,
+   58
+  ]
+ },
+ {
+  "engine": "chromium",
+  "test": "starting-style fades a new element in",
+  "pass": true,
+  "got": [
+   0.314959,
+   1
+  ]
+ },
+ {
+  "engine": "chromium",
+  "test": "reduced-motion block wins",
+  "pass": true,
+  "got": [
+   "none",
+   0
+  ]
+ },
+ {
+  "engine": "chromium",
+  "test": "intro sequence",
+  "pass": true,
+  "got": {
+   "d": [
+    0,
+    90,
+    160,
+    210,
+    210
+   ],
+   "end": [
+    "1none",
+    "1none",
+    "1none",
+    "1none",
+    "1none"
+   ]
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "measuring snippet reads a part",
+  "pass": true,
+  "got": {
+   "size": "342 x 59",
+   "text": "15px / normal, weight 400",
+   "padding": "20px",
+   "gap": "normal",
+   "corners": "12px",
+   "border": "1px rgb(255, 0, 0)",
+   "shadow": "none",
+   "background": "rgb(255, 255, 255)",
+   "transition": "all 0s ease"
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "movement snippet lists what ran",
+  "pass": true,
+  "got": {
+   "part": "div[menu]",
+   "what": "opacity",
+   "ms": 180,
+   "delay": 0,
+   "easing": "linear"
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "shift recorder names what moved",
+  "pass": true,
+  "got": [
+   {
+    "at": 709,
+    "score": 0.0002,
+    "afterPress": false,
+    "moved": "button#pay.big",
+    "by": "0, 120",
+    "size": "39x21 to 39x21"
+   }
+  ]
+ },
+ {
+  "engine": "chromium",
+  "test": "phone sample before and after",
+  "pass": true,
+  "got": {
+   "before": {
+    "coarse": true,
+    "hover": false,
+    "field": "14px",
+    "iconHit": false,
+    "select": "none",
+    "rowScrolls": false,
+    "card": 240,
+    "wide": true
+   },
+   "after": {
+    "coarse": true,
+    "hover": false,
+    "field": "16px",
+    "iconHit": true,
+    "select": "auto",
+    "rowScrolls": true,
+    "card": 240,
+    "wide": true,
+    "payShown": true
+   }
+  }
+ },
+ {
+  "engine": "chromium",
+  "test": "keyboard bar script",
+  "pass": true,
+  "got": [
+   "0px",
+   "300px",
+   []
+  ]
+ },
+ {
+  "engine": "chromium",
+  "test": "motion sample before and after",
+  "pass": true,
+  "got": {
+   "before": {
+    "help": -400,
+    "twoPresses": true,
+    "tabGoesTo": "Profile",
+    "toasts": 3,
+    "behind": "dialog",
+    "held": true,
+    "at75ms": 0.05
+   },
+   "after": {
+    "help": 0,
+    "twoPresses": false,
+    "tabGoesTo": "Save",
+    "toasts": 1,
+    "behind": "save",
+    "held": true,
+    "at75ms": 0.93
+   }
+  }
+ }
+]
