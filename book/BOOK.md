@@ -63,7 +63,7 @@ the operating rules the book keeps returning to, collected in one page.
 
 **Progressive disclosure.** An agent reads every skill's description and almost
 none of their bodies. The description is the router. The body is the payload,
-loaded only on a match. This is why a pack can grow to ninety-two skills
+loaded only on a match. This is why a pack can grow to ninety-nine skills
 without drowning the context window, and why a badly written description is a
 broken feature rather than a cosmetic one.
 
@@ -178,7 +178,7 @@ not reusable across a hundred tasks.
 Mechanically, a skill is boring, which is the best thing about it.
 
 It is a folder with a `SKILL.md` file inside. In this repo they live at
-`skills/<name>/SKILL.md`, 92 of them, under documented open-source licenses. The file opens with YAML
+`skills/<name>/SKILL.md`, 99 of them, under documented open-source licenses. The file opens with YAML
 frontmatter carrying a `name` and a `description`. Everything after the closing
 `---` is the body: the procedure the agent reads when the skill fires.
 
@@ -203,22 +203,22 @@ phrases with replacements, ten formulaic structures with their fixes, and a
 is clever. All of it is written down, which means it runs the same way on a
 Tuesday afternoon as it does at midnight.
 
-## Progressive disclosure, or why 92 skills fit
+## Progressive disclosure, or why 99 skills fit
 
-Here is the objection that arrives immediately. The 92 `SKILL.md` files in this
-repo total 1,106,406 bytes. Loading all of them into every conversation would
+Here is the objection that arrives immediately. The 99 `SKILL.md` files in this
+repo total 1,155,272 bytes. Loading all of them into every conversation would
 crowd out the thing you actually came to do.
 
 They are not all loaded. Only the frontmatter descriptions stay resident, and
-all 92 descriptions together come to 42,360 bytes. That is roughly a
-twenty-sixth of the corpus. The agent holds a catalog of what exists and reads
+all 99 descriptions together come to 47,871 bytes. That is roughly a
+twenty-fourth of the corpus. The agent holds a catalog of what exists and reads
 a body only when a description matches the task in front of it.
 
 This is progressive disclosure, and it changes what a description is for. The
 description is not marketing copy for the skill. It is the router. It carries
 the entire burden of deciding whether 400 lines of procedure load or stay on
 disk. Chapter 2 takes that apart in detail, including the `NOT FOR:` convention
-that 92 of the 92 descriptions in this repo use to push work toward a better
+that 99 of the 99 descriptions in this repo use to push work toward a better
 match.
 
 The consequence for you is direct: a skill you install and never trigger costs
@@ -327,8 +327,8 @@ description: "Suede code review and A-F ship grade for a diff, PR, branch, or co
 ---
 ```
 
-Across all 92 skills, the frontmatter carries `name` 92 times and `description`
-92 times. Ninety-two of them add a `metadata` block with a version string, a
+Across all 99 skills, the frontmatter carries `name` 99 times and `description`
+99 times. Ninety-nine of them add a `metadata` block with a version string, a
 convention the marketing and growth skills brought with them. Nothing else appears. The schema is small on
 purpose, because everything the frontmatter does happens before the body is
 read.
@@ -342,8 +342,8 @@ you.
 ## The description carries the routing burden
 
 The description is the only part of a skill that stays in the agent's context
-when the skill is not running. In this repo the 92 files total 1,106,406 bytes;
-the 92 descriptions together are 42,360. The agent holds the small number and
+when the skill is not running. In this repo the 99 files total 1,155,272 bytes;
+the 99 descriptions together are 47,871. The agent holds the small number and
 reaches for the large one only when a description matches.
 
 That makes the description a router, not a summary. It has to answer two
@@ -382,7 +382,7 @@ actually types ("strip AI tells", "deslop"), and then the boundary.
 
 ## The `NOT FOR:` convention
 
-Ninety-two of the 92 descriptions in this repo end with a `NOT FOR:` clause,
+Ninety-nine of the 99 descriptions in this repo end with a `NOT FOR:` clause,
 and it is the highest-leverage sentence in the file. That count is measured,
 not asserted: the validator checks this sentence against the files on every run.
 
@@ -739,7 +739,7 @@ demonstrates itself by finding a real bug in the pack's release gate.
 
 ## A pack is a namespace
 
-Ten skills have forty-five possible pairwise collisions. Ninety-two have more
+Ten skills have forty-five possible pairwise collisions. Ninety-nine have more
 than two thousand six hundred. You cannot write your way out of that with better
 positive descriptions, because none of the descriptions are inaccurate. They are
 all true. Truth about what a skill does says nothing about whether it should
@@ -3052,7 +3052,7 @@ before this is rehearsal with a friendly judge.
 Things not to do in ninety days, each of which will eat the whole quarter if you
 let it.
 
-1. **Do not read all 92 skills.** You will use eight. Find those eight by
+1. **Do not read all 99 skills.** You will use eight. Find those eight by
    working, not by studying the catalog.
 2. **Do not build a personal framework in month one.** You have not earned the
    opinions yet. Frameworks written before the practice encode your current
@@ -3152,6 +3152,7 @@ describing the work in the words its description was written to catch.
 |---|---|
 | `suede-graph-flo-xr` | A multi-file repo change needs competing plans searched, scored, pruned, refuted, improved, and aggregated before only one selected plan mutates; light/standard/deep stop at 55/110/200 calls and production stays read-only |
 | `suede-upskill` | Find repeated agent corrections in one project and rank skills, hooks or tests that could prevent them |
+| `suede-find-me-a-prompt` | You have a project and time, and want the prompt that suits it today, with proof |
 | `suede-pack-ship` | Rebuild a Suede skill change, verify the directory inventory and check the current site design |
 | `suede-workflow-skills` | You want the umbrella that loads the pack, or you are stalled and want one scored next move with a runnable prompt, not a menu |
 
@@ -3189,6 +3190,12 @@ match, and the page must list exactly these three.
 | `suede-design-guides` | A layout is cramped or misaligned and the project has no spacing, grid or breakpoint rules: pick one official guide, build to its numbers, measure the render |
 | `suede-unslop-ui` | A screen looks generated and you want the ten common tells found and fixed: decoration, filler text, needless badges, nested modals, layout shift and staged loading. Also a cluttered dashboard that should keep its look, controls and figures |
 | `suede-animation-tools` | An interface needs motion and you want the smallest tool for each effect, with its license, download size and reduced-motion behavior checked |
+| `suede-phone-fixes` | A site looks fine on a computer and feels wrong on a phone: stuck hover, a page that jumps into fields, a button behind the keyboard |
+| `suede-improve-animations` | Motion that is already there feels slow, janky or too much, or it swallows clicks |
+| `suede-animation-vocabulary` | You can picture a movement and don't know its name, and you need the words to ask for it |
+| `suede-ui-research` | You are about to build a screen and want to know how real products solved it, with sources |
+| `suede-pick-a-ui-library` | You need toasts, a table, a chart or a date picker, or want to know whether a package is still maintained |
+| `suede-learn-my-taste` | You keep correcting the same design choices and want them saved as rules that you picked |
 | `suede-copy` | You want the full writing lane: conversion and SEO copy, sections, email, microcopy, headlines, variants, persuasion, anti-slop gate, copy score |
 | `suede-ship-copy` | One high-stakes public surface has to be true, and you want research lenses, a claim audit, and a publish-readiness gate |
 | `suede-deslop` | Prose is finished and about to go public, and it still sounds generated |
