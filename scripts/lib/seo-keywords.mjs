@@ -608,6 +608,7 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-camera-tricks.html": [
+    "camera tricks",
     "AI camera prompts",
     "AI video camera angles",
     "camera angle prompts",
@@ -617,6 +618,7 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-storytelling.html": [
+    "storytelling",
     "business storytelling",
     "founder story",
     "case study writing",
@@ -626,12 +628,12 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-viral-formats.html": [
+    "viral formats",
     "viral post formats",
     "social media post formats",
     "shareable post ideas",
     "post format ideas",
     "carousel ideas",
-    "posts people save",
     "Suede Skills",
   ],
   "skills/suede-content-factory.html": [
@@ -644,6 +646,7 @@ export const SEO_KEYWORDS = {
     "Suede Skills",
   ],
   "skills/suede-ugc.html": [
+    "UGC",
     "social media guide template",
     "carousel template",
     "swipe pages",

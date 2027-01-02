@@ -1,6 +1,6 @@
 ---
 name: suede-viral-formats
-description: "Use when asked \"what format should this post be\", \"give me a post people will save\", \"why does nobody share our posts\", or to turn one idea into a post for X, LinkedIn or Instagram. Starts from why a reader would pass it on, picks one of twelve formats, checks that the material for it exists, and builds the text and the picture layout. NOT FOR: a content calendar, account audit or platform mix (use suede-social), writing a story (use suede-storytelling), a repeatable line of short videos (use suede-content-factory), paid ad variants (use suede-ad-creative), or drawing finished graphics (use suede-image)."
+description: "Use when asked \"what format should this post be\", \"give me a post people will save\", \"why does nobody share our posts\", or to turn one idea into a post for X, LinkedIn, Facebook or Instagram. Starts from why a reader would pass it on, picks one of twelve formats, checks that the material for it exists, and builds the text and the picture layout. NOT FOR: a content calendar, account audit or platform mix (use suede-social), writing a story (use suede-storytelling), a repeatable line of short videos (use suede-content-factory), paid ad variants (use suede-ad-creative), or drawing finished graphics (use suede-image)."
 metadata:
   display-name: "Suede Viral Formats Skills"
 ---

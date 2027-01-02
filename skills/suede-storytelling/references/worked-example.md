@@ -14,26 +14,29 @@ table, one cause: there are no facts in it. So ask for them.
 
 ```
 WHO        the owner, who bakes and takes the orders
-WANTED     64 pies out by the morning of December 23
+WANTED     64 Christmas pies out by the morning of December 23
 IN THE WAY the oven died on December 20; repair quote $1,900; $312 in the bank
 TRIED      started phoning customers to cancel; got through two
-TURN       Rosa, who runs the diner across the street, was buying bread, heard the
-           second call and put her keys on the counter
+TURN       Sam, who runs the diner across the street, was buying bread, heard the
+           second call and put the diner's keys on the counter
 RESULT     baked at the diner on the nights of the 21st and 22nd, between closing and
            opening; all 64 went out; the last at 5:40 in the morning on the 23rd; the
            first two customers were called back
-OBJECTS    the order list, Rosa's keys, the diner's coffee pot
-SAID       Rosa: "I close at nine." Rosa agreed to be named. The owner agreed to both
+OBJECTS    the order list, Sam's keys, the diner's coffee pot, where the keys went back
+           that morning
+SAID       Sam: "I close at nine." Sam agreed to be named. The owner agreed to both
            money figures.
 ```
 
-## Five sentences
+## The frame
 
-1. The owner needed 64 pies out by the morning of December 23.
-2. The oven died on the 20th, and the repair cost six times what was in the bank.
-3. They started phoning customers to cancel, and got through two.
-4. Then Rosa heard the second call and handed over the keys to the diner.
-5. All 64 went out.
+```
+The owner needed 64 pies out by the morning of December 23.
+A dead oven put that at risk: the repair cost six times what was in the bank.
+Phoning customers didn't settle it, because every call lost an order.
+Sam's keys did.
+Today all 64 are delivered, and the two cancelled customers got theirs.
+```
 
 ## As a social post
 
@@ -42,24 +45,22 @@ I was on my second call to cancel a Christmas pie.
 
 There were 64 on the list. The oven had died, the repair was $1,900, and the bakery had $312.
 
-Rosa runs the diner across the street. She had come in for bread, and she heard the call.
+Sam runs the diner across the street. Sam had come in for bread and heard the call.
 
-She put her keys on the counter. "I close at nine."
+The diner's keys landed on my counter. "I close at nine."
 
-So for two nights we baked at the diner, after her last customer and before her first.
+So for two nights we baked over there, after the last customer and before the first.
 
 I called the first two people back.
 
-The last pie went out at 5:40 in the morning. I put the keys back in Rosa's hand, next to the coffee pot.
+The last pie went out at 5:40 in the morning. I gave Sam the keys back, next to the coffee pot.
 ```
 
-The opening is the middle of sentence 3, because a stranger can follow it. The keys and
-the two cancelled customers come back later. No feeling is named. Both money figures
+The opening comes from TRIED, because a stranger can follow it. No feeling is named. Both money figures
 stay, because the gap between them is the problem.
 
-One line went to the owner as a question before posting: "Did you hand the keys back that
-morning?" They said yes, by the coffee pot. Had they said no, the post would have ended
-on the pie.
+The last line was a question to the owner first: "Did you hand the keys back that morning?"
+The answer went on the fact sheet, and only then into the post.
 
 ## As a case study for the diner's catering page
 
@@ -67,11 +68,11 @@ The same facts change shape. The diner's kitchen is now the subject, the bakery'
 isn't the diner's to publish, and the end needs a source.
 
 ```
-A bakery borrowed our kitchen for two nights and delivered every order
+A bakery borrowed our kitchen for two nights and filled every order
 
 On December 20 the bakery across the street lost its oven, with 64 pies due on the 23rd.
 
-The owner had begun calling customers to cancel. Two were already told no.
+The owner had begun calling customers to cancel. Two had already been told no when Sam offered the diner's keys.
 
 Our kitchen is empty from 9 PM until we open. The bakery worked in it on two nights, the 21st and the 22nd.
 

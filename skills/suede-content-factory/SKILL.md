@@ -40,13 +40,13 @@ One folder for each brand:
 
 ```
 factory/<brand>/
-  brand.md     who buys, what they ask, what we can show, words we use, topics off limits
+  profile.md   who buys, what they ask, what we can show, words we use, topics off limits
   ideas.csv    idea, source, link, views, usual, score, date_read, decision, reason
   board.md     one row for each video
-  videos/<shoot-date>-<name>/   script.md, raw/, cut.mp4, cover.png, caption.md
+  videos/<name>/   script.md, raw/, cut.mp4, cover.png, caption.md
 ```
 
-Draft `brand.md` from the site, recent posts and reviews. Mark each line you guessed. The
+Draft `profile.md` from the site, recent posts and reviews. Mark each line you guessed. The
 user corrects it before any script is written, because every later step reads it. With no
 site and no posts to read, ask who buys and what they ask, and label your first ideas
 "our guess" until real questions come in. Two lines decide most of it:
@@ -98,8 +98,8 @@ under 90 unless the user wants longer. Read it aloud with a clock. Use four part
 |---|---|---|
 | Open | The first 3 seconds, 8 words at most | The question or the surprising sight. Said aloud, and on the screen in six words or fewer |
 | Show | About half | The answer being done. One action to a sentence |
-| Reason | About a third | Why it works, or what goes wrong without it, with one true detail |
-| Close | The last 3 seconds | The result in the picture. Then one next step, or nothing |
+| Reason | A quarter to a third | Why it works, or what goes wrong without it, with one true detail |
+| Close | The last 3 or 4 seconds | The result in the picture. Then one next step, or nothing |
 
 Give each line its picture in a second column. A line with no picture gets cut or moved
 to the voice. Offer two openings for each script. The user approves scripts as a set,
