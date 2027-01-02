@@ -204,14 +204,21 @@ test('the December 15 intake absorbs the Simplifier reassessment it retires', ()
   const [review] = JSON.parse(archive);
   assert.deepEqual(review.scope, ['suede-v2-simplifier']);
   assert.equal(review.previous_source_revision, JSON.parse(simplifierReceipt).source_revision);
-  // The December 15 intake holds every reviewed byte, so the catalog row is unchanged.
-  // Later releases restamp the generated CARD.md; the current receipt pins that on its own.
+  // The December 15 intake holds every reviewed byte. 0.20.9 revised the skill with a
+  // security pass, so the current receipt pins the newer bytes on its own.
   const absorbed = JSON.parse(edgeReceipt).source_files;
   for (const [relative, digest] of Object.entries(review.source_files)) {
     assert.equal(absorbed[relative], digest, relative);
-    if (!relative.endsWith('/CARD.md')) assert.equal(receipt.source_files[relative], digest, relative);
+    assert.equal(receipt.source_files[relative], sha256(git(['show', `${receipt.source_revision}:${relative}`])), relative);
   }
-  assert.deepEqual(own.find(s => s.slug === review.listing.slug), review.listing);
+  const added = Object.keys(receipt.source_files)
+    .filter(key => key.startsWith(review.listing.dir + '/') && !Object.hasOwn(review.source_files, key));
+  assert.deepEqual(added, [review.listing.dir + '/references/security-pass.md']);
+  const { description: _was, size: [, , files], ...reviewed } = review.listing;
+  const { description, size, ...listed } = own.find(s => s.slug === review.listing.slug);
+  assert.deepEqual(listed, reviewed);
+  assert.equal(size[2], files + 1);
+  assert.match(description, /check my AI-built app for security holes/);
 });
 
 test('Graph Flo XR source reassessment replaces the stable catalog row without adding a listing', () => {
