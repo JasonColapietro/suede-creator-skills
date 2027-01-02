@@ -5,7 +5,7 @@
 By Jason Colapietro, Suede
 
 Companion to [suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills),
-an 87-skill open-source pack for Claude Code and OpenAI Codex.
+an 92-skill open-source pack for Claude Code and OpenAI Codex.
 
 The `suede-graph-flo-xr` workflow discussed in this book adapts BSD-licensed
 code. Its copyright and license notice is in `NOTICE.md`.
@@ -22,7 +22,7 @@ writing the procedure down once, in a form an agent could run, and never
 re-explaining it.
 
 That is what a skill is. A folder, a markdown file, a procedure with a defined
-output. Eighty-seven public skills, readable before you install them and editable
+output. Ninety-two public skills, readable before you install them and editable
 after.
 
 This book is the reasoning underneath. Half of it is how the machinery works:
@@ -628,7 +628,7 @@ regrettable answer to an unclear question.
 
 ## NOT FOR is the other half of the contract
 
-Forty-eight of the 87 public skills carry a `NOT FOR:` clause in their
+Forty-eight of the 92 public skills carry a `NOT FOR:` clause in their
 description. It always has the same shape: the condition under which a sibling
 wins, then the sibling's exact name in parentheses.
 
@@ -1808,7 +1808,7 @@ Four things change in the artifact when you optimize for the second one.
 
 Claims carry sources. A page that says "faster than the alternatives" gives a
 model nothing to quote, because quoting it would be quoting an opinion with a
-confident font. A page that says "the pack ships 87 skill folders, MIT
+confident font. A page that says "the pack ships 92 skill folders, MIT
 licensed" and links the repo gives the model a fact with a provenance trail
 attached.
 

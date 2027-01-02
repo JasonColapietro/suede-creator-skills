@@ -7,6 +7,7 @@ happy to talk, no editor.
 
 They hoped for a video every day. Half of that is three or four, and ninety minutes of
 filming would stretch to it. Nobody has edited before, so the plan starts at two a week.
+The first shoot covers three, so that one is spare if something slips.
 
 ## Five ideas brought for a decision
 
@@ -28,7 +29,7 @@ no is saved as written, and the next search skips rankings and lists of products
 | Part | Said | Seen |
 |---|---|---|
 | Open | "Did this new tree get enough water?" | Hand on the trunk. Text: enough water? |
-| Show | "Dig a small hole beside it, as deep as the roots. Here the top is wet. Down by the roots it's still dry. So let the hose run slowly at the base, and check the hole again." | Trowel digging. Finger on the line in the soil. Slow hose |
+| Show | "Dig a small hole beside it, as deep as the roots. Here the top is wet. Down by the roots it's still dry. So let the hose run slowly at the base. Then check the hole again." | Trowel digging. Finger on the line in the soil. Slow hose |
 | Reason | "We did a quick spray yesterday. It only wet the first inch, and the roots are ten inches down." | Ruler in the hole |
 | Close | "Stop when the bottom of the hole is wet." | Wet soil at the bottom |
 
@@ -39,7 +40,7 @@ so the script says "here" and doesn't give a rule for every tree.
 
 ## The shoot list
 
-Front garden first, then the side path. Shots 1 and 9 are the same spot before and after
+Front garden first, then the side path. Shots 1 and 11 are the same spot before and after
 the work, so they bracket the day.
 
 | Shot | Video | Place | What happens | Hold | Sound |
@@ -52,7 +53,9 @@ the work, so they bracket the day.
 | 6 | Tree | Front garden | Wet soil at the bottom of the hole | 6 s | Yes |
 | 7 | Spare | Front garden | Tools, boots, hose | 5 s each | No |
 | 8 | Hedge | Side path | Hedge parted by hand | 12 s | Yes |
-| 9 | Bed | Front garden | Same fixed spot, after | 8 s | No |
+| 9 | Hedge | Side path | Green tips, then the bare wood inside | 10 s | Yes |
+| 10 | Hedge | Side path | Shears cutting the top back | 8 s | No |
+| 11 | Bed | Front garden | Same fixed spot, after | 8 s | No |
 
 ## The board on Friday
 

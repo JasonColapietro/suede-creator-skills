@@ -31,8 +31,8 @@ video tool in the session. With none, hand over the prompts and say what to look
 5. **Look at the result** and answer the check for each dial you moved. Fix a miss by
    changing that dial's line only.
 
-For an existing generated picture or clip, describe the scene as it is and change only
-the camera lines. For a real camera or phone, use the same dials and hand back directions
+For an existing generated picture or clip, write SCENE and ACTION from what it shows, then
+set the dials as usual. For a real camera or phone, use the same dials and hand back directions
 in place of a prompt: where to stand, how high to hold it, which lens, what to clear away.
 
 ## The five dials
@@ -47,7 +47,7 @@ on each dial is the one a tool falls back to.
 | Far | Under a tenth of the frame height. Outdoors or in a very large hall | Where we are, how big the place is | You can find the subject in one second |
 | Whole room | No single subject; the room fills the frame | What the place is like to stand in | Two walls and the floor show |
 | Whole figure (plain) | Head to shoes, with floor showing | What they are doing | Both feet are in the picture |
-| Waist up | Two thirds of the frame height | Who they are and how they hold themselves | Hands can still be seen |
+| Waist up | Half to two thirds of the frame height | Who they are and how they hold themselves | Hands can still be seen |
 | Face | Chin to hairline | What they are thinking | The eye nearest the camera is the sharpest thing |
 | Detail | One object or one pair of hands | What matters right now | You could name the object with nothing else in frame |
 
@@ -76,7 +76,7 @@ Set the height from the subject, not the room. Eye height for a seated child is 
 
 The lens number means little without the distance. Always write both, and check that
 they agree: on a full-size camera held sideways, the height you can see is 24 times the
-distance divided by the lens in mm. An 85 mm lens 1.5 m away sees about 40 cm, which is a
+distance divided by the lens in mm. Held upright, use 36 in place of 24. An 85 mm lens 1.5 m away sees about 40 cm, which is a
 pair of hands. Ceilings and walls limit how far back the camera can go, too. A distant lens
 with the camera left close gives a crop, and a wide lens far away gives a tiny subject.
 
@@ -89,9 +89,10 @@ is sharp.
 - **Edge object.** Something near and blurred covers one side, no more than a fifth of
   the width. Check: the subject's face and hands are clear of it.
 - **Opening.** The camera stands in the next room and looks through a door, a window
-  or a gap in shelving. Check: the opening is darker than what is beyond it.
-- **Shoulder.** One person's back is near and soft at one side, 1 m or more from the
-  camera, and what they are looking at is sharp. Check: you can tell what they are looking at.
+  or a gap in shelving. Check: you can tell which room you are standing in.
+- **Shoulder.** We stand with someone. Their shoulder takes one lower corner, 1 m or more
+  from the camera and blurred, and the focus is on the thing in front of them. Check: a
+  stranger could say what that thing is.
 - **Glass or water.** A window, a wet floor or a polished counter repeats part of the
   scene. Check: the repeat is dimmer than the real thing.
 - **Light behind.** The main light is on the far side of the subject, so the outline
@@ -107,7 +108,7 @@ is sharp.
 | Creep in | "Moves forward 30 cm over the clip" | Show that something is sinking in | The background edges slide out slowly |
 | Back away | "Moves backward 2 m, revealing [thing]" | Give the answer at the end | The last second shows something new |
 | Alongside | "Travels beside them at walking pace" | Show progress or effort | The subject stays in the same part of the frame |
-| Behind | "Follows 1.5 m behind at eye height" | Enter a place with someone | We learn the room as they do |
+| Behind | "Follows 2 m behind at eye height" | Enter a place with someone | We learn the room as they do |
 | Slide past | "Starts behind [object], slides right until [subject] shows" | Reveal without a cut | The object fully leaves the frame |
 | Arc | "Circles a quarter turn to the left" | Show an object's shape | The background and the visible side both change, and the object stays the same size |
 | Hand-held | "Hand-held, small uneven movement" | Be there as it happens | It wobbles and never swims |
@@ -121,15 +122,15 @@ skip this dial.
 |---|---|---|---|---|---|
 | This is skilled work | Detail | Hip, or level with the hands | Portrait | Edge object | Creep in |
 | The finished room is the star | Whole room | Hip to eye | Room, 24 mm | Opening | Slide past |
-| This person is on their own | Far | Eye | Room | Depth in threes | Locked |
+| This person is on their own | Far | Eye | Room, 24 mm, from 18 m or more | Depth in threes | Locked |
 | This person can be trusted | Waist up | Eye | Portrait | Two layers: their workplace behind, soft | Locked |
 | This machine is heavy | Whole figure | Floor, tilted up | Wide and near, 18 mm | Depth in threes | Locked |
-| A lot is happening, and it is organized | The whole table | Overhead | Room, 24 mm | Two layers: hands over the table | Locked |
+| A lot is happening, and it is organized | Detail: a tabletop up to 1.5 m wide | Overhead, near the ceiling | Room, 24 mm | Two layers: hands over the table | Locked |
 | Something is about to go wrong | Waist up | Hip | Portrait | Opening | Creep in |
 | The place is close to home | Whole figure | Eye | Distant | Light behind | Alongside |
 | They have just noticed something | Face | Eye | Portrait | Edge object | Locked |
-| This is what they are looking at | Detail | Eye | Plain | Shoulder | Locked |
-| You are arriving here | Waist up | Eye | Room | Opening | Behind |
+| This is what they are looking at | Detail | Eye | Portrait | Shoulder | Locked |
+| You are arriving here | Waist up | Eye | Room, 35 mm | Opening | Behind |
 
 These are starting points. If the user's location or product makes one impossible, say
 which dial you changed and why.
@@ -165,9 +166,9 @@ FORMAT: 5-second clip, wide.
 SCENE (same in every version): a tile setter in a gray work shirt and knee pads, a half-tiled bathroom, early morning light from one window on the left.
 ACTION: both hands lower a tile onto the wall, press it, and slide it into line.
 DISTANCE: detail, both hands and one tile fill most of the frame.
-HEIGHT: camera 60 cm off the floor, level with the hands while they kneel.
+HEIGHT: camera 60 cm off the floor, level with the hands while they kneel, looking along the wall.
 LENS: 85 mm, 1.5 meters from the hands.
-LAYERS: near, a blurred bucket rim on the right edge; middle, the hands and tile, sharp; far, light from the window on the finished rows, soft.
+LAYERS: near, a blurred bucket rim on the right edge; middle, the hands and tile, sharp; far, the finished rows running away along the wall, soft.
 MOVEMENT: moves forward 20 cm over the clip.
 ```
 

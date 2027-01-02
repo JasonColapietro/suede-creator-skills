@@ -46,7 +46,8 @@
         "suede-interface-explain",
         "suede-unslop-ui",
         "suede-design-guides",
-        "suede-animation-tools"
+        "suede-animation-tools",
+        "suede-storytelling"
       ]
     },
     {
@@ -58,7 +59,9 @@
         "suede-image",
         "suede-video",
         "suede-media-transcript",
-        "suede-release-to-marketing"
+        "suede-release-to-marketing",
+        "suede-camera-tricks",
+        "suede-ugc"
       ]
     },
     {
@@ -96,7 +99,9 @@
         "suede-social",
         "suede-link-outreach",
         "suede-reddit-serp",
-        "suede-syndication"
+        "suede-syndication",
+        "suede-viral-formats",
+        "suede-content-factory"
       ]
     },
     {

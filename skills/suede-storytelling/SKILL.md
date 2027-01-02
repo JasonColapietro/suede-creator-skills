@@ -53,20 +53,21 @@ If the result hasn't happened yet, tell the story up to today and say that it is
 
 ## Pass 2: Build the line
 
-Write five plain sentences before any prose:
+Fill this in before you write any prose. Plain words, no adjectives:
 
-1. [Who] needed [what] by [when].
-2. [This] got in the way.
-3. They tried [this], and [what it cost or showed].
-4. Then [the turn].
-5. Now [what is different].
+```
+[WHO] needed [WANTED] by [date].
+[IN THE WAY] put that at risk: [what it would have cost].
+[TRIED] didn't settle it, because [reason].
+[TURN] did.
+Today [RESULT].
+```
 
-Read it aloud. Sentence 2 has to threaten sentence 1. Sentence 4 has to answer
-sentence 3. If either is loose, a fact is missing or you have two stories. Pick one
-and keep the other for another day.
+If a slot won't fill, you are missing a fact. If two things fight for one slot, you have
+two stories. Pick one and keep the other for another day.
 
 **Choose where to open.** Take the latest point in the line that a stranger could follow
-without background. Often that is the middle of sentence 2. Everything earlier gets one
+without background. Often that is inside IN THE WAY or TRIED. Everything earlier gets one
 clause, placed where the reader first needs it.
 
 ## Pass 3: Write one scene
@@ -91,7 +92,7 @@ Everything outside the scene is summary. Keep it brisk.
 | Case study | 600 words | IN THE WAY and TRIED, with sources | The measured result and who confirmed it |
 | Founder page | 400 words | Why this problem was theirs | What they do for the reader today |
 | 60-second script | 150 words | The turn | A line that can be said in one breath |
-| Email | 200 words | Sentence 2, then the turn | One thing the reader can do |
+| Email | 200 words | IN THE WAY, then the turn | One thing the reader can do |
 | Talk, opening | 2 minutes | The scene, with no slide behind it | The question the talk will answer |
 
 These are ceilings. Few facts make a short story, and padding shows. If you have sixty
@@ -99,19 +100,18 @@ true words, hand over sixty and ask for more facts.
 
 Cut in this order: background the reader can guess, people who appear once, the second
 of two similar details, and every sentence that tells the reader what the story meant.
-An object named early should turn up again or go.
 
 ## Repair table
 
 | What you notice | Usual cause | Fix |
 |---|---|---|
 | You skim the first paragraph | It opens with history or a mission | Move the opening to where something goes wrong |
-| Nothing seems to matter | WANTED is missing or vague | Say what would have been lost, and the date |
-| It reads like a résumé | Events are listed, and none causes another | Rebuild the five sentences |
+| Nothing seems to matter | WANTED is missing or vague | Ask the user what the worst outcome was, and put it near the top |
+| It reads like a résumé | It follows the calendar | Go back to the frame in Pass 2 and drop what has no slot |
 | It sounds like an advert | The company is the hero and nothing was hard | Put TRIED back in, including what failed |
-| It is sad and flat | Feelings are named | Replace each one with something a person did, or cut it if you have no such fact |
+| It is sad and flat | Feelings are named | Ask what anyone would have seen that day. Use that, or cut the feeling |
 | It is hard to follow | Too many names, dates and figures | One person, one date, the fewest figures that work |
-| It trails off | It closes with a lesson or a question | Stop at the last thing that happened |
+| It trails off | It closes with a lesson or a question | Stop at the last thing that happened. A talk opening is the exception |
 
 Keep the user's own phrases, especially the odd ones. They are the voice.
 
@@ -119,7 +119,7 @@ Keep the user's own phrases, especially the odd ones. They are the voice.
 
 - Every name, figure and quote is on the fact sheet.
 - A reader who knows nothing about the business can say who wanted what.
-- The five sentences can still be found in the finished piece, in some order.
+- Every slot of the Pass 2 frame can still be found in the finished piece, in some order.
 - Nothing in the last paragraph explains the story.
 - It fits the length for its format.
 
