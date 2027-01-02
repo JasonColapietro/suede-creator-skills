@@ -1,0 +1,37 @@
+{
+ "assessment_date": "2027-01-02",
+ "ingested": "2027-01-02",
+ "method": "scripts/directory/ingest-accepted.py: unchanged parser and curator, scoped to the listed repositories, at the existing snapshot date",
+ "snapshot_date": "2026-10-22",
+ "unchanged_existing_skills": 4095,
+ "unchanged_existing_repositories": 191,
+ "existing_before_sha256": "ce5c0c88911942c3a3f77bb5298e55ee921fb7e25ac1f6702e3f8162c1979e6d",
+ "existing_after_sha256": "ce5c0c88911942c3a3f77bb5298e55ee921fb7e25ac1f6702e3f8162c1979e6d",
+ "existing_digest_method": "sha256 of sorted-key compact JSON of {repos, skills} without the added repositories",
+ "dataset_before_sha256": "3007e523500de593c80c0d87bad04238873f9981a9e0c5fbb0cae33cc01b43cf",
+ "dataset_after_sha256": "d6c5594f4a9fe8ef303168e69efdb0c05d7f310371ebd86216ad5164629bc3b5",
+ "source_revisions": {
+  "thejobsapi/skills": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c"
+ },
+ "added_repositories": [
+  "thejobsapi/skills"
+ ],
+ "added_skills": [
+  "thejobsapi/skills/competitor-hiring",
+  "thejobsapi/skills/contract-jobs",
+  "thejobsapi/skills/entry-level-jobs",
+  "thejobsapi/skills/hiring-intelligence",
+  "thejobsapi/skills/internship-finder",
+  "thejobsapi/skills/job-alerts",
+  "thejobsapi/skills/job-board-builder",
+  "thejobsapi/skills/job-location-compare",
+  "thejobsapi/skills/job-market-trends",
+  "thejobsapi/skills/job-skill-gap",
+  "thejobsapi/skills/jobs-api-evaluation",
+  "thejobsapi/skills/part-time-jobs",
+  "thejobsapi/skills/remote-jobs",
+  "thejobsapi/skills/resume-job-match",
+  "thejobsapi/skills/salary-research",
+  "thejobsapi/skills/thejobsapi"
+ ]
+}

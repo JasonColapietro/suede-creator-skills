@@ -1,0 +1,1711 @@
+{
+  "schema_version": 1,
+  "repository": "thejobsapi/skills",
+  "listing_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/",
+  "snapshot": {
+    "date": "2026-10-22",
+    "id": "3d5b107241604d45ab848a6cf0187717",
+    "dataset_sha256": "d6c5594f4a9fe8ef303168e69efdb0c05d7f310371ebd86216ad5164629bc3b5"
+  },
+  "listed_skill_count": 16,
+  "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
+  "security_scan_status": "not_scanned",
+  "skills": [
+    {
+      "id": "thejobsapi/skills/competitor-hiring",
+      "name": "competitor-hiring",
+      "description": "Use when comparing two or more named employers over the same time period. Match job listings by department, location and seniority without treating ads as hires. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/competitor-hiring/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/competitor-hiring/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/competitor-hiring/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/competitor-hiring/",
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/competitor-hiring",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/competitor-hiring",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/competitor-hiring/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/hiring-intelligence",
+      "name": "hiring-intelligence",
+      "description": "Use when someone asks which employers are advertising a particular role in a region. Count distinct postings and worksites by employer and separate recruiting agencies from named employers when the evidence allows. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/hiring-intelligence/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/hiring-intelligence/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/hiring-intelligence/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/hiring-intelligence/",
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/hiring-intelligence",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/hiring-intelligence",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/hiring-intelligence/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/job-location-compare",
+      "name": "job-location-compare",
+      "description": "Use when comparing one occupation across cities or countries. Match local job titles, separate remote roles from physical worksites and report pay in the original currencies. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/job-location-compare/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/job-location-compare/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/job-location-compare/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/job-location-compare/",
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/job-location-compare",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/job-location-compare",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/job-location-compare/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/jobs-api-evaluation",
+      "name": "jobs-api-evaluation",
+      "description": "Compare jobs APIs using matched samples, link checks and disclosure rates. Use when testing providers against a user’s coverage and budget requirements.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/jobs-api-evaluation/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/jobs-api-evaluation/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/jobs-api-evaluation/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/jobs-api-evaluation/",
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/jobs-api-evaluation",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/jobs-api-evaluation",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/jobs-api-evaluation/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/resume-job-match",
+      "name": "resume-job-match",
+      "description": "Map job requirements to résumé evidence locally. Use when comparing a résumé with supplied ads or a requested Jobs API search. Keep the résumé local.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/resume-job-match/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/resume-job-match/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/resume-job-match/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/resume-job-match/",
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/resume-job-match",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/resume-job-match",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/resume-job-match/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/thejobsapi",
+      "name": "thejobsapi",
+      "description": "Search or count job openings by title, city or remote status. Use when the user explicitly asks to query The Jobs API with a connected account or explore its free US sample.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/thejobsapi/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/thejobsapi/SKILL.md"
+      },
+      "quality": {
+        "score": 93,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/thejobsapi/report.json",
+      "review_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/thejobsapi/",
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/thejobsapi",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/thejobsapi",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/thejobsapi/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/contract-jobs",
+      "name": "contract-jobs",
+      "description": "Compare contract, freelance and fixed-term openings by duration, rate basis and working conditions. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/contract-jobs/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/contract-jobs/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/contract-jobs/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/contract-jobs",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/contract-jobs",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/contract-jobs/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/entry-level-jobs",
+      "name": "entry-level-jobs",
+      "description": "Find entry-level jobs, graduate programmes and apprenticeships with realistic experience requirements. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/entry-level-jobs/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/entry-level-jobs/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/entry-level-jobs/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/entry-level-jobs",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/entry-level-jobs",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/entry-level-jobs/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/internship-finder",
+      "name": "internship-finder",
+      "description": "Find internships, placements, co-ops or working student roles by term, enrollment rules and application deadline. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/internship-finder/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/internship-finder/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/internship-finder/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/internship-finder",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/internship-finder",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/internship-finder/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/job-alerts",
+      "name": "job-alerts",
+      "description": "Build a saved search that reports newly seen openings without repeating old links or treating a sample rotation as a closure. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/job-alerts/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/job-alerts/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/job-alerts/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/job-alerts",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/job-alerts",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/job-alerts/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/job-board-builder",
+      "name": "job-board-builder",
+      "description": "Design a jobs API import, search index, incremental updates and closure handling for a job board. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "developer-tools",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/job-board-builder/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/job-board-builder/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/job-board-builder/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/job-board-builder",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/job-board-builder",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/job-board-builder/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/job-market-trends",
+      "name": "job-market-trends",
+      "description": "Measure changes in job posting volume or skill share over comparable periods and flag coverage gaps. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/job-market-trends/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/job-market-trends/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/job-market-trends/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/job-market-trends",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/job-market-trends",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/job-market-trends/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/job-skill-gap",
+      "name": "job-skill-gap",
+      "description": "Build a study plan by comparing a syllabus or personal skill inventory with recurring requirements in job descriptions. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "productivity-knowledge",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/job-skill-gap/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/job-skill-gap/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/job-skill-gap/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/job-skill-gap",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/job-skill-gap",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/job-skill-gap/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/part-time-jobs",
+      "name": "part-time-jobs",
+      "description": "Find part-time, per diem and temporary shifts that fit specific days, hours and availability. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/part-time-jobs/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/part-time-jobs/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/part-time-jobs/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/part-time-jobs",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/part-time-jobs",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/part-time-jobs/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/remote-jobs",
+      "name": "remote-jobs",
+      "description": "Find remote jobs and check residency, time zone, travel and office requirements from the posting. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/remote-jobs/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/remote-jobs/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/remote-jobs/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/remote-jobs",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/remote-jobs",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/remote-jobs/SKILL.md"
+      }
+    },
+    {
+      "id": "thejobsapi/skills/salary-research",
+      "name": "salary-research",
+      "description": "Compare employer pay ranges by role, currency and pay period. Use only with supplied job data or an explicit request for The Jobs API.",
+      "category": "business-finance",
+      "license": "MIT",
+      "license_url": "https://github.com/thejobsapi/skills/blob/main/skills/salary-research/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "5e427e2b98518e30bdd84de6dedf7dfdaa38d28c",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-01",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/thejobsapi/skills/blob/5e427e2b98518e30bdd84de6dedf7dfdaa38d28c/skills/salary-research/SKILL.md"
+      },
+      "quality": {
+        "score": 86,
+        "grade": "B",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 60
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 0
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 0
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": false,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/thejobsapi/skills/salary-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/thejobsapi/skills/tree/main/skills/salary-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/thejobsapi/skills/tree/main/skills/salary-research",
+        "publisher_setup_url": "https://github.com/thejobsapi/skills/blob/main/skills/salary-research/SKILL.md"
+      }
+    }
+  ]
+}

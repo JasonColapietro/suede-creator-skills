@@ -6,7 +6,7 @@
 
 Skills for everyday knowledge work: email, calendars, notes, workspace apps, project tracking, planning and research assistance. They connect an agent to the tools a team already uses and give it a consistent way to work inside them.
 
-**248 accepted skills · 45 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
+**251 accepted skills · 46 repositories.** Snapshot: **2026-10-22** · Scores: **graded-v3** · [How scores work](https://skills.suedeai.ai/directory/methodology/).
 
 **Compare on the 0–99 quality scale:** this category’s verified scores span **78–98 / 100**. Higher scores appear first within each publisher. [Sort the entire category by score on Suede](https://skills.suedeai.ai/directory/?category=productivity-knowledge&sort=score) · [Rubric and the 99-point cap](../README.md#compare-099-quality-scores).
 
@@ -53,6 +53,7 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 - [swarmclawai/swarmclaw](#swarmclawai--swarmclaw)
 - [swarmclawai/swarmvault](#swarmclawai--swarmvault)
 - [taskade/skills](#taskade--skills)
+- [thejobsapi/skills](#thejobsapi--skills)
 - [tjboudreaux/cc-thinking-skills](#tjboudreaux--cc-thinking-skills)
 - [tronghieu/agent-skills](#tronghieu--agent-skills)
 - [tubeagentkit/youtube-transcript-skills](#tubeagentkit--youtube-transcript-skills)
@@ -524,6 +525,16 @@ Skills for everyday knowledge work: email, calendars, notes, workspace apps, pro
 [Repository](https://github.com/taskade/skills) · Publisher: [taskade](https://github.com/taskade) · [Suede listing](https://skills.suedeai.ai/directory/taskade/skills/)
 
 - **96/100 · A** · [taskade-fix-flows](https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-fix-flows/SKILL.md): Fix, change, turn on or turn off Taskade automations, each with a preview and the owner's yes. [Suede](https://skills.suedeai.ai/directory/taskade/skills/#taskade-fix-flows)
+
+<a id="thejobsapi--skills"></a>
+
+## thejobsapi/skills
+
+[Repository](https://github.com/thejobsapi/skills) · Publisher: [The Jobs API](https://github.com/thejobsapi) · [Suede listing](https://skills.suedeai.ai/directory/thejobsapi/skills/)
+
+- **93/100 · A** · [resume-job-match](https://github.com/thejobsapi/skills/blob/main/skills/resume-job-match/SKILL.md): Match each requirement in a job posting to evidence in a résumé and flag gaps for the job seeker to review locally. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/resume-job-match/)
+- **86/100 · B** · [job-alerts](https://github.com/thejobsapi/skills/blob/main/skills/job-alerts/SKILL.md): Build a saved search that reports newly seen openings without repeating old links or treating a sample rotation as a closure. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/#job-alerts)
+- **86/100 · B** · [job-skill-gap](https://github.com/thejobsapi/skills/blob/main/skills/job-skill-gap/SKILL.md): Build a study plan by comparing a syllabus or personal skill inventory with recurring requirements in job descriptions. [Suede](https://skills.suedeai.ai/directory/thejobsapi/skills/#job-skill-gap)
 
 <a id="tjboudreaux--cc-thinking-skills"></a>
 
