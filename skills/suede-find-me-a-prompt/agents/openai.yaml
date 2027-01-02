@@ -1,0 +1,6 @@
+interface:
+  display_name: "Suede Find Me a Prompt Skills"
+  short_description: "Find the one prompt your project needs today"
+  default_prompt: "Use $suede-find-me-a-prompt on this project. Look around first, then show me the one to three prompts that fit, with the evidence and the full text of each. Change nothing until I pick one."
+policy:
+  allow_implicit_invocation: true

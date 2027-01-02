@@ -518,6 +518,268 @@
       ]
     },
     {
+      "id": "ui-helpers",
+      "skills": [
+        "suede-phone-fixes",
+        "suede-improve-animations",
+        "suede-animation-vocabulary",
+        "suede-ui-research",
+        "suede-pick-a-ui-library",
+        "suede-learn-my-taste",
+        "suede-find-me-a-prompt",
+        "suede-animation-tools",
+        "suede-design",
+        "suede-upskill"
+      ],
+      "fallback": "clarify",
+      "routes": [
+        {
+          "skill": "suede-phone-fixes",
+          "positive": [
+            "on their phone",
+            "on my phone",
+            "stays lit after a tap",
+            "zooms when",
+            "under the notch",
+            "pull to refresh"
+          ],
+          "negative": [
+            "breakpoints",
+            "janky"
+          ],
+          "metadataMustContain": [
+            "on their phone",
+            "notch",
+            "keyboard"
+          ]
+        },
+        {
+          "skill": "suede-improve-animations",
+          "positive": [
+            "janky",
+            "drops frames",
+            "review the motion",
+            "everything moves too much",
+            "swallows clicks"
+          ],
+          "negative": [
+            "animation library",
+            "on my phone"
+          ],
+          "metadataMustContain": [
+            "it's janky",
+            "review the motion"
+          ]
+        },
+        {
+          "skill": "suede-animation-vocabulary",
+          "positive": [
+            "what's it called when",
+            "the word for this effect",
+            "name of this animation"
+          ],
+          "negative": [
+            "make this UI move",
+            "janky"
+          ],
+          "metadataMustContain": [
+            "what's it called when"
+          ]
+        },
+        {
+          "skill": "suede-ui-research",
+          "positive": [
+            "how do other products",
+            "find references",
+            "design brief from real examples",
+            "prior art"
+          ],
+          "negative": [
+            "interviews",
+            "surveys"
+          ],
+          "metadataMustContain": [
+            "how do other products handle this",
+            "references"
+          ]
+        },
+        {
+          "skill": "suede-pick-a-ui-library",
+          "positive": [
+            "what should I use for toasts",
+            "still maintained",
+            "date picker library",
+            "chart library",
+            "table library"
+          ],
+          "negative": [
+            "animation library"
+          ],
+          "metadataMustContain": [
+            "what should I use for toasts",
+            "still maintained"
+          ]
+        },
+        {
+          "skill": "suede-learn-my-taste",
+          "positive": [
+            "learn my taste",
+            "making me repeat",
+            "remember how I like"
+          ],
+          "negative": [
+            "across sessions",
+            "across many sessions"
+          ],
+          "metadataMustContain": [
+            "learn my taste",
+            "stop making me repeat this"
+          ]
+        },
+        {
+          "skill": "suede-find-me-a-prompt",
+          "positive": [
+            "find me a prompt",
+            "what should I ask you to do",
+            "while I'm away"
+          ],
+          "negative": [
+            "expand this prompt"
+          ],
+          "metadataMustContain": [
+            "find me a prompt"
+          ]
+        },
+        {
+          "skill": "suede-animation-tools",
+          "positive": [
+            "animation library",
+            "make this UI move",
+            "swipe",
+            "draggable"
+          ],
+          "negative": [
+            "janky",
+            "what's it called when"
+          ],
+          "metadataMustContain": [
+            "which animation library",
+            "drag"
+          ]
+        },
+        {
+          "skill": "suede-design",
+          "positive": [
+            "restyle",
+            "whole-flow review",
+            "design tokens",
+            "breakpoints"
+          ],
+          "negative": [
+            "learn my taste"
+          ],
+          "metadataMustContain": [
+            "tokens"
+          ]
+        },
+        {
+          "skill": "suede-upskill",
+          "positive": [
+            "across many sessions",
+            "recurring agent mistakes",
+            "automate"
+          ],
+          "negative": [
+            "learn my taste"
+          ],
+          "metadataMustContain": [
+            "recurring agent rework"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "id": "phone-positive",
+          "mode": "positive",
+          "prompt": "The button stays lit after a tap and the page zooms when I open a field on my phone.",
+          "expected": "suede-phone-fixes"
+        },
+        {
+          "id": "phone-negative-layout",
+          "mode": "negative",
+          "prompt": "Restyle the pricing page and check the breakpoints.",
+          "expected": "suede-design",
+          "forbidden": [
+            "suede-phone-fixes"
+          ]
+        },
+        {
+          "id": "improve-positive",
+          "mode": "positive",
+          "prompt": "The side panel is janky and swallows clicks.",
+          "expected": "suede-improve-animations"
+        },
+        {
+          "id": "improve-negative-new",
+          "mode": "negative",
+          "prompt": "Which animation library should I use to make a list draggable?",
+          "expected": "suede-animation-tools",
+          "forbidden": [
+            "suede-improve-animations",
+            "suede-pick-a-ui-library"
+          ]
+        },
+        {
+          "id": "vocabulary-positive",
+          "mode": "positive",
+          "prompt": "What's it called when a photo grows into the next page?",
+          "expected": "suede-animation-vocabulary"
+        },
+        {
+          "id": "ui-research-positive",
+          "mode": "positive",
+          "prompt": "How do other products handle an empty inbox? Find references for us.",
+          "expected": "suede-ui-research"
+        },
+        {
+          "id": "library-positive",
+          "mode": "positive",
+          "prompt": "What should I use for toasts in this React app?",
+          "expected": "suede-pick-a-ui-library"
+        },
+        {
+          "id": "taste-positive",
+          "mode": "positive",
+          "prompt": "Learn my taste from this session and stop making me repeat it.",
+          "expected": "suede-learn-my-taste",
+          "forbidden": [
+            "suede-upskill"
+          ]
+        },
+        {
+          "id": "taste-negative-sessions",
+          "mode": "negative",
+          "prompt": "Find recurring agent mistakes across many sessions and automate a check.",
+          "expected": "suede-upskill",
+          "forbidden": [
+            "suede-learn-my-taste"
+          ]
+        },
+        {
+          "id": "prompt-positive",
+          "mode": "positive",
+          "prompt": "Find me a prompt for this repository.",
+          "expected": "suede-find-me-a-prompt"
+        },
+        {
+          "id": "ui-helpers-ambiguous",
+          "mode": "ambiguous",
+          "prompt": "Make the app nicer.",
+          "expected": "clarify"
+        }
+      ]
+    },
+    {
       "id": "rights-audit-passport",
       "skills": [
         "suede-release-linter",

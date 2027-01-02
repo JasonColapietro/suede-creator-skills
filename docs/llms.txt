@@ -33,8 +33,8 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
 - [Overview](https://skills.suedeai.ai/): The landing page. Two commands to install, the whole catalog, the FAQ, and the proof links behind each claim.
 - [Suede Skills Setup Guide for Claude Code and Codex](https://skills.suedeai.ai/guide.html): Install Suede Skills in Claude Code or Codex, choose a workflow and follow a worked example that grades a page for search and AI visibility.
 - [Skill index](https://skills.suedeai.ai/skills/): Browse every skill.
-- [Agent Skills Directory](https://skills.suedeai.ai/directory/): A curated index of 4,116 public Agent Skills (97% under an open-source or open-content license) from 192 GitHub repositories in 16 category directories. Every listing links to the author's repository, passes the Suede Skill Check's structural listing gate, shows a 0–99 quality score and letter grade, and states its license; the 4,075 skills scoring 80–99 offer numeric and letter README badges (either valid linked badge can qualify for verified promotion); security scan status is separately marked not scanned; full skill pages summarize the scripts, credentials and network calls found in the skill's files; [how skills are listed](https://skills.suedeai.ai/directory/methodology/). Edited by Jason Colapietro, Suede. Category directories:
-  - [AI Agent and LLM Engineering Skills for Claude and Codex](https://skills.suedeai.ai/directory/ai-agents-llm/): 619 listed AI agent skills.
+- [Agent Skills Directory](https://skills.suedeai.ai/directory/): A curated index of 4,123 public Agent Skills (98% under an open-source or open-content license) from 192 GitHub repositories in 16 category directories. Every listing links to the author's repository, passes the Suede Skill Check's structural listing gate, shows a 0–99 quality score and letter grade, and states its license; the 4,082 skills scoring 80–99 offer numeric and letter README badges (either valid linked badge can qualify for verified promotion); security scan status is separately marked not scanned; full skill pages summarize the scripts, credentials and network calls found in the skill's files; [how skills are listed](https://skills.suedeai.ai/directory/methodology/). Edited by Jason Colapietro, Suede. Category directories:
+  - [AI Agent and LLM Engineering Skills for Claude and Codex](https://skills.suedeai.ai/directory/ai-agents-llm/): 621 listed AI agent skills.
   - [Developer Tool and Framework Skills for Claude and Codex](https://skills.suedeai.ai/directory/developer-tools/): 585 listed developer tools skills.
   - [Marketing and SEO Skills for Claude Code and Codex](https://skills.suedeai.ai/directory/marketing-seo/): 423 listed marketing and SEO skills.
   - [Product Management Skills for Claude Code and Codex](https://skills.suedeai.ai/directory/product-management/): 242 listed product management skills.
@@ -46,7 +46,7 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
   - [Testing and QA Skills for Claude Code and Codex](https://skills.suedeai.ai/directory/testing-qa/): 194 listed testing and QA skills.
   - [Data, Analytics and Database Skills for Claude and Codex](https://skills.suedeai.ai/directory/data-databases/): 182 listed data and database skills.
   - [Security Skills for Claude Code and Codex](https://skills.suedeai.ai/directory/security/): 116 listed security skills.
-  - [Frontend and Design Skills for Claude Code and Codex](https://skills.suedeai.ai/directory/frontend-design/): 219 listed frontend and design skills.
+  - [Frontend and Design Skills for Claude Code and Codex](https://skills.suedeai.ai/directory/frontend-design/): 224 listed frontend and design skills.
   - [Writing and Editing Skills for Claude Code and Codex](https://skills.suedeai.ai/directory/writing-content/): 127 listed writing and editing skills.
   - [Code Review and Code Quality Skills for Claude and Codex](https://skills.suedeai.ai/directory/code-review-quality/): 94 listed code review skills.
   - [Document and Office File Skills for Claude Code and Codex](https://skills.suedeai.ai/directory/documents-office/): 61 listed document and office file skills.
@@ -95,7 +95,7 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
   - [Summarizer skills](https://skills.suedeai.ai/directory/topics/summarizer/): 16 listed skills.
   - [Translation and Localization skills](https://skills.suedeai.ai/directory/topics/translation/): 11 listed skills.
   - [Web Search skills](https://skills.suedeai.ai/directory/topics/search-engine/): 17 listed skills.
-  - [Prompt Generators skills](https://skills.suedeai.ai/directory/topics/prompt-generators/): 20 listed skills.
+  - [Prompt Generators skills](https://skills.suedeai.ai/directory/topics/prompt-generators/): 21 listed skills.
   - [Workflow Automation skills](https://skills.suedeai.ai/directory/topics/workflow-automation/): 14 listed skills.
   - [Documents skills](https://skills.suedeai.ai/directory/topics/documents/): 21 listed skills.
   - [PDF skills](https://skills.suedeai.ai/directory/topics/pdf/): 14 listed skills.
@@ -192,7 +192,7 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
   - [AI Agent Builders skills](https://skills.suedeai.ai/directory/topics/ai-agent-builders/): 56 listed skills.
   - [MCP Servers skills](https://skills.suedeai.ai/directory/topics/mcp-servers/): 84 listed skills.
   - [Subagents and Multi-Agent Orchestration skills](https://skills.suedeai.ai/directory/topics/subagents/): 39 listed skills.
-  - [Prompt Engineering skills](https://skills.suedeai.ai/directory/topics/prompt-engineering/): 30 listed skills.
+  - [Prompt Engineering skills](https://skills.suedeai.ai/directory/topics/prompt-engineering/): 31 listed skills.
   - [Context Engineering and Agent Memory skills](https://skills.suedeai.ai/directory/topics/context-memory/): 31 listed skills.
   - [Evals and Benchmarks skills](https://skills.suedeai.ai/directory/topics/evals/): 27 listed skills.
   - [Agent Tracing and Observability skills](https://skills.suedeai.ai/directory/topics/agent-observability/): 41 listed skills.
@@ -226,7 +226,7 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
   - [Product Photography skills](https://skills.suedeai.ai/directory/topics/product-photography/): 5 listed skills.
   - [Social and Marketing Images skills](https://skills.suedeai.ai/directory/topics/social-media-graphics/): 8 listed skills.
   - [Graphic Design and Posters skills](https://skills.suedeai.ai/directory/topics/graphic-design/): 8 listed skills.
-  - [Icons and Illustrations skills](https://skills.suedeai.ai/directory/topics/icons-illustrations/): 9 listed skills.
+  - [Icons and Illustrations skills](https://skills.suedeai.ai/directory/topics/icons-illustrations/): 10 listed skills.
   - [Generative Art skills](https://skills.suedeai.ai/directory/topics/generative-art/): 3 listed skills.
   - [3D Generation and Rendering skills](https://skills.suedeai.ai/directory/topics/3d-generation/): 7 listed skills.
   - [Design Systems and Tokens skills](https://skills.suedeai.ai/directory/topics/design-systems/): 26 listed skills.
@@ -240,7 +240,7 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
   - [Video Enhancement skills](https://skills.suedeai.ai/directory/topics/video-enhancement/): 3 listed skills.
   - [Video Avatars and AI Presenters skills](https://skills.suedeai.ai/directory/topics/video-avatars/): 13 listed skills.
   - [Subtitles and Captions skills](https://skills.suedeai.ai/directory/topics/subtitles-captions/): 6 listed skills.
-  - [Animation and Motion Graphics skills](https://skills.suedeai.ai/directory/topics/animation-motion/): 26 listed skills.
+  - [Animation and Motion Graphics skills](https://skills.suedeai.ai/directory/topics/animation-motion/): 28 listed skills.
   - [YouTube Tools skills](https://skills.suedeai.ai/directory/topics/youtube/): 25 listed skills.
   - [Short-Form Clips and Reels skills](https://skills.suedeai.ai/directory/topics/short-form-clips/): 8 listed skills.
   - [Screen Recording and Product Demos skills](https://skills.suedeai.ai/directory/topics/screen-recording/): 8 listed skills.
@@ -269,7 +269,7 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
   - [Market Research skills](https://skills.suedeai.ai/directory/topics/market-research/): 15 listed skills.
   - [Press Releases and PR skills](https://skills.suedeai.ai/directory/topics/press-releases/): 6 listed skills.
   - [Newsletters skills](https://skills.suedeai.ai/directory/topics/newsletters/): 9 listed skills.
-- [Skills by cost and license](https://skills.suedeai.ai/directory/pricing/): free and open source (3,673), free skill, needs a service (340), non-commercial license (80), restricted license (23).
+- [Skills by cost and license](https://skills.suedeai.ai/directory/pricing/): free and open source (3,680), free skill, needs a service (340), non-commercial license (80), restricted license (23).
 - [Skills by capability](https://skills.suedeai.ai/directory/features/): 14 capability filters, including official publishers, MCP servers, API keys and no-setup skills.
 - [New agent skills](https://skills.suedeai.ai/directory/new/): 127 new listings and 90 updated in the 30 days through January 2, 2027; the global source snapshot remains October 22, 2026.
 - [Top 100 agent skills](https://skills.suedeai.ai/directory/top/): the highest Suede Skill Check scores among third-party skills.
@@ -341,6 +341,13 @@ Recognition: Suede Skills is #10 in HOL's "Best Codex Plugins in 2026", an edito
 - [Suede Design Guides Skills](https://skills.suedeai.ai/skills/suede-design-guides.html): Pick one of six official design guides for a layout with no rules, map its spacing, grid and breakpoints to your tokens, and measure the render.
 - [Suede Unslop UI Skills](https://skills.suedeai.ai/skills/suede-unslop-ui.html): Find and fix ten tells of an AI-generated interface, and clean up a cluttered dashboard while keeping every filter, figure and feature.
 - [Suede Animation Tools Skills](https://skills.suedeai.ai/skills/suede-animation-tools.html): Pick the smallest tool for each interface animation, from plain CSS to Motion, Anime.js and Lottie, with license, size and reduced-motion checks.
+- [Suede Phone Fixes Skills](https://skills.suedeai.ai/skills/suede-phone-fixes.html): A site looks fine on a computer and feels wrong on a phone. Scan the code, fix each fault at its cause, and hand over a short check for a real phone.
+- [Suede Improve Animations Skills](https://skills.suedeai.ai/skills/suede-improve-animations.html): Animations already exist and feel slow, janky, jumpy or too much. List them, ask five questions of each, and prove every fix by repeating what failed.
+- [Suede Animation Vocabulary Skills](https://skills.suedeai.ai/skills/suede-animation-vocabulary.html): The user can picture a motion effect and lacks the word for it, or heard a term and wants it explained in plain words.
+- [Suede UI Research Skills](https://skills.suedeai.ai/skills/suede-ui-research.html): A screen, component or flow needs grounding in real products before it is designed or built, or a builder needs a brief with sources.
+- [Suede Pick a UI Library Skills](https://skills.suedeai.ai/skills/suede-pick-a-ui-library.html): The user needs a part such as toasts, a table, a chart or a date picker, or asks whether an installed package is still good.
+- [Suede Learn My Taste Skills](https://skills.suedeai.ai/skills/suede-learn-my-taste.html): The user wants this session's design corrections, hand edits or approvals saved as rules, or an old list of taste rules tidied.
+- [Suede Find Me a Prompt Skills](https://skills.suedeai.ai/skills/suede-find-me-a-prompt.html): The user has a project and no clear next ask. Match what is in the repository against nineteen Suede prompts and offer the ones with proof.
 - [Suede Copy Skills](https://skills.suedeai.ai/skills/suede-copy.html): Conversion and SEO copy in one writing lane: headline formulas, persuasion frameworks, brand voice, answer-first copy for AI search, and an anti-slop gate.
 - [Suede Slop Stop Skills](https://skills.suedeai.ai/skills/suede-deslop.html): Context-aware anti-slop cleanup or findings-only audit that preserves facts, voice, house style, and intentional phrasing, invents nothing, and never claims to identify authorship.
 - [Suede SEO Audit Skills](https://skills.suedeai.ai/skills/suede-seo-audit.html): SEO, AEO, GEO, AI EO, metadata, schema, link, and crawlability audit.

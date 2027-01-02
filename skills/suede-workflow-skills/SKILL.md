@@ -102,6 +102,7 @@ cap.
 | Design the system: entities, write paths, agent vs. human routing | `suede-ops-architecture` |
 | Search competing plans, then build and gate one multi-file change | `suede-graph-flo-xr` |
 | Explicit project review of recurring agent rework and automation opportunities. Session history requires opt-in | `suede-upskill` |
+| No clear ask: a ready prompt that fits this repository, with proof | `suede-find-me-a-prompt` |
 | Add or update a skill in the Suede Skills pack, rebuild docs and verify directory evidence and live styling | `suede-pack-ship` |
 | Eval cases and acceptance gates for LLM, RAG, or agent behavior | `suede-ai-eval` |
 | Simplify existing code or a user flow and verify behavior before and after | `suede-v2-simplifier` |
@@ -128,6 +129,12 @@ cap.
 | Pick one official design guide for spacing, grid and breakpoints when a layout is cramped or has no rules | `suede-design-guides` |
 | Clean up a screen that looks AI-generated, or a cluttered dashboard that keeps its look | `suede-unslop-ui` |
 | Choose an animation library, or add enter, exit, scroll, reorder or Lottie motion to an interface | `suede-animation-tools` |
+| Phone faults: stuck hover, field zoom, covered buttons, notch, swipes | `suede-phone-fixes` |
+| Motion that exists and feels slow, janky, jumpy or too much | `suede-improve-animations` |
+| The name of a motion effect, and words to ask for it | `suede-animation-vocabulary` |
+| How real products solve a screen, or a build brief with sources | `suede-ui-research` |
+| One library for a UI part, or whether a package is still maintained | `suede-pick-a-ui-library` |
+| Design corrections from this session, saved as rules the user picks | `suede-learn-my-taste` |
 | Image and graphic specs | `suede-image` |
 | Video scripts and edits | `suede-video` |
 | Camera position, lens and movement for an AI shot or a shot list | `suede-camera-tricks` |

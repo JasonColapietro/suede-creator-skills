@@ -1,6 +1,6 @@
 ---
 name: suede-upskill
-description: "Use when explicitly asked to \"find recurring agent rework\" or rank which skills, hooks or automations would prevent repeated corrections in one project. Compare authorized session evidence, fix-up commits and CI failures with existing tools. NOT FOR: grading a model (suede-ai-eval), reviewing a patch (suede-code), or choosing the next product task (suede-workflow-skills)."
+description: "Use when explicitly asked to \"find recurring agent rework\" or rank which skills, hooks or automations would prevent repeated corrections in one project. Compare authorized session evidence, fix-up commits and CI failures with existing tools. NOT FOR: saving one session's design corrections as rules (use suede-learn-my-taste), grading a model (suede-ai-eval), reviewing a patch (suede-code), or choosing the next product task (suede-workflow-skills)."
 metadata:
   display-name: "Suede Upskill Skills"
 ---

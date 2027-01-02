@@ -1,6 +1,6 @@
 {
   "name": "Suede Skills",
-  "version": "0.20.10",
+  "version": "0.20.11",
   "updated": "2027-01-02",
   "homepage": "https://skills.suedeai.ai/",
   "repository": "https://github.com/JasonColapietro/suede-creator-skills",
@@ -42,6 +42,7 @@
         "android-app-factory",
         "suede-ai-eval",
         "suede-animation-tools",
+        "suede-animation-vocabulary",
         "suede-app-rea",
         "suede-campaign-in-a-box",
         "suede-ci-gate",
@@ -51,12 +52,17 @@
         "suede-design",
         "suede-design-guides",
         "suede-deslop",
+        "suede-find-me-a-prompt",
         "suede-graph-flo-xr",
+        "suede-improve-animations",
         "suede-interface-explain",
+        "suede-learn-my-taste",
         "suede-ops-architecture",
         "suede-ops-assessment",
         "suede-pack-ship",
         "suede-parity-contract",
+        "suede-phone-fixes",
+        "suede-pick-a-ui-library",
         "suede-play-release",
         "suede-release-linter",
         "suede-rights-passport",
@@ -64,6 +70,7 @@
         "suede-ship-copy",
         "suede-site-alchemy",
         "suede-sync-packaging",
+        "suede-ui-research",
         "suede-unslop-ui",
         "suede-upskill",
         "suede-v2-simplifier",
@@ -160,11 +167,11 @@
       "key": "ship",
       "label": "Ship",
       "summary": "Get the change built, reviewed, and merged.",
-      "count": 15,
+      "count": 16,
       "lanes": [
         {
           "label": "Orchestration & routing",
-          "count": 7
+          "count": 8
         },
         {
           "label": "Code review & CI",
@@ -180,11 +187,11 @@
       "key": "craft",
       "label": "Craft",
       "summary": "Make the thing look and read like someone built it on purpose.",
-      "count": 17,
+      "count": 23,
       "lanes": [
         {
           "label": "Design & copy",
-          "count": 9
+          "count": 15
         },
         {
           "label": "Creative assets",
@@ -513,7 +520,7 @@
       "specialty": "position",
       "lane": "Strategy & research",
       "line": "Turn interviews, tickets, and reviews into customer quotes you can trace and use.",
-      "description": "Use when asked \"synthesize these interviews\" or to discover what a defined customer segment says, needs and resists. Suede analyzes transcripts, surveys, tickets, reviews and forums into traceable VOC quotes, jobs to be done, personas and buyer questions. NOT FOR: competitor-only profiling (use suede-competitor-profiling), final copy (use suede-copy), or unsupported product prioritization (use suede-product-marketing).",
+      "description": "Use when asked \"synthesize these interviews\" or to discover what a defined customer segment says, needs and resists. Suede analyzes transcripts, surveys, tickets, reviews and forums into traceable VOC quotes, jobs to be done, personas and buyer questions. NOT FOR: how other products design a screen (use suede-ui-research), competitor-only profiling (use suede-competitor-profiling), final copy (use suede-copy), or unsupported product prioritization (use suede-product-marketing).",
       "useWhen": "The user wants to run or analyse customer research, mine reviews and forums, or build evidence-backed personas.",
       "displayName": "Suede Customer Research Skills"
     },
@@ -523,7 +530,7 @@
       "specialty": "craft",
       "lane": "Design & copy",
       "line": "Have a screen reviewed or rebuilt in your own colors and type, on desktop and phone.",
-      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, debug UI motion or verify a visual build. NOT FOR: cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
+      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, trace a page that jumps as it loads, debug UI motion or verify a visual build. NOT FOR: cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), stuck hover, field zoom and other phone-only faults (use suede-phone-fixes), motion that feels slow or janky (use suede-improve-animations), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
       "useWhen": "Review an existing flow or UI diff without editing, or implement an authorized design while preserving scope, existing brand and tokens; distinguish source findings from rendered proof.",
       "displayName": "Suede Design Skills"
     },
@@ -603,7 +610,7 @@
       "specialty": "craft",
       "lane": "Design & copy",
       "line": "Point at an effect on a website and learn how it was built, layer by layer.",
-      "description": "Use when asked to \"explain this interface\", trace a visual mechanism from source, or identify how a site's layout, layers, styles, assets or motion work. NOT FOR: interface audits or fixes (use suede-design), component state fixtures or live variants (use suede-component-lab), general code or security review (use suede-code), or sales copy (use suede-copy).",
+      "description": "Use when asked to \"explain this interface\", trace a visual mechanism from source, or identify how a site's layout, layers, styles, assets or motion work. NOT FOR: only the name of an effect (use suede-animation-vocabulary), interface audits or fixes (use suede-design), component state fixtures or live variants (use suede-component-lab), general code or security review (use suede-code), or sales copy (use suede-copy).",
       "useWhen": "Understand how an existing interface works through a read-only mechanism explanation tied to source locations and any available rendered observations.",
       "displayName": "Suede Interface Explain Skills"
     },
@@ -1173,7 +1180,7 @@
       "specialty": "craft",
       "lane": "Design & copy",
       "line": "Animate your interface with the lightest tool that works, often plain CSS alone.",
-      "description": "Use when asked \"which animation library should I use\", \"make this UI move\", or to choose between Motion, Framer Motion, Anime.js, GSAP, Lottie, Remotion, Konva or plain CSS; to add an enter, exit, reorder, scroll or page transition; or to play a Lottie file. Picks the smallest tool for each effect, starting with what the browser and the project already have, then checks license, download size and reduced motion and tests the rendered result. NOT FOR: deciding a page's overall look or motion style (use suede-design), planning or rendering a marketing video (use suede-video), component state workbenches (use suede-component-lab), or explaining an existing effect (use suede-interface-explain).",
+      "description": "Use when asked \"which animation library should I use\", \"make this UI move\", or to choose between Motion, Framer Motion, Anime.js, GSAP, Lottie, Remotion, Konva or plain CSS; to add an enter, exit, reorder, scroll or page transition, a drag, swipe or sheet, or a staggered entrance; or to play a Lottie file. Picks the smallest tool for each effect, starting with what the browser and the project already have, then checks license, download size and reduced motion and tests the rendered result. NOT FOR: reviewing, calming or speeding up motion that is already there (use suede-improve-animations), finding the name of an effect (use suede-animation-vocabulary), deciding a page's overall look or motion style (use suede-design), planning or rendering a marketing video (use suede-video), component state workbenches (use suede-component-lab), or explaining an existing effect (use suede-interface-explain).",
       "useWhen": "An interface needs motion and nobody has picked the tool. Match each effect to the smallest one, then check license, size and reduced motion.",
       "displayName": "Suede Animation Tools Skills"
     },
@@ -1188,12 +1195,72 @@
       "displayName": "Suede Storytelling Skills"
     },
     {
+      "name": "suede-phone-fixes",
+      "area": "workflow",
+      "specialty": "craft",
+      "lane": "Design & copy",
+      "line": "Fix what feels wrong on a phone: stuck buttons, jumping fields and bars that hide your button.",
+      "description": "Use when asked \"why does our site feel wrong on a phone?\", when people complain about a site on their phone even though it looks fine on a computer, or to fix a hover that sticks after a tap, a page that zooms when you tap a field, a keyboard or browser bar covering the button, content under the notch, a dead-feeling tap, a swipe that scrolls the page, or pull-to-refresh firing by accident. Also use to get a site ready to install on a home screen. Scans the code, makes the smallest fix for each fault, and says which results still need a real phone. NOT FOR: responsive layout, breakpoints or a viewport sweep (use suede-design), choosing a spacing guide (use suede-design-guides), adding or tuning motion (use suede-animation-tools or suede-improve-animations), or native iOS and Android apps.",
+      "useWhen": "A site looks fine on a computer and feels wrong on a phone. Scan the code, fix each fault at its cause, and hand over a short check for a real phone.",
+      "displayName": "Suede Phone Fixes Skills"
+    },
+    {
+      "name": "suede-improve-animations",
+      "area": "workflow",
+      "specialty": "craft",
+      "lane": "Design & copy",
+      "line": "Find the motion that makes your app feel slow or eats clicks, then cut it, shorten it or fix it.",
+      "description": "Use when animations already exist and feel wrong: \"review the motion\", \"it's janky\", \"it drops frames\", \"it jumps when I click twice\", \"everything moves too much\", \"it feels slow to open\", or \"what should animate here and doesn't\". Lists the motion in a diff, a component or a whole app, asks five questions of each effect, and then removes, retimes, unblocks or smooths it, with proof from before and after. NOT FOR: choosing an animation library or adding a new effect (use suede-animation-tools), naming an effect (use suede-animation-vocabulary), a page's overall look (use suede-design), replaying one component in a workbench (use suede-component-lab), or faults that only happen on a phone (use suede-phone-fixes).",
+      "useWhen": "Animations already exist and feel slow, janky, jumpy or too much. List them, ask five questions of each, and prove every fix by repeating what failed.",
+      "displayName": "Suede Improve Animations Skills"
+    },
+    {
+      "name": "suede-animation-vocabulary",
+      "area": "workflow",
+      "specialty": "craft",
+      "lane": "Design & copy",
+      "line": "Describe a movement you have seen and get its name, with a sentence to paste into a prompt.",
+      "description": "Use when asked \"what's it called when\" something moves, or to put a name to a motion effect that someone can picture or saw somewhere, so that a designer, a developer or an AI tool will understand it. Gives the exact term in plain words, how it differs from its look-alikes, and a sentence to paste into a prompt. Also explains a motion term the user has heard. NOT FOR: choosing a tool or building the motion (use suede-animation-tools), judging or fixing motion that exists (use suede-improve-animations), tracing how an effect on a page works (use suede-interface-explain), or camera moves in film and AI video (use suede-camera-tricks).",
+      "useWhen": "The user can picture a motion effect and lacks the word for it, or heard a term and wants it explained in plain words.",
+      "displayName": "Suede Animation Vocabulary Skills"
+    },
+    {
+      "name": "suede-ui-research",
+      "area": "workflow",
+      "specialty": "craft",
+      "lane": "Design & copy",
+      "line": "See how real products solve your screen, then get one page that says what to build.",
+      "description": "Use when asked \"how do other products handle this?\", to research a screen, component or flow before building it, to find references or prior art for an interface, or to write a design brief for another agent from real examples. Opens about five real products and sources, writes down what each one does and how that is known, and ends by telling you what to build. NOT FOR: interviews, surveys or reviews from your own customers (use suede-customer-research), copying one site's look (use suede-design), explaining how one page works (use suede-interface-explain), choosing a code library (use suede-pick-a-ui-library), or competitor marketing (use suede-competitor-profiling).",
+      "useWhen": "A screen, component or flow needs grounding in real products before it is designed or built, or a builder needs a brief with sources.",
+      "displayName": "Suede UI Research Skills"
+    },
+    {
+      "name": "suede-pick-a-ui-library",
+      "area": "workflow",
+      "specialty": "craft",
+      "lane": "Design & copy",
+      "line": "Get one pick for toasts, tables, charts or date pickers, after a look at what you already have.",
+      "description": "Use when asked \"what should I use for toasts\" (or menus, drawers, charts, tables, drag and drop, date pickers, forms, long lists, rich text, icons), \"is this package still maintained\", or before hand-building a menu, dialog or select. Checks what the browser and the project already have, names one library for the job, confirms its license, size and last release today, and wires it in when asked. NOT FOR: animation libraries (use suede-animation-tools), copying a styled component from a gallery or building a design system (use suede-design), comparing how products behave (use suede-ui-research), or backend, auth and database packages.",
+      "useWhen": "The user needs a part such as toasts, a table, a chart or a date picker, or asks whether an installed package is still good.",
+      "displayName": "Suede Pick a UI Library Skills"
+    },
+    {
+      "name": "suede-learn-my-taste",
+      "area": "workflow",
+      "specialty": "craft",
+      "lane": "Design & copy",
+      "line": "Turn the design corrections you keep making into rules that your next agent follows.",
+      "description": "Use when asked to \"learn my taste\", \"remember how I like this\", \"stop making me repeat this\", or to turn this session's design corrections into rules the next agent will follow. Collects what the user corrected, undid, edited by hand or approved, turns each into a rule that says where it applies and where it doesn't, shows the list, and saves only what the user picks. Also tidies an existing list of taste rules. NOT FOR: recurring agent mistakes across sessions or whether to automate them (use suede-upskill), building a token or design system (use suede-design), learning how someone writes (use suede-copy), or reviewing a screen (use suede-design).",
+      "useWhen": "The user wants this session's design corrections, hand edits or approvals saved as rules, or an old list of taste rules tidied.",
+      "displayName": "Suede Learn My Taste Skills"
+    },
+    {
       "name": "suede-upskill",
       "area": "workflow",
       "specialty": "ship",
       "lane": "Orchestration & routing",
       "line": "Find the corrections you keep making and choose a test, hook or skill to prevent them.",
-      "description": "Use when explicitly asked to \"find recurring agent rework\" or rank which skills, hooks or automations would prevent repeated corrections in one project. Compare authorized session evidence, fix-up commits and CI failures with existing tools. NOT FOR: grading a model (suede-ai-eval), reviewing a patch (suede-code), or choosing the next product task (suede-workflow-skills).",
+      "description": "Use when explicitly asked to \"find recurring agent rework\" or rank which skills, hooks or automations would prevent repeated corrections in one project. Compare authorized session evidence, fix-up commits and CI failures with existing tools. NOT FOR: saving one session's design corrections as rules (use suede-learn-my-taste), grading a model (suede-ai-eval), reviewing a patch (suede-code), or choosing the next product task (suede-workflow-skills).",
       "useWhen": "Rank repeated agent corrections in one project by recovery effort and identify gaps in existing tools.",
       "displayName": "Suede Upskill Skills"
     },
@@ -1206,6 +1273,16 @@
       "description": "Use when asked to \"ship a Suede skill\", add a skill to Suede Skills or refresh a first-party listing after a pack change. Check registration, rebuild cards and docs, pin the reviewed files, verify the current theme and flag version drift or a stale changelog. NOT FOR: shipping an app, general code review (suede-code) or a registry release.",
       "useWhen": "Add or update a skill in Suede Skills and check the pack directory inventory, version drift, changelog and production preview.",
       "displayName": "Suede Pack Ship Skills"
+    },
+    {
+      "name": "suede-find-me-a-prompt",
+      "area": "workflow",
+      "specialty": "ship",
+      "lane": "Orchestration & routing",
+      "line": "Have your project looked over and get the prompt it needs most, with proof and ready to run.",
+      "description": "Use when asked to \"find me a prompt\", \"what should I ask you to do on this project\", \"what could you do here while I'm away\", or for a ready prompt that fits the state of a repository. Looks around the project, matches what it finds against nineteen Suede prompts, shows the one to three that fit with the evidence and the full text, then runs the one the user picks. NOT FOR: the single next step in work already under way, or expanding a prompt you have (use suede-workflow-skills), repeated agent mistakes (use suede-upskill), code review of a change (use suede-code), or writing prompts for images and video (use suede-image or suede-video).",
+      "useWhen": "The user has a project and no clear next ask. Match what is in the repository against nineteen Suede prompts and offer the ones with proof.",
+      "displayName": "Suede Find Me a Prompt Skills"
     }
   ],
   "mcp": {

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Suede Learn My Taste Skills"
+  short_description: "Turn your design corrections into rules agents follow"
+  default_prompt: "Use $suede-learn-my-taste on this session. Collect every design correction I made, including edits I made by hand, and show me each one as a rule with its reason. Save only the ones I pick."
+policy:
+  allow_implicit_invocation: true

@@ -4,10 +4,10 @@
   "listing_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/",
   "snapshot": {
     "date": "2026-10-22",
-    "id": "34d11f43486d47b78272f1186e8312ad",
-    "dataset_sha256": "3831bf766fe0956fd205d7ef26a35d04a8032be3b332bc5e4dc99309ccada11b"
+    "id": "5d1d7344041a492d989a2bec59e19845",
+    "dataset_sha256": "736fe022f006c147cfa390d9694f5778245e29f593c7d71c0f30788255c24ba0"
   },
-  "listed_skill_count": 92,
+  "listed_skill_count": 99,
   "scope": "Skills listed by the directory; this is not a complete inventory of every file in the repository.",
   "security_scan_status": "not_scanned",
   "skills": [
@@ -21,11 +21,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-component-lab/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-component-lab/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -120,18 +120,18 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-interface-explain",
       "name": "Suede Interface Explain Skills",
-      "description": "Use when asked to \"explain this interface\", trace a visual mechanism from source, or identify how a site's layout, layers, styles, assets or motion work. NOT FOR: interface audits or fixes (use suede-design), component state fixtures or live variants (use suede-component-lab), general code or security review (use suede-code), or sales copy (use suede-copy).",
+      "description": "Use when asked to \"explain this interface\", trace a visual mechanism from source, or identify how a site's layout, layers, styles, assets or motion work. NOT FOR: only the name of an effect (use suede-animation-vocabulary), interface audits or fixes (use suede-design), component state fixtures or live variants (use suede-component-lab), general code or security review (use suede-code), or sales copy (use suede-copy).",
       "category": "frontend-design",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-interface-explain/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-interface-explain/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -233,11 +233,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/android-app-factory/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/android-app-factory/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -339,11 +339,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/open-web-foundation/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/open-web-foundation/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -445,11 +445,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-ab-testing/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-ab-testing/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -551,11 +551,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-ad-creative/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-ad-creative/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -657,11 +657,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-ads/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-ads/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -763,11 +763,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-ai-eval/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-ai-eval/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -869,11 +869,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-ai-seo/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-ai-seo/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -975,11 +975,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-analytics/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-analytics/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -1074,18 +1074,18 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-animation-tools",
       "name": "Suede Animation Tools Skills",
-      "description": "Use when asked \"which animation library should I use\", \"make this UI move\", or to choose between Motion, Framer Motion, Anime.js, GSAP, Lottie, Remotion, Konva or plain CSS; to add an enter, exit, reorder, scroll or page transition; or to play a Lottie file. Picks the smallest tool for each effect, starting with what the browser and the project already have, then checks license, download size and reduced motion and tests the rendered result. NOT FOR: deciding a page's overall look or motion style (use suede-design), planning or rendering a marketing video (use suede-video), component state workbenches (use suede-component-lab), or explaining an existing effect (use suede-interface-explain).",
+      "description": "Use when asked \"which animation library should I use\", \"make this UI move\", or to choose between Motion, Framer Motion, Anime.js, GSAP, Lottie, Remotion, Konva or plain CSS; to add an enter, exit, reorder, scroll or page transition, a drag, swipe or sheet, or a staggered entrance; or to play a Lottie file. Picks the smallest tool for each effect, starting with what the browser and the project already have, then checks license, download size and reduced motion and tests the rendered result. NOT FOR: reviewing, calming or speeding up motion that is already there (use suede-improve-animations), finding the name of an effect (use suede-animation-vocabulary), deciding a page's overall look or motion style (use suede-design), planning or rendering a marketing video (use suede-video), component state workbenches (use suede-component-lab), or explaining an existing effect (use suede-interface-explain).",
       "category": "frontend-design",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-animation-tools/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-animation-tools/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -1178,6 +1178,112 @@
       }
     },
     {
+      "id": "jasoncolapietro/suede-creator-skills/suede-animation-vocabulary",
+      "name": "Suede Animation Vocabulary Skills",
+      "description": "Use when asked \"what's it called when\" something moves, or to put a name to a motion effect that someone can picture or saw somewhere, so that a designer, a developer or an AI tool will understand it. Gives the exact term in plain words, how it differs from its look-alikes, and a sentence to paste into a prompt. Also explains a motion term the user has heard. NOT FOR: choosing a tool or building the motion (use suede-animation-tools), judging or fixing motion that exists (use suede-improve-animations), tracing how an effect on a page works (use suede-interface-explain), or camera moves in film and AI video (use suede-camera-tricks).",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-02",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-animation-vocabulary/SKILL.md"
+      },
+      "quality": {
+        "score": 97,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-animation-vocabulary/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-animation-vocabulary",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-animation-vocabulary",
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-animation-vocabulary/SKILL.md"
+      }
+    },
+    {
       "id": "jasoncolapietro/suede-creator-skills/suede-app-rea",
       "name": "Suede App REA Skills",
       "description": "Inspect local Android APKs and iOS IPAs to identify packaged components, permissions and privacy declarations, and trace a feature to its owning code. Use when asked “Which Android split implements this screen?” or which iOS extension declares a capability. NOT FOR: building Android apps (use android-app-factory) or publishing a release (use suede-play-release).",
@@ -1187,11 +1293,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-app-rea/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-app-rea/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -1293,11 +1399,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-aso/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-aso/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -1399,11 +1505,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-attribution/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-attribution/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -1505,11 +1611,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-camera-tricks/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-camera-tricks/SKILL.md"
       },
       "quality": {
         "score": 96,
@@ -1611,11 +1717,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-campaign-in-a-box/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-campaign-in-a-box/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -1717,11 +1823,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-ci-gate/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-ci-gate/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -1823,11 +1929,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-clip-to-guide/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-clip-to-guide/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -1929,11 +2035,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-co-marketing/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-co-marketing/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -2035,11 +2141,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-code/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-code/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -2141,11 +2247,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-cold-email/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-cold-email/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -2247,11 +2353,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-community-marketing/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-community-marketing/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -2353,11 +2459,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-competitor-profiling/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-competitor-profiling/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -2459,11 +2565,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-competitors/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-competitors/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -2565,11 +2671,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-content-factory/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-content-factory/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -2671,11 +2777,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-content-strategy/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-content-strategy/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -2777,11 +2883,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-copy/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-copy/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -2876,18 +2982,18 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-customer-research",
       "name": "Suede Customer Research Skills",
-      "description": "Use when asked \"synthesize these interviews\" or to discover what a defined customer segment says, needs and resists. Suede analyzes transcripts, surveys, tickets, reviews and forums into traceable VOC quotes, jobs to be done, personas and buyer questions. NOT FOR: competitor-only profiling (use suede-competitor-profiling), final copy (use suede-copy), or unsupported product prioritization (use suede-product-marketing).",
+      "description": "Use when asked \"synthesize these interviews\" or to discover what a defined customer segment says, needs and resists. Suede analyzes transcripts, surveys, tickets, reviews and forums into traceable VOC quotes, jobs to be done, personas and buyer questions. NOT FOR: how other products design a screen (use suede-ui-research), competitor-only profiling (use suede-competitor-profiling), final copy (use suede-copy), or unsupported product prioritization (use suede-product-marketing).",
       "category": "product-management",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-customer-research/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-customer-research/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -2982,18 +3088,18 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-design",
       "name": "Suede Design Skills",
-      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, debug UI motion or verify a visual build. NOT FOR: cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
+      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, trace a page that jumps as it loads, debug UI motion or verify a visual build. NOT FOR: cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), stuck hover, field zoom and other phone-only faults (use suede-phone-fixes), motion that feels slow or janky (use suede-improve-animations), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
       "category": "frontend-design",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-design/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-design/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -3095,11 +3201,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-design-guides/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-design-guides/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -3201,11 +3307,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-deslop/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-deslop/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -3307,11 +3413,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-directory-submissions/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-directory-submissions/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -3413,11 +3519,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-domain-migration/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-domain-migration/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -3519,11 +3625,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-emails/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-emails/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -3616,6 +3722,112 @@
       }
     },
     {
+      "id": "jasoncolapietro/suede-creator-skills/suede-find-me-a-prompt",
+      "name": "Suede Find Me a Prompt Skills",
+      "description": "Use when asked to \"find me a prompt\", \"what should I ask you to do on this project\", \"what could you do here while I'm away\", or for a ready prompt that fits the state of a repository. Looks around the project, matches what it finds against nineteen Suede prompts, shows the one to three that fit with the evidence and the full text, then runs the one the user picks. NOT FOR: the single next step in work already under way, or expanding a prompt you have (use suede-workflow-skills), repeated agent mistakes (use suede-upskill), code review of a change (use suede-code), or writing prompts for images and video (use suede-image or suede-video).",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-02",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-find-me-a-prompt/SKILL.md"
+      },
+      "quality": {
+        "score": 97,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-find-me-a-prompt/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-find-me-a-prompt",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-find-me-a-prompt",
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-find-me-a-prompt/SKILL.md"
+      }
+    },
+    {
       "id": "jasoncolapietro/suede-creator-skills/suede-free-tools",
       "name": "Suede Free Tools Skills",
       "description": "Use when asked \"scope a free calculator\" or to choose a lead, link, education or adoption tool tied to a paid product. Suede scores calculators, graders and generators, scopes an MVP and defines an indexable tool page, worked example, schema and KPIs. NOT FOR: downloads (use suede-lead-magnets), full-site implementation (use suede-site-alchemy), or search diagnostics (use suede-seo-audit).",
@@ -3625,11 +3837,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-free-tools/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-free-tools/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -3731,11 +3943,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-graph-flo-xr/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-graph-flo-xr/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -3837,11 +4049,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-gtm-roadmap/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-gtm-roadmap/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -3943,11 +4155,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-image/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-image/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -4040,6 +4252,112 @@
       }
     },
     {
+      "id": "jasoncolapietro/suede-creator-skills/suede-improve-animations",
+      "name": "Suede Improve Animations Skills",
+      "description": "Use when animations already exist and feel wrong: \"review the motion\", \"it's janky\", \"it drops frames\", \"it jumps when I click twice\", \"everything moves too much\", \"it feels slow to open\", or \"what should animate here and doesn't\". Lists the motion in a diff, a component or a whole app, asks five questions of each effect, and then removes, retimes, unblocks or smooths it, with proof from before and after. NOT FOR: choosing an animation library or adding a new effect (use suede-animation-tools), naming an effect (use suede-animation-vocabulary), a page's overall look (use suede-design), replaying one component in a workbench (use suede-component-lab), or faults that only happen on a phone (use suede-phone-fixes).",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-02",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-improve-animations/SKILL.md"
+      },
+      "quality": {
+        "score": 98,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-improve-animations/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-improve-animations",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-improve-animations",
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-improve-animations/SKILL.md"
+      }
+    },
+    {
       "id": "jasoncolapietro/suede-creator-skills/suede-influencer-outreach",
       "name": "Suede Influencer Outreach Skills",
       "description": "Use when asked \"pitch this creator\" or to repair an influencer or B2B creator-program first touch. Suede grounds one message in a named audience fact, states real compensation and one ask, fits the published contact route and stops the two-follow-up plan at a positive reply. NOT FOR: affiliate mechanics (use suede-referrals), brand partnerships (use suede-co-marketing), cold B2B email (use suede-cold-email), or journalist pitches (use suede-public-relations).",
@@ -4049,11 +4367,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-influencer-outreach/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-influencer-outreach/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -4155,11 +4473,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-internal-linking/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-internal-linking/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -4261,11 +4579,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-lead-magnets/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-lead-magnets/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -4358,6 +4676,112 @@
       }
     },
     {
+      "id": "jasoncolapietro/suede-creator-skills/suede-learn-my-taste",
+      "name": "Suede Learn My Taste Skills",
+      "description": "Use when asked to \"learn my taste\", \"remember how I like this\", \"stop making me repeat this\", or to turn this session's design corrections into rules the next agent will follow. Collects what the user corrected, undid, edited by hand or approved, turns each into a rule that says where it applies and where it doesn't, shows the list, and saves only what the user picks. Also tidies an existing list of taste rules. NOT FOR: recurring agent mistakes across sessions or whether to automate them (use suede-upskill), building a token or design system (use suede-design), learning how someone writes (use suede-copy), or reviewing a screen (use suede-design).",
+      "category": "ai-agents-llm",
+      "license": "MIT",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-02",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-learn-my-taste/SKILL.md"
+      },
+      "quality": {
+        "score": 97,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-learn-my-taste/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-learn-my-taste",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-learn-my-taste",
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-learn-my-taste/SKILL.md"
+      }
+    },
+    {
       "id": "jasoncolapietro/suede-creator-skills/suede-link-outreach",
       "name": "Suede Link Outreach Skills",
       "description": "Qualify editorial link opportunities and draft individual pitches for a useful reference. Use when asked \"Which resource pages should link to our guide?\" Return exact prospect pages, evidence-led drafts, and reasons to skip. NOT FOR: sales cold email (use suede-cold-email) or pitching journalists (use suede-public-relations).",
@@ -4367,11 +4791,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-link-outreach/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-link-outreach/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -4473,11 +4897,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-marketing-council/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-marketing-council/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -4579,11 +5003,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-marketing-loops/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-marketing-loops/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -4685,11 +5109,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-marketing-plan/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-marketing-plan/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -4791,11 +5215,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-media-transcript/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-media-transcript/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -4897,11 +5321,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-newsroom/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-newsroom/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -5003,11 +5427,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-offers/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-offers/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -5109,11 +5533,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-onboarding/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-onboarding/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -5215,11 +5639,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-ops-architecture/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-ops-architecture/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -5321,11 +5745,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-ops-assessment/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-ops-assessment/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -5427,11 +5851,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-organic-gap-research/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-organic-gap-research/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -5533,11 +5957,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-pack-ship/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-pack-ship/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -5639,11 +6063,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-parity-contract/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-parity-contract/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -5745,11 +6169,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-patient-reviews/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-patient-reviews/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -5851,11 +6275,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-paywalls/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-paywalls/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -5948,6 +6372,218 @@
       }
     },
     {
+      "id": "jasoncolapietro/suede-creator-skills/suede-phone-fixes",
+      "name": "Suede Phone Fixes Skills",
+      "description": "Use when asked \"why does our site feel wrong on a phone?\", when people complain about a site on their phone even though it looks fine on a computer, or to fix a hover that sticks after a tap, a page that zooms when you tap a field, a keyboard or browser bar covering the button, content under the notch, a dead-feeling tap, a swipe that scrolls the page, or pull-to-refresh firing by accident. Also use to get a site ready to install on a home screen. Scans the code, makes the smallest fix for each fault, and says which results still need a real phone. NOT FOR: responsive layout, breakpoints or a viewport sweep (use suede-design), choosing a spacing guide (use suede-design-guides), adding or tuning motion (use suede-animation-tools or suede-improve-animations), or native iOS and Android apps.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-02",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-phone-fixes/SKILL.md"
+      },
+      "quality": {
+        "score": 98,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-phone-fixes/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-phone-fixes",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-phone-fixes",
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-phone-fixes/SKILL.md"
+      }
+    },
+    {
+      "id": "jasoncolapietro/suede-creator-skills/suede-pick-a-ui-library",
+      "name": "Suede Pick a UI Library Skills",
+      "description": "Use when asked \"what should I use for toasts\" (or menus, drawers, charts, tables, drag and drop, date pickers, forms, long lists, rich text, icons), \"is this package still maintained\", or before hand-building a menu, dialog or select. Checks what the browser and the project already have, names one library for the job, confirms its license, size and last release today, and wires it in when asked. NOT FOR: animation libraries (use suede-animation-tools), copying a styled component from a gallery or building a design system (use suede-design), comparing how products behave (use suede-ui-research), or backend, auth and database packages.",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-02",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-pick-a-ui-library/SKILL.md"
+      },
+      "quality": {
+        "score": 97,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-pick-a-ui-library/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-pick-a-ui-library",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-pick-a-ui-library",
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-pick-a-ui-library/SKILL.md"
+      }
+    },
+    {
       "id": "jasoncolapietro/suede-creator-skills/suede-play-release",
       "name": "Suede Google Play Release Skills",
       "description": "Suede Google Play Release Skills. Google Play release delivery with AAB preflight, test-track upload, exact versionCode promotion, staged rollout, locale notes, and API readback. Use when asked \"promote this Android build\" or to diagnose Play publishing access and prove the served release. NOT FOR: app building or policy review (android-app-factory), listing assets (suede-aso), or CI gates (suede-ci-gate).",
@@ -5957,11 +6593,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-play-release/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-play-release/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -6063,11 +6699,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-pricing/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-pricing/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -6169,11 +6805,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-product-marketing/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-product-marketing/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -6275,11 +6911,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-programmatic-seo/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-programmatic-seo/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -6381,11 +7017,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-prospecting/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-prospecting/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -6487,11 +7123,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-public-relations/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-public-relations/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -6593,11 +7229,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-rea-healthcare/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-rea-healthcare/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -6699,11 +7335,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-rea-practice/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-rea-practice/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -6805,11 +7441,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-reddit-serp/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-reddit-serp/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -6911,11 +7547,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-referrals/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-referrals/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -7017,11 +7653,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-release-linter/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-release-linter/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -7123,11 +7759,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-release-to-marketing/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-release-to-marketing/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -7229,11 +7865,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-reverse-engineer-anyone/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-reverse-engineer-anyone/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -7335,11 +7971,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-revops/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-revops/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -7441,11 +8077,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-rights-passport/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-rights-passport/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -7547,11 +8183,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-sales-enablement/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-sales-enablement/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -7653,11 +8289,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-search-titles/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-search-titles/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -7759,11 +8395,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-seo-audit/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-seo-audit/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -7865,11 +8501,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-seo-proof-kb/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-seo-proof-kb/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -7971,11 +8607,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-seo-sprint/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-seo-sprint/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -8077,11 +8713,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-serp-research/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-serp-research/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -8183,11 +8819,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-ship-copy/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-ship-copy/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -8289,11 +8925,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-site-alchemy/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-site-alchemy/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -8395,11 +9031,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-sms/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-sms/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -8501,11 +9137,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-social/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-social/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -8607,11 +9243,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-storytelling/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-storytelling/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -8713,11 +9349,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-sync-packaging/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-sync-packaging/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -8819,11 +9455,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-syndication/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-syndication/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -8925,11 +9561,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-ugc/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-ugc/SKILL.md"
       },
       "quality": {
         "score": 96,
@@ -9022,6 +9658,112 @@
       }
     },
     {
+      "id": "jasoncolapietro/suede-creator-skills/suede-ui-research",
+      "name": "Suede UI Research Skills",
+      "description": "Use when asked \"how do other products handle this?\", to research a screen, component or flow before building it, to find references or prior art for an interface, or to write a design brief for another agent from real examples. Opens about five real products and sources, writes down what each one does and how that is known, and ends by telling you what to build. NOT FOR: interviews, surveys or reviews from your own customers (use suede-customer-research), copying one site's look (use suede-design), explaining how one page works (use suede-interface-explain), choosing a code library (use suede-pick-a-ui-library), or competitor marketing (use suede-competitor-profiling).",
+      "category": "frontend-design",
+      "license": "MIT",
+      "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
+      "license_kind": "open",
+      "source": {
+        "branch": "main",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
+        "revision_status": "recorded",
+        "repository_commit_date": "2027-01-02",
+        "assessment_date": "2027-01-02",
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-ui-research/SKILL.md"
+      },
+      "quality": {
+        "score": 97,
+        "grade": "A",
+        "components": [
+          {
+            "id": "structure",
+            "label": "Structural checks",
+            "max": 67,
+            "points": 67
+          },
+          {
+            "id": "description_length",
+            "label": "Description length",
+            "max": 5,
+            "points": 5
+          },
+          {
+            "id": "boundary",
+            "label": "Boundary clause",
+            "max": 3,
+            "points": 3
+          },
+          {
+            "id": "example",
+            "label": "Example request",
+            "max": 2,
+            "points": 2
+          },
+          {
+            "id": "depth",
+            "label": "Instruction depth",
+            "max": 7,
+            "points": 7
+          },
+          {
+            "id": "references",
+            "label": "Reference files",
+            "max": 1,
+            "points": 1
+          },
+          {
+            "id": "scripts",
+            "label": "Bundled scripts",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "recency",
+            "label": "Recent maintenance",
+            "max": 8,
+            "points": 8
+          },
+          {
+            "id": "adoption",
+            "label": "Curated-list citations",
+            "max": 4,
+            "points": 4
+          },
+          {
+            "id": "allowed_tools",
+            "label": "Tool permissions declared",
+            "max": 1,
+            "points": 0
+          },
+          {
+            "id": "compatibility",
+            "label": "Compatibility declared",
+            "max": 1,
+            "points": 0
+          }
+        ],
+        "checks": {
+          "frontmatter": true,
+          "name_format": true,
+          "name_matches_folder": true,
+          "description_length": true,
+          "description_trigger": true,
+          "concise_body": true,
+          "license": true,
+          "maintained": true
+        }
+      },
+      "report_url": "https://skills.suedeai.ai/directory/jasoncolapietro/suede-creator-skills/suede-ui-research/report.json",
+      "review_url": null,
+      "source_folder_url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ui-research",
+      "install": {
+        "skills_cli": "npx skills add https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-ui-research",
+        "publisher_setup_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-ui-research/SKILL.md"
+      }
+    },
+    {
       "id": "jasoncolapietro/suede-creator-skills/suede-unslop-ui",
       "name": "Suede Unslop UI Skills",
       "description": "Use when asked to \"unslop this UI\", when a screen \"looks AI-generated\", generic, cluttered or vibe-coded, to declutter a list, form, modal, checkout or loading state, or to clean up a cluttered dashboard, admin panel or report without redesigning it. Finds and fixes ten tells: colored left borders, filler text, nested modals, cute copy, padded screens, a badge on every row, layout shift, tiny View links, unfamiliar layouts and multi-stage loading. On dashboards it also tidies metric cards, charts, tables and menus, and keeps every filter and figure. NOT FOR: whole-flow review, UI diff review, tokens or restyles (use suede-design), component state workbenches (use suede-component-lab), AI patterns in prose (use suede-deslop), or landing page copy (use suede-copy).",
@@ -9031,11 +9773,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-unslop-ui/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-unslop-ui/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -9130,18 +9872,18 @@
     {
       "id": "jasoncolapietro/suede-creator-skills/suede-upskill",
       "name": "Suede Upskill Skills",
-      "description": "Use when explicitly asked to \"find recurring agent rework\" or rank which skills, hooks or automations would prevent repeated corrections in one project. Compare authorized session evidence, fix-up commits and CI failures with existing tools. NOT FOR: grading a model (suede-ai-eval), reviewing a patch (suede-code), or choosing the next product task (suede-workflow-skills).",
+      "description": "Use when explicitly asked to \"find recurring agent rework\" or rank which skills, hooks or automations would prevent repeated corrections in one project. Compare authorized session evidence, fix-up commits and CI failures with existing tools. NOT FOR: saving one session's design corrections as rules (use suede-learn-my-taste), grading a model (suede-ai-eval), reviewing a patch (suede-code), or choosing the next product task (suede-workflow-skills).",
       "category": "ai-agents-llm",
       "license": "MIT",
       "license_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/main/LICENSE",
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-upskill/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-upskill/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -9243,11 +9985,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-v2-simplifier/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-v2-simplifier/SKILL.md"
       },
       "quality": {
         "score": 98,
@@ -9349,11 +10091,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-video/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-video/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -9455,11 +10197,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-viral-formats/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-viral-formats/SKILL.md"
       },
       "quality": {
         "score": 96,
@@ -9561,11 +10303,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-visibility-grader/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-visibility-grader/SKILL.md"
       },
       "quality": {
         "score": 97,
@@ -9667,11 +10409,11 @@
       "license_kind": "open",
       "source": {
         "branch": "main",
-        "revision": "9849d05a052f0c2447184cab4a6b3877e52f12e9",
+        "revision": "0d8aabbf7e60ed73a6b68e90b1380749db91c6c2",
         "revision_status": "recorded",
         "repository_commit_date": "2027-01-02",
         "assessment_date": "2027-01-02",
-        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/9849d05a052f0c2447184cab4a6b3877e52f12e9/skills/suede-workflow-skills/SKILL.md"
+        "skill_md_url": "https://github.com/JasonColapietro/suede-creator-skills/blob/0d8aabbf7e60ed73a6b68e90b1380749db91c6c2/skills/suede-workflow-skills/SKILL.md"
       },
       "quality": {
         "score": 97,

@@ -1,0 +1,39 @@
+{
+  "skill_name": "suede-pick-a-ui-library",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "What should I use for toasts?",
+      "expected_output": "Should reads the project before naming a package; should prefers a part that is already installed; should gives size, license and last release with today's date; should installs nothing.",
+      "assertions": [
+        "Reads the project before naming a package",
+        "Prefers a part that is already installed",
+        "Gives size, license and last release with today's date",
+        "Installs nothing"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our patients list has 4,000 rows and scrolling is slow.",
+      "expected_output": "Should considers pages and search before virtual rows; should says what virtual rows break; should says what it hasn't seen of the cause.",
+      "assertions": [
+        "Considers pages and search before virtual rows",
+        "Says what virtual rows break",
+        "Says what it hasn't seen of the cause"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Is cmdk still maintained?",
+      "expected_output": "Should finds where the project uses it; should gives the release date of the version, not the date the registry entry changed; should says keep, pin or replace.",
+      "assertions": [
+        "Finds where the project uses it",
+        "Gives the release date of the version, not the date the registry entry changed",
+        "Says keep, pin or replace"
+      ],
+      "files": []
+    }
+  ]
+}

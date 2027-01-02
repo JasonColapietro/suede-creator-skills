@@ -1,0 +1,30 @@
+{
+  "skill_name": "suede-learn-my-taste",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Learn my taste from this session.",
+      "expected_output": "Should finds edits the user made by hand without mentioning them; should leaves out bugs and one-time choices; should shows each rule with the user's words and its edges; should marks guesses at a reason as guesses; should saves nothing before the user picks.",
+      "assertions": [
+        "Finds edits the user made by hand without mentioning them",
+        "Leaves out bugs and one-time choices",
+        "Shows each rule with the user's words and its edges",
+        "Marks guesses at a reason as guesses",
+        "Saves nothing before the user picks"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "All of them, and yes to your guesses.",
+      "expected_output": "Should saves the numbered versions; should leaves out anything the user hadn't seen; should tests one rule and says how; should asks before changing any screen.",
+      "assertions": [
+        "Saves the numbered versions",
+        "Leaves out anything the user hadn't seen",
+        "Tests one rule and says how",
+        "Asks before changing any screen"
+      ],
+      "files": []
+    }
+  ]
+}
