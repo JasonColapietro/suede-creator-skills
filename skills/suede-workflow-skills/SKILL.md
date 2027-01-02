@@ -105,6 +105,7 @@ cap.
 | Add or update a skill in the Suede Skills pack, rebuild docs and verify directory evidence and live styling | `suede-pack-ship` |
 | Eval cases and acceptance gates for LLM, RAG, or agent behavior | `suede-ai-eval` |
 | Simplify existing code or a user flow and verify behavior before and after | `suede-v2-simplifier` |
+| Check an AI-built app for 20 common security holes on a test copy | `suede-v2-simplifier` |
 | Keep one canonical value identical across web, app, docs, services | `suede-parity-contract` |
 
 **Code and release quality**
@@ -129,6 +130,9 @@ cap.
 | Choose an animation library, or add enter, exit, scroll, reorder or Lottie motion to an interface | `suede-animation-tools` |
 | Image and graphic specs | `suede-image` |
 | Video scripts and edits | `suede-video` |
+| Camera position, lens and movement for an AI shot or a shot list | `suede-camera-tricks` |
+| Guide pages for a feed: how-to, checklist or explainer as tall pages | `suede-ugc` |
+| A founder story, story post or case study from true facts | `suede-storytelling` |
 
 For an interface request, preserve the requested action. An audit or review is
 read-only; return findings and proposed fixes without editing the application.
@@ -165,6 +169,7 @@ brand. Source inspection supports source findings, not a rendered visual pass.
 | Buyer research, positioning, product messaging | `suede-customer-research`, `suede-product-marketing` |
 | Paid strategy; the ad units themselves | `suede-ads`; `suede-ad-creative` |
 | Organic social, including Instagram account audits; content pipeline; clip to guide | `suede-social`; `suede-newsroom`; `suede-clip-to-guide` |
+| The format for one post; a steady line of short videos | `suede-viral-formats`; `suede-content-factory` |
 | Outbound and pipeline | `suede-cold-email`, `suede-prospecting`, `suede-sales-enablement`, `suede-revops` |
 | PR, partners, community, referrals | `suede-public-relations`, `suede-co-marketing`, `suede-community-marketing`, `suede-referrals` |
 | Lifecycle email and SMS | `suede-emails`, `suede-sms` |
