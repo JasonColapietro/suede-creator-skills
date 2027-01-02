@@ -58,7 +58,8 @@ stop.
 
 Write the rule, then name three other places in this product where it applies.
 
-- Can't find three? It is too small. Say it about the kind of thing, not the one thing.
+- Can't find three? It is too small. Say it about the kind of thing, not the one thing. A
+  measurement for one named part may stay that small, if "Where" says so.
 - Would one of the three look wrong? It is too big. Say what it leaves out.
 
 "Main buttons use at most two words" passes on Save, Book and Send. "All text is short"
@@ -81,7 +82,7 @@ numbered one.
 ### 5. Show the list and stop
 
 ```markdown
-I found 4 rules in this session. Which should I keep?
+I found 3 rules in this session. Which should I keep?
 
 1. Dates are written in words, "Sat Jan 9", never 1/9. Every screen and email. Not exports.
    You said: "nobody knows which one is the month"
@@ -91,13 +92,15 @@ I found 4 rules in this session. Which should I keep?
 3. Maps go above the list. (Weak: this came up once. Narrow version: only the branch page.)
    You said: "oh nice, the map above the list. leave it like that"
 
-Changes a rule you have: number 2 replaces "roomy rows, 24px" from November.
+Changes a rule you have: number 2 would replace "roomy rows, 24px" from November. Is 12px
+right now?
 One-time choices, not saved: the red header for the closing sale.
 Also: `AGENTS.md` doesn't mention `DESIGN.md`. Add one line so that agents read it?
 ```
 
 Surest ones first. Ten at most, and say how many more there are. Show every edge that you
-put on a rule, because they approve what they can see and nothing else goes in the file.
+put on a rule, because they approve what they can see and nothing else goes in the file. "All of them" covers the numbered
+rules. Anything else that you offered, such as the extra line, needs its own answer.
 
 ### 6. Save what they picked
 

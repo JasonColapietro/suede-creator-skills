@@ -156,7 +156,7 @@ Aim for 44 by 44 pixels. To grow the touch area without moving anything:
 Check the neighbors. Two enlarged areas that overlap are worse than one small button.
 
 An icon button that looks lopsided or blue only on iPhone is wearing the system's own
-button style. Give it `color: inherit; padding: 0`.
+button style. Set `padding: 0` and a `color` that shows on the button's own background.
 
 ## Typing
 
@@ -185,8 +185,8 @@ doesn't win, such as `.form-control { font-size: 14px }`.
 | Username, promo code | `autocapitalize="none" autocorrect="off" spellcheck="false"` |
 
 `enterkeyhint="next"`, `"send"`, `"search"` or `"done"` changes the label of the
-return key. Avoid `type="number"` for codes, cards and phone numbers. It drops leading
-zeros and adds stepper behavior.
+return key. Avoid `type="number"` for codes, cards and phone numbers. Code that reads the
+value as a number loses the leading zeros, and scrolling over the field can change it.
 
 ### The keyboard covers the button
 
@@ -307,6 +307,8 @@ An installed app has no browser bar, so check what the bar used to provide.
 :root {
   --edge-top: env(safe-area-inset-top, 0px);
   --edge-bottom: env(safe-area-inset-bottom, 0px);
+  --edge-left: env(safe-area-inset-left, 0px);
+  --edge-right: env(safe-area-inset-right, 0px);
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -314,5 +316,6 @@ input, textarea, select { font-size: max(1rem, 16px); }
 ```
 
 The last two lines of `:root` stop iPhone from enlarging text by itself when the phone turns
-sideways. Use the two edge values in bars as you build them. Add anything else when a screen
+sideways. Use the top and bottom values in bars as you build them, and the side ones on the
+page itself: `padding-inline: max(16px, var(--edge-left)) max(16px, var(--edge-right))`. Add anything else when a screen
 needs it.

@@ -25,7 +25,7 @@ Target users: developers and creators running the skill inside a Claude Code or 
 
 Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, trace a page that jumps as it loads, debug UI motion or verify a visual build.
 
-Out of scope — stuck hover, field zoom and other phone-only faults (use suede-phone-fixes), motion that feels slow or janky (use suede-improve-animations), cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).
+Out of scope — cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), stuck hover, field zoom and other phone-only faults (use suede-phone-fixes), motion that feels slow or janky (use suede-improve-animations), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).
 
 ## Deployment Geography
 

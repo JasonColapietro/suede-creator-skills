@@ -22,7 +22,7 @@ effect is about five seconds a day.
 |---|---|---|---|
 | Switching tabs | 250 ms | 150 | 37.5 s. Remove it |
 | A row's menu at a front desk | 200 ms | 40 | 8 s. Shorten it, or drop it |
-| "Saved", on every save | 220 ms | 60 | 13 s. Only fade it, and let clicks through |
+| "Saved", on every save | 220 ms | 60 | 13 s, but nobody waits for it. Fade it and let clicks through |
 | Cancel-booking dialog | 220 ms | 6 | 1.3 s. Fine |
 | Welcome screen | 900 ms | Once ever | Fine |
 
@@ -165,7 +165,8 @@ properties.
 Let a clock decide, and let the bar only draw it. The clock starts on press, and lifting or
 sliding off stops it. If the bar's own end event ran the delete, an emptying bar could fire
 it. So could a quick second press, because a half-empty bar has less far to go. From the
-keyboard, ask for a second press to confirm.
+keyboard, holding works too, if you ignore the repeats. Offer a dialog to people who can't
+hold.
 
 ### Hover that moves the thing away
 
@@ -179,8 +180,8 @@ has no size either. Check that the thing is visible before you judge how it move
 
 ### A held key or a second save
 
-Holding a shortcut repeats it many times a second, so a toggle flickers. Ignore the event
-when `event.repeat` is true. Saving three times shouldn't stack three messages. Keep one
+Holding a shortcut repeats it many times a second, so a toggle flickers. Call
+`preventDefault()` first, and then return if `event.repeat` is true. Saving three times shouldn't stack three messages. Keep one
 and restart its clock.
 
 ## Ready to paste

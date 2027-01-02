@@ -40,7 +40,7 @@ Rows are for React unless they say otherwise. Vue and Svelte are at the end.
 | Form with many fields and live errors | React Hook Form, `react-hook-form` | 17 KB | MIT, Dec 2026 | Under about six fields. Use the browser's own validation |
 | Checking the shape of data | Zod, `zod` | 5 KB with `zod/mini`, 91 KB with the full import | MIT, Oct 2026 | Never skip the same check on the server |
 | Code in separate boxes | Base UI OTP Field, or `input-otp` without Base UI | 10 KB, or 4 KB | MIT, Dec and Aug 2026 | One plain field works, and it does in most apps. Radix has one too, still marked unstable |
-| Date range or blocked days | React DayPicker, `react-day-picker` | 20 KB | MIT, Dec 2026 | Other calendars matter. Use React Aria |
+| Date range or blocked days | React DayPicker, `react-day-picker` | 20 KB | MIT, Dec 2026 | Strict accessibility needs or many calendars decide it. Use React Aria |
 | File drop area | `react-dropzone` | 7 KB | MIT, Jan 2027 | A file button is enough. Keep the button either way |
 | Color picker | `react-colorful` | 4 KB | MIT, Dec 2026 | `<input type="color">` is enough |
 | Crop a photo | `react-easy-crop` | 8 KB | MIT, Dec 2026 | The server can crop to the center |
@@ -81,8 +81,8 @@ Every drag needs another way to do the same thing: move up and down buttons, or 
 | Rich text editor | Tiptap, `@tiptap/react` | 131 KB with the starter kit | MIT core with paid extras, Dec 2026 | Bold and links are enough. Use a textarea with Markdown |
 | Code editor | CodeMirror 6, `codemirror`, any framework | 124 KB with the basic setup | MIT, parts update often | You only show code. Use Shiki |
 | Colored code blocks | Shiki, `shiki`, any framework | Zero if it runs at build time | MIT, Dec 2026 | People type the code |
-| Show Markdown | `react-markdown` | 36 KB | MIT, Mar 2025 | You control the text. Convert it at build time |
-| Carousel with loop or thumbnails | Embla, `embla-carousel-react` | 8 KB | MIT, Apr 2025 | Scroll snap covers it, and it usually does |
+| Show Markdown | `react-markdown` | 36 KB | MIT, Mar 2025, small and finished | You control the text. Convert it at build time |
+| Carousel with loop or thumbnails | Embla, `embla-carousel-react` | 8 KB | MIT, Apr 2025, next version in testing | Scroll snap covers it, and it usually does |
 | Interactive map | MapLibre GL, `maplibre-gl`, any framework | 258 KB | BSD-3-Clause, Dec 2026 | You show one address. Use a picture and a link. Map tiles come from a provider with its own terms |
 | Audio waveform | wavesurfer.js, `wavesurfer.js`, any framework | 17 KB | BSD-3-Clause, Dec 2026 | `<audio controls>` is enough |
 | Share image drawn from HTML and CSS | Satori, `satori`, or `@vercel/og` | Runs on the server | MPL-2.0, Dec 2026 | One picture for the whole site. Make it once |
@@ -94,7 +94,7 @@ Every drag needs another way to do the same thing: move up and down buttons, or 
 | Data from a server, with loading and refresh | TanStack Query, `@tanstack/react-query` | 10 KB | MIT, Dec 2026 | The framework loads it on the server already |
 | Filters and tabs that survive a reload | The address bar. `nuqs` adds types | 5 KB | MIT, Nov 2026 | The value is private. Don't put it in an address |
 | Date arithmetic | `date-fns` | By function | MIT, May 2026 | Your browsers have `Temporal`, new in Safari 27.3 |
-| Dark mode button in React | `next-themes` | 2 KB | MIT, Mar 2025 | You only follow the system setting. CSS does it |
+| Dark mode button in React | `next-themes` | 2 KB | MIT, Mar 2025, small and finished | You only follow the system setting. CSS does it |
 | Variants of a component in Tailwind | `class-variance-authority` | Under 1 KB | Apache-2.0, 2024, small and finished | A component has one look |
 | Let a later Tailwind class win | `tailwind-merge` | 9 KB | MIT, Dec 2026 | You control every class. Don't pass overrides |
 | Turn class names on and off | `clsx` | Under 1 KB | MIT, 2024, small and finished | You use CSS modules with one class |
@@ -107,7 +107,7 @@ Every drag needs another way to do the same thing: move up and down buttons, or 
 | Unstyled parts | Reka UI, `reka-ui` (Dec 2026) | Bits UI, `bits-ui` (Dec 2026) |
 | Toasts | `vue-sonner` (Dec 2026) | `svelte-sonner` (Nov 2026) |
 | Long lists | `@tanstack/vue-virtual` | `@tanstack/svelte-virtual` |
-| Forms | `vee-validate` (Jun 2025) | `sveltekit-superforms` (Oct 2026) |
+| Forms | `vee-validate` (Jun 2025, next version in testing) | `sveltekit-superforms` (Oct 2026) |
 | Icons | `@lucide/vue` | `@lucide/svelte` |
 
 All are MIT, except Lucide (ISC). Rows above marked "any framework" work here too.

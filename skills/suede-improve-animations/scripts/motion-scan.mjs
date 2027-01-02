@@ -130,7 +130,7 @@ export function scan(target) {
         if (part.ms > 320 && !part.infinite) add("long", rule.file, item.line, `${selector} ${part.name ?? "all"} ${part.ms}ms`);
         const changes = looks.flatMap((frame) => frame.declarations.map((change) => change.prop));
         if (changes.some((prop) => LAYOUT.test(prop))) add("moves-the-page", rule.file, item.line, `${selector} runs ${part.name}, which animates ${changes.find((prop) => LAYOUT.test(prop))}`);
-        if (part.fill && changes.some((prop) => /^(transform|translate|scale|rotate|filter|perspective)$/.test(prop))) add("kept-transform", rule.file, item.line, `${selector} keeps ${part.name} after it ends${fixedOnes.length ? `. Fixed here: ${fixedOnes.slice(0, 3).join(", ")}` : ""}`);
+        if (part.fill && changes.some((prop) => /^(transform|translate|scale|rotate|filter|perspective)$/.test(prop))) add("kept-transform", rule.file, item.line, `${selector} keeps ${part.name} after it ends${fixedOnes.length ? `. Fixed elements in these files: ${fixedOnes.slice(0, 3).join(", ")}` : ""}`);
         if (part.infinite) add("endless", rule.file, item.line, `${selector} loops ${part.name}`);
         if (part.infinite && !inReduced && !/no-preference/.test(atRules(rule)) && !isCalm(selector)) add("no-calm-version", rule.file, item.line, `${selector} loops ${part.name}`);
       }

@@ -145,7 +145,7 @@ signs don't.
 | **Ease-in** | Hangs back, then rushes | Rarely in an interface, because it feels late |
 | **Steps** | Jumps from picture to picture | Pixel art, clocks |
 | **Cubic-bezier** | Four numbers that draw your own curve | When the built-in ones feel weak |
-| **Easing** | The name for all of these together | Asking for "a different easing" |
+| **Easing** | How the speed changes during a move. The rows above are kinds of it | Asking for "a different easing" |
 | **Duration** | How long it takes | Shorter for small things and for things seen often |
 | **Keyframes** | Named stops along the way | Moves with more than a start and an end |
 | **In-between** (tween) | The frames that fill the gap | Talking to animators |
@@ -162,7 +162,7 @@ A spring has no fixed end time. It is pulled to its target and settles.
 | **Critically damped** | Braked just enough: quick, and never past the target |
 | **Stiffness** (tension) | The pull. Turn it up and the thing rushes home |
 | **Mass** | The load on the spring. A heavy one gets going late and is hard to stop |
-| **Velocity** | What it is doing right now, such as 600px a second, downward. Hand it to the next move and there is no seam |
+| **Velocity** | How fast it is moving now, and which way. Hand it to the next move and there is no seam |
 | **Settle** | The last small movements before it rests |
 
 ## Something is wrong

@@ -64,7 +64,7 @@ Paste this, then open the menu or dialog by hand within ten seconds. It lists wh
       found.set(a, {
         part: el.tagName.toLowerCase() + (el.getAttribute("role") ? `[${el.getAttribute("role")}]` : ""),
         what: a.transitionProperty || a.animationName || Object.keys(a.effect.getKeyframes()[0] || {}).join(" "),
-        ms: t.duration, delay: t.delay, easing: a.effect.getKeyframes()[0]?.easing || t.easing,
+        ms: t.duration, delay: t.delay, easing: [a.effect.getKeyframes()[0]?.easing, t.easing].find((e) => e && e !== "linear") || "linear",
       });
     }
     performance.now() < end ? requestAnimationFrame(look) : console.table([...found.values()]);
@@ -77,7 +77,7 @@ It can't see motion drawn frame by frame by a script or on a canvas. If the tabl
 empty and something moved, mark it "watched" and describe it. If nothing moved, write that
 down too, because leaving motion out is a choice.
 
-## Compare counts fairly
+## Compare fairly
 
 - Same width for every reference. 1280 and 412 suit most. If your browser won't go that narrow, use the
   narrowest it has and write it down.

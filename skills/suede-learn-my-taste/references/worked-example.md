@@ -31,7 +31,8 @@ I found 5 rules in this session. Which should I keep?
 5. **The map comes before the list, 280px tall.** (Weak: one page. Narrow version: only the
    branch page.) You said: "oh nice, the map above the list."
 
-**Changes a rule you have:** number 4 replaces "roomy rows, 24px" from November 14.
+**Changes a rule you have:** number 4 would replace "roomy rows, 24px" from
+November 14. Is 12px right now?
 **One-time choices, not saved:** the red header.
 **Also:** `AGENTS.md` doesn't mention `DESIGN.md`. Add one line so that agents read it?
 

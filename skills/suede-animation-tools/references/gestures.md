@@ -34,8 +34,8 @@ your own for something special to your product, such as trimming a clip on a tim
 - **Wait to see which way.** Under 8 to 10 pixels it could still be a tap or a scroll.
 - **Follow one pointer,** by its id. Call `setPointerCapture` as soon as you know it's a
   drag. Without it, a fast finger outruns the handle.
-- **Share with the browser.** `touch-action: pan-x` on a handle that goes up and down,
-  `pan-y` on a row that goes sideways.
+- **Share with the browser.** `touch-action: pan-x pinch-zoom` on a handle that goes up and
+  down, `pan-y pinch-zoom` on a row that goes sideways.
 - **Skip the framework.** Write the position straight to the element on each move.
 - **Past the end, give way, then give less.** In the code below, 60 px of pull shows as 30.
 - **Work out the dimming from the sheet's position,** in the same function.
@@ -45,7 +45,7 @@ your own for something special to your product, such as trimming a clip on a tim
 Decide in this order.
 
 1. Did the browser end it (`pointercancel`)? Put it back.
-2. Was the finger moving back, even slowly? Put it back.
+2. Was the finger on its way back, faster than 0.1 px in a millisecond? Put it back.
 3. Was it a quick push toward closed, over 0.4 px in a millisecond? Close it.
 4. Otherwise only the position counts. Past a third closes it.
 
@@ -56,8 +56,8 @@ covered, and take the nearest stop to that.
 
 If someone grabs it on the way, start from where it is drawn now.
 
-A thrown card may overshoot a little, if that suits the product. The Close button threw
-nothing, so there it lands flat.
+A thrown card may overshoot a little, if that suits the product. When the Close button shuts
+it, don't overshoot.
 
 ## A sheet you can pull down
 
@@ -70,7 +70,7 @@ on January 2, 2027. Change the names and times to the project's.
   transition: transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .sheet[data-dragging] { transition: none; }
-.sheet-handle { touch-action: pan-x; }
+.sheet-handle { touch-action: pan-x pinch-zoom; }
 @media (prefers-reduced-motion: reduce) {
   .sheet { transition-duration: 1ms; }
 }
@@ -85,18 +85,27 @@ export function pullToClose(sheet, handle, { onClose, onMove = () => {} }) {
     sheet.style.transform = `translateY(${shown}px)`;
     onMove(Math.min(1, Math.max(0, shown / sheet.offsetHeight)));
   };
+  const take = (event) => {
+    drag.on = true;
+    handle.setPointerCapture(event.pointerId);
+    sheet.dataset.dragging = "";
+    place(drag.y);
+  };
   const rest = () => { sheet.style.transform = ""; onMove(0); };
 
   handle.addEventListener("pointerdown", (event) => {
     if (drag || event.button > 0) return;
     const at = now();
-    drag = { id: event.pointerId, from: event.clientY - at, y: at, moves: [] };
-    handle.setPointerCapture(event.pointerId);
-    sheet.dataset.dragging = "";
-    place(at);
+    drag = { id: event.pointerId, from: event.clientY - at, start: event.clientY, y: at, moves: [], on: false };
+    if (Math.abs(at) > 1) take(event);
   });
   handle.addEventListener("pointermove", (event) => {
     if (event.pointerId !== drag?.id) return;
+    if (!drag.on) {
+      if (Math.abs(event.clientY - drag.start) < 8) return;
+      drag.from = event.clientY;
+      take(event);
+    }
     drag.y = event.clientY - drag.from;
     drag.moves.push({ y: event.clientY, t: event.timeStamp });
     drag.moves = drag.moves.filter((move) => event.timeStamp - move.t < 80);
@@ -104,8 +113,9 @@ export function pullToClose(sheet, handle, { onClose, onMove = () => {} }) {
   });
   const end = (event) => {
     if (event.pointerId !== drag?.id) return;
-    const { y, moves } = drag;
+    const { y, moves, on } = drag;
     drag = null;
+    if (!on) return;
     delete sheet.dataset.dragging;
     const first = moves.find((move) => event.timeStamp - move.t < 80);
     const last = moves.at(-1);
@@ -114,6 +124,7 @@ export function pullToClose(sheet, handle, { onClose, onMove = () => {} }) {
     const leaves = event.type === "pointerup" && !goingBack && (speed > 0.4 || y > sheet.offsetHeight / 3);
     if (!leaves) return rest();
     sheet.style.transform = "translateY(100%)";
+    sheet.inert = true;
     onMove(1);
     onClose();
   };
@@ -122,8 +133,12 @@ export function pullToClose(sheet, handle, { onClose, onMove = () => {} }) {
 }
 ```
 
-`onClose` changes the app's state at once. Remove the sheet after its transition, with a
-timer as a backup, and clear the style before it opens again. Speed is in pixels per
+A press that moves less than 8 px stays a press, so a button inside the handle still works. A
+sheet that is already moving is taken at once.
+
+`onClose` changes the app's state at once. `inert` keeps a second grab from pulling back a
+sheet that the app has closed. Remove the sheet after its transition, with a timer as a
+backup, and clear both the style and `inert` before it opens again. Speed is in pixels per
 millisecond.
 
 ## Hold to confirm

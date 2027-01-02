@@ -3,7 +3,7 @@
 **Request:** "Improve the animations. This is used all day by the harbor office. It feels
 slow, and clicks get lost."
 
-**What the scan gave:** 18 leads for nine effects. What it couldn't give: the command bar
+**What the scan gave:** 18 leads for eight effects. What it couldn't give: the command bar
 opens dozens of times a day, and "Saved" shows on every save.
 
 ## The list, with verdicts
@@ -16,13 +16,13 @@ opens dozens of times a day, and "Saved" shows on every save.
 | Buttons animate everything on hover | All day | Keep the shadow. Stop the padding, which pushed the next button |
 | Side panel, width | Rarely | Delete the line. An undefined variable had switched it off, so nobody had seen it |
 | "Saved" slides up, one for each save | All day | A short fade, and one message that restarts its clock |
-| Live dot pulses without end | All day | Remove. Nobody could stop it |
+| Live dot pulses without end | It was never visible | Remove |
 | Dialog fades, 200ms | A few times a week | Keep, and let clicks through as it closes |
 
 ## The report
 
-The lost clicks had three causes, and all three are fixed. Four effects made people wait for
-nothing, so those are gone.
+The lost clicks had three causes, and all three are fixed. Two entrances made people wait for
+nothing and two effects did nothing at all, so those four are gone.
 
 **Lost clicks**
 
@@ -37,7 +37,8 @@ line.
 
 **Kept and retimed:** the menu now takes 150ms, using the speed and curve that your styles
 already name. It can't be reached with Tab while it is closed. The dialog's 200ms fade is
-unchanged. People who ask for less motion get the fades without the growing.
+unchanged. The command bar now puts the cursor in its box, so nobody has to click before
+typing. People who ask for less motion get the fades without the growing.
 
 **How it was checked:** the same presses, before and after, in three browsers. Two quick
 presses left the menu open before and closed after. Help moved with the page before and
@@ -46,9 +47,8 @@ fine.
 
 **Noticed and left alone**
 
-1. The command bar doesn't put the cursor in its box, so people click before they type. That
-   probably costs more time than the animation did. Want me to fix it?
-2. The green Live dot never shows. It needs one line of style.
+1. The green Live dot never shows, because it needs one more line of style. Should I add it?
+2. Clicking outside the Account menu doesn't close it.
 
 ## The menu, before and after
 

@@ -18,7 +18,7 @@ fails. Often the best fix is to take one out.
 Any agent that can read the project's web code. Edits need write access. Node 22 or
 newer runs the optional scanner, which only reads files. A browser is needed to see
 motion, test interruptions and measure frames. React Native and native apps follow
-their own rules, so only questions 1 and 3 carry over.
+their own rules. All five questions carry over, and the CSS causes and fixes don't.
 
 ## What each request gets
 
@@ -61,9 +61,9 @@ is opened 60 times takes 24 seconds of someone's day. The limit, with examples, 
 [references/motion-defaults.md](references/motion-defaults.md#what-it-costs-in-a-day).
 
 Then ask what people would miss. If the answer is nothing, remove it. If it is "where the
-panel came from", keep that one cue and cut the rest. An effect that was switched off by
-accident, such as by a missing variable, already has its answer: nobody missed it, so delete
-it.
+panel came from", keep that one cue and cut the rest. An effect that a missing variable
+switched off has been an instant change all along. Delete the line, unless the movement would
+tell people something.
 
 **After you remove one, use the screen.** Load it fresh and check that everything shows, then
 open, close and submit. If something hangs, it was waiting for an event that no longer comes,
@@ -85,6 +85,8 @@ Then look for the cause in the code.
   and change the state at once. Never cure a jump by making people wait.
 - **Anything that happens later:** `setTimeout`, `animationend`, an exit that has to finish
   before the next view may enter. The next press must cancel it.
+- **Anything that loses the cursor:** move the focus in when it opens, and back to the button
+  when it closes.
 - **Anything on top:** a fading layer takes presses until it gets `pointer-events: none`.
 - **Anything with a fixed first frame:** `@keyframes` can't turn around. A transition can, and
   so can a spring.
@@ -150,8 +152,8 @@ when that is all you did.
   retimed, how each was checked, and what still needs eyes or a phone. End with anything
   you noticed and left alone.
 
-Fix without asking when a person loses a click, waits, or can't use something, and the look
-stays. Ask about the rest.
+When they asked for a fix, remove what fails question 1, repair what loses a click or makes
+people wait, and say so. Ask before you change a style that isn't motion.
 
 [references/worked-example.md](references/worked-example.md) shows a small app before and
 after.

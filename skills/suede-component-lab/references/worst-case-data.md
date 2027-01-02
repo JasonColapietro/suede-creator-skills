@@ -4,10 +4,9 @@ A mock-up holds names that its designer made up. A real account holds the ones n
 would. Use this page to fill the fixtures in the
 [state matrix](state-and-stress-matrix.md) and to fix what falls over.
 
-Use values that a support agent has seen: copied from an ID card, pasted from Word, typed
-in a hurry. For the longest case, go by the length that the form or the table allows. If
-there is no limit, that is the first bug to report. Keep them invented, with
-`example.com` addresses.
+Invent values like the ones a support agent sees: copied from an ID card, pasted from Word,
+typed in a hurry. For the longest case, go by the length that the form or the table allows. If
+there is no limit, that is the first bug to report. Use `example.com` addresses.
 
 Put the hardest values near the top of the list, one in each record, so you can tell which
 one did the damage.
