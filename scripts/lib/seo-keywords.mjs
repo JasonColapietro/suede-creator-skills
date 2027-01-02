@@ -818,6 +818,7 @@ export const SEO_KEYWORDS = {
     "refactoring",
     "regression testing",
     "duplicate code",
+    "AI app security check",
     "AI coding workflow",
     "Suede Skills",
   ],
