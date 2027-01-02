@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Customers · Fernhill Supply</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="side"></div><main><h1>Customers</h1><p class="sub">People and shops that order from you.</p><section class="cards" id="cards"></section>
+<section class="card table-card" style="margin-top:22px"><div id="table"></div></section></main>
+<script src="data.js"></script><script src="metrics.js"></script><script src="ui.js"></script>
+<script>
+document.querySelector('#side').outerHTML = UI.sidebar();
+const s = METRICS.summary(DATA.orders), on = new Set(DATA.orders.map(o => o.customer));
+document.querySelector('#cards').innerHTML = [
+  { id: 'customers', icon: '👥', label: 'Active customers', value: on.size, help: 'Customers with at least one order.', tone: 'a' },
+  { id: 'average', icon: '🧮', label: 'Average order', value: UI.money(Math.round(s.average * 100) / 100), help: 'Gross sales divided by orders.', tone: 'b' },
+].map(UI.metricCard).join('');
+document.querySelector('#table').innerHTML = `<table data-testid="customers"><thead><tr><th>Customer</th><th>Region</th><th>Orders</th><th>Gross sales</th><th>Latest status</th></tr></thead><tbody>${DATA.customers.map(c => {
+  const own = DATA.orders.filter(o => o.customer === c.id), last = [...own].sort((a, b) => a.date < b.date ? 1 : -1)[0];
+  return `<tr><td>${c.name}</td><td>${c.region}</td><td>${own.length}</td><td>${UI.money(METRICS.sum(own, o => o.amount))}</td><td>${last ? UI.badge(last.status) : ''}</td></tr>`; }).join('')}</tbody></table>`;
+</script></body></html>
