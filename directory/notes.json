@@ -506,5 +506,14 @@
  "buildermethods/bm-skills/bm-favicon-creator": {
   "text": "Needs rsvg-convert and ImageMagick on your machine. Lucide icons are fetched from lucide.dev, or you can point it at an SVG in your project.",
   "source": "https://github.com/buildermethods/bm-skills/blob/8e044d23db3d7d06e327141fa152f391dd6dfdbc/README.md"
+ },
+ "thejobsapi/skills": {
+  "publisher": "The Jobs API",
+  "text": "The skills use the MIT license. Python 3.10 or later runs the local examples without an account. The free US sample covers 500 postings. Live searches require a connected account and use the plan’s allowance, one country at a time.",
+  "source": "https://github.com/thejobsapi/skills/blob/b50a6247dea4c27b841c9cacbab67b7cb6c33aa2/README.md"
+ },
+ "thejobsapi/skills/thejobsapi": {
+  "text": "Preview the search filters and request limit before connecting. Use Python 3.10 or later for the command-line helper. Account searches require terminal approval. Keep personal details out of search filters.",
+  "source": "https://github.com/thejobsapi/skills/blob/b50a6247dea4c27b841c9cacbab67b7cb6c33aa2/skills/thejobsapi/SKILL.md"
  }
 }

@@ -52,7 +52,8 @@
   "popiliadam/platinum-seo-engine",
   "samber/cc-skills",
   "naorsabag/openhop",
-  "buildermethods/bm-skills"
+  "buildermethods/bm-skills",
+  "thejobsapi/skills"
  ],
  "skills": {
   "appierun/appie-mcp": [
@@ -1181,6 +1182,24 @@
    "sf-import",
    "weekly-summary",
    "whats-next"
+  ],
+  "thejobsapi/skills": [
+   "competitor-hiring",
+   "contract-jobs",
+   "entry-level-jobs",
+   "hiring-intelligence",
+   "internship-finder",
+   "job-alerts",
+   "job-board-builder",
+   "job-location-compare",
+   "job-market-trends",
+   "job-skill-gap",
+   "jobs-api-evaluation",
+   "part-time-jobs",
+   "remote-jobs",
+   "resume-job-match",
+   "salary-research",
+   "thejobsapi"
   ]
  },
  "skill_roots": {
@@ -1464,6 +1483,24 @@
   ],
   "remtion/agent-universe-mcp": [
    "."
+  ],
+  "thejobsapi/skills": [
+   "skills/competitor-hiring",
+   "skills/contract-jobs",
+   "skills/entry-level-jobs",
+   "skills/hiring-intelligence",
+   "skills/internship-finder",
+   "skills/job-alerts",
+   "skills/job-board-builder",
+   "skills/job-location-compare",
+   "skills/job-market-trends",
+   "skills/job-skill-gap",
+   "skills/jobs-api-evaluation",
+   "skills/part-time-jobs",
+   "skills/remote-jobs",
+   "skills/resume-job-match",
+   "skills/salary-research",
+   "skills/thejobsapi"
   ]
  },
  "install_contexts": {

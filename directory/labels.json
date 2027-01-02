@@ -10438,5 +10438,59 @@
  "buildermethods/bm-skills/bm-skill-builder": {
   "category": "ai-agents-llm",
   "summary": "Interviews you about a repeatable process, builds it into an agent skill against a conventions checklist, then checks it with a real run."
+ },
+ "thejobsapi/skills/competitor-hiring": {
+  "category": "business-finance",
+  "summary": "Compare the mix of roles advertised by employers over the same period and distinguish open postings from confirmed hires."
+ },
+ "thejobsapi/skills/contract-jobs": {
+  "category": "business-finance"
+ },
+ "thejobsapi/skills/entry-level-jobs": {
+  "category": "business-finance"
+ },
+ "thejobsapi/skills/hiring-intelligence": {
+  "category": "business-finance",
+  "summary": "Group distinct job ads by employer and worksite, separating recruiters from named employers when the posting identifies them."
+ },
+ "thejobsapi/skills/internship-finder": {
+  "category": "business-finance"
+ },
+ "thejobsapi/skills/job-alerts": {
+  "category": "productivity-knowledge"
+ },
+ "thejobsapi/skills/job-board-builder": {
+  "category": "developer-tools"
+ },
+ "thejobsapi/skills/job-location-compare": {
+  "category": "business-finance",
+  "summary": "Compare openings across cities, count shared postings once in the combined total and keep pay in its original currency."
+ },
+ "thejobsapi/skills/job-market-trends": {
+  "category": "business-finance"
+ },
+ "thejobsapi/skills/job-skill-gap": {
+  "category": "productivity-knowledge"
+ },
+ "thejobsapi/skills/jobs-api-evaluation": {
+  "category": "developer-tools",
+  "summary": "Compare job data providers on a matched sample of listings using coverage, freshness, working links and cost."
+ },
+ "thejobsapi/skills/part-time-jobs": {
+  "category": "business-finance"
+ },
+ "thejobsapi/skills/remote-jobs": {
+  "category": "business-finance"
+ },
+ "thejobsapi/skills/resume-job-match": {
+  "category": "productivity-knowledge",
+  "summary": "Match each requirement in a job posting to evidence in a résumé and flag gaps for the job seeker to review locally."
+ },
+ "thejobsapi/skills/salary-research": {
+  "category": "business-finance"
+ },
+ "thejobsapi/skills/thejobsapi": {
+  "category": "developer-tools",
+  "summary": "Search employer postings by title, location or remote status and report how much of the result set was checked."
  }
 }
