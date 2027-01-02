@@ -7,7 +7,7 @@
   --accent: #c8f04a; --on-accent: #0b0c0a;
   --c1: #c8f04a; --c2: #ff9a76; --c3: #85c7ff; --c4: #f2cc7d;            /* fills that tell items apart */
   --on-c1: #0b0c0a; --on-c2: #0b0c0a; --on-c3: #0b0c0a; --on-c4: #0b0c0a; /* text on each fill */
-  --head: "Guide Head", "Fraunces", Georgia, serif; --body: "Guide Body", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --head: "Guide Head", "Fraunces", serif; --body: "Guide Body", "Inter", sans-serif;
 }
 .light {
   --bg: #f7f6f0; --panel: #ffffff; --line: #d5d3c7; --ink: #15170f; --soft: #4d5145;
