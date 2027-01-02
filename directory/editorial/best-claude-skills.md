@@ -2,9 +2,9 @@
 
 By [Jason Colapietro](https://suedeai.ai/founder), Founder and CEO of Suede.
 
-Scores come from source assessments dated October 22 to December 24, 2026.
+Scores come from source assessments dated October 22, 2026 to January 2, 2027.
 
-**Short answer:** 35 skills share the top score of 99 on the 0 to 99 scale, and `frontend-design-deslop` from samber/cc-skills has the most recorded installs of them. The most installed is `find-skills` from vercel-labs/skills, with 4,924,489 installs recorded by the Vercel Skills CLI and a grade of A. The top 25 below take the best skill from each repository, ranked by Suede Skill Check score across 4,008 third-party skills from 190 repositories. Claude Code, Codex and Cursor read the same Agent Skills format, and each listing shows how to install the skill from its publisher.
+**Short answer:** 35 skills share the top score of 99 on the 0 to 99 scale, and `frontend-design-deslop` from samber/cc-skills has the most recorded installs of them. The most installed is `find-skills` from vercel-labs/skills, with 4,924,489 installs recorded by the Vercel Skills CLI and a grade of A. The top 25 below take the best skill from each repository, ranked by Suede Skill Check score across 4,024 third-party skills from 191 repositories. Claude Code, Codex and Cursor read the same Agent Skills format, and each listing shows how to install the skill from its publisher.
 
 ## What are the best Claude skills right now?
 
@@ -89,7 +89,7 @@ The highest-scoring skill in each of the directory's 16 categories, so you can s
 
 ## How are the best Claude skills ranked?
 
-Every listed skill gets a [Suede Skill Check score](https://skills.suedeai.ai/directory/methodology/) from 0 to 99. The score adds points for passing the structural checks, a clear trigger description, a stated boundary, instruction depth, bundled references and scripts, recent commits, citations from curated lists, and declared tool permissions. A is 90 to 99, B is 80 to 89, C is 70 to 79 and D is below 70. Across the listed third-party skills, 2,443 of 4,008 third-party skills earn an A.
+Every listed skill gets a [Suede Skill Check score](https://skills.suedeai.ai/directory/methodology/) from 0 to 99. The score adds points for passing the structural checks, a clear trigger description, a stated boundary, instruction depth, bundled references and scripts, recent commits, citations from curated lists, and declared tool permissions. A is 90 to 99, B is 80 to 89, C is 70 to 79 and D is below 70. Across the listed third-party skills, 2,449 of 4,024 third-party skills earn an A.
 
 The score measures the evidence in the skill's published files. It does not measure how a skill performs in your project, so read each SKILL.md and check which outside services it calls before you install it.
 
@@ -131,8 +131,8 @@ The directory re-reads its sources on each refresh and recomputes scores from th
 
 ## Quotable facts
 
-- The directory lists 4,008 third-party skills from 190 repositories (sources assessed October 22 to December 24, 2026).
-- Grades across those skills: 2,443 A, 1,524 B, 41 C and 0 D.
+- The directory lists 4,024 third-party skills from 191 repositories (sources assessed October 22, 2026 to January 2, 2027).
+- Grades across those skills: 2,449 A, 1,534 B, 41 C and 0 D.
 - 35 skills share the highest score, 99 on the 0 to 99 scale.
 - The most installed listed skill is `find-skills` from vercel-labs/skills, with 4,924,489 installs recorded by the Vercel Skills CLI as of December 27, 2026.
 - 25 of the top 25 skills, one per repository, list an open license.
