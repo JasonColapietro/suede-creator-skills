@@ -1,0 +1,6 @@
+interface:
+  display_name: "Suede Pick a UI Library Skills"
+  short_description: "One checked library for each interface job"
+  default_prompt: "Use $suede-pick-a-ui-library for [job, such as a date range picker]. Check what the browser and our project already have, name one pick with its size, license and last release, and tell me what would change your mind. Don't install anything yet."
+policy:
+  allow_implicit_invocation: true

@@ -4580,6 +4580,27 @@
  "jasoncolapietro/suede-creator-skills/suede-animation-tools": {
   "category": "frontend-design"
  },
+ "jasoncolapietro/suede-creator-skills/suede-phone-fixes": {
+  "category": "frontend-design"
+ },
+ "jasoncolapietro/suede-creator-skills/suede-improve-animations": {
+  "category": "frontend-design"
+ },
+ "jasoncolapietro/suede-creator-skills/suede-animation-vocabulary": {
+  "category": "frontend-design"
+ },
+ "jasoncolapietro/suede-creator-skills/suede-ui-research": {
+  "category": "frontend-design"
+ },
+ "jasoncolapietro/suede-creator-skills/suede-pick-a-ui-library": {
+  "category": "frontend-design"
+ },
+ "jasoncolapietro/suede-creator-skills/suede-learn-my-taste": {
+  "category": "ai-agents-llm"
+ },
+ "jasoncolapietro/suede-creator-skills/suede-find-me-a-prompt": {
+  "category": "ai-agents-llm"
+ },
  "jasoncolapietro/suede-creator-skills/suede-pack-ship": {
   "category": "developer-tools"
  },

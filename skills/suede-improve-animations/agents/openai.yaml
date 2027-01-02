@@ -1,0 +1,6 @@
+interface:
+  display_name: "Suede Improve Animations Skills"
+  short_description: "Find the motion that slows your app down, and fix it"
+  default_prompt: "Use $suede-improve-animations on [component, diff or app]. List everything that moves, ask the five questions of each, and show me what to remove, retime or unblock first. Prove each fix with a before and after."
+policy:
+  allow_implicit_invocation: true

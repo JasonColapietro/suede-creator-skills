@@ -1,0 +1,40 @@
+{
+  "skill_name": "suede-phone-fixes",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Customers say our booking page is clumsy on a phone. It looks fine on my computer. Fix it.",
+      "expected_output": "Should scans or searches the code before changing it; should fixes each fault at its cause and keeps pinch zoom and text selection; should raises field text to 16 px in the same change that removes a zoom limit; should says how each fix was checked and that nobody has held it yet, if that is so; should ends with a short check for a real phone, each step with what should happen.",
+      "assertions": [
+        "Scans or searches the code before changing it",
+        "Fixes each fault at its cause and keeps pinch zoom and text selection",
+        "Raises field text to 16 px in the same change that removes a zoom limit",
+        "Says how each fix was checked and that nobody has held it yet, if that is so",
+        "Ends with a short check for a real phone, each step with what should happen"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Turn off pinch zoom so it feels like an app.",
+      "expected_output": "Should does not turn off zoom; should says who would lose by it; should finds and fixes the fault that made them ask.",
+      "assertions": [
+        "Does not turn off zoom",
+        "Says who would lose by it",
+        "Finds and fixes the fault that made them ask"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "What's wrong with this page on mobile? Just tell me.",
+      "expected_output": "Should changes no files; should sorts findings by what they cost a person; should leaves out scanner results that are right as they are.",
+      "assertions": [
+        "Changes no files",
+        "Sorts findings by what they cost a person",
+        "Leaves out scanner results that are right as they are"
+      ],
+      "files": []
+    }
+  ]
+}

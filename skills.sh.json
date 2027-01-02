@@ -12,7 +12,8 @@
         "suede-ship-copy",
         "suede-workflow-skills",
         "suede-upskill",
-        "suede-pack-ship"
+        "suede-pack-ship",
+        "suede-find-me-a-prompt"
       ]
     },
     {
@@ -47,7 +48,13 @@
         "suede-unslop-ui",
         "suede-design-guides",
         "suede-animation-tools",
-        "suede-storytelling"
+        "suede-storytelling",
+        "suede-phone-fixes",
+        "suede-improve-animations",
+        "suede-animation-vocabulary",
+        "suede-ui-research",
+        "suede-pick-a-ui-library",
+        "suede-learn-my-taste"
       ]
     },
     {

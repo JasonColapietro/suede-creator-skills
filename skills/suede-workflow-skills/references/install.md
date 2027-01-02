@@ -49,6 +49,13 @@ python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-githu
   skills/suede-design-guides \
   skills/suede-unslop-ui \
   skills/suede-animation-tools \
+  skills/suede-phone-fixes \
+  skills/suede-improve-animations \
+  skills/suede-animation-vocabulary \
+  skills/suede-ui-research \
+  skills/suede-pick-a-ui-library \
+  skills/suede-learn-my-taste \
+  skills/suede-find-me-a-prompt \
   skills/suede-v2-simplifier \
   skills/suede-code \
   skills/suede-ci-gate \

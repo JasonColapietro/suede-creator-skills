@@ -16,6 +16,9 @@ is a finding or coverage gap, not permission to invent product behavior.
 | Interaction | Interactive controls | Tab/Shift+Tab, visible focus, activation, validation, disabled behavior, hover where meaningful, recovery and focus return. |
 | Environment | Supported by project/platform | Zoom/reflow, reduced motion, existing light/dark themes; use real theme selectors rather than redeclaring tokens in the harness. |
 
+Values for the text, number, date and list rows are in
+[worst-case-data.md](worst-case-data.md), with what each one tends to break.
+
 Start with the smallest set that covers meaningful branches and the primary
 task. Combine dimensions when production can reach the combination, such as
 an access-denied mobile view or an error containing a long server message.

@@ -13,6 +13,7 @@ describing the work in the words its description was written to catch.
 |---|---|
 | `suede-graph-flo-xr` | A multi-file repo change needs competing plans searched, scored, pruned, refuted, improved, and aggregated before only one selected plan mutates; light/standard/deep stop at 55/110/200 calls and production stays read-only |
 | `suede-upskill` | Find repeated agent corrections in one project and rank skills, hooks or tests that could prevent them |
+| `suede-find-me-a-prompt` | You have a project and time, and want the prompt that suits it today, with proof |
 | `suede-pack-ship` | Rebuild a Suede skill change, verify the directory inventory and check the current site design |
 | `suede-workflow-skills` | You want the umbrella that loads the pack, or you are stalled and want one scored next move with a runnable prompt, not a menu |
 
@@ -50,6 +51,12 @@ match, and the page must list exactly these three.
 | `suede-design-guides` | A layout is cramped or misaligned and the project has no spacing, grid or breakpoint rules: pick one official guide, build to its numbers, measure the render |
 | `suede-unslop-ui` | A screen looks generated and you want the ten common tells found and fixed: decoration, filler text, needless badges, nested modals, layout shift and staged loading. Also a cluttered dashboard that should keep its look, controls and figures |
 | `suede-animation-tools` | An interface needs motion and you want the smallest tool for each effect, with its license, download size and reduced-motion behavior checked |
+| `suede-phone-fixes` | A site looks fine on a computer and feels wrong on a phone: stuck hover, a page that jumps into fields, a button behind the keyboard |
+| `suede-improve-animations` | Motion that is already there feels slow, janky or too much, or it swallows clicks |
+| `suede-animation-vocabulary` | You can picture a movement and don't know its name, and you need the words to ask for it |
+| `suede-ui-research` | You are about to build a screen and want to know how real products solved it, with sources |
+| `suede-pick-a-ui-library` | You need toasts, a table, a chart or a date picker, or want to know whether a package is still maintained |
+| `suede-learn-my-taste` | You keep correcting the same design choices and want them saved as rules that you picked |
 | `suede-copy` | You want the full writing lane: conversion and SEO copy, sections, email, microcopy, headlines, variants, persuasion, anti-slop gate, copy score |
 | `suede-ship-copy` | One high-stakes public surface has to be true, and you want research lenses, a claim audit, and a publish-readiness gate |
 | `suede-deslop` | Prose is finished and about to go public, and it still sounds generated |

@@ -5,11 +5,11 @@
   </picture>
 </a>
 
-**[Search the catalog](https://skills.suedeai.ai/skills/#catalog)** · **[Browse by pack](#browse-by-pack)** · **[Browse skill source](#the-skills)** · **[Install all 92 skills](#install-all-92-skills)**
+**[Search the catalog](https://skills.suedeai.ai/skills/#catalog)** · **[Browse by pack](#browse-by-pack)** · **[Browse skill source](#the-skills)** · **[Install all 99 skills](#install-all-99-skills)**
 
 Suede publishes open-source skills for Claude Code, Codex, and other agents. Search by task, inspect a skill’s instructions on GitHub, or install a focused pack.
 
-## Install all 92 skills
+## Install all 99 skills
 
 One line gets you the whole pack. Paste the one for your agent into a terminal, then restart the agent.
 
@@ -62,12 +62,13 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 <a name="spec-ship"></a>
 
-### Ship · 15
+### Ship · 16
 
 *Get the change built, reviewed, and merged.*
 
 | Skill | What it does for you | Try asking |
 |---|---|---|
+| [`suede-find-me-a-prompt`](skills/suede-find-me-a-prompt) | Have your project looked over and get the prompt it needs most, with proof and ready to run. | “find me a prompt” |
 | [`suede-graph-flo-xr`](skills/suede-graph-flo-xr) | Make competing fixes fight it out, build only the winner, and see the tests that proved it. | “Pressure-test two fixes for duplicate bookings” |
 | [`suede-ops-architecture`](skills/suede-ops-architecture) | Settle what gets automated and who owns each step before anyone builds the system. | “turn this ops assessment into a plan” |
 | [`suede-ops-assessment`](skills/suede-ops-assessment) | See where your team loses hours, and what those hours cost, before you automate anything. | “where is our team losing time” |
@@ -86,20 +87,26 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 <a name="spec-craft"></a>
 
-### Craft · 17
+### Craft · 23
 
 *Make the thing look and read like someone built it on purpose.*
 
 | Skill | What it does for you | Try asking |
 |---|---|---|
 | [`suede-animation-tools`](skills/suede-animation-tools) | Animate your interface with the lightest tool that works, often plain CSS alone. | “which animation library should I use” |
+| [`suede-animation-vocabulary`](skills/suede-animation-vocabulary) | Describe a movement you have seen and get its name, with a sentence to paste into a prompt. | “what's it called when” |
 | [`suede-component-lab`](skills/suede-component-lab) | See a component loading, empty, broken, and disabled before your users do. | “stress test this component” |
 | [`suede-copy`](skills/suede-copy) | Write a page that sells, with three headlines to choose from and a score out of 70. | “rewrite this landing page” |
 | [`suede-design`](skills/suede-design) | Have a screen reviewed or rebuilt in your own colors and type, on desktop and phone. | “review this UI diff” |
 | [`suede-design-guides`](skills/suede-design-guides) | Fix a cramped layout with the actual spacing rules from Apple, Google, IBM, or Microsoft. | “which design guide should this follow” |
 | [`suede-deslop`](skills/suede-deslop) | Take the AI sound out of your writing and keep your voice and facts intact. | “deslop this draft” |
+| [`suede-improve-animations`](skills/suede-improve-animations) | Find the motion that makes your app feel slow or eats clicks, then cut it, shorten it or fix it. | “review the motion” |
 | [`suede-interface-explain`](skills/suede-interface-explain) | Point at an effect on a website and learn how it was built, layer by layer. | “explain this interface” |
+| [`suede-learn-my-taste`](skills/suede-learn-my-taste) | Turn the design corrections you keep making into rules that your next agent follows. | “learn my taste” |
+| [`suede-phone-fixes`](skills/suede-phone-fixes) | Fix what feels wrong on a phone: stuck buttons, jumping fields and bars that hide your button. | “why does our site feel wrong on a phone?” |
+| [`suede-pick-a-ui-library`](skills/suede-pick-a-ui-library) | Get one pick for toasts, tables, charts or date pickers, after a look at what you already have. | “what should I use for toasts” |
 | [`suede-storytelling`](skills/suede-storytelling) | Turn true facts into a story people finish, and mark every fact that is still missing. | “tell the story of how we started” |
+| [`suede-ui-research`](skills/suede-ui-research) | See how real products solve your screen, then get one page that says what to build. | “how do other products handle this?” |
 | [`suede-unslop-ui`](skills/suede-unslop-ui) | Clean up an AI-made screen or cluttered dashboard, and keep every filter, figure and feature. | “unslop this UI” |
 | [`suede-ad-creative`](skills/suede-ad-creative) | Fill your ad account with fresh headlines that already fit each platform's limits. | “write Google ad variants” |
 | [`suede-camera-tricks`](skills/suede-camera-tricks) | Make an AI shot look filmed by setting distance, height, lens, layers and movement first. | “make this AI shot look filmed” |
@@ -361,7 +368,7 @@ Suede Skills gives founders, marketers, and small teams reusable workflows for S
 
 These are **public, broadly reusable, open-source skill folders**, installable from one path. Every `skills/<name>/SKILL.md` is readable on GitHub. The pack also covers campaign planning, code review, app delivery, and music release prep. Original work is MIT licensed; adapted components keep their upstream licenses, listed in [NOTICE.md](NOTICE.md). No binaries, no telemetry, no accounts.
 
-<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 92 skills in 6 specialties. Ship 15, Craft 17, Get found 28, Demand channels 9, Revenue and retention 10, Strategy and rights 13, each broken into lanes with every skill listed." width="100%">
+<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 99 skills in 6 specialties. Ship 16, Craft 23, Get found 28, Demand channels 9, Revenue and retention 10, Strategy and rights 13, each broken into lanes with every skill listed." width="100%">
 
 ## Suede Awesome Everything
 
@@ -383,7 +390,7 @@ The SEO skill is [listed on seoskills.sh](https://seoskills.sh/jasoncolapietro/s
 <details>
 <summary>Project badges and listings</summary>
 
-[![Skills: 92](https://img.shields.io/badge/skills-92-c8a96e?labelColor=080808)](#the-skills)
+[![Skills: 99](https://img.shields.io/badge/skills-99-c8a96e?labelColor=080808)](#the-skills)
 [![Licenses: MIT + BSD](https://img.shields.io/badge/licenses-MIT_%2B_BSD-c8a96e?labelColor=080808)](NOTICE.md)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
 [![Codex](https://img.shields.io/badge/Codex-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)

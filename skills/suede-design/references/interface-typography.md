@@ -49,6 +49,9 @@ checks. Record the loaded font and measured/computed values only when obtained.
 A source `font-family` declaration does not prove that asset loaded, and a
 screenshot alone does not prove locale or text-spacing behavior.
 
+For an authorized polish pass, starting values for line length, heading spacing and
+capitals are in [interface details](interface-details.md).
+
 Separate standards (see the accessibility reference), project conventions and
 optional optical tuning. No automatic punctuation substitution, letter-spacing
 reset or font swap belongs in a scoped audit. For an authorized fix, recheck

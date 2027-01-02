@@ -15,6 +15,8 @@ priority over decorative novelty.
 | [Interface writing](interface-writing.md) | Labels, errors, confirmations or state copy | Existing vocabulary, invoked action, approved claims and recovery behavior |
 | [Typography](interface-typography.md) | Hierarchy, fonts, wrapping, numbers or text adaptation | Loaded fonts, computed values, real strings and reflow |
 | [Color](interface-color.md) | Tokens, themes, state meaning or contrast | Semantic token consumers, composited foreground/background and measured ratios |
+| [Layout shift](layout-shift.md) | Content that jumps on load, on update or after a press | Shifts recorded on a slow, empty cache at two widths, with cause and repeat run |
+| [Interface details](interface-details.md) | Polish after structure and states are right | Rendered text, numbers, edges and pressed states |
 | [UI behavior](interface-behavior.md) | Surfaces, icons, motion or interaction polish | State transitions, actual feedback, reduced motion and pointer/keyboard behavior |
 
 For a complete flow, inspect all six and disclose missing coverage. For a
