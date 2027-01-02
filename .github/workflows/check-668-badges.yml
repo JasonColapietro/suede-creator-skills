@@ -1,0 +1,21 @@
+name: Verify published Jobs API badge links
+on:
+  push:
+    branches: ['codex/directory-jobs-api-668-render']
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Read the public badges
+        run: |
+          python3 - <<'PY'
+          from urllib.request import urlopen
+          import xml.etree.ElementTree as ET
+          for path, label in [('badge.svg','listed'),('thejobsapi/score.svg','93'),('thejobsapi/badge.svg','Grade A')]:
+              with urlopen('https://suedeai.directory/thejobsapi/skills/'+path,timeout=15) as resp:
+                  root=ET.fromstring(resp.read())
+                  print(path,resp.status,resp.headers.get_content_type(),root.get('aria-label'))
+                  assert resp.status==200 and root.tag.endswith('svg') and label in root.get('aria-label','')
+          PY
