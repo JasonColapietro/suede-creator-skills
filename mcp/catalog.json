@@ -1,6 +1,6 @@
 {
   "name": "Suede Skills",
-  "version": "0.20.9",
+  "version": "0.20.10",
   "updated": "2027-01-02",
   "homepage": "https://skills.suedeai.ai/",
   "repository": "https://github.com/JasonColapietro/suede-creator-skills",
@@ -143,7 +143,12 @@
         "suede-sms",
         "suede-social",
         "suede-syndication",
-        "suede-video"
+        "suede-video",
+        "suede-camera-tricks",
+        "suede-storytelling",
+        "suede-viral-formats",
+        "suede-content-factory",
+        "suede-ugc"
       ],
       "mcpServer": "suede_skills_mcp",
       "localPluginInstall": "claude plugin install suede-marketing@suede",
@@ -175,15 +180,15 @@
       "key": "craft",
       "label": "Craft",
       "summary": "Make the thing look and read like someone built it on purpose.",
-      "count": 14,
+      "count": 17,
       "lanes": [
         {
           "label": "Design & copy",
-          "count": 8
+          "count": 9
         },
         {
           "label": "Creative assets",
-          "count": 6
+          "count": 8
         }
       ]
     },
@@ -191,7 +196,7 @@
       "key": "found",
       "label": "Get found",
       "summary": "Be discoverable by search, by AI answers, and by an audience.",
-      "count": 26,
+      "count": 28,
       "lanes": [
         {
           "label": "Search & AI visibility",
@@ -199,7 +204,7 @@
         },
         {
           "label": "Content & audience",
-          "count": 9
+          "count": 11
         }
       ]
     },
@@ -498,7 +503,7 @@
       "specialty": "craft",
       "lane": "Design & copy",
       "line": "Write a page that sells, with three headlines to choose from and a score out of 70.",
-      "description": "Use when asked \"rewrite this landing page\" or to write, sharpen or retune conversion copy, public explainers and agent-facing docs across surfaces. Suede applies voice, frameworks, labeled variants, answer-first SEO/AEO, evidence boundaries and a 70-point ship score. NOT FOR: a standalone anti-slop pass (use suede-deslop), high-stakes research orchestration (use suede-ship-copy), visual design (use suede-design), or scored SEO audits (use suede-seo-audit).",
+      "description": "Use when asked \"rewrite this landing page\" or to write, sharpen or retune conversion copy, public explainers and agent-facing docs across surfaces. Suede applies voice, frameworks, labeled variants, answer-first SEO/AEO, evidence boundaries and a 70-point ship score. NOT FOR: a story post, founder story or case study (use suede-storytelling), a standalone anti-slop pass (use suede-deslop), high-stakes research orchestration (use suede-ship-copy), visual design (use suede-design), or scored SEO audits (use suede-seo-audit).",
       "useWhen": "Write or rewrite headlines, CTAs, landing copy, email, social, and microcopy with conversion and anti-slop checks.",
       "displayName": "Suede Copy Skills"
     },
@@ -518,7 +523,7 @@
       "specialty": "craft",
       "lane": "Design & copy",
       "line": "Have a screen reviewed or rebuilt in your own colors and type, on desktop and phone.",
-      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; audit responsive viewports, debug UI motion or verify a visual build. NOT FOR: only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
+      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, debug UI motion or verify a visual build. NOT FOR: cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
       "useWhen": "Review an existing flow or UI diff without editing, or implement an authorized design while preserving scope, existing brand and tokens; distinguish source findings from rendered proof.",
       "displayName": "Suede Design Skills"
     },
@@ -578,7 +583,7 @@
       "specialty": "craft",
       "lane": "Creative assets",
       "line": "Make share images and banners at the right size for the place they'll run.",
-      "description": "Use when asked \"create an Open Graph image\" or to produce marketing heroes, banners, social graphics, mockups or image workflows. Suede chooses generation, editing, templates or real screenshots, then specifies layout, rights, export sizes, compression and image SEO. NOT FOR: paid-ad systems (use suede-ad-creative), video (use suede-video), app-store assets (use suede-aso), or social strategy (use suede-social).",
+      "description": "Use when asked \"create an Open Graph image\" or to produce marketing heroes, banners, social graphics, mockups or image workflows. Suede chooses generation, editing, templates or real screenshots, then specifies layout, rights, export sizes, compression and image SEO. NOT FOR: how-to or checklist pages as a set (use suede-ugc), paid-ad systems (use suede-ad-creative), video (use suede-video), app-store assets (use suede-aso), or social strategy (use suede-social).",
       "useWhen": "The user needs marketing images, graphics, mockups, or help getting better output from an image model.",
       "displayName": "Suede Image Skills"
     },
@@ -888,7 +893,7 @@
       "specialty": "found",
       "lane": "Content & audience",
       "line": "Learn what worked in your last 30 posts, then plan the next month around it.",
-      "description": "Plan, audit, and draft organic social for founder/brand accounts: platform mix, 30-post audits, calendars, Instagram, LinkedIn/X, short-video scripts, social search, and listening. Use when asked to \"audit our Instagram growth\" or build an approval-ready content loop. NOT FOR: paid ads (use suede-ads or suede-ad-creative), editorial agents (use suede-newsroom), clip-to-guide work (use suede-clip-to-guide), video rendering (use suede-video), or broad content strategy (use suede-content-strategy).",
+      "description": "Plan, audit, and draft organic social for founder/brand accounts: platform mix, 30-post audits, calendars, Instagram, LinkedIn/X, short-video scripts, social search, and listening. Use when asked to \"audit our Instagram growth\" or build an approval-ready content loop. NOT FOR: the format of one post (use suede-viral-formats), a steady line of short videos (use suede-content-factory), paid ads (use suede-ads or suede-ad-creative), editorial agents (use suede-newsroom), clip-to-guide work (use suede-clip-to-guide), video rendering (use suede-video), or broad content strategy (use suede-content-strategy).",
       "useWhen": "The user is planning social media strategy, content, or cadence for a brand or founder account.",
       "displayName": "Suede Social Skills"
     },
@@ -918,7 +923,7 @@
       "specialty": "craft",
       "lane": "Creative assets",
       "line": "Go from a rough idea to a script and storyboard for your next marketing video.",
-      "description": "Plan or produce marketing video with scripts, storyboards, shot and asset lists, consent-aware AI or avatar choices, programmatic rendering, edit decisions, pacing, export specs, and video-search metadata. Use when asked to \"turn this demo into a short video\" or build a repeatable production pipeline. NOT FOR: social calendars (use suede-social), clip-to-guide bridges (use suede-clip-to-guide), paid ad concepts (use suede-ad-creative), still images (use suede-image), or unapproved publishing.",
+      "description": "Plan or produce marketing video with scripts, storyboards, shot and asset lists, consent-aware AI or avatar choices, programmatic rendering, edit decisions, pacing, export specs, and video-search metadata. Use when asked to \"turn this demo into a short video\" or to set up a production pipeline. NOT FOR: a steady weekly line of short videos (use suede-content-factory), only the camera part of a shot (use suede-camera-tricks), social calendars (use suede-social), clip-to-guide bridges (use suede-clip-to-guide), paid ad concepts (use suede-ad-creative), still images (use suede-image), or unapproved publishing.",
       "useWhen": "The user is planning, scripting, or repurposing video content for marketing or social.",
       "displayName": "Suede Video Skills"
     },
@@ -1013,6 +1018,26 @@
       "displayName": "Suede Release to Marketing Skills"
     },
     {
+      "name": "suede-camera-tricks",
+      "area": "marketing",
+      "specialty": "craft",
+      "lane": "Creative assets",
+      "line": "Make an AI shot look filmed by setting distance, height, lens, layers and movement first.",
+      "description": "Use when asked \"make this AI shot look filmed\", \"my AI video looks flat\", \"which camera angle should this be\", or to write or fix the camera part of an AI video or image prompt, a shot list or a storyboard. Sets five camera dials (distance, height, lens, layers and movement) from what the shot has to tell the viewer, writes the prompt with real measurements, and checks the result by looking for what should be visible. NOT FOR: planning, editing or rendering a whole video (use suede-video), marketing graphics, banners or screenshots (use suede-image), paid ad concepts (use suede-ad-creative), or a repeatable line of short videos (use suede-content-factory).",
+      "useWhen": "An AI image or video shot looks flat, or a shot list needs a camera position, lens and movement for each shot.",
+      "displayName": "Suede Camera Tricks Skills"
+    },
+    {
+      "name": "suede-ugc",
+      "area": "marketing",
+      "specialty": "craft",
+      "lane": "Creative assets",
+      "line": "Turn a topic into tall guide pages for your feed, in your colors, one idea to a page.",
+      "description": "Use when asked for \"a guide in the Suede UGC style\", \"turn this into swipe pages\", or a how-to, checklist, explainer or playbook as a set of tall pages people save and send. Writes one idea to a page, builds 1 to 8 pages at 1080 by 1350 from a bundled HTML and CSS template in the user's colors, renders them and looks at every picture. NOT FOR: single graphics, mockups or link previews (use suede-image), choosing the post format (use suede-viral-formats), a posting calendar (use suede-social), website or app screens (use suede-design), paid ad sets (use suede-ad-creative), or filming creator videos (use suede-video).",
+      "useWhen": "The user wants a how-to, checklist or explainer as a set of tall pages for social feeds, rendered in their brand.",
+      "displayName": "Suede UGC Skills"
+    },
+    {
       "name": "suede-search-titles",
       "area": "marketing",
       "specialty": "found",
@@ -1063,6 +1088,26 @@
       "displayName": "Suede Syndication Skills"
     },
     {
+      "name": "suede-viral-formats",
+      "area": "marketing",
+      "specialty": "found",
+      "lane": "Content & audience",
+      "line": "Pick a post format from the reason people would share it, then build the text and the picture.",
+      "description": "Use when asked \"what format should this post be\", \"give me a post people will save\", \"why does nobody share our posts\", or to turn one idea into a post for X, LinkedIn, Facebook or Instagram. Starts from why a reader would pass it on, picks one of twelve formats, checks that the material for it exists, and builds the text and the picture layout. NOT FOR: a content calendar, account audit or platform mix (use suede-social), writing a story (use suede-storytelling), a repeatable line of short videos (use suede-content-factory), paid ad variants (use suede-ad-creative), or drawing finished graphics (use suede-image).",
+      "useWhen": "The user has an idea for a post and needs a format people save, send or answer, with the text and picture layout.",
+      "displayName": "Suede Viral Formats Skills"
+    },
+    {
+      "name": "suede-content-factory",
+      "area": "marketing",
+      "specialty": "found",
+      "lane": "Content & audience",
+      "line": "Keep short videos coming, from ideas that already worked to a board of what waits on you.",
+      "description": "Use when asked \"set up a content factory for us\", \"help us post a video every day\", \"find video ideas that already worked\", or to run a repeatable line of short vertical videos such as Reels, TikToks or Shorts for one brand. Keeps a brand file, an idea bank scored against each account's own usual views, scripts, a shoot list for filming many at once, cut and check steps, and a board of what waits on whom. NOT FOR: one video, or choosing a renderer or avatar (use suede-video), one post's format (use suede-viral-formats), a calendar across platforms (use suede-social), one clip turned into a guide (use suede-clip-to-guide), or a written editorial pipeline (use suede-newsroom).",
+      "useWhen": "The user wants a steady line of short vertical videos for one brand, with an idea bank, scripts, a shoot list and a board.",
+      "displayName": "Suede Content Factory Skills"
+    },
+    {
       "name": "suede-patient-reviews",
       "area": "marketing",
       "specialty": "found",
@@ -1107,9 +1152,9 @@
       "area": "workflow",
       "specialty": "craft",
       "lane": "Design & copy",
-      "line": "Clear out ten giveaways of an AI-made screen, from nested popups to badges on every row.",
-      "description": "Use when asked to \"unslop this UI\", when a screen \"looks AI-generated\", generic, cluttered or vibe-coded, or to declutter a list, form, modal, checkout or loading state. Finds and fixes ten tells: colored left borders, filler text, nested modals, cute copy, padded screens, a badge on every row, layout shift, tiny View links, unfamiliar layouts and multi-stage loading. NOT FOR: whole-flow review, UI diff review, tokens or restyles (use suede-design), component state workbenches (use suede-component-lab), AI patterns in prose (use suede-deslop), or landing page copy (use suede-copy).",
-      "useWhen": "A screen looks generated: decorated, over-explained and badged. Cut what does no work and fix the behavior that remains.",
+      "line": "Clean up an AI-made screen or cluttered dashboard, and keep every filter, figure and feature.",
+      "description": "Use when asked to \"unslop this UI\", when a screen \"looks AI-generated\", generic, cluttered or vibe-coded, to declutter a list, form, modal, checkout or loading state, or to clean up a cluttered dashboard, admin panel or report without redesigning it. Finds and fixes ten tells: colored left borders, filler text, nested modals, cute copy, padded screens, a badge on every row, layout shift, tiny View links, unfamiliar layouts and multi-stage loading. On dashboards it also tidies metric cards, charts, tables and menus, and keeps every filter and figure. NOT FOR: whole-flow review, UI diff review, tokens or restyles (use suede-design), component state workbenches (use suede-component-lab), AI patterns in prose (use suede-deslop), or landing page copy (use suede-copy).",
+      "useWhen": "A screen looks generated, or a dashboard is cluttered but should keep its look. Cut what does no work, tidy cards, charts, tables and menus, and prove every control and figure is still there.",
       "displayName": "Suede Unslop UI Skills"
     },
     {
@@ -1131,6 +1176,16 @@
       "description": "Use when asked \"which animation library should I use\", \"make this UI move\", or to choose between Motion, Framer Motion, Anime.js, GSAP, Lottie, Remotion, Konva or plain CSS; to add an enter, exit, reorder, scroll or page transition; or to play a Lottie file. Picks the smallest tool for each effect, starting with what the browser and the project already have, then checks license, download size and reduced motion and tests the rendered result. NOT FOR: deciding a page's overall look or motion style (use suede-design), planning or rendering a marketing video (use suede-video), component state workbenches (use suede-component-lab), or explaining an existing effect (use suede-interface-explain).",
       "useWhen": "An interface needs motion and nobody has picked the tool. Match each effect to the smallest one, then check license, size and reduced motion.",
       "displayName": "Suede Animation Tools Skills"
+    },
+    {
+      "name": "suede-storytelling",
+      "area": "marketing",
+      "specialty": "craft",
+      "lane": "Design & copy",
+      "line": "Turn true facts into a story people finish, and mark every fact that is still missing.",
+      "description": "Use when asked \"tell the story of how we started\", \"this post is boring, fix it\", \"turn this job into a case study\", or to write or repair a story post, founder story, case study, short script, email or talk. Collects the true facts first, builds the story from what someone wanted and what got in the way, then cuts it to the length the format allows and marks every gap. NOT FOR: landing pages and conversion copy (use suede-copy), a pass that only strips AI patterns (use suede-deslop), journalist pitches (use suede-public-relations), choosing topics (use suede-content-strategy), or a posting calendar (use suede-social).",
+      "useWhen": "The user wants a founder story, story post, case study, script or talk written from real facts, or a dull draft repaired.",
+      "displayName": "Suede Storytelling Skills"
     },
     {
       "name": "suede-upskill",

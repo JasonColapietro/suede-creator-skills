@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
+import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -175,4 +176,21 @@ test('design guides skill works from its folder alone and claims no endorsement'
   const text = read('skills/suede-design-guides/SKILL.md');
   assert.match(text, /Project rules win/);
   assert.match(text, /Reading the code alone is not a measurement/);
+});
+
+test('dashboard pass is reachable, keeps its limits and ships a console snippet that parses', () => {
+  const skill = read('skills/suede-unslop-ui/SKILL.md');
+  assert.match(skill, /\]\(references\/dashboard-pass\.md\)/);
+  const pass = read('skills/suede-unslop-ui/references/dashboard-pass.md');
+  const flat = pass.replace(/\s+/g, ' ');
+  for (const pattern of [/nothing functional goes without the user's yes/i, /no number changes/i,
+    /write the keep-list\.\*\* Record it before the first edit/i, /go through the keep-list on the finished screen/i,
+    /compare every number/i, /a restyle and belongs to suede-design/i]) assert.match(flat, pattern);
+  const snippet = pass.match(/```js\n([\s\S]*?)```/)?.[1];
+  assert.ok(snippet, 'console snippet');
+  const syntax = spawnSync(process.execPath, ['--check', '-'], { input: snippet, encoding: 'utf8' });
+  assert.equal(syntax.status, 0, syntax.stderr);
+  assert.doesNotMatch(snippet, /fetch|XMLHttpRequest|innerHTML|\.remove\(|localStorage/, 'the snippet only reads');
+  // The two skills must agree on who owns a dashboard.
+  assert.match(read('skills/suede-design/SKILL.md'), /NOT FOR: cleaning up a cluttered screen or dashboard that keeps its look \(use suede-unslop-ui\)/);
 });

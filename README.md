@@ -5,11 +5,11 @@
   </picture>
 </a>
 
-**[Search the catalog](https://skills.suedeai.ai/skills/#catalog)** · **[Browse by pack](#browse-by-pack)** · **[Browse skill source](#the-skills)** · **[Install all 87 skills](#install-all-87-skills)**
+**[Search the catalog](https://skills.suedeai.ai/skills/#catalog)** · **[Browse by pack](#browse-by-pack)** · **[Browse skill source](#the-skills)** · **[Install all 92 skills](#install-all-92-skills)**
 
 Suede publishes open-source skills for Claude Code, Codex, and other agents. Search by task, inspect a skill’s instructions on GitHub, or install a focused pack.
 
-## Install all 87 skills
+## Install all 92 skills
 
 One line gets you the whole pack. Paste the one for your agent into a terminal, then restart the agent.
 
@@ -86,7 +86,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 
 <a name="spec-craft"></a>
 
-### Craft · 14
+### Craft · 17
 
 *Make the thing look and read like someone built it on purpose.*
 
@@ -99,17 +99,20 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 | [`suede-design-guides`](skills/suede-design-guides) | Fix a cramped layout with the actual spacing rules from Apple, Google, IBM, or Microsoft. | “which design guide should this follow” |
 | [`suede-deslop`](skills/suede-deslop) | Take the AI sound out of your writing and keep your voice and facts intact. | “deslop this draft” |
 | [`suede-interface-explain`](skills/suede-interface-explain) | Point at an effect on a website and learn how it was built, layer by layer. | “explain this interface” |
-| [`suede-unslop-ui`](skills/suede-unslop-ui) | Clear out ten giveaways of an AI-made screen, from nested popups to badges on every row. | “unslop this UI” |
+| [`suede-storytelling`](skills/suede-storytelling) | Turn true facts into a story people finish, and mark every fact that is still missing. | “tell the story of how we started” |
+| [`suede-unslop-ui`](skills/suede-unslop-ui) | Clean up an AI-made screen or cluttered dashboard, and keep every filter, figure and feature. | “unslop this UI” |
 | [`suede-ad-creative`](skills/suede-ad-creative) | Fill your ad account with fresh headlines that already fit each platform's limits. | “write Google ad variants” |
+| [`suede-camera-tricks`](skills/suede-camera-tricks) | Make an AI shot look filmed by setting distance, height, lens, layers and movement first. | “make this AI shot look filmed” |
 | [`suede-clip-to-guide`](skills/suede-clip-to-guide) | Pull the strongest moment from a video and use it to send people to your full guide. | “turn this clip into a guide funnel” |
 | [`suede-image`](skills/suede-image) | Make share images and banners at the right size for the place they'll run. | “create an Open Graph image” |
 | [`suede-media-transcript`](skills/suede-media-transcript) | Turn a recording into a timed transcript and captions you can publish. | “Transcribe this webinar and send me VTT” |
 | [`suede-release-to-marketing`](skills/suede-release-to-marketing) | Announce what went live this week, and only that, written up for each channel. | “What actually shipped this week?” |
+| [`suede-ugc`](skills/suede-ugc) | Turn a topic into tall guide pages for your feed, in your colors, one idea to a page. | “a guide in the Suede UGC style” |
 | [`suede-video`](skills/suede-video) | Go from a rough idea to a script and storyboard for your next marketing video. | “turn this demo into a short video” |
 
 <a name="spec-found"></a>
 
-### Get found · 26
+### Get found · 28
 
 *Be discoverable by search, by AI answers, and by an audience.*
 
@@ -134,6 +137,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 | [`suede-visibility-grader`](skills/suede-visibility-grader) | Grade a page A to F before you promote it, with up to five fixes in order of impact. | “grade this page before promotion” |
 | [`suede-co-marketing`](skills/suede-co-marketing) | Team up with a brand that reaches your buyers, on a campaign that pays off for both. | “find co-marketing partners” |
 | [`suede-community-marketing`](skills/suede-community-marketing) | Launch a community knowing who joins first and why they'll come back. | “plan our community launch” |
+| [`suede-content-factory`](skills/suede-content-factory) | Keep short videos coming, from ideas that already worked to a board of what waits on you. | “set up a content factory for us” |
 | [`suede-content-strategy`](skills/suede-content-strategy) | Decide what to publish next, and which old posts to refresh or drop. | “plan our content strategy” |
 | [`suede-link-outreach`](skills/suede-link-outreach) | Pick the pages that should link to your guide and write each editor a personal note. | “Which resource pages should link to our guide?” |
 | [`suede-newsroom`](skills/suede-newsroom) | Run each idea through six editorial roles, so your AI content stops repeating itself. | “build an AI content team” |
@@ -141,6 +145,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 | [`suede-reddit-serp`](skills/suede-reddit-serp) | Read the Reddit threads your buyers land on, and know when to stay out of them. | “Can we contribute to threads buyers actually read?” |
 | [`suede-social`](skills/suede-social) | Learn what worked in your last 30 posts, then plan the next month around it. | “audit our Instagram growth” |
 | [`suede-syndication`](skills/suede-syndication) | Adapt one report or launch for several publications, with the rights and links sorted out. | “Adapt our benchmark for three publications” |
+| [`suede-viral-formats`](skills/suede-viral-formats) | Pick a post format from the reason people would share it, then build the text and the picture. | “what format should this post be” |
 
 <a name="spec-demand"></a>
 
@@ -212,7 +217,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 /plugin install suede-skills@suede
 ```
 
-`suede-skills` installs every skill. Want less? Three focused subsets: `/plugin install suede-marketing@suede` (57 marketing and growth skills), `/plugin install suede-agent-workflows@suede` (Suede Thought Graph shipping, orchestration, workflows, evals), and `/plugin install suede-code@suede` (review, grade, ship-gate).
+`suede-skills` installs every skill. Want less? Three focused subsets: `/plugin install suede-marketing@suede` (62 marketing and growth skills), `/plugin install suede-agent-workflows@suede` (Suede Thought Graph shipping, orchestration, workflows, evals), and `/plugin install suede-code@suede` (review, grade, ship-gate).
 
 **Codex** — add the Codex-native marketplace, install the complete plugin:
 
@@ -356,7 +361,7 @@ Suede Skills gives founders, marketers, and small teams reusable workflows for S
 
 These are **public, broadly reusable, open-source skill folders**, installable from one path. Every `skills/<name>/SKILL.md` is readable on GitHub. The pack also covers campaign planning, code review, app delivery, and music release prep. Original work is MIT licensed; adapted components keep their upstream licenses, listed in [NOTICE.md](NOTICE.md). No binaries, no telemetry, no accounts.
 
-<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 87 skills in 6 specialties. Ship 15, Craft 14, Get found 26, Demand channels 9, Revenue and retention 10, Strategy and rights 13, each broken into lanes with every skill listed." width="100%">
+<img src="docs/assets/readme/pack-map.svg" alt="The pack at a glance: 92 skills in 6 specialties. Ship 15, Craft 17, Get found 28, Demand channels 9, Revenue and retention 10, Strategy and rights 13, each broken into lanes with every skill listed." width="100%">
 
 ## Suede Awesome Everything
 
@@ -378,7 +383,7 @@ The SEO skill is [listed on seoskills.sh](https://seoskills.sh/jasoncolapietro/s
 <details>
 <summary>Project badges and listings</summary>
 
-[![Skills: 87](https://img.shields.io/badge/skills-87-c8a96e?labelColor=080808)](#the-skills)
+[![Skills: 92](https://img.shields.io/badge/skills-92-c8a96e?labelColor=080808)](#the-skills)
 [![Licenses: MIT + BSD](https://img.shields.io/badge/licenses-MIT_%2B_BSD-c8a96e?labelColor=080808)](NOTICE.md)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)
 [![Codex](https://img.shields.io/badge/Codex-plugin-c8a96e?labelColor=080808)](#install-in-30-seconds)

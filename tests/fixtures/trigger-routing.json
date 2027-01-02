@@ -147,7 +147,9 @@
             "review this interface",
             "build this interface",
             "selected design",
-            "supplied screenshot"
+            "supplied screenshot",
+            "restyle",
+            "new look"
           ],
           "negative": [
             "grade this public page",
@@ -164,7 +166,9 @@
             "tokens",
             "hierarchy",
             "whole-flow review",
-            "UI diff"
+            "UI diff",
+            "restyle a dashboard",
+            "new look"
           ]
         },
         {
@@ -252,7 +256,10 @@
             "vibe-coded",
             "declutter",
             "left borders",
-            "nested modals"
+            "nested modals",
+            "cluttered dashboard",
+            "clean up this dashboard",
+            "without redesigning"
           ],
           "negative": [
             "whole-flow review",
@@ -260,12 +267,16 @@
             "component workbench",
             "stress fixtures",
             "explain this interface",
-            "design tokens"
+            "design tokens",
+            "restyle",
+            "new look"
           ],
           "metadataMustContain": [
             "unslop this UI",
             "looks AI-generated",
-            "nested modals"
+            "nested modals",
+            "cluttered dashboard",
+            "without redesigning"
           ]
         },
         {
@@ -453,6 +464,32 @@
             "suede-design",
             "suede-component-lab",
             "suede-interface-explain"
+          ]
+        },
+        {
+          "id": "unslop-ui-dashboard-positive",
+          "mode": "positive",
+          "prompt": "Clean up this dashboard without redesigning it. The cards, charts and tables are a mess, but every filter has to keep working.",
+          "expected": "suede-unslop-ui"
+        },
+        {
+          "id": "unslop-ui-dashboard-negative-design",
+          "mode": "negative",
+          "prompt": "Tidy our cluttered dashboard. Same brand, same features, same numbers.",
+          "expected": "suede-unslop-ui",
+          "forbidden": [
+            "suede-design",
+            "suede-component-lab",
+            "suede-design-guides"
+          ]
+        },
+        {
+          "id": "design-restyle-dashboard-negative-unslop",
+          "mode": "negative",
+          "prompt": "Restyle our cluttered dashboard to match this reference. We want a new look.",
+          "expected": "suede-design",
+          "forbidden": [
+            "suede-unslop-ui"
           ]
         },
         {
@@ -666,6 +703,263 @@
           "mode": "ambiguous",
           "prompt": "Repurpose this video for social.",
           "expected": "suede-social"
+        }
+      ]
+    },
+    {
+      "id": "creator-content",
+      "skills": [
+        "suede-camera-tricks",
+        "suede-storytelling",
+        "suede-viral-formats",
+        "suede-content-factory",
+        "suede-ugc",
+        "suede-video",
+        "suede-social",
+        "suede-image",
+        "suede-copy"
+      ],
+      "fallback": "clarify",
+      "routes": [
+        {
+          "skill": "suede-camera-tricks",
+          "positive": [
+            "look filmed",
+            "looks flat",
+            "camera angle",
+            "shot list",
+            "storyboard"
+          ],
+          "negative": [
+            "edit footage",
+            "every week",
+            "render the video"
+          ],
+          "metadataMustContain": [
+            "camera angle",
+            "looks flat",
+            "shot list"
+          ]
+        },
+        {
+          "skill": "suede-storytelling",
+          "positive": [
+            "tell the story",
+            "founder story",
+            "case study",
+            "story post",
+            "boring"
+          ],
+          "negative": [
+            "landing page",
+            "posting calendar"
+          ],
+          "metadataMustContain": [
+            "founder story",
+            "case study",
+            "boring"
+          ]
+        },
+        {
+          "skill": "suede-viral-formats",
+          "positive": [
+            "what format",
+            "people will save",
+            "nobody shares",
+            "post format"
+          ],
+          "negative": [
+            "calendar",
+            "every week",
+            "guide pages"
+          ],
+          "metadataMustContain": [
+            "what format should this post be",
+            "people will save"
+          ]
+        },
+        {
+          "skill": "suede-content-factory",
+          "positive": [
+            "content factory",
+            "video every day",
+            "videos every week",
+            "ideas that already worked"
+          ],
+          "negative": [
+            "one video",
+            "calendar"
+          ],
+          "metadataMustContain": [
+            "content factory",
+            "video every day"
+          ]
+        },
+        {
+          "skill": "suede-ugc",
+          "positive": [
+            "swipe pages",
+            "guide pages",
+            "suede ugc",
+            "checklist pages"
+          ],
+          "negative": [
+            "open graph",
+            "posting calendar"
+          ],
+          "metadataMustContain": [
+            "swipe pages",
+            "Suede UGC"
+          ]
+        },
+        {
+          "skill": "suede-video",
+          "positive": [
+            "edit footage",
+            "render the video",
+            "one video",
+            "short video"
+          ],
+          "negative": [
+            "video every day",
+            "videos every week",
+            "camera angle"
+          ],
+          "metadataMustContain": [
+            "video",
+            "storyboards"
+          ]
+        },
+        {
+          "skill": "suede-social",
+          "positive": [
+            "calendar",
+            "last 30 posts",
+            "platform mix"
+          ],
+          "negative": [
+            "what format",
+            "video every day"
+          ],
+          "metadataMustContain": [
+            "calendars",
+            "platform"
+          ]
+        },
+        {
+          "skill": "suede-image",
+          "positive": [
+            "open graph",
+            "banner",
+            "hero image"
+          ],
+          "negative": [
+            "swipe pages",
+            "guide pages"
+          ],
+          "metadataMustContain": [
+            "Open Graph",
+            "banners"
+          ]
+        },
+        {
+          "skill": "suede-copy",
+          "positive": [
+            "landing page",
+            "conversion copy"
+          ],
+          "negative": [
+            "founder story",
+            "case study"
+          ],
+          "metadataMustContain": [
+            "landing page"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "id": "camera-positive",
+          "mode": "positive",
+          "prompt": "My AI clip looks flat. Which camera angle should it use?",
+          "expected": "suede-camera-tricks"
+        },
+        {
+          "id": "camera-negative-video",
+          "mode": "negative",
+          "prompt": "Edit footage of the roaster and render the video for our site.",
+          "expected": "suede-video",
+          "forbidden": [
+            "suede-camera-tricks",
+            "suede-content-factory"
+          ]
+        },
+        {
+          "id": "story-positive",
+          "mode": "positive",
+          "prompt": "Tell the story of how we started. I want a founder story for the about page.",
+          "expected": "suede-storytelling"
+        },
+        {
+          "id": "story-negative-copy",
+          "mode": "negative",
+          "prompt": "Rewrite this landing page with stronger conversion copy.",
+          "expected": "suede-copy",
+          "forbidden": [
+            "suede-storytelling"
+          ]
+        },
+        {
+          "id": "formats-positive",
+          "mode": "positive",
+          "prompt": "What format should this be so people will save it?",
+          "expected": "suede-viral-formats"
+        },
+        {
+          "id": "formats-negative-calendar",
+          "mode": "negative",
+          "prompt": "Look at our last 30 posts and plan a calendar for next month.",
+          "expected": "suede-social",
+          "forbidden": [
+            "suede-viral-formats",
+            "suede-content-factory"
+          ]
+        },
+        {
+          "id": "factory-positive",
+          "mode": "positive",
+          "prompt": "Set up a content factory so we can post a video every day.",
+          "expected": "suede-content-factory"
+        },
+        {
+          "id": "factory-negative-one-video",
+          "mode": "negative",
+          "prompt": "Turn this demo into one video with captions.",
+          "expected": "suede-video",
+          "forbidden": [
+            "suede-content-factory"
+          ]
+        },
+        {
+          "id": "ugc-positive",
+          "mode": "positive",
+          "prompt": "Turn this how-to into swipe pages in the Suede UGC style.",
+          "expected": "suede-ugc"
+        },
+        {
+          "id": "ugc-negative-image",
+          "mode": "negative",
+          "prompt": "Make an open graph banner for the blog.",
+          "expected": "suede-image",
+          "forbidden": [
+            "suede-ugc"
+          ]
+        },
+        {
+          "id": "creator-content-ambiguous",
+          "mode": "ambiguous",
+          "prompt": "Make some content for us.",
+          "expected": "clarify"
         }
       ]
     },

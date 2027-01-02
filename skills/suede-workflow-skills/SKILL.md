@@ -126,10 +126,13 @@ cap.
 | Dev-only component workbench importing real components, synthetic states, stress fixtures and live variants | `suede-component-lab` |
 | Read-only explanation of an interface mechanism, with source locations, state transitions and observed behavior | `suede-interface-explain` |
 | Pick one official design guide for spacing, grid and breakpoints when a layout is cramped or has no rules | `suede-design-guides` |
-| Clean up a screen that looks AI-generated: ten tells found and fixed | `suede-unslop-ui` |
+| Clean up a screen that looks AI-generated, or a cluttered dashboard that keeps its look | `suede-unslop-ui` |
 | Choose an animation library, or add enter, exit, scroll, reorder or Lottie motion to an interface | `suede-animation-tools` |
 | Image and graphic specs | `suede-image` |
 | Video scripts and edits | `suede-video` |
+| Camera position, lens and movement for an AI shot or a shot list | `suede-camera-tricks` |
+| Guide pages for a feed: how-to, checklist or explainer as tall pages | `suede-ugc` |
+| A founder story, story post or case study from true facts | `suede-storytelling` |
 
 For an interface request, preserve the requested action. An audit or review is
 read-only; return findings and proposed fixes without editing the application.
@@ -166,6 +169,7 @@ brand. Source inspection supports source findings, not a rendered visual pass.
 | Buyer research, positioning, product messaging | `suede-customer-research`, `suede-product-marketing` |
 | Paid strategy; the ad units themselves | `suede-ads`; `suede-ad-creative` |
 | Organic social, including Instagram account audits; content pipeline; clip to guide | `suede-social`; `suede-newsroom`; `suede-clip-to-guide` |
+| The format for one post; a steady line of short videos | `suede-viral-formats`; `suede-content-factory` |
 | Outbound and pipeline | `suede-cold-email`, `suede-prospecting`, `suede-sales-enablement`, `suede-revops` |
 | PR, partners, community, referrals | `suede-public-relations`, `suede-co-marketing`, `suede-community-marketing`, `suede-referrals` |
 | Lifecycle email and SMS | `suede-emails`, `suede-sms` |

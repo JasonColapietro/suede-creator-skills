@@ -1,6 +1,6 @@
 ---
 name: suede-design
-description: "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; audit responsive viewports, debug UI motion or verify a visual build. NOT FOR: only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code)."
+description: "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, debug UI motion or verify a visual build. NOT FOR: cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code)."
 metadata:
   display-name: "Suede Design Skills"
 ---
@@ -366,6 +366,8 @@ replace findings with praise or narrate internal routing steps.
   analytics → suede-code before the ship gate
 - Copy, layout, assets, and QA must run as coordinated parallel lanes →
   multi-agent coordination
+- Clean up a cluttered or generated-looking screen or dashboard that keeps its
+  look, controls and figures → suede-unslop-ui
 - Stress fixtures, state workbenches and live component variants →
   suede-component-lab
 - Read-only source-backed explanation of an effect or interaction mechanism →

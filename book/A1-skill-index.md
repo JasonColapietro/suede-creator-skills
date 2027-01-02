@@ -48,13 +48,16 @@ match, and the page must list exactly these three.
 | `suede-component-lab` | You need a dev-only workbench importing real components with synthetic states, stress fixtures and live variants, isolated from production data and routes |
 | `suede-interface-explain` | You want to understand an existing interface mechanism through a read-only explanation tied to source locations and observed behavior |
 | `suede-design-guides` | A layout is cramped or misaligned and the project has no spacing, grid or breakpoint rules: pick one official guide, build to its numbers, measure the render |
-| `suede-unslop-ui` | A screen looks generated and you want the ten common tells found and fixed: decoration, filler text, needless badges, nested modals, layout shift and staged loading |
+| `suede-unslop-ui` | A screen looks generated and you want the ten common tells found and fixed: decoration, filler text, needless badges, nested modals, layout shift and staged loading. Also a cluttered dashboard that should keep its look, controls and figures |
 | `suede-animation-tools` | An interface needs motion and you want the smallest tool for each effect, with its license, download size and reduced-motion behavior checked |
 | `suede-copy` | You want the full writing lane: conversion and SEO copy, sections, email, microcopy, headlines, variants, persuasion, anti-slop gate, copy score |
 | `suede-ship-copy` | One high-stakes public surface has to be true, and you want research lenses, a claim audit, and a publish-readiness gate |
 | `suede-deslop` | Prose is finished and about to go public, and it still sounds generated |
 | `suede-image` | You need marketing images: generation prompts, hero and social graphics, mockups, export sizing |
 | `suede-video` | You need format choice, scripting, storyboarding, generation, or editing for marketing video |
+| `suede-camera-tricks` | An AI shot looks flat and the prompt never says where the camera is |
+| `suede-storytelling` | You have true facts or a dull draft, and it should read as a story |
+| `suede-ugc` | A topic should become tall guide pages for a feed, in your colors |
 | `suede-release-to-marketing` | Turn changes that users can actually access into accurate channel-ready drafts. |
 | `suede-media-transcript` | Produce a timecoded transcript and usable captions from media you can access and use. |
 
@@ -84,6 +87,8 @@ match, and the page must list exactly these three.
 | `suede-domain-migration` | Plan a domain move with a verified redirect map and rollback triggers. |
 | `suede-free-tools` | You want engineering-as-marketing: calculators, graders, generators, scored and scoped |
 | `suede-clip-to-guide` | A clip, talk moment, or transcript should become a funnel package with rights routing |
+| `suede-viral-formats` | An idea needs a post format people save, send or answer |
+| `suede-content-factory` | Short videos should come out every week, with ideas that already worked |
 
 ## I want to launch it
 
