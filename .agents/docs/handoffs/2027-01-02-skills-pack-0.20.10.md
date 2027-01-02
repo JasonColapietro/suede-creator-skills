@@ -28,7 +28,8 @@ The `suede-marketing` plugin carries 62 of them.
 | `suede-content-factory` | Keeps short videos coming, from ideas that already worked to a board of what waits on you. |
 | `suede-ugc` | Turns a topic into tall guide pages for a feed, in your colors, one idea to a page. |
 
-Each has its own page on skills.suedeai.ai and a graded listing and page on
+Each has its own page on skills.suedeai.ai, and a graded listing (96 or 97, A)
+with its own report and badge in the Suede Skills collection on
 suedeai.directory.
 
 ## Two skills that gained new work
