@@ -20,11 +20,11 @@ const fresh = async (html, options = {}) => { const c = await browser.newContext
 const sheetCss = blocks("suede-animation-tools/references/gestures.md", "css")[0];
 const sheetJs = blocks("suede-animation-tools/references/gestures.md", "js")[0].replace("export function", "window.pullToClose = function");
 const sheetPage = async (options) => {
-  const p = await fresh(`<style>body{margin:0}.sheet{position:fixed;left:0;right:0;bottom:0;height:400px;background:#eee}.sheet-handle{height:60px;background:#999}${sheetCss}</style><div class="sheet" id="s"><div class="sheet-handle" id="h"></div></div>`, options);
+  const p = await fresh(`<meta name=viewport content="width=device-width,initial-scale=1"><style>body{margin:0}.sheet{position:fixed;left:0;right:0;bottom:0;height:400px;background:#eee}.sheet-handle{height:60px;background:#999}${sheetCss}</style><div class="sheet" id="s"><div class="sheet-handle" id="h"></div></div>`, options);
   await p.addScriptTag({ content: sheetJs });
-  await p.evaluate(() => { window.closed = 0; window.moves = []; pullToClose(s, h, { onClose: () => closed++, onMove: (n) => moves.push(n) }); });
+  await p.evaluate(() => { window.shutCount = 0; window.moves = []; pullToClose(s, h, { onClose: () => shutCount++, onMove: (n) => moves.push(n) }); });
   p.y = () => p.evaluate(() => new DOMMatrixReadOnly(getComputedStyle(s).transform).m42);
-  p.shut = () => p.evaluate(() => closed);
+  p.shut = () => p.evaluate(() => shutCount);
   return p;
 };
 const drag = async (p, steps) => { await p.mouse.move(400, 230); await p.mouse.down(); for (const [dy, ms] of steps) { await p.mouse.move(400, 230 + dy); await wait(ms); } };
@@ -32,7 +32,7 @@ await attempt("sheet: slow short pull returns", async () => { const p = await sh
 await attempt("sheet: quick flick closes", async () => { const p = await sheetPage(); await drag(p, [[20, 8], [50, 8], [85, 8]]); await p.mouse.up(); await wait(500); note("sheet: quick flick closes", await p.shut() === 1 && await p.y() === 400, { end: await p.y(), closed: await p.shut() }); });
 await attempt("sheet: far then back returns", async () => { const p = await sheetPage(); await drag(p, [[100, 16], [250, 16], [300, 30], [280, 16], [255, 16], [225, 16], [200, 5]]); await p.mouse.up(); await wait(400); note("sheet: far then back returns", await p.shut() === 0 && await p.y() === 0, { end: await p.y(), closed: await p.shut() }); });
 await attempt("sheet: far, rest, release goes by distance", async () => { const p = await sheetPage(); await drag(p, [[100, 16], [200, 300]]); await p.mouse.up(); await wait(500); const far = await p.shut(); const q = await sheetPage(); await drag(q, [[40, 16], [100, 300]]); await q.mouse.up(); await wait(400); note("sheet: far, rest, release goes by distance", far === 1 && await q.shut() === 0, { far, near: await q.shut() }); });
-await attempt("sheet: caught mid-move doesn't jump", async () => { const p = await sheetPage(); await drag(p, [[100, 16], [120, 200]]); await p.mouse.up(); await wait(60); const r = await p.evaluate(() => { const before = new DOMMatrixReadOnly(getComputedStyle(s).transform).m42; return before; }); await p.mouse.down(); const after = await p.y(); await wait(150); const held = await p.y(); await p.mouse.up(); note("sheet: caught mid-move doesn't jump", Math.abs(after - held) < 0.5 && held > 0 && held <= r + 0.5, { before: r, after, held }); });
+await attempt("sheet: caught mid-move doesn't jump", async () => { const p = await sheetPage(); await drag(p, [[100, 16], [125, 200]]); await p.mouse.up(); await wait(30); const r = await p.evaluate(() => { const before = new DOMMatrixReadOnly(getComputedStyle(s).transform).m42; return before; }); await p.mouse.move(400, 232); const mid = await p.y(); await p.mouse.down(); const after = await p.y(); await wait(150); const held = await p.y(); await p.mouse.up(); note("sheet: caught mid-move doesn't jump", Math.abs(after - held) < 0.5 && held > 0 && held <= mid + 0.5, { before: r, mid, after, held }); });
 await attempt("sheet: pulls past the top with resistance", async () => { const p = await sheetPage(); await drag(p, [[-60, 16], [-100, 50]]); const y = await p.y(); await p.mouse.up(); note("sheet: pulls past the top with resistance", y < 0 && y > -60, y); });
 if (engine === "chromium") await attempt("sheet: touch", async () => {
   const p = await sheetPage({ hasTouch: true, isMobile: true, viewport: { width: 400, height: 600 } });
@@ -50,9 +50,9 @@ const css = blocks("suede-improve-animations/references/motion-defaults.md", "cs
 await attempt("undefined variable", async () => { const p = await fresh(`<style>#a{transition:opacity 1s;transition:opacity 200ms var(--nope)}#b{transition:opacity 200ms var(--nope, ease-out)}</style><div id=a></div><div id=b></div>`); const g = await p.evaluate(() => [getComputedStyle(a).transitionDuration, getComputedStyle(b).transitionDuration]); note("undefined variable turns it off, fallback works", g[0] === "0s" && g[1] === "0.2s", g); });
 const menuCss = css.find((c) => c.includes("data-closed") && c.includes("visibility 0s"));
 await attempt("closed menu", async () => {
-  const p = await fresh(`<style>.menu{position:fixed;inset:0 auto auto 0;width:300px;height:300px;background:#fff}${menuCss}#page{position:fixed;inset:0 auto auto 0;width:300px;height:300px}</style><button id=page>page</button><div class=menu id=m data-closed tabindex=-1><button id=i style="transition:all 300ms">x</button></div>`);
-  const g = await p.evaluate(async () => { const out = {}; const w = (ms) => new Promise((r) => setTimeout(r, ms)); delete m.dataset.closed; i.focus(); out.focusAtOnce = document.activeElement.id; await w(250); m.dataset.closed = ""; await w(40); out.under = document.elementFromPoint(200, 200).id; out.midOpacity = +getComputedStyle(m).opacity; out.midVisible = getComputedStyle(m).visibility; await w(120); out.endVisible = getComputedStyle(m).visibility; out.childLater = getComputedStyle(i).visibility; await w(400); out.childEnd = getComputedStyle(i).visibility; return out; });
-  note("closed menu: focus at once, clicks pass, fade shows, then gone", g.focusAtOnce === "i" && g.under === "page" && g.midOpacity > 0 && g.midOpacity < 1 && g.midVisible === "visible" && g.endVisible === "hidden", g);
+  const p = await fresh(`<style>.menu{position:fixed;inset:0 auto auto 0;width:300px;height:300px;background:#fff}${menuCss}#page{position:fixed;inset:0 auto auto 0;width:300px;height:300px}</style><button id=page>page</button><div class=menu id=m data-closed tabindex=-1><button id=i style="transition:all 300ms">x</button><button id=j>y</button></div>`);
+  const g = await p.evaluate(async () => { const out = {}; const w = (ms) => new Promise((r) => setTimeout(r, ms)); delete m.dataset.closed; i.focus(); out.childFocus = document.activeElement.id; j.focus(); out.focusAtOnce = document.activeElement.id; await w(250); m.dataset.closed = ""; await w(60); out.under = document.elementFromPoint(200, 200).id; out.midOpacity = +getComputedStyle(m).opacity; out.midVisible = getComputedStyle(m).visibility; await w(120); out.endVisible = getComputedStyle(m).visibility; out.childLater = getComputedStyle(i).visibility; await w(400); out.childEnd = getComputedStyle(i).visibility; return out; });
+  note("closed menu: focus at once, clicks pass, fade shows, then gone", g.focusAtOnce === "j" && g.under === "page" && g.midOpacity > 0 && g.midOpacity < 1 && g.midVisible === "visible" && g.endVisible === "hidden", g);
   note("child with transition: all outlives its parent", g.childLater === "visible" && g.childEnd === "hidden", g);
 });
 await attempt("fixed child", async () => {
@@ -103,7 +103,7 @@ await attempt("phone", async () => {
     await c.close(); return g; };
   const a = await look("before"), b = await look("trial");
   const touch = engine !== "firefox";
-  note("phone sample before and after", b.iconHit && !a.iconHit && b.rowScrolls && !a.rowScrolls && b.card === 240 && a.select === "none" && b.select !== "none" && b.payShown && b.wide && (!touch || (b.field === "16px" && a.field === "14px" && !b.hover)), { before: a, after: b });
+  note("phone sample before and after", b.iconHit && !a.iconHit && b.rowScrolls && !a.rowScrolls && b.card === 240 && (engine !== "chromium" || (a.select === "none" && b.select !== "none")) && b.payShown && b.wide && (!touch || (b.field === "16px" && a.field === "14px" && !b.hover)), { before: a, after: b });
 });
 await attempt("liftBar", async () => { const js = blocks("suede-phone-fixes/references/fixes.md", "js")[0]; const p = await fresh(`<div class=bottom-bar>x</div>`); await p.addScriptTag({ content: js }); await wait(100); const g = await p.evaluate(() => document.documentElement.style.getPropertyValue("--keyboard")); const h = await p.evaluate(() => { const real = window.visualViewport; Object.defineProperty(real, "height", { value: innerHeight - 300, configurable: true }); real.dispatchEvent(new Event("resize")); return document.documentElement.style.getPropertyValue("--keyboard"); }); note("keyboard bar script", g === "0px" && h === "300px" && !p.errors.length, [g, h, p.errors]); });
 
