@@ -32,8 +32,9 @@ your own for something special to your product, such as trimming a clip on a tim
 - **Hold it where they took it.** Keep the distance between the finger and the thing's own
   edge. Without that it jumps on the first move.
 - **Wait to see which way.** Under 8 to 10 pixels it could still be a tap or a scroll.
-- **Follow one pointer,** by its id. Call `setPointerCapture` as soon as you know it's a
-  drag. Without it, a fast finger outruns the handle.
+- **Follow one pointer,** by its id. Call `setPointerCapture` on press. Without it, a
+  fast mouse outruns the handle. It also takes the click, so leave out presses that start on a
+  button inside.
 - **Share with the browser.** `touch-action: pan-x pinch-zoom` on a handle that goes up and
   down, `pan-y pinch-zoom` on a row that goes sideways.
 - **Skip the framework.** Write the position straight to the element on each move.
@@ -85,19 +86,19 @@ export function pullToClose(sheet, handle, { onClose, onMove = () => {} }) {
     sheet.style.transform = `translateY(${shown}px)`;
     onMove(Math.min(1, Math.max(0, shown / sheet.offsetHeight)));
   };
-  const take = (event) => {
+  const take = () => {
     drag.on = true;
-    handle.setPointerCapture(event.pointerId);
     sheet.dataset.dragging = "";
     place(drag.y);
   };
   const rest = () => { sheet.style.transform = ""; onMove(0); };
 
   handle.addEventListener("pointerdown", (event) => {
-    if (drag || event.button > 0) return;
+    if (drag || event.button > 0 || event.target.closest("button, a, input")) return;
+    handle.setPointerCapture(event.pointerId);
     const at = now();
     drag = { id: event.pointerId, from: event.clientY - at, start: event.clientY, y: at, moves: [], on: false };
-    if (Math.abs(at) > 1) take(event);
+    if (Math.abs(at) > 1) take();
   });
   handle.addEventListener("pointermove", (event) => {
     if (event.pointerId !== drag?.id) return;
@@ -105,7 +106,7 @@ export function pullToClose(sheet, handle, { onClose, onMove = () => {} }) {
       const moved = event.clientY - drag.start;
       if (Math.abs(moved) < 8) return;
       drag.from += Math.sign(moved) * 8;
-      take(event);
+      take();
     }
     drag.y = event.clientY - drag.from;
     drag.moves.push({ y: event.clientY, t: event.timeStamp });
@@ -134,8 +135,8 @@ export function pullToClose(sheet, handle, { onClose, onMove = () => {} }) {
 }
 ```
 
-A press that moves less than 8 px stays a press, so a button inside the handle still works. A
-sheet that is already moving is taken at once.
+Under 8 px nothing moves yet. A sheet that is already moving is taken at once. Buttons, links
+and fields inside the handle keep their own presses.
 
 `onClose` changes the app's state at once. `inert` keeps a second grab from pulling back a
 sheet that the app has closed. Remove the sheet after its transition, with a timer as a
