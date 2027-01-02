@@ -26,7 +26,7 @@ jobs:
           npm run build:directory
           npm run build:related
           git status --short
-          git add scripts/lib/directory-keywords.json
+          git add scripts/lib/directory-keywords.json directory/editorial/best-claude-skills.md
           git diff --exit-code
           npm run validate
           git config user.name 'github-actions[bot]'
