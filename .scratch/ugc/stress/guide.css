@@ -26,9 +26,10 @@
 .dots { display: flex; gap: 10px; }
 .dots i { width: 46px; height: 8px; border-radius: 4px; background: var(--line); }
 .dots i.on { background: var(--accent); }
-.main { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 40px; padding: 32px 0; }
+.main { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: safe center; gap: 36px; padding: 28px 0; }
+.main > * { flex: none; }
 .foot { flex: none; display: flex; justify-content: space-between; gap: 40px; padding-top: 24px; border-top: 2px solid var(--line); font-size: 28px; line-height: 1.35; color: var(--soft); }
-.foot span:last-child { text-align: right; }
+.foot span:last-child { flex: none; white-space: nowrap; }
 h1, h2 { font-family: var(--head); font-weight: 600; letter-spacing: -0.02em; text-wrap: balance; }
 h1 { font-size: 118px; line-height: 1.02; }
 h2 { font-size: 76px; line-height: 1.08; }
@@ -56,7 +57,7 @@ p { text-wrap: pretty; }
 
 /* Steps: three to five */
 .steps { display: grid; gap: 20px; list-style: none; }
-.steps li { display: grid; grid-template-columns: 84px 1fr; gap: 30px; align-items: start; padding: 24px 30px; border-radius: 24px; background: var(--panel); border: 2px solid var(--line); }
+.steps li { display: grid; grid-template-columns: 84px 1fr; gap: 30px; align-items: start; padding: 20px 28px; border-radius: 24px; background: var(--panel); border: 2px solid var(--line); }
 .steps b { display: grid; place-items: center; width: 84px; height: 84px; border-radius: 20px; background: var(--c); color: var(--on); font: 600 46px/1 var(--head); }
 .steps p { font-size: 32px; color: var(--soft); }
 
@@ -64,11 +65,11 @@ p { text-wrap: pretty; }
 .sides { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
 .sides > div { padding: 34px 34px 38px; border-radius: 24px; background: var(--panel); border: 2px solid var(--line); border-top: 12px solid var(--c); }
 .sides ul { list-style: none; margin-top: 20px; }
-.sides li { padding: 20px 0; border-top: 2px solid var(--line); font-size: 32px; line-height: 1.35; }
+.sides li { padding: 17px 0; border-top: 2px solid var(--line); font-size: 32px; line-height: 1.35; }
 
 /* Path: what leads to what, top to bottom */
 .path { display: grid; gap: 0; }
-.path > div { position: relative; display: grid; grid-template-columns: 300px 1fr; gap: 34px; align-items: center; padding: 30px 0 30px 62px; }
+.path > div { position: relative; display: grid; grid-template-columns: 300px 1fr; gap: 34px; align-items: center; padding: 25px 0 25px 62px; }
 .path > div::before { content: ""; position: absolute; left: 10px; top: 50%; width: 28px; height: 28px; margin-top: -14px; border-radius: 50%; background: var(--c); }
 .path > div::after { content: ""; position: absolute; left: 22px; top: calc(50% + 22px); height: calc(100% - 44px); width: 4px; background: var(--line); }
 .path > div:last-child::after { display: none; }
