@@ -1,7 +1,7 @@
 {
   "name": "Suede Skills",
-  "version": "0.20.8",
-  "updated": "2026-12-31",
+  "version": "0.20.10",
+  "updated": "2027-01-02",
   "homepage": "https://skills.suedeai.ai/",
   "repository": "https://github.com/JasonColapietro/suede-creator-skills",
   "summary": "Local MCP access to the open-source Suede skill pack: SEO, AEO, and GEO audits, visibility grading, conversion copy and design, one-pass code review and A-F grade, any-repo CI ship gate, workflow planning, AI eval design, artist campaigns, and creator rights tools.",
@@ -518,7 +518,7 @@
       "specialty": "craft",
       "lane": "Design & copy",
       "line": "Have a screen reviewed or rebuilt in your own colors and type, on desktop and phone.",
-      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard; audit responsive viewports, debug UI motion or verify a visual build. NOT FOR: only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
+      "description": "Use when asked \"review this UI diff\" or \"audit this flow\"; to design interface hierarchy, tokens, color, type, accessibility or a design system; run a whole-flow review; restyle a dashboard to a new look; audit responsive viewports, debug UI motion or verify a visual build. NOT FOR: cleaning up a cluttered screen or dashboard that keeps its look (use suede-unslop-ui), only choosing a spacing, grid or breakpoint guide (use suede-design-guides), component state workbenches or live variants (use suede-component-lab), source-backed effect explanations (use suede-interface-explain), sales copy (use suede-copy), funnel architecture (use suede-site-alchemy), or general code/security review (use suede-code).",
       "useWhen": "Review an existing flow or UI diff without editing, or implement an authorized design while preserving scope, existing brand and tokens; distinguish source findings from rendered proof.",
       "displayName": "Suede Design Skills"
     },
@@ -1107,9 +1107,9 @@
       "area": "workflow",
       "specialty": "craft",
       "lane": "Design & copy",
-      "line": "Clear out ten giveaways of an AI-made screen, from nested popups to badges on every row.",
-      "description": "Use when asked to \"unslop this UI\", when a screen \"looks AI-generated\", generic, cluttered or vibe-coded, or to declutter a list, form, modal, checkout or loading state. Finds and fixes ten tells: colored left borders, filler text, nested modals, cute copy, padded screens, a badge on every row, layout shift, tiny View links, unfamiliar layouts and multi-stage loading. NOT FOR: whole-flow review, UI diff review, tokens or restyles (use suede-design), component state workbenches (use suede-component-lab), AI patterns in prose (use suede-deslop), or landing page copy (use suede-copy).",
-      "useWhen": "A screen looks generated: decorated, over-explained and badged. Cut what does no work and fix the behavior that remains.",
+      "line": "Clean up an AI-made screen or cluttered dashboard, and keep every filter, figure and feature.",
+      "description": "Use when asked to \"unslop this UI\", when a screen \"looks AI-generated\", generic, cluttered or vibe-coded, to declutter a list, form, modal, checkout or loading state, or to clean up a cluttered dashboard, admin panel or report without redesigning it. Finds and fixes ten tells: colored left borders, filler text, nested modals, cute copy, padded screens, a badge on every row, layout shift, tiny View links, unfamiliar layouts and multi-stage loading. On dashboards it also tidies metric cards, charts, tables and menus, and keeps every filter and figure. NOT FOR: whole-flow review, UI diff review, tokens or restyles (use suede-design), component state workbenches (use suede-component-lab), AI patterns in prose (use suede-deslop), or landing page copy (use suede-copy).",
+      "useWhen": "A screen looks generated, or a dashboard is cluttered but should keep its look. Cut what does no work, tidy cards, charts, tables and menus, and prove every control and figure is still there.",
       "displayName": "Suede Unslop UI Skills"
     },
     {

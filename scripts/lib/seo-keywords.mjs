@@ -480,6 +480,7 @@ export const SEO_KEYWORDS = {
     "AI-generated UI",
     "vibe-coded interface cleanup",
     "UI declutter",
+    "dashboard cleanup",
     "interface design rules",
     "Suede Skills",
   ],
