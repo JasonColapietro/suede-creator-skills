@@ -47,17 +47,17 @@
   "test": "sheet: caught mid-move doesn't jump",
   "pass": true,
   "got": {
-   "before": 59.1157,
-   "mid": 39.0549,
-   "after": 39.0549,
-   "held": 39.0549
+   "before": 59.0853,
+   "mid": 39.0346,
+   "after": 39.0346,
+   "held": 39.0346
   }
  },
  {
   "engine": "chromium",
   "test": "sheet: pulls past the top with resistance",
-  "pass": false,
-  "got": 0
+  "pass": true,
+  "got": -36.3158
  },
  {
   "engine": "chromium",
@@ -97,7 +97,7 @@
    "focusAtOnce": "j",
    "under": "page",
    "midVisible": "visible",
-   "midOpacity": 0.779016,
+   "midOpacity": 0.778343,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -112,7 +112,7 @@
    "focusAtOnce": "j",
    "under": "page",
    "midVisible": "visible",
-   "midOpacity": 0.779016,
+   "midOpacity": 0.778343,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -153,7 +153,7 @@
   "engine": "chromium",
   "test": "turned-around transition is shorter, and its end event fires on release",
   "pass": true,
-  "got": 294
+  "got": 286
  },
  {
   "engine": "chromium",
@@ -161,7 +161,7 @@
   "pass": true,
   "got": [
    30,
-   105
+   108
   ]
  },
  {
@@ -178,7 +178,7 @@
   "test": "starting-style fades a new element in",
   "pass": true,
   "got": [
-   0.100387,
+   0.101288,
    1
   ]
  },
@@ -248,7 +248,7 @@
   "got": [
    {
     "part": "button #pay big",
-    "ms": 718,
+    "ms": 710,
     "right": 0,
     "down": 120,
     "justAfterInput": false
@@ -314,7 +314,7 @@
     "toasts": 1,
     "behind": "save",
     "held": true,
-    "at75ms": 0.96
+    "at75ms": 0.98
    }
   }
  }
