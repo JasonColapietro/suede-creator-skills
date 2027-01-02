@@ -99,7 +99,7 @@ Every skill is a folder with a readable `SKILL.md`. Each name below links to tha
 | [`suede-design-guides`](skills/suede-design-guides) | Fix a cramped layout with the actual spacing rules from Apple, Google, IBM, or Microsoft. | “which design guide should this follow” |
 | [`suede-deslop`](skills/suede-deslop) | Take the AI sound out of your writing and keep your voice and facts intact. | “deslop this draft” |
 | [`suede-interface-explain`](skills/suede-interface-explain) | Point at an effect on a website and learn how it was built, layer by layer. | “explain this interface” |
-| [`suede-unslop-ui`](skills/suede-unslop-ui) | Clean up an AI-made screen or cluttered dashboard, and keep every filter, figure and feature. | “unslop this UI” |
+| [`suede-unslop-ui`](skills/suede-unslop-ui) | Clear out ten giveaways of an AI-made screen, from nested popups to badges on every row. | “unslop this UI” |
 | [`suede-ad-creative`](skills/suede-ad-creative) | Fill your ad account with fresh headlines that already fit each platform's limits. | “write Google ad variants” |
 | [`suede-clip-to-guide`](skills/suede-clip-to-guide) | Pull the strongest moment from a video and use it to send people to your full guide. | “turn this clip into a guide funnel” |
 | [`suede-image`](skills/suede-image) | Make share images and banners at the right size for the place they'll run. | “create an Open Graph image” |
