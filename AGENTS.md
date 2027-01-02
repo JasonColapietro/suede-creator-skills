@@ -27,6 +27,24 @@ Don't re-ask something already answered in the thread, and don't ask again after
 the requester reaffirms. Never pad a report with the questions you considered
 asking.
 
+## Follow up on Suede Directory approvals
+
+When you handle a Suede Directory approval directly, the owner authorizes
+one follow-up to each approved publisher without further confirmation.
+Once the listing and badge are live, verify both and reply in the original
+GitHub issue or email thread. Include all three items in the same message.
+
+- Link to the publisher's live Suede Directory listing.
+- Copy the linked README badge Markdown from the listing. For a collection,
+  use its listing badge and clearly identify the skill if sharing a score
+  or grade badge.
+- Ask for an optional star on [Suede Skills on GitHub](https://github.com/JasonColapietro/suede-creator-skills).
+  Approval never depends on a star.
+
+Check the thread for an existing follow-up before sending. Verify the sent
+reply and report any blocker. This permission covers only approvals you
+handle directly. Do not schedule outreach or contact past applicants.
+
 ## Gates in this pack are advisory
 
 Every claim-verification step, check, quality gate, and ship verdict in these
