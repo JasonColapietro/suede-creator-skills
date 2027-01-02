@@ -4,7 +4,7 @@
   "test": "sheet: slow short pull returns",
   "pass": true,
   "got": {
-   "held": 50,
+   "held": 40,
    "end": 0,
    "closed": 0
   }
@@ -20,6 +20,12 @@
  },
  {
   "engine": "webkit",
+  "test": "sheet: a button in the handle still works",
+  "pass": true,
+  "got": 1
+ },
+ {
+  "engine": "webkit",
   "test": "sheet: far then back returns",
   "pass": true,
   "got": {
@@ -30,9 +36,9 @@
  {
   "engine": "webkit",
   "test": "sheet: far, rest, release goes by distance",
-  "pass": true,
+  "pass": false,
   "got": {
-   "far": 1,
+   "far": 0,
    "near": 0
   }
  },
@@ -41,17 +47,17 @@
   "test": "sheet: caught mid-move doesn't jump",
   "pass": true,
   "got": {
-   "before": 68.591675,
-   "mid": 65.346237,
-   "after": 63.768116,
-   "held": 63.768116
+   "before": 10.991973,
+   "mid": 9.00221,
+   "after": 7.574785,
+   "held": 7.574785
   }
  },
  {
   "engine": "webkit",
   "test": "sheet: pulls past the top with resistance",
-  "pass": true,
-  "got": -37.5
+  "pass": false,
+  "got": 0
  },
  {
   "engine": "webkit",
@@ -65,13 +71,13 @@
  {
   "engine": "webkit",
   "test": "closed menu: focus at once, clicks pass, fade shows, then gone",
-  "pass": false,
+  "pass": true,
   "got": {
    "childFocus": "",
    "focusAtOnce": "j",
    "under": "page",
    "midVisible": "visible",
-   "midOpacity": 0,
+   "midOpacity": 0.001375,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -86,7 +92,7 @@
    "focusAtOnce": "j",
    "under": "page",
    "midVisible": "visible",
-   "midOpacity": 0,
+   "midOpacity": 0.001375,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -127,7 +133,7 @@
   "engine": "webkit",
   "test": "turned-around transition is shorter, and its end event fires on release",
   "pass": true,
-  "got": 316
+  "got": 303
  },
  {
   "engine": "webkit",
@@ -150,9 +156,9 @@
  {
   "engine": "webkit",
   "test": "starting-style fades a new element in",
-  "pass": true,
+  "pass": false,
   "got": [
-   0.664333,
+   0,
    1
   ]
  },
@@ -212,7 +218,7 @@
    "what": "opacity",
    "ms": 180,
    "delay": 0,
-   "easing": "linear"
+   "easing": "ease-out"
   }
  },
  {
@@ -265,7 +271,7 @@
     "toasts": 3,
     "behind": "dialog",
     "held": true,
-    "at75ms": 0.09
+    "at75ms": 0.17
    },
    "after": {
     "help": 0,
@@ -274,7 +280,7 @@
     "toasts": 1,
     "behind": "save",
     "held": true,
-    "at75ms": 0.99
+    "at75ms": 1
    }
   }
  }

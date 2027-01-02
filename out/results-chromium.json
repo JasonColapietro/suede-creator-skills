@@ -4,7 +4,7 @@
   "test": "sheet: slow short pull returns",
   "pass": true,
   "got": {
-   "held": 50,
+   "held": 40,
    "end": 0,
    "closed": 0
   }
@@ -20,6 +20,12 @@
  },
  {
   "engine": "chromium",
+  "test": "sheet: a button in the handle still works",
+  "pass": true,
+  "got": 1
+ },
+ {
+  "engine": "chromium",
   "test": "sheet: far then back returns",
   "pass": true,
   "got": {
@@ -30,9 +36,9 @@
  {
   "engine": "chromium",
   "test": "sheet: far, rest, release goes by distance",
-  "pass": true,
+  "pass": false,
   "got": {
-   "far": 1,
+   "far": 0,
    "near": 0
   }
  },
@@ -41,17 +47,17 @@
   "test": "sheet: caught mid-move doesn't jump",
   "pass": true,
   "got": {
-   "before": 63.1237,
-   "mid": 41.7026,
-   "after": 41.7026,
-   "held": 41.7026
+   "before": 12.6291,
+   "mid": 8.34341,
+   "after": 8.34341,
+   "held": 8.34341
   }
  },
  {
   "engine": "chromium",
   "test": "sheet: pulls past the top with resistance",
-  "pass": true,
-  "got": -37.5
+  "pass": false,
+  "got": 0
  },
  {
   "engine": "chromium",
@@ -62,7 +68,7 @@
     "y": 0,
     "closed": 0
    },
-   "second": 40,
+   "second": 30,
    "cancelled": {
     "y": 0,
     "closed": 0
@@ -91,7 +97,7 @@
    "focusAtOnce": "j",
    "under": "page",
    "midVisible": "visible",
-   "midOpacity": 0.423591,
+   "midOpacity": 0.42409,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -106,7 +112,7 @@
    "focusAtOnce": "j",
    "under": "page",
    "midVisible": "visible",
-   "midOpacity": 0.423591,
+   "midOpacity": 0.42409,
    "endVisible": "hidden",
    "childLater": "visible",
    "childEnd": "hidden"
@@ -147,7 +153,7 @@
   "engine": "chromium",
   "test": "turned-around transition is shorter, and its end event fires on release",
   "pass": true,
-  "got": 291
+  "got": 303
  },
  {
   "engine": "chromium",
@@ -155,7 +161,7 @@
   "pass": true,
   "got": [
    30,
-   108
+   105
   ]
  },
  {
@@ -172,7 +178,7 @@
   "test": "starting-style fades a new element in",
   "pass": true,
   "got": [
-   0.31423,
+   0.313987,
    1
   ]
  },
@@ -232,7 +238,7 @@
    "what": "opacity",
    "ms": 180,
    "delay": 0,
-   "easing": "linear"
+   "easing": "ease-out"
   }
  },
  {
@@ -242,7 +248,7 @@
   "got": [
    {
     "part": "button #pay big",
-    "ms": 714,
+    "ms": 726,
     "right": 0,
     "down": 120,
     "justAfterInput": false
@@ -299,7 +305,7 @@
     "toasts": 3,
     "behind": "dialog",
     "held": true,
-    "at75ms": 0.08
+    "at75ms": 0.1
    },
    "after": {
     "help": 0,
