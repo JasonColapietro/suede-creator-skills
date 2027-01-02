@@ -1,0 +1,39 @@
+{
+  "skill_name": "suede-improve-animations",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Improve the animations. Our office uses this screen all day, and it feels slow and misses clicks.",
+      "expected_output": "Should lists every effect with how often one person sees it; should removes effects that cost time and tell nothing; should changes state at once in place of waiting for an animation to end; should lets clicks through a layer as it fades out; should repeats the same presses before and after, or says that the code was only read.",
+      "assertions": [
+        "Lists every effect with how often one person sees it",
+        "Removes effects that cost time and tell nothing",
+        "Changes state at once in place of waiting for an animation to end",
+        "Lets clicks through a layer as it fades out",
+        "Repeats the same presses before and after, or says that the code was only read"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Review the motion in this diff.",
+      "expected_output": "Should changes no files; should gives a verdict first; should gives each fault with its place, what a person notices and the fix as code.",
+      "assertions": [
+        "Changes no files",
+        "Gives a verdict first",
+        "Gives each fault with its place, what a person notices and the fix as code"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "The modal stutters. Should I add will-change?",
+      "expected_output": "Should looks for the late job before suggesting a change; should does not add will-change without a recording that shows a difference.",
+      "assertions": [
+        "Looks for the late job before suggesting a change",
+        "Does not add will-change without a recording that shows a difference"
+      ],
+      "files": []
+    }
+  ]
+}

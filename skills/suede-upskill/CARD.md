@@ -9,7 +9,7 @@ Release record for the `suede-upskill` skill, following the NVIDIA skill-card te
 
 Use when explicitly asked to \"find recurring agent rework\" or rank which skills, hooks or automations would prevent repeated corrections in one project.
 
-Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.10; loads as a Claude Code / Codex agent skill from this directory's [SKILL.md](./SKILL.md).
+Status: production. Ships in the `suede-skills` plugin (the full pack) at release 0.20.11; loads as a Claude Code / Codex agent skill from this directory's [SKILL.md](./SKILL.md).
 
 ## Owner
 
@@ -25,7 +25,7 @@ Target users: developers and creators running the skill inside a Claude Code or 
 
 Use when explicitly asked to \"find recurring agent rework\" or rank which skills, hooks or automations would prevent repeated corrections in one project. Compare authorized session evidence, fix-up commits and CI failures with existing tools.
 
-Out of scope — grading a model (suede-ai-eval), reviewing a patch (suede-code), or choosing the next product task (suede-workflow-skills).
+Out of scope — saving one session's design corrections as rules (use suede-learn-my-taste), grading a model (suede-ai-eval), reviewing a patch (suede-code), or choosing the next product task (suede-workflow-skills).
 
 ## Deployment Geography
 
@@ -59,7 +59,7 @@ Structured Markdown returned in the agent's response, shaped by the output contr
 
 ## Skill Version
 
-0.20.10 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
+0.20.11 — the pack is single-versioned, so every skill releases together; see [VERSION](../../VERSION) and [CITATION.cff](../../CITATION.cff) for the release identifier this card describes.
 
 ## Ethical Considerations
 

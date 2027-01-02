@@ -1,6 +1,6 @@
 ---
 name: suede-interface-explain
-description: "Use when asked to \"explain this interface\", trace a visual mechanism from source, or identify how a site's layout, layers, styles, assets or motion work. NOT FOR: interface audits or fixes (use suede-design), component state fixtures or live variants (use suede-component-lab), general code or security review (use suede-code), or sales copy (use suede-copy)."
+description: "Use when asked to \"explain this interface\", trace a visual mechanism from source, or identify how a site's layout, layers, styles, assets or motion work. NOT FOR: only the name of an effect (use suede-animation-vocabulary), interface audits or fixes (use suede-design), component state fixtures or live variants (use suede-component-lab), general code or security review (use suede-code), or sales copy (use suede-copy)."
 metadata:
   display-name: "Suede Interface Explain Skills"
 ---
