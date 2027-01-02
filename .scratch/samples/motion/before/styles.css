@@ -1,0 +1,21 @@
+:root { --ease-out: cubic-bezier(.2,.8,.2,1); --fast: 150ms; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #1d2430; background: #f5f6f8; }
+.page { animation: page-in 600ms ease both; padding: 24px; max-width: 900px; margin: auto; }
+@keyframes page-in { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+.help { position: fixed; right: 16px; bottom: 16px; }
+button { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid #c8ced8; background: #fff; transition: all 300ms ease; }
+button:hover { box-shadow: 0 6px 20px rgb(0 0 0 / .2); padding: 8px 18px; }
+.menu { position: absolute; width: 200px; background: #fff; border: 1px solid #c8ced8; border-radius: 8px; padding: 8px; transform: scale(0); opacity: 0; transition: transform 450ms ease-in, opacity 450ms ease-in; }
+.menu.open { transform: scale(1); opacity: 1; }
+.menu a { display: block; padding: 6px; }
+.palette { position: fixed; top: 20%; left: 50%; translate: -50% 0; width: 420px; background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 20px 60px rgb(0 0 0 / .3); display: none; }
+.palette.open { display: block; animation: palette-in 400ms ease-out; }
+@keyframes palette-in { from { opacity: 0; transform: scale(.9); } }
+.side { width: 64px; overflow: hidden; background: #1d2430; color: #fff; transition: width 300ms var(--ease-panel); }
+.side.open { width: 220px; }
+.toast { position: fixed; left: 50%; bottom: 24px; padding: 10px 16px; background: #1d2430; color: #fff; border-radius: 8px; animation: toast-in 300ms var(--ease-out); }
+@keyframes toast-in { from { transform: translateY(100%); opacity: 0; } }
+.live { width: 10px; height: 10px; border-radius: 50%; background: #0a7f4f; animation: pulse 1.2s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(1.5); opacity: .4; } }
+.dialog { position: fixed; inset: 0; display: grid; place-items: center; background: rgb(0 0 0 / .4); visibility: hidden; opacity: 0; transition: opacity 200ms ease-out, visibility 200ms; }
+.dialog.open { visibility: visible; opacity: 1; }

@@ -1,0 +1,20 @@
+:root { --ease-out: cubic-bezier(.2,.8,.2,1); --fast: 150ms; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #1d2430; background: #f5f6f8; }
+.page { padding: 24px; max-width: 900px; margin: auto; }
+.help { position: fixed; right: 16px; bottom: 16px; }
+button { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid #c8ced8; background: #fff; transition: background-color var(--fast) ease, box-shadow var(--fast) ease; }
+@media (hover: hover) { button:hover { box-shadow: 0 6px 20px rgb(0 0 0 / .2); } }
+button:active { background: #e6e9ef; transition-duration: 0s; }
+.menu { position: absolute; width: 200px; background: #fff; border: 1px solid #c8ced8; border-radius: 8px; padding: 8px; transform: scale(.97); transform-origin: top left; opacity: 0; visibility: hidden; pointer-events: none; transition: transform var(--fast) var(--ease-out), opacity var(--fast) var(--ease-out), visibility 0s var(--fast); }
+.menu.open { transform: none; opacity: 1; visibility: visible; pointer-events: auto; transition-delay: 0s; }
+.menu a { display: block; padding: 6px; }
+.palette { position: fixed; top: 20%; left: 50%; translate: -50% 0; width: 420px; background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 20px 60px rgb(0 0 0 / .3); display: none; }
+.palette.open { display: block; }
+.side { width: 64px; overflow: hidden; background: #1d2430; color: #fff; }
+.side.open { width: 220px; }
+.toast { position: fixed; left: 50%; bottom: 24px; padding: 10px 16px; background: #1d2430; color: #fff; border-radius: 8px; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity var(--fast) ease, visibility 0s var(--fast); }
+.toast.open { opacity: 1; visibility: visible; transition-delay: 0s; }
+.live { width: 10px; height: 10px; border-radius: 50%; background: #0a7f4f; }
+.dialog { position: fixed; inset: 0; display: grid; place-items: center; background: rgb(0 0 0 / .4); visibility: hidden; opacity: 0; pointer-events: none; transition: opacity 200ms ease-out, visibility 0s 200ms; }
+.dialog.open { visibility: visible; opacity: 1; pointer-events: auto; transition-delay: 0s; }
+@media (prefers-reduced-motion: reduce) { .menu { transform: none; } }

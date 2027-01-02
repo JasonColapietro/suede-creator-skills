@@ -105,6 +105,8 @@ A bookings screen may need only a title, an "Add booking" button, and rows with 
 - Changing numbers: `tabular-nums`.
 - Hover and selected states: no change in border width or font weight.
 
+To record shifts across a whole app and trace each one, use suede-design.
+
 ### 8. Make the full row clickable
 
 **Tell:** a list where each row leads somewhere but only a small "View" link works.

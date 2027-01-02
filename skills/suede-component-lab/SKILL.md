@@ -86,6 +86,9 @@ states when applicable. State why any requested state is unsupported or absent.
 Do not create a product branch solely to display a hypothetical state.
 
 Use product-shaped synthetic names, lengths, counts, amounts, and timestamps.
+Take awkward but believable values, the usual fix for each break, and the choice
+between wrapping and shortening from
+[worst-case-data.md](references/worst-case-data.md).
 Preserve approved offer and factual/sales claims exactly. Test the data the
 component can actually receive: long strings, locale-sensitive content,
 realistic quantities, validation errors, and constrained containers. Freeze
@@ -119,6 +122,9 @@ recoverable states. Do not reproduce known inaccessible behavior just to match
 a reference: name the conflict and propose the smallest accessible solution
 within the authorized scope. Motion and optical adjustments follow the actual
 component and project conventions, never a universal scale or easing recipe.
+
+To explore directions for a piece that doesn't exist yet, use the "Explore
+directions" section of the same reference.
 
 Compare task clarity, completion steps, accessibility, responsive behavior, and
 maintenance cost. Recommend a direction when the evidence supports one; label

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Harbor Bakery order</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#7a3b1d">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="top"><h1>Harbor Bakery</h1><button class="icon" aria-label="Basket">2</button></header>
+  <main class="scroll">
+    <section class="carousel" aria-label="Today's breads">
+      <div class="track" id="track">
+        <article class="card" tabindex="0"><h2>Country sourdough</h2><p>$9.50, baked at 5 AM</p><button class="add">Add</button></article>
+        <article class="card" tabindex="0"><h2>Seeded rye</h2><p>$10.25, two left</p><button class="add">Add</button></article>
+        <article class="card" tabindex="0"><h2>Olive focaccia</h2><p>$8.00, warm at noon</p><button class="add">Add</button></article>
+      </div>
+    </section>
+    <form id="order" novalidate>
+      <label>Name <input name="name" autocomplete="name"></label>
+      <label>Email <input name="email" type="text"></label>
+      <label>Phone <input name="phone" type="text"></label>
+      <label>Code we texted you <input name="otp" type="text"></label>
+      <label>Notes <textarea name="notes" rows="3"></textarea></label>
+      <p class="address" id="address">Pickup: 214 Dock Street, Lake Worth Beach, FL 33460</p>
+      <label class="range">Loaves <span class="slider" role="slider" tabindex="0" aria-valuenow="1" aria-valuemin="1" aria-valuemax="6" aria-label="Loaves"></span></label>
+    </form>
+  </main>
+  <div class="paybar"><span>Total $27.75</span><button form="order" class="pay">Place order</button></div>
+</div>
+<script src="src/app.js"></script>
+</body>
+</html>

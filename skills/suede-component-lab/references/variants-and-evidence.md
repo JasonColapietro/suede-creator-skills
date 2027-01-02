@@ -25,6 +25,24 @@ Give each direction a descriptive label and deterministic local selector. The
 selector is workbench UI, not a new product feature. Its names and state must
 not leak into production artifacts.
 
+## Explore directions
+
+When the piece doesn't exist yet, or the user asks for "a few versions", build two to
+four real directions, three by default.
+
+- **Different ideas, not different colors.** Write down what each one bets on: fewer
+  steps, more on screen, a calmer look, another way to interact. If two differ only in
+  color or wording, they are one. Replace it.
+- **Name them by the idea:** "All on one page", "One question at a time". Not A and B.
+- **Each one works.** Real controls, the project's own parts and tokens, believable text.
+  Nothing says "imagine this part".
+- **One at a time, full size, in its real place,** with an instant switch between them
+  that stays put after a reload. Small pictures side by side hide spacing and scale.
+- **Show the price.** For each: when it is the right choice, and what it costs. Don't
+  mark a favorite in the list. If they ask, pick one and say why.
+- **Then stop.** The user chooses. Build the chosen one properly, and remove the
+  others with the switch unless they want to keep them.
+
 ## Judge the product question
 
 Separate three kinds of statements:

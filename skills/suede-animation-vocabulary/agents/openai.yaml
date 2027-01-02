@@ -1,0 +1,6 @@
+interface:
+  display_name: "Suede Animation Vocabulary Skills"
+  short_description: "Get the exact name for the motion you have in mind"
+  default_prompt: "Use $suede-animation-vocabulary. I want the effect where [describe what you see]. Give me its name in plain words, the look-alike I could mean if there is one, and a sentence I can paste into a prompt."
+policy:
+  allow_implicit_invocation: true
