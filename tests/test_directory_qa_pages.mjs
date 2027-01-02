@@ -38,6 +38,10 @@ const config = loadTaskConfig(path.join(repoRoot, "directory", "task-pages.json"
 const plan = planTasks(config, skills);
 const published = plan.filter((t) => t.published);
 const alternatives = planAlternatives(plan);
+const altPolicy = JSON.parse(fs.readFileSync(path.join(repoRoot, "directory/editorial/alternative-page-policy.json"), "utf8"));
+const standaloneIds = new Set(altPolicy.standalone);
+const retiredIds = new Set(altPolicy.retired);
+const standaloneAlternatives = alternatives.filter(a => standaloneIds.has(a.s.id));
 const skillRel = (s) => `directory/${s.repo_slug}/${s.slug}/`;
 const taskRel = (t) => `directory/for/${t.job.id}/`;
 // A task consolidated into a topic page (`owner` in task-pages.json) keeps a
@@ -49,7 +53,7 @@ const altRel = (s) => `${skillRel(s)}alternatives/`;
 const newPages = [
   "directory/for/",
   ...ownPages.map(taskRel),
-  ...alternatives.map((a) => altRel(a.s)),
+  ...standaloneAlternatives.map((a) => altRel(a.s)),
 ];
 
 // The visible Q&A section: each h3 and the paragraph that answers it.
@@ -137,7 +141,7 @@ test("task pages ask the question, answer it in 40 to 60 words and name the top 
 });
 
 test("FAQPage JSON-LD matches the visible questions and answers", () => {
-  for (const rel of [...ownPages.map(taskRel), ...alternatives.map((a) => altRel(a.s))]) {
+  for (const rel of [...ownPages.map(taskRel), ...standaloneAlternatives.map((a) => altRel(a.s)), ...alternatives.filter(a => !standaloneIds.has(a.s.id)).map(a => skillRel(a.s))]) {
     const html = read(rel);
     const faq = jsonld(html).find((n) => n["@type"] === "FAQPage");
     assert.ok(faq, `${rel}: no FAQPage`);
@@ -172,7 +176,12 @@ test("every ranked skill page links back to its task pages and alternatives page
   }
   for (const a of alternatives) {
     const rel = skillRel(a.s);
-    assert.ok(links(rel, read(rel)).has(altRel(a.s)), `${rel}: no link to its alternatives page`);
+    if (standaloneIds.has(a.s.id)) {
+      assert.ok(links(rel, read(rel)).has(altRel(a.s)), `${rel}: no link to its alternatives page`);
+    } else {
+      assert.match(read(rel), /href="[^"]*#alternatives"/, `${rel}: inline comparison link`);
+      assert.match(read(rel), /id="alternatives"/, `${rel}: inline comparison anchor`);
+    }
   }
 });
 
@@ -200,19 +209,34 @@ test("alternatives pages compare at least three full-page peers from other publi
     }
   };
   walk(path.join(docs, "directory"));
-  assert.deepEqual(built.sort(), alternatives.map((a) => altRel(a.s)).sort(), "built alternatives pages match the plan");
+  assert.deepEqual(built.sort(), alternatives.filter(a => standaloneIds.has(a.s.id) || retiredIds.has(a.s.id)).map((a) => altRel(a.s)).sort(), "built alternatives URLs match retained pages and retired stubs");
   for (const a of alternatives) {
     assert.ok(a.s.featured && a.s.score >= 80, `${a.s.id}: alternatives pages are for full pages scoring 80+`);
     assert.ok(a.peers.length >= 3, `${a.s.id}: ${a.peers.length} peers`);
     for (const o of a.peers) {
       assert.ok(o.featured && o.repo_slug !== a.s.repo_slug && o.category === a.s.category, `${a.s.id}: ${o.id} is not a same-category peer from another repository`);
     }
-    const html = read(altRel(a.s));
-    assert.match(h1(html), /^What are the best alternatives to .+\?$/);
-    assert.match(title(html), /Alternatives/);
-    const answer = decode((html.match(/<p class="answer" id="answer">([\s\S]*?)<\/p>/) || [])[1] || "");
-    assert.ok(words(answer) >= 40 && words(answer) <= 60, `${a.s.id}: direct answer is ${words(answer)} words`);
-    assert.ok(visibleFaq(html).length >= 3 && visibleFaq(html).length <= 4, `${a.s.id}: expected 3 or 4 questions`);
+    if (standaloneIds.has(a.s.id)) {
+      const html = read(altRel(a.s));
+      assert.match(h1(html), /^What are the best alternatives to .+\?$/);
+      assert.match(title(html), /Alternatives/);
+      const answer = decode((html.match(/<p class="answer" id="answer">([\s\S]*?)<\/p>/) || [])[1] || "");
+      assert.ok(words(answer) >= 40 && words(answer) <= 60, `${a.s.id}: direct answer is ${words(answer)} words`);
+      assert.ok(visibleFaq(html).length >= 3 && visibleFaq(html).length <= 4, `${a.s.id}: expected 3 or 4 questions`);
+    } else {
+      const html = read(skillRel(a.s));
+      const panel = html.match(/<section class="panel" id="alternatives"[\s\S]*?<\/section>/)?.[0] || "";
+      const answer = decode(panel.match(/<p>([\s\S]*?)<\/p>/)?.[1] || "");
+      assert.ok(words(answer) >= 40 && words(answer) <= 60, a.s.id);
+      const table = panel.match(/<table[^>]*id="alternatives-table"[\s\S]*?<tbody>([\s\S]*?)<\/tbody>/)?.[1] || "";
+      assert.equal((table.match(/<tr[ >]/g) || []).length, a.peers.length + 1, a.s.id);
+      assert.deepEqual([...table.matchAll(/title="Suede Skill Check: (\d+)\/100/g)].map(m => Number(m[1])), [a.s.score, ...a.peers.map(o => o.score)], a.s.id);
+      const faq = jsonld(html).find(n => n["@type"] === "FAQPage");
+      assert.deepEqual(faq.mainEntity.map(q => [q.name, q.acceptedAnswer.text]), visibleFaq(html), a.s.id);
+      assert.ok(visibleFaq(html).some(([q]) => q.startsWith("What is the highest-scoring alternative to ")), a.s.id);
+      if (retiredIds.has(a.s.id)) assert.match(read(altRel(a.s)), /name="robots" content="noindex, follow"/, a.s.id);
+      else assert.ok(!exists(altRel(a.s)), a.s.id);
+    }
   }
 });
 
@@ -221,7 +245,13 @@ test("new pages sit in the directory sitemap and llms.txt names every task page"
   const entries = new Map([...xml.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>[^<]+<\/lastmod>\s*<changefreq>([^<]+)<\/changefreq>\s*<priority>([^<]+)<\/priority>/g)].map((m) => [m[1], m[3]]));
   for (const rel of newPages) assert.ok(entries.has(`${BASE}/${rel}`), `${rel} missing from docs/directory-sitemap.xml`);
   for (const t of ownPages) assert.equal(entries.get(`${BASE}/${taskRel(t)}`), "0.8", `${t.job.id}: task pages share the category tier`);
-  for (const a of alternatives) assert.equal(entries.get(`${BASE}/${altRel(a.s)}`), "0.6");
+  for (const a of alternatives) {
+    if (standaloneIds.has(a.s.id)) assert.equal(entries.get(`${BASE}/${altRel(a.s)}`), "0.6");
+    else {
+      assert.ok(!entries.has(`${BASE}/${altRel(a.s)}`), a.s.id);
+      assert.ok(entries.has(`${BASE}/${skillRel(a.s)}`), a.s.id);
+    }
+  }
   const llms = fs.readFileSync(path.join(docs, "llms.txt"), "utf8");
   assert.ok(llms.includes(`](${BASE}/directory/for/)`), "llms.txt lacks the task index");
   for (const t of published) assert.ok(llms.includes(`](${BASE}/${taskTarget(t)})`), `llms.txt lacks ${t.job.id}`);
